@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26096,"/size":80,"@id":"GetTextAlign"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8388,"/size":18,"@id":"__imp_load_CreateBitmapIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7529,"/size":139,"@id":"__imp_load_DPtoLP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6558,"/size":18,"@id":"__imp_load_GetSystemPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76704,"/size":212,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46592,"/size":12,"@id":"DdEntry14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17760,"/size":64,"@id":"GetTextAlign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29504,"/size":112,"@id":"GetTextExtentPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37424,"/size":16,"@id":"NtGdiScaleValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55552,"/size":12,"@id":"SetICMProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40136,"/size":18,"@id":"__imp_load_CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40370,"/size":18,"@id":"__imp_load_DPtoLP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38226,"/size":18,"@id":"__imp_load_GetSystemPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31784,"/size":273,"@id":"dllmain_crt_process_attach"}

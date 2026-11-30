@@ -1,4 +1,14 @@
-{"/rva":17440,"/size":0,"/vaddr":6442468384,"@id":"CreateSolidBrush"}
-{"/rva":15136,"/size":0,"/vaddr":6442466080,"@id":"GetObjectA"}
-{"/rva":10404,"/size":0,"/vaddr":6442461348,"@id":"IsDeleteEnhMetaFilePresent"}
-{"/rva":6450,"/size":18,"/vaddr":6442457394,"@id":"__imp_load_RestoreDC"}
+{"/rva":19824,"/size":0,"/vaddr":6442470768,"@id":"CreateSolidBrush"}
+{"/rva":154255,"/size":0,"/vaddr":6442605199,"@id":"D3DKMTSubmitPresentToHwQueue"}
+{"/rva":53248,"/size":12,"/vaddr":6442504192,"@id":"GetColorSpace"}
+{"/rva":19520,"/size":0,"/vaddr":6442470464,"@id":"GetObjectA"}
+{"/rva":43040,"/size":0,"/vaddr":6442493984,"@id":"IsDeleteEnhMetaFilePresent"}
+{"/rva":36224,"/size":16,"/vaddr":6442487168,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/rva":54944,"/size":12,"/vaddr":6442505888,"@id":"RemoveFontResourceExA"}
+{"/rva":193712,"/size":0,"/vaddr":6442644656,"@id":"__imp_AddFontResourceA"}
+{"/rva":91968,"/size":0,"/vaddr":6442542912,"@id":"__imp_NtGdiEngLineTo"}
+{"/rva":92432,"/size":0,"/vaddr":6442543376,"@id":"__imp_NtGdiXFORMOBJ_iGetXform"}
+{"/rva":90976,"/size":0,"/vaddr":6442541920,"@id":"__imp_OutputDebugStringW"}
+{"/rva":194072,"/size":0,"/vaddr":6442645016,"@id":"__imp_SetTextColorImpl"}
+{"/rva":47948,"/size":20,"/vaddr":6442498892,"@id":"__imp_load_NtGdiDdUnattachSurface"}
+{"/procedure_size":95,"/rva":4176,"/size":95,"/vaddr":6442455120,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
