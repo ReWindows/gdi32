@@ -4,6 +4,5 @@
 {"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z","symbol_ids":["?pvNewRecord@MDC@@QEAAPEAXK@Z"]}
 {"@id":"CalculateColorTableSize","symbol_ids":["CalculateColorTableSize"]}
 {"@id":"EngCopyBits","symbol_ids":["EngCopyBits","NtGdiEngCopyBits","ZwGdiEngCopyBits"]}
-{"@id":"ReadDisableMetaFilesRegKey","symbol_ids":["ReadDisableMetaFilesRegKey"]}
 {"@id":"UseStretchDIB","symbol_ids":["UseStretchDIB"]}
 {"@id":"ag_action_3_r_proc","symbol_ids":["ag_action_3_r_proc","ag_action_3_s_proc"]}
