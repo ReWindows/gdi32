@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15232,"/size":112,"@id":"CreateCompatibleDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35232,"/size":12,"@id":"DdEntry13"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25424,"/size":16,"@id":"EngStrokeAndFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29936,"/size":12,"@id":"GetFontRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26224,"/size":16,"@id":"NtGdiXFORMOBJ_iGetXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44918,"/size":18,"@id":"__imp_load_EscapeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15424,"/size":112,"@id":"CreateCompatibleDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35360,"/size":12,"@id":"DdEntry13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25552,"/size":16,"@id":"EngStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30064,"/size":12,"@id":"GetFontRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26352,"/size":16,"@id":"NtGdiXFORMOBJ_iGetXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45270,"/size":18,"@id":"__imp_load_EscapeImpl"}

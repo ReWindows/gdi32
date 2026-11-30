@@ -1,3 +1,4 @@
 {"@id":"GetEnhMetaFileA","symbol_ids":["GetEnhMetaFileA","GetEnhMetaFileAStub"]}
 {"@id":"__imp_load_GdiSetBatchLimit","symbol_ids":["__imp_load_GdiSetBatchLimit"]}
 {"@id":"__imp_load_NtGdiDdGetFlipStatus","symbol_ids":["__imp_load_NtGdiDdGetFlipStatus"]}
+{"@id":"wil_details_StagingConfig_QueryFeatureState","symbol_ids":["wil_details_StagingConfig_QueryFeatureState"]}
