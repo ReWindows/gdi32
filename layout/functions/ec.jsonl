@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16496,"/size":96,"@id":"ExtSelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40272,"/size":133,"@id":"GdiDisableUMPDSandboxing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27584,"/size":12,"@id":"GetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32508,"/size":20,"@id":"__imp_load_GetEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16336,"/size":96,"@id":"ExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38432,"/size":133,"@id":"GdiDisableUMPDSandboxing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25744,"/size":12,"@id":"GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30668,"/size":20,"@id":"__imp_load_GetEnhMetaFileW"}

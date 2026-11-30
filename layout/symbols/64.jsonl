@@ -1,5 +1,5 @@
-{"/rva":26992,"/size":16,"/vaddr":6442477936,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/rva":25152,"/size":16,"/vaddr":6442476096,"@id":"NtGdiGetPhysicalMonitorDescription"}
 {"/rva":154000,"/size":0,"/vaddr":6442604944,"@id":"__imp_GdiConvertEnhMetaFile"}
 {"/rva":154936,"/size":0,"/vaddr":6442605880,"@id":"__imp_GetLogColorSpaceA"}
-{"/rva":33178,"/size":18,"/vaddr":6442484122,"@id":"__imp_load_PlayMetaFile"}
-{"/rva":136272,"/size":0,"/vaddr":6442587216,"@id":"ftsWordBreak"}
+{"/rva":31338,"/size":18,"/vaddr":6442482282,"@id":"__imp_load_PlayMetaFile"}
+{"/rva":135792,"/size":0,"/vaddr":6442586736,"@id":"ftsWordBreak"}

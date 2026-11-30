@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53856,"/size":2944,"@id":"SetDIBitsToDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40188,"/size":20,"@id":"__imp_load_GdiDeleteSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46314,"/size":18,"@id":"__imp_load_MF_DeleteObjectHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46980,"/size":18,"@id":"__imp_load_SetWorldTransformImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51616,"/size":2432,"@id":"SetDIBitsToDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38348,"/size":20,"@id":"__imp_load_GdiDeleteSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44474,"/size":18,"@id":"__imp_load_MF_DeleteObjectHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45140,"/size":18,"@id":"__imp_load_SetWorldTransformImpl"}

@@ -10,4 +10,3 @@
 {"@id":"__imp_load_NtGdiDdDeleteDirectDrawObject","symbol_ids":["__imp_load_NtGdiDdDeleteDirectDrawObject"]}
 {"@id":"__imp_load_PolyPatBlt","symbol_ids":["__imp_load_PolyPatBlt"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
-{"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}

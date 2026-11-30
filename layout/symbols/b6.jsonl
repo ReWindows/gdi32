@@ -1,11 +1,11 @@
-{"/rva":6080,"/size":80,"/vaddr":6442457024,"@id":"D3DKMTOpenAdapterFromHdc"}
-{"/rva":117556,"/size":0,"/vaddr":6442568500,"@id":"D3DKMTQueryProtectedSessionStatus"}
-{"/rva":26800,"/size":16,"/vaddr":6442477744,"@id":"NtGdiQueryFonts"}
-{"/rva":4848,"/size":96,"/vaddr":6442455792,"@id":"SetMapModeStub"}
+{"/rva":6048,"/size":80,"/vaddr":6442456992,"@id":"D3DKMTOpenAdapterFromHdc"}
+{"/rva":117076,"/size":0,"/vaddr":6442568020,"@id":"D3DKMTQueryProtectedSessionStatus"}
+{"/rva":24960,"/size":16,"/vaddr":6442475904,"@id":"NtGdiQueryFonts"}
+{"/rva":4816,"/size":96,"/vaddr":6442455760,"@id":"SetMapModeStub"}
 {"/rva":144920,"/size":0,"/vaddr":6442595864,"@id":"__hmod__ext_ms_win_gdi_font_l1_1_3_dll"}
 {"/rva":154496,"/size":0,"/vaddr":6442605440,"@id":"__imp_GdiProcessSetup"}
 {"/rva":152344,"/size":0,"/vaddr":6442603288,"@id":"__imp_GetCharWidthA"}
 {"/rva":154816,"/size":0,"/vaddr":6442605760,"@id":"__imp_GetDeviceGammaRamp"}
 {"/rva":152224,"/size":0,"/vaddr":6442603168,"@id":"__imp_GetFontFileInfo"}
-{"/rva":38908,"/size":20,"/vaddr":6442489852,"@id":"__imp_load_EngUnicodeToMultiByteN"}
-{"/rva":31260,"/size":20,"/vaddr":6442482204,"@id":"__imp_load_RemoveFontMemResourceEx"}
+{"/rva":37068,"/size":20,"/vaddr":6442488012,"@id":"__imp_load_EngUnicodeToMultiByteN"}
+{"/rva":29420,"/size":20,"/vaddr":6442480364,"@id":"__imp_load_RemoveFontMemResourceEx"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31120,"/size":12,"@id":"GetKerningPairsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32998,"/size":18,"@id":"__imp_load_CloseMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39804,"/size":20,"@id":"__imp_load_GdiConvertMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46800,"/size":18,"@id":"__imp_load_RestoreDCImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29280,"/size":12,"@id":"GetKerningPairsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31158,"/size":18,"@id":"__imp_load_CloseMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37964,"/size":20,"@id":"__imp_load_GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44960,"/size":18,"@id":"__imp_load_RestoreDCImpl"}

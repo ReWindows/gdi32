@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33984,"/size":12,"@id":"#ordinal1002"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24000,"/size":96,"@id":"PolylineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28096,"/size":18,"@id":"__imp_load_CreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47538,"/size":18,"@id":"__imp_load_PolyBezier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32144,"/size":12,"@id":"#ordinal1002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22160,"/size":96,"@id":"PolylineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26256,"/size":18,"@id":"__imp_load_CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45698,"/size":18,"@id":"__imp_load_PolyBezier"}

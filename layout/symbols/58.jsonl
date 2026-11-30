@@ -1,10 +1,10 @@
-{"/rva":110315,"/size":0,"/vaddr":6442561259,"@id":"D3DKMTDestroyHwQueue"}
-{"/rva":25008,"/size":80,"/vaddr":6442475952,"@id":"EndDoc"}
-{"/rva":37360,"/size":12,"/vaddr":6442488304,"@id":"NtGdiD3dValidateTextureStageState"}
+{"/rva":109835,"/size":0,"/vaddr":6442560779,"@id":"D3DKMTDestroyHwQueue"}
+{"/rva":23168,"/size":80,"/vaddr":6442474112,"@id":"EndDoc"}
+{"/rva":35520,"/size":12,"/vaddr":6442486464,"@id":"NtGdiD3dValidateTextureStageState"}
 {"/rva":145096,"/size":0,"/vaddr":6442596040,"@id":"__hmod__ext_ms_win_gdi_edgegdi_l1_1_0_dll"}
 {"/rva":154776,"/size":0,"/vaddr":6442605720,"@id":"__imp_GetCharacterPlacementW"}
 {"/rva":153208,"/size":0,"/vaddr":6442604152,"@id":"__imp_NtGdiDdCreateMoComp"}
 {"/rva":153248,"/size":0,"/vaddr":6442604192,"@id":"__imp_NtGdiDdDestroyMoComp"}
-{"/rva":40149,"/size":27,"/vaddr":6442491093,"@id":"__imp_load_GdiDeleteLocalDC"}
-{"/rva":41948,"/size":20,"/vaddr":6442492892,"@id":"__imp_load_GdiQueryTable"}
-{"/rva":43740,"/size":20,"/vaddr":6442494684,"@id":"__imp_load_GetMetaFileA"}
+{"/rva":38309,"/size":27,"/vaddr":6442489253,"@id":"__imp_load_GdiDeleteLocalDC"}
+{"/rva":40108,"/size":20,"/vaddr":6442491052,"@id":"__imp_load_GdiQueryTable"}
+{"/rva":41900,"/size":20,"/vaddr":6442492844,"@id":"__imp_load_GetMetaFileA"}
