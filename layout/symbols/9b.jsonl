@@ -1,9 +1,4 @@
-{"/rva":24800,"/size":0,"/vaddr":6442475744,"@id":"CreateOPMProtectedOutputs"}
-{"/rva":120321,"/size":0,"/vaddr":6442571265,"@id":"D3DKMTWaitForSynchronizationObject2"}
-{"/rva":24656,"/size":16,"/vaddr":6442475600,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
-{"/rva":157152,"/size":0,"/vaddr":6442608096,"@id":"__imp_CreateFontIndirectExW"}
-{"/rva":159848,"/size":0,"/vaddr":6442610792,"@id":"__imp_DeleteEnhMetaFile"}
-{"/rva":158088,"/size":0,"/vaddr":6442609032,"@id":"__imp_GdiCreateLocalMetaFilePict"}
-{"/rva":157552,"/size":0,"/vaddr":6442608496,"@id":"__imp_NtGdiDdSetExclusiveMode"}
-{"/rva":30590,"/size":18,"/vaddr":6442481534,"@id":"__imp_load_CreateFontIndirectA"}
-{"/rva":42380,"/size":20,"/vaddr":6442493324,"@id":"__imp_load_GetStringBitmapA"}
+{"/rva":111760,"/size":0,"/vaddr":6442562704,"@id":"__imp_DeleteEnhMetaFile"}
+{"/rva":60497,"/size":18,"/vaddr":6442511441,"@id":"__imp_load_CreateFontIndirectA"}
+{"/rva":63758,"/size":0,"/vaddr":6442514702,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_1_dll"}
+{"/rva":88992,"/size":0,"/vaddr":6442539936,"@id":"ext-ms-win-gdi-render-l1-1-0_NULL_THUNK_DATA_DLN"}

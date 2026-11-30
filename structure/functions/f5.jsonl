@@ -1,3 +1,4 @@
-{"@id":"EnableEUDC","symbol_ids":["EnableEUDC","NtGdiEnableEudc"]}
-{"@id":"GetOutlineTextMetricsW","symbol_ids":["GetOutlineTextMetricsW"]}
+{"@id":"GetOutlineTextMetricsW","symbol_ids":["GetOutlineTextMetricsW","GetOutlineTextMetricsW_Forwarder"]}
+{"@id":"__imp_load_CreateICW","symbol_ids":["__imp_load_CreateICW"]}
 {"@id":"__imp_load_GetFontFileData","symbol_ids":["__imp_load_GetFontFileData"]}
+{"@id":"__imp_load_SetStretchBltMode","symbol_ids":["__imp_load_SetStretchBltMode"]}
