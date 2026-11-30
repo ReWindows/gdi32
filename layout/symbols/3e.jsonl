@@ -1,4 +1,9 @@
-{"/rva":57988,"/size":0,"/vaddr":6442508932,"@id":"IsOffsetWindowOrgExPresent"}
-{"/rva":55960,"/size":84,"/vaddr":6442506904,"@id":"IsRectVisiblePresent"}
-{"/rva":110624,"/size":0,"/vaddr":6442561568,"@id":"__imp_CreateDCW"}
-{"/rva":112088,"/size":0,"/vaddr":6442563032,"@id":"__imp_DeleteObject"}
+{"/rva":17504,"/size":112,"/vaddr":6442468448,"@id":"CreateBitmapStub"}
+{"/rva":37408,"/size":12,"/vaddr":6442488352,"@id":"EngMultiByteToWideChar"}
+{"/rva":41696,"/size":12,"/vaddr":6442492640,"@id":"GetEnhMetaFilePixelFormat"}
+{"/rva":33224,"/size":84,"/vaddr":6442484168,"@id":"IsRectVisiblePresent"}
+{"/rva":158056,"/size":0,"/vaddr":6442609000,"@id":"__imp_GdiConvertPalette"}
+{"/rva":158344,"/size":0,"/vaddr":6442609288,"@id":"__imp_GdiGetLocalDC"}
+{"/rva":37420,"/size":20,"/vaddr":6442488364,"@id":"__imp_load_EngQueryEMFInfo"}
+{"/rva":38508,"/size":20,"/vaddr":6442489452,"@id":"__imp_load_GdiConvertToDevmodeW"}
+{"/rva":33356,"/size":0,"/vaddr":6442484300,"@id":"__tailMerge_ext_ms_win_dx_d3dkmt_dxcore_l1_1_0_dll"}

@@ -1,4 +1,8 @@
-{"/rva":30208,"/size":272,"/vaddr":6442481152,"@id":"GetCharWidth32A_Forwarder"}
-{"/rva":35088,"/size":0,"/vaddr":6442486032,"@id":"GetKerningPairsW"}
-{"/rva":62135,"/size":21,"/vaddr":6442513079,"@id":"__imp_load_CloseMetaFile"}
-{"/rva":66616,"/size":0,"/vaddr":6442517560,"@id":"__xi_a"}
+{"/rva":113539,"/size":0,"/vaddr":6442564483,"@id":"D3DKMTOpenKeyedMutex2"}
+{"/rva":116754,"/size":0,"/vaddr":6442567698,"@id":"D3DKMTReserveGpuVirtualAddress"}
+{"/rva":30000,"/size":12,"/vaddr":6442480944,"@id":"GetKerningPairsW"}
+{"/rva":159136,"/size":0,"/vaddr":6442610080,"@id":"__imp_PlayEnhMetaFileRecord"}
+{"/rva":156864,"/size":0,"/vaddr":6442607808,"@id":"__imp_SetROP2"}
+{"/rva":31878,"/size":18,"/vaddr":6442482822,"@id":"__imp_load_CloseMetaFile"}
+{"/rva":38412,"/size":20,"/vaddr":6442489356,"@id":"__imp_load_GdiConvertMetaFilePict"}
+{"/rva":44982,"/size":18,"/vaddr":6442495926,"@id":"__imp_load_RestoreDCImpl"}

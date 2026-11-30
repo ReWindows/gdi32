@@ -1,2 +1,9 @@
+{"@id":"AngleArc","symbol_ids":["AngleArc"]}
+{"@id":"GdiCreateLocalMetaFilePict","symbol_ids":["GdiCreateLocalMetaFilePict"]}
+{"@id":"IS_INDEX_IN_USER_SHARED_ARRAY","symbol_ids":["IS_INDEX_IN_USER_SHARED_ARRAY"]}
+{"@id":"SetDeviceGammaRamp","symbol_ids":["SetDeviceGammaRamp"]}
 {"@id":"__imp_load_EnumFontFamiliesA","symbol_ids":["__imp_load_EnumFontFamiliesA"]}
+{"@id":"__imp_load_GetBitmapDimensionEx","symbol_ids":["__imp_load_GetBitmapDimensionEx"]}
+{"@id":"__imp_load_GetFontAssocStatus","symbol_ids":["__imp_load_GetFontAssocStatus"]}
+{"@id":"__imp_load_PlayEnhMetaFileRecord","symbol_ids":["__imp_load_PlayEnhMetaFileRecord"]}
 {"@id":"__imp_load_RealizePalette","symbol_ids":["__imp_load_RealizePalette"]}

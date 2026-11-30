@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45776,"/size":240,"@id":"FillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59852,"/size":84,"@id":"IsGetTextExtentExPointIPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51040,"/size":272,"@id":"SelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58826,"/size":18,"@id":"__imp_load_SetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22960,"/size":64,"@id":"FillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30488,"/size":84,"@id":"IsGetTextExtentExPointIPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15872,"/size":112,"@id":"SelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29260,"/size":18,"@id":"__imp_load_SetViewportOrgEx"}
