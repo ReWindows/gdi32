@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":64696,"/size":72,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44800,"/size":12,"@id":"ModerncoreDeleteDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37440,"/size":16,"@id":"NtGdiSetMagicColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43932,"/size":20,"@id":"__imp_load_DwmGetSurfaceData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32856,"/size":104,"@id":"__scrt_dllmain_exception_filter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44800,"/size":6,"@id":"ModerncoreDeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":43,"@id":"sub_00001130"}

@@ -1,13 +1,4 @@
-{"/rva":72796,"/size":32,"/vaddr":6442523740,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/rva":182884,"/size":0,"/vaddr":6442633828,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
-{"/rva":8400,"/size":1072,"/vaddr":6442459344,"@id":"CombineRgn"}
-{"/rva":154936,"/size":0,"/vaddr":6442605880,"@id":"D3DKMTUpdateAllocationProperty"}
-{"/rva":36432,"/size":0,"/vaddr":6442487376,"@id":"EngCheckAbort"}
-{"/rva":36144,"/size":16,"/vaddr":6442487088,"@id":"NtGdiCreateOPMProtectedOutputs"}
-{"/rva":21200,"/size":80,"/vaddr":6442472144,"@id":"RectVisibleStub"}
-{"/rva":169460,"/size":0,"/vaddr":6442620404,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
-{"/rva":193568,"/size":0,"/vaddr":6442644512,"@id":"__imp_GetTextExtentExPointA"}
-{"/rva":193744,"/size":0,"/vaddr":6442644688,"@id":"__imp_MF_DeleteObjectHelper"}
-{"/rva":91896,"/size":0,"/vaddr":6442542840,"@id":"__imp_RtlInitUnicodeString"}
-{"/rva":52044,"/size":20,"/vaddr":6442502988,"@id":"__imp_load_GdiPrinterThunk"}
-{"/rva":35646,"/size":12,"/vaddr":6442486590,"@id":"_o___std_type_info_destroy_list"}
+{"/procedure_size":1061,"/rva":8400,"/size":1061,"/vaddr":6442459344,"@id":"CombineRgn"}
+{"/rva":155110,"/size":0,"/vaddr":6442606054,"@id":"D3DKMTUpdateAllocationProperty"}
+{"/rva":36432,"/size":6,"/vaddr":6442487376,"@id":"EngCheckAbort"}
+{"/procedure_size":119,"/rva":40902,"/size":119,"/vaddr":6442491846,"@id":"sub_00009FC6"}

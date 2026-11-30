@@ -1,12 +1,8 @@
-{"@id":"??$GetProcAddress@P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z@details@wil@@YAP6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZPEAUHINSTANCE__@@PEBD@Z","symbol_ids":["??$GetProcAddress@P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z@details@wil@@YAP6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZPEAUHINSTANCE__@@PEBD@Z"]}
-{"@id":"EngGradientFill","symbol_ids":["EngGradientFill","NtGdiEngGradientFill"]}
+{"@id":"EngGradientFill","symbol_ids":["EngGradientFill"]}
 {"@id":"GdiEntry1","symbol_ids":["GdiEntry1"]}
 {"@id":"GdiEntry12","symbol_ids":["GdiEntry12"]}
-{"@id":"GetStockObject","symbol_ids":["GetStockObject","GetStockObjectStub"]}
+{"@id":"GetStockObject","symbol_ids":["GetStockObject"]}
 {"@id":"GetStringBitmapA","symbol_ids":["GetStringBitmapA"]}
-{"@id":"GetTextExtentPoint32A","symbol_ids":["GetTextExtentPoint32A","GetTextExtentPoint32AStub"]}
-{"@id":"__imp_load_ClearBrushAttributes","symbol_ids":["__imp_load_ClearBrushAttributes"]}
-{"@id":"__imp_load_GdiGetDC","symbol_ids":["__imp_load_GdiGetDC"]}
-{"@id":"__imp_load_GetGlyphIndicesA","symbol_ids":["__imp_load_GetGlyphIndicesA"]}
-{"@id":"__imp_load_GetGlyphOutlineA","symbol_ids":["__imp_load_GetGlyphOutlineA"]}
-{"@id":"__imp_load_SetWinMetaFileBits","symbol_ids":["__imp_load_SetWinMetaFileBits"]}
+{"@id":"GetTextExtentPoint32A","symbol_ids":["GetTextExtentPoint32A"]}
+{"@id":"sub_00008B6E","symbol_ids":["sub_00008B6E"]}
+{"@id":"sub_000111F4","symbol_ids":["sub_000111F4"]}

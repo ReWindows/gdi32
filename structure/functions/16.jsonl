@@ -1,4 +1,2 @@
-{"@id":"EngCopyBits","symbol_ids":["EngCopyBits","NtGdiEngCopyBits"]}
+{"@id":"EngCopyBits","symbol_ids":["EngCopyBits"]}
 {"@id":"GdiConvertBrush","symbol_ids":["GdiConvertBrush"]}
-{"@id":"__scrt_is_nonwritable_in_current_image$filt$0","symbol_ids":["__scrt_is_nonwritable_in_current_image$filt$0"]}
-{"@id":"_o_free","symbol_ids":["_o_free","free"]}

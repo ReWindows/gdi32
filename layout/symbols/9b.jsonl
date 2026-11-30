@@ -1,10 +1,2 @@
-{"/rva":73920,"/size":508,"/vaddr":6442524864,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
-{"/rva":36144,"/size":0,"/vaddr":6442487088,"@id":"CreateOPMProtectedOutputs"}
-{"/rva":155535,"/size":0,"/vaddr":6442606479,"@id":"D3DKMTWaitForSynchronizationObject2"}
-{"/rva":36000,"/size":16,"/vaddr":6442486944,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
-{"/rva":194032,"/size":0,"/vaddr":6442644976,"@id":"__imp_CreateFontIndirectExW"}
-{"/rva":196888,"/size":0,"/vaddr":6442647832,"@id":"__imp_DeleteEnhMetaFile"}
-{"/rva":195016,"/size":0,"/vaddr":6442645960,"@id":"__imp_GdiCreateLocalMetaFilePict"}
-{"/rva":194432,"/size":0,"/vaddr":6442645376,"@id":"__imp_NtGdiDdSetExclusiveMode"}
-{"/rva":41858,"/size":18,"/vaddr":6442492802,"@id":"__imp_load_CreateFontIndirectA"}
-{"/rva":54220,"/size":20,"/vaddr":6442505164,"@id":"__imp_load_GetStringBitmapA"}
+{"/rva":36144,"/size":6,"/vaddr":6442487088,"@id":"CreateOPMProtectedOutputs"}
+{"/rva":155709,"/size":0,"/vaddr":6442606653,"@id":"D3DKMTWaitForSynchronizationObject2"}

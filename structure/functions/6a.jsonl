@@ -1,5 +1,4 @@
-{"@id":"MicrosoftTelemetryAssertTriggeredNoArgs","symbol_ids":["MicrosoftTelemetryAssertTriggeredNoArgs"]}
-{"@id":"SetDIBitsToDevice","symbol_ids":["SetDIBitsToDevice","SetDIBitsToDeviceStub"]}
-{"@id":"__imp_load_GdiDeleteSpoolFileHandle","symbol_ids":["__imp_load_GdiDeleteSpoolFileHandle"]}
-{"@id":"__imp_load_MF_DeleteObjectHelper","symbol_ids":["__imp_load_MF_DeleteObjectHelper"]}
-{"@id":"__imp_load_SetWorldTransformImpl","symbol_ids":["__imp_load_SetWorldTransformImpl"]}
+{"@id":"STROBJ_bEnum","symbol_ids":["STROBJ_bEnum"]}
+{"@id":"SetDIBitsToDevice","symbol_ids":["SetDIBitsToDevice"]}
+{"@id":"sub_0000DBD4","symbol_ids":["sub_0000DBD4"]}
+{"@id":"sub_0000FF6C","symbol_ids":["sub_0000FF6C"]}

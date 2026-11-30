@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":64656,"/size":40,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45696,"/size":12,"@id":"CreateColorSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46816,"/size":12,"@id":"DdEntry20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36560,"/size":16,"@id":"EngLineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52032,"/size":12,"@id":"GdiPrinterThunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55616,"/size":12,"@id":"SetMapperFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45696,"/size":6,"@id":"CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46816,"/size":6,"@id":"DdEntry20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36560,"/size":6,"@id":"EngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52032,"/size":6,"@id":"GdiPrinterThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55616,"/size":6,"@id":"SetMapperFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45830,"/size":119,"@id":"sub_0000B306"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74616,"/size":148,"@id":"sub_00012378"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76172,"/size":200,"@id":"sub_0001298C"}

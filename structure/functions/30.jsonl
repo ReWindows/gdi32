@@ -1,4 +1,5 @@
 {"@id":"GetCurrentDpiInfo","symbol_ids":["GetCurrentDpiInfo"]}
 {"@id":"SetTextAlign","symbol_ids":["SetTextAlign"]}
-{"@id":"__imp_load_GdiStartDocEMF","symbol_ids":["__imp_load_GdiStartDocEMF"]}
-{"@id":"__imp_load_GetObjectA","symbol_ids":["__imp_load_GetObjectA"]}
+{"@id":"sub_00008B62","symbol_ids":["sub_00008B62"]}
+{"@id":"sub_000131DC","symbol_ids":["sub_000131DC"]}
+{"@id":"sub_00014100","symbol_ids":["sub_00014100"]}

@@ -1,5 +1,5 @@
 {"@id":"CreateICW","symbol_ids":["CreateICW"]}
 {"@id":"GetPixelFormat","symbol_ids":["GetPixelFormat"]}
-{"@id":"Polygon","symbol_ids":["Polygon","PolygonStub"]}
+{"@id":"Polygon","symbol_ids":["Polygon"]}
 {"@id":"SetPolyFillMode","symbol_ids":["SetPolyFillMode"]}
-{"@id":"__scrt_is_ucrt_dll_in_use","symbol_ids":["__scrt_is_ucrt_dll_in_use"]}
+{"@id":"sub_0000803C","symbol_ids":["sub_0000803C"]}

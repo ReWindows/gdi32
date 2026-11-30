@@ -1,10 +1,4 @@
-{"/rva":100504,"/size":0,"/vaddr":6442551448,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":155842,"/size":0,"/vaddr":6442606786,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
-{"/rva":51520,"/size":12,"/vaddr":6442502464,"@id":"GdiGetSpoolFileHandle"}
-{"/rva":41588,"/size":0,"/vaddr":6442492532,"@id":"IsGetOutlineTextMetricsAPresent"}
-{"/rva":193928,"/size":0,"/vaddr":6442644872,"@id":"__imp_CopyEnhMetaFileA"}
-{"/rva":194952,"/size":0,"/vaddr":6442645896,"@id":"__imp_GdiConvertDC"}
-{"/rva":193408,"/size":0,"/vaddr":6442644352,"@id":"__imp_GetTextCharset"}
-{"/rva":91976,"/size":0,"/vaddr":6442542920,"@id":"__imp_NtGdiEngLockSurface"}
-{"/rva":91544,"/size":0,"/vaddr":6442542488,"@id":"__imp__cexit"}
+{"/rva":156016,"/size":0,"/vaddr":6442606960,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
+{"/rva":51520,"/size":6,"/vaddr":6442502464,"@id":"GdiGetSpoolFileHandle"}
 {"/rva":183280,"/size":0,"/vaddr":6442634224,"@id":"pGdiSharedMemory"}
+{"/procedure_size":31,"/rva":62532,"/size":31,"/vaddr":6442513476,"@id":"sub_0000F444"}

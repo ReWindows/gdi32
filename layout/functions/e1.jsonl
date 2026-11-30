@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":79660,"/size":100,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47552,"/size":12,"@id":"DdEntry41"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19888,"/size":80,"@id":"GetClipBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22288,"/size":96,"@id":"GetTextMetricsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52556,"/size":20,"@id":"__imp_load_GdiWaitForTextReady"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57194,"/size":18,"@id":"__imp_load_StartPageImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47552,"/size":6,"@id":"DdEntry41"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19888,"/size":67,"@id":"GetClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22288,"/size":75,"@id":"GetTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39860,"/size":78,"@id":"sub_00009BB4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72076,"/size":262,"@id":"sub_0001198C"}

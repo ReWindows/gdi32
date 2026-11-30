@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48352,"/size":12,"@id":"EndFormPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36736,"/size":16,"@id":"EngUnlockSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48492,"/size":20,"@id":"__imp_load_EngCreateDeviceBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32752,"/size":28,"@id":"__scrt_dllmain_before_initialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48352,"/size":6,"@id":"EndFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36736,"/size":6,"@id":"EngUnlockSurface"}

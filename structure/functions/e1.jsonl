@@ -1,6 +1,5 @@
-{"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z","symbol_ids":["?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"]}
-{"@id":"DdEntry41","symbol_ids":["DdEntry41","NtGdiDdQueryDirectDrawObject"]}
+{"@id":"DdEntry41","symbol_ids":["DdEntry41"]}
 {"@id":"GetClipBox","symbol_ids":["GetClipBox"]}
 {"@id":"GetTextMetricsA","symbol_ids":["GetTextMetricsA"]}
-{"@id":"__imp_load_GdiWaitForTextReady","symbol_ids":["__imp_load_GdiWaitForTextReady"]}
-{"@id":"__imp_load_StartPageImpl","symbol_ids":["__imp_load_StartPageImpl"]}
+{"@id":"sub_00009BB4","symbol_ids":["sub_00009BB4"]}
+{"@id":"sub_0001198C","symbol_ids":["sub_0001198C"]}

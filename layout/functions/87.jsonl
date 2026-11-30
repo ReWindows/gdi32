@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62400,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48064,"/size":12,"@id":"DdEntry56"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52288,"/size":12,"@id":"GdiSetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46540,"/size":20,"@id":"__imp_load_NtGdiDdCanCreateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48064,"/size":6,"@id":"DdEntry56"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52288,"/size":6,"@id":"GdiSetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37520,"/size":6,"@id":"XLATEOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32692,"/size":52,"@id":"sub_00007FB4"}

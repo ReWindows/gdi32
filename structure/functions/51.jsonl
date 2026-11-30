@@ -1,12 +1,8 @@
-{"@id":"DdEntry19","symbol_ids":["DdEntry19","NtGdiDdCreateSurfaceObject"]}
+{"@id":"DdEntry19","symbol_ids":["DdEntry19"]}
 {"@id":"GdiArtificialDecrementDriver","symbol_ids":["GdiArtificialDecrementDriver"]}
 {"@id":"GdiDeleteSpoolFileHandle","symbol_ids":["GdiDeleteSpoolFileHandle"]}
-{"@id":"IsEdgeGdiProcess","symbol_ids":["IsEdgeGdiProcess"]}
 {"@id":"RestoreDC","symbol_ids":["RestoreDC"]}
-{"@id":"SetViewportExtEx","symbol_ids":["SetViewportExtEx","SetViewportExtExStub"]}
-{"@id":"__imp_load_CheckColorsInGamut","symbol_ids":["__imp_load_CheckColorsInGamut"]}
-{"@id":"__imp_load_DwmHLsurfSetUpdatedId","symbol_ids":["__imp_load_DwmHLsurfSetUpdatedId"]}
-{"@id":"__imp_load_GditPopCallerInfo","symbol_ids":["__imp_load_GditPopCallerInfo"]}
-{"@id":"__imp_load_NtGdiDdDestroyD3DBuffer","symbol_ids":["__imp_load_NtGdiDdDestroyD3DBuffer"]}
-{"@id":"__imp_load_NtGdiDdGetDC","symbol_ids":["__imp_load_NtGdiDdGetDC"]}
-{"@id":"_cexit","symbol_ids":["_cexit","_o__cexit"]}
+{"@id":"SetViewportExtEx","symbol_ids":["SetViewportExtEx"]}
+{"@id":"sub_00003370","symbol_ids":["sub_00003370"]}
+{"@id":"sub_000096A6","symbol_ids":["sub_000096A6"]}
+{"@id":"sub_00013400","symbol_ids":["sub_00013400"]}

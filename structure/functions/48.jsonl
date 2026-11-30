@@ -1,9 +1,5 @@
 {"@id":"ResetDCA","symbol_ids":["ResetDCA"]}
-{"@id":"__imp_load_GdiTrackHDelete","symbol_ids":["__imp_load_GdiTrackHDelete"]}
-{"@id":"__imp_load_NtGdiDdCreateDirectDrawObject","symbol_ids":["__imp_load_NtGdiDdCreateDirectDrawObject"]}
-{"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo","symbol_ids":["__imp_load_NtGdiDdGetMoCompBuffInfo"]}
-{"@id":"__imp_load_RemoveFontResourceExW","symbol_ids":["__imp_load_RemoveFontResourceExW"]}
-{"@id":"__imp_load_StrokeAndFillPath","symbol_ids":["__imp_load_StrokeAndFillPath"]}
-{"@id":"__scrt_dllmain_uninitialize_c","symbol_ids":["__scrt_dllmain_uninitialize_c"]}
-{"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_featureStateManager''"]}
-{"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_processLocalData''"]}
+{"@id":"sub_00003140","symbol_ids":["sub_00003140"]}
+{"@id":"sub_000082B4","symbol_ids":["sub_000082B4"]}
+{"@id":"sub_0000F0E8","symbol_ids":["sub_0000F0E8"]}
+{"@id":"sub_00012540","symbol_ids":["sub_00012540"]}

@@ -1,4 +1,5 @@
-{"@id":"EnumFontFamiliesA","symbol_ids":["EnumFontFamiliesA","EnumFontFamiliesAStub"]}
-{"@id":"__imp_load_CreateEnhMetaFileA","symbol_ids":["__imp_load_CreateEnhMetaFileA"]}
-{"@id":"__imp_load_GdiPlayScript","symbol_ids":["__imp_load_GdiPlayScript"]}
-{"@id":"__imp_load_PolyBezierToImpl","symbol_ids":["__imp_load_PolyBezierToImpl"]}
+{"@id":"EnumFontFamiliesA","symbol_ids":["EnumFontFamiliesA"]}
+{"@id":"sub_00007B74","symbol_ids":["sub_00007B74"]}
+{"@id":"sub_000110C0","symbol_ids":["sub_000110C0"]}
+{"@id":"sub_000116A4","symbol_ids":["sub_000116A4"]}
+{"@id":"sub_00013600","symbol_ids":["sub_00013600"]}

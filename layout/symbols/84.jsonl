@@ -1,17 +1,8 @@
-{"/rva":97408,"/size":0,"/vaddr":6442548352,"@id":"??_C@_1DG@CKOGEOLG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":33808,"/size":20,"/vaddr":6442484752,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/rva":79396,"/size":88,"/vaddr":6442530340,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/rva":46144,"/size":12,"/vaddr":6442497088,"@id":"CreateICA"}
-{"/rva":149328,"/size":0,"/vaddr":6442600272,"@id":"D3DKMTOutputDuplPresentToHwQueue"}
-{"/rva":51808,"/size":12,"/vaddr":6442502752,"@id":"GdiLoadType1Fonts"}
-{"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsPolyPolygonPresent"}
-{"/rva":193824,"/size":0,"/vaddr":6442644768,"@id":"__imp_AddFontResourceExW"}
-{"/rva":193944,"/size":0,"/vaddr":6442644888,"@id":"__imp_CopyMetaFileA"}
-{"/rva":92240,"/size":0,"/vaddr":6442543184,"@id":"__imp_NtGdiGetOPMRandomNumber"}
-{"/rva":195032,"/size":0,"/vaddr":6442645976,"@id":"__imp_SelectClipPathImpl"}
-{"/rva":39372,"/size":20,"/vaddr":6442490316,"@id":"__imp_load_GetMapMode"}
-{"/rva":41388,"/size":20,"/vaddr":6442492332,"@id":"__imp_load_GetTextFaceW"}
-{"/rva":46444,"/size":20,"/vaddr":6442497388,"@id":"__imp_load_NtGdiD3dContextCreate"}
-{"/rva":46860,"/size":20,"/vaddr":6442497804,"@id":"__imp_load_NtGdiDdDeleteSurfaceObject"}
-{"/rva":180792,"/size":0,"/vaddr":6442631736,"@id":"__scrt_native_startup_lock"}
-{"/procedure_size":44,"/rva":4400,"/size":44,"/vaddr":6442455344,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/rva":46144,"/size":6,"/vaddr":6442497088,"@id":"CreateICA"}
+{"/rva":149434,"/size":0,"/vaddr":6442600378,"@id":"D3DKMTOutputDuplPresentToHwQueue"}
+{"/rva":51808,"/size":6,"/vaddr":6442502752,"@id":"GdiLoadType1Fonts"}
+{"/procedure_size":80,"/rva":31696,"/size":80,"/vaddr":6442482640,"@id":"sub_00007BD0"}
+{"/procedure_size":661,"/rva":34884,"/size":661,"/vaddr":6442485828,"@id":"sub_00008844"}
+{"/rva":35760,"/size":6,"/vaddr":6442486704,"@id":"sub_00008BB0"}
+{"/rva":64560,"/size":7,"/vaddr":6442515504,"@id":"sub_0000FC30"}
+{"/procedure_size":142,"/rva":78104,"/size":142,"/vaddr":6442529048,"@id":"sub_00013118"}

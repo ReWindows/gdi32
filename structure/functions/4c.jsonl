@@ -1,7 +1,4 @@
-{"@id":"EngTransparentBlt","symbol_ids":["EngTransparentBlt","NtGdiEngTransparentBlt"]}
+{"@id":"EngTransparentBlt","symbol_ids":["EngTransparentBlt"]}
 {"@id":"GdiPlayDCScript","symbol_ids":["GdiPlayDCScript"]}
 {"@id":"QueryFontAssocStatus","symbol_ids":["QueryFontAssocStatus"]}
-{"@id":"__imp_load_GetWindowOrgEx","symbol_ids":["__imp_load_GetWindowOrgEx"]}
-{"@id":"__imp_load_SetMiterLimitImpl","symbol_ids":["__imp_load_SetMiterLimitImpl"]}
-{"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
-{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"]}
+{"@id":"sub_00011CCC","symbol_ids":["sub_00011CCC"]}

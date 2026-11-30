@@ -1,4 +1,3 @@
-{"@id":"?RecordLog@details@wil@@YAHJ@Z","symbol_ids":["?RecordLog@details@wil@@YAHJ@Z"]}
 {"@id":"CombineRgn","symbol_ids":["CombineRgn"]}
-{"@id":"EngCheckAbort","symbol_ids":["EngCheckAbort","NtGdiEngCheckAbort"]}
-{"@id":"__imp_load_GdiPrinterThunk","symbol_ids":["__imp_load_GdiPrinterThunk"]}
+{"@id":"EngCheckAbort","symbol_ids":["EngCheckAbort"]}
+{"@id":"sub_00009FC6","symbol_ids":["sub_00009FC6"]}

@@ -1,12 +1,4 @@
-{"/rva":61968,"/size":116,"/vaddr":6442512912,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/rva":62228,"/size":48,"/vaddr":6442513172,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":53152,"/size":12,"/vaddr":6442504096,"@id":"GetCharacterPlacementA"}
-{"/rva":6544,"/size":464,"/vaddr":6442457488,"@id":"OffsetRgn"}
-{"/rva":55008,"/size":12,"/vaddr":6442505952,"@id":"RemoveFontResourceTracking"}
-{"/rva":81784,"/size":36,"/vaddr":6442532728,"@id":"__GSHandlerCheck"}
-{"/rva":195688,"/size":0,"/vaddr":6442646632,"@id":"__imp_GetCharABCWidthsI"}
-{"/rva":193392,"/size":0,"/vaddr":6442644336,"@id":"__imp_GetTextExtentPointW"}
-{"/rva":194472,"/size":0,"/vaddr":6442645416,"@id":"__imp_NtGdiDdUnattachSurface"}
-{"/rva":51212,"/size":20,"/vaddr":6442502156,"@id":"__imp_load_GdiGetBitmapBitsSize"}
-{"/rva":48044,"/size":20,"/vaddr":6442498988,"@id":"__imp_load_NtGdiDdUpdateOverlay"}
-{"/rva":58260,"/size":0,"/vaddr":6442509204,"@id":"__scrt_stub_for_acrt_uninitialize_critical"}
+{"/rva":53152,"/size":6,"/vaddr":6442504096,"@id":"GetCharacterPlacementA"}
+{"/procedure_size":456,"/rva":6544,"/size":456,"/vaddr":6442457488,"@id":"OffsetRgn"}
+{"/rva":55008,"/size":6,"/vaddr":6442505952,"@id":"RemoveFontResourceTracking"}
+{"/procedure_size":78,"/rva":42872,"/size":78,"/vaddr":6442493816,"@id":"sub_0000A778"}

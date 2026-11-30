@@ -1,7 +1,7 @@
-{"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z","symbol_ids":["?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"]}
-{"@id":"FONTOBJ_pQueryGlyphAttrs","symbol_ids":["FONTOBJ_pQueryGlyphAttrs","NtGdiFONTOBJ_pQueryGlyphAttrs"]}
+{"@id":"FONTOBJ_pQueryGlyphAttrs","symbol_ids":["FONTOBJ_pQueryGlyphAttrs"]}
 {"@id":"GditGetCallerTLStorage","symbol_ids":["GditGetCallerTLStorage"]}
 {"@id":"GetETM","symbol_ids":["GetETM"]}
-{"@id":"GetObjectW","symbol_ids":["GetObjectW","GetObjectWStub"]}
-{"@id":"__imp_load_ChoosePixelFormat","symbol_ids":["__imp_load_ChoosePixelFormat"]}
-{"@id":"__imp_load_EngWideCharToMultiByte","symbol_ids":["__imp_load_EngWideCharToMultiByte"]}
+{"@id":"GetObjectW","symbol_ids":["GetObjectW"]}
+{"@id":"sub_00007F74","symbol_ids":["sub_00007F74"]}
+{"@id":"sub_0000C3E6","symbol_ids":["sub_0000C3E6"]}
+{"@id":"sub_00011DA8","symbol_ids":["sub_00011DA8"]}

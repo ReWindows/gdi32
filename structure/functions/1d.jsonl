@@ -1,7 +1,4 @@
-{"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z","symbol_ids":["?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"]}
 {"@id":"GdiEndPageEMF","symbol_ids":["GdiEndPageEMF"]}
 {"@id":"GdiPlayScript","symbol_ids":["GdiPlayScript"]}
-{"@id":"GetTextExtentPointW","symbol_ids":["GetTextExtentPointW","GetTextExtentPointWStub"]}
+{"@id":"GetTextExtentPointW","symbol_ids":["GetTextExtentPointW"]}
 {"@id":"SetPixelFormat","symbol_ids":["SetPixelFormat"]}
-{"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
-{"@id":"__scrt_acquire_startup_lock","symbol_ids":["__scrt_acquire_startup_lock"]}

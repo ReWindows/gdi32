@@ -1,10 +1,4 @@
-{"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
-{"@id":"DdEntry14","symbol_ids":["DdEntry14","NtGdiDdColorControl"]}
-{"@id":"GetTextAlign","symbol_ids":["GetTextAlign","GetTextAlignStub"]}
-{"@id":"GetTextExtentPointI","symbol_ids":["GetTextExtentPointI","GetTextExtentPointIStub"]}
-{"@id":"NtGdiScaleValues","symbol_ids":["NtGdiScaleValues","ScaleValues"]}
+{"@id":"DdEntry14","symbol_ids":["DdEntry14"]}
+{"@id":"GetTextAlign","symbol_ids":["GetTextAlign"]}
+{"@id":"GetTextExtentPointI","symbol_ids":["GetTextExtentPointI"]}
 {"@id":"SetICMProfileW","symbol_ids":["SetICMProfileW"]}
-{"@id":"__imp_load_CreateBitmapIndirect","symbol_ids":["__imp_load_CreateBitmapIndirect"]}
-{"@id":"__imp_load_DPtoLP","symbol_ids":["__imp_load_DPtoLP"]}
-{"@id":"__imp_load_GetSystemPaletteEntries","symbol_ids":["__imp_load_GetSystemPaletteEntries"]}
-{"@id":"dllmain_crt_process_attach","symbol_ids":["dllmain_crt_process_attach"]}

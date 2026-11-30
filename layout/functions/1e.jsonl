@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59520,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45216,"/size":12,"@id":"AngleArc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50112,"/size":12,"@id":"GdiCreateLocalMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14592,"/size":64,"@id":"IS_INDEX_IN_USER_SHARED_ARRAY"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44176,"/size":133,"@id":"SetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41894,"/size":18,"@id":"__imp_load_EnumFontFamiliesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52780,"/size":20,"@id":"__imp_load_GetBitmapDimensionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53548,"/size":20,"@id":"__imp_load_GetFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54700,"/size":20,"@id":"__imp_load_PlayEnhMetaFileRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38262,"/size":18,"@id":"__imp_load_RealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33508,"/size":64,"@id":"_onexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45216,"/size":6,"@id":"AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50112,"/size":6,"@id":"GdiCreateLocalMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44176,"/size":6,"@id":"SetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30812,"/size":158,"@id":"sub_0000785C"}

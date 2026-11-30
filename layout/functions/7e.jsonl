@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45664,"/size":12,"@id":"CopyMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50048,"/size":12,"@id":"GdiConvertToDevmodeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53984,"/size":12,"@id":"GetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40280,"/size":18,"@id":"__imp_load_GetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32064,"/size":131,"@id":"dllmain_crt_process_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45664,"/size":6,"@id":"CopyMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50048,"/size":6,"@id":"GdiConvertToDevmodeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53984,"/size":6,"@id":"GetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56360,"/size":78,"@id":"sub_0000DC28"}

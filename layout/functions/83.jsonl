@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35584,"/size":16,"@id":"??3@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36480,"/size":16,"@id":"EngDeleteClip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55584,"/size":12,"@id":"SetLayoutWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28944,"/size":80,"@id":"StartDocW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55840,"/size":12,"@id":"StartFormPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49228,"/size":20,"@id":"__imp_load_EnumICMProfilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53932,"/size":20,"@id":"__imp_load_GetMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47660,"/size":20,"@id":"__imp_load_NtGdiDdReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36480,"/size":6,"@id":"EngDeleteClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55584,"/size":6,"@id":"SetLayoutWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37456,"/size":6,"@id":"SetOPMSigningKeyAndSequenceNumbers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28944,"/size":67,"@id":"StartDocW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55840,"/size":6,"@id":"StartFormPage"}

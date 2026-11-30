@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38720,"/size":133,"@id":"CreateDIBPatternBrushPt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82032,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38720,"/size":6,"@id":"CreateDIBPatternBrushPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61376,"/size":288,"@id":"sub_0000EFC0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80000,"/size":77,"@id":"sub_00013880"}

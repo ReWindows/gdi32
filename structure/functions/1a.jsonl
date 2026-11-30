@@ -1,10 +1,7 @@
 {"@id":"AddFontResourceW","symbol_ids":["AddFontResourceW"]}
-{"@id":"CreateCompatibleBitmap","symbol_ids":["CreateCompatibleBitmap","CreateCompatibleBitmapStub"]}
+{"@id":"CreateCompatibleBitmap","symbol_ids":["CreateCompatibleBitmap"]}
 {"@id":"CreateDCA","symbol_ids":["CreateDCA"]}
-{"@id":"DdEntry34","symbol_ids":["DdEntry34","NtGdiDdGetInternalMoCompInfo"]}
-{"@id":"EngCreateClip","symbol_ids":["EngCreateClip","NtGdiEngCreateClip"]}
+{"@id":"DdEntry34","symbol_ids":["DdEntry34"]}
+{"@id":"EngCreateClip","symbol_ids":["EngCreateClip"]}
 {"@id":"InternalDeleteDC","symbol_ids":["InternalDeleteDC"]}
-{"@id":"__imp_load_EndDocImpl","symbol_ids":["__imp_load_EndDocImpl"]}
-{"@id":"__imp_load_ExtFloodFill","symbol_ids":["__imp_load_ExtFloodFill"]}
-{"@id":"__imp_load_GdiEntry11","symbol_ids":["__imp_load_GdiEntry11"]}
-{"@id":"_initterm_e","symbol_ids":["_initterm_e"]}
+{"@id":"sub_00011A98","symbol_ids":["sub_00011A98"]}

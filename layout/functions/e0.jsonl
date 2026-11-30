@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44048,"/size":12,"@id":"#ordinal1000"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31444,"/size":60,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51328,"/size":12,"@id":"GdiGetDevmodeForPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39860,"/size":84,"@id":"IsCreateBitmapIndirectPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39584,"/size":12,"@id":"SetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33572,"/size":32,"@id":"atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44048,"/size":6,"@id":"#ordinal1000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51328,"/size":6,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39584,"/size":6,"@id":"SetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32064,"/size":131,"@id":"sub_00007D40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38336,"/size":78,"@id":"sub_000095C0"}

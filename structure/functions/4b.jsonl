@@ -1,6 +1,3 @@
-{"@id":"EngPaint","symbol_ids":["EngPaint","NtGdiEngPaint"]}
-{"@id":"FillRgn","symbol_ids":["FillRgn","FillRgnStub"]}
-{"@id":"__imp_load_Arc","symbol_ids":["__imp_load_Arc"]}
-{"@id":"__imp_load_ClearBitmapAttributes","symbol_ids":["__imp_load_ClearBitmapAttributes"]}
-{"@id":"__imp_load_GetViewportExtEx","symbol_ids":["__imp_load_GetViewportExtEx"]}
-{"@id":"__imp_load_RemoveFontResourceWImpl","symbol_ids":["__imp_load_RemoveFontResourceWImpl"]}
+{"@id":"EngPaint","symbol_ids":["EngPaint"]}
+{"@id":"FillRgn","symbol_ids":["FillRgn"]}
+{"@id":"sub_000104DC","symbol_ids":["sub_000104DC"]}

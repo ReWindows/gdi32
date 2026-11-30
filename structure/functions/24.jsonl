@@ -3,7 +3,4 @@
 {"@id":"GdiReleaseLocalDC","symbol_ids":["GdiReleaseLocalDC"]}
 {"@id":"GetGlyphOutline","symbol_ids":["GetGlyphOutline"]}
 {"@id":"SetArcDirection","symbol_ids":["SetArcDirection"]}
-{"@id":"__imp_load_AngleArc","symbol_ids":["__imp_load_AngleArc"]}
-{"@id":"__imp_load_GdiRealizationInfo","symbol_ids":["__imp_load_GdiRealizationInfo"]}
-{"@id":"__imp_load_MaskBlt","symbol_ids":["__imp_load_MaskBlt"]}
-{"@id":"__imp_load_XLATEOBJ_piVector","symbol_ids":["__imp_load_XLATEOBJ_piVector"]}
+{"@id":"sub_00014162","symbol_ids":["sub_00014162"]}

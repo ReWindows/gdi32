@@ -1,4 +1,4 @@
-{"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
-{"@id":"DdEntry56","symbol_ids":["DdEntry56","NtGdiDdWaitForVerticalBlank"]}
+{"@id":"DdEntry56","symbol_ids":["DdEntry56"]}
 {"@id":"GdiSetPixelFormat","symbol_ids":["GdiSetPixelFormat"]}
-{"@id":"__imp_load_NtGdiDdCanCreateSurface","symbol_ids":["__imp_load_NtGdiDdCanCreateSurface"]}
+{"@id":"XLATEOBJ_hGetColorTransform","symbol_ids":["XLATEOBJ_hGetColorTransform"]}
+{"@id":"sub_00007FB4","symbol_ids":["sub_00007FB4"]}

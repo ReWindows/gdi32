@@ -1,4 +1,3 @@
-{"@id":"GetCurrentPositionEx","symbol_ids":["GetCurrentPositionEx","GetCurrentPositionExStub"]}
+{"@id":"GetCurrentPositionEx","symbol_ids":["GetCurrentPositionEx"]}
 {"@id":"GetEnhMetaFileDescriptionW","symbol_ids":["GetEnhMetaFileDescriptionW"]}
-{"@id":"__imp_load_GdiGetLocalFont","symbol_ids":["__imp_load_GdiGetLocalFont"]}
-{"@id":"__imp_load_GetEnhMetaFilePixelFormat","symbol_ids":["__imp_load_GetEnhMetaFilePixelFormat"]}
+{"@id":"sub_000077A4","symbol_ids":["sub_000077A4"]}

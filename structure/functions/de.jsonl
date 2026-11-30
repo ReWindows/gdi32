@@ -1,8 +1,5 @@
-{"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ","symbol_ids":["?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"]}
-{"@id":"CLIPOBJ_ppoGetPath","symbol_ids":["CLIPOBJ_ppoGetPath","NtGdiCLIPOBJ_ppoGetPath"]}
+{"@id":"CLIPOBJ_ppoGetPath","symbol_ids":["CLIPOBJ_ppoGetPath"]}
 {"@id":"EngQueryEMFInfo","symbol_ids":["EngQueryEMFInfo"]}
 {"@id":"GetEnhMetaFileW","symbol_ids":["GetEnhMetaFileW"]}
 {"@id":"GetFontData","symbol_ids":["GetFontData"]}
-{"@id":"__imp_load_CreateColorSpaceW","symbol_ids":["__imp_load_CreateColorSpaceW"]}
-{"@id":"__imp_load_GdiFixUpHandle","symbol_ids":["__imp_load_GdiFixUpHandle"]}
-{"@id":"__imp_load_GetDCPenColor","symbol_ids":["__imp_load_GetDCPenColor"]}
+{"@id":"sub_00011330","symbol_ids":["sub_00011330"]}

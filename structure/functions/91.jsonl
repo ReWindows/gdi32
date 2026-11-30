@@ -1,8 +1,6 @@
-{"@id":"?SetRectRgnInternal@@YAHPEAUHRGN__@@HHHH@Z","symbol_ids":["?SetRectRgnInternal@@YAHPEAUHRGN__@@HHHH@Z"]}
 {"@id":"PathToRegion","symbol_ids":["PathToRegion"]}
-{"@id":"RectVisible","symbol_ids":["RectVisible","RectVisibleStub"]}
+{"@id":"RectVisible","symbol_ids":["RectVisible"]}
 {"@id":"SetVirtualResolution","symbol_ids":["SetVirtualResolution"]}
-{"@id":"UpdateColors","symbol_ids":["UpdateColors","UpdateColorsStub"]}
-{"@id":"__imp_load_EudcLoadLinkW","symbol_ids":["__imp_load_EudcLoadLinkW"]}
-{"@id":"__imp_load_GetDCOrgEx","symbol_ids":["__imp_load_GetDCOrgEx"]}
-{"@id":"__imp_load_SetBkModeImpl","symbol_ids":["__imp_load_SetBkModeImpl"]}
+{"@id":"UpdateColors","symbol_ids":["UpdateColors"]}
+{"@id":"sub_0000E394","symbol_ids":["sub_0000E394"]}
+{"@id":"sub_00011B9C","symbol_ids":["sub_00011B9C"]}

@@ -1,7 +1,4 @@
-{"@id":"CreateSolidBrush","symbol_ids":["CreateSolidBrush","CreateSolidBrushStub"]}
+{"@id":"CreateSolidBrush","symbol_ids":["CreateSolidBrush"]}
 {"@id":"GetColorSpace","symbol_ids":["GetColorSpace"]}
-{"@id":"GetObjectA","symbol_ids":["GetObjectA","GetObjectAStub"]}
-{"@id":"IsDeleteEnhMetaFilePresent","symbol_ids":["IsDeleteEnhMetaFilePresent","IsDeleteMetaFilePresent","IsGetEnhMetaFileBitsPresent","IsGetMetaFileBitsExPresent","IsSetMetaFileBitsExPresent"]}
+{"@id":"GetObjectA","symbol_ids":["GetObjectA"]}
 {"@id":"RemoveFontResourceExA","symbol_ids":["RemoveFontResourceExA"]}
-{"@id":"__imp_load_NtGdiDdUnattachSurface","symbol_ids":["__imp_load_NtGdiDdUnattachSurface"]}
-{"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic initializer for 'g_featureStateManager''"]}

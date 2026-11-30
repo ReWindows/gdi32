@@ -1,7 +1,2 @@
-{"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"]}
 {"@id":"EndPath","symbol_ids":["EndPath"]}
 {"@id":"SetEnhMetaFileBits","symbol_ids":["SetEnhMetaFileBits"]}
-{"@id":"__imp_load_GdiGetLocalDC","symbol_ids":["__imp_load_GdiGetLocalDC"]}
-{"@id":"__imp_load_GdiGetPageHandle","symbol_ids":["__imp_load_GdiGetPageHandle"]}
-{"@id":"__imp_load_GetLogColorSpaceW","symbol_ids":["__imp_load_GetLogColorSpaceW"]}
-{"@id":"__imp_load_NtGdiD3dContextDestroy","symbol_ids":["__imp_load_NtGdiD3dContextDestroy"]}

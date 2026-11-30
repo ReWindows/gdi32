@@ -1,6 +1,4 @@
-{"@id":"EngStretchBltROP","symbol_ids":["EngStretchBltROP","NtGdiEngStretchBltROP"]}
+{"@id":"EngStretchBltROP","symbol_ids":["EngStretchBltROP"]}
 {"@id":"GdiIsMetaPrintDC","symbol_ids":["GdiIsMetaPrintDC"]}
 {"@id":"GetCharABCWidthsFloatA","symbol_ids":["GetCharABCWidthsFloatA"]}
 {"@id":"SetStretchBltMode","symbol_ids":["SetStretchBltMode"]}
-{"@id":"__imp_load_EngGetDriverName","symbol_ids":["__imp_load_EngGetDriverName"]}
-{"@id":"__imp_load_TranslateCharsetInfo","symbol_ids":["__imp_load_TranslateCharsetInfo"]}

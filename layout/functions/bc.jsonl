@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":49856,"/size":12,"@id":"GdiConvertDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9472,"/size":384,"@id":"RectInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49856,"/size":6,"@id":"GdiConvertDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9472,"/size":377,"@id":"RectInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62744,"/size":40,"@id":"sub_0000F518"}

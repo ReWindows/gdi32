@@ -1,6 +1,5 @@
-{"@id":"#ordinal1000","symbol_ids":["#ordinal1000","DwmHLSurfSetSignalOnDirty"]}
-{"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"]}
+{"@id":"#ordinal1000","symbol_ids":["#ordinal1000"]}
 {"@id":"GdiGetDevmodeForPage","symbol_ids":["GdiGetDevmodeForPage"]}
-{"@id":"IsCreateBitmapIndirectPresent","symbol_ids":["IsCreateBitmapIndirectPresent","IsCreatePatternBrushPresent","IsCreatePenPresent","IsDPtoLPPresent","IsGetBkColorPresent","IsGetPixelPresent","IsGetViewportOrgExPresent","IsPatBltPresent","IsPolylinePresent","IsSetBkColorPresent","IsSetWindowExtExPresent","IsSetWindowOrgExPresent"]}
 {"@id":"SetBrushOrgEx","symbol_ids":["SetBrushOrgEx"]}
-{"@id":"atexit","symbol_ids":["atexit"]}
+{"@id":"sub_00007D40","symbol_ids":["sub_00007D40"]}
+{"@id":"sub_000095C0","symbol_ids":["sub_000095C0"]}

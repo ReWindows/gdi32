@@ -6,8 +6,8 @@
   "file": "gdi32.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "BCCAC2578453E6386E96080377B660FF",
+  "pdb_guid": "D99936E60CEE77DF2FEC82EB02BAF92C",
   "pdb_name": "gdi32.pdb",
-  "sha256": "c154c59f47ccc3c891b62c2705d5ed6e0d0c1fa4f0d3c5a1bfe925cb03b630fb",
-  "timestamp": "1285552493"
+  "sha256": "28971078325793220d4d1d1d6283a7da0a48c830b74f75818fb33d6fad25dcdb",
+  "timestamp": "3053652151"
 }

@@ -1,10 +1,3 @@
-{"/rva":143075,"/size":0,"/vaddr":6442594019,"@id":"D3DKMTDestroyPagingQueue"}
-{"/rva":43040,"/size":0,"/vaddr":6442493984,"@id":"IsGetEnhMetaFileBitsPresent"}
-{"/rva":47680,"/size":12,"/vaddr":6442498624,"@id":"NtGdiDdRenderMoComp"}
-{"/rva":36672,"/size":16,"/vaddr":6442487616,"@id":"NtGdiEngStrokeAndFillPath"}
-{"/rva":194584,"/size":0,"/vaddr":6442645528,"@id":"__imp_EngAcquireSemaphore"}
-{"/rva":193000,"/size":0,"/vaddr":6442643944,"@id":"__imp_GetMapMode"}
-{"/rva":92608,"/size":0,"/vaddr":6442543552,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
-{"/rva":192920,"/size":0,"/vaddr":6442643864,"@id":"__imp_SetWindowOrgEx"}
-{"/rva":91680,"/size":0,"/vaddr":6442542624,"@id":"__imp__o___std_type_info_destroy_list"}
-{"/rva":51116,"/size":20,"/vaddr":6442502060,"@id":"__imp_load_GdiEntry9"}
+{"/rva":143181,"/size":0,"/vaddr":6442594125,"@id":"D3DKMTDestroyPagingQueue"}
+{"/procedure_size":58,"/rva":33044,"/size":58,"/vaddr":6442483988,"@id":"sub_00008114"}
+{"/procedure_size":87,"/rva":78752,"/size":87,"/vaddr":6442529696,"@id":"sub_000133A0"}
