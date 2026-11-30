@@ -1,2 +1,6 @@
+{"@id":"DestroyOPMProtectedOutput","symbol_ids":["DestroyOPMProtectedOutput","NtGdiDestroyOPMProtectedOutput"]}
+{"@id":"DestroyPhysicalMonitorInternal","symbol_ids":["DestroyPhysicalMonitorInternal","NtGdiDestroyPhysicalMonitor"]}
+{"@id":"__imp_load_CreateScalableFontResourceA","symbol_ids":["__imp_load_CreateScalableFontResourceA"]}
+{"@id":"__imp_load_ExtTextOutWImpl","symbol_ids":["__imp_load_ExtTextOutWImpl"]}
 {"@id":"__imp_load_GdiGradientFill","symbol_ids":["__imp_load_GdiGradientFill"]}
 {"@id":"__imp_load_PlayEnhMetaFile","symbol_ids":["__imp_load_PlayEnhMetaFile"]}
