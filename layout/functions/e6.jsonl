@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7511,"/size":18,"@id":"__imp_load_SetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78544,"/size":64,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45440,"/size":12,"@id":"ClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57446,"/size":18,"@id":"__imp_load_EnumEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55212,"/size":20,"@id":"__imp_load_SetAbortProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39724,"/size":20,"@id":"__imp_load_SetPixelFormat"}

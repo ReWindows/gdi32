@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29824,"/size":80,"@id":"EndPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29504,"/size":80,"@id":"SetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72556,"/size":240,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22912,"/size":64,"@id":"EndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42720,"/size":133,"@id":"SetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51404,"/size":20,"@id":"__imp_load_GdiGetLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51500,"/size":20,"@id":"__imp_load_GdiGetPageHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53868,"/size":20,"@id":"__imp_load_GetLogColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46796,"/size":20,"@id":"__imp_load_NtGdiD3dContextDestroy"}

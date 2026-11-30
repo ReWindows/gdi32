@@ -1,2 +1,3 @@
-{"@id":"OffsetWindowOrgEx","symbol_ids":["OffsetWindowOrgEx","OffsetWindowOrgEx_Forwarder"]}
-{"@id":"__imp_load_Rectangle","symbol_ids":["__imp_load_Rectangle"]}
+{"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z","symbol_ids":["?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"]}
+{"@id":"OffsetWindowOrgEx","symbol_ids":["OffsetWindowOrgEx"]}
+{"@id":"__imp_load_GdiConvertBitmap","symbol_ids":["__imp_load_GdiConvertBitmap"]}

@@ -1,1 +1,3 @@
-{"@id":"CreateFontW","symbol_ids":["CreateFontW","CreateFontW_Forwarder"]}
+{"@id":"CreateFontW","symbol_ids":["CreateFontW","CreateFontWStub"]}
+{"@id":"__imp_load_CreateScalableFontResourceWImpl","symbol_ids":["__imp_load_CreateScalableFontResourceWImpl"]}
+{"@id":"__imp_load_GdiConsoleTextOut","symbol_ids":["__imp_load_GdiConsoleTextOut"]}
