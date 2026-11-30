@@ -1,7 +1,7 @@
-{"/rva":35888,"/size":0,"/vaddr":6442486832,"@id":"DdEntry3"}
-{"/rva":36016,"/size":12,"/vaddr":6442486960,"@id":"NtGdiDdGetFlipStatus"}
-{"/rva":16944,"/size":224,"/vaddr":6442467888,"@id":"StretchDIBits"}
+{"/rva":36096,"/size":0,"/vaddr":6442487040,"@id":"DdEntry3"}
+{"/rva":36224,"/size":12,"/vaddr":6442487168,"@id":"NtGdiDdGetFlipStatus"}
+{"/rva":17088,"/size":224,"/vaddr":6442468032,"@id":"StretchDIBits"}
 {"/rva":151768,"/size":0,"/vaddr":6442602712,"@id":"__imp_CreateSolidBrush"}
-{"/rva":155504,"/size":0,"/vaddr":6442606448,"@id":"__imp_EscapeImpl"}
+{"/rva":155536,"/size":0,"/vaddr":6442606480,"@id":"__imp_EscapeImpl"}
 {"/rva":154112,"/size":0,"/vaddr":6442605056,"@id":"__imp_GdiEntry14"}
-{"/rva":27445,"/size":27,"/vaddr":6442478389,"@id":"__imp_load_CreateDIBPatternBrushPt"}
+{"/rva":27653,"/size":27,"/vaddr":6442478597,"@id":"__imp_load_CreateDIBPatternBrushPt"}
