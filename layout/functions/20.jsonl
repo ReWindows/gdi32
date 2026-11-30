@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":700048,"/size":276,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700000,"/size":276,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17764,"/size":260,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654548,"/size":56,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654500,"/size":56,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175688,"/size":388,"@id":"?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631964,"/size":68,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631916,"/size":68,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196188,"/size":294,"@id":"?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAJPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529632,"/size":156,"@id":"AddDCToObjectMetaList16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330160,"/size":16,"@id":"DdEntry11"}

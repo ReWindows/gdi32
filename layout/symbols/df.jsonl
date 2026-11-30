@@ -2,10 +2,10 @@
 {"/rva":862432,"/size":0,"/vaddr":6443313376,"@id":"??_C@_1BA@PHMDJCDL@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$AA@"}
 {"/rva":79176,"/size":200,"/vaddr":6442530120,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
 {"/rva":346384,"/size":0,"/vaddr":6442797328,"@id":"?FreeGlyphPointCoords@COtlsClient@@UEAAJGPEAUotlPlacement@@@Z"}
-{"/rva":657084,"/size":68,"/vaddr":6443108028,"@id":"?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAJ@Z"}
+{"/rva":657036,"/size":68,"/vaddr":6443107980,"@id":"?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAJ@Z"}
 {"/rva":234656,"/size":0,"/vaddr":6442685600,"@id":"?ShlPlaceOT@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@PEB_WHPEAGPEBUscript_charprop@@KKPEAHPEAPEAUtextrange_properties@@H8PEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":583260,"/size":648,"/vaddr":6443034204,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
-{"/rva":818924,"/size":108,"/vaddr":6443269868,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/rva":818872,"/size":108,"/vaddr":6443269816,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
 {"/procedure_size":416,"/rva":281592,"/size":416,"/vaddr":6442732536,"@id":"CacheSurrogateFontData"}
 {"/rva":335136,"/size":0,"/vaddr":6442786080,"@id":"D3DKMTCreateOutputDupl"}
 {"/rva":483136,"/size":272,"/vaddr":6442934080,"@id":"DvpUpdateVideoPort"}

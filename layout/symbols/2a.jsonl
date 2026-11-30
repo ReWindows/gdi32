@@ -1,7 +1,7 @@
 {"/rva":862128,"/size":0,"/vaddr":6443313072,"@id":"??_C@_0P@BCLBDMKN@QuerySpoolMode?$AA@"}
-{"/rva":625836,"/size":212,"/vaddr":6443076780,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":625788,"/size":212,"/vaddr":6443076732,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/rva":581404,"/size":32,"/vaddr":6443032348,"@id":"?SizeOf_MRESCAPE@MRESCAPE@@SAHHPEAK@Z"}
-{"/rva":607504,"/size":96,"/vaddr":6443058448,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":607456,"/size":96,"/vaddr":6443058400,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":338576,"/size":0,"/vaddr":6442789520,"@id":"EngStretchBlt"}
 {"/rva":547632,"/size":288,"/vaddr":6442998576,"@id":"FrameRgn"}
 {"/rva":339520,"/size":0,"/vaddr":6442790464,"@id":"GetPhysicalMonitorDescription"}

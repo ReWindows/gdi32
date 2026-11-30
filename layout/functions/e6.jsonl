@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50368,"/size":64,"@id":"?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126976,"/size":60,"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582288,"/size":244,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622192,"/size":156,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622144,"/size":156,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466960,"/size":32,"@id":"ClearBrushAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334912,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598916,"/size":128,"@id":"MF_Record"}

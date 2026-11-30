@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92544,"/size":187,"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26124,"/size":13,"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726600,"/size":172,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725928,"/size":172,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334688,"/size":16,"@id":"DdEntry14"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135088,"/size":96,"@id":"GetTextAlign"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474944,"/size":32,"@id":"GetTextExtentPointI"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":93004,"/size":100,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68900,"/size":133,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608624,"/size":112,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608576,"/size":112,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334960,"/size":16,"@id":"D3DKMTCheckSharedResourceAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345008,"/size":16,"@id":"NtUserSetCoreWindowPartner"}

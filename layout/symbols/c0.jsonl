@@ -1,7 +1,7 @@
 {"/rva":466172,"/size":164,"/vaddr":6442917116,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
 {"/rva":241376,"/size":0,"/vaddr":6442692320,"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z"}
 {"/rva":55332,"/size":40,"/vaddr":6442506276,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":803088,"/size":168,"/vaddr":6443254032,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
+{"/rva":803036,"/size":168,"/vaddr":6443253980,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
 {"/rva":57992,"/size":0,"/vaddr":6442508936,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
 {"/rva":335008,"/size":0,"/vaddr":6442785952,"@id":"D3DKMTConfigureSharedResource"}
 {"/rva":335632,"/size":0,"/vaddr":6442786576,"@id":"D3DKMTGetProcessSchedulingPriorityClass"}

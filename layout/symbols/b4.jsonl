@@ -1,6 +1,6 @@
-{"/rva":726112,"/size":196,"/vaddr":6443177056,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/rva":725440,"/size":196,"/vaddr":6443176384,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
 {"/rva":31424,"/size":0,"/vaddr":6442482368,"@id":"?GetSyllable@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAVCShapingString@@GAEAUSylAttributes@1@@Z"}
-{"/rva":784024,"/size":132,"/vaddr":6443234968,"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
+{"/rva":783352,"/size":132,"/vaddr":6443234296,"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
 {"/rva":581500,"/size":256,"/vaddr":6443032444,"@id":"?bCommit@MDC@@QEAAHAEAUtagENHMETARECORD@@IPEAUtagPALETTEENTRY@@@Z"}
 {"/rva":262768,"/size":144,"/vaddr":6442713712,"@id":"?bPlay@MRCREATEBRUSHINDIRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1276992,"/size":0,"/vaddr":6443727936,"@id":"?cdmTable@@3QBUCDMTABLETAG@@B"}

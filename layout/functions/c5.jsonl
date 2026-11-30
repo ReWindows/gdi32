@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":338560,"/size":16,"@id":"EngPlgBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547920,"/size":32,"@id":"GdiConsoleTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486192,"/size":244,"@id":"GdiEntry9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604400,"/size":620,"@id":"InternalCreateLocalMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604352,"/size":620,"@id":"InternalCreateLocalMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330352,"/size":16,"@id":"NtUserFillWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343392,"/size":16,"@id":"NtUserGetWindowCompositionAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343472,"/size":16,"@id":"NtUserGetWindowRgnEx"}
