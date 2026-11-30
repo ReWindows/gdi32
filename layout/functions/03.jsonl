@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":320832,"/size":323,"@id":"?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32220,"/size":160,"@id":"?valueRecord@otlSinglePosArraySubTable@@QEAA?AVotlValueRecord@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343616,"/size":32,"@id":"DdEntry23"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564128,"/size":1728,"@id":"Escape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564160,"/size":1728,"@id":"Escape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359680,"/size":32,"@id":"FONTOBJ_pfdg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554976,"/size":144,"@id":"MF16_RecordParms9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555008,"/size":144,"@id":"MF16_RecordParms9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366720,"/size":32,"@id":"NtUserEnableMouseInPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367104,"/size":32,"@id":"NtUserGetClipboardAccessToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367552,"/size":32,"@id":"NtUserGetGestureExtArgs"}

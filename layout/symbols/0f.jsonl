@@ -11,12 +11,12 @@
 {"/rva":365984,"/size":0,"/vaddr":6442816928,"@id":"NtUserDestroyDCompositionHwndTarget"}
 {"/rva":369792,"/size":0,"/vaddr":6442820736,"@id":"NtUserInternalClipCursor"}
 {"/rva":326004,"/size":140,"/vaddr":6442776948,"@id":"RtlStringCchCopyW"}
-{"/rva":593120,"/size":0,"/vaddr":6443044064,"@id":"UpdateICMRegKeyA"}
+{"/rva":545392,"/size":0,"/vaddr":6442996336,"@id":"UpdateICMRegKeyA"}
 {"/rva":355936,"/size":32,"/vaddr":6442806880,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/rva":357024,"/size":32,"/vaddr":6442807968,"@id":"ZwGdiDdLock"}
 {"/rva":357632,"/size":32,"/vaddr":6442808576,"@id":"ZwGdiDestroyPhysicalMonitor"}
 {"/rva":365952,"/size":32,"/vaddr":6442816896,"@id":"ZwUserDelegateInput"}
 {"/rva":371680,"/size":32,"/vaddr":6442822624,"@id":"ZwUserRemoteRedrawScreen"}
-{"/procedure_size":103,"/rva":729568,"/size":103,"/vaddr":6443180512,"@id":"ag_action_10_proc"}
+{"/procedure_size":103,"/rva":729616,"/size":103,"/vaddr":6443180560,"@id":"ag_action_10_proc"}
 {"/rva":1462304,"/size":0,"/vaddr":6443913248,"@id":"fpEnumColorProfilesW"}
 {"/rva":1278328,"/size":0,"/vaddr":6443729272,"@id":"gCacheHandleOffsets"}

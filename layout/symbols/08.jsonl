@@ -1,4 +1,4 @@
-{"/rva":819084,"/size":264,"/vaddr":6443270028,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":819120,"/size":264,"/vaddr":6443270064,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":19888,"/size":0,"/vaddr":6442470832,"@id":"?KhmerEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":260376,"/size":0,"/vaddr":6442711320,"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
 {"/rva":651320,"/size":192,"/vaddr":6443102264,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343520,"/size":32,"@id":"DdEntry12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563920,"/size":176,"@id":"DrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563952,"/size":176,"@id":"DrawEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91584,"/size":104,"@id":"EditGetLineWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536980,"/size":432,"@id":"IcmTranslateCOLORREF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360608,"/size":32,"@id":"NtGdiGetEudcTimeStampEx"}
@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":338336,"/size":32,"@id":"NtUserSetSensorPresence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373312,"/size":32,"@id":"NtUserSetWindowRgnEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275728,"/size":720,"@id":"PolyPatBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575600,"/size":144,"@id":"PtInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575632,"/size":144,"@id":"PtInRegion"}

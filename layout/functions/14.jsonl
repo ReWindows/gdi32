@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":756064,"/size":180,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756112,"/size":180,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48776,"/size":48,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625256,"/size":160,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635168,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":541844,"/size":264,"@id":"IcmUpdateDCColorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598736,"/size":112,"@id":"IsValidEnhMetaRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652320,"/size":32,"@id":"LpkPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574496,"/size":232,"@id":"PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574528,"/size":232,"@id":"PolyPolyline"}

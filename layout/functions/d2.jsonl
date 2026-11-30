@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":270836,"/size":60,"@id":"?GetEscapementID@@YAIJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508240,"/size":80,"@id":"AddFontMemResourceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352256,"/size":32,"@id":"D3DKMTCreateKeyedMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592352,"/size":48,"@id":"EngGetPrinterDataFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592384,"/size":48,"@id":"EngGetPrinterDataFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342112,"/size":32,"@id":"NtUserCreateWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338272,"/size":32,"@id":"NtUserGetOwnerTransformedMonitorRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369760,"/size":32,"@id":"NtUserInjectTouchInput"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":102920,"/size":28,"@id":"?CountBits@@YAHE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738952,"/size":196,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739000,"/size":196,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91808,"/size":192,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356384,"/size":32,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311520,"/size":468,"@id":"GdiGetSpoolFileHandle"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":515160,"/size":392,"@id":"BuildIcmProfilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354272,"/size":32,"@id":"D3DKMTOpenSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344864,"/size":32,"@id":"GetCharWidthInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589776,"/size":1140,"@id":"InitGlPrinting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589808,"/size":1140,"@id":"InitGlPrinting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302776,"/size":128,"@id":"NextBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360800,"/size":32,"@id":"NtGdiGetGlyphIndicesWInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365824,"/size":32,"@id":"NtUserCreateWindowStation"}

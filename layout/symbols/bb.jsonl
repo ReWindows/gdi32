@@ -6,11 +6,11 @@
 {"/rva":595448,"/size":164,"/vaddr":6443046392,"@id":"AllocEMFSpoolData"}
 {"/rva":503872,"/size":64,"/vaddr":6442954816,"@id":"DdQueryMoCompStatus"}
 {"/rva":504592,"/size":32,"/vaddr":6442955536,"@id":"DvpDestroyVideoPort"}
-{"/rva":578816,"/size":124,"/vaddr":6443029760,"@id":"GdiResetDCEMF"}
+{"/rva":578848,"/size":124,"/vaddr":6443029792,"@id":"GdiResetDCEMF"}
 {"/rva":285648,"/size":96,"/vaddr":6442736592,"@id":"GetBkColor"}
 {"/rva":352576,"/size":0,"/vaddr":6442803520,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
 {"/rva":352960,"/size":0,"/vaddr":6442803904,"@id":"NtGdiDdDDIFlushHeapTransitions"}
 {"/rva":349440,"/size":32,"/vaddr":6442800384,"@id":"ZwDCompositionTelemetryAnimationScenarioBegin"}
 {"/rva":340992,"/size":32,"/vaddr":6442791936,"@id":"ZwGdiExtGetObjectW"}
 {"/rva":346368,"/size":32,"/vaddr":6442797312,"@id":"ZwGdiSetBoundsRect"}
-{"/procedure_size":129,"/rva":732744,"/size":129,"/vaddr":6443183688,"@id":"ag_prot"}
+{"/procedure_size":129,"/rva":732792,"/size":129,"/vaddr":6443183736,"@id":"ag_prot"}

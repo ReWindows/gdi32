@@ -1,6 +1,6 @@
 {"/rva":878880,"/size":0,"/vaddr":6443329824,"@id":"??_C@_1JG@FGNCOCGP@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
 {"/rva":215712,"/size":32,"/vaddr":6442666656,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
-{"/rva":727216,"/size":324,"/vaddr":6443178160,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
+{"/rva":727316,"/size":324,"/vaddr":6443178260,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
 {"/rva":488236,"/size":160,"/vaddr":6442939180,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
 {"/rva":1463920,"/size":0,"/vaddr":6443914864,"@id":"?grStaticBuffers@@3PAPEAXA"}
 {"/rva":26028,"/size":60,"/vaddr":6442476972,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
@@ -16,8 +16,8 @@
 {"/rva":336768,"/size":208,"/vaddr":6442787712,"@id":"ScriptItemizeOpenType"}
 {"/rva":491840,"/size":144,"/vaddr":6442942784,"@id":"SetLayoutWidth"}
 {"/rva":363200,"/size":0,"/vaddr":6442814144,"@id":"SetOPMSigningKeyAndSequenceNumbers"}
-{"/rva":570544,"/size":1408,"/vaddr":6443021488,"@id":"StartDocW"}
-{"/rva":571952,"/size":16,"/vaddr":6443022896,"@id":"StartFormPage"}
+{"/rva":570576,"/size":1408,"/vaddr":6443021520,"@id":"StartDocW"}
+{"/rva":571984,"/size":16,"/vaddr":6443022928,"@id":"StartFormPage"}
 {"/rva":350592,"/size":32,"/vaddr":6442801536,"@id":"ZwGdiConvertMetafileRect"}
 {"/rva":343744,"/size":32,"/vaddr":6442794688,"@id":"ZwUserGetAtomName"}
 {"/rva":367264,"/size":32,"/vaddr":6442818208,"@id":"ZwUserGetCursorInfo"}
@@ -25,4 +25,4 @@
 {"/rva":374528,"/size":32,"/vaddr":6442825472,"@id":"ZwUserSetClassLongPtr"}
 {"/rva":835904,"/size":0,"/vaddr":6443286848,"@id":"__imp_DeleteFileW"}
 {"/rva":836192,"/size":0,"/vaddr":6443287136,"@id":"__imp_GetProcAddress"}
-{"/rva":588408,"/size":176,"/vaddr":6443039352,"@id":"bWriteUFItoDC"}
+{"/rva":588440,"/size":176,"/vaddr":6443039384,"@id":"bWriteUFItoDC"}

@@ -6,7 +6,7 @@
 {"/rva":355968,"/size":0,"/vaddr":6442806912,"@id":"D3DKMTSignalSynchronizationObjectFromGpu"}
 {"/rva":492864,"/size":32,"/vaddr":6442943808,"@id":"GetCharWidthFloatA"}
 {"/procedure_size":467,"/rva":105052,"/size":467,"/vaddr":6442555996,"@id":"GetCmapFontPagesPresent"}
-{"/rva":545824,"/size":96,"/vaddr":6442996768,"@id":"GetPolyFillMode"}
+{"/rva":545856,"/size":96,"/vaddr":6442996800,"@id":"GetPolyFillMode"}
 {"/procedure_size":75,"/rva":69172,"/size":75,"/vaddr":6442520116,"@id":"MDC::ReallocMem"}
 {"/rva":347136,"/size":0,"/vaddr":6442798080,"@id":"NtGdiRemoveFontMemResourceEx"}
 {"/rva":77648,"/size":108,"/vaddr":6442528592,"@id":"ScriptFreeCache"}

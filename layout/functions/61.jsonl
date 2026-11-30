@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":643692,"/size":48,"@id":"?IsBenignHyphen@@YA_NG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352768,"/size":32,"@id":"D3DKMTDestroySynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354240,"/size":32,"@id":"D3DKMTOpenResourceFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573536,"/size":16,"@id":"GdiDescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573568,"/size":16,"@id":"GdiDescribePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285152,"/size":496,"@id":"MaskBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343904,"/size":32,"@id":"NtUserBuildNameList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339040,"/size":32,"@id":"NtUserCallMsgFilter"}

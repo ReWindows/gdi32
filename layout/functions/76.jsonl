@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7912,"/size":168,"@id":"?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491096,"/size":40,"@id":"?ULongMult@@YAJKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324992,"/size":96,"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825992,"/size":176,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826028,"/size":176,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272176,"/size":112,"@id":"GdiRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547800,"/size":104,"@id":"GetBitmap16Size"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555120,"/size":208,"@id":"MF16_RecordParmsPoly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547832,"/size":104,"@id":"GetBitmap16Size"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555152,"/size":208,"@id":"MF16_RecordParmsPoly"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613916,"/size":172,"@id":"MF_ExtFloodFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349920,"/size":32,"@id":"NtGdiAddRemoteFontToDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343840,"/size":32,"@id":"NtGdiCreatePaletteInternal"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":372416,"/size":32,"@id":"NtUserSetGestureConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373120,"/size":32,"@id":"NtUserSetWindowArrangement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339008,"/size":32,"@id":"NtUserWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583208,"/size":184,"@id":"RemoteRasterizerCompatible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583240,"/size":184,"@id":"RemoteRasterizerCompatible"}

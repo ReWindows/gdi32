@@ -1,11 +1,11 @@
 {"/rva":1360776,"/size":0,"/vaddr":6443811720,"@id":"??_C@_1M@DMMJHALJ@?$AAO?$AAC?$AAR?$AA?9?$AAA?$AA?$AA@"}
 {"/rva":102144,"/size":776,"/vaddr":6442553088,"@id":"?AllocateCMAPtables@@YAJPEAUFACE_CACHE@@PEAE1PEAK@Z"}
 {"/rva":327776,"/size":224,"/vaddr":6442778720,"@id":"?DisplaySelections@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":726956,"/size":0,"/vaddr":6443177900,"@id":"?GetFSMPutOutRec@@YAKPEAUPUTOUTINFO_Structtag@@G@Z"}
-{"/rva":679664,"/size":416,"/vaddr":6443130608,"@id":"?HebrewPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/rva":812272,"/size":0,"/vaddr":6443263216,"@id":"?GetFSMPutOutRec@@YAKPEAUPUTOUTINFO_Structtag@@G@Z"}
+{"/rva":679696,"/size":416,"/vaddr":6443130640,"@id":"?HebrewPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":630560,"/size":112,"/vaddr":6443081504,"@id":"?bPlay@MRCHORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":640528,"/size":416,"/vaddr":6443091472,"@id":"?bPlay@MRTRANSPARENTBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1377584,"/size":0,"/vaddr":6443828528,"@id":"?bmpHebrewLigatureMask@@3QBEB"}
+{"/rva":1377328,"/size":0,"/vaddr":6443828272,"@id":"?bmpHebrewLigatureMask@@3QBEB"}
 {"/rva":187180,"/size":0,"/vaddr":6442638124,"@id":"?init@otlResourceMgr@@QEAAJPEBUotlRunProp@@PEAVotlList@@@Z"}
 {"/rva":31428,"/size":112,"/vaddr":6442482372,"@id":"?mark2Array@MkMkPosSubTable@@QEAA?AVotlMark2Array@@PEBE@Z"}
 {"/rva":351744,"/size":0,"/vaddr":6442802688,"@id":"D3DKMTCacheHybridQueryValue"}
@@ -16,7 +16,7 @@
 {"/rva":362560,"/size":0,"/vaddr":6442813504,"@id":"NtGdiRoundRect"}
 {"/rva":366368,"/size":0,"/vaddr":6442817312,"@id":"NtUserDrawAnimatedRects"}
 {"/rva":341792,"/size":0,"/vaddr":6442792736,"@id":"NtUserGetObjectInformation"}
-{"/procedure_size":293,"/rva":591452,"/size":293,"/vaddr":6443042396,"@id":"RenderGlBand"}
+{"/procedure_size":293,"/rva":591484,"/size":293,"/vaddr":6443042428,"@id":"RenderGlBand"}
 {"/rva":544400,"/size":304,"/vaddr":6442995344,"@id":"SetICMProfileInternalA"}
 {"/rva":350624,"/size":32,"/vaddr":6442801568,"@id":"ZwGdiCreateBitmapFromDxSurface"}
 {"/rva":364960,"/size":32,"/vaddr":6442815904,"@id":"ZwTokenManagerThread"}

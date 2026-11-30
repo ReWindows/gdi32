@@ -1,13 +1,13 @@
 {"/rva":878592,"/size":0,"/vaddr":6443329536,"@id":"??_C@_0N@FIEGCGEI@AbortPrinter?$AA@"}
 {"/rva":175324,"/size":0,"/vaddr":6442626268,"@id":"?CheckUpdateFontDescriptor@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/rva":727540,"/size":164,"/vaddr":6443178484,"@id":"?InitDclPage@@YAXPEAT_DCL_Structtag@@T1@_W@Z"}
+{"/rva":727640,"/size":164,"/vaddr":6443178584,"@id":"?InitDclPage@@YAXPEAT_DCL_Structtag@@T1@_W@Z"}
 {"/rva":595920,"/size":392,"/vaddr":6443046864,"@id":"?InternalGetEnhMetaFileDescription@@YAIPEAXIPEADH@Z"}
-{"/rva":740216,"/size":872,"/vaddr":6443191160,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
+{"/rva":740264,"/size":872,"/vaddr":6443191208,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
 {"/rva":60704,"/size":0,"/vaddr":6442511648,"@id":"?bInit@MTEXT@@QEAAHPEAXHHIPEBUtagRECT@@PEBDHPEBHPEAVMR@@KH@Z"}
 {"/rva":350816,"/size":0,"/vaddr":6442801760,"@id":"CreateOPMProtectedOutputs"}
 {"/rva":356256,"/size":0,"/vaddr":6442807200,"@id":"D3DKMTWaitForSynchronizationObject2"}
-{"/rva":590916,"/size":280,"/vaddr":6443041860,"@id":"LoadOpenGL"}
-{"/rva":555328,"/size":92,"/vaddr":6443006272,"@id":"MF16_RecordParmsWWD"}
+{"/rva":590948,"/size":280,"/vaddr":6443041892,"@id":"LoadOpenGL"}
+{"/rva":555360,"/size":92,"/vaddr":6443006304,"@id":"MF16_RecordParmsWWD"}
 {"/rva":612912,"/size":404,"/vaddr":6443063856,"@id":"MF_DoPlgBlt"}
 {"/rva":350208,"/size":0,"/vaddr":6442801152,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
 {"/rva":352448,"/size":0,"/vaddr":6442803392,"@id":"NtGdiDdDDICreateSynchronizationObject"}
@@ -16,7 +16,7 @@
 {"/rva":368448,"/size":0,"/vaddr":6442819392,"@id":"NtUserGetProcessDpiAwareness"}
 {"/rva":372992,"/size":0,"/vaddr":6442823936,"@id":"NtUserSetSystemCursor"}
 {"/rva":373344,"/size":0,"/vaddr":6442824288,"@id":"NtUserSetWindowShowState"}
-{"/rva":582088,"/size":788,"/vaddr":6443033032,"@id":"PutDCStateInMetafile"}
+{"/rva":582120,"/size":788,"/vaddr":6443033064,"@id":"PutDCStateInMetafile"}
 {"/rva":353920,"/size":32,"/vaddr":6442804864,"@id":"ZwGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/rva":344384,"/size":32,"/vaddr":6442795328,"@id":"ZwGdiRectInRegion"}
 {"/rva":363200,"/size":32,"/vaddr":6442814144,"@id":"ZwGdiSetOPMSigningKeyAndSequenceNumbers"}

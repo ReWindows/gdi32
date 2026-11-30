@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":808920,"/size":620,"@id":"?ConvertGlyphsToUnicode@@YAHPEAUARABIC_SHAPEStructtag@@PEAGKPEA_W1PEAKPEAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808968,"/size":620,"@id":"?ConvertGlyphsToUnicode@@YAHPEAUARABIC_SHAPEStructtag@@PEAGKPEA_W1PEAKPEAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288476,"/size":176,"@id":"?FreeDynamicStore@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5548,"/size":209,"@id":"?Init@?$CCacheSlot@UARABIC_FONT_CACHE_DATA@@$0BBG@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145128,"/size":1938,"@id":"?MultiPartStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":492064,"/size":128,"@id":"D3dDrawPrimitives2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357696,"/size":32,"@id":"NtGdiDrawEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362144,"/size":32,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572976,"/size":176,"@id":"StrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573008,"/size":176,"@id":"StrokePath"}

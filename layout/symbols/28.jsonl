@@ -1,7 +1,7 @@
 {"/rva":103832,"/size":0,"/vaddr":6442554776,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
 {"/rva":662288,"/size":2444,"/vaddr":6443113232,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":1463872,"/size":0,"/vaddr":6443914816,"@id":"?pbStaticAnalysisBuffer@@3PEAEEA"}
-{"/rva":575756,"/size":260,"/vaddr":6443026700,"@id":"ConvertDxArray"}
+{"/rva":575788,"/size":260,"/vaddr":6443026732,"@id":"ConvertDxArray"}
 {"/rva":359808,"/size":0,"/vaddr":6442810752,"@id":"FONTOBJ_vGetInfo"}
 {"/rva":336992,"/size":0,"/vaddr":6442787936,"@id":"GdiSetServerAttr"}
 {"/rva":533292,"/size":1880,"/vaddr":6442984236,"@id":"IcmSetTargetColorSpace"}

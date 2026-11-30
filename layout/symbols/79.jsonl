@@ -7,7 +7,7 @@
 {"/rva":356928,"/size":0,"/vaddr":6442807872,"@id":"DdEntry37"}
 {"/rva":358560,"/size":0,"/vaddr":6442809504,"@id":"EngBitBlt"}
 {"/rva":361920,"/size":0,"/vaddr":6442812864,"@id":"NtGdiMirrorWindowOrg"}
-{"/rva":561328,"/size":16,"/vaddr":6443012272,"@id":"ResetDCW"}
+{"/rva":561360,"/size":16,"/vaddr":6443012304,"@id":"ResetDCW"}
 {"/procedure_size":62,"/rva":545312,"/size":62,"/vaddr":6442996256,"@id":"StringLengthWorkerW"}
 {"/rva":354752,"/size":32,"/vaddr":6442805696,"@id":"ZwGdiDdDDIQueryAdapterInfo"}
 {"/rva":355392,"/size":32,"/vaddr":6442806336,"@id":"ZwGdiDdDDISetDisplayMode"}

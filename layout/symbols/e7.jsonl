@@ -3,7 +3,7 @@
 {"/procedure_size":196,"/rva":229888,"/size":196,"/vaddr":6442680832,"@id":"CUspShapingClient::AllocMem"}
 {"/rva":355936,"/size":0,"/vaddr":6442806880,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
 {"/rva":504864,"/size":32,"/vaddr":6442955808,"@id":"DvpGetVideoPortLine"}
-{"/rva":560000,"/size":288,"/vaddr":6443010944,"@id":"EnumObjects"}
+{"/rva":560032,"/size":288,"/vaddr":6443010976,"@id":"EnumObjects"}
 {"/rva":152640,"/size":1744,"/vaddr":6442603584,"@id":"ExtTextOutW"}
 {"/rva":271936,"/size":76,"/vaddr":6442722880,"@id":"GetCurrentObject"}
 {"/rva":274000,"/size":448,"/vaddr":6442724944,"@id":"GetTextMetricsW"}

@@ -1,10 +1,10 @@
 {"/rva":19800,"/size":28,"/vaddr":6442470744,"@id":"?CombineMinorQueryErrors@@YAJJJ@Z"}
-{"/rva":811012,"/size":0,"/vaddr":6443261956,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
-{"/rva":821920,"/size":1460,"/vaddr":6443272864,"@id":"?FillAlternatesList@@YAJAEAVotlResourceMgr@@JJJGPEAVotlList@@@Z"}
+{"/rva":725704,"/size":0,"/vaddr":6443176648,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
+{"/rva":821956,"/size":1460,"/vaddr":6443272900,"@id":"?FillAlternatesList@@YAJAEAVotlResourceMgr@@JJJGPEAVotlList@@@Z"}
 {"/rva":336976,"/size":0,"/vaddr":6442787920,"@id":"?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z"}
 {"/rva":660768,"/size":832,"/vaddr":6443111712,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":35336,"/size":416,"/vaddr":6442486280,"@id":"?apply@otlSingleSubstLookup@@QEAAJPEAVotlList@@GGPEAGPEBE@Z"}
-{"/rva":627408,"/size":80,"/vaddr":6443078352,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":627312,"/size":80,"/vaddr":6443078256,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/procedure_size":282,"/rva":213568,"/size":282,"/vaddr":6442664512,"@id":"COtlsClient::AllocMem"}
 {"/rva":132060,"/size":532,"/vaddr":6442583004,"@id":"GetTextExtentPointWInternal"}
 {"/rva":141328,"/size":1728,"/vaddr":6442592272,"@id":"LpkCharsetDraw"}
@@ -13,8 +13,8 @@
 {"/rva":341504,"/size":0,"/vaddr":6442792448,"@id":"NtUserInternalGetWindowText"}
 {"/rva":370688,"/size":0,"/vaddr":6442821632,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
 {"/procedure_size":325,"/rva":73456,"/size":325,"/vaddr":6442524400,"@id":"ShapingLibraryInternal::ReorderChars"}
-{"/rva":572800,"/size":176,"/vaddr":6443023744,"@id":"StrokeAndFillPath"}
-{"/rva":573152,"/size":112,"/vaddr":6443024096,"@id":"WidenPath"}
+{"/rva":572832,"/size":176,"/vaddr":6443023776,"@id":"StrokeAndFillPath"}
+{"/rva":573184,"/size":112,"/vaddr":6443024128,"@id":"WidenPath"}
 {"/rva":349120,"/size":32,"/vaddr":6442800064,"@id":"ZwDCompositionSetResourceCallbackId"}
 {"/rva":351392,"/size":32,"/vaddr":6442802336,"@id":"ZwGdiDdCanCreateD3DBuffer"}
 {"/rva":356704,"/size":32,"/vaddr":6442807648,"@id":"ZwGdiDdGetDC"}

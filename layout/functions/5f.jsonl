@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":323872,"/size":80,"@id":"?bPlay@MRSETICMMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112208,"/size":560,"@id":"CreateRectRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351136,"/size":32,"@id":"DDCCIGetTimingReport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573392,"/size":144,"@id":"DescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565856,"/size":400,"@id":"ExtFloodFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555520,"/size":108,"@id":"MF16_RecordParmsWWWWD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556132,"/size":196,"@id":"MF16_SelectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573424,"/size":144,"@id":"DescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565888,"/size":400,"@id":"ExtFloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555552,"/size":108,"@id":"MF16_RecordParmsWWWWD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556164,"/size":196,"@id":"MF16_SelectPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362880,"/size":32,"@id":"NtGdiSelectPen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366400,"/size":32,"@id":"NtUserDrawCaption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371456,"/size":32,"@id":"NtUserRegisterTasklist"}

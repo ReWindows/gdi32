@@ -20,4 +20,4 @@
 {"/rva":364224,"/size":32,"/vaddr":6442815168,"@id":"ZwQueryCompositionInputSink"}
 {"/rva":369568,"/size":32,"/vaddr":6442820512,"@id":"ZwUserInitializeTouchInjection"}
 {"/rva":1342404,"/size":0,"/vaddr":6443793348,"@id":"__real@3f800000"}
-{"/procedure_size":233,"/rva":730768,"/size":233,"/vaddr":6443181712,"@id":"ag_action_4_er_proc"}
+{"/procedure_size":233,"/rva":730816,"/size":233,"/vaddr":6443181760,"@id":"ag_action_4_er_proc"}

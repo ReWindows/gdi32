@@ -26,6 +26,6 @@
 {"/rva":371296,"/size":32,"/vaddr":6442822240,"@id":"ZwUserRegisterPointerInputTarget"}
 {"/rva":836264,"/size":0,"/vaddr":6443287208,"@id":"__imp_ConvertDefaultLocale"}
 {"/rva":835968,"/size":0,"/vaddr":6443286912,"@id":"__imp_ReadFile"}
-{"/rva":586248,"/size":768,"/vaddr":6443037192,"@id":"bDoFontSubset"}
+{"/rva":586280,"/size":768,"/vaddr":6443037224,"@id":"bDoFontSubset"}
 {"/rva":64664,"/size":88,"/vaddr":6442515608,"@id":"bValidExtent"}
 {"/rva":1459112,"/size":0,"/vaddr":6443910056,"@id":"fpEndDocPrinter"}

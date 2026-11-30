@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":184684,"/size":300,"@id":"?BuildCache@@YAJAEAVotlResourceMgr@@JPEAXPEAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595892,"/size":28,"@id":"?GetDWordCheckSum@@YAKIPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753856,"/size":608,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753904,"/size":608,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673424,"/size":516,"@id":"?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14608,"/size":133,"@id":"?Realloc@CStackAllocator@@QEAAPEAXPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595052,"/size":168,"@id":"?WriteData@EMFSpoolData@@QEAAHPEAXK@Z"}
@@ -9,13 +9,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":354624,"/size":32,"@id":"D3DKMTPollDisplayChildren"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357120,"/size":32,"@id":"DdEntry42"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614312,"/size":140,"@id":"MF_ForceUFIMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556820,"/size":232,"@id":"MakeLogPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556852,"/size":232,"@id":"MakeLogPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349824,"/size":32,"@id":"NtGdiAbortPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340160,"/size":32,"@id":"NtGdiExtTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367968,"/size":32,"@id":"NtUserGetMenuItemRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373440,"/size":32,"@id":"NtUserShutdownBlockReasonCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91300,"/size":284,"@id":"ScriptItemizeSymbolic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572240,"/size":128,"@id":"SetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572272,"/size":128,"@id":"SetPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111824,"/size":384,"@id":"SetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583528,"/size":920,"@id":"WriteFontToSpoolFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583560,"/size":920,"@id":"WriteFontToSpoolFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129776,"/size":112,"@id":"pcfAllocCFONT"}

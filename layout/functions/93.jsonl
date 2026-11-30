@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":817276,"/size":396,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817312,"/size":396,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214464,"/size":504,"@id":"?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314848,"/size":96,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328688,"/size":32,"@id":"ClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546192,"/size":272,"@id":"LineDDA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546224,"/size":272,"@id":"LineDDA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345120,"/size":32,"@id":"NtGdiFillRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344832,"/size":32,"@id":"NtUserBitBltSysBmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367296,"/size":32,"@id":"NtUserGetDManipHookInitFunction"}

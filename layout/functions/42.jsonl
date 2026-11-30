@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114856,"/size":29,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604684,"/size":236,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357408,"/size":32,"@id":"DdEntry52"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743408,"/size":1072,"@id":"EditMoveSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561136,"/size":32,"@id":"GdiSetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743456,"/size":1072,"@id":"EditMoveSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561168,"/size":32,"@id":"GdiSetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360032,"/size":32,"@id":"GetCOPPCompatibleOPMInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347808,"/size":32,"@id":"NtDCompositionBeginFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348640,"/size":32,"@id":"NtDCompositionOpenSharedResourceHandle"}

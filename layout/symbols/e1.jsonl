@@ -20,4 +20,4 @@
 {"/rva":368736,"/size":32,"/vaddr":6442819680,"@id":"ZwUserGetTopLevelWindow"}
 {"/rva":370496,"/size":32,"/vaddr":6442821440,"@id":"ZwUserModifyWindowTouchCapability"}
 {"/rva":1381696,"/size":0,"/vaddr":6443832640,"@id":"__xmm@00000001000000010000000400000007"}
-{"/rva":588872,"/size":156,"/vaddr":6443039816,"@id":"vRemoveUFIEntry"}
+{"/rva":588904,"/size":156,"/vaddr":6443039848,"@id":"vRemoveUFIEntry"}
