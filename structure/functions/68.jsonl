@@ -1,2 +1,2 @@
-{"@id":"GetFontLanguageInfo","symbol_ids":["GetFontLanguageInfo"]}
-{"@id":"SwapBuffers","symbol_ids":["SwapBuffers"]}
+{"@id":"IsCreateICWPresent","symbol_ids":["IsCreateICWPresent"]}
+{"@id":"SwapBuffers","symbol_ids":["SwapBuffers","SwapBuffers_Forwarder"]}

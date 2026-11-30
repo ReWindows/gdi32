@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19904,"/size":64,"@id":"CreateBrushIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39488,"/size":12,"@id":"GdiGetBitmapBitsSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58064,"/size":80,"@id":"ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63300,"/size":84,"@id":"IsDeleteObjectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62536,"/size":139,"@id":"__imp_load_EndGdiRendering"}

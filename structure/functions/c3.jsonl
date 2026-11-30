@@ -1,4 +1,4 @@
-{"@id":"EngDeleteSemaphore","symbol_ids":["EngDeleteSemaphore"]}
-{"@id":"EnumFontFamiliesExW","symbol_ids":["EnumFontFamiliesExW"]}
-{"@id":"SelectObject","symbol_ids":["SelectObject"]}
-{"@id":"__imp_load_CreateFontIndirectWImpl","symbol_ids":["__imp_load_CreateFontIndirectWImpl"]}
+{"@id":"EnumFontFamiliesExW","symbol_ids":["EnumFontFamiliesExW","EnumFontFamiliesExW_Forwarder"]}
+{"@id":"SelectObject","symbol_ids":["SelectObject","SelectObject_Forwarder"]}
+{"@id":"__imp_load_EndDoc","symbol_ids":["__imp_load_EndDoc"]}
+{"@id":"_decode_pointer","symbol_ids":["_decode_pointer"]}
