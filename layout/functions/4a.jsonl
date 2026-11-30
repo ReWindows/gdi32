@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36656,"/size":272,"@id":"SetStretchBltMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9897,"/size":139,"@id":"__imp_load_TranslateCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34768,"/size":16,"@id":"EngStretchBltROP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49792,"/size":12,"@id":"GdiIsMetaPrintDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51008,"/size":12,"@id":"GetCharABCWidthsFloatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19936,"/size":80,"@id":"SetStretchBltMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46924,"/size":20,"@id":"__imp_load_EngGetDriverName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40078,"/size":18,"@id":"__imp_load_TranslateCharsetInfo"}

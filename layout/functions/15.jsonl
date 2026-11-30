@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61440,"/size":272,"@id":"EqualRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32848,"/size":272,"@id":"Polyline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13869,"/size":18,"@id":"__imp_load_EqualRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10584,"/size":18,"@id":"__imp_load_SetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46112,"/size":12,"@id":"DdEntry54"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21456,"/size":160,"@id":"EqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35280,"/size":16,"@id":"GetStringBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26800,"/size":112,"@id":"Polyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43436,"/size":20,"@id":"__imp_load_CancelDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49868,"/size":20,"@id":"__imp_load_GdiIsScreenDC"}
