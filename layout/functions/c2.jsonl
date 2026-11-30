@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53708,"/size":68,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32944,"/size":12,"@id":"BRUSHOBJ_pvGetRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31872,"/size":16,"@id":"D3DKMTSubmitCommandToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37232,"/size":12,"@id":"EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40048,"/size":12,"@id":"GdiEntry8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42800,"/size":12,"@id":"GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27768,"/size":84,"@id":"IsStartDocAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36284,"/size":20,"@id":"__imp_load_NtGdiDestroyPhysicalMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44156,"/size":20,"@id":"__imp_load_NtGdiPATHOBJ_bEnum"}

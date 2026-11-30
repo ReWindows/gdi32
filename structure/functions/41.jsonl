@@ -1,2 +1,6 @@
+{"@id":"D3DKMTSharedPrimaryUnLockNotification","symbol_ids":["D3DKMTSharedPrimaryUnLockNotification","NtGdiDdDDISharedPrimaryUnLockNotification"]}
+{"@id":"DdEntry49","symbol_ids":["DdEntry49","NtGdiDdSetGammaRamp"]}
+{"@id":"EudcLoadLinkW","symbol_ids":["EudcLoadLinkW"]}
 {"@id":"__imp_load_GetGlyphOutlineW","symbol_ids":["__imp_load_GetGlyphOutlineW"]}
 {"@id":"__imp_load_GetTextColor","symbol_ids":["__imp_load_GetTextColor"]}
+{"@id":"__imp_load_GetTextFaceAliasW","symbol_ids":["__imp_load_GetTextFaceAliasW"]}
