@@ -1,5 +1,5 @@
-{"/rva":718092,"/size":156,"/vaddr":6443169036,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
-{"/rva":720440,"/size":60,"/vaddr":6443171384,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/rva":718108,"/size":156,"/vaddr":6443169052,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
+{"/rva":720456,"/size":60,"/vaddr":6443171400,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
 {"/rva":615024,"/size":0,"/vaddr":6443065968,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":275904,"/size":36,"/vaddr":6442726848,"@id":"CreateICW"}
 {"/rva":466256,"/size":288,"/vaddr":6442917200,"@id":"D3DKMTRegisterTrimNotification"}

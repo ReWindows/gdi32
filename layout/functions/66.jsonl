@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":297876,"/size":191,"@id":"?GetFontKashidaInfo@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGJPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104376,"/size":239,"@id":"?GetGlyphABCWidth@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GPEAU_ABC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26416,"/size":2539,"@id":"?IndicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630428,"/size":108,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630444,"/size":108,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290436,"/size":661,"@id":"?ResolveFallbackFont@@YAXPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320496,"/size":160,"@id":"?bCheckRecord@MRSMALLTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610652,"/size":68,"@id":"?vNext@METALINK@@QEAAXXZ"}

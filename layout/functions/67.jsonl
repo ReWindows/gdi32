@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":795560,"/size":232,"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622928,"/size":64,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795576,"/size":232,"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622944,"/size":64,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339744,"/size":16,"@id":"D3DKMTAdjustFullscreenGamma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341264,"/size":16,"@id":"D3DKMTQueryAdapterInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471280,"/size":48,"@id":"DdSetExclusiveMode"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":349744,"/size":16,"@id":"NtUserResolveDesktopForWOW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298928,"/size":464,"@id":"ScriptStringGetOrder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578192,"/size":60,"@id":"UMPDPointerFromOffset_Patched"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723808,"/size":66,"@id":"ag_action_4_r_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723824,"/size":66,"@id":"ag_action_4_r_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293708,"/size":148,"@id":"bDeleteLink"}

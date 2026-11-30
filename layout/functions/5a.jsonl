@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":221472,"/size":216,"@id":"?GetCache@COtlsClient@@UEAAJKPEAPEBXPEAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288056,"/size":40,"@id":"?GetCharMapping@?$CShapingVector@G@@QEBAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250240,"/size":460,"@id":"?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816772,"/size":232,"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816788,"/size":232,"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467248,"/size":80,"@id":"DdCreateMoComp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349008,"/size":16,"@id":"NtUserMagControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136784,"/size":992,"@id":"PlayEnhMetaFileRecord"}

@@ -7,7 +7,7 @@
 {"/rva":587252,"/size":244,"/vaddr":6443038196,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
 {"/rva":885024,"/size":0,"/vaddr":6443335968,"@id":"?charClassificationTable@ShapingLibraryInternal@@3QBGB"}
 {"/rva":184092,"/size":0,"/vaddr":6442635036,"@id":"?getCoverageTable@otlMkLigaPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":627360,"/size":156,"/vaddr":6443078304,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
+{"/rva":627376,"/size":156,"/vaddr":6443078320,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
 {"/rva":455424,"/size":32,"/vaddr":6442906368,"@id":"ClearBrushAttributes"}
 {"/rva":339824,"/size":0,"/vaddr":6442790768,"@id":"D3DKMTCheckMultiPlaneOverlaySupport"}
 {"/rva":603824,"/size":128,"/vaddr":6443054768,"@id":"MF_Record"}
