@@ -1,5 +1,5 @@
 {"/rva":247392,"/size":0,"/vaddr":6442698336,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":806028,"/size":256,"/vaddr":6443256972,"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"}
+{"/rva":806080,"/size":256,"/vaddr":6443257024,"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"}
 {"/rva":335424,"/size":0,"/vaddr":6442786368,"@id":"D3DKMTCheckOcclusion"}
 {"/rva":573488,"/size":16,"/vaddr":6443024432,"@id":"EngFreeModule"}
 {"/rva":331216,"/size":0,"/vaddr":6442782160,"@id":"NtGdiDdDeleteSurfaceObject"}
@@ -15,4 +15,4 @@
 {"/rva":341472,"/size":16,"/vaddr":6442792416,"@id":"ZwOpenCompositionSurfaceSwapChainHandleInfo"}
 {"/rva":344240,"/size":16,"/vaddr":6442795184,"@id":"ZwUserInjectKeyboardInput"}
 {"/rva":823768,"/size":0,"/vaddr":6443274712,"@id":"__imp_GlobalAlloc"}
-{"/rva":1146400,"/size":0,"/vaddr":6443597344,"@id":"__xmm@000000000000000000000000fffffff4"}
+{"/rva":1146448,"/size":0,"/vaddr":6443597392,"@id":"__xmm@000000000000000000000000fffffff4"}

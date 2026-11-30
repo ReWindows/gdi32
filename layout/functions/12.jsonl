@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":288864,"/size":32,"@id":"#ordinal1010"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711852,"/size":448,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712520,"/size":448,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95276,"/size":164,"@id":"GetDCObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42192,"/size":84,"@id":"LpkExtTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603272,"/size":348,"@id":"MF_WriteNamedEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603320,"/size":348,"@id":"MF_WriteNamedEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334032,"/size":16,"@id":"NtDCompositionSetResourceFloatProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342176,"/size":16,"@id":"NtUserCheckProcessSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331136,"/size":16,"@id":"NtUserDestroyCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342672,"/size":16,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343712,"/size":16,"@id":"NtUserGetRawInputDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328928,"/size":16,"@id":"NtUserTranslateAccelerator"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719232,"/size":131,"@id":"ag_action_8_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719904,"/size":131,"@id":"ag_action_8_proc"}

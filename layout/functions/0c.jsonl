@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":742912,"/size":864,"@id":"?ArabicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608640,"/size":96,"@id":"?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617808,"/size":64,"@id":"?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743584,"/size":864,"@id":"?ArabicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608688,"/size":96,"@id":"?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617856,"/size":64,"@id":"?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117376,"/size":80,"@id":"?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622564,"/size":108,"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622612,"/size":108,"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336288,"/size":16,"@id":"D3DKMTMakeResident"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478000,"/size":80,"@id":"DdBeginMoCompFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483504,"/size":32,"@id":"DvpReleaseNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600040,"/size":160,"@id":"MF_SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600088,"/size":160,"@id":"MF_SetColorAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341600,"/size":16,"@id":"NtQueryCompositionSurfaceStatistics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342528,"/size":16,"@id":"NtUserDoSoundConnect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344736,"/size":16,"@id":"NtUserPaintMonitor"}

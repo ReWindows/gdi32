@@ -16,5 +16,5 @@
 {"/rva":331808,"/size":16,"/vaddr":6442782752,"@id":"ZwGdiDdUnlockD3D"}
 {"/rva":343744,"/size":16,"/vaddr":6442794688,"@id":"ZwUserGetRawPointerDeviceData"}
 {"/rva":330112,"/size":16,"/vaddr":6442781056,"@id":"ZwUserSetWindowLong"}
-{"/rva":1456480,"/size":0,"/vaddr":6443907424,"@id":"ghSpooler"}
+{"/rva":1456496,"/size":0,"/vaddr":6443907440,"@id":"ghSpooler"}
 {"/procedure_size":32,"/rva":346985,"/size":32,"/vaddr":6442797929,"@id":"pmf16AllocMF16$filt$0"}

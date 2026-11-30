@@ -1,7 +1,7 @@
-{"/rva":629532,"/size":60,"/vaddr":6443080476,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/rva":629580,"/size":60,"/vaddr":6443080524,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/rva":40444,"/size":128,"/vaddr":6442491388,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/rva":609776,"/size":96,"/vaddr":6443060720,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1456608,"/size":0,"/vaddr":6443907552,"@id":"?otlVersion@@3JA"}
+{"/rva":609824,"/size":96,"/vaddr":6443060768,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1456624,"/size":0,"/vaddr":6443907568,"@id":"?otlVersion@@3JA"}
 {"/rva":322640,"/size":96,"/vaddr":6442773584,"@id":"CancelDC"}
 {"/rva":306692,"/size":152,"/vaddr":6442757636,"@id":"DeletePrinterHandle"}
 {"/procedure_size":375,"/rva":98984,"/size":375,"/vaddr":6442549928,"@id":"LoadGlyphMetricsWithGetCharABCWidthsI"}
@@ -21,6 +21,6 @@
 {"/rva":823400,"/size":0,"/vaddr":6443274344,"@id":"__imp_GetKeyboardLayoutList"}
 {"/rva":823784,"/size":0,"/vaddr":6443274728,"@id":"__imp_LocalFree"}
 {"/rva":824944,"/size":0,"/vaddr":6443275888,"@id":"__imp_RtlInitializeCriticalSection"}
-{"/rva":1460800,"/size":0,"/vaddr":6443911744,"@id":"gfpMergeFontPackage"}
+{"/rva":1460816,"/size":0,"/vaddr":6443911760,"@id":"gfpMergeFontPackage"}
 {"/rva":1450472,"/size":0,"/vaddr":6443901416,"@id":"pcfDeleteList"}
 {"/rva":1450456,"/size":0,"/vaddr":6443901400,"@id":"pcfFreeListCFONT"}

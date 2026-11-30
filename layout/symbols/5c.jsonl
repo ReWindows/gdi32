@@ -1,7 +1,7 @@
-{"/rva":1333056,"/size":0,"/vaddr":6443784000,"@id":"??_C@_17EMLNABHC@?$AAI?$AAC?$AAM?$AA?$AA@"}
+{"/rva":1333104,"/size":0,"/vaddr":6443784048,"@id":"??_C@_17EMLNABHC@?$AAI?$AAC?$AAM?$AA?$AA@"}
 {"/rva":103456,"/size":0,"/vaddr":6442554400,"@id":"?UspInitMemory@@YAHXZ"}
-{"/rva":609872,"/size":272,"/vaddr":6443060816,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":875936,"/size":0,"/vaddr":6443326880,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
+{"/rva":609920,"/size":272,"/vaddr":6443060864,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":875984,"/size":0,"/vaddr":6443326928,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
 {"/rva":338928,"/size":0,"/vaddr":6442789872,"@id":"EngEraseSurface"}
 {"/rva":322492,"/size":148,"/vaddr":6442773436,"@id":"GetDefaultDestinationProfile"}
 {"/rva":314748,"/size":244,"/vaddr":6442765692,"@id":"MemMapReadPrinter"}

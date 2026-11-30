@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":483024,"/size":32,"@id":"DvpColorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50016,"/size":236,"@id":"Ellipse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573200,"/size":64,"@id":"EngCreateSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593772,"/size":464,"@id":"MF_DoMaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593820,"/size":464,"@id":"MF_DoMaskBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556384,"/size":140,"@id":"MirrorRgnDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338528,"/size":16,"@id":"NtGdiDvpReleaseNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338560,"/size":16,"@id":"NtGdiDvpWaitForVideoPortSync"}

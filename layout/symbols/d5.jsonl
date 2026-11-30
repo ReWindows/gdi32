@@ -1,7 +1,7 @@
 {"/rva":346768,"/size":0,"/vaddr":6442797712,"@id":"?ReleaseCache@ClientData@@UEAAJKPEBXJ@Z"}
 {"/rva":317440,"/size":0,"/vaddr":6442768384,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":480208,"/size":48,"/vaddr":6442931152,"@id":"DdGetAvailDriverMemory"}
-{"/rva":586432,"/size":292,"/vaddr":6443037376,"@id":"GdiAddGlsRecord"}
+{"/rva":586480,"/size":292,"/vaddr":6443037424,"@id":"GdiAddGlsRecord"}
 {"/rva":333904,"/size":0,"/vaddr":6442784848,"@id":"NtDCompositionRetireFrame"}
 {"/rva":337072,"/size":0,"/vaddr":6442788016,"@id":"NtGdiDdDDIRender"}
 {"/rva":341824,"/size":0,"/vaddr":6442792768,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}

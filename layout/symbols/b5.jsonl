@@ -13,5 +13,5 @@
 {"/rva":336000,"/size":16,"/vaddr":6442786944,"@id":"ZwGdiDdDDIGetDWMVerticalBlankEvent"}
 {"/rva":337440,"/size":16,"/vaddr":6442788384,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromGpu2"}
 {"/rva":344288,"/size":16,"/vaddr":6442795232,"@id":"ZwUserInjectTouchInput"}
-{"/rva":1437956,"/size":0,"/vaddr":6443888900,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":1437988,"/size":0,"/vaddr":6443888932,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/procedure_size":268,"/rva":194136,"/size":268,"/vaddr":6442645080,"@id":"otlResourceMgr::getOtlTable"}

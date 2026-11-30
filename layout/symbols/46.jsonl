@@ -17,6 +17,6 @@
 {"/rva":329824,"/size":16,"/vaddr":6442780768,"@id":"ZwUserSetCapture"}
 {"/rva":271228,"/size":304,"/vaddr":6442722172,"@id":"bCreateDCA"}
 {"/rva":91264,"/size":96,"/vaddr":6442542208,"@id":"bEnumFonts"}
-{"/rva":1456496,"/size":0,"/vaddr":6443907440,"@id":"g_bUMPDLegacyWindowParenting"}
+{"/rva":1456512,"/size":0,"/vaddr":6443907456,"@id":"g_bUMPDLegacyWindowParenting"}
 {"/rva":1446784,"/size":0,"/vaddr":6443897728,"@id":"ghICM"}
 {"/rva":251264,"/size":688,"/vaddr":6442702208,"@id":"pcfLocateCFONT"}

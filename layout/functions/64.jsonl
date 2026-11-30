@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":115292,"/size":268,"@id":"?OutItem@@YAXPEAUITEMISE_STATE@@HW4SCRIPT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617232,"/size":64,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617280,"/size":64,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186700,"/size":96,"@id":"?insertAt@otlList@@QEAAXGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38264,"/size":128,"@id":"?value@otlDeviceTable@@QEBAJG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536328,"/size":116,"@id":"MF16_RecordParms7"}
@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":329520,"/size":16,"@id":"NtUserDispatchMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329744,"/size":16,"@id":"NtUserGetAsyncKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269972,"/size":116,"@id":"SetEnhMetaFileBitsAlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738128,"/size":240,"@id":"ftsWordBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738800,"/size":240,"@id":"ftsWordBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569784,"/size":188,"@id":"pufihAddUFIEntry"}

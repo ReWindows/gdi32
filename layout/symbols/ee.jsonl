@@ -1,8 +1,8 @@
-{"/rva":1333504,"/size":0,"/vaddr":6443784448,"@id":"??_C@_0BF@HABDPBMA@wglGetCurrentContext?$AA@"}
+{"/rva":1333552,"/size":0,"/vaddr":6443784496,"@id":"??_C@_0BF@HABDPBMA@wglGetCurrentContext?$AA@"}
 {"/rva":189424,"/size":2680,"/vaddr":6442640368,"@id":"?BuildTableCache@@YA_NJPEAXJAEAVotlResourceMgr@@PEAG@Z"}
 {"/rva":27604,"/size":196,"/vaddr":6442478548,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
 {"/rva":174496,"/size":0,"/vaddr":6442625440,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
-{"/rva":1456528,"/size":0,"/vaddr":6443907472,"@id":"?csCache@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":1456544,"/size":0,"/vaddr":6443907488,"@id":"?csCache@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":336128,"/size":0,"/vaddr":6442787072,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
 {"/rva":293136,"/size":192,"/vaddr":6442744080,"@id":"EditCreate"}
 {"/rva":339264,"/size":0,"/vaddr":6442790208,"@id":"FONTOBJ_pQueryGlyphAttrs"}

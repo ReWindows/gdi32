@@ -1,5 +1,5 @@
 {"/rva":185904,"/size":0,"/vaddr":6442636848,"@id":"??0otlLigGlyphTable@@QEAA@PEBE0@Z"}
-{"/rva":1333312,"/size":0,"/vaddr":6443784256,"@id":"??_C@_0BB@GIMCIPEM@GlmfInitPlayback?$AA@"}
+{"/rva":1333360,"/size":0,"/vaddr":6443784304,"@id":"??_C@_0BB@GIMCIPEM@GlmfInitPlayback?$AA@"}
 {"/rva":830336,"/size":0,"/vaddr":6443281280,"@id":"?pScriptProperties@@3QBQEBUSCRIPT_PROPERTIES@@B"}
 {"/rva":488080,"/size":128,"/vaddr":6442939024,"@id":"AddType1Font"}
 {"/rva":531472,"/size":208,"/vaddr":6442982416,"@id":"CopyMetaFileA"}
@@ -10,7 +10,7 @@
 {"/rva":332720,"/size":0,"/vaddr":6442783664,"@id":"NtUserGetGUIThreadInfo"}
 {"/rva":344944,"/size":0,"/vaddr":6442795888,"@id":"NtUserRegisterBSDRWindow"}
 {"/rva":345808,"/size":0,"/vaddr":6442796752,"@id":"NtUserSetPrecisionTouchPadConfiguration"}
-{"/rva":634640,"/size":360,"/vaddr":6443085584,"@id":"ScriptGetLogicalWidths"}
+{"/rva":634688,"/size":360,"/vaddr":6443085632,"@id":"ScriptGetLogicalWidths"}
 {"/rva":107056,"/size":192,"/vaddr":6442558000,"@id":"SetTextJustification"}
 {"/rva":342032,"/size":16,"/vaddr":6442792976,"@id":"ZwUserBuildHimcList"}
 {"/rva":328736,"/size":16,"/vaddr":6442779680,"@id":"ZwUserCallNoParam"}
