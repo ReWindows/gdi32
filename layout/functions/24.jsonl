@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":34304,"/size":12,"@id":"CombineTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34880,"/size":12,"@id":"CreateHatchBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40768,"/size":12,"@id":"GdiReleaseLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59968,"/size":32,"@id":"GetGlyphOutline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43936,"/size":12,"@id":"SetArcDirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33964,"/size":20,"@id":"__imp_load_AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40716,"/size":20,"@id":"__imp_load_GdiRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43180,"/size":20,"@id":"__imp_load_MaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44716,"/size":20,"@id":"__imp_load_XLATEOBJ_piVector"}
