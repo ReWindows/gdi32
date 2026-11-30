@@ -1,10 +1,2 @@
-{"/rva":18112,"/size":64,"/vaddr":6442469056,"@id":"CreateFontIndirectW"}
-{"/rva":34176,"/size":0,"/vaddr":6442485120,"@id":"DDCCISaveCurrentSettings"}
-{"/rva":43136,"/size":0,"/vaddr":6442494080,"@id":"GetPhysicalMonitors"}
-{"/rva":30416,"/size":16,"/vaddr":6442481360,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
-{"/rva":31024,"/size":16,"/vaddr":6442481968,"@id":"NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle"}
-{"/rva":32144,"/size":16,"/vaddr":6442483088,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
-{"/rva":154680,"/size":0,"/vaddr":6442605624,"@id":"__imp_GdiGetDevmodeForPage"}
-{"/rva":152184,"/size":0,"/vaddr":6442603128,"@id":"__imp_GetTextFaceA"}
-{"/rva":47122,"/size":18,"/vaddr":6442498066,"@id":"__imp_load_GetCurrentPositionEx"}
-{"/rva":36876,"/size":20,"/vaddr":6442487820,"@id":"__imp_load_NtGdiEngDeletePalette"}
+{"/rva":27712,"/size":0,"/vaddr":6442478656,"@id":"CreateFontIndirectW"}
+{"/rva":111392,"/size":0,"/vaddr":6442562336,"@id":"__imp_GetTextFaceA"}

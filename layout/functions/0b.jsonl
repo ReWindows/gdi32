@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29888,"/size":16,"@id":"D3DKMTGetContextInProcessSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30560,"/size":16,"@id":"D3DKMTOpenKeyedMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32208,"/size":16,"@id":"GdiSupportsFontChangeEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43008,"/size":12,"@id":"GetNearestColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41228,"/size":20,"@id":"__imp_load_GdiSetAttrs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26876,"/size":20,"@id":"__imp_load_GetWinMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22108,"/size":20,"@id":"__imp_load_SetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47753,"/size":23,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61004,"/size":84,"@id":"IsGetDeviceCapsPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60217,"/size":18,"@id":"__imp_load_GetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55744,"/size":18,"@id":"__imp_load_SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55636,"/size":18,"@id":"__imp_load_SetDCBrushColor"}

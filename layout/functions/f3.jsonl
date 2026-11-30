@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14208,"/size":144,"@id":"SetDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33292,"/size":20,"@id":"__imp_load_CopyEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44428,"/size":20,"@id":"__imp_load_NtGdiSTROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44076,"/size":20,"@id":"__imp_load_PlayMetaFileRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45580,"/size":20,"@id":"__imp_load_UpdateICMRegKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18208,"/size":304,"@id":"SetDIBits"}

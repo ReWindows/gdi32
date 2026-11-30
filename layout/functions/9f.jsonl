@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30672,"/size":16,"@id":"D3DKMTOpenSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42080,"/size":12,"@id":"GetCharWidthInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4304,"/size":80,"@id":"SetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24432,"/size":18,"@id":"__imp_load_GetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56419,"/size":139,"@id":"__imp_load_GetViewportOrgEx"}

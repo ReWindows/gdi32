@@ -1,5 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28944,"/size":16,"@id":"D3DKMTCacheHybridQueryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53456,"/size":80,"@id":"GetCurrentPositionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42432,"/size":12,"@id":"GetEnhMetaFileDescriptionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40332,"/size":20,"@id":"__imp_load_GdiGetLocalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42444,"/size":20,"@id":"__imp_load_GetEnhMetaFilePixelFormat"}

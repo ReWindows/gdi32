@@ -1,9 +1,5 @@
-{"/rva":14096,"/size":112,"/vaddr":6442465040,"@id":"CreateBitmapStub"}
-{"/rva":37440,"/size":12,"/vaddr":6442488384,"@id":"EngMultiByteToWideChar"}
-{"/rva":42464,"/size":12,"/vaddr":6442493408,"@id":"GetEnhMetaFilePixelFormat"}
-{"/rva":28680,"/size":84,"/vaddr":6442479624,"@id":"IsRectVisiblePresent"}
-{"/rva":154400,"/size":0,"/vaddr":6442605344,"@id":"__imp_GdiConvertPalette"}
-{"/rva":154696,"/size":0,"/vaddr":6442605640,"@id":"__imp_GdiGetLocalDC"}
-{"/rva":37516,"/size":20,"/vaddr":6442488460,"@id":"__imp_load_EngQueryEMFInfo"}
-{"/rva":39084,"/size":20,"/vaddr":6442490028,"@id":"__imp_load_GdiConvertToDevmodeW"}
-{"/rva":36556,"/size":20,"/vaddr":6442487500,"@id":"__imp_load_NtGdiEngCheckAbort"}
+{"/rva":73704,"/size":0,"/vaddr":6442524648,"@id":"??_C@_1CO@FOKNBDCO@?$AAG?$AAe?$AAt?$AAF?$AAo?$AAn?$AAt?$AAR?$AAe?$AAa?$AAl?$AAi?$AAz?$AAa?$AAt?$AAi?$AAo?$AAn?$AAI?$AAn?$AAf?$AAo?$AA?$AA@"}
+{"/rva":56196,"/size":0,"/vaddr":6442507140,"@id":"IsOffsetWindowOrgExPresent"}
+{"/rva":54168,"/size":84,"/vaddr":6442505112,"@id":"IsRectVisiblePresent"}
+{"/rva":110624,"/size":0,"/vaddr":6442561568,"@id":"__imp_CreateDCW"}
+{"/rva":112088,"/size":0,"/vaddr":6442563032,"@id":"__imp_DeleteObject"}

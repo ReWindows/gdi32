@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31504,"/size":16,"@id":"D3DKMTSetProcessDeviceRemovalSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34816,"/size":12,"@id":"DdEntry23"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52864,"/size":112,"@id":"Escape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38272,"/size":12,"@id":"FONTOBJ_pfdg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20416,"/size":112,"@id":"Rectangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41836,"/size":20,"@id":"__imp_load_GetCharABCWidthsFloatI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46438,"/size":18,"@id":"__imp_load_GetTextMetricsAImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36076,"/size":20,"@id":"__imp_load_NtGdiDdAttachSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23740,"/size":20,"@id":"__imp_load_SetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56196,"/size":84,"@id":"IsCreateDIBPatternBrushPtPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17072,"/size":272,"@id":"Rectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57790,"/size":18,"@id":"__imp_load_SetBrushOrgEx"}
