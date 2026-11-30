@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":273504,"/size":128,"@id":"D3DKMTCreateSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740264,"/size":644,"@id":"EditCreateCaretFromFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495920,"/size":204,"@id":"GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485568,"/size":16,"@id":"GetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350496,"/size":16,"@id":"NtUserGetWindowCompositionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351584,"/size":16,"@id":"NtUserRegisterEdgy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326944,"/size":96,"@id":"SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271552,"/size":128,"@id":"D3DKMTCreateSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733848,"/size":644,"@id":"EditCreateCaretFromFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490528,"/size":204,"@id":"GetLogColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480176,"/size":16,"@id":"GetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348320,"/size":16,"@id":"NtUserGetWindowCompositionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349408,"/size":16,"@id":"NtUserRegisterEdgy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324768,"/size":96,"@id":"SelectClipPath"}
