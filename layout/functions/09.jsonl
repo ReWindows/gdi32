@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":645376,"/size":2208,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645360,"/size":2208,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350624,"/size":32,"@id":"CreateBitmapFromDxSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62484,"/size":152,"@id":"GetDeviceCapsP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347904,"/size":32,"@id":"NtDCompositionConfirmFrame"}

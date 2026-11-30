@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":819120,"/size":264,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819104,"/size":264,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19888,"/size":1983,"@id":"?KhmerEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260376,"/size":318,"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651320,"/size":192,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641688,"/size":128,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651304,"/size":192,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641672,"/size":128,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264640,"/size":60,"@id":"CreateBrushIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274640,"/size":16,"@id":"GdiGetBitmapBitsSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359552,"/size":32,"@id":"NtGdiExtFloodFill"}

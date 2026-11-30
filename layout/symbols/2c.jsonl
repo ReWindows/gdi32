@@ -1,7 +1,7 @@
 {"/rva":44640,"/size":0,"/vaddr":6442495584,"@id":"?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
-{"/rva":763500,"/size":304,"/vaddr":6443214444,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/rva":629456,"/size":64,"/vaddr":6443080400,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":629612,"/size":164,"/vaddr":6443080556,"@id":"?bInit@MRCREATEPALETTE@@QEAAHPEAXKG@Z"}
+{"/rva":763484,"/size":304,"/vaddr":6443214428,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":629440,"/size":64,"/vaddr":6443080384,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":629596,"/size":164,"/vaddr":6443080540,"@id":"?bInit@MRCREATEPALETTE@@QEAAHPEAXKG@Z"}
 {"/rva":503936,"/size":144,"/vaddr":6442954880,"@id":"DdRenderMoComp"}
 {"/rva":294928,"/size":36,"/vaddr":6442745872,"@id":"GetPaletteEntries"}
 {"/rva":496592,"/size":16,"/vaddr":6442947536,"@id":"GetSystemPaletteUse"}
@@ -15,7 +15,7 @@
 {"/rva":367200,"/size":0,"/vaddr":6442818144,"@id":"NtUserGetCurrentInputMessageSource"}
 {"/rva":346688,"/size":0,"/vaddr":6442797632,"@id":"NtUserUnhookWinEvent"}
 {"/rva":557084,"/size":588,"/vaddr":6443008028,"@id":"RecordCommonBitBlt"}
-{"/rva":656928,"/size":32,"/vaddr":6443107872,"@id":"ScriptString_pLogAttr"}
+{"/rva":656912,"/size":32,"/vaddr":6443107856,"@id":"ScriptString_pLogAttr"}
 {"/rva":112912,"/size":304,"/vaddr":6442563856,"@id":"SetViewportOrgEx"}
 {"/rva":592784,"/size":12,"/vaddr":6443043728,"@id":"XLATEOBJ_piVector"}
 {"/rva":348320,"/size":32,"/vaddr":6442799264,"@id":"ZwDCompositionEnableDDASupport"}

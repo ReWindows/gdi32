@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":40036,"/size":296,"@id":"?NextGlyphInLookup@@YAFPEBVotlList@@GGAEBVotlGDefHeader@@PEBEFW4otlDirection@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639456,"/size":112,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639440,"/size":112,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33160,"/size":96,"@id":"?deleteAt@otlList@@QEAAXGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354880,"/size":32,"@id":"D3DKMTQueryResourceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349408,"/size":32,"@id":"NtDCompositionSynchronize"}

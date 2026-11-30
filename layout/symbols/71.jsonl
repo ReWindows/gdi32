@@ -1,5 +1,5 @@
 {"/rva":15264,"/size":0,"/vaddr":6442466208,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/rva":636336,"/size":80,"/vaddr":6443087280,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":636320,"/size":80,"/vaddr":6443087264,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1375312,"/size":0,"/vaddr":6443826256,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":353408,"/size":0,"/vaddr":6442804352,"@id":"D3DKMTGetRuntimeData"}
 {"/rva":353536,"/size":0,"/vaddr":6442804480,"@id":"D3DKMTGetSharedResourceAdapterLuid"}

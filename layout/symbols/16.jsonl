@@ -20,4 +20,4 @@
 {"/rva":367808,"/size":32,"/vaddr":6442818752,"@id":"ZwUserGetKeyNameText"}
 {"/rva":373504,"/size":32,"/vaddr":6442824448,"@id":"ZwUserShutdownReasonDestroy"}
 {"/rva":837216,"/size":0,"/vaddr":6443288160,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":105,"/rva":730704,"/size":105,"/vaddr":6443181648,"@id":"ag_action_3_r_proc"}
+{"/procedure_size":105,"/rva":730688,"/size":105,"/vaddr":6443181632,"@id":"ag_action_3_r_proc"}

@@ -1,7 +1,7 @@
 {"/rva":4304,"/size":0,"/vaddr":6442455248,"@id":"?HebrewEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":740196,"/size":68,"/vaddr":6443191140,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
+{"/rva":740180,"/size":68,"/vaddr":6443191124,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
 {"/rva":166056,"/size":0,"/vaddr":6442617000,"@id":"?ValidateLogClust@@YAXHHHKPEAG@Z"}
-{"/rva":627616,"/size":160,"/vaddr":6443078560,"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":627600,"/size":160,"/vaddr":6443078544,"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":185996,"/size":200,"/vaddr":6442636940,"@id":"?getCoverageTable@otlSingleSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":572400,"/size":112,"/vaddr":6443023344,"@id":"AbortPath"}
 {"/rva":355328,"/size":0,"/vaddr":6442806272,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}

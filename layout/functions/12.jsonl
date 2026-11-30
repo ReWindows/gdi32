@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293008,"/size":24,"@id":"#ordinal1010"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725052,"/size":448,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725036,"/size":448,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272012,"/size":164,"@id":"GetDCObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59520,"/size":84,"@id":"LpkExtTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621948,"/size":348,"@id":"MF_WriteNamedEscape"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":366528,"/size":32,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368608,"/size":32,"@id":"NtUserGetRawInputDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338912,"/size":32,"@id":"NtUserTranslateAccelerator"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732096,"/size":131,"@id":"ag_action_8_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732080,"/size":131,"@id":"ag_action_8_proc"}

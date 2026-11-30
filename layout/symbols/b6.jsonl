@@ -1,6 +1,6 @@
 {"/rva":1365216,"/size":0,"/vaddr":6443816160,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF?$AA?$AA@"}
-{"/rva":726412,"/size":428,"/vaddr":6443177356,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
-{"/rva":796648,"/size":28,"/vaddr":6443247592,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
+{"/rva":726396,"/size":428,"/vaddr":6443177340,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/rva":796632,"/size":28,"/vaddr":6443247576,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
 {"/rva":354048,"/size":0,"/vaddr":6442804992,"@id":"D3DKMTOpenAdapterFromHdc"}
 {"/rva":580708,"/size":944,"/vaddr":6443031652,"@id":"MFP_StartDocW"}
 {"/rva":348128,"/size":0,"/vaddr":6442799072,"@id":"NtDCompositionCurrentBatchId"}
