@@ -1,6 +1,4 @@
-{"@id":"CreateSolidBrush","symbol_ids":["CreateSolidBrush","CreateSolidBrushStub"]}
-{"@id":"GetColorSpace","symbol_ids":["GetColorSpace"]}
-{"@id":"GetObjectA","symbol_ids":["GetObjectA","GetObjectAStub"]}
-{"@id":"IsDeleteEnhMetaFilePresent","symbol_ids":["IsDeleteEnhMetaFilePresent","IsDeleteMetaFilePresent","IsGetEnhMetaFileBitsPresent","IsGetMetaFileBitsExPresent","IsSetMetaFileBitsExPresent"]}
-{"@id":"RemoveFontResourceExA","symbol_ids":["RemoveFontResourceExA"]}
-{"@id":"__imp_load_NtGdiDdUnattachSurface","symbol_ids":["__imp_load_NtGdiDdUnattachSurface"]}
+{"@id":"CreateSolidBrush","symbol_ids":["CreateSolidBrush","CreateSolidBrush_Forwarder"]}
+{"@id":"GetObjectA","symbol_ids":["GetObjectA","GetObjectA_Forwarder"]}
+{"@id":"IsDeleteEnhMetaFilePresent","symbol_ids":["IsDeleteEnhMetaFilePresent","IsDeleteMetaFilePresent","IsGetEnhMetaFileBitsPresent","IsGetMetaFileBitsExPresent","IsSetEnhMetaFileBitsPresent","IsSetMetaFileBitsExPresent"]}
+{"@id":"__imp_load_RestoreDC","symbol_ids":["__imp_load_RestoreDC"]}

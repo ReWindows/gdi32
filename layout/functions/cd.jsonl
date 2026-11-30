@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33088,"/size":136,"@id":"ExcludeClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26112,"/size":16,"@id":"NtGdiSTROBJ_dwGetCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39660,"/size":20,"@id":"__imp_load_GdiGetLocalBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35148,"/size":20,"@id":"__imp_load_NtGdiDdBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":272,"@id":"ExcludeClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63710,"/size":18,"@id":"__imp_load_FillRgn"}
