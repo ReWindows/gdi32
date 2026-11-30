@@ -1,12 +1,5 @@
-{"/rva":31456,"/size":0,"/vaddr":6442482400,"@id":"D3DKMTSetDisplayMode"}
-{"/rva":38416,"/size":0,"/vaddr":6442489360,"@id":"FONTOBJ_pvTrueTypeFontFile"}
-{"/rva":22568,"/size":84,"/vaddr":6442473512,"@id":"IsCreateCompatibleDCPresent"}
-{"/rva":22220,"/size":0,"/vaddr":6442473164,"@id":"IsGetObjectTypePresent"}
-{"/rva":37936,"/size":12,"/vaddr":6442488880,"@id":"NtGdiEngUnlockSurface"}
-{"/rva":125008,"/size":0,"/vaddr":6442575952,"@id":"ScriptCPtoX"}
-{"/rva":154704,"/size":0,"/vaddr":6442605648,"@id":"__imp_GdiGetLocalFont"}
-{"/rva":153504,"/size":0,"/vaddr":6442604448,"@id":"__imp_NtGdiDdQueryDirectDrawObject"}
-{"/rva":156128,"/size":0,"/vaddr":6442607072,"@id":"__imp_cGetTTFFromFOT"}
-{"/rva":71040,"/size":0,"/vaddr":6442521984,"@id":"__sz_ext_ms_win_gdi_internal_desktop_l1_1_2_dll"}
-{"/rva":21990,"/size":0,"/vaddr":6442472934,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}
-{"/rva":156408,"/size":0,"/vaddr":6442607352,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-1_NULL_THUNK_DATA_DLA"}
+{"/rva":75376,"/size":0,"/vaddr":6442526320,"@id":"??_C@_1BK@FKNJEPPE@?$AAP?$AAl?$AAa?$AAy?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AA?$AA@"}
+{"/rva":54428,"/size":0,"/vaddr":6442505372,"@id":"IsCreateCompatibleDCPresent"}
+{"/rva":55220,"/size":0,"/vaddr":6442506164,"@id":"IsGetObjectTypePresent"}
+{"/rva":69664,"/size":0,"/vaddr":6442520608,"@id":"__sz_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":55316,"/size":0,"/vaddr":6442506260,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}

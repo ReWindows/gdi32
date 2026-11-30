@@ -1,7 +1,2 @@
-{"@id":"D3DKMTLock","symbol_ids":["D3DKMTLock","NtGdiDdDDILock"]}
-{"@id":"EndPath","symbol_ids":["EndPath"]}
-{"@id":"SetEnhMetaFileBits","symbol_ids":["SetEnhMetaFileBits"]}
-{"@id":"__imp_load_GdiGetLocalDC","symbol_ids":["__imp_load_GdiGetLocalDC"]}
-{"@id":"__imp_load_GdiGetPageHandle","symbol_ids":["__imp_load_GdiGetPageHandle"]}
-{"@id":"__imp_load_GetLogColorSpaceW","symbol_ids":["__imp_load_GetLogColorSpaceW"]}
-{"@id":"__imp_load_NtGdiD3dContextDestroy","symbol_ids":["__imp_load_NtGdiD3dContextDestroy"]}
+{"@id":"EndPath","symbol_ids":["EndPath","EndPath_Forwarder"]}
+{"@id":"SetEnhMetaFileBits","symbol_ids":["SetEnhMetaFileBits","SetEnhMetaFileBits_Forwarder"]}

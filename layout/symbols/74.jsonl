@@ -1,9 +1,5 @@
-{"/rva":34384,"/size":0,"/vaddr":6442485328,"@id":"DdEntry0"}
-{"/rva":41488,"/size":12,"/vaddr":6442492432,"@id":"GdiStartPageEMF"}
-{"/rva":31600,"/size":16,"/vaddr":6442482544,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
-{"/rva":44752,"/size":0,"/vaddr":6442495696,"@id":"NtGdiSTROBJ_bEnum"}
-{"/rva":24440,"/size":18,"/vaddr":6442475384,"@id":"__imp_load_GetBkColor"}
-{"/rva":44956,"/size":20,"/vaddr":6442495900,"@id":"__imp_load_ScaleViewportExtEx"}
-{"/rva":45276,"/size":20,"/vaddr":6442496220,"@id":"__imp_load_SetColorAdjustment"}
-{"/rva":45820,"/size":20,"/vaddr":6442496764,"@id":"__imp_load_UnloadNetworkFonts"}
-{"/rva":145312,"/size":0,"/vaddr":6442596256,"@id":"semDxTrimNotification"}
+{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"GetGlyphOutlineA_Stub"}
+{"/rva":60660,"/size":0,"/vaddr":6442511604,"@id":"IsBeginGdiRenderingPresent"}
+{"/rva":61732,"/size":0,"/vaddr":6442512676,"@id":"IsCreateRectRgnPresent"}
+{"/procedure_size":34,"/rva":62892,"/size":34,"/vaddr":6442513836,"@id":"__DllMainCRTStartup$filt$2"}
+{"/rva":57772,"/size":18,"/vaddr":6442508716,"@id":"__imp_load_GetBkColor"}

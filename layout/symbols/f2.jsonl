@@ -1,12 +1,5 @@
-{"/rva":41872,"/size":12,"/vaddr":6442492816,"@id":"GetArcDirection"}
-{"/rva":43184,"/size":12,"/vaddr":6442494128,"@id":"GetMetaFileA"}
-{"/rva":7104,"/size":1104,"/vaddr":6442458048,"@id":"InternalDeleteObject"}
-{"/rva":46268,"/size":0,"/vaddr":6442497212,"@id":"IsSetTextColorImplPresent"}
-{"/rva":43952,"/size":12,"/vaddr":6442494896,"@id":"IsValidEnhMetaRecordOffExt"}
-{"/rva":44496,"/size":12,"/vaddr":6442495440,"@id":"PolyTextOutA"}
-{"/rva":23968,"/size":12,"/vaddr":6442474912,"@id":"SetLayout"}
-{"/rva":153936,"/size":0,"/vaddr":6442604880,"@id":"__imp_EngGetDriverName"}
-{"/rva":156448,"/size":0,"/vaddr":6442607392,"@id":"__imp_GditPushCallerInfo"}
-{"/rva":155056,"/size":0,"/vaddr":6442606000,"@id":"__imp_GetBitmapAttributes"}
-{"/rva":63968,"/size":0,"/vaddr":6442514912,"@id":"__imp_NtDxgkVailPromoteCompositionSurface"}
-{"/rva":64512,"/size":0,"/vaddr":6442515456,"@id":"ntdll_NULL_THUNK_DATA"}
+{"/rva":76368,"/size":0,"/vaddr":6442527312,"@id":"??_C@_1BC@HIHGFBGF@?$AAE?$AAq?$AAu?$AAa?$AAl?$AAR?$AAg?$AAn?$AA?$AA@"}
+{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"ExtCreatePen_Stub"}
+{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"GetMetaFileA"}
+{"/rva":19408,"/size":0,"/vaddr":6442470352,"@id":"SetLayout"}
+{"/rva":111552,"/size":0,"/vaddr":6442562496,"@id":"__imp_SetTextColor"}

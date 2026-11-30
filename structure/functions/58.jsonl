@@ -1,5 +1,1 @@
-{"@id":"D3DKMTDestroyHwQueue","symbol_ids":["D3DKMTDestroyHwQueue","NtGdiDdDDIDestroyHwQueue"]}
-{"@id":"EndDoc","symbol_ids":["EndDoc"]}
-{"@id":"__imp_load_GdiDeleteLocalDC","symbol_ids":["__imp_load_GdiDeleteLocalDC"]}
-{"@id":"__imp_load_GdiQueryTable","symbol_ids":["__imp_load_GdiQueryTable"]}
-{"@id":"__imp_load_GetMetaFileA","symbol_ids":["__imp_load_GetMetaFileA"]}
+{"@id":"EndDoc","symbol_ids":["EndDoc","EndDoc_Forwarder"]}

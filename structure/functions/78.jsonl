@@ -1,7 +1,2 @@
-{"@id":"D3DKMTGetSetSwapChainMetadata","symbol_ids":["D3DKMTGetSetSwapChainMetadata","NtGdiDdDDIGetSetSwapChainMetadata"]}
-{"@id":"RemoveFontResourceExW","symbol_ids":["RemoveFontResourceExW"]}
-{"@id":"UnrealizeObject","symbol_ids":["UnrealizeObject","UnrealizeObjectStub"]}
-{"@id":"__imp_load_GdiConvertPalette","symbol_ids":["__imp_load_GdiConvertPalette"]}
-{"@id":"__imp_load_PolylineToImpl","symbol_ids":["__imp_load_PolylineToImpl"]}
-{"@id":"__imp_load_SetArcDirection","symbol_ids":["__imp_load_SetArcDirection"]}
+{"@id":"__imp_load_StartDocW","symbol_ids":["__imp_load_StartDocW"]}
 {"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}
