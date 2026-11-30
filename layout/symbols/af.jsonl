@@ -1,2 +1,14 @@
-{"/rva":30512,"/size":16,"/vaddr":6442481456,"@id":"GetGlyphOutlineW"}
-{"/rva":6992,"/size":80,"/vaddr":6442457936,"@id":"SelectClipPath_Forwarder"}
+{"/rva":12720,"/size":144,"/vaddr":6442463664,"@id":"GetDIBitsStub"}
+{"/rva":24432,"/size":16,"/vaddr":6442475376,"@id":"GetGlyphOutlineW"}
+{"/rva":72848,"/size":64,"/vaddr":6442523792,"@id":"GetROP2Stub"}
+{"/rva":31184,"/size":16,"/vaddr":6442482128,"@id":"NtGdiCreateRectRgn"}
+{"/rva":79832,"/size":0,"/vaddr":6442530776,"@id":"__imp_GdiDllInitializeWrapper"}
+{"/rva":79920,"/size":0,"/vaddr":6442530864,"@id":"__imp_IcmDeleteLocalDC"}
+{"/rva":78552,"/size":0,"/vaddr":6442529496,"@id":"__imp_NtGdiDdDDIAcquireKeyedMutex2"}
+{"/rva":199320,"/size":0,"/vaddr":6442650264,"@id":"__imp_NtGdiFONTOBJ_cGetGlyphs"}
+{"/rva":201384,"/size":0,"/vaddr":6442652328,"@id":"__imp_NtGdiForceUFIMapping"}
+{"/rva":202488,"/size":0,"/vaddr":6442653432,"@id":"__imp_NtGdiStartPage"}
+{"/rva":202784,"/size":0,"/vaddr":6442653728,"@id":"__imp_RemoveFontResourceWImpl"}
+{"/rva":203104,"/size":0,"/vaddr":6442654048,"@id":"__imp_StretchDIBitsImpl"}
+{"/rva":47408,"/size":32,"/vaddr":6442498352,"@id":"__imp_load_GetMetaRgn"}
+{"/rva":59744,"/size":32,"/vaddr":6442510688,"@id":"__imp_load_NtGdiStartDoc"}

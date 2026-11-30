@@ -1,0 +1,8 @@
+{"@id":"DdEntry37","symbol_ids":["DdEntry37","NtGdiDdGetMoCompFormats"]}
+{"@id":"EngBitBlt","symbol_ids":["EngBitBlt","NtGdiEngBitBlt"]}
+{"@id":"NtGdiMirrorWindowOrg","symbol_ids":["NtGdiMirrorWindowOrg"]}
+{"@id":"ResetDCW","symbol_ids":["ResetDCW"]}
+{"@id":"SetStretchBltModeImpl","symbol_ids":["SetStretchBltModeImpl"]}
+{"@id":"__imp_load_GetBoundsRect","symbol_ids":["__imp_load_GetBoundsRect"]}
+{"@id":"__imp_load_NtGdiGetUFI","symbol_ids":["__imp_load_NtGdiGetUFI"]}
+{"@id":"__imp_load_NtGdiUMPDEngFreeUserMem","symbol_ids":["__imp_load_NtGdiUMPDEngFreeUserMem"]}

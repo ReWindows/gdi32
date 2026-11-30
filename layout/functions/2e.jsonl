@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10176,"/size":96,"@id":"LineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36832,"/size":16,"@id":"StartPage#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27296,"/size":32,"@id":"__imp_load_GetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31920,"/size":32,"@id":"__imp_load_GetProcessSessionFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25744,"/size":32,"@id":"__imp_load_SaveDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37456,"/size":16,"@id":"DeviceCapabilitiesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":80,"@id":"LineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57424,"/size":16,"@id":"NtGdiQueryFontAssocInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17712,"/size":64,"@id":"SetROP2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21808,"/size":32,"@id":"__imp_load_GetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24544,"/size":32,"@id":"__imp_load_GetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35984,"/size":32,"@id":"__imp_load_NtGdiDdGetMoCompFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46064,"/size":32,"@id":"__imp_load_NtGdiGetCharWidthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48464,"/size":32,"@id":"__imp_load_NtGdiHT_Get8BPPMaskPalette"}
