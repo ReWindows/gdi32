@@ -4,7 +4,7 @@
 {"/rva":335872,"/size":0,"/vaddr":6442786816,"@id":"D3DKMTEnumAdapters2"}
 {"/rva":480288,"/size":1792,"/vaddr":6442931232,"@id":"DdGetDriverInfo"}
 {"/rva":90852,"/size":412,"/vaddr":6442541796,"@id":"EnumFontsInternalW"}
-{"/rva":604512,"/size":160,"/vaddr":6443055456,"@id":"GdiConvertMetaFilePict"}
+{"/rva":604528,"/size":160,"/vaddr":6443055472,"@id":"GdiConvertMetaFilePict"}
 {"/rva":486544,"/size":16,"/vaddr":6442937488,"@id":"GdiEntry6"}
 {"/rva":339904,"/size":0,"/vaddr":6442790848,"@id":"GetNumberOfPhysicalMonitors"}
 {"/rva":333360,"/size":0,"/vaddr":6442784304,"@id":"NtDCompositionCapturePointer"}

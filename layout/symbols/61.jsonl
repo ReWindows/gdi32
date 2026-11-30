@@ -1,6 +1,6 @@
 {"/rva":1266304,"/size":0,"/vaddr":6443717248,"@id":"??_C@_0N@PAFBGHDE@Myanmar?5Text?$AA@"}
 {"/rva":305852,"/size":0,"/vaddr":6442756796,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
-{"/rva":624940,"/size":48,"/vaddr":6443075884,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/rva":624956,"/size":48,"/vaddr":6443075900,"@id":"?IsBenignHyphen@@YA_NG@Z"}
 {"/rva":335840,"/size":0,"/vaddr":6442786784,"@id":"D3DKMTDestroySynchronizationObject"}
 {"/rva":336576,"/size":0,"/vaddr":6442787520,"@id":"D3DKMTOpenResourceFromNtHandle"}
 {"/rva":526256,"/size":0,"/vaddr":6442977200,"@id":"DwmGetDirtyRgn"}
