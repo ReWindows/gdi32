@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101924,"/size":638,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128644,"/size":108,"@id":"CBImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351264,"/size":32,"@id":"D3DKMTOfferAllocations"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498144,"/size":48,"@id":"DdCanCreateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498112,"/size":48,"@id":"DdCanCreateSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266392,"/size":152,"@id":"EnumFontsInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155872,"/size":880,"@id":"ExtSelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544032,"/size":112,"@id":"GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543968,"/size":112,"@id":"GetDCBrushColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362368,"/size":32,"@id":"NtUserAddClipboardFormatListener"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362880,"/size":32,"@id":"NtUserChildWindowFromPointEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336800,"/size":32,"@id":"NtUserSetWindowPos"}

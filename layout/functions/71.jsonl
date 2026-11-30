@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15600,"/size":119,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634816,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634864,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350688,"/size":32,"@id":"D3DKMTGetRuntimeData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350816,"/size":32,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502128,"/size":48,"@id":"DdGetMoCompBuffInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502096,"/size":48,"@id":"DdGetMoCompBuffInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305100,"/size":100,"@id":"FindPrinterHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347008,"/size":32,"@id":"NtDesktopCaptureBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356800,"/size":32,"@id":"NtGdiEudcLoadUnloadLink"}

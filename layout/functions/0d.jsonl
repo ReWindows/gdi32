@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":672960,"/size":80,"@id":"?NumFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673008,"/size":80,"@id":"?NumFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116208,"/size":3001,"@id":"?UnicodeBidiAlgorithm@@YAJPEB_WPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUtag_SCRIPT_ITEM@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636400,"/size":80,"@id":"?bPlay@MRSETARCDIRECTION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636448,"/size":80,"@id":"?bPlay@MRSETARCDIRECTION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347936,"/size":32,"@id":"CreateBitmapFromDxSurface2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328752,"/size":48,"@id":"CreateSessionMappedDIBSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349312,"/size":32,"@id":"D3DKMTCloseAdapter"}

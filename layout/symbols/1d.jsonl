@@ -4,13 +4,13 @@
 {"/rva":299088,"/size":456,"/vaddr":6442750032,"@id":"GdiEndPageEMF"}
 {"/rva":334256,"/size":16,"/vaddr":6442785200,"@id":"GdiPlayScript"}
 {"/rva":289712,"/size":28,"/vaddr":6442740656,"@id":"GetTextExtentPointW"}
-{"/rva":524016,"/size":420,"/vaddr":6442974960,"@id":"IcmEnableForCompatibleDC"}
+{"/rva":523984,"/size":420,"/vaddr":6442974928,"@id":"IcmEnableForCompatibleDC"}
 {"/procedure_size":94,"/rva":165792,"/size":94,"/vaddr":6442616736,"@id":"MRMETAFILE::bPlay"}
 {"/rva":338752,"/size":0,"/vaddr":6442789696,"@id":"NtGdiDrawStream"}
 {"/rva":358912,"/size":0,"/vaddr":6442809856,"@id":"NtGdiHT_Get8BPPFormatPalette"}
 {"/rva":363936,"/size":0,"/vaddr":6442814880,"@id":"NtUserEnableChildWindowDpiMessage"}
-{"/rva":655120,"/size":288,"/vaddr":6443106064,"@id":"ScriptStringValidate"}
-{"/rva":572176,"/size":224,"/vaddr":6443023120,"@id":"SetPixelFormat"}
+{"/rva":655168,"/size":288,"/vaddr":6443106112,"@id":"ScriptStringValidate"}
+{"/rva":572144,"/size":224,"/vaddr":6443023088,"@id":"SetPixelFormat"}
 {"/rva":350912,"/size":32,"/vaddr":6442801856,"@id":"ZwGdiDdDDILock"}
 {"/rva":365440,"/size":32,"/vaddr":6442816384,"@id":"ZwUserGetPointerDeviceProperties"}
 {"/rva":369472,"/size":32,"/vaddr":6442820416,"@id":"ZwUserSetCoreWindowPartner"}

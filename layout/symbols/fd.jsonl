@@ -1,11 +1,11 @@
 {"/rva":875320,"/size":0,"/vaddr":6443326264,"@id":"??_C@_0BF@JOOMDNJJ@WcsOpenColorProfileW?$AA@"}
-{"/rva":624384,"/size":96,"/vaddr":6443075328,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":624528,"/size":96,"/vaddr":6443075472,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":318608,"/size":80,"/vaddr":6442769552,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":732440,"/size":940,"/vaddr":6443183384,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/rva":733000,"/size":940,"/vaddr":6443183944,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
 {"/rva":349856,"/size":0,"/vaddr":6442800800,"@id":"D3DKMTDestroyDCFromMemory"}
 {"/rva":120144,"/size":1184,"/vaddr":6442571088,"@id":"DeleteObject"}
 {"/rva":1357368,"/size":0,"/vaddr":6443808312,"@id":"GUID_D3DCallbacks3"}
-{"/rva":504272,"/size":1712,"/vaddr":6442955216,"@id":"GdiEntry2"}
+{"/rva":504240,"/size":1712,"/vaddr":6442955184,"@id":"GdiEntry2"}
 {"/procedure_size":353,"/rva":91088,"/size":353,"/vaddr":6442542032,"@id":"LoadHebrewShapingTables"}
 {"/rva":164272,"/size":544,"/vaddr":6442615216,"@id":"LpkGetTextExtentExPoint"}
 {"/procedure_size":99,"/rva":22152,"/size":99,"/vaddr":6442473096,"@id":"MemoryBuffer<ShapingLibraryInternal::tag_OtlShapeInfo>::Release"}

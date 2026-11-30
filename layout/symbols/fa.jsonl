@@ -19,5 +19,5 @@
 {"/rva":335936,"/size":32,"/vaddr":6442786880,"@id":"ZwGdiGetCharSet"}
 {"/rva":339392,"/size":32,"/vaddr":6442790336,"@id":"ZwUserCreateWindowEx"}
 {"/rva":369536,"/size":32,"/vaddr":6442820480,"@id":"ZwUserSetDisplayAutoRotationPreferences"}
-{"/rva":576268,"/size":176,"/vaddr":6443027212,"@id":"bSetUpUnicodeStringDBCS"}
+{"/rva":576236,"/size":176,"/vaddr":6443027180,"@id":"bSetUpUnicodeStringDBCS"}
 {"/rva":121328,"/size":80,"/vaddr":6442572272,"@id":"vFreeCFONTCrit"}

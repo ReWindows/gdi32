@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":289448,"/size":258,"@id":"?NumGdipLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121408,"/size":92,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165904,"/size":114,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503264,"/size":32,"@id":"DvpGetVideoPortField"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590576,"/size":64,"@id":"EngDeleteSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503232,"/size":32,"@id":"DvpGetVideoPortField"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590544,"/size":64,"@id":"EngDeleteSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266544,"/size":84,"@id":"EnumFontFamiliesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519508,"/size":76,"@id":"GetFileNameFromPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617552,"/size":92,"@id":"MF_SetFontXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519476,"/size":76,"@id":"GetFileNameFromPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617600,"/size":92,"@id":"MF_SetFontXform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358400,"/size":32,"@id":"NtGdiGetPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139248,"/size":1008,"@id":"SelectObject"}

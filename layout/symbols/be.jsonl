@@ -4,7 +4,7 @@
 {"/rva":879776,"/size":0,"/vaddr":6443330720,"@id":"?pccUnicodeClass@@3QBQEBQEBFB"}
 {"/procedure_size":270,"/rva":87760,"/size":270,"/vaddr":6442538704,"@id":"BuildThaiFSM"}
 {"/rva":115680,"/size":128,"/vaddr":6442566624,"@id":"GdiInitializeLanguagePack"}
-{"/rva":493552,"/size":0,"/vaddr":6442944496,"@id":"GetKerningPairs"}
+{"/rva":493520,"/size":0,"/vaddr":6442944464,"@id":"GetKerningPairs"}
 {"/rva":95248,"/size":104,"/vaddr":6442546192,"@id":"GetTextCharacterExtra"}
 {"/rva":355392,"/size":0,"/vaddr":6442806336,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
 {"/rva":339296,"/size":0,"/vaddr":6442790240,"@id":"NtGdiGetDCPoint"}

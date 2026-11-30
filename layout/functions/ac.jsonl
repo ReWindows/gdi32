@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":818656,"/size":212,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818704,"/size":212,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123696,"/size":64,"@id":"?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347584,"/size":32,"@id":"CLIPOBJ_cEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59312,"/size":192,"@id":"CreateEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349056,"/size":32,"@id":"D3DKMTChangeVideoMemoryReservation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350368,"/size":32,"@id":"D3DKMTGetContextSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613180,"/size":660,"@id":"MF_GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613228,"/size":660,"@id":"MF_GdiComment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341312,"/size":32,"@id":"NtUserGetAncestor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340960,"/size":32,"@id":"NtUserOpenDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337408,"/size":32,"@id":"NtUserRegisterWindowMessage"}

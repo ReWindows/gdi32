@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30176,"/size":188,"@id":"?AssignGlyphTypes@@YAJPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765384,"/size":272,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765944,"/size":272,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46216,"/size":232,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668336,"/size":128,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668384,"/size":128,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322528,"/size":96,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353024,"/size":32,"@id":"D3DKMTSetVidPnSourceOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151316,"/size":380,"@id":"InternalTextOut"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":364320,"/size":32,"@id":"NtUserGetCaretPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366944,"/size":32,"@id":"NtUserInjectKeyboardInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333840,"/size":208,"@id":"RectInRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655440,"/size":32,"@id":"ScriptString_pSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655488,"/size":32,"@id":"ScriptString_pSize"}

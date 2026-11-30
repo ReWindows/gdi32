@@ -6,9 +6,9 @@
 {"/rva":168060,"/size":1052,"/vaddr":6442619004,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
 {"/rva":188424,"/size":112,"/vaddr":6442639368,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
 {"/rva":1469144,"/size":0,"/vaddr":6443920088,"@id":"?pSpecial@@3PEAEEA"}
-{"/rva":506832,"/size":16,"/vaddr":6442957776,"@id":"AddFontResourceA"}
-{"/rva":640340,"/size":48,"/vaddr":6443091284,"@id":"CreateCompatibleDCAdvanced"}
-{"/rva":612096,"/size":300,"/vaddr":6443063040,"@id":"MF_DoTransparentBlt"}
+{"/rva":506800,"/size":16,"/vaddr":6442957744,"@id":"AddFontResourceA"}
+{"/rva":640388,"/size":48,"/vaddr":6443091332,"@id":"CreateCompatibleDCAdvanced"}
+{"/rva":612144,"/size":300,"/vaddr":6443063088,"@id":"MF_DoTransparentBlt"}
 {"/rva":338464,"/size":0,"/vaddr":6442789408,"@id":"NtUserGetKeyboardLayoutList"}
 {"/rva":369792,"/size":0,"/vaddr":6442820736,"@id":"NtUserSetImeOwnerWindow"}
 {"/rva":357088,"/size":32,"/vaddr":6442808032,"@id":"ZwGdiFONTOBJ_vGetInfo"}

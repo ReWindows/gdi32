@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":673984,"/size":112,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674032,"/size":112,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82932,"/size":240,"@id":"?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352000,"/size":32,"@id":"D3DKMTPresentMultiPlaneOverlay2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354496,"/size":32,"@id":"DdEntry44"}
@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257776,"/size":216,"@id":"EditIchToXY"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355968,"/size":32,"@id":"EngCreateBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326192,"/size":184,"@id":"GdiAddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491248,"/size":32,"@id":"GetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491216,"/size":32,"@id":"GetCharABCWidthsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364608,"/size":32,"@id":"NtUserGetDesktopID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370464,"/size":32,"@id":"NtUserSetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655472,"/size":352,"@id":"ScriptGetFontAlternateGlyphs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655520,"/size":352,"@id":"ScriptGetFontAlternateGlyphs"}

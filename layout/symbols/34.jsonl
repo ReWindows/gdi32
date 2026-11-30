@@ -1,6 +1,6 @@
-{"/rva":601668,"/size":476,"/vaddr":6443052612,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/rva":601708,"/size":476,"/vaddr":6443052652,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
 {"/rva":272352,"/size":272,"/vaddr":6442723296,"@id":"BitBlt"}
-{"/rva":539472,"/size":268,"/vaddr":6442990416,"@id":"IcmTranslatePaletteEntry"}
+{"/rva":539440,"/size":268,"/vaddr":6442990384,"@id":"IcmTranslatePaletteEntry"}
 {"/rva":349568,"/size":0,"/vaddr":6442800512,"@id":"NtGdiDdDDICreateKeyedMutex2"}
 {"/rva":350048,"/size":0,"/vaddr":6442800992,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
 {"/rva":342656,"/size":0,"/vaddr":6442793600,"@id":"NtGdiGetTransform"}

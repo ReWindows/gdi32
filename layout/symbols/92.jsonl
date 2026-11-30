@@ -1,10 +1,10 @@
 {"/rva":874712,"/size":0,"/vaddr":6443325656,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv?$AA?$AA@"}
-{"/rva":804852,"/size":620,"/vaddr":6443255796,"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":805412,"/size":620,"/vaddr":6443256356,"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/rva":164876,"/size":0,"/vaddr":6442615820,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":352384,"/size":0,"/vaddr":6442803328,"@id":"D3DKMTReleaseKeyedMutex"}
 {"/rva":348224,"/size":0,"/vaddr":6442799168,"@id":"DdEntry1"}
 {"/rva":289056,"/size":112,"/vaddr":6442740000,"@id":"GetWindowOrgEx"}
-{"/rva":565696,"/size":240,"/vaddr":6443016640,"@id":"InvertRgn"}
+{"/rva":565664,"/size":240,"/vaddr":6443016608,"@id":"InvertRgn"}
 {"/procedure_size":348,"/rva":227936,"/size":348,"/vaddr":6442678880,"@id":"ScaleAndReorderOtlPlaceGlyphs"}
 {"/rva":361632,"/size":32,"/vaddr":6442812576,"@id":"ZwQueryCompositionSurfaceRenderingRealization"}
 {"/rva":362080,"/size":32,"/vaddr":6442813024,"@id":"ZwTokenManagerDeleteOutstandingDirectFlipTokens"}

@@ -1,14 +1,14 @@
 {"/rva":45144,"/size":216,"/vaddr":6442496088,"@id":"??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z"}
 {"/rva":187220,"/size":40,"/vaddr":6442638164,"@id":"??0otlLookupFormat@@QEAA@PEBE0@Z"}
 {"/rva":1283136,"/size":0,"/vaddr":6443734080,"@id":"??_C@_07PHBJJFBH@Kartika?$AA@"}
-{"/rva":724408,"/size":552,"/vaddr":6443175352,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
+{"/rva":724820,"/size":552,"/vaddr":6443175764,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/rva":158488,"/size":0,"/vaddr":6442609432,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
 {"/rva":285916,"/size":164,"/vaddr":6442736860,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":138048,"/size":0,"/vaddr":6442588992,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":826188,"/size":140,"/vaddr":6443277132,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
+{"/rva":826236,"/size":140,"/vaddr":6443277180,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
 {"/procedure_size":214,"/rva":210704,"/size":214,"/vaddr":6442661648,"@id":"COtlsClient::Release"}
 {"/procedure_size":256,"/rva":213024,"/size":256,"/vaddr":6442663968,"@id":"CUspShapingFont::GetDefaultGlyphs"}
-{"/rva":558304,"/size":32,"/vaddr":6443009248,"@id":"CreateEllipticRgnIndirect"}
+{"/rva":558272,"/size":32,"/vaddr":6443009216,"@id":"CreateEllipticRgnIndirect"}
 {"/rva":353920,"/size":0,"/vaddr":6442804864,"@id":"DdEntry28"}
 {"/rva":354240,"/size":0,"/vaddr":6442805184,"@id":"DdEntry36"}
 {"/rva":356192,"/size":0,"/vaddr":6442807136,"@id":"EngDeletePath"}
@@ -22,6 +22,6 @@
 {"/rva":371776,"/size":0,"/vaddr":6442822720,"@id":"NtVisualCaptureBits"}
 {"/rva":1469124,"/size":0,"/vaddr":6443920068,"@id":"__@@_PchSym_@00@drmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
 {"/rva":832800,"/size":0,"/vaddr":6443283744,"@id":"__imp_NtQueryInformationProcess"}
-{"/procedure_size":428,"/rva":512180,"/size":428,"/vaddr":6442963124,"@id":"bVerifyFOT"}
+{"/procedure_size":428,"/rva":512148,"/size":428,"/vaddr":6442963092,"@id":"bVerifyFOT"}
 {"/rva":1458640,"/size":0,"/vaddr":6443909584,"@id":"fFontAssocStatus"}
 {"/rva":1455196,"/size":0,"/vaddr":6443906140,"@id":"guintAcp"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212960,"/size":64,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792452,"/size":60,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793012,"/size":60,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348832,"/size":32,"@id":"DdEntry18"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355808,"/size":32,"@id":"EngAssociateSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274064,"/size":272,"@id":"GdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307244,"/size":108,"@id":"IcmReleaseCachedColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617644,"/size":1432,"@id":"MF_SetICMProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617692,"/size":1432,"@id":"MF_SetICMProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146368,"/size":256,"@id":"MoveToEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338016,"/size":32,"@id":"NtUserEnumDisplayMonitors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364192,"/size":32,"@id":"NtUserFrostCrashedWindow"}

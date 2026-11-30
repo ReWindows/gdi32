@@ -1,11 +1,11 @@
-{"/rva":724252,"/size":156,"/vaddr":6443175196,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
-{"/rva":726540,"/size":60,"/vaddr":6443177484,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/rva":628000,"/size":0,"/vaddr":6443078944,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":809560,"/size":156,"/vaddr":6443260504,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
+{"/rva":727100,"/size":60,"/vaddr":6443178044,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/rva":624128,"/size":0,"/vaddr":6443075072,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":274336,"/size":36,"/vaddr":6442725280,"@id":"CreateICW"}
 {"/rva":282256,"/size":256,"/vaddr":6442733200,"@id":"D3DKMTRegisterTrimNotification"}
 {"/procedure_size":537,"/rva":305572,"/size":537,"/vaddr":6442756516,"@id":"DuplicateDriverInfo5W"}
 {"/rva":60176,"/size":56,"/vaddr":6442511120,"@id":"GetPixelFormat"}
-{"/rva":555068,"/size":264,"/vaddr":6443006012,"@id":"MF16_TextOut"}
+{"/rva":555036,"/size":264,"/vaddr":6443005980,"@id":"MF16_TextOut"}
 {"/rva":350528,"/size":0,"/vaddr":6442801472,"@id":"NtGdiDdDDIGetOverlayState"}
 {"/rva":350720,"/size":0,"/vaddr":6442801664,"@id":"NtGdiDdDDIGetScanLine"}
 {"/rva":353888,"/size":0,"/vaddr":6442804832,"@id":"NtGdiDdFlipToGDISurface"}

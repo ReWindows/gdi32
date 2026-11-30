@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":310736,"/size":186,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316320,"/size":204,"@id":"CreateTempSpoolFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341856,"/size":32,"@id":"DdEntry19"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650160,"/size":204,"@id":"GdiArtificialDecrementDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650208,"/size":204,"@id":"GdiArtificialDecrementDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323680,"/size":304,"@id":"GdiDeleteSpoolFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331484,"/size":864,"@id":"GetTextExtentPointAInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358240,"/size":32,"@id":"NtGdiGetMonitorID"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":371392,"/size":32,"@id":"NtUserUpdatePerUserSystemParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154864,"/size":880,"@id":"RestoreDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69056,"/size":368,"@id":"SetViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728288,"/size":151,"@id":"ag_action_11_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728848,"/size":151,"@id":"ag_action_11_proc"}

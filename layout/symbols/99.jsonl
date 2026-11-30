@@ -2,7 +2,7 @@
 {"/rva":182652,"/size":84,"/vaddr":6442633596,"@id":"??0otlMultiSubTable@@QEAA@PEBE0@Z"}
 {"/rva":875184,"/size":0,"/vaddr":6443326128,"@id":"??_C@_0BG@OLHGGDPH@GetColorProfileHeader?$AA@"}
 {"/procedure_size":837,"/rva":112960,"/size":837,"/vaddr":6442563904,"@id":"CacheFontLinkingData"}
-{"/rva":502592,"/size":32,"/vaddr":6442953536,"@id":"DdSetColorKey"}
+{"/rva":502560,"/size":32,"/vaddr":6442953504,"@id":"DdSetColorKey"}
 {"/rva":344800,"/size":0,"/vaddr":6442795744,"@id":"NtBindCompositionSurface"}
 {"/rva":339712,"/size":0,"/vaddr":6442790656,"@id":"NtGdiGetTextFaceW"}
 {"/rva":337248,"/size":0,"/vaddr":6442788192,"@id":"NtUserCreateCaret"}

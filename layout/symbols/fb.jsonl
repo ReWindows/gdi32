@@ -1,8 +1,8 @@
 {"/rva":28528,"/size":72,"/vaddr":6442479472,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
 {"/rva":324928,"/size":80,"/vaddr":6442775872,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
 {"/procedure_size":288,"/rva":96696,"/size":288,"/vaddr":6442547640,"@id":"CopySurrogatePlaneListFromRegKey"}
-{"/rva":497888,"/size":32,"/vaddr":6442948832,"@id":"DdAddAttachedSurface"}
-{"/rva":517120,"/size":160,"/vaddr":6442968064,"@id":"EnumICMProfilesW"}
+{"/rva":497856,"/size":32,"/vaddr":6442948800,"@id":"DdAddAttachedSurface"}
+{"/rva":517088,"/size":160,"/vaddr":6442968032,"@id":"EnumICMProfilesW"}
 {"/rva":489552,"/size":0,"/vaddr":6442940496,"@id":"GetBitmapAttributes"}
 {"/rva":352864,"/size":0,"/vaddr":6442803808,"@id":"NtGdiDdDDISetQueuedLimit"}
 {"/rva":337696,"/size":0,"/vaddr":6442788640,"@id":"NtGdiGetRegionData"}
@@ -11,7 +11,7 @@
 {"/rva":360416,"/size":0,"/vaddr":6442811360,"@id":"NtGdiSetLinkedUFIs"}
 {"/rva":368096,"/size":0,"/vaddr":6442819040,"@id":"NtUserPromotePointer"}
 {"/procedure_size":313,"/rva":250208,"/size":313,"/vaddr":6442701152,"@id":"SetInputBuffers"}
-{"/rva":543532,"/size":108,"/vaddr":6442994476,"@id":"StringCchCopyA"}
+{"/rva":543500,"/size":108,"/vaddr":6442994444,"@id":"StringCchCopyA"}
 {"/rva":349728,"/size":32,"/vaddr":6442800672,"@id":"ZwGdiDdDDICreateSynchronizationObject"}
 {"/rva":353536,"/size":32,"/vaddr":6442804480,"@id":"ZwGdiDdDDIWaitForSynchronizationObject"}
 {"/rva":354816,"/size":32,"/vaddr":6442805760,"@id":"ZwGdiDeleteColorTransform"}

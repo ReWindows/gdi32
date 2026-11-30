@@ -6,7 +6,7 @@
 {"/rva":350656,"/size":0,"/vaddr":6442801600,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
 {"/rva":291824,"/size":192,"/vaddr":6442742768,"@id":"EditCreate"}
 {"/rva":356928,"/size":0,"/vaddr":6442807872,"@id":"FONTOBJ_pQueryGlyphAttrs"}
-{"/rva":492544,"/size":80,"/vaddr":6442943488,"@id":"GetETM"}
+{"/rva":492512,"/size":80,"/vaddr":6442943456,"@id":"GetETM"}
 {"/rva":278864,"/size":192,"/vaddr":6442729808,"@id":"GetObjectW"}
 {"/rva":343296,"/size":0,"/vaddr":6442794240,"@id":"NtGdiCombineTransform"}
 {"/rva":350016,"/size":0,"/vaddr":6442800960,"@id":"NtGdiDdDDIDestroyPagingQueue"}

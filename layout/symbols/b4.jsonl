@@ -1,14 +1,14 @@
 {"/rva":184324,"/size":52,"/vaddr":6442635268,"@id":"??0MkMkPosSubTable@@QEAA@PEBE0@Z"}
-{"/rva":738096,"/size":196,"/vaddr":6443189040,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/rva":738656,"/size":196,"/vaddr":6443189600,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
 {"/rva":52524,"/size":0,"/vaddr":6442503468,"@id":"?GetSyllable@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAVCShapingString@@GAEAUSylAttributes@1@@Z"}
-{"/rva":795048,"/size":132,"/vaddr":6443245992,"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
-{"/rva":599260,"/size":256,"/vaddr":6443050204,"@id":"?bCommit@MDC@@QEAAHAEAUtagENHMETARECORD@@IPEAUtagPALETTEENTRY@@@Z"}
+{"/rva":795608,"/size":132,"/vaddr":6443246552,"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
+{"/rva":599300,"/size":256,"/vaddr":6443050244,"@id":"?bCommit@MDC@@QEAAHAEAUtagENHMETARECORD@@IPEAUtagPALETTEENTRY@@@Z"}
 {"/rva":262112,"/size":144,"/vaddr":6442713056,"@id":"?bPlay@MRCREATEBRUSHINDIRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1298272,"/size":0,"/vaddr":6443749216,"@id":"?cdmTable@@3QBUCDMTABLETAG@@B"}
 {"/rva":352320,"/size":0,"/vaddr":6442803264,"@id":"D3DKMTReclaimAllocations"}
 {"/rva":348608,"/size":0,"/vaddr":6442799552,"@id":"DdEntry9"}
-{"/rva":591200,"/size":64,"/vaddr":6443042144,"@id":"EngWideCharToMultiByte"}
-{"/rva":610048,"/size":280,"/vaddr":6443060992,"@id":"MF_CreateColorSpaceW"}
+{"/rva":591168,"/size":64,"/vaddr":6443042112,"@id":"EngWideCharToMultiByte"}
+{"/rva":610096,"/size":280,"/vaddr":6443061040,"@id":"MF_CreateColorSpaceW"}
 {"/rva":358752,"/size":0,"/vaddr":6442809696,"@id":"NtGdiGetUFI"}
 {"/rva":368384,"/size":0,"/vaddr":6442819328,"@id":"NtUserRegisterDManipHook"}
 {"/rva":341280,"/size":32,"/vaddr":6442792224,"@id":"ZwGdiCreatePatternBrushInternal"}
@@ -22,5 +22,5 @@
 {"/rva":338816,"/size":32,"/vaddr":6442789760,"@id":"ZwUserGetWindowDC"}
 {"/rva":367424,"/size":32,"/vaddr":6442818368,"@id":"ZwUserLockWindowStation"}
 {"/rva":1377616,"/size":0,"/vaddr":6443828560,"@id":"__xmm@00000005000000020000000300000000"}
-{"/rva":583052,"/size":432,"/vaddr":6443033996,"@id":"bAddGlyphIndices"}
+{"/rva":583020,"/size":432,"/vaddr":6443033964,"@id":"bAddGlyphIndices"}
 {"/rva":1458152,"/size":0,"/vaddr":6443909096,"@id":"fpCloseColorProfile"}

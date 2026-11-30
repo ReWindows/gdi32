@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37504,"/size":92,"@id":"??0otlMarkArray@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38040,"/size":497,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751076,"/size":268,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751636,"/size":268,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87652,"/size":108,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749988,"/size":380,"@id":"?RotateGlyphClustersSideways@@YAX_NJJPEBGPEAJPEBJ33PEAUSHAPING_GLYPHOFFSET@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750548,"/size":380,"@id":"?RotateGlyphClustersSideways@@YAX_NJJPEBGPEAJPEBJ33PEAUSHAPING_GLYPHOFFSET@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264704,"/size":432,"@id":"D3DKMTCreateAllocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349664,"/size":32,"@id":"D3DKMTCreatePagingQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351584,"/size":32,"@id":"D3DKMTOpenSyncObjectFromNtHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358368,"/size":32,"@id":"NtGdiGetObjectBitmapHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336512,"/size":32,"@id":"NtUserKillTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369440,"/size":32,"@id":"NtUserSetCoreWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559712,"/size":128,"@id":"ResetDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559680,"/size":128,"@id":"ResetDCA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277940,"/size":644,"@id":"bFillWidthTableForGTE"}

@@ -6,7 +6,7 @@
 {"/rva":351392,"/size":0,"/vaddr":6442802336,"@id":"D3DKMTOpenKeyedMutex"}
 {"/rva":328960,"/size":16,"/vaddr":6442779904,"@id":"GdiSupportsFontChangeEvent"}
 {"/rva":291104,"/size":16,"/vaddr":6442742048,"@id":"GetNearestColor"}
-{"/rva":610628,"/size":300,"/vaddr":6443061572,"@id":"MF_DoBitBlt"}
+{"/rva":610676,"/size":300,"/vaddr":6443061620,"@id":"MF_DoBitBlt"}
 {"/rva":66596,"/size":156,"/vaddr":6442517540,"@id":"MF_SetD"}
 {"/rva":340704,"/size":0,"/vaddr":6442791648,"@id":"NtGdiCreateDIBitmapInternal"}
 {"/rva":367392,"/size":0,"/vaddr":6442818336,"@id":"NtUserLoadKeyboardLayoutEx"}
