@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":60461,"/size":18,"@id":"__imp_load_RemoveFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5504,"/size":80,"@id":"D3DKMTOpenAdapterFromHdc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37596,"/size":20,"@id":"__imp_load_EngUnicodeToMultiByteN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30140,"/size":20,"@id":"__imp_load_RemoveFontMemResourceEx"}

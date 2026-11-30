@@ -1,3 +1,7 @@
-{"/rva":76968,"/size":0,"/vaddr":6442527912,"@id":"??_C@_1BK@JHMIDBDI@?$AAO?$AAC?$AAF?$AAW?$AA_?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAd@"}
-{"/rva":70704,"/size":0,"/vaddr":6442521648,"@id":"??_C@_1O@LIONKMLA@?$AAS?$AAa?$AAv?$AAe?$AAD?$AAC@"}
-{"/rva":110736,"/size":0,"/vaddr":6442561680,"@id":"__imp_RestoreDC"}
+{"/rva":114899,"/size":0,"/vaddr":6442565843,"@id":"D3DKMTQueryResourceInfo"}
+{"/rva":35248,"/size":12,"/vaddr":6442486192,"@id":"NtGdiDdBlt"}
+{"/rva":153752,"/size":0,"/vaddr":6442604696,"@id":"__imp_EngWideCharToMultiByte"}
+{"/rva":154384,"/size":0,"/vaddr":6442605328,"@id":"__imp_GdiPlayEMF"}
+{"/rva":63344,"/size":0,"/vaddr":6442514288,"@id":"__imp_NtGdiGetRgnBox"}
+{"/rva":32812,"/size":20,"/vaddr":6442483756,"@id":"__imp_load_DwmHLsurfSetPresentFlags"}
+{"/rva":33548,"/size":20,"/vaddr":6442484492,"@id":"__imp_load_ModerncoreDeleteDC"}

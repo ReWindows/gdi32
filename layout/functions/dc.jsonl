@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":39088,"/size":12,"@id":"GdiEntry10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40796,"/size":20,"@id":"__imp_load_GdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42332,"/size":20,"@id":"__imp_load_GetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14256,"/size":224,"@id":"pldcGet"}

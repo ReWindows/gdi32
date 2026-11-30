@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":58916,"/size":18,"@id":"__imp_load_LineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44144,"/size":12,"@id":"StrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44272,"/size":12,"@id":"WidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41468,"/size":20,"@id":"__imp_load_GetColorAdjustment"}

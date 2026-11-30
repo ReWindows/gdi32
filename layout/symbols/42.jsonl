@@ -1,5 +1,10 @@
-{"/rva":73144,"/size":0,"/vaddr":6442524088,"@id":"??_C@_1CI@DLBIPCF@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAF?$AAo?$AAn?$AAt?$AAI?$AAn?$AAd?$AAi?$AAr@"}
-{"/rva":35088,"/size":256,"/vaddr":6442486032,"@id":"GetKerningPairsW_Forwarder"}
-{"/rva":61196,"/size":0,"/vaddr":6442512140,"@id":"IsCloseEnhMetaFilePresent"}
-{"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"SetDCPenColor_Stub"}
-{"/rva":53392,"/size":0,"/vaddr":6442504336,"@id":"StartPage"}
+{"/rva":54496,"/size":80,"/vaddr":6442505440,"@id":"CreateEllipticRgnIndirectStub"}
+{"/rva":36688,"/size":0,"/vaddr":6442487632,"@id":"DdEntry52"}
+{"/rva":21616,"/size":32,"/vaddr":6442472560,"@id":"GdiSetLastError"}
+{"/rva":25712,"/size":0,"/vaddr":6442476656,"@id":"GetCOPPCompatibleOPMInformation"}
+{"/rva":31608,"/size":0,"/vaddr":6442482552,"@id":"IsCloseEnhMetaFilePresent"}
+{"/rva":130950,"/size":0,"/vaddr":6442581894,"@id":"ScriptStringGetLogicalWidths"}
+{"/rva":43984,"/size":12,"/vaddr":6442494928,"@id":"SetSystemPaletteUse"}
+{"/rva":23088,"/size":80,"/vaddr":6442474032,"@id":"StartPage"}
+{"/rva":155360,"/size":0,"/vaddr":6442606304,"@id":"__imp_UnloadNetworkFonts"}
+{"/rva":156064,"/size":0,"/vaddr":6442607008,"@id":"ext-ms-win-gdi-wcs-l1-1-0_NULL_THUNK_DATA_DLA"}

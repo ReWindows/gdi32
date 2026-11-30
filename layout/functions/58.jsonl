@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53840,"/size":224,"@id":"EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23792,"/size":80,"@id":"EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38837,"/size":27,"@id":"__imp_load_GdiDeleteLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40476,"/size":20,"@id":"__imp_load_GdiQueryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42140,"/size":20,"@id":"__imp_load_GetMetaFileA"}
