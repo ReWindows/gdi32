@@ -1,4 +1,4 @@
 {"/rva":17808,"/size":0,"/vaddr":6442468752,"@id":"PlgBlt"}
-{"/rva":99756,"/size":0,"/vaddr":6442550700,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
+{"/rva":99836,"/size":0,"/vaddr":6442550780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
 {"/rva":56472,"/size":139,"/vaddr":6442507416,"@id":"__imp_load_CreateDCA"}
-{"/rva":88712,"/size":0,"/vaddr":6442539656,"@id":"ext-ms-win-gdi-metafile-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":88792,"/size":0,"/vaddr":6442539736,"@id":"ext-ms-win-gdi-metafile-l1-1-1_NULL_THUNK_DATA_DLN"}

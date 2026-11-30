@@ -1,6 +1,6 @@
 {"/rva":4672,"/size":0,"/vaddr":6442455616,"@id":"GetClipRgn"}
 {"/rva":39152,"/size":0,"/vaddr":6442490096,"@id":"GetFontUnicodeRanges"}
 {"/rva":59684,"/size":84,"/vaddr":6442510628,"@id":"IsTranslateCharsetInfoPresent"}
-{"/rva":66632,"/size":0,"/vaddr":6442517576,"@id":"__guard_fids_table"}
+{"/rva":66660,"/size":0,"/vaddr":6442517604,"@id":"__guard_fids_table"}
 {"/rva":111480,"/size":0,"/vaddr":6442562424,"@id":"__imp_GetGlyphOutlineW"}
 {"/rva":57271,"/size":139,"/vaddr":6442508215,"@id":"__imp_load_EnumObjects"}

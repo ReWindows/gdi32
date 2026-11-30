@@ -3,6 +3,6 @@
 {"/rva":55960,"/size":0,"/vaddr":6442506904,"@id":"IsExcludeClipRectPresent"}
 {"/rva":57904,"/size":0,"/vaddr":6442508848,"@id":"IsOffsetViewportOrgExPresent"}
 {"/rva":61364,"/size":84,"/vaddr":6442512308,"@id":"IsSetMetaFileBitsExPresent"}
-{"/rva":86812,"/size":0,"/vaddr":6442537756,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/rva":86892,"/size":0,"/vaddr":6442537836,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":111288,"/size":0,"/vaddr":6442562232,"@id":"__imp_GdiGradientFill"}
 {"/rva":110592,"/size":0,"/vaddr":6442561536,"@id":"__imp_RectVisible"}

@@ -4,5 +4,5 @@
 {"/rva":112072,"/size":0,"/vaddr":6442563016,"@id":"__imp_ExtEscape"}
 {"/rva":60690,"/size":18,"/vaddr":6442511634,"@id":"__imp_load_EnumFontFamiliesA"}
 {"/rva":57626,"/size":18,"/vaddr":6442508570,"@id":"__imp_load_RealizePalette"}
-{"/rva":69856,"/size":0,"/vaddr":6442520800,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/rva":88488,"/size":0,"/vaddr":6442539432,"@id":"ext-ms-win-gdi-font-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":69888,"/size":0,"/vaddr":6442520832,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":88568,"/size":0,"/vaddr":6442539512,"@id":"ext-ms-win-gdi-font-l1-1-1_NULL_THUNK_DATA_DLN"}

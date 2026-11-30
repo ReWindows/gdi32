@@ -3,4 +3,4 @@
 {"/rva":26736,"/size":0,"/vaddr":6442477680,"@id":"SetBrushOrgEx"}
 {"/rva":112024,"/size":0,"/vaddr":6442562968,"@id":"__imp_CreateBitmapFromDxSurface2"}
 {"/rva":111984,"/size":0,"/vaddr":6442562928,"@id":"__imp_EndDoc"}
-{"/rva":68560,"/size":0,"/vaddr":6442519504,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_2_dll"}
+{"/rva":68592,"/size":0,"/vaddr":6442519536,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_2_dll"}

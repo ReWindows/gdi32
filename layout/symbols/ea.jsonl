@@ -1,9 +1,9 @@
-{"/rva":73048,"/size":0,"/vaddr":6442523992,"@id":"??_C@_1CC@DCFLHCOA@?$AAS?$AAe?$AAt?$AAD?$AAI?$AAB?$AAC?$AAo?$AAl?$AAo?$AAr?$AAT?$AAa?$AAb?$AAl@"}
+{"/rva":73080,"/size":0,"/vaddr":6442524024,"@id":"??_C@_1CC@DCFLHCOA@?$AAS?$AAe?$AAt?$AAD?$AAI?$AAB?$AAC?$AAo?$AAl?$AAo?$AAr?$AAT?$AAa?$AAb?$AAl@"}
 {"/rva":13392,"/size":0,"/vaddr":6442464336,"@id":"CreateBitmapIndirect"}
 {"/rva":9568,"/size":272,"/vaddr":6442460512,"@id":"GetClipBox_Forwarder"}
 {"/rva":64296,"/size":84,"/vaddr":6442515240,"@id":"IsStartPagePresent"}
 {"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"SetColorSpace"}
-{"/rva":86748,"/size":0,"/vaddr":6442537692,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":86828,"/size":0,"/vaddr":6442537772,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":104992,"/size":0,"/vaddr":6442555936,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_1_dll"}
 {"/rva":111712,"/size":0,"/vaddr":6442562656,"@id":"__imp_SetTextCharacterExtra"}
 {"/rva":56201,"/size":19,"/vaddr":6442507145,"@id":"__imp_load_RectVisible"}

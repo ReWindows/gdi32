@@ -6,5 +6,5 @@
 {"/rva":111144,"/size":0,"/vaddr":6442562088,"@id":"__imp_Polyline"}
 {"/rva":64083,"/size":18,"/vaddr":6442515027,"@id":"__imp_load_CreateRectRgnIndirect"}
 {"/rva":58808,"/size":18,"/vaddr":6442509752,"@id":"__imp_load_SetDIBits"}
-{"/rva":67968,"/size":0,"/vaddr":6442518912,"@id":"__sz_ext_ms_win_gdi_dc_create_l1_1_0_dll"}
+{"/rva":68000,"/size":0,"/vaddr":6442518944,"@id":"__sz_ext_ms_win_gdi_dc_create_l1_1_0_dll"}
 {"/rva":112016,"/size":0,"/vaddr":6442562960,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLA"}

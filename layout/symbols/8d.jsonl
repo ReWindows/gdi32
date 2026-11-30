@@ -2,4 +2,4 @@
 {"/rva":59684,"/size":0,"/vaddr":6442510628,"@id":"IsGetFontRealizationInfoPresent"}
 {"/rva":60425,"/size":18,"/vaddr":6442511369,"@id":"__imp_load_GetOutlineTextMetricsW"}
 {"/rva":55220,"/size":16,"/vaddr":6442506164,"@id":"_encoded_null"}
-{"/rva":92656,"/size":0,"/vaddr":6442543600,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":92736,"/size":0,"/vaddr":6442543680,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLB"}

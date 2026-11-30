@@ -1,11 +1,11 @@
-{"/rva":74144,"/size":0,"/vaddr":6442525088,"@id":"??_C@_1CM@ENHNEILE@?$AAG?$AAe?$AAt?$AAT?$AAe?$AAx?$AAt?$AAE?$AAx?$AAt?$AAe?$AAn?$AAt?$AAE?$AAx@"}
+{"/rva":74176,"/size":0,"/vaddr":6442525120,"@id":"??_C@_1CM@ENHNEILE@?$AAG?$AAe?$AAt?$AAT?$AAe?$AAx?$AAt?$AAE?$AAx?$AAt?$AAe?$AAn?$AAt?$AAE?$AAx@"}
 {"/rva":105064,"/size":0,"/vaddr":6442556008,"@id":"HotPatchSpareGlobal8"}
 {"/rva":18176,"/size":256,"/vaddr":6442469120,"@id":"SetBkColor_Forwarder"}
 {"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"UnrealizeObject"}
 {"/rva":111232,"/size":0,"/vaddr":6442562176,"@id":"__imp_CreateDIBitmap"}
 {"/rva":64276,"/size":20,"/vaddr":6442515220,"@id":"__imp_load_StartDocW"}
 {"/rva":55236,"/size":218,"/vaddr":6442506180,"@id":"__security_init_cookie"}
-{"/rva":68464,"/size":0,"/vaddr":6442519408,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/rva":68496,"/size":0,"/vaddr":6442519440,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":66456,"/size":0,"/vaddr":6442517400,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":87480,"/size":0,"/vaddr":6442538424,"@id":"ext-ms-win-gdi-clipping-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":88944,"/size":0,"/vaddr":6442539888,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":87560,"/size":0,"/vaddr":6442538504,"@id":"ext-ms-win-gdi-clipping-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":89024,"/size":0,"/vaddr":6442539968,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-1_NULL_THUNK_DATA_DLN"}

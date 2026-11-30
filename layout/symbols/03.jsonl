@@ -1,6 +1,6 @@
-{"/rva":74280,"/size":0,"/vaddr":6442525224,"@id":"??_C@_1BI@COAHFODE@?$AAE?$AAx?$AAt?$AAT?$AAe?$AAx?$AAt?$AAO?$AAu?$AAt?$AAW@"}
+{"/rva":74312,"/size":0,"/vaddr":6442525256,"@id":"??_C@_1BI@COAHFODE@?$AAE?$AAx?$AAt?$AAT?$AAe?$AAx?$AAt?$AAO?$AAu?$AAt?$AAW@"}
 {"/rva":57988,"/size":0,"/vaddr":6442508932,"@id":"IsCreateDIBPatternBrushPtPresent"}
 {"/rva":17536,"/size":0,"/vaddr":6442468480,"@id":"Rectangle"}
-{"/rva":86844,"/size":0,"/vaddr":6442537788,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_1_dll"}
-{"/rva":87356,"/size":0,"/vaddr":6442538300,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_1_dll"}
+{"/rva":86924,"/size":0,"/vaddr":6442537868,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_1_dll"}
+{"/rva":87436,"/size":0,"/vaddr":6442538380,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_1_dll"}
 {"/rva":59582,"/size":18,"/vaddr":6442510526,"@id":"__imp_load_SetBrushOrgEx"}

@@ -3,4 +3,4 @@
 {"/rva":104848,"/size":0,"/vaddr":6442555792,"@id":"__hmod__ext_ms_win_gdi_font_l1_1_2_dll"}
 {"/rva":111832,"/size":0,"/vaddr":6442562776,"@id":"__imp_EnumMetaFile"}
 {"/rva":111576,"/size":0,"/vaddr":6442562520,"@id":"__imp_GetCharWidthW"}
-{"/rva":70064,"/size":0,"/vaddr":6442521008,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_1_dll"}
+{"/rva":70096,"/size":0,"/vaddr":6442521040,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_1_dll"}

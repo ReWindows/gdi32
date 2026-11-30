@@ -1,6 +1,6 @@
 {"/rva":57012,"/size":0,"/vaddr":6442507956,"@id":"IsGetStockObjectPresent"}
 {"/rva":57736,"/size":0,"/vaddr":6442508680,"@id":"IsSetDIBitsPresent"}
-{"/rva":87132,"/size":0,"/vaddr":6442538076,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_metafile_l1_1_1_dll"}
+{"/rva":87212,"/size":0,"/vaddr":6442538156,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_metafile_l1_1_1_dll"}
 {"/rva":60479,"/size":18,"/vaddr":6442511423,"@id":"__imp_load_GetGlyphOutlineW"}
 {"/rva":60515,"/size":18,"/vaddr":6442511459,"@id":"__imp_load_GetTextColor"}
 {"/rva":102472,"/size":0,"/vaddr":6442553416,"@id":"__security_cookie_complement"}

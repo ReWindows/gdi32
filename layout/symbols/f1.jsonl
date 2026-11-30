@@ -2,4 +2,4 @@
 {"/rva":57736,"/size":0,"/vaddr":6442508680,"@id":"IsPolyBezierToPresent"}
 {"/rva":111264,"/size":0,"/vaddr":6442562208,"@id":"__imp_GetMapMode"}
 {"/rva":111120,"/size":0,"/vaddr":6442562064,"@id":"__imp_SetWindowOrgEx"}
-{"/rva":69728,"/size":0,"/vaddr":6442520672,"@id":"__sz_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
+{"/rva":69760,"/size":0,"/vaddr":6442520704,"@id":"__sz_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}

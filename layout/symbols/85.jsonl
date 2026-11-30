@@ -1,5 +1,5 @@
-{"/rva":76456,"/size":0,"/vaddr":6442527400,"@id":"??_C@_1BE@EFOAHKMG@?$AAG?$AAe?$AAt?$AAR?$AAg?$AAn?$AAB?$AAo?$AAx@"}
-{"/rva":70568,"/size":0,"/vaddr":6442521512,"@id":"??_C@_1CK@FPJCBDGI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":76488,"/size":0,"/vaddr":6442527432,"@id":"??_C@_1BE@EFOAHKMG@?$AAG?$AAe?$AAt?$AAR?$AAg?$AAn?$AAB?$AAo?$AAx@"}
+{"/rva":70600,"/size":0,"/vaddr":6442521544,"@id":"??_C@_1CK@FPJCBDGI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":48656,"/size":272,"/vaddr":6442499600,"@id":"CreateRectRgn_Forwarder"}
 {"/rva":15104,"/size":256,"/vaddr":6442466048,"@id":"GetBitmapBits_Forwarder"}
 {"/rva":44304,"/size":240,"/vaddr":6442495248,"@id":"GetEnhMetaFilePaletteEntries_Forwarder"}

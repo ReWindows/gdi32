@@ -1,7 +1,7 @@
 {"/rva":49968,"/size":0,"/vaddr":6442500912,"@id":"GetRgnBox"}
 {"/rva":57736,"/size":0,"/vaddr":6442508680,"@id":"IsSetGraphicsModePresent"}
 {"/rva":9840,"/size":0,"/vaddr":6442460784,"@id":"RealizePalette"}
-{"/rva":99676,"/size":0,"/vaddr":6442550620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":99756,"/size":0,"/vaddr":6442550700,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":60816,"/size":18,"/vaddr":6442511760,"@id":"__imp_load_GetTextAlign"}
 {"/rva":63885,"/size":18,"/vaddr":6442514829,"@id":"__imp_load_PtInRegion"}
-{"/rva":69184,"/size":0,"/vaddr":6442520128,"@id":"__sz_ext_ms_win_gdi_metafile_l1_1_0_dll"}
+{"/rva":69216,"/size":0,"/vaddr":6442520160,"@id":"__sz_ext_ms_win_gdi_metafile_l1_1_0_dll"}

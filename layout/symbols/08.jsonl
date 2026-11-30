@@ -2,4 +2,4 @@
 {"/rva":63300,"/size":84,"/vaddr":6442514244,"@id":"IsDeleteObjectPresent"}
 {"/rva":57736,"/size":0,"/vaddr":6442508680,"@id":"IsGdiFlushPresent"}
 {"/rva":62536,"/size":139,"/vaddr":6442513480,"@id":"__imp_load_EndGdiRendering"}
-{"/rva":68912,"/size":0,"/vaddr":6442519856,"@id":"__sz_ext_ms_win_gdi_font_l1_1_3_dll"}
+{"/rva":68944,"/size":0,"/vaddr":6442519888,"@id":"__sz_ext_ms_win_gdi_font_l1_1_3_dll"}

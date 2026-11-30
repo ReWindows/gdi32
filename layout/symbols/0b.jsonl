@@ -1,7 +1,7 @@
-{"/rva":74440,"/size":0,"/vaddr":6442525384,"@id":"??_C@_1CI@NHLKOHNA@?$AAG?$AAe?$AAt?$AAT?$AAe?$AAx?$AAt?$AAE?$AAx?$AAt?$AAe?$AAn?$AAt?$AAP?$AAo@"}
+{"/rva":74472,"/size":0,"/vaddr":6442525416,"@id":"??_C@_1CI@NHLKOHNA@?$AAG?$AAe?$AAt?$AAT?$AAe?$AAx?$AAt?$AAE?$AAx?$AAt?$AAe?$AAn?$AAt?$AAP?$AAo@"}
 {"/rva":62796,"/size":84,"/vaddr":6442513740,"@id":"IsGetDeviceCapsPresent"}
 {"/rva":23376,"/size":256,"/vaddr":6442474320,"@id":"Polyline_Forwarder"}
-{"/rva":99656,"/size":0,"/vaddr":6442550600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":99736,"/size":0,"/vaddr":6442550680,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":104976,"/size":0,"/vaddr":6442555920,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":62009,"/size":18,"/vaddr":6442512953,"@id":"__imp_load_GetWinMetaFileBits"}
 {"/rva":57536,"/size":18,"/vaddr":6442508480,"@id":"__imp_load_SelectClipPath"}

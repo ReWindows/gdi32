@@ -1,6 +1,6 @@
 {"/rva":4400,"/size":0,"/vaddr":6442455344,"@id":"ExcludeClipRect"}
 {"/rva":57988,"/size":0,"/vaddr":6442508932,"@id":"IsSetViewportExtExPresent"}
-{"/rva":86940,"/size":0,"/vaddr":6442537884,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_0_dll"}
+{"/rva":87020,"/size":0,"/vaddr":6442537964,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_0_dll"}
 {"/rva":112184,"/size":0,"/vaddr":6442563128,"@id":"__imp_CreatePolygonRgn"}
 {"/rva":66392,"/size":0,"/vaddr":6442517336,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":111688,"/size":0,"/vaddr":6442562632,"@id":"__imp_GetFontUnicodeRanges"}

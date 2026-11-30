@@ -1,6 +1,6 @@
-{"/rva":72072,"/size":0,"/vaddr":6442523016,"@id":"??_C@_1CA@IHMGBKAM@?$AAS?$AAe?$AAt?$AAG?$AAr?$AAa?$AAp?$AAh?$AAi?$AAc?$AAs?$AAM?$AAo?$AAd?$AAe@"}
+{"/rva":72104,"/size":0,"/vaddr":6442523048,"@id":"??_C@_1CA@IHMGBKAM@?$AAS?$AAe?$AAt?$AAG?$AAr?$AAa?$AAp?$AAh?$AAi?$AAc?$AAs?$AAM?$AAo?$AAd?$AAe@"}
 {"/rva":48928,"/size":0,"/vaddr":6442499872,"@id":"ExtCreateRegion"}
 {"/rva":44544,"/size":240,"/vaddr":6442495488,"@id":"GetEnhMetaFileW_Forwarder"}
 {"/rva":19408,"/size":0,"/vaddr":6442470352,"@id":"SetGraphicsMode"}
-{"/rva":87888,"/size":0,"/vaddr":6442538832,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":88880,"/size":0,"/vaddr":6442539824,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":87968,"/size":0,"/vaddr":6442538912,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":88960,"/size":0,"/vaddr":6442539904,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLN"}

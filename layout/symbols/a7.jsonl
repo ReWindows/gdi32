@@ -1,7 +1,8 @@
-{"/rva":71840,"/size":0,"/vaddr":6442522784,"@id":"??_C@_1BO@DHKKPGOD@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAE?$AAx?$AAt?$AAE?$AAx@"}
+{"/rva":71872,"/size":0,"/vaddr":6442522816,"@id":"??_C@_1BO@DHKKPGOD@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAE?$AAx?$AAt?$AAE?$AAx@"}
 {"/rva":42256,"/size":256,"/vaddr":6442493200,"@id":"GetEnhMetaFileBits_Forwarder"}
 {"/rva":105032,"/size":0,"/vaddr":6442555976,"@id":"HotPatchSpareGlobal14"}
 {"/rva":23632,"/size":0,"/vaddr":6442474576,"@id":"PolyBezierTo"}
+{"/rva":66632,"/size":0,"/vaddr":6442517576,"@id":"__guard_eh_cont_table"}
 {"/rva":61937,"/size":18,"/vaddr":6442512881,"@id":"__imp_load_GetEnhMetaFileBits"}
 {"/rva":62397,"/size":18,"/vaddr":6442513341,"@id":"__imp_load_PathToRegion"}
 {"/rva":66368,"/size":0,"/vaddr":6442517312,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

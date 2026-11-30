@@ -1,6 +1,6 @@
-{"/rva":74968,"/size":0,"/vaddr":6442525912,"@id":"??_C@_1BK@LPEEHBPH@?$AAE?$AAn?$AAu?$AAm?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe@"}
+{"/rva":75000,"/size":0,"/vaddr":6442525944,"@id":"??_C@_1BK@LPEEHBPH@?$AAE?$AAn?$AAu?$AAm?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe@"}
 {"/rva":37136,"/size":0,"/vaddr":6442488080,"@id":"CreateFontW"}
 {"/rva":63608,"/size":0,"/vaddr":6442514552,"@id":"IsGetRandomRgnPresent"}
 {"/rva":26464,"/size":272,"/vaddr":6442477408,"@id":"OffsetWindowOrgEx_Forwarder"}
 {"/rva":7776,"/size":256,"/vaddr":6442458720,"@id":"SetDCBrushColor_Forwarder"}
-{"/rva":88192,"/size":0,"/vaddr":6442539136,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":88272,"/size":0,"/vaddr":6442539216,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLN"}
