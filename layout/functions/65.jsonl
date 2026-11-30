@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25024,"/size":16,"@id":"DDCCIGetCapabilitiesString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33824,"/size":16,"@id":"DeleteColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25776,"/size":16,"@id":"FONTOBJ_pifi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31648,"/size":12,"@id":"GetWinMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38060,"/size":20,"@id":"__imp_load_ExtCreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44620,"/size":20,"@id":"__imp_load_UpdateICMRegKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25136,"/size":16,"@id":"DDCCIGetCapabilitiesString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33840,"/size":16,"@id":"DeleteColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25792,"/size":16,"@id":"FONTOBJ_pifi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31664,"/size":12,"@id":"GetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38268,"/size":20,"@id":"__imp_load_ExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44860,"/size":20,"@id":"__imp_load_UpdateICMRegKeyA"}

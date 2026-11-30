@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25072,"/size":16,"@id":"DDCCIGetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42528,"/size":12,"@id":"GetLogColorSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44000,"/size":12,"@id":"SetBitmapDimensionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19952,"/size":192,"@id":"StretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39916,"/size":20,"@id":"__imp_load_GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25184,"/size":16,"@id":"DDCCIGetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42768,"/size":12,"@id":"GetLogColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44240,"/size":12,"@id":"SetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20064,"/size":192,"@id":"StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40124,"/size":20,"@id":"__imp_load_GdiGetDevmodeForPage"}

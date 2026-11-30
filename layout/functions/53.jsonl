@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53072,"/size":160,"@id":"GetTextExtentExPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37452,"/size":20,"@id":"__imp_load_EngFindResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40492,"/size":20,"@id":"__imp_load_GdiPlayJournal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44844,"/size":20,"@id":"__imp_load_gdiPlaySpoolStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53296,"/size":160,"@id":"GetTextExtentExPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37660,"/size":20,"@id":"__imp_load_EngFindResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40732,"/size":20,"@id":"__imp_load_GdiPlayJournal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45084,"/size":20,"@id":"__imp_load_gdiPlaySpoolStream"}

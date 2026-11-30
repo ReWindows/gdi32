@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34976,"/size":12,"@id":"CreateEllipticRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36160,"/size":12,"@id":"DdEntry31"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25552,"/size":16,"@id":"EngMarkBandingSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25648,"/size":16,"@id":"EngStrokePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25840,"/size":16,"@id":"GdiFullscreenControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18448,"/size":144,"@id":"GetDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41964,"/size":20,"@id":"__imp_load_GetDCDpiScaleValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42796,"/size":20,"@id":"__imp_load_GetPolyFillMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34992,"/size":12,"@id":"CreateEllipticRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36176,"/size":12,"@id":"DdEntry31"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25568,"/size":16,"@id":"EngMarkBandingSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25664,"/size":16,"@id":"EngStrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25856,"/size":16,"@id":"GdiFullscreenControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18560,"/size":144,"@id":"GetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42204,"/size":20,"@id":"__imp_load_GetDCDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43036,"/size":20,"@id":"__imp_load_GetPolyFillMode"}

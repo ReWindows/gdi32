@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24848,"/size":16,"@id":"BRUSHOBJ_pvGetRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37536,"/size":12,"@id":"EngGetCurrentCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39680,"/size":12,"@id":"GdiEntry8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42240,"/size":12,"@id":"GetFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32440,"/size":84,"@id":"IsStartDocAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24960,"/size":16,"@id":"BRUSHOBJ_pvGetRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37744,"/size":12,"@id":"EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39888,"/size":12,"@id":"GdiEntry8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42480,"/size":12,"@id":"GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32456,"/size":84,"@id":"IsStartDocAPresent"}

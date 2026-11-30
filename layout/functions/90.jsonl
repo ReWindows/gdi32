@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21600,"/size":80,"@id":"CreatePatternBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20928,"/size":48,"@id":"CreateRoundRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20832,"/size":96,"@id":"SelectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35301,"/size":27,"@id":"__imp_load_CreateSessionMappedDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32956,"/size":20,"@id":"__imp_load_DwmHLSurfOpenCompositorRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40364,"/size":20,"@id":"__imp_load_GdiIsUMPDSandboxingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40652,"/size":20,"@id":"__imp_load_GdiProcessSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21712,"/size":80,"@id":"CreatePatternBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21040,"/size":48,"@id":"CreateRoundRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20944,"/size":96,"@id":"SelectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35317,"/size":27,"@id":"__imp_load_CreateSessionMappedDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32972,"/size":20,"@id":"__imp_load_DwmHLSurfOpenCompositorRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40604,"/size":20,"@id":"__imp_load_GdiIsUMPDSandboxingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40892,"/size":20,"@id":"__imp_load_GdiProcessSetup"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42560,"/size":12,"@id":"GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59568,"/size":80,"@id":"GetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22560,"/size":80,"@id":"SelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34988,"/size":20,"@id":"__imp_load_CreateFontIndirectExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45260,"/size":18,"@id":"__imp_load_ExtTextOutAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42800,"/size":12,"@id":"GetLogColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59792,"/size":80,"@id":"GetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22672,"/size":80,"@id":"SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35004,"/size":20,"@id":"__imp_load_CreateFontIndirectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45500,"/size":18,"@id":"__imp_load_ExtTextOutAImpl"}

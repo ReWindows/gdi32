@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22240,"/size":192,"@id":"SetDIBitsToDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39084,"/size":20,"@id":"__imp_load_GdiDeleteSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45674,"/size":18,"@id":"__imp_load_SetWorldTransformImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22352,"/size":192,"@id":"SetDIBitsToDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39292,"/size":20,"@id":"__imp_load_GdiDeleteSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45914,"/size":18,"@id":"__imp_load_SetWorldTransformImpl"}

@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3865309075U || rva >= image_size) return nullptr;
+if (live_timestamp != 77739819U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,6 +34,6 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "4131f791932988da27ea69ab45439e920193074547b0a084f354e9038352e09a"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "bc55711d51b28ec6ef38cd0d7703ecb5d0d360a67a8692d7a431459fb4d6d348"; }
 
 } // namespace windissect_calls
