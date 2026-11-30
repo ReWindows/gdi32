@@ -1,4 +1,13 @@
-{"/rva":28144,"/size":0,"/vaddr":6442479088,"@id":"CreateEnhMetaFileW"}
-{"/rva":10236,"/size":0,"/vaddr":6442461180,"@id":"IsGetEnhMetaFilePaletteEntriesPresent"}
-{"/rva":74472,"/size":0,"/vaddr":6442525416,"@id":"__imp_PlgBlt"}
-{"/rva":33232,"/size":48,"/vaddr":6442484176,"@id":"_guard_dispatch_icall"}
+{"/rva":36048,"/size":0,"/vaddr":6442486992,"@id":"CLIPOBJ_cEnumStart"}
+{"/rva":42272,"/size":133,"/vaddr":6442493216,"@id":"CreateEnhMetaFileW"}
+{"/rva":139941,"/size":0,"/vaddr":6442590885,"@id":"D3DKMTChangeVideoMemoryReservation"}
+{"/rva":144864,"/size":0,"/vaddr":6442595808,"@id":"D3DKMTGetContextSchedulingPriority"}
+{"/rva":46432,"/size":12,"/vaddr":6442497376,"@id":"NtGdiD3dContextCreate"}
+{"/rva":193688,"/size":0,"/vaddr":6442644632,"@id":"__imp_CreateBrushIndirect"}
+{"/rva":194456,"/size":0,"/vaddr":6442645400,"@id":"__imp_NtGdiDdCreateSurfaceEx"}
+{"/rva":92064,"/size":0,"/vaddr":6442543008,"@id":"__imp_NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/rva":193096,"/size":0,"/vaddr":6442644040,"@id":"__imp_PlgBlt"}
+{"/rva":47628,"/size":20,"/vaddr":6442498572,"@id":"__imp_load_NtGdiDdReenableDirectDrawObject"}
+{"/rva":50150,"/size":0,"/vaddr":6442501094,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_2_dll"}
+{"/rva":82096,"/size":32,"/vaddr":6442533040,"@id":"_guard_dispatch_icall"}
+{"/rva":24912,"/size":208,"/vaddr":6442475856,"@id":"bDeleteLDC"}

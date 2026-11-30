@@ -1,1 +1,6 @@
+{"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z","symbol_ids":["??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"]}
+{"@id":"ConfigureOPMProtectedOutput","symbol_ids":["ConfigureOPMProtectedOutput","NtGdiConfigureOPMProtectedOutput"]}
+{"@id":"LpkGetEditControl","symbol_ids":["LpkGetEditControl"]}
 {"@id":"__imp_load_CreateEnhMetaFileW","symbol_ids":["__imp_load_CreateEnhMetaFileW"]}
+{"@id":"__imp_load_DwmHLSurfSetSignalOnDirty","symbol_ids":["__imp_load_DwmHLSurfSetSignalOnDirty"]}
+{"@id":"__imp_load_EngReleaseSemaphore","symbol_ids":["__imp_load_EngReleaseSemaphore"]}

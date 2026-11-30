@@ -1,4 +1,9 @@
-{"@id":"LineTo","symbol_ids":["LineTo","LineTo_Forwarder"]}
+{"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
+{"@id":"DeviceCapabilitiesExA","symbol_ids":["DeviceCapabilitiesExA"]}
+{"@id":"IsTraceLoggingGdiBatchInProcessingPresent","symbol_ids":["IsTraceLoggingGdiBatchInProcessingPresent"]}
+{"@id":"LineTo","symbol_ids":["LineTo"]}
+{"@id":"SetROP2","symbol_ids":["SetROP2","SetROP2Stub"]}
 {"@id":"__imp_load_GetBrushOrgEx","symbol_ids":["__imp_load_GetBrushOrgEx"]}
 {"@id":"__imp_load_GetProcessSessionFonts","symbol_ids":["__imp_load_GetProcessSessionFonts"]}
-{"@id":"__imp_load_SaveDC","symbol_ids":["__imp_load_SaveDC"]}
+{"@id":"__imp_load_NtGdiDdGetMoCompFormats","symbol_ids":["__imp_load_NtGdiDdGetMoCompFormats"]}
+{"@id":"memcmp","symbol_ids":["memcmp"]}

@@ -1,2 +1,9 @@
-{"@id":"_CRT_INIT","symbol_ids":["_CRT_INIT"]}
-{"@id":"__DllMainCRTStartup$fin$5","symbol_ids":["__DllMainCRTStartup$fin$5"]}
+{"@id":"?CloseHandle@details@wil@@YAXPEAX@Z","symbol_ids":["?CloseHandle@details@wil@@YAXPEAX@Z"]}
+{"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z","symbol_ids":["?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"]}
+{"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}
+{"@id":"DdEntry35","symbol_ids":["DdEntry35","NtGdiDdGetMoCompBuffInfo"]}
+{"@id":"GditPushCallerInfo","symbol_ids":["GditPushCallerInfo"]}
+{"@id":"__acrt_initialize","symbol_ids":["__acrt_initialize","__acrt_thread_attach","__acrt_thread_detach","__acrt_uninitialize","__acrt_uninitialize_critical","__scrt_stub_for_acrt_initialize","__scrt_stub_for_acrt_thread_attach","__scrt_stub_for_acrt_thread_detach","__scrt_stub_for_acrt_uninitialize","__scrt_stub_for_acrt_uninitialize_critical","__vcrt_initialize","__vcrt_thread_attach","__vcrt_thread_detach","__vcrt_uninitialize","__vcrt_uninitialize_critical"]}
+{"@id":"__imp_load_GdiEndDocEMF","symbol_ids":["__imp_load_GdiEndDocEMF"]}
+{"@id":"__imp_load_NtGdiD3dContextDestroyAll","symbol_ids":["__imp_load_NtGdiD3dContextDestroyAll"]}
+{"@id":"__imp_load_NtGdiDdDestroyMoComp","symbol_ids":["__imp_load_NtGdiDdDestroyMoComp"]}

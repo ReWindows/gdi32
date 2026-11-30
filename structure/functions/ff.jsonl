@@ -1,1 +1,11 @@
+{"@id":"CreateOPMProtectedOutput","symbol_ids":["CreateOPMProtectedOutput","NtGdiCreateOPMProtectedOutput"]}
+{"@id":"CreatePolyPolygonRgn","symbol_ids":["CreatePolyPolygonRgn","CreatePolyPolygonRgnStub"]}
+{"@id":"DdEntry6","symbol_ids":["DdEntry6","NtGdiDdGetDriverState"]}
+{"@id":"EngLockSurface","symbol_ids":["EngLockSurface","NtGdiEngLockSurface"]}
+{"@id":"GdiGetCharDimensions","symbol_ids":["GdiGetCharDimensions"]}
+{"@id":"__imp_load_BeginPathImpl","symbol_ids":["__imp_load_BeginPathImpl"]}
 {"@id":"__imp_load_CreatePen","symbol_ids":["__imp_load_CreatePen"]}
+{"@id":"__imp_load_CreateScaledCompatibleBitmap","symbol_ids":["__imp_load_CreateScaledCompatibleBitmap"]}
+{"@id":"__imp_load_GdiDescribePixelFormat","symbol_ids":["__imp_load_GdiDescribePixelFormat"]}
+{"@id":"__imp_load_GetRelAbs","symbol_ids":["__imp_load_GetRelAbs"]}
+{"@id":"__imp_load_SelectBrushLocal","symbol_ids":["__imp_load_SelectBrushLocal"]}

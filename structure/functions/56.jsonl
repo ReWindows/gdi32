@@ -1,3 +1,6 @@
-{"@id":"GdiTransparentBlt","symbol_ids":["GdiTransparentBlt","GdiTransparentBlt_Forwarder"]}
+{"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCatW@@YAJPEAG_KPEBG@Z"]}
+{"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z","symbol_ids":["?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"]}
+{"@id":"GdiTransparentBlt","symbol_ids":["GdiTransparentBlt"]}
+{"@id":"MirrorRgn","symbol_ids":["MirrorRgn"]}
 {"@id":"__imp_load_SetViewportExtEx","symbol_ids":["__imp_load_SetViewportExtEx"]}
 {"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}

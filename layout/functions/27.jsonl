@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23968,"/size":160,"@id":"ExtTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8406,"/size":18,"@id":"__imp_load_GdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65608,"/size":44,"@id":"?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20144,"/size":224,"@id":"ExtTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39013,"/size":27,"@id":"__imp_load_GdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55724,"/size":20,"@id":"__imp_load_SetSystemPaletteUse"}

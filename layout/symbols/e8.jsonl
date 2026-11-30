@@ -1,5 +1,12 @@
-{"/rva":6860,"/size":84,"/vaddr":6442457804,"@id":"IsSwapBuffersPresent"}
-{"/rva":74192,"/size":0,"/vaddr":6442525136,"@id":"__imp_GdiAlphaBlend"}
-{"/rva":74272,"/size":0,"/vaddr":6442525216,"@id":"__imp_SetBkMode"}
-{"/rva":9928,"/size":18,"/vaddr":6442460872,"@id":"__imp_load_EnumFontFamiliesExA"}
-{"/rva":53040,"/size":0,"/vaddr":6442503984,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":182744,"/size":0,"/vaddr":6442633688,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
+{"/rva":140917,"/size":0,"/vaddr":6442591861,"@id":"D3DKMTCreateAllocation2"}
+{"/rva":12672,"/size":80,"/vaddr":6442463616,"@id":"HANDLE_TO_INDEX"}
+{"/rva":36288,"/size":16,"/vaddr":6442487232,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
+{"/rva":192872,"/size":0,"/vaddr":6442643816,"@id":"__imp_GdiAlphaBlend"}
+{"/rva":92600,"/size":0,"/vaddr":6442543544,"@id":"__imp_NtGdiGetRegionData"}
+{"/rva":57356,"/size":18,"/vaddr":6442508300,"@id":"__imp_load_CreateEllipticRgnIndirect"}
+{"/rva":41876,"/size":18,"/vaddr":6442492820,"@id":"__imp_load_EnumFontFamiliesExA"}
+{"/rva":49388,"/size":20,"/vaddr":6442500332,"@id":"__imp_load_FixBrushOrgEx"}
+{"/rva":47372,"/size":20,"/vaddr":6442498316,"@id":"__imp_load_NtGdiDdGetMoCompGuids"}
+{"/rva":57842,"/size":18,"/vaddr":6442508786,"@id":"__imp_load_SetPaletteEntries"}
+{"/rva":122472,"/size":0,"/vaddr":6442573416,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLB"}

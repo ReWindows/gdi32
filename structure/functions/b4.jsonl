@@ -1,1 +1,9 @@
+{"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z","symbol_ids":["?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"]}
+{"@id":"DdEntry9","symbol_ids":["DdEntry9","NtGdiDdAttachSurface"]}
+{"@id":"EngWideCharToMultiByte","symbol_ids":["EngWideCharToMultiByte"]}
+{"@id":"IsGetClipRgnPresent","symbol_ids":["IsGetClipRgnPresent","IsRectVisiblePresent"]}
+{"@id":"__imp_load_AddFontResourceTracking","symbol_ids":["__imp_load_AddFontResourceTracking"]}
+{"@id":"__imp_load_CopyMetaFileA","symbol_ids":["__imp_load_CopyMetaFileA"]}
+{"@id":"__imp_load_FlattenPath","symbol_ids":["__imp_load_FlattenPath"]}
+{"@id":"__imp_load_GdiConvertRegion","symbol_ids":["__imp_load_GdiConvertRegion"]}
 {"@id":"__imp_load_Polyline","symbol_ids":["__imp_load_Polyline"]}

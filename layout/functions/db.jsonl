@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6860,"/size":84,"@id":"IsChoosePixelFormatPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11419,"/size":18,"@id":"__imp_load_EndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60688,"/size":688,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45984,"/size":12,"@id":"CreateDiscardableBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46176,"/size":12,"@id":"CreateScalableFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47488,"/size":12,"@id":"DdEntry4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47840,"/size":12,"@id":"DdEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49472,"/size":12,"@id":"FontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52544,"/size":12,"@id":"GdiWaitForTextReady"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37024,"/size":16,"@id":"GetCertificateSizeByHandle"}
