@@ -1,1 +1,11 @@
+{"@id":"#ordinal1005","symbol_ids":["#ordinal1005","DwmQueryCompositionId"]}
+{"@id":"#ordinal1009","symbol_ids":["#ordinal1009","DwmHLSurfOpenCompositorRef"]}
+{"@id":"CreateDIBPatternBrush","symbol_ids":["CreateDIBPatternBrush"]}
+{"@id":"EnumFontFamiliesW","symbol_ids":["EnumFontFamiliesW"]}
+{"@id":"GetCharWidthFloatW","symbol_ids":["GetCharWidthFloatW"]}
+{"@id":"NtGdiComputeXformCoefficients","symbol_ids":["NtGdiComputeXformCoefficients"]}
+{"@id":"__imp_load_NtGdiEllipse","symbol_ids":["__imp_load_NtGdiEllipse"]}
+{"@id":"__imp_load_NtGdiEngFillPath","symbol_ids":["__imp_load_NtGdiEngFillPath"]}
+{"@id":"__imp_load_NtGdiFONTOBJ_pxoGetXform","symbol_ids":["__imp_load_NtGdiFONTOBJ_pxoGetXform"]}
+{"@id":"__imp_load_NtGdiGetTransform","symbol_ids":["__imp_load_NtGdiGetTransform"]}
 {"@id":"__imp_load_SetTextCharacterExtra","symbol_ids":["__imp_load_SetTextCharacterExtra"]}

@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7568,"/size":64,"@id":"CreateBitmapIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27280,"/size":16,"@id":"GetBitmapBits#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33168,"/size":16,"@id":"GetEnhMetaFilePaletteEntries#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24080,"/size":32,"@id":"__imp_load_RectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69504,"/size":64,"@id":"CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28528,"/size":16,"@id":"D3DKMTCheckVidPnExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37600,"/size":16,"@id":"DwmGetDirtyRgnImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37840,"/size":16,"@id":"EndPageImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44128,"/size":16,"@id":"GdiIsMetaFileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50752,"/size":16,"@id":"NtGdiCreatePatternBrushInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57952,"/size":16,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62464,"/size":16,"@id":"SetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33680,"/size":32,"@id":"__imp_load_CreateFontIndirectExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36224,"/size":32,"@id":"__imp_load_NtGdiDdQueryDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28208,"/size":32,"@id":"__imp_load_RectVisible"}
