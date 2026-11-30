@@ -1,5 +1,1 @@
-{"@id":"D3DKMTGetProcessSchedulingPriorityBand","symbol_ids":["D3DKMTGetProcessSchedulingPriorityBand","NtGdiDdDDIGetProcessSchedulingPriorityBand"]}
-{"@id":"DdEntry56","symbol_ids":["DdEntry56","NtGdiDdWaitForVerticalBlank"]}
-{"@id":"GdiSetPixelFormat","symbol_ids":["GdiSetPixelFormat"]}
-{"@id":"__imp_load_NtGdiDdCanCreateSurface","symbol_ids":["__imp_load_NtGdiDdCanCreateSurface"]}
-{"@id":"__imp_load_NtGdiFullscreenControl","symbol_ids":["__imp_load_NtGdiFullscreenControl"]}
+{"@id":"__imp_load_GetClipBox","symbol_ids":["__imp_load_GetClipBox"]}

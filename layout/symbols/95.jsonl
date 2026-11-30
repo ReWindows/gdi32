@@ -1,8 +1,3 @@
-{"/rva":30816,"/size":0,"/vaddr":6442481760,"@id":"D3DKMTQueryResourceInfo"}
-{"/rva":34016,"/size":6,"/vaddr":6442484960,"@id":"NtGdiDdBlt"}
-{"/rva":29136,"/size":16,"/vaddr":6442480080,"@id":"NtGdiDdDDICreateKeyedMutex"}
-{"/rva":150008,"/size":0,"/vaddr":6442600952,"@id":"__imp_EngWideCharToMultiByte"}
-{"/rva":150712,"/size":0,"/vaddr":6442601656,"@id":"__imp_GdiPlayEMF"}
-{"/rva":58744,"/size":0,"/vaddr":6442509688,"@id":"__imp_NtGdiDdDDIGetDisplayModeList"}
-{"/rva":60088,"/size":0,"/vaddr":6442511032,"@id":"__imp_NtGdiGetRgnBox"}
-{"/rva":28150,"/size":26,"/vaddr":6442479094,"@id":"__imp_load_DwmHLsurfSetPresentFlags"}
+{"/rva":76008,"/size":0,"/vaddr":6442526952,"@id":"??_C@_1BE@IMLDAOJP@?$AAE?$AAx?$AAt?$AAE?$AAs?$AAc?$AAa?$AAp?$AAe?$AA?$AA@"}
+{"/rva":76336,"/size":0,"/vaddr":6442527280,"@id":"??_C@_1CA@MGGPENBE@?$AAE?$AAx?$AAt?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAR?$AAe?$AAg?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":110728,"/size":0,"/vaddr":6442561672,"@id":"__imp_RestoreDC"}

@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51408,"/size":112,"@id":"EnumFontFamiliesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27402,"/size":12,"@id":"__imp_load_CreateEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40422,"/size":26,"@id":"__imp_load_GdiPlayScript"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42470,"/size":26,"@id":"__imp_load_NtGdiGetNumberOfPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45858,"/size":12,"@id":"__imp_load_PolyBezierToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28480,"/size":256,"@id":"EnumFontFamiliesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59125,"/size":12,"@id":"__imp_load_CreateEnhMetaFileA"}

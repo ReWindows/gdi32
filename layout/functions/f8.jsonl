@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32672,"/size":6,"@id":"CancelDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43456,"/size":6,"@id":"NtGdiPATHOBJ_vGetBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33510,"/size":26,"@id":"__imp_load_CreateHatchBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38086,"/size":26,"@id":"__imp_load_FloodFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41862,"/size":26,"@id":"__imp_load_GetEnhMetaFileDescriptionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45094,"/size":26,"@id":"__imp_load_WidenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45318,"/size":26,"@id":"__imp_load_bInitSystemAndFontsDirectoriesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61059,"/size":133,"@id":"__imp_load_EndPage"}

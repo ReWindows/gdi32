@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28688,"/size":16,"@id":"CreateOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50640,"/size":112,"@id":"CreatePolyPolygonRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31184,"/size":16,"@id":"D3DKMTSetHwProtectionTeardownRecovery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35616,"/size":6,"@id":"DdEntry6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36960,"/size":6,"@id":"EngLockSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39616,"/size":6,"@id":"GdiGetCharDimensions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45642,"/size":12,"@id":"__imp_load_BeginPathImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24546,"/size":12,"@id":"__imp_load_CreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38854,"/size":26,"@id":"__imp_load_GdiDescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42662,"/size":26,"@id":"__imp_load_GetRelAbs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44166,"/size":26,"@id":"__imp_load_SelectBrushLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56674,"/size":12,"@id":"__imp_load_CreatePen"}

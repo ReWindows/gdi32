@@ -1,11 +1,5 @@
-{"/rva":29440,"/size":0,"/vaddr":6442480384,"@id":"D3DKMTDestroyPagingQueue"}
-{"/rva":27216,"/size":0,"/vaddr":6442478160,"@id":"IsGetEnhMetaFileBitsPresent"}
-{"/rva":31040,"/size":16,"/vaddr":6442481984,"@id":"NtGdiDdDDISetAllocationPriority"}
-{"/rva":35200,"/size":6,"/vaddr":6442486144,"@id":"NtGdiDdRenderMoComp"}
-{"/rva":37312,"/size":6,"/vaddr":6442488256,"@id":"NtGdiEngStrokeAndFillPath"}
-{"/rva":149648,"/size":0,"/vaddr":6442600592,"@id":"__imp_EngAcquireSemaphore"}
-{"/rva":147976,"/size":0,"/vaddr":6442598920,"@id":"__imp_GetMapMode"}
-{"/rva":148808,"/size":0,"/vaddr":6442599752,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
-{"/rva":147832,"/size":0,"/vaddr":6442598776,"@id":"__imp_SetWindowOrgEx"}
-{"/rva":39430,"/size":26,"/vaddr":6442490374,"@id":"__imp_load_GdiEntry9"}
-{"/rva":37766,"/size":26,"/vaddr":6442488710,"@id":"__imp_load_NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/rva":58624,"/size":0,"/vaddr":6442509568,"@id":"IsGetEnhMetaFileBitsPresent"}
+{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsPolyBezierToPresent"}
+{"/rva":111216,"/size":0,"/vaddr":6442562160,"@id":"__imp_GetMapMode"}
+{"/rva":111128,"/size":0,"/vaddr":6442562072,"@id":"__imp_SetWindowOrgEx"}
+{"/rva":69712,"/size":0,"/vaddr":6442520656,"@id":"__sz_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}

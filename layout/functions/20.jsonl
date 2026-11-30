@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34016,"/size":6,"@id":"DdEntry11"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38656,"/size":6,"@id":"GdiConvertPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18304,"/size":64,"@id":"GetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39366,"/size":26,"@id":"__imp_load_GdiEntry7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25446,"/size":26,"@id":"__imp_load_GetFontFileInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43206,"/size":26,"@id":"__imp_load_ModifyWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34054,"/size":26,"@id":"__imp_load_NtGdiDdCanCreateD3DBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34534,"/size":26,"@id":"__imp_load_NtGdiDdFlipToGDISurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36454,"/size":26,"@id":"__imp_load_NtGdiEngDeleteClip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46074,"/size":12,"@id":"__imp_load_StretchDIBitsImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36656,"/size":240,"@id":"GetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58414,"/size":12,"@id":"__imp_load_GetFontFileInfo"}

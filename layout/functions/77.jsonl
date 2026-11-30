@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18832,"/size":80,"@id":"CreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29536,"/size":16,"@id":"D3DKMTEnumAdapters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41632,"/size":6,"@id":"GetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14096,"/size":80,"@id":"GetViewportOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40358,"/size":26,"@id":"__imp_load_GdiPlayPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22770,"/size":14,"@id":"__imp_load_GetNearestPaletteIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34790,"/size":26,"@id":"__imp_load_NtGdiDdGetInternalMoCompInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34918,"/size":26,"@id":"__imp_load_NtGdiDdGetScanLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13568,"/size":240,"@id":"CreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16016,"/size":256,"@id":"GetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55548,"/size":12,"@id":"__imp_load_GetNearestPaletteIndex"}

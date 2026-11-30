@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33024,"/size":6,"@id":"CopyMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28752,"/size":16,"@id":"D3DKMTAcquireKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48432,"/size":176,"@id":"D3DKMTNetDispStartMiracastDisplayDevice2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38720,"/size":6,"@id":"GdiConvertToDevmodeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42432,"/size":6,"@id":"GetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24618,"/size":12,"@id":"__imp_load_GetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33670,"/size":26,"@id":"__imp_load_NtGdiDDCCIGetCapabilitiesStringLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36966,"/size":26,"@id":"__imp_load_NtGdiEngMarkBandingSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56734,"/size":12,"@id":"__imp_load_GetPixel"}

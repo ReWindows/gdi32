@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":49440,"/size":64,"@id":"AddFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25632,"/size":6,"@id":"GetProcessSessionFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40006,"/size":26,"@id":"__imp_load_GdiInitializeLanguagePack"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46386,"/size":12,"@id":"__imp_load_InvertRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38640,"/size":272,"@id":"GetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57885,"/size":12,"@id":"__imp_load_SetTextAlign"}

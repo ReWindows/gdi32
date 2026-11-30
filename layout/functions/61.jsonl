@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29472,"/size":16,"@id":"D3DKMTDestroySynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30400,"/size":16,"@id":"D3DKMTOpenResourceFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38880,"/size":6,"@id":"GdiDescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43168,"/size":6,"@id":"MaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32934,"/size":26,"@id":"__imp_load_CopyEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35846,"/size":26,"@id":"__imp_load_DeviceCapabilitiesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42182,"/size":26,"@id":"__imp_load_GetICMProfileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42438,"/size":26,"@id":"__imp_load_GetNearestColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34982,"/size":26,"@id":"__imp_load_NtGdiD3dValidateTextureStageState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60951,"/size":12,"@id":"__imp_load_OffsetRgn"}

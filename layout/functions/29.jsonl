@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32384,"/size":6,"@id":"ArcTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31072,"/size":16,"@id":"D3DKMTSetContextSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37440,"/size":6,"@id":"EngUnicodeToMultiByteN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41600,"/size":6,"@id":"GetCharacterPlacementW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42688,"/size":6,"@id":"GetRelAbs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24328,"/size":80,"@id":"IsBitBltPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42982,"/size":26,"@id":"__imp_load_NtGdiHT_Get8BPPFormatPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55884,"/size":78,"@id":"IsBitBltPresent"}

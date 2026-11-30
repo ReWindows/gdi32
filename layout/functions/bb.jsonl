@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40672,"/size":6,"@id":"GdiResetDCEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18400,"/size":64,"@id":"GetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39398,"/size":26,"@id":"__imp_load_GdiEntry8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40646,"/size":26,"@id":"__imp_load_GdiResetDCEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43654,"/size":26,"@id":"__imp_load_PolyTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46086,"/size":12,"@id":"__imp_load_StrokePathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14272,"/size":240,"@id":"GetBkColor"}

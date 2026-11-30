@@ -1,12 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32512,"/size":6,"@id":"BRUSHOBJ_ulGetBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30032,"/size":16,"@id":"D3DKMTGetYieldPercentage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48608,"/size":160,"@id":"D3DKMTSignalSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17152,"/size":304,"@id":"DxTrimWnfCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40000,"/size":6,"@id":"GdiInitSpool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40224,"/size":6,"@id":"GdiIsUMPDSandboxingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24702,"/size":12,"@id":"__imp_load_CreateDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45798,"/size":12,"@id":"__imp_load_GetClipBoxImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43110,"/size":26,"@id":"__imp_load_LineDDA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36326,"/size":26,"@id":"__imp_load_NtGdiEngCreateDeviceBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37254,"/size":26,"@id":"__imp_load_NtGdiEngStretchBltROP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24086,"/size":26,"@id":"__imp_load_SetDIBitsToDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57070,"/size":12,"@id":"__imp_load_CreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56662,"/size":12,"@id":"__imp_load_SetDIBitsToDevice"}

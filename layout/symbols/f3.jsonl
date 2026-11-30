@@ -1,10 +1,5 @@
-{"/rva":30560,"/size":16,"/vaddr":6442481504,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
-{"/rva":42496,"/size":6,"/vaddr":6442493440,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
-{"/rva":119520,"/size":0,"/vaddr":6442570464,"@id":"ScriptCacheGetHeight"}
-{"/rva":14800,"/size":0,"/vaddr":6442465744,"@id":"SetDIBits"}
-{"/rva":140848,"/size":0,"/vaddr":6442591792,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_0_dll"}
-{"/rva":60216,"/size":0,"/vaddr":6442511160,"@id":"__imp_RtlLeaveCriticalSection"}
-{"/rva":32902,"/size":26,"/vaddr":6442483846,"@id":"__imp_load_CopyEnhMetaFileA"}
-{"/rva":43878,"/size":26,"/vaddr":6442494822,"@id":"__imp_load_NtGdiSTROBJ_bEnum"}
-{"/rva":43526,"/size":26,"/vaddr":6442494470,"@id":"__imp_load_PlayMetaFileRecord"}
-{"/rva":45062,"/size":26,"/vaddr":6442496006,"@id":"__imp_load_UpdateICMRegKeyW"}
+{"/rva":71576,"/size":0,"/vaddr":6442522520,"@id":"??_C@_1CC@IAKHCLOE@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAS?$AAo?$AAl?$AAi?$AAd?$AAB?$AAr?$AAu?$AAs?$AAh?$AA?$AA@"}
+{"/rva":15536,"/size":240,"/vaddr":6442466480,"@id":"GetPixel_Forwarder"}
+{"/rva":7392,"/size":256,"/vaddr":6442458336,"@id":"SelectObject_Forwarder"}
+{"/rva":18192,"/size":0,"/vaddr":6442469136,"@id":"SetDIBits"}
+{"/rva":104888,"/size":0,"/vaddr":6442555832,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_0_dll"}
