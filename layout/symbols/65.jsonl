@@ -4,7 +4,7 @@
 {"/rva":37136,"/size":0,"/vaddr":6442488080,"@id":"FONTOBJ_pifi"}
 {"/rva":19424,"/size":64,"/vaddr":6442470368,"@id":"GetTextAlignStub"}
 {"/rva":26704,"/size":6,"/vaddr":6442477648,"@id":"GetWinMetaFileBits"}
-{"/rva":24552,"/size":0,"/vaddr":6442475496,"@id":"IsCreateBitmapPresent"}
+{"/rva":24632,"/size":0,"/vaddr":6442475576,"@id":"IsCreateBitmapPresent"}
 {"/rva":29632,"/size":16,"/vaddr":6442480576,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
 {"/rva":53984,"/size":64,"/vaddr":6442504928,"@id":"RemoveFontResourceAStub"}
 {"/rva":146680,"/size":0,"/vaddr":6442597624,"@id":"__imp_GdiSetPixelFormat"}

@@ -1,6 +1,6 @@
 {"/rva":31008,"/size":0,"/vaddr":6442481952,"@id":"D3DKMTUpdateOverlay"}
 {"/rva":48256,"/size":140,"/vaddr":6442499200,"@id":"D3DKMTWaitForSynchronizationObject"}
-{"/rva":23160,"/size":0,"/vaddr":6442474104,"@id":"IsGetPaletteEntriesPresent"}
+{"/rva":23080,"/size":0,"/vaddr":6442474024,"@id":"IsGetPaletteEntriesPresent"}
 {"/rva":65940,"/size":0,"/vaddr":6442516884,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":143712,"/size":0,"/vaddr":6442594656,"@id":"__imp_BitBlt"}
 {"/rva":143936,"/size":0,"/vaddr":6442594880,"@id":"__imp_ChoosePixelFormat"}

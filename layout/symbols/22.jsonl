@@ -4,9 +4,9 @@
 {"/rva":34992,"/size":0,"/vaddr":6442485936,"@id":"DdQueryVisRgnUniqueness"}
 {"/rva":51968,"/size":0,"/vaddr":6442502912,"@id":"GetMetaFileBitsEx"}
 {"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsCloseFigureImplPresent"}
-{"/rva":24632,"/size":0,"/vaddr":6442475576,"@id":"IsCreateDIBitmapPresent"}
+{"/rva":24552,"/size":0,"/vaddr":6442475496,"@id":"IsCreateDIBitmapPresent"}
 {"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsExtEscapeImplPresent"}
-{"/rva":24552,"/size":0,"/vaddr":6442475496,"@id":"IsSetBkColorPresent"}
+{"/rva":24632,"/size":0,"/vaddr":6442475576,"@id":"IsSetBkColorPresent"}
 {"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsSetROP2Present"}
 {"/rva":147080,"/size":0,"/vaddr":6442598024,"@id":"__imp_GetMetaFileW"}
 {"/rva":28022,"/size":154,"/vaddr":6442478966,"@id":"__imp_load_ExcludeClipRect"}

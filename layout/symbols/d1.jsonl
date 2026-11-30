@@ -1,8 +1,8 @@
 {"/rva":29504,"/size":0,"/vaddr":6442480448,"@id":"D3DKMTInvalidateActiveVidPn"}
 {"/rva":30240,"/size":0,"/vaddr":6442481184,"@id":"D3DKMTQueryStatistics"}
-{"/rva":23160,"/size":0,"/vaddr":6442474104,"@id":"IsCreatePalettePresent"}
+{"/rva":23080,"/size":0,"/vaddr":6442474024,"@id":"IsCreatePalettePresent"}
 {"/rva":25928,"/size":0,"/vaddr":6442476872,"@id":"IsGetCharWidthAPresent"}
-{"/rva":24552,"/size":0,"/vaddr":6442475496,"@id":"IsGetDIBitsPresent"}
+{"/rva":24632,"/size":0,"/vaddr":6442475576,"@id":"IsGetDIBitsPresent"}
 {"/rva":30672,"/size":16,"/vaddr":6442481616,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
 {"/rva":42544,"/size":0,"/vaddr":6442493488,"@id":"NtGdiPATHOBJ_bEnum"}
 {"/rva":43664,"/size":6,"/vaddr":6442494608,"@id":"SetColorAdjustment"}

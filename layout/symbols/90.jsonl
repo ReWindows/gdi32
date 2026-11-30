@@ -1,6 +1,6 @@
 {"/rva":19488,"/size":0,"/vaddr":6442470432,"@id":"CreatePatternBrush"}
 {"/rva":18992,"/size":0,"/vaddr":6442469936,"@id":"CreateRoundRectRgn"}
-{"/rva":24552,"/size":0,"/vaddr":6442475496,"@id":"IsCreateDIBSectionPresent"}
+{"/rva":24632,"/size":0,"/vaddr":6442475576,"@id":"IsCreateDIBSectionPresent"}
 {"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsCreateFontIndirectWImplPresent"}
 {"/rva":30784,"/size":16,"/vaddr":6442481728,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/rva":19328,"/size":0,"/vaddr":6442470272,"@id":"SelectPalette"}
