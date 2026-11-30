@@ -3,6 +3,7 @@
 {"@id":"?RecordAppendConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z","symbol_ids":["?RecordAppendConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"]}
 {"@id":"?UpdateRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z","symbol_ids":["?UpdateRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"]}
 {"@id":"?bPlay@MRPOLYPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?bValidatePointCountInPolygons@@YAHPEBKKK@Z","symbol_ids":["?bValidatePointCountInPolygons@@YAHPEBKKK@Z"]}
 {"@id":"?getEnablesCacheBuf@otlResourceMgr@@QEAAPEAEG@Z","symbol_ids":["?getEnablesCacheBuf@otlResourceMgr@@QEAAPEAEG@Z"]}
 {"@id":"D3DKMTOutputDuplPresent","symbol_ids":["D3DKMTOutputDuplPresent","NtGdiDdDDIOutputDuplPresent","ZwGdiDdDDIOutputDuplPresent"]}
 {"@id":"DdLockD3D","symbol_ids":["DdLockD3D"]}
