@@ -1,7 +1,0 @@
-{"@id":"#ordinal1007","symbol_ids":["#ordinal1007","DwmHLSurfGetDirtyRgn"]}
-{"@id":"EngPlgBlt","symbol_ids":["EngPlgBlt","NtGdiEngPlgBlt"]}
-{"@id":"GdiConsoleTextOut","symbol_ids":["GdiConsoleTextOut"]}
-{"@id":"GdiEntry9","symbol_ids":["GdiEntry9"]}
-{"@id":"__imp_load_CreateDPIScaledDIBSection","symbol_ids":["__imp_load_CreateDPIScaledDIBSection"]}
-{"@id":"__imp_load_ExtEscapeImpl","symbol_ids":["__imp_load_ExtEscapeImpl"]}
-{"@id":"__imp_load_GdiEndPageEMF","symbol_ids":["__imp_load_GdiEndPageEMF"]}
