@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":347600,"/size":16,"@id":"D3DKMTPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467536,"/size":16,"@id":"GetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352016,"/size":16,"@id":"NtGdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352496,"/size":16,"@id":"NtRIMUpdateInputObserverRegistration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565532,"/size":132,"@id":"bAddUFIandWriteSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347568,"/size":16,"@id":"D3DKMTPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467408,"/size":16,"@id":"GetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351984,"/size":16,"@id":"NtGdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352464,"/size":16,"@id":"NtRIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565404,"/size":132,"@id":"bAddUFIandWriteSpool"}
