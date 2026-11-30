@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":194544,"/size":296,"@id":"?NextGlyphInLookup@@YAFPEBVotlList@@GGAEBVotlGDefHeader@@PEBEFW4otlDirection@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626944,"/size":112,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626928,"/size":112,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38556,"/size":96,"@id":"?deleteAt@otlList@@QEAAXGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341824,"/size":16,"@id":"D3DKMTQueryResourceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339088,"/size":16,"@id":"NtDCompositionSynchronize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335664,"/size":16,"@id":"NtUserGetThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337504,"/size":16,"@id":"NtUserProcessConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341808,"/size":16,"@id":"D3DKMTQueryResourceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339072,"/size":16,"@id":"NtDCompositionSynchronize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335648,"/size":16,"@id":"NtUserGetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337488,"/size":16,"@id":"NtUserProcessConnect"}

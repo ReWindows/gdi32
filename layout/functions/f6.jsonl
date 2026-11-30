@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293088,"/size":32,"@id":"#ordinal1005"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295696,"/size":32,"@id":"#ordinal1009"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664064,"/size":48,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632032,"/size":60,"@id":"?IsBenignSpace@@YA_NG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529952,"/size":80,"@id":"CreateDIBPatternBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663600,"/size":48,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632016,"/size":60,"@id":"?IsBenignSpace@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529936,"/size":80,"@id":"CreateDIBPatternBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84800,"/size":48,"@id":"EnumFontFamiliesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458656,"/size":32,"@id":"GetCharWidthFloatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339040,"/size":16,"@id":"NtDCompositionSetVisualInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335792,"/size":16,"@id":"NtGdiComputeXformCoefficients"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642368,"/size":176,"@id":"ScriptGetGlyphABCWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458640,"/size":32,"@id":"GetCharWidthFloatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339024,"/size":16,"@id":"NtDCompositionSetVisualInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335776,"/size":16,"@id":"NtGdiComputeXformCoefficients"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641904,"/size":176,"@id":"ScriptGetGlyphABCWidth"}

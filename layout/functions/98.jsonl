@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":336160,"/size":16,"@id":"DdEntry12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534352,"/size":176,"@id":"DrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336144,"/size":16,"@id":"DdEntry12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534336,"/size":176,"@id":"DrawEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77856,"/size":112,"@id":"EditGetLineWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506572,"/size":432,"@id":"IcmTranslateCOLORREF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344640,"/size":16,"@id":"NtGdiGetEudcTimeStampEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335904,"/size":16,"@id":"NtUserGetDCEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333568,"/size":16,"@id":"NtUserSetSensorPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350992,"/size":16,"@id":"NtUserSetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506556,"/size":432,"@id":"IcmTranslateCOLORREF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344624,"/size":16,"@id":"NtGdiGetEudcTimeStampEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335888,"/size":16,"@id":"NtUserGetDCEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333552,"/size":16,"@id":"NtUserSetSensorPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350976,"/size":16,"@id":"NtUserSetWindowRgnEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272496,"/size":720,"@id":"PolyPatBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78112,"/size":128,"@id":"PtInRegion"}
