@@ -13,10 +13,10 @@
 {"/rva":340160,"/size":0,"/vaddr":6442791104,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/rva":331840,"/size":0,"/vaddr":6442782784,"@id":"NtUserNotifyWinEvent"}
 {"/procedure_size":189,"/rva":79380,"/size":189,"/vaddr":6442530324,"@id":"ShapingLibraryInternal::CCacheSlot<HANGUL_FONT_CACHE_DATA,293,65536>::Init"}
-{"/rva":515940,"/size":40,"/vaddr":6442966884,"@id":"UShortMult"}
+{"/rva":515972,"/size":40,"/vaddr":6442966916,"@id":"UShortMult"}
 {"/rva":339760,"/size":16,"/vaddr":6442790704,"@id":"ZwGdiDdDDISetSyncRefreshCountWaitTarget"}
 {"/rva":332912,"/size":16,"/vaddr":6442783856,"@id":"ZwGdiGetNearestColor"}
 {"/rva":334912,"/size":16,"/vaddr":6442785856,"@id":"ZwUserPaintMenuBar"}
 {"/rva":349040,"/size":16,"/vaddr":6442799984,"@id":"ZwUserWaitForInputIdle"}
 {"/rva":831568,"/size":0,"/vaddr":6443282512,"@id":"__imp_GetSystemMetrics"}
-{"/rva":514444,"/size":132,"/vaddr":6442965388,"@id":"vDeleteLOCALFONT"}
+{"/rva":514476,"/size":132,"/vaddr":6442965420,"@id":"vDeleteLOCALFONT"}

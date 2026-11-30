@@ -1,9 +1,9 @@
 {"/rva":86636,"/size":352,"/vaddr":6442537580,"@id":"?CheckHeaderIntegrity@@YAHPEAU_UNISTOR_FILE_HEADER@@T_LARGE_INTEGER@@@Z"}
-{"/rva":755124,"/size":192,"/vaddr":6443206068,"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"}
-{"/rva":664104,"/size":712,"/vaddr":6443115048,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
-{"/rva":795312,"/size":156,"/vaddr":6443246256,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
-{"/rva":613968,"/size":92,"/vaddr":6443064912,"@id":"?bCheckRecord@MRTRANSPARENTBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1356656,"/size":0,"/vaddr":6443807600,"@id":"?gidSimplifiedLigature@@3QBGB"}
+{"/rva":755748,"/size":192,"/vaddr":6443206692,"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"}
+{"/rva":664616,"/size":712,"/vaddr":6443115560,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
+{"/rva":795936,"/size":156,"/vaddr":6443246880,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":614560,"/size":92,"/vaddr":6443065504,"@id":"?bCheckRecord@MRTRANSPARENTBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1356768,"/size":0,"/vaddr":6443807712,"@id":"?gidSimplifiedLigature@@3QBGB"}
 {"/rva":342400,"/size":0,"/vaddr":6442793344,"@id":"GetOPMInformation"}
 {"/rva":606184,"/size":268,"/vaddr":6443057128,"@id":"MF_WriteEscape"}
 {"/procedure_size":244,"/rva":44104,"/size":244,"/vaddr":6442495048,"@id":"MRMETAFILE::vInit"}
@@ -11,7 +11,7 @@
 {"/rva":338496,"/size":0,"/vaddr":6442789440,"@id":"NtGdiDdDDIGetDeviceState"}
 {"/rva":338576,"/size":0,"/vaddr":6442789520,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
 {"/rva":346064,"/size":0,"/vaddr":6442797008,"@id":"NtUserGetPointerType"}
-{"/rva":638432,"/size":688,"/vaddr":6443089376,"@id":"ScriptApplyLogicalWidth"}
+{"/rva":638944,"/size":688,"/vaddr":6443089888,"@id":"ScriptApplyLogicalWidth"}
 {"/rva":343808,"/size":0,"/vaddr":6442794752,"@id":"XFORMOBJ_bApplyXform"}
 {"/rva":336016,"/size":16,"/vaddr":6442786960,"@id":"ZwDCompositionDiscardFrame"}
 {"/rva":342832,"/size":16,"/vaddr":6442793776,"@id":"ZwGdiMakeObjectXferable"}

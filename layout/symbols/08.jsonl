@@ -1,8 +1,8 @@
-{"/rva":816984,"/size":264,"/vaddr":6443267928,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":817492,"/size":264,"/vaddr":6443268436,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"?KhmerEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":281460,"/size":0,"/vaddr":6442732404,"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
-{"/rva":637304,"/size":184,"/vaddr":6443088248,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
-{"/rva":626664,"/size":128,"/vaddr":6443077608,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/rva":637816,"/size":184,"/vaddr":6443088760,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
+{"/rva":627304,"/size":128,"/vaddr":6443078248,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/procedure_size":218,"/rva":221776,"/size":218,"/vaddr":6442672720,"@id":"COtlsClient::ReleaseOtlTable"}
 {"/rva":266640,"/size":60,"/vaddr":6442717584,"@id":"CreateBrushIndirect"}
 {"/rva":279328,"/size":16,"/vaddr":6442730272,"@id":"GdiGetBitmapBitsSize"}
@@ -10,7 +10,7 @@
 {"/rva":340000,"/size":0,"/vaddr":6442790944,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
 {"/rva":341696,"/size":0,"/vaddr":6442792640,"@id":"NtGdiExtFloodFill"}
 {"/rva":342336,"/size":0,"/vaddr":6442793280,"@id":"NtGdiGetLinkedUFIs"}
-{"/rva":529024,"/size":112,"/vaddr":6442979968,"@id":"ResizePalette"}
+{"/rva":529056,"/size":112,"/vaddr":6442980000,"@id":"ResizePalette"}
 {"/procedure_size":360,"/rva":283416,"/size":360,"/vaddr":6442734360,"@id":"ScriptAnalyzeCluster"}
 {"/rva":336832,"/size":16,"/vaddr":6442787776,"@id":"ZwGdiAbortDoc"}
 {"/rva":333552,"/size":16,"/vaddr":6442784496,"@id":"ZwGdiExcludeClipRect"}
@@ -18,5 +18,5 @@
 {"/rva":333872,"/size":16,"/vaddr":6442784816,"@id":"ZwGdiSetBrushOrg"}
 {"/rva":333616,"/size":16,"/vaddr":6442784560,"@id":"ZwUserDestroyWindow"}
 {"/rva":348960,"/size":16,"/vaddr":6442799904,"@id":"ZwUserUpdateWindowInputSinkHints"}
-{"/rva":832088,"/size":0,"/vaddr":6443283032,"@id":"__imp_SizeofResource"}
+{"/rva":832056,"/size":0,"/vaddr":6443283000,"@id":"__imp_SizeofResource"}
 {"/procedure_size":150,"/rva":36848,"/size":150,"/vaddr":6442487792,"@id":"otlResourceMgr::getPointCoords"}

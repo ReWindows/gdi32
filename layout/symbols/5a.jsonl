@@ -2,12 +2,12 @@
 {"/rva":11696,"/size":208,"/vaddr":6442462640,"@id":"?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@JPEBE@Z"}
 {"/rva":220880,"/size":0,"/vaddr":6442671824,"@id":"?GetCache@COtlsClient@@UEAAJKPEAPEBXPEAJPEAK@Z"}
 {"/rva":247824,"/size":0,"/vaddr":6442698768,"@id":"?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z"}
-{"/rva":816196,"/size":232,"/vaddr":6443267140,"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"}
+{"/rva":816704,"/size":232,"/vaddr":6443267648,"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"}
 {"/rva":464752,"/size":80,"/vaddr":6442915696,"@id":"DdCreateMoComp"}
 {"/rva":347056,"/size":0,"/vaddr":6442798000,"@id":"NtUserMagControl"}
 {"/rva":136864,"/size":992,"/vaddr":6442587808,"@id":"PlayEnhMetaFileRecord"}
 {"/rva":73504,"/size":176,"/vaddr":6442524448,"@id":"RoundRect"}
-{"/rva":576892,"/size":28,"/vaddr":6443027836,"@id":"UMPDRestoreOffset"}
+{"/rva":576924,"/size":28,"/vaddr":6443027868,"@id":"UMPDRestoreOffset"}
 {"/rva":337424,"/size":16,"/vaddr":6442788368,"@id":"ZwGdiD3dContextDestroy"}
 {"/rva":338592,"/size":16,"/vaddr":6442789536,"@id":"ZwGdiDdDDIGetProcessSchedulingPriorityClass"}
 {"/rva":340160,"/size":16,"/vaddr":6442791104,"@id":"ZwGdiDdDestroyFullscreenSprite"}

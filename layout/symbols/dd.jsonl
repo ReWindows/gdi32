@@ -1,6 +1,6 @@
 {"/rva":577456,"/size":0,"/vaddr":6443028400,"@id":"#ordinal1002"}
 {"/rva":258160,"/size":0,"/vaddr":6442709104,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":622560,"/size":160,"/vaddr":6443073504,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":623152,"/size":160,"/vaddr":6443074096,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":339024,"/size":0,"/vaddr":6442789968,"@id":"D3DKMTOpenNtHandleFromName"}
 {"/rva":339728,"/size":0,"/vaddr":6442790672,"@id":"D3DKMTSetStablePowerState"}
 {"/rva":336432,"/size":0,"/vaddr":6442787376,"@id":"NtDCompositionSetDebugCounter"}

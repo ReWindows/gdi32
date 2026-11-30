@@ -1,4 +1,4 @@
-{"/rva":1273032,"/size":0,"/vaddr":6443723976,"@id":"??_C@_06BIJPPMNA@Vrinda?$AA@"}
+{"/rva":1273144,"/size":0,"/vaddr":6443724088,"@id":"??_C@_06BIJPPMNA@Vrinda?$AA@"}
 {"/rva":90984,"/size":692,"/vaddr":6442541928,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/rva":15092,"/size":164,"/vaddr":6442466036,"@id":"?WriteClusterToFullBuffers@UniversalEngineShaper@@IEAAXPEAGPEAUotlGlyphInfo@@GG@Z"}
 {"/rva":474192,"/size":16,"/vaddr":6442925136,"@id":"AddFontResourceW"}
@@ -19,7 +19,7 @@
 {"/rva":333120,"/size":16,"/vaddr":6442784064,"@id":"ZwGdiOffsetRgn"}
 {"/rva":349152,"/size":32,"/vaddr":6442800096,"@id":"ZwUserSetWindowLongPtr"}
 {"/rva":332512,"/size":16,"/vaddr":6442783456,"@id":"ZwUserShowWindow"}
-{"/rva":832656,"/size":0,"/vaddr":6443283600,"@id":"__imp_GetSystemWindowsDirectoryW"}
-{"/rva":832368,"/size":0,"/vaddr":6443283312,"@id":"__imp_TlsAlloc"}
+{"/rva":832664,"/size":0,"/vaddr":6443283608,"@id":"__imp_GetSystemWindowsDirectoryW"}
+{"/rva":832360,"/size":0,"/vaddr":6443283304,"@id":"__imp_TlsAlloc"}
 {"/rva":1468928,"/size":0,"/vaddr":6443919872,"@id":"gpwcFontsDir"}
 {"/rva":831896,"/size":0,"/vaddr":6443282840,"@id":"api-ms-win-core-file-l2-1-1_NULL_THUNK_DATA"}

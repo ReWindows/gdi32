@@ -1,12 +1,12 @@
-{"/rva":795976,"/size":420,"/vaddr":6443246920,"@id":"?AddUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
+{"/rva":796600,"/size":420,"/vaddr":6443247544,"@id":"?AddUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
 {"/rva":107976,"/size":0,"/vaddr":6442558920,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
 {"/rva":609068,"/size":120,"/vaddr":6443060012,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
-{"/rva":753284,"/size":576,"/vaddr":6443204228,"@id":"?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z"}
+{"/rva":753908,"/size":576,"/vaddr":6443204852,"@id":"?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z"}
 {"/rva":178556,"/size":0,"/vaddr":6442629500,"@id":"?Resize@?$MemoryBuffer@K@@QEAAHJ@Z"}
 {"/rva":283416,"/size":0,"/vaddr":6442734360,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
-{"/rva":649100,"/size":244,"/vaddr":6443100044,"@id":"?UspAllocStatic@@YAJHPEAPEAX@Z"}
+{"/rva":649612,"/size":244,"/vaddr":6443100556,"@id":"?UspAllocStatic@@YAJHPEAPEAX@Z"}
 {"/rva":337008,"/size":0,"/vaddr":6442787952,"@id":"BRUSHOBJ_pvAllocRbrush"}
-{"/rva":559696,"/size":64,"/vaddr":6443010640,"@id":"EngGetDriverName"}
+{"/rva":559728,"/size":64,"/vaddr":6443010672,"@id":"EngGetDriverName"}
 {"/rva":341952,"/size":0,"/vaddr":6442792896,"@id":"GetCertificate"}
 {"/rva":290672,"/size":32,"/vaddr":6442741616,"@id":"GetWorldTransform"}
 {"/rva":491732,"/size":108,"/vaddr":6442942676,"@id":"IcmCreateProfileFromLCS"}
@@ -20,4 +20,4 @@
 {"/rva":332720,"/size":16,"/vaddr":6442783664,"@id":"ZwGdiD3dDrawPrimitives2"}
 {"/rva":331776,"/size":16,"/vaddr":6442782720,"@id":"ZwGdiSetDIBitsToDeviceInternal"}
 {"/rva":346336,"/size":16,"/vaddr":6442797280,"@id":"ZwUserGetWindowBand"}
-{"/rva":832592,"/size":0,"/vaddr":6443283536,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
+{"/rva":832624,"/size":0,"/vaddr":6443283568,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}

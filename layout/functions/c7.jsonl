@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":791948,"/size":488,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792572,"/size":488,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119880,"/size":578,"@id":"?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85256,"/size":156,"@id":"?UnicodeICmp@@YAHPEA_W0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112192,"/size":144,"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205184,"/size":272,"@id":"?getCoverageTable@otlChainingLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539552,"/size":144,"@id":"AnimatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539584,"/size":144,"@id":"AnimatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481936,"/size":672,"@id":"ColorCorrectPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334208,"/size":16,"@id":"DdEntry50"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534672,"/size":60,"@id":"GdiSetBatchLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543584,"/size":32,"@id":"GetEUDCTimeStamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528864,"/size":16,"@id":"GetNearestPaletteIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515648,"/size":100,"@id":"GetSizeOfColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534704,"/size":60,"@id":"GdiSetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543616,"/size":32,"@id":"GetEUDCTimeStamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528896,"/size":16,"@id":"GetNearestPaletteIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515680,"/size":100,"@id":"GetSizeOfColorTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293808,"/size":272,"@id":"GetSystemPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495224,"/size":256,"@id":"IcmGetDefaultCamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56728,"/size":168,"@id":"MF_SetDD"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":331376,"/size":16,"@id":"NtUserQueryWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347392,"/size":16,"@id":"NtUserRealChildWindowFromPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512120,"/size":56,"@id":"StringCchCopyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545488,"/size":144,"@id":"vSetCheckDBCSTrailByte"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545520,"/size":144,"@id":"vSetCheckDBCSTrailByte"}

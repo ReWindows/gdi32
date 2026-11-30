@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":184280,"/size":68,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577632,"/size":44,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659376,"/size":164,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659888,"/size":164,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337072,"/size":16,"@id":"CLIPOBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297152,"/size":32,"@id":"CreatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339504,"/size":16,"@id":"D3DKMTReleaseKeyedMutex2"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":334912,"/size":16,"@id":"NtUserPaintMenuBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348416,"/size":16,"@id":"NtUserSetThreadInputBlocked"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348464,"/size":16,"@id":"NtUserSetWindowBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648624,"/size":476,"@id":"ScriptSubstituteSingleGlyph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649136,"/size":476,"@id":"ScriptSubstituteSingleGlyph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328608,"/size":64,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721920,"/size":59,"@id":"ag_action_2_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722544,"/size":59,"@id":"ag_action_2_er_proc"}

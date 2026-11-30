@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":85412,"/size":446,"@id":"?InitUnistor@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37004,"/size":210,"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529488,"/size":384,"@id":"AbortDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529520,"/size":384,"@id":"AbortDoc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337680,"/size":16,"@id":"DdEntry15"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301268,"/size":92,"@id":"EndDocPrinterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455680,"/size":32,"@id":"GetAspectRatioFilterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515804,"/size":32,"@id":"LongToUShort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515836,"/size":32,"@id":"LongToUShort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345392,"/size":16,"@id":"NtUserGetCIMSSM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333424,"/size":16,"@id":"NtUserSetThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555448,"/size":352,"@id":"bRecordEmbedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555480,"/size":352,"@id":"bRecordEmbedFonts"}

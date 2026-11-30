@@ -1,4 +1,4 @@
-{"/rva":1341476,"/size":0,"/vaddr":6443792420,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
+{"/rva":1341588,"/size":0,"/vaddr":6443792532,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
 {"/rva":339264,"/size":0,"/vaddr":6442790208,"@id":"D3DKMTPresent"}
 {"/rva":458160,"/size":704,"/vaddr":6442909104,"@id":"GetKerningPairsA"}
 {"/rva":453760,"/size":16,"/vaddr":6442904704,"@id":"GetTransform"}
@@ -12,7 +12,7 @@
 {"/rva":344192,"/size":16,"/vaddr":6442795136,"@id":"ZwSetCompositionSurfaceBufferCompositionMode"}
 {"/rva":331744,"/size":16,"/vaddr":6442782688,"@id":"ZwUserCallHwndParamLock"}
 {"/rva":333296,"/size":16,"/vaddr":6442784240,"@id":"ZwUserFillWindow"}
-{"/rva":1446140,"/size":0,"/vaddr":6443897084,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":1446660,"/size":0,"/vaddr":6443897604,"@id":"__NULL_IMPORT_DESCRIPTOR"}
-{"/rva":552364,"/size":132,"/vaddr":6443003308,"@id":"bAddUFIandWriteSpool"}
+{"/rva":1446284,"/size":0,"/vaddr":6443897228,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":1446804,"/size":0,"/vaddr":6443897748,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":552396,"/size":132,"/vaddr":6443003340,"@id":"bAddUFIandWriteSpool"}
 {"/rva":1458632,"/size":0,"/vaddr":6443909576,"@id":"gbLpk"}

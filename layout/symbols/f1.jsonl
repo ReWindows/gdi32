@@ -1,8 +1,8 @@
-{"/rva":658780,"/size":596,"/vaddr":6443109724,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
+{"/rva":659292,"/size":596,"/vaddr":6443110236,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
 {"/rva":296168,"/size":0,"/vaddr":6442747112,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
-{"/rva":613648,"/size":96,"/vaddr":6443064592,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":616528,"/size":112,"/vaddr":6443067472,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1374976,"/size":0,"/vaddr":6443825920,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
+{"/rva":614240,"/size":96,"/vaddr":6443065184,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":617120,"/size":112,"/vaddr":6443068064,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1375088,"/size":0,"/vaddr":6443826032,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
 {"/rva":338304,"/size":0,"/vaddr":6442789248,"@id":"D3DKMTDestroyPagingQueue"}
 {"/rva":336736,"/size":0,"/vaddr":6442787680,"@id":"NtDCompositionTelemetryTouchInteractionEnd"}
 {"/rva":339584,"/size":0,"/vaddr":6442790528,"@id":"NtGdiDdDDISetAllocationPriority"}
@@ -13,8 +13,8 @@
 {"/rva":343520,"/size":0,"/vaddr":6442794464,"@id":"NtGdiSetPixelFormat"}
 {"/rva":348144,"/size":0,"/vaddr":6442799088,"@id":"NtUserSetImmersiveBackgroundWindow"}
 {"/procedure_size":280,"/rva":291612,"/size":280,"/vaddr":6442742556,"@id":"ShapingLibraryInternal::GetHangulCharClass"}
-{"/procedure_size":564,"/rva":26132,"/size":564,"/vaddr":6442477076,"@id":"ShapingLibraryInternal::UniversalCluster::TryAddNextCharToCluster"}
-{"/rva":550268,"/size":132,"/vaddr":6443001212,"@id":"StringCbCopyW"}
+{"/procedure_size":564,"/rva":26744,"/size":564,"/vaddr":6442477688,"@id":"ShapingLibraryInternal::UniversalCluster::TryAddNextCharToCluster"}
+{"/rva":550300,"/size":132,"/vaddr":6443001244,"@id":"StringCbCopyW"}
 {"/rva":338640,"/size":16,"/vaddr":6442789584,"@id":"ZwGdiDdDDIGetScanLine"}
 {"/rva":341936,"/size":16,"/vaddr":6442792880,"@id":"ZwGdiGetCOPPCompatibleOPMInformation"}
 {"/rva":344240,"/size":16,"/vaddr":6442795184,"@id":"ZwSetCompositionSurfaceStatistics"}

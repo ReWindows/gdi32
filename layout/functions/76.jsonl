@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":63248,"/size":81,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12964,"/size":168,"@id":"?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322640,"/size":96,"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823920,"/size":176,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824428,"/size":176,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194144,"/size":32,"@id":"?lookupCount@otlFeatureTable@@QEBAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99856,"/size":112,"@id":"GdiRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515236,"/size":124,"@id":"GetBitmap16Size"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522784,"/size":212,"@id":"MF16_RecordParmsPoly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515268,"/size":124,"@id":"GetBitmap16Size"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522816,"/size":212,"@id":"MF16_RecordParmsPoly"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598408,"/size":172,"@id":"MF_ExtFloodFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336896,"/size":16,"@id":"NtGdiAddRemoteFontToDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333856,"/size":16,"@id":"NtGdiCreatePaletteInternal"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":348080,"/size":16,"@id":"NtUserSetGestureConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348448,"/size":16,"@id":"NtUserSetWindowArrangement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331440,"/size":16,"@id":"NtUserWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550600,"/size":184,"@id":"RemoteRasterizerCompatible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550632,"/size":184,"@id":"RemoteRasterizerCompatible"}

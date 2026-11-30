@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":748624,"/size":180,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27312,"/size":48,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619840,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749248,"/size":180,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25088,"/size":48,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620432,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464832,"/size":1088,"@id":"DdCreateSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299072,"/size":16,"@id":"GetTextCharset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498548,"/size":1696,"@id":"IcmSetDestinationColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508832,"/size":264,"@id":"IcmUpdateDCColorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583104,"/size":112,"@id":"IsValidEnhMetaRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638400,"/size":32,"@id":"LpkPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541728,"/size":232,"@id":"PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638912,"/size":32,"@id":"LpkPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541760,"/size":232,"@id":"PolyPolyline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453704,"/size":40,"@id":"ULongMult"}

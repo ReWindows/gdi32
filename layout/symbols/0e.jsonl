@@ -1,11 +1,11 @@
-{"/rva":717612,"/size":156,"/vaddr":6443168556,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
-{"/rva":719960,"/size":60,"/vaddr":6443170904,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/rva":613968,"/size":0,"/vaddr":6443064912,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":718124,"/size":156,"/vaddr":6443169068,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
+{"/rva":720588,"/size":60,"/vaddr":6443171532,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/rva":614560,"/size":0,"/vaddr":6443065504,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":273488,"/size":36,"/vaddr":6442724432,"@id":"CreateICW"}
 {"/rva":463760,"/size":288,"/vaddr":6442914704,"@id":"D3DKMTRegisterTrimNotification"}
 {"/procedure_size":537,"/rva":308384,"/size":537,"/vaddr":6442759328,"@id":"DuplicateDriverInfo5W"}
 {"/rva":44048,"/size":56,"/vaddr":6442494992,"@id":"GetPixelFormat"}
-{"/rva":524224,"/size":264,"/vaddr":6442975168,"@id":"MF16_TextOut"}
+{"/rva":524256,"/size":264,"/vaddr":6442975200,"@id":"MF16_TextOut"}
 {"/rva":338544,"/size":0,"/vaddr":6442789488,"@id":"NtGdiDdDDIGetOverlayState"}
 {"/rva":338640,"/size":0,"/vaddr":6442789584,"@id":"NtGdiDdDDIGetScanLine"}
 {"/rva":340224,"/size":0,"/vaddr":6442791168,"@id":"NtGdiDdFlipToGDISurface"}
@@ -19,7 +19,7 @@
 {"/rva":335008,"/size":16,"/vaddr":6442785952,"@id":"ZwUserGetCaretBlinkTime"}
 {"/rva":347456,"/size":16,"/vaddr":6442798400,"@id":"ZwUserRegisterEdgy"}
 {"/rva":334144,"/size":16,"/vaddr":6442785088,"@id":"ZwUserScrollWindowEx"}
-{"/rva":831944,"/size":0,"/vaddr":6443282888,"@id":"__imp_HeapAlloc"}
+{"/rva":831928,"/size":0,"/vaddr":6443282872,"@id":"__imp_HeapAlloc"}
 {"/rva":831680,"/size":0,"/vaddr":6443282624,"@id":"__imp_IntersectRect"}
-{"/rva":831968,"/size":0,"/vaddr":6443282912,"@id":"__imp_LocalReAlloc"}
+{"/rva":831984,"/size":0,"/vaddr":6443282928,"@id":"__imp_LocalReAlloc"}
 {"/rva":126988,"/size":100,"/vaddr":6442577932,"@id":"hrBitmapScanSize"}

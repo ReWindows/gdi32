@@ -1,7 +1,7 @@
 {"/rva":67496,"/size":0,"/vaddr":6442518440,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
 {"/rva":60640,"/size":0,"/vaddr":6442511584,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":293328,"/size":0,"/vaddr":6442744272,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/rva":617728,"/size":240,"/vaddr":6443068672,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":618320,"/size":240,"/vaddr":6443069264,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1464832,"/size":0,"/vaddr":6443915776,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
 {"/procedure_size":47,"/rva":157800,"/size":47,"/vaddr":6442608744,"@id":"CUspShapingDrawingSurface::~CUspShapingDrawingSurface"}
 {"/rva":338736,"/size":0,"/vaddr":6442789680,"@id":"D3DKMTLock"}
