@@ -1,10 +1,4 @@
-{"/rva":36416,"/size":0,"/vaddr":6442487360,"@id":"DdEntry48"}
-{"/rva":55216,"/size":0,"/vaddr":6442506160,"@id":"GdiComment"}
-{"/rva":44544,"/size":12,"/vaddr":6442495488,"@id":"UpdateICMRegKeyW"}
-{"/rva":162144,"/size":0,"/vaddr":6442613088,"@id":"__imp_GdiConvertBitmap"}
-{"/rva":163288,"/size":0,"/vaddr":6442614232,"@id":"__imp_NamedEscape"}
-{"/rva":67872,"/size":0,"/vaddr":6442518816,"@id":"__imp_NtGdiCLIPOBJ_bEnum"}
-{"/rva":28760,"/size":18,"/vaddr":6442479704,"@id":"__imp_load_BitBlt"}
-{"/rva":38412,"/size":20,"/vaddr":6442489356,"@id":"__imp_load_GdiConvertBitmapV5"}
-{"/rva":41196,"/size":20,"/vaddr":6442492140,"@id":"__imp_load_GditPushCallerInfo"}
-{"/rva":41644,"/size":20,"/vaddr":6442492588,"@id":"__imp_load_GetCharWidthFloatW"}
+{"/rva":76568,"/size":0,"/vaddr":6442527512,"@id":"??_C@_1CE@LAHFCPPD@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAs?$AAe?$AAc?$AAt?$AAC?$AAl?$AAi?$AAp?$AAR?$AAe@"}
+{"/rva":40464,"/size":240,"/vaddr":6442491408,"@id":"CreateMetaFileA_Forwarder"}
+{"/rva":59768,"/size":0,"/vaddr":6442510712,"@id":"IsGetOutlineTextMetricsWPresent"}
+{"/rva":59546,"/size":18,"/vaddr":6442510490,"@id":"__imp_load_BitBlt"}
