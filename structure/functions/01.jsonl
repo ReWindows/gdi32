@@ -1,1 +1,7 @@
+{"@id":"D3DKMTCreateProtectedSession","symbol_ids":["D3DKMTCreateProtectedSession","NtGdiDdDDICreateProtectedSession"]}
+{"@id":"DdEntry27","symbol_ids":["DdEntry27","NtGdiDdFlipToGDISurface"]}
+{"@id":"__imp_load_NtGdiDdGetAvailDriverMemory","symbol_ids":["__imp_load_NtGdiDdGetAvailDriverMemory"]}
+{"@id":"__imp_load_NtGdiDdQueryVisRgnUniqueness","symbol_ids":["__imp_load_NtGdiDdQueryVisRgnUniqueness"]}
+{"@id":"__imp_load_NtGdiDxgGenericThunk","symbol_ids":["__imp_load_NtGdiDxgGenericThunk"]}
+{"@id":"__imp_load_PolyTextOutA","symbol_ids":["__imp_load_PolyTextOutA"]}
 {"@id":"__imp_load_SetDIBColorTable","symbol_ids":["__imp_load_SetDIBColorTable"]}

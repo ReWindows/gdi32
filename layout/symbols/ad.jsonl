@@ -1,6 +1,11 @@
-{"/rva":74560,"/size":0,"/vaddr":6442525504,"@id":"??_C@_1CM@MHLIKKAF@?$AAS?$AAe?$AAt?$AAT?$AAe?$AAx?$AAt?$AAC?$AAh?$AAa?$AAr?$AAa?$AAc?$AAt?$AAe?$AAr?$AAE?$AAx?$AAt?$AAr?$AAa?$AA?$AA@"}
-{"/rva":32672,"/size":0,"/vaddr":6442483616,"@id":"GetTextExtentExPointI"}
-{"/rva":59404,"/size":0,"/vaddr":6442510348,"@id":"IsPlayEnhMetaFilePresent"}
-{"/rva":17952,"/size":0,"/vaddr":6442468896,"@id":"SetBkMode"}
-{"/rva":111608,"/size":0,"/vaddr":6442562552,"@id":"__imp_GetTextCharsetInfo"}
-{"/rva":87480,"/size":0,"/vaddr":6442538424,"@id":"ext-ms-win-gdi-dc-create-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":32688,"/size":12,"/vaddr":6442483632,"@id":"AddFontResourceExA"}
+{"/rva":54816,"/size":0,"/vaddr":6442505760,"@id":"GetTextExtentExPointI"}
+{"/rva":27144,"/size":0,"/vaddr":6442478088,"@id":"IsPlayEnhMetaFilePresent"}
+{"/rva":46268,"/size":0,"/vaddr":6442497212,"@id":"IsResizePalettePresent"}
+{"/rva":29088,"/size":16,"/vaddr":6442480032,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/rva":36784,"/size":12,"/vaddr":6442487728,"@id":"NtGdiEngCreateClip"}
+{"/rva":13984,"/size":64,"/vaddr":6442464928,"@id":"SetBkMode"}
+{"/rva":154392,"/size":0,"/vaddr":6442605336,"@id":"__imp_GdiConvertMetaFilePict"}
+{"/rva":62896,"/size":0,"/vaddr":6442513840,"@id":"__imp_NtGdiDdDDIGetContextSchedulingPriority"}
+{"/rva":38780,"/size":20,"/vaddr":6442489724,"@id":"__imp_load_GdiCleanCacheDC"}
+{"/rva":42620,"/size":20,"/vaddr":6442493564,"@id":"__imp_load_GetETM"}

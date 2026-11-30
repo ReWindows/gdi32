@@ -1,6 +1,10 @@
-{"/rva":4104,"/size":168,"/vaddr":6442455048,"@id":"_TlgWrite"}
-{"/rva":111616,"/size":0,"/vaddr":6442562560,"@id":"__imp_ExtTextOutA"}
-{"/rva":66248,"/size":0,"/vaddr":6442517192,"@id":"__imp__initterm_e"}
-{"/rva":57250,"/size":18,"/vaddr":6442508194,"@id":"__imp_load_GetWindowOrgEx"}
-{"/rva":53776,"/size":392,"/vaddr":6442504720,"@id":"__report_gsfailure"}
-{"/rva":66592,"/size":0,"/vaddr":6442517536,"@id":"__xc_z"}
+{"/rva":37872,"/size":0,"/vaddr":6442488816,"@id":"EngTransparentBlt"}
+{"/rva":40912,"/size":12,"/vaddr":6442491856,"@id":"GdiPlayDCScript"}
+{"/rva":46268,"/size":0,"/vaddr":6442497212,"@id":"IsGetEnhMetaFileAPresent"}
+{"/rva":145088,"/size":0,"/vaddr":6442596032,"@id":"LpkEditControl"}
+{"/rva":44592,"/size":12,"/vaddr":6442495536,"@id":"QueryFontAssocStatus"}
+{"/rva":153168,"/size":0,"/vaddr":6442604112,"@id":"__imp_NtGdiDDCCIGetTimingReport"}
+{"/rva":63448,"/size":0,"/vaddr":6442514392,"@id":"__imp_NtGdiDdDDIQueryProcessOfferInfo"}
+{"/rva":23660,"/size":20,"/vaddr":6442474604,"@id":"__imp_load_GetWindowOrgEx"}
+{"/rva":47048,"/size":18,"/vaddr":6442497992,"@id":"__imp_load_SetMiterLimitImpl"}
+{"/rva":21440,"/size":331,"/vaddr":6442472384,"@id":"__report_gsfailure"}

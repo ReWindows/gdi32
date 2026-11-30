@@ -1,1 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62858,"/size":34,"@id":"__DllMainCRTStartup$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34320,"/size":12,"@id":"DdCreateFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38896,"/size":12,"@id":"GdiConvertBitmap"}

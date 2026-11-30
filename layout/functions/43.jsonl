@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5936,"/size":240,"@id":"DeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34928,"/size":12,"@id":"DdEntry24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35216,"/size":12,"@id":"DdEntry32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8496,"/size":64,"@id":"DeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45072,"/size":12,"@id":"SelectFontLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43932,"/size":20,"@id":"__imp_load_IsValidEnhMetaRecordOffExt"}
