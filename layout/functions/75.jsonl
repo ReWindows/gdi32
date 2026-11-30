@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":631928,"/size":144,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755184,"/size":548,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581468,"/size":160,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629160,"/size":44,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500880,"/size":116,"@id":"IcmSelectExtPen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336016,"/size":16,"@id":"NtGdiCreateClientObj"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347712,"/size":16,"@id":"NtUserGetKeyNameText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632200,"/size":144,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756256,"/size":548,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581740,"/size":160,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629432,"/size":44,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501072,"/size":116,"@id":"IcmSelectExtPen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336544,"/size":16,"@id":"NtGdiCreateClientObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348240,"/size":16,"@id":"NtUserGetKeyNameText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301200,"/size":20,"@id":"SetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554320,"/size":92,"@id":"WriteSubFontToSpoolFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554480,"/size":92,"@id":"WriteSubFontToSpoolFile"}

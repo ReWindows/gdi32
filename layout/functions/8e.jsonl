@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14032,"/size":52,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221984,"/size":360,"@id":"?GetDefaultGlyphs@COtlsClient@@UEAAJPEBVotlList@@PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762264,"/size":220,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830612,"/size":1168,"@id":"?apply@otlCursivePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613776,"/size":176,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763336,"/size":220,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831732,"/size":1168,"@id":"?apply@otlCursivePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614144,"/size":176,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73088,"/size":68,"@id":"DeleteEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163312,"/size":32,"@id":"GetTextExtentPoint32W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76288,"/size":64,"@id":"IsValidMetaHeader16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336400,"/size":16,"@id":"NtUserEnableMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335392,"/size":16,"@id":"NtUserGetScrollBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336928,"/size":16,"@id":"NtUserEnableMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335920,"/size":16,"@id":"NtUserGetScrollBarInfo"}

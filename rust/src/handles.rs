@@ -23,6 +23,12 @@ pub struct AutoBuffer_wchar_t__1 { _opaque: [u8; 0] }
 pub struct AutoBuffer_wchar_t__16 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct AutoLocalAlloc_struct__DRIVER_INFO_8W { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AutoLocalAlloc_unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct BitmapInfoPtr { _opaque: [u8; 0] }
 
 #[repr(C)]
