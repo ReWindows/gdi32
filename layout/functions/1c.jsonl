@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":254416,"/size":3268,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808088,"/size":256,"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348704,"/size":16,"@id":"D3DKMTCheckOcclusion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574992,"/size":16,"@id":"EngFreeModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342496,"/size":16,"@id":"NtGdiDeleteObjectApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352688,"/size":16,"@id":"NtGdiFrameRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356064,"/size":16,"@id":"NtUserEnableMouseInputForCursorSuppression"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345648,"/size":16,"@id":"NtUserGetClipboardFormatName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254512,"/size":3268,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807972,"/size":256,"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348800,"/size":16,"@id":"D3DKMTCheckOcclusion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574864,"/size":16,"@id":"EngFreeModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342592,"/size":16,"@id":"NtGdiDeleteObjectApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352784,"/size":16,"@id":"NtGdiFrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356160,"/size":16,"@id":"NtUserEnableMouseInputForCursorSuppression"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345744,"/size":16,"@id":"NtUserGetClipboardFormatName"}
