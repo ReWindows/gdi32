@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27616,"/size":16,"@id":"GetWindowOrgEx#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32704,"/size":32,"@id":"__imp_load_SetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29680,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50176,"/size":16,"@id":"NtGdiCreateClientObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62320,"/size":16,"@id":"SetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38960,"/size":32,"@id":"__imp_load_EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38240,"/size":32,"@id":"__imp_load_NtGdiEngCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26592,"/size":32,"@id":"__imp_load_SetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23872,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_1_dll"}

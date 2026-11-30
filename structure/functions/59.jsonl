@@ -1,0 +1,7 @@
+{"@id":"NtGdiGetFontFileData","symbol_ids":["NtGdiGetFontFileData"]}
+{"@id":"NtGdiSetVirtualResolution","symbol_ids":["NtGdiSetVirtualResolution"]}
+{"@id":"SetWorldTransformImpl","symbol_ids":["SetWorldTransformImpl"]}
+{"@id":"__imp_load_GdiAddFontResourceW","symbol_ids":["__imp_load_GdiAddFontResourceW"]}
+{"@id":"__imp_load_GetBrushAttributes","symbol_ids":["__imp_load_GetBrushAttributes"]}
+{"@id":"__imp_load_NtGdiAddFontResourceW","symbol_ids":["__imp_load_NtGdiAddFontResourceW"]}
+{"@id":"__imp_load_NtGdiDdCreateMoComp","symbol_ids":["__imp_load_NtGdiDdCreateMoComp"]}

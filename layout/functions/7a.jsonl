@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18032,"/size":112,"@id":"CreateEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31936,"/size":16,"@id":"AddFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33376,"/size":16,"@id":"CreateColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69632,"/size":112,"@id":"CreateEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29408,"/size":16,"@id":"D3DKMTNetDispGetNextChunkInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":16,"@id":"GetSuggestedOPMProtectedOutputArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56416,"/size":16,"@id":"NtGdiMakeObjectUnXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60688,"/size":16,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61840,"/size":16,"@id":"ScaleViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41408,"/size":32,"@id":"__imp_load_GdiAddGlsBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45248,"/size":32,"@id":"__imp_load_GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47072,"/size":32,"@id":"__imp_load_GetHFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48176,"/size":32,"@id":"__imp_load_GetTextExtentPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54944,"/size":32,"@id":"__imp_load_NtGdiGetNearestPaletteIndex"}

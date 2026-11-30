@@ -1,4 +1,7 @@
-{"@id":"GetDeviceCaps#1","symbol_ids":["GetDeviceCaps"]}
-{"@id":"PlgBlt","symbol_ids":["PlgBlt","PlgBlt_Forwarder"]}
-{"@id":"SetMetaFileBitsEx#1","symbol_ids":["SetMetaFileBitsEx"]}
-{"@id":"__imp_load_CreateDCA","symbol_ids":["__imp_load_CreateDCA"]}
+{"@id":"D3DKMTSetSyncRefreshCountWaitTarget","symbol_ids":["D3DKMTSetSyncRefreshCountWaitTarget","NtGdiDdDDISetSyncRefreshCountWaitTarget"]}
+{"@id":"D3DKMTWaitForSynchronizationObjectFromGpu","symbol_ids":["D3DKMTWaitForSynchronizationObjectFromGpu","NtGdiDdDDIWaitForSynchronizationObjectFromGpu"]}
+{"@id":"GdiConvertBitmapV5","symbol_ids":["GdiConvertBitmapV5"]}
+{"@id":"PlgBlt","symbol_ids":["PlgBlt"]}
+{"@id":"SelectObjectImpl","symbol_ids":["SelectObjectImpl"]}
+{"@id":"__imp_load_NtGdiGetDeviceGammaRamp","symbol_ids":["__imp_load_NtGdiGetDeviceGammaRamp"]}
+{"@id":"vSetPldc","symbol_ids":["vSetPldc"]}
