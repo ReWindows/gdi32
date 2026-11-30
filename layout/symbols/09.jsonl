@@ -1,4 +1,11 @@
-{"/rva":17456,"/size":0,"/vaddr":6442468400,"@id":"SetTextAlign#1"}
-{"/rva":36688,"/size":16,"/vaddr":6442487632,"@id":"StartDocA"}
-{"/rva":41744,"/size":0,"/vaddr":6442492688,"@id":"__imp_GetTickCount"}
-{"/rva":74864,"/size":0,"/vaddr":6442525808,"@id":"__imp_SetEnhMetaFileBits"}
+{"/rva":33232,"/size":0,"/vaddr":6442484176,"@id":"CreateBitmapFromDxSurface"}
+{"/rva":75280,"/size":96,"/vaddr":6442526224,"@id":"SetWindowExtExStub"}
+{"/rva":13872,"/size":96,"/vaddr":6442464816,"@id":"SetWindowOrgExStub"}
+{"/rva":75376,"/size":0,"/vaddr":6442526320,"@id":"StartDocA"}
+{"/rva":199768,"/size":0,"/vaddr":6442650712,"@id":"__imp_GdiGetCharDimensions"}
+{"/rva":200320,"/size":0,"/vaddr":6442651264,"@id":"__imp_GetFontLanguageInfo"}
+{"/rva":78416,"/size":0,"/vaddr":6442529360,"@id":"__imp_GetTickCount"}
+{"/rva":79488,"/size":0,"/vaddr":6442530432,"@id":"__imp_NtGdiDdDDISetAllocationPriority"}
+{"/rva":203248,"/size":0,"/vaddr":6442654192,"@id":"__imp_SetEnhMetaFileBits"}
+{"/rva":78464,"/size":0,"/vaddr":6442529408,"@id":"__imp_UnloadUserModePrinterDriver"}
+{"/rva":27408,"/size":32,"/vaddr":6442478352,"@id":"__imp_load_DwmHLSurfCloseCompositorRef"}

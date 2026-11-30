@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28912,"/size":16,"@id":"LPtoDP#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28816,"/size":16,"@id":"MoveToEx#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35584,"/size":16,"@id":"DdEntry29"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39664,"/size":16,"@id":"EngReleaseSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54832,"/size":16,"@id":"NtGdiGetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58144,"/size":16,"@id":"NtGdiSaveDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50960,"/size":32,"@id":"__imp_load_NtGdiCreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62720,"/size":32,"@id":"__imp_load_SetLayoutWidth"}

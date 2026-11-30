@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23372,"/size":68,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32272,"/size":16,"@id":"BRUSHOBJ_pvGetRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38992,"/size":16,"@id":"EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43216,"/size":16,"@id":"GdiEntry8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46720,"/size":16,"@id":"GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26892,"/size":84,"@id":"IsStartDocAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37376,"/size":32,"@id":"__imp_load_NtGdiDestroyPhysicalMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54368,"/size":32,"@id":"__imp_load_NtGdiGetFontData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56768,"/size":32,"@id":"__imp_load_NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58400,"/size":32,"@id":"__imp_load_NtGdiSelectFont"}

@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8048,"/size":128,"@id":"CreateDIBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29440,"/size":16,"@id":"SwapBuffers#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23360,"/size":12,"@id":"_guard_check_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15120,"/size":128,"@id":"CreateDIBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45568,"/size":16,"@id":"GetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50848,"/size":16,"@id":"NtGdiCreateRoundRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62080,"/size":16,"@id":"SetAbortProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17840,"/size":64,"@id":"SetICMMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54416,"/size":32,"@id":"__imp_load_NtGdiGetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55280,"/size":32,"@id":"__imp_load_NtGdiGetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65312,"/size":24,"@id":"_guard_check_icall_nop"}

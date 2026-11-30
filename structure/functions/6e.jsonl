@@ -1,3 +1,1 @@
-{"@id":"CloseMetaFile#1","symbol_ids":["CloseMetaFile"]}
-{"@id":"GetObjectType#1","symbol_ids":["GetObjectType"]}
-{"@id":"PlayMetaFile","symbol_ids":["PlayMetaFile","PlayMetaFile_Forwarder"]}
+{"@id":"PlayMetaFile","symbol_ids":["PlayMetaFile","PlayMetaFileStub"]}

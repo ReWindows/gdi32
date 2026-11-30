@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16496,"/size":48,"@id":"GetTextCharset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33520,"/size":32,"@id":"__imp_load_BeginPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30240,"/size":32,"@id":"__imp_load_GetCharWidthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":16,"@id":"CreateScalableFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45664,"/size":16,"@id":"GetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24624,"/size":16,"@id":"GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48544,"/size":16,"@id":"IsValidEnhMetaRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61120,"/size":16,"@id":"PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33296,"/size":32,"@id":"__imp_load_CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25344,"/size":32,"@id":"__imp_load_GetCharWidthA"}
