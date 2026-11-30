@@ -1,7 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28896,"/size":16,"@id":"D3DKMTDestroyPagingQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57376,"/size":16,"@id":"NtGdiPtVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59152,"/size":16,"@id":"NtGdiSetLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59488,"/size":16,"@id":"NtGdiSetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43232,"/size":32,"@id":"__imp_load_GdiEntry9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40736,"/size":32,"@id":"__imp_load_NtGdiFONTOBJ_cGetAllGlyphHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54560,"/size":32,"@id":"__imp_load_NtGdiGetGlyphIndicesW"}

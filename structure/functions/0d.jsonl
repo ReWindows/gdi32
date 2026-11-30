@@ -1,11 +1,2 @@
-{"@id":"CreateBitmapFromDxSurface2","symbol_ids":["CreateBitmapFromDxSurface2","NtGdiCreateBitmapFromDxSurface2"]}
-{"@id":"CreateSessionMappedDIBSection","symbol_ids":["CreateSessionMappedDIBSection"]}
-{"@id":"D3DKMTCloseAdapter","symbol_ids":["D3DKMTCloseAdapter","NtGdiDdDDICloseAdapter"]}
-{"@id":"D3DKMTSetVidPnSourceOwner1","symbol_ids":["D3DKMTSetVidPnSourceOwner1","NtGdiDdDDISetVidPnSourceOwner1"]}
-{"@id":"D3DKMTWaitForIdle","symbol_ids":["D3DKMTWaitForIdle","NtGdiDdDDIWaitForIdle"]}
-{"@id":"NtGdiGetBoundsRect","symbol_ids":["NtGdiGetBoundsRect"]}
-{"@id":"NtGdiGetFontFileInfo","symbol_ids":["NtGdiGetFontFileInfo"]}
-{"@id":"NtGdiPolyPolyDraw","symbol_ids":["NtGdiPolyPolyDraw"]}
-{"@id":"__imp_load_GdiPlayPrivatePageEMF","symbol_ids":["__imp_load_GdiPlayPrivatePageEMF"]}
-{"@id":"__imp_load_NtGdiCreateRoundRectRgn","symbol_ids":["__imp_load_NtGdiCreateRoundRectRgn"]}
-{"@id":"__imp_load_bMakePathNameW","symbol_ids":["__imp_load_bMakePathNameW"]}
+{"@id":"CreateBitmapFromDxSurface2","symbol_ids":["CreateBitmapFromDxSurface2","CreateBitmapFromDxSurface2_Forwarder"]}
+{"@id":"CreateDCW#1","symbol_ids":["CreateDCW"]}
