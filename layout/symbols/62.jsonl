@@ -1,0 +1,12 @@
+{"/rva":54496,"/size":0,"/vaddr":6442505440,"@id":"CreateEllipticRgnIndirect"}
+{"/rva":35824,"/size":0,"/vaddr":6442486768,"@id":"DdEntry28"}
+{"/rva":36112,"/size":0,"/vaddr":6442487056,"@id":"DdEntry36"}
+{"/rva":25232,"/size":0,"/vaddr":6442476176,"@id":"EngDeletePath"}
+{"/rva":29840,"/size":12,"/vaddr":6442480784,"@id":"GetCharWidthW"}
+{"/rva":30128,"/size":12,"/vaddr":6442481072,"@id":"GetTextFaceW"}
+{"/rva":25568,"/size":16,"/vaddr":6442476512,"@id":"NtGdiFONTOBJ_pifi"}
+{"/rva":133796,"/size":0,"/vaddr":6442584740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":153576,"/size":0,"/vaddr":6442604520,"@id":"__imp_NtGdiDdAttachSurface"}
+{"/rva":41116,"/size":20,"/vaddr":6442492060,"@id":"__imp_load_GetCharABCWidthsA"}
+{"/rva":29138,"/size":18,"/vaddr":6442480082,"@id":"__imp_load_SetWindowExtEx"}
+{"/rva":155696,"/size":0,"/vaddr":6442606640,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-2_NULL_THUNK_DATA_DLA"}

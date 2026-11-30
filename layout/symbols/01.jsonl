@@ -1,0 +1,11 @@
+{"/rva":106920,"/size":0,"/vaddr":6442557864,"@id":"D3DKMTCreateProtectedSession"}
+{"/rva":35792,"/size":0,"/vaddr":6442486736,"@id":"DdEntry27"}
+{"/rva":22656,"/size":80,"/vaddr":6442473600,"@id":"RealizePaletteStub"}
+{"/rva":152336,"/size":0,"/vaddr":6442603280,"@id":"__imp_GetCharABCWidthsW"}
+{"/rva":153352,"/size":0,"/vaddr":6442604296,"@id":"__imp_NtGdiDdGetInternalMoCompInfo"}
+{"/rva":35804,"/size":20,"/vaddr":6442486748,"@id":"__imp_load_NtGdiDdGetAvailDriverMemory"}
+{"/rva":35132,"/size":20,"/vaddr":6442486076,"@id":"__imp_load_NtGdiDxgGenericThunk"}
+{"/rva":43068,"/size":20,"/vaddr":6442494012,"@id":"__imp_load_PolyTextOutA"}
+{"/rva":28348,"/size":20,"/vaddr":6442479292,"@id":"__imp_load_SetDIBColorTable"}
+{"/rva":26310,"/size":0,"/vaddr":6442477254,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_1_dll"}
+{"/rva":34966,"/size":0,"/vaddr":6442485910,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_3_dll"}

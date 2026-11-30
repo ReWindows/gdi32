@@ -1,0 +1,12 @@
+{"/rva":47776,"/size":0,"/vaddr":6442498720,"@id":"CloseEnhMetaFile"}
+{"/rva":24896,"/size":0,"/vaddr":6442475840,"@id":"DDCCISetVCPFeature"}
+{"/rva":40336,"/size":12,"/vaddr":6442491280,"@id":"GdiPlayPageEMF"}
+{"/rva":40496,"/size":12,"/vaddr":6442491440,"@id":"GdiQueryTable"}
+{"/rva":25536,"/size":16,"/vaddr":6442476480,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/rva":131254,"/size":0,"/vaddr":6442582198,"@id":"ScriptStringXtoCP"}
+{"/rva":144832,"/size":0,"/vaddr":6442595776,"@id":"__hmod__ext_ms_win_gdi_draw_l1_1_3_dll"}
+{"/rva":154672,"/size":0,"/vaddr":6442605616,"@id":"__imp_GetCharacterPlacementA"}
+{"/rva":155152,"/size":0,"/vaddr":6442606096,"@id":"__imp_ScaleViewportExtEx"}
+{"/rva":28976,"/size":18,"/vaddr":6442479920,"@id":"__imp_load_GetBitmapBits"}
+{"/rva":44936,"/size":18,"/vaddr":6442495880,"@id":"__imp_load_LineToImpl"}
+{"/rva":45188,"/size":18,"/vaddr":6442496132,"@id":"__imp_load_SetICMModeImpl"}

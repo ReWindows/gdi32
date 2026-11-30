@@ -1,0 +1,9 @@
+{"/rva":105062,"/size":0,"/vaddr":6442556006,"@id":"D3DKMTCacheHybridQueryValue"}
+{"/rva":49040,"/size":0,"/vaddr":6442499984,"@id":"GetCurrentPositionEx"}
+{"/rva":41744,"/size":12,"/vaddr":6442492688,"@id":"GetEnhMetaFileDescriptionW"}
+{"/rva":152400,"/size":0,"/vaddr":6442603344,"@id":"__imp_GetTextColor"}
+{"/rva":63312,"/size":0,"/vaddr":6442514256,"@id":"__imp_NtGdiCreateRectRgn"}
+{"/rva":153544,"/size":0,"/vaddr":6442604488,"@id":"__imp_NtGdiDdWaitForVerticalBlank"}
+{"/rva":62592,"/size":0,"/vaddr":6442513536,"@id":"__imp_RtlLookupFunctionEntry"}
+{"/rva":39804,"/size":20,"/vaddr":6442490748,"@id":"__imp_load_GdiGetLocalFont"}
+{"/rva":41756,"/size":20,"/vaddr":6442492700,"@id":"__imp_load_GetEnhMetaFilePixelFormat"}

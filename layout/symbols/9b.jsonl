@@ -1,0 +1,9 @@
+{"/rva":24800,"/size":0,"/vaddr":6442475744,"@id":"CreateOPMProtectedOutputs"}
+{"/rva":119795,"/size":0,"/vaddr":6442570739,"@id":"D3DKMTWaitForSynchronizationObject2"}
+{"/rva":24656,"/size":16,"/vaddr":6442475600,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
+{"/rva":153072,"/size":0,"/vaddr":6442604016,"@id":"__imp_CreateFontIndirectExW"}
+{"/rva":155768,"/size":0,"/vaddr":6442606712,"@id":"__imp_DeleteEnhMetaFile"}
+{"/rva":154008,"/size":0,"/vaddr":6442604952,"@id":"__imp_GdiCreateLocalMetaFilePict"}
+{"/rva":153472,"/size":0,"/vaddr":6442604416,"@id":"__imp_NtGdiDdSetExclusiveMode"}
+{"/rva":30590,"/size":18,"/vaddr":6442481534,"@id":"__imp_load_CreateFontIndirectA"}
+{"/rva":42460,"/size":20,"/vaddr":6442493404,"@id":"__imp_load_GetStringBitmapA"}

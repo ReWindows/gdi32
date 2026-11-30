@@ -1,0 +1,12 @@
+{"/rva":24624,"/size":0,"/vaddr":6442475568,"@id":"BRUSHOBJ_pvAllocRbrush"}
+{"/rva":37360,"/size":12,"/vaddr":6442488304,"@id":"EngGetDriverName"}
+{"/rva":25728,"/size":0,"/vaddr":6442476672,"@id":"GetCertificate"}
+{"/rva":28208,"/size":12,"/vaddr":6442479152,"@id":"GetWorldTransform"}
+{"/rva":57056,"/size":0,"/vaddr":6442508000,"@id":"PolyBezier"}
+{"/rva":22288,"/size":96,"/vaddr":6442473232,"@id":"SetMiterLimit"}
+{"/rva":145000,"/size":0,"/vaddr":6442595944,"@id":"__hmod__ext_ms_win_gdi_wcs_l1_1_0_dll"}
+{"/rva":152120,"/size":0,"/vaddr":6442603064,"@id":"__imp_SetViewportExtEx"}
+{"/rva":40060,"/size":20,"/vaddr":6442491004,"@id":"__imp_load_GdiIsPlayMetafileDC"}
+{"/rva":45080,"/size":18,"/vaddr":6442496024,"@id":"__imp_load_ResetDCWImpl"}
+{"/rva":45170,"/size":18,"/vaddr":6442496114,"@id":"__imp_load_SetTextColorImpl"}
+{"/rva":29156,"/size":18,"/vaddr":6442480100,"@id":"__imp_load_SetWindowOrgEx"}

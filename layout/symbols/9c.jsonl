@@ -1,0 +1,17 @@
+{"/rva":105487,"/size":0,"/vaddr":6442556431,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
+{"/rva":106365,"/size":0,"/vaddr":6442557309,"@id":"D3DKMTCreateDCFromMemory"}
+{"/rva":108482,"/size":0,"/vaddr":6442559426,"@id":"D3DKMTDisplayPortOperation"}
+{"/rva":48432,"/size":128,"/vaddr":6442499376,"@id":"EnumEnhMetaFileStub"}
+{"/rva":56256,"/size":80,"/vaddr":6442507200,"@id":"GetNearestPaletteIndexStub"}
+{"/rva":44444,"/size":0,"/vaddr":6442495388,"@id":"IsPolyBezierPresent"}
+{"/rva":44444,"/size":0,"/vaddr":6442495388,"@id":"IsTextOutAPresent"}
+{"/rva":25728,"/size":16,"/vaddr":6442476672,"@id":"NtGdiGetCertificate"}
+{"/rva":50496,"/size":112,"/vaddr":6442501440,"@id":"PolyDraw"}
+{"/rva":43632,"/size":12,"/vaddr":6442494576,"@id":"SetBrushAttributes"}
+{"/rva":44176,"/size":12,"/vaddr":6442495120,"@id":"UnloadNetworkFonts"}
+{"/rva":153120,"/size":0,"/vaddr":6442604064,"@id":"__imp_CreateSessionMappedDIBSection"}
+{"/rva":62240,"/size":0,"/vaddr":6442513184,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":152048,"/size":0,"/vaddr":6442602992,"@id":"__imp_GetWindowExtEx"}
+{"/rva":63032,"/size":0,"/vaddr":6442513976,"@id":"__imp_NtGdiGetStringBitmapW"}
+{"/rva":152160,"/size":0,"/vaddr":6442603104,"@id":"__imp_SwapBuffers"}
+{"/rva":43356,"/size":20,"/vaddr":6442494300,"@id":"__imp_load_ScaleWindowExtEx"}

@@ -1,0 +1,9 @@
+{"/rva":119125,"/size":0,"/vaddr":6442570069,"@id":"D3DKMTUnregisterTrimNotification"}
+{"/rva":49936,"/size":0,"/vaddr":6442500880,"@id":"GetTextExtentExPointW"}
+{"/rva":131637,"/size":0,"/vaddr":6442582581,"@id":"ScriptTextOut"}
+{"/rva":154512,"/size":0,"/vaddr":6442605456,"@id":"__imp_GdiStartPageEMF"}
+{"/rva":152288,"/size":0,"/vaddr":6442603232,"@id":"__imp_GetKerningPairsW"}
+{"/rva":37244,"/size":20,"/vaddr":6442488188,"@id":"__imp_load_EngFindResource"}
+{"/rva":40284,"/size":20,"/vaddr":6442491228,"@id":"__imp_load_GdiPlayJournal"}
+{"/rva":44412,"/size":20,"/vaddr":6442495356,"@id":"__imp_load_gdiPlaySpoolStream"}
+{"/rva":67280,"/size":0,"/vaddr":6442518224,"@id":"__sz_ext_ms_win_gdi_dc_l1_2_0_dll"}

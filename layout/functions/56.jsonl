@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":27984,"/size":12,"@id":"GdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42800,"/size":12,"@id":"MirrorRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29210,"/size":18,"@id":"__imp_load_SetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46224,"/size":32,"@id":"_guard_dispatch_icall_nop"}

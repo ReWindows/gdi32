@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":37968,"/size":12,"@id":"FlattenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41232,"/size":12,"@id":"GetCharABCWidthsFloatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44080,"/size":12,"@id":"SetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29429,"/size":27,"@id":"__imp_load_EnumFontFamiliesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45944,"/size":18,"@id":"__imp_load_SetROP2"}

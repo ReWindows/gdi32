@@ -1,0 +1,6 @@
+{"@id":"#ordinal1005","symbol_ids":["#ordinal1005","DwmQueryCompositionId"]}
+{"@id":"#ordinal1009","symbol_ids":["#ordinal1009","DwmHLSurfOpenCompositorRef"]}
+{"@id":"CreateDIBPatternBrush","symbol_ids":["CreateDIBPatternBrush"]}
+{"@id":"EnumFontFamiliesW","symbol_ids":["EnumFontFamiliesW"]}
+{"@id":"GetCharWidthFloatW","symbol_ids":["GetCharWidthFloatW"]}
+{"@id":"__imp_load_SetTextCharacterExtra","symbol_ids":["__imp_load_SetTextCharacterExtra"]}

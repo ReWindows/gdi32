@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":24656,"/size":16,"@id":"BRUSHOBJ_ulGetBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25664,"/size":16,"@id":"GdiInitSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40176,"/size":12,"@id":"GdiIsUMPDSandboxingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28778,"/size":18,"@id":"__imp_load_CreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44882,"/size":18,"@id":"__imp_load_GetClipBoxImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42716,"/size":20,"@id":"__imp_load_LineDDA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29246,"/size":18,"@id":"__imp_load_SetDIBitsToDevice"}

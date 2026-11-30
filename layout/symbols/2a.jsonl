@@ -1,0 +1,15 @@
+{"/rva":69424,"/size":0,"/vaddr":6442520368,"@id":"??_C@_1EO@GAEIDKLO@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":112767,"/size":0,"/vaddr":6442563711,"@id":"D3DKMTOpenProtectedSessionFromNtHandle"}
+{"/rva":25392,"/size":0,"/vaddr":6442476336,"@id":"EngStretchBlt"}
+{"/rva":55824,"/size":0,"/vaddr":6442506768,"@id":"FrameRgn"}
+{"/rva":25696,"/size":0,"/vaddr":6442476640,"@id":"GetBitmapDpiScaleValue"}
+{"/rva":25872,"/size":0,"/vaddr":6442476816,"@id":"GetPhysicalMonitorDescription"}
+{"/rva":28508,"/size":0,"/vaddr":6442479452,"@id":"IsCreateSolidBrushPresent"}
+{"/rva":25808,"/size":16,"/vaddr":6442476752,"@id":"NtGdiGetFontUnicodeRanges"}
+{"/rva":25936,"/size":16,"/vaddr":6442476880,"@id":"NtGdiGetTextCharsetInfo"}
+{"/rva":155912,"/size":0,"/vaddr":6442606856,"@id":"__imp_CreateMetaFileW"}
+{"/rva":153192,"/size":0,"/vaddr":6442604136,"@id":"__imp_NtGdiDdCreateSurface"}
+{"/rva":63160,"/size":0,"/vaddr":6442514104,"@id":"__imp_NtGdiScaleValues"}
+{"/rva":155232,"/size":0,"/vaddr":6442606176,"@id":"__imp_SetColorAdjustment"}
+{"/rva":26629,"/size":27,"/vaddr":6442477573,"@id":"__imp_load_GetLayout"}
+{"/rva":45260,"/size":18,"/vaddr":6442496204,"@id":"__imp_load_StartDocWImpl"}

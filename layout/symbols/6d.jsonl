@@ -1,0 +1,15 @@
+{"/rva":19536,"/size":64,"/vaddr":6442470480,"@id":"CreateSolidBrushStub"}
+{"/rva":107877,"/size":0,"/vaddr":6442558821,"@id":"D3DKMTDestroyOverlay"}
+{"/rva":35216,"/size":0,"/vaddr":6442486160,"@id":"DdEntry10"}
+{"/rva":27952,"/size":12,"/vaddr":6442478896,"@id":"GdiGradientFill"}
+{"/rva":41584,"/size":12,"/vaddr":6442492528,"@id":"GetDCPenColor"}
+{"/rva":55952,"/size":80,"/vaddr":6442506896,"@id":"GetEnhMetaFileAStub"}
+{"/rva":31216,"/size":133,"/vaddr":6442482160,"@id":"GetEnhMetaFileHeader"}
+{"/rva":15264,"/size":112,"/vaddr":6442466208,"@id":"GetStockObjectStub"}
+{"/rva":44444,"/size":0,"/vaddr":6442495388,"@id":"IsAddFontResourceAPresent"}
+{"/rva":44444,"/size":0,"/vaddr":6442495388,"@id":"IsSaveDCImplPresent"}
+{"/rva":127722,"/size":0,"/vaddr":6442578666,"@id":"LpkUseGDIWidthCache"}
+{"/rva":63056,"/size":0,"/vaddr":6442514000,"@id":"__imp_NtGdiHT_Get8BPPFormatPalette"}
+{"/rva":155224,"/size":0,"/vaddr":6442606168,"@id":"__imp_SetBrushAttributes"}
+{"/rva":62608,"/size":0,"/vaddr":6442513552,"@id":"__imp__wcsnicmp"}
+{"/rva":32908,"/size":20,"/vaddr":6442483852,"@id":"__imp_load_SetDeviceGammaRamp"}

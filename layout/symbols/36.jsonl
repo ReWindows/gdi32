@@ -1,0 +1,8 @@
+{"/rva":34256,"/size":12,"/vaddr":6442485200,"@id":"ColorMatchToTarget"}
+{"/rva":32640,"/size":12,"/vaddr":6442483584,"@id":"DwmGetRedirectionStyle"}
+{"/rva":25504,"/size":0,"/vaddr":6442476448,"@id":"FONTOBJ_cGetAllGlyphHandles"}
+{"/rva":21872,"/size":144,"/vaddr":6442472816,"@id":"GetGlyphOutlineWStub"}
+{"/rva":145024,"/size":0,"/vaddr":6442595968,"@id":"__hmod__ext_ms_win_gdi_internal_uap_init_l1_1_0_dll"}
+{"/rva":144936,"/size":0,"/vaddr":6442595880,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_1_dll"}
+{"/rva":152608,"/size":0,"/vaddr":6442603552,"@id":"__imp_GetTextCharacterExtra"}
+{"/rva":44630,"/size":18,"/vaddr":6442495574,"@id":"__imp_load_AddFontResourceWImpl"}

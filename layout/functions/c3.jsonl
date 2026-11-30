@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":37232,"/size":12,"@id":"EngDeleteSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29456,"/size":133,"@id":"EnumFontFamiliesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14992,"/size":112,"@id":"SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45350,"/size":18,"@id":"__imp_load_CreateFontIndirectWImpl"}

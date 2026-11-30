@@ -1,0 +1,3 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":25792,"/size":16,"@id":"GetCharWidthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20112,"/size":96,"@id":"SetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29030,"/size":18,"@id":"__imp_load_GetViewportOrgEx"}

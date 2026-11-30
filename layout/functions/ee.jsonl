@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":25536,"/size":16,"@id":"FONTOBJ_pQueryGlyphAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41648,"/size":12,"@id":"GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17168,"/size":128,"@id":"GetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27291,"/size":21,"@id":"__imp_load_ChoosePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37628,"/size":20,"@id":"__imp_load_EngWideCharToMultiByte"}

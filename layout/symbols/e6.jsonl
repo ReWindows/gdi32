@@ -1,0 +1,9 @@
+{"/rva":34192,"/size":12,"/vaddr":6442485136,"@id":"ClearBrushAttributes"}
+{"/rva":105410,"/size":0,"/vaddr":6442556354,"@id":"D3DKMTCheckMultiPlaneOverlaySupport"}
+{"/rva":44444,"/size":0,"/vaddr":6442495388,"@id":"IsAddFontResourceWImplPresent"}
+{"/rva":154816,"/size":0,"/vaddr":6442605760,"@id":"__imp_GetHFONT"}
+{"/rva":155192,"/size":0,"/vaddr":6442606136,"@id":"__imp_SetArcDirection"}
+{"/rva":45530,"/size":18,"/vaddr":6442496474,"@id":"__imp_load_EnumEnhMetaFile"}
+{"/rva":43452,"/size":20,"/vaddr":6442494396,"@id":"__imp_load_SetAbortProc"}
+{"/rva":28444,"/size":20,"/vaddr":6442479388,"@id":"__imp_load_SetPixelFormat"}
+{"/rva":77760,"/size":0,"/vaddr":6442528704,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -1,0 +1,13 @@
+{"/rva":67792,"/size":0,"/vaddr":6442518736,"@id":"??_C@_1DG@CKOGEOLG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":34896,"/size":12,"/vaddr":6442485840,"@id":"CreateICA"}
+{"/rva":113651,"/size":0,"/vaddr":6442564595,"@id":"D3DKMTOutputDuplPresentToHwQueue"}
+{"/rva":40208,"/size":12,"/vaddr":6442491152,"@id":"GdiLoadType1Fonts"}
+{"/rva":44444,"/size":0,"/vaddr":6442495388,"@id":"IsPolyPolygonPresent"}
+{"/rva":152864,"/size":0,"/vaddr":6442603808,"@id":"__imp_AddFontResourceExW"}
+{"/rva":152984,"/size":0,"/vaddr":6442603928,"@id":"__imp_CopyMetaFileA"}
+{"/rva":63008,"/size":0,"/vaddr":6442513952,"@id":"__imp_NtGdiGetOPMRandomNumber"}
+{"/rva":154016,"/size":0,"/vaddr":6442604960,"@id":"__imp_SelectClipPathImpl"}
+{"/rva":28092,"/size":20,"/vaddr":6442479036,"@id":"__imp_load_GetMapMode"}
+{"/rva":30108,"/size":20,"/vaddr":6442481052,"@id":"__imp_load_GetTextFaceW"}
+{"/rva":35164,"/size":20,"/vaddr":6442486108,"@id":"__imp_load_NtGdiD3dContextCreate"}
+{"/rva":35580,"/size":20,"/vaddr":6442486524,"@id":"__imp_load_NtGdiDdDeleteSurfaceObject"}

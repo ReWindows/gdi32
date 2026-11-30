@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":48128,"/size":96,"@id":"DPtoLP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37072,"/size":12,"@id":"DwmCreatedBitmapRemotingOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43376,"/size":12,"@id":"ScaleWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34268,"/size":20,"@id":"__imp_load_CombineTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37468,"/size":20,"@id":"__imp_load_EngMultiByteToWideChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35740,"/size":20,"@id":"__imp_load_NtGdiDdFlip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44380,"/size":20,"@id":"__imp_load_cGetTTFFromFOT"}

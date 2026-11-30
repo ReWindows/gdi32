@@ -1,0 +1,6 @@
+{"/rva":48672,"/size":160,"/vaddr":6442499616,"@id":"ExtTextOutA"}
+{"/rva":57152,"/size":112,"/vaddr":6442508096,"@id":"PolyPolygonStub"}
+{"/rva":151776,"/size":0,"/vaddr":6442602720,"@id":"__imp_CreateCompatibleBitmap"}
+{"/rva":152824,"/size":0,"/vaddr":6442603768,"@id":"__imp_StartDocWImpl"}
+{"/rva":27605,"/size":27,"/vaddr":6442478549,"@id":"__imp_load_GdiAlphaBlend"}
+{"/rva":43964,"/size":20,"/vaddr":6442494908,"@id":"__imp_load_SetSystemPaletteUse"}

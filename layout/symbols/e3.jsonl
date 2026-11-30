@@ -1,0 +1,12 @@
+{"/rva":36176,"/size":0,"/vaddr":6442487120,"@id":"DdEntry38"}
+{"/rva":28508,"/size":0,"/vaddr":6442479452,"@id":"IsCreateCompatibleBitmapPresent"}
+{"/rva":73080,"/size":0,"/vaddr":6442524024,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_2_dll"}
+{"/rva":153160,"/size":0,"/vaddr":6442604104,"@id":"__imp_NtGdiDdCanCreateSurface"}
+{"/rva":62928,"/size":0,"/vaddr":6442513872,"@id":"__imp_NtGdiGetBitmapDpiScaleValue"}
+{"/rva":62976,"/size":0,"/vaddr":6442513920,"@id":"__imp_NtGdiGetCharWidthInfo"}
+{"/rva":63104,"/size":0,"/vaddr":6442514048,"@id":"__imp_NtGdiPATHOBJ_vGetBounds"}
+{"/rva":34748,"/size":20,"/vaddr":6442485692,"@id":"__imp_load_CreateEllipticRgn"}
+{"/rva":31914,"/size":18,"/vaddr":6442482858,"@id":"__imp_load_DeleteEnhMetaFile"}
+{"/rva":32876,"/size":20,"/vaddr":6442483820,"@id":"__imp_load_DwmQueryCompositionId"}
+{"/rva":42300,"/size":20,"/vaddr":6442493244,"@id":"__imp_load_GetPath"}
+{"/rva":152480,"/size":0,"/vaddr":6442603424,"@id":"ext-ms-win-gdi-font-l1-1-2_NULL_THUNK_DATA_DLA"}

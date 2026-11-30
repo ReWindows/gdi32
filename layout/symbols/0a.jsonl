@@ -1,0 +1,14 @@
+{"/rva":109865,"/size":0,"/vaddr":6442560809,"@id":"D3DKMTGetMultisampleMethodList"}
+{"/rva":115304,"/size":0,"/vaddr":6442566248,"@id":"D3DKMTReclaimAllocations2"}
+{"/rva":33568,"/size":12,"/vaddr":6442484512,"@id":"ModerncoreDeleteDC"}
+{"/rva":35376,"/size":12,"/vaddr":6442486320,"@id":"NtGdiDdCreateDirectDrawObject"}
+{"/rva":26176,"/size":0,"/vaddr":6442477120,"@id":"NtGdiSetMagicColors"}
+{"/rva":73496,"/size":0,"/vaddr":6442524440,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
+{"/rva":153704,"/size":0,"/vaddr":6442604648,"@id":"__imp_EngMultiByteToUnicodeN"}
+{"/rva":63232,"/size":0,"/vaddr":6442514176,"@id":"__imp_NtGdiGetDeviceCaps"}
+{"/rva":62992,"/size":0,"/vaddr":6442513936,"@id":"__imp_NtGdiGetNumberOfPhysicalMonitors"}
+{"/rva":155408,"/size":0,"/vaddr":6442606352,"@id":"__imp_bMakePathNameW"}
+{"/rva":32652,"/size":20,"/vaddr":6442483596,"@id":"__imp_load_DwmGetSurfaceData"}
+{"/rva":31222,"/size":0,"/vaddr":6442482166,"@id":"__tailMerge_ext_ms_win_gdi_metafile_l1_1_1_dll"}
+{"/rva":145224,"/size":0,"/vaddr":6442596168,"@id":"pGdiDevCaps"}
+{"/rva":89216,"/size":0,"/vaddr":6442540160,"@id":"ext-ms-win-gdi-font-l1-1-0_NULL_THUNK_DATA_DLB"}

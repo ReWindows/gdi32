@@ -1,0 +1,15 @@
+{"/rva":16048,"/size":128,"/vaddr":6442466992,"@id":"CreateCompatibleDCStub"}
+{"/rva":108277,"/size":0,"/vaddr":6442559221,"@id":"D3DKMTDispMgrOperation"}
+{"/rva":113720,"/size":0,"/vaddr":6442564664,"@id":"D3DKMTOutputDuplReleaseFrame"}
+{"/rva":114572,"/size":0,"/vaddr":6442565516,"@id":"D3DKMTQueryProcessOfferInfo"}
+{"/rva":48304,"/size":128,"/vaddr":6442499248,"@id":"EllipseStub"}
+{"/rva":25248,"/size":0,"/vaddr":6442476192,"@id":"EngDeleteSurface"}
+{"/rva":48560,"/size":0,"/vaddr":6442499504,"@id":"EnumMetaFile"}
+{"/rva":49216,"/size":0,"/vaddr":6442500160,"@id":"GetGlyphOutlineA"}
+{"/rva":25968,"/size":0,"/vaddr":6442476912,"@id":"HT_Get8BPPMaskPalette"}
+{"/rva":44444,"/size":0,"/vaddr":6442495388,"@id":"IsSetBitmapBitsPresent"}
+{"/rva":127265,"/size":0,"/vaddr":6442578209,"@id":"LpkGetCharacterPlacement"}
+{"/rva":42992,"/size":12,"/vaddr":6442493936,"@id":"PlayMetaFileRecord"}
+{"/rva":151896,"/size":0,"/vaddr":6442602840,"@id":"__imp_GetViewportOrgEx"}
+{"/rva":155344,"/size":0,"/vaddr":6442606288,"@id":"__imp_StartFormPage"}
+{"/rva":29589,"/size":27,"/vaddr":6442480533,"@id":"__imp_load_EnumFontsW"}

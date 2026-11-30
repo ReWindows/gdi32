@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":6432,"/size":160,"@id":"SetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34300,"/size":20,"@id":"__imp_load_CopyEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42972,"/size":20,"@id":"__imp_load_PlayMetaFileRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44220,"/size":20,"@id":"__imp_load_UpdateICMRegKeyW"}

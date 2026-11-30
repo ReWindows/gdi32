@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":36720,"/size":12,"@id":"DdEntry53"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25856,"/size":16,"@id":"GetOPMRandomNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25936,"/size":16,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43952,"/size":12,"@id":"SetRelAbs"}

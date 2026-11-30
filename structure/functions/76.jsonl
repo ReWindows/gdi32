@@ -1,0 +1,4 @@
+{"@id":"CheckIsEdgeGdiProcessOnce","symbol_ids":["CheckIsEdgeGdiProcessOnce"]}
+{"@id":"Gdi32DllInitialize","symbol_ids":["Gdi32DllInitialize"]}
+{"@id":"GdiRealizationInfo","symbol_ids":["GdiRealizationInfo"]}
+{"@id":"__imp_load_GetClipRgn","symbol_ids":["__imp_load_GetClipRgn"]}

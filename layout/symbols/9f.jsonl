@@ -1,0 +1,11 @@
+{"/rva":113012,"/size":0,"/vaddr":6442563956,"@id":"D3DKMTOpenSwapChain"}
+{"/rva":25792,"/size":0,"/vaddr":6442476736,"@id":"GetCharWidthInfo"}
+{"/rva":36944,"/size":12,"/vaddr":6442487888,"@id":"NtGdiDdAttachSurface"}
+{"/rva":20112,"/size":0,"/vaddr":6442471056,"@id":"SetBitmapBits"}
+{"/rva":57920,"/size":80,"/vaddr":6442508864,"@id":"StartDocAStub"}
+{"/rva":72920,"/size":0,"/vaddr":6442523864,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_create_l1_1_0_dll"}
+{"/rva":73208,"/size":0,"/vaddr":6442524152,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_metafile_l1_1_2_dll"}
+{"/rva":154824,"/size":0,"/vaddr":6442605768,"@id":"__imp_GetICMProfileA"}
+{"/rva":151608,"/size":0,"/vaddr":6442602552,"@id":"__imp_GetObjectType"}
+{"/rva":153136,"/size":0,"/vaddr":6442604080,"@id":"__imp_NtGdiD3dContextCreate"}
+{"/rva":29030,"/size":18,"/vaddr":6442479974,"@id":"__imp_load_GetViewportOrgEx"}

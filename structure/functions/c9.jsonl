@@ -1,0 +1,5 @@
+{"@id":"SetBkColor","symbol_ids":["SetBkColor","SetBkColorStub"]}
+{"@id":"SetDCBrushColor","symbol_ids":["SetDCBrushColor"]}
+{"@id":"__imp_load_GdiAddInitialFonts","symbol_ids":["__imp_load_GdiAddInitialFonts"]}
+{"@id":"__imp_load_GetFontRealizationInfo","symbol_ids":["__imp_load_GetFontRealizationInfo"]}
+{"@id":"__imp_load_SetICMProfileA","symbol_ids":["__imp_load_SetICMProfileA"]}
