@@ -1,7 +1,8 @@
-{"/rva":28528,"/size":0,"/vaddr":6442479472,"@id":"D3DKMTCheckMonitorPowerState"}
-{"/rva":34864,"/size":6,"/vaddr":6442485808,"@id":"NtGdiDdQueryDirectDrawObject"}
-{"/rva":58088,"/size":0,"/vaddr":6442509032,"@id":"__imp_GetCurrentProcess"}
-{"/rva":151176,"/size":0,"/vaddr":6442602120,"@id":"__imp_GetGlyphIndicesA"}
-{"/rva":58608,"/size":0,"/vaddr":6442509552,"@id":"__imp_NtGdiDdDDIDestroyPagingQueue"}
-{"/rva":147928,"/size":0,"/vaddr":6442598872,"@id":"__imp_OffsetWindowOrgEx"}
-{"/rva":151528,"/size":0,"/vaddr":6442602472,"@id":"__imp_PaintRgn"}
+{"/rva":71840,"/size":0,"/vaddr":6442522784,"@id":"??_C@_1BO@DIILLIID@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAO?$AAr?$AAg?$AAE?$AAx?$AA?$AA@"}
+{"/rva":74904,"/size":0,"/vaddr":6442525848,"@id":"??_C@_1BO@JIENHKOO@?$AAD?$AAe?$AAl?$AAe?$AAt?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AA?$AA@"}
+{"/rva":76048,"/size":0,"/vaddr":6442526992,"@id":"??_C@_1EA@OGOIFNDF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAo?$AAb?$AAj?$AAe?$AAc?$AAt?$AA?9?$AAl?$AA1?$AA?$AA@"}
+{"/rva":60564,"/size":0,"/vaddr":6442511508,"@id":"IsEqualRgnPresent"}
+{"/rva":58544,"/size":80,"/vaddr":6442509488,"@id":"IsGetWinMetaFileBitsPresent"}
+{"/rva":66392,"/size":0,"/vaddr":6442517336,"@id":"__imp_GetCurrentProcess"}
+{"/rva":111008,"/size":0,"/vaddr":6442561952,"@id":"__imp_MoveToEx"}
+{"/rva":111240,"/size":0,"/vaddr":6442562184,"@id":"__imp_OffsetWindowOrgEx"}

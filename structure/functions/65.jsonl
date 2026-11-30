@@ -1,7 +1,1 @@
-{"@id":"D3DKMTAcquireSwapChain","symbol_ids":["D3DKMTAcquireSwapChain","NtGdiDdDDIAcquireSwapChain"]}
-{"@id":"DDCCIGetCapabilitiesString","symbol_ids":["DDCCIGetCapabilitiesString","NtGdiDDCCIGetCapabilitiesString"]}
-{"@id":"DeleteColorSpace","symbol_ids":["DeleteColorSpace"]}
-{"@id":"FONTOBJ_pifi","symbol_ids":["FONTOBJ_pifi","NtGdiFONTOBJ_pifi"]}
-{"@id":"GetWinMetaFileBits","symbol_ids":["GetWinMetaFileBits"]}
-{"@id":"__imp_load_ExtCreatePen","symbol_ids":["__imp_load_ExtCreatePen"]}
-{"@id":"__imp_load_UpdateICMRegKeyA","symbol_ids":["__imp_load_UpdateICMRegKeyA"]}
+{"@id":"GetWinMetaFileBits","symbol_ids":["GetWinMetaFileBits","GetWinMetaFileBits_Forwarder"]}

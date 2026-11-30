@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28368,"/size":16,"@id":"CreateOPMProtectedOutputs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31488,"/size":16,"@id":"D3DKMTWaitForSynchronizationObject2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25814,"/size":12,"@id":"__imp_load_CreateFontIndirectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42678,"/size":26,"@id":"__imp_load_GetStringBitmapA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32182,"/size":26,"@id":"__imp_load_NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57957,"/size":12,"@id":"__imp_load_CreateFontIndirectA"}

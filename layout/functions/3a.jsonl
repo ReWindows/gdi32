@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29856,"/size":16,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31152,"/size":16,"@id":"D3DKMTSignalSynchronizationObject2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31584,"/size":16,"@id":"DestroyOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35632,"/size":6,"@id":"DestroyPhysicalMonitorInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33366,"/size":26,"@id":"__imp_load_CreateScalableFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45726,"/size":12,"@id":"__imp_load_ExtTextOutWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23295,"/size":33,"@id":"__imp_load_GdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33526,"/size":26,"@id":"__imp_load_NtGdiDDCCIGetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27078,"/size":12,"@id":"__imp_load_PlayEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57010,"/size":12,"@id":"__imp_load_GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59245,"/size":12,"@id":"__imp_load_PlayEnhMetaFile"}

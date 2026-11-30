@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41968,"/size":6,"@id":"GetFontResourceInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43440,"/size":6,"@id":"PaintRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32950,"/size":26,"@id":"__imp_load_CreateDCExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45702,"/size":12,"@id":"__imp_load_ExtSelectClipRgnImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35254,"/size":26,"@id":"__imp_load_NtGdiDdUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44310,"/size":26,"@id":"__imp_load_SetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56602,"/size":12,"@id":"__imp_load_MoveToEx"}

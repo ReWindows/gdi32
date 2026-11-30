@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27904,"/size":6,"@id":"#ordinal1005"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27776,"/size":6,"@id":"#ordinal1009"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33008,"/size":6,"@id":"CreateDIBPatternBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37328,"/size":6,"@id":"EnumFontFamiliesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41424,"/size":6,"@id":"GetCharWidthFloatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36438,"/size":26,"@id":"__imp_load_NtGdiEngFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37750,"/size":26,"@id":"__imp_load_NtGdiFONTOBJ_pxoGetXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25430,"/size":26,"@id":"__imp_load_SetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57728,"/size":133,"@id":"__imp_load_SetTextCharacterExtra"}

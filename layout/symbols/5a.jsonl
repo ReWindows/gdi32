@@ -1,9 +1,2 @@
-{"/rva":13008,"/size":112,"/vaddr":6442463952,"@id":"PatBltStub"}
-{"/rva":43472,"/size":6,"/vaddr":6442494416,"@id":"PlayEnhMetaFileRecord"}
-{"/rva":55328,"/size":0,"/vaddr":6442506272,"@id":"RoundRect"}
-{"/rva":149640,"/size":0,"/vaddr":6442600584,"@id":"__imp_EndFormPage"}
-{"/rva":150488,"/size":0,"/vaddr":6442601432,"@id":"__imp_GdiEntry5"}
-{"/rva":58384,"/size":0,"/vaddr":6442509328,"@id":"__imp_NtGdiDdDDIConfigureSharedResource"}
-{"/rva":58496,"/size":0,"/vaddr":6442509440,"@id":"__imp_NtGdiDdDDICreateProtectedSession"}
-{"/rva":151608,"/size":0,"/vaddr":6442602552,"@id":"__imp_RemoveFontResourceExW"}
-{"/rva":40246,"/size":26,"/vaddr":6442491190,"@id":"__imp_load_GdiPlayEMF"}
+{"/rva":72864,"/size":0,"/vaddr":6442523808,"@id":"??_C@_1BM@FNEBHIFF@?$AAS?$AAe?$AAt?$AAB?$AAr?$AAu?$AAs?$AAh?$AAO?$AAr?$AAg?$AAE?$AAx?$AA?$AA@"}
+{"/rva":99672,"/size":0,"/vaddr":6442550616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}

@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29232,"/size":16,"@id":"D3DKMTEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34576,"/size":6,"@id":"DdEntry33"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35824,"/size":6,"@id":"EndGdiRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26271,"/size":33,"@id":"__imp_load_CreateMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24854,"/size":26,"@id":"__imp_load_GetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45056,"/size":256,"@id":"EndGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58702,"/size":133,"@id":"__imp_load_CreateMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58426,"/size":12,"@id":"__imp_load_ExtTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58114,"/size":12,"@id":"__imp_load_GetCharABCWidthsW"}

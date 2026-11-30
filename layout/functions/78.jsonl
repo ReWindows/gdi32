@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29664,"/size":16,"@id":"D3DKMTGetSetSwapChainMetadata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43760,"/size":6,"@id":"RemoveFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56160,"/size":64,"@id":"UnrealizeObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38422,"/size":26,"@id":"__imp_load_GdiConvertPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45834,"/size":12,"@id":"__imp_load_PolylineToImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44214,"/size":26,"@id":"__imp_load_SetArcDirection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21184,"/size":208,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61192,"/size":12,"@id":"__imp_load_StartDocW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53396,"/size":213,"@id":"__security_init_cookie"}

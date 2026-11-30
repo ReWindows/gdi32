@@ -1,9 +1,4 @@
-{"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceSupport","symbol_ids":["D3DKMTNetDispQueryMiracastDisplayDeviceSupport","NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"]}
-{"@id":"EnumFontsA","symbol_ids":["EnumFontsA"]}
-{"@id":"GdiPlayPrivatePageEMF","symbol_ids":["GdiPlayPrivatePageEMF"]}
-{"@id":"GetEnhMetaFileBits","symbol_ids":["GetEnhMetaFileBits","GetEnhMetaFileBitsStub"]}
-{"@id":"NtGdiSTROBJ_vEnumStart","symbol_ids":["NtGdiSTROBJ_vEnumStart","STROBJ_vEnumStart"]}
-{"@id":"TextOutA","symbol_ids":["TextOutA","TextOutAStub"]}
+{"@id":"GetEnhMetaFileBits","symbol_ids":["GetEnhMetaFileBits","GetEnhMetaFileBits_Forwarder"]}
 {"@id":"__delayLoadHelper2","symbol_ids":["__delayLoadHelper2"]}
 {"@id":"__imp_load_AddFontMemResourceEx","symbol_ids":["__imp_load_AddFontMemResourceEx"]}
-{"@id":"__imp_load_GetEUDCTimeStampExW","symbol_ids":["__imp_load_GetEUDCTimeStampExW"]}
+{"@id":"__imp_load_GetRgnBox","symbol_ids":["__imp_load_GetRgnBox"]}

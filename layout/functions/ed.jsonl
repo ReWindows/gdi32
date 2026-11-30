@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32720,"/size":6,"@id":"CopyEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10448,"/size":32,"@id":"CreateRectRgnIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38352,"/size":6,"@id":"GdiConvertEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38896,"/size":6,"@id":"GdiEndDocEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39632,"/size":6,"@id":"GdiGetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39728,"/size":6,"@id":"GdiGetLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37910,"/size":26,"@id":"__imp_load_FontIsLinked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35414,"/size":26,"@id":"__imp_load_NtGdiDdAddAttachedSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46656,"/size":240,"@id":"CreateRectRgnIndirect"}

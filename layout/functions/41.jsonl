@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31136,"/size":16,"@id":"D3DKMTSharedPrimaryUnLockNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35120,"/size":6,"@id":"DdEntry49"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37456,"/size":6,"@id":"EudcLoadLinkW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25862,"/size":12,"@id":"__imp_load_GetGlyphOutlineW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25934,"/size":12,"@id":"__imp_load_GetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42838,"/size":26,"@id":"__imp_load_GetTextFaceAliasW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57945,"/size":12,"@id":"__imp_load_GetGlyphOutlineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57969,"/size":12,"@id":"__imp_load_GetTextColor"}
