@@ -26,7 +26,7 @@
 {"/rva":333664,"/size":16,"/vaddr":6442784608,"@id":"ZwUserOpenWindowStation"}
 {"/rva":832184,"/size":0,"/vaddr":6443283128,"@id":"__imp_GetUserDefaultLCID"}
 {"/rva":831632,"/size":0,"/vaddr":6443282576,"@id":"__imp_PostQuitMessage"}
-{"/procedure_size":10,"/rva":349280,"/size":10,"/vaddr":6442800224,"@id":"ag_action_1_s_proc"}
+{"/procedure_size":10,"/rva":349264,"/size":10,"/vaddr":6442800208,"@id":"ag_action_1_s_proc"}
 {"/rva":99224,"/size":144,"/vaddr":6442550168,"@id":"bConvertLogFontWToLogFontA"}
 {"/rva":329040,"/size":336,"/vaddr":6442779984,"@id":"bInitSystemAndFontsDirectoriesW"}
 {"/rva":1458272,"/size":0,"/vaddr":6443909216,"@id":"fpWcsGetDefaultColorProfileSize"}

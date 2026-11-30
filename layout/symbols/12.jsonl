@@ -19,7 +19,7 @@
 {"/rva":338608,"/size":16,"/vaddr":6442789552,"@id":"ZwGdiDdDDIGetResourcePresentPrivateDriverData"}
 {"/rva":342304,"/size":16,"/vaddr":6442793248,"@id":"ZwGdiGetGlyphOutline"}
 {"/rva":334192,"/size":16,"/vaddr":6442785136,"@id":"ZwUserGetMenuBarInfo"}
-{"/procedure_size":131,"/rva":724512,"/size":131,"/vaddr":6443175456,"@id":"ag_action_8_proc"}
+{"/procedure_size":131,"/rva":724096,"/size":131,"/vaddr":6443175040,"@id":"ag_action_8_proc"}
 {"/rva":1468936,"/size":0,"/vaddr":6443919880,"@id":"gpwcSystemDir"}
 {"/procedure_size":294,"/rva":202092,"/size":294,"/vaddr":6442653036,"@id":"otlValueRecord::adjustPos"}
 {"/rva":1456960,"/size":0,"/vaddr":6443907904,"@id":"semGlLoad"}

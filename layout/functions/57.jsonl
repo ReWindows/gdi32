@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26524,"/size":100,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183268,"/size":36,"@id":"?AddFeatureDetails@@YAXJAEBVotlFeatureRecord@@PEAUotlFeatureDef@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761516,"/size":296,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761100,"/size":296,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186468,"/size":64,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339760,"/size":16,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340080,"/size":16,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}

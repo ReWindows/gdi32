@@ -28,5 +28,5 @@
 {"/rva":832232,"/size":0,"/vaddr":6443283176,"@id":"__imp_VirtualUnlock"}
 {"/rva":832840,"/size":0,"/vaddr":6443283784,"@id":"__imp_wcsnlen"}
 {"/rva":330672,"/size":22,"/vaddr":6442781616,"@id":"_guard_check_icall_nop"}
-{"/procedure_size":15,"/rva":349296,"/size":15,"/vaddr":6442800240,"@id":"ag_action_2_r_proc"}
+{"/procedure_size":15,"/rva":349280,"/size":15,"/vaddr":6442800224,"@id":"ag_action_2_r_proc"}
 {"/rva":125580,"/size":148,"/vaddr":6442576524,"@id":"plfCreateLOCALFONT"}

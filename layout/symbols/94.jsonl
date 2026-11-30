@@ -1,7 +1,7 @@
 {"/rva":874528,"/size":0,"/vaddr":6443325472,"@id":"??_C@_0O@IHOMJGMC@EndDocPrinter?$AA@"}
 {"/rva":222912,"/size":64,"/vaddr":6442673856,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
 {"/rva":580604,"/size":88,"/vaddr":6443031548,"@id":"?IsValidEmbeddedMetafile@@YA_NQEAUtagENHMETAHEADER@@QEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@H_K@Z"}
-{"/rva":791456,"/size":60,"/vaddr":6443242400,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
+{"/rva":791040,"/size":60,"/vaddr":6443241984,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
 {"/rva":337712,"/size":0,"/vaddr":6442788656,"@id":"DdEntry18"}
 {"/rva":341184,"/size":0,"/vaddr":6442792128,"@id":"EngAssociateSurface"}
 {"/rva":272288,"/size":272,"/vaddr":6442723232,"@id":"GdiAlphaBlend"}

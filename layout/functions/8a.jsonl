@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":40112,"/size":48,"@id":"EnumMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342720,"/size":16,"@id":"HT_Get8BPPMaskPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494852,"/size":180,"@id":"IcmGetColorSpaceByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740000,"/size":1664,"@id":"LpkGetCharacterPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739584,"/size":1664,"@id":"LpkGetCharacterPlacement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601272,"/size":88,"@id":"MF_OffsetWindowOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331152,"/size":16,"@id":"NtUserCallOneParam"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335008,"/size":16,"@id":"NtUserGetCaretBlinkTime"}

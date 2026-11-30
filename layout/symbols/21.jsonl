@@ -29,5 +29,5 @@
 {"/rva":344784,"/size":16,"/vaddr":6442795728,"@id":"ZwUserCreateInputContext"}
 {"/rva":831904,"/size":0,"/vaddr":6443282848,"@id":"__imp_CloseHandle"}
 {"/rva":832704,"/size":0,"/vaddr":6443283648,"@id":"__imp_GetSidSubAuthority"}
-{"/procedure_size":248,"/rva":722560,"/size":248,"/vaddr":6443173504,"@id":"ag_action_3_er_proc"}
+{"/procedure_size":248,"/rva":722144,"/size":248,"/vaddr":6443173088,"@id":"ag_action_3_er_proc"}
 {"/rva":1454968,"/size":0,"/vaddr":6443905912,"@id":"fpQueryRemoteFonts"}

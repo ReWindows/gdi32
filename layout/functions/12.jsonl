@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":345152,"/size":16,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346192,"/size":16,"@id":"NtUserGetRawInputDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331392,"/size":16,"@id":"NtUserTranslateAccelerator"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724512,"/size":131,"@id":"ag_action_8_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724096,"/size":131,"@id":"ag_action_8_proc"}

@@ -1,5 +1,5 @@
 {"/rva":839992,"/size":0,"/vaddr":6443290936,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
-{"/rva":730928,"/size":320,"/vaddr":6443181872,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":730512,"/size":320,"/vaddr":6443181456,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/rva":123360,"/size":0,"/vaddr":6442574304,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":614864,"/size":448,"/vaddr":6443065808,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":298336,"/size":128,"/vaddr":6442749280,"@id":"D3DKMTUnregisterTrimNotification"}
