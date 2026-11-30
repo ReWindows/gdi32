@@ -1,5 +1,5 @@
-{"/rva":36000,"/size":0,"/vaddr":6442486944,"@id":"DdEntry17"}
+{"/rva":36560,"/size":0,"/vaddr":6442487504,"@id":"DdEntry17"}
 {"/rva":11008,"/size":96,"/vaddr":6442461952,"@id":"GdiGetEntry"}
-{"/rva":135881,"/size":0,"/vaddr":6442586825,"@id":"UspFreeMem"}
+{"/rva":135977,"/size":0,"/vaddr":6442586921,"@id":"UspFreeMem"}
 {"/rva":154520,"/size":0,"/vaddr":6442605464,"@id":"__imp_GdiReleaseLocalDC"}
 {"/rva":62208,"/size":0,"/vaddr":6442513152,"@id":"__imp_UnhandledExceptionFilter"}

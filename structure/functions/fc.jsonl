@@ -6,4 +6,3 @@
 {"@id":"__imp_load_NtGdiDdCreateD3DBuffer","symbol_ids":["__imp_load_NtGdiDdCreateD3DBuffer"]}
 {"@id":"__imp_load_NtGdiDdSetColorKey","symbol_ids":["__imp_load_NtGdiDdSetColorKey"]}
 {"@id":"__imp_load_SelectFontLocal","symbol_ids":["__imp_load_SelectFontLocal"]}
-{"@id":"wil_details_FeatureStateCache_GetCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_GetCachedFeatureEnabledState"]}

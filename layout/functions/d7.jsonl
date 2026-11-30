@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48960,"/size":240,"@id":"CreateFontA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37056,"/size":12,"@id":"DdEntry47"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25600,"/size":16,"@id":"DdNotifyFullscreenSpriteUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40224,"/size":12,"@id":"GdiEntry3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44832,"/size":12,"@id":"SetICMProfileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37388,"/size":20,"@id":"__imp_load_NtGdiDdGetDriverState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47032,"/size":18,"@id":"__imp_load_RemoveFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49696,"/size":240,"@id":"CreateFontA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37616,"/size":12,"@id":"DdEntry47"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26160,"/size":16,"@id":"DdNotifyFullscreenSpriteUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40784,"/size":12,"@id":"GdiEntry3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45392,"/size":12,"@id":"SetICMProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37948,"/size":20,"@id":"__imp_load_NtGdiDdGetDriverState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47592,"/size":18,"@id":"__imp_load_RemoveFontResourceA"}

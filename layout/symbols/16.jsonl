@@ -1,9 +1,9 @@
-{"/rva":108884,"/size":0,"/vaddr":6442559828,"@id":"D3DKMTCreateHwContext"}
-{"/rva":25760,"/size":0,"/vaddr":6442476704,"@id":"EngCopyBits"}
-{"/rva":39136,"/size":12,"/vaddr":6442490080,"@id":"GdiConvertBrush"}
-{"/rva":59296,"/size":80,"/vaddr":6442510240,"@id":"InvertRgnStub"}
-{"/rva":36096,"/size":12,"/vaddr":6442487040,"@id":"NtGdiD3dContextDestroy"}
-{"/rva":26016,"/size":16,"/vaddr":6442476960,"@id":"NtGdiEngTextOut"}
+{"/rva":108980,"/size":0,"/vaddr":6442559924,"@id":"D3DKMTCreateHwContext"}
+{"/rva":26320,"/size":0,"/vaddr":6442477264,"@id":"EngCopyBits"}
+{"/rva":39696,"/size":12,"/vaddr":6442490640,"@id":"GdiConvertBrush"}
+{"/rva":59792,"/size":80,"/vaddr":6442510736,"@id":"InvertRgnStub"}
+{"/rva":36656,"/size":12,"/vaddr":6442487600,"@id":"NtGdiD3dContextDestroy"}
+{"/rva":26576,"/size":16,"/vaddr":6442477520,"@id":"NtGdiEngTextOut"}
 {"/rva":152456,"/size":0,"/vaddr":6442603400,"@id":"__imp_AddFontMemResourceEx"}
 {"/rva":152880,"/size":0,"/vaddr":6442603824,"@id":"__imp_AngleArc"}
 {"/rva":153696,"/size":0,"/vaddr":6442604640,"@id":"__imp_EngDeleteSurface"}

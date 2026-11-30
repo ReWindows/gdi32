@@ -1,8 +1,8 @@
-{"/rva":34272,"/size":133,"/vaddr":6442485216,"@id":"AbortPath"}
-{"/rva":118862,"/size":0,"/vaddr":6442569806,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
-{"/rva":37024,"/size":0,"/vaddr":6442487968,"@id":"DdEntry46"}
-{"/rva":21824,"/size":0,"/vaddr":6442472768,"@id":"GetPixel"}
-{"/rva":135752,"/size":0,"/vaddr":6442586696,"@id":"UspAllocCache"}
+{"/rva":34832,"/size":133,"/vaddr":6442485776,"@id":"AbortPath"}
+{"/rva":118958,"/size":0,"/vaddr":6442569902,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
+{"/rva":37584,"/size":0,"/vaddr":6442488528,"@id":"DdEntry46"}
+{"/rva":22384,"/size":0,"/vaddr":6442473328,"@id":"GetPixel"}
+{"/rva":135848,"/size":0,"/vaddr":6442586792,"@id":"UspAllocCache"}
 {"/rva":62312,"/size":0,"/vaddr":6442513256,"@id":"__imp_GetCurrentProcessId"}
 {"/rva":152112,"/size":0,"/vaddr":6442603056,"@id":"__imp_LPtoDP"}
-{"/rva":32876,"/size":139,"/vaddr":6442483820,"@id":"__imp_load_StartDocA"}
+{"/rva":33436,"/size":139,"/vaddr":6442484380,"@id":"__imp_load_StartDocA"}

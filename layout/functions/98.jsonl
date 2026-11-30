@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35840,"/size":12,"@id":"DdEntry12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37600,"/size":12,"@id":"DrawEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44064,"/size":12,"@id":"PolyPatBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34224,"/size":16,"@id":"PtInRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40460,"/size":20,"@id":"__imp_load_GdiGetBatchLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31366,"/size":139,"@id":"__imp_load_GetTextExtentExPointI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37132,"/size":20,"@id":"__imp_load_NtGdiD3dDrawPrimitives2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44556,"/size":20,"@id":"__imp_load_SetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36400,"/size":12,"@id":"DdEntry12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38160,"/size":12,"@id":"DrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44624,"/size":12,"@id":"PolyPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34784,"/size":16,"@id":"PtInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41020,"/size":20,"@id":"__imp_load_GdiGetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31926,"/size":139,"@id":"__imp_load_GetTextExtentExPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37692,"/size":20,"@id":"__imp_load_NtGdiD3dDrawPrimitives2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45116,"/size":20,"@id":"__imp_load_SetBitmapAttributes"}

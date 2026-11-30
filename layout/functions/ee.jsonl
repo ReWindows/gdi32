@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26096,"/size":16,"@id":"FONTOBJ_pQueryGlyphAttrs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41888,"/size":12,"@id":"GditGetCallerTLStorage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42688,"/size":12,"@id":"GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26656,"/size":16,"@id":"FONTOBJ_pQueryGlyphAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42448,"/size":12,"@id":"GditGetCallerTLStorage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43248,"/size":12,"@id":"GetETM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17136,"/size":128,"@id":"GetObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27851,"/size":21,"@id":"__imp_load_ChoosePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38380,"/size":20,"@id":"__imp_load_EngWideCharToMultiByte"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28411,"/size":21,"@id":"__imp_load_ChoosePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38940,"/size":20,"@id":"__imp_load_EngWideCharToMultiByte"}

@@ -6,3 +6,4 @@
 {"@id":"__imp_load_NtGdiDdEndMoCompFrame","symbol_ids":["__imp_load_NtGdiDdEndMoCompFrame"]}
 {"@id":"__imp_load_PaintRgn","symbol_ids":["__imp_load_PaintRgn"]}
 {"@id":"cGetTTFFromFOT","symbol_ids":["cGetTTFFromFOT"]}
+{"@id":"wil_atomic_uint32_compare_exchange_relaxed","symbol_ids":["wil_atomic_uint32_compare_exchange_relaxed"]}
