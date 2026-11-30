@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57572,"/size":18,"@id":"__imp_load_GetClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36864,"/size":12,"@id":"DdEntry56"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40960,"/size":12,"@id":"GdiSetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35308,"/size":20,"@id":"__imp_load_NtGdiDdCanCreateSurface"}

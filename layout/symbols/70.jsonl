@@ -1,4 +1,6 @@
-{"/rva":72368,"/size":0,"/vaddr":6442523312,"@id":"??_C@_1CE@DKGKKJIJ@?$AAG?$AAe?$AAt?$AAW?$AAo?$AAr?$AAl?$AAd?$AAT?$AAr?$AAa?$AAn?$AAs?$AAf?$AAo@"}
-{"/rva":110632,"/size":0,"/vaddr":6442561576,"@id":"__imp_DeleteDC"}
-{"/rva":66552,"/size":0,"/vaddr":6442517496,"@id":"__imp_EventRegister"}
-{"/rva":66320,"/size":0,"/vaddr":6442517264,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":35488,"/size":0,"/vaddr":6442486432,"@id":"DdEntry17"}
+{"/rva":10064,"/size":96,"/vaddr":6442461008,"@id":"GdiGetEntry"}
+{"/rva":142833,"/size":0,"/vaddr":6442593777,"@id":"UspFreeMem"}
+{"/rva":70648,"/size":0,"/vaddr":6442521592,"@id":"__imp_EventRegister"}
+{"/rva":166784,"/size":0,"/vaddr":6442617728,"@id":"__imp_GdiReleaseLocalDC"}
+{"/rva":70384,"/size":0,"/vaddr":6442521328,"@id":"__imp_UnhandledExceptionFilter"}

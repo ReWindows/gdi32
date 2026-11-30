@@ -1,7 +1,10 @@
-{"/rva":70344,"/size":0,"/vaddr":6442521288,"@id":"??_C@_1BI@LBOCAGIE@?$AAR?$AAe?$AAc?$AAt?$AAV?$AAi?$AAs?$AAi?$AAb?$AAl?$AAe@"}
-{"/rva":61364,"/size":0,"/vaddr":6442512308,"@id":"IsSetEnhMetaFileBitsPresent"}
-{"/rva":38896,"/size":0,"/vaddr":6442489840,"@id":"SetTextCharacterExtra"}
-{"/rva":99696,"/size":0,"/vaddr":6442550640,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
-{"/rva":57446,"/size":18,"/vaddr":6442508390,"@id":"__imp_load_GetObjectW"}
-{"/rva":68240,"/size":0,"/vaddr":6442519184,"@id":"__sz_ext_ms_win_gdi_dc_l1_2_1_dll"}
-{"/rva":88120,"/size":0,"/vaddr":6442539064,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":122320,"/size":0,"/vaddr":6442573264,"@id":"D3DKMTOpenAdapterFromDeviceName"}
+{"/rva":30320,"/size":12,"/vaddr":6442481264,"@id":"SetTextCharacterExtra"}
+{"/rva":143400,"/size":0,"/vaddr":6442594344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":168352,"/size":0,"/vaddr":6442619296,"@id":"__imp_DwmHLSurfOpenCompositorRef"}
+{"/rva":166016,"/size":0,"/vaddr":6442616960,"@id":"__imp_EngLoadModule"}
+{"/rva":168000,"/size":0,"/vaddr":6442618944,"@id":"__imp_GdiTrackHCreate"}
+{"/rva":37324,"/size":20,"/vaddr":6442488268,"@id":"__imp_load_EngCreatePalette"}
+{"/rva":27176,"/size":20,"/vaddr":6442478120,"@id":"__imp_load_GetObjectW"}
+{"/rva":75776,"/size":0,"/vaddr":6442526720,"@id":"__sz_ext_ms_win_gdi_dc_l1_2_1_dll"}
+{"/rva":84656,"/size":0,"/vaddr":6442535600,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLN"}

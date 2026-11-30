@@ -1,1 +1,5 @@
+{"@id":"EngLoadModule","symbol_ids":["EngLoadModule"]}
+{"@id":"GdiStartDocEMF","symbol_ids":["GdiStartDocEMF"]}
+{"@id":"SetBitmapAttributes","symbol_ids":["SetBitmapAttributes"]}
+{"@id":"__imp_load_GdiGetPageCount","symbol_ids":["__imp_load_GdiGetPageCount"]}
 {"@id":"__imp_load_GetKerningPairsA","symbol_ids":["__imp_load_GetKerningPairsA"]}

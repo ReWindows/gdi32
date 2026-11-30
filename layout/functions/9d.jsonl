@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":59424,"/size":80,"@id":"GetCurrentPositionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42240,"/size":12,"@id":"GetEnhMetaFileDescriptionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40044,"/size":20,"@id":"__imp_load_GdiGetLocalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42252,"/size":20,"@id":"__imp_load_GetEnhMetaFilePixelFormat"}

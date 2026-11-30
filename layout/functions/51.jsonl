@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7008,"/size":256,"@id":"RestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27008,"/size":272,"@id":"SetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35552,"/size":12,"@id":"DdEntry19"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38432,"/size":12,"@id":"GdiArtificialDecrementDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39136,"/size":12,"@id":"GdiDeleteSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10576,"/size":80,"@id":"IsEdgeGdiProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16816,"/size":80,"@id":"RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62944,"/size":112,"@id":"SetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34124,"/size":20,"@id":"__imp_load_CheckColorsInGamut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32972,"/size":20,"@id":"__imp_load_DwmHLsurfSetUpdatedId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41349,"/size":27,"@id":"__imp_load_GditPopCallerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35724,"/size":20,"@id":"__imp_load_NtGdiDdDestroyD3DBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35948,"/size":20,"@id":"__imp_load_NtGdiDdGetDC"}

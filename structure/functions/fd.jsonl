@@ -1,1 +1,10 @@
-{"@id":"DeleteObject","symbol_ids":["DeleteObject","DeleteObject_Forwarder"]}
+{"@id":"DeleteObject","symbol_ids":["DeleteObject"]}
+{"@id":"GdiEntry2","symbol_ids":["GdiEntry2"]}
+{"@id":"GetDCDpiScaleValue","symbol_ids":["GetDCDpiScaleValue"]}
+{"@id":"IsGetNearestPaletteIndexPresent","symbol_ids":["IsGetNearestPaletteIndexPresent"]}
+{"@id":"NtGdiScaleRgn","symbol_ids":["NtGdiScaleRgn","ScaleRgn"]}
+{"@id":"__imp_load_CreateBrushIndirect","symbol_ids":["__imp_load_CreateBrushIndirect"]}
+{"@id":"__imp_load_GdiEntry2","symbol_ids":["__imp_load_GdiEntry2"]}
+{"@id":"__imp_load_GdiEntry6","symbol_ids":["__imp_load_GdiEntry6"]}
+{"@id":"__imp_load_GdiGetCharDimensions","symbol_ids":["__imp_load_GdiGetCharDimensions"]}
+{"@id":"wil_details_StagingConfigFeature_HasUniqueState","symbol_ids":["wil_details_StagingConfigFeature_HasUniqueState"]}

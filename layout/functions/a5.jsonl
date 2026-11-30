@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30208,"/size":272,"@id":"GetCharWidth32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32768,"/size":12,"@id":"#ordinal1006"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34144,"/size":12,"@id":"CheckColorsInGamut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38816,"/size":12,"@id":"GdiConvertRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40544,"/size":12,"@id":"GdiPlayEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29936,"/size":12,"@id":"GetCharWidth32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45180,"/size":18,"@id":"__imp_load_CreateDCAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38060,"/size":20,"@id":"__imp_load_EudcUnloadLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35884,"/size":20,"@id":"__imp_load_NtGdiDdGetBltStatus"}

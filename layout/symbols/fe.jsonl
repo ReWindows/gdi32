@@ -1,3 +1,8 @@
-{"/rva":59684,"/size":0,"/vaddr":6442510628,"@id":"IsGetFontFileInfoPresent"}
-{"/rva":23632,"/size":256,"/vaddr":6442474576,"@id":"PolyBezierTo_Forwarder"}
-{"/rva":66424,"/size":0,"/vaddr":6442517368,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":119242,"/size":0,"/vaddr":6442570186,"@id":"D3DKMTFlipOverlay"}
+{"/rva":39904,"/size":0,"/vaddr":6442490848,"@id":"GdiGetCodePage"}
+{"/rva":36640,"/size":12,"/vaddr":6442487584,"@id":"NtGdiD3dDrawPrimitives2"}
+{"/rva":36192,"/size":12,"/vaddr":6442487136,"@id":"NtGdiDdGetMoCompFormats"}
+{"/rva":26400,"/size":0,"/vaddr":6442477344,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/rva":70736,"/size":0,"/vaddr":6442521680,"@id":"__imp_GdiSupportsFontChangeEvent"}
+{"/rva":153832,"/size":0,"/vaddr":6442604776,"@id":"g_wil_details_ntdllModuleHandle"}
+{"/rva":70536,"/size":0,"/vaddr":6442521480,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}
