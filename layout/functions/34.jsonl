@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":583864,"/size":476,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274112,"/size":272,"@id":"BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521188,"/size":268,"@id":"IcmTranslatePaletteEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342976,"/size":16,"@id":"NtGdiGetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342336,"/size":16,"@id":"NtGdiSetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341376,"/size":16,"@id":"NtUserGetKeyboardState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357264,"/size":16,"@id":"NtUserUpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583736,"/size":476,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274080,"/size":272,"@id":"BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521060,"/size":268,"@id":"IcmTranslatePaletteEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342944,"/size":16,"@id":"NtGdiGetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342304,"/size":16,"@id":"NtGdiSetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341344,"/size":16,"@id":"NtUserGetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357232,"/size":16,"@id":"NtUserUpdateLayeredWindow"}
