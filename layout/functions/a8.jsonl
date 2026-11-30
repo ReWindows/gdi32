@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":289816,"/size":120,"@id":"ConvertOpenAllocationInfoToV2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296112,"/size":64,"@id":"GdiConvertAndCheckDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273280,"/size":224,"@id":"GdiReleaseDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555328,"/size":48,"@id":"GetPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360192,"/size":16,"@id":"NtUserTestForInteractiveUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547968,"/size":48,"@id":"GetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352784,"/size":16,"@id":"NtUserTestForInteractiveUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102464,"/size":48,"@id":"cwcCutOffStrLen"}

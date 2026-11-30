@@ -12,4 +12,5 @@
 {"@id":"SaveDC","symbol_ids":["SaveDC"]}
 {"@id":"SetMetaRgn","symbol_ids":["SetMetaRgn"]}
 {"@id":"ULongLongAdd","symbol_ids":["ULongLongAdd"]}
+{"@id":"ValidateDevModeBuffer","symbol_ids":["ValidateDevModeBuffer"]}
 {"@id":"bSetUpUnicodeString","symbol_ids":["bSetUpUnicodeString"]}
