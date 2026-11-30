@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":579656,"/size":164,"@id":"AllocEMFSpoolData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468544,"/size":64,"@id":"DdQueryMoCompStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469264,"/size":32,"@id":"DvpDestroyVideoPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546208,"/size":124,"@id":"GdiResetDCEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546240,"/size":124,"@id":"GdiResetDCEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285040,"/size":96,"@id":"GetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724776,"/size":129,"@id":"ag_prot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725400,"/size":129,"@id":"ag_prot"}

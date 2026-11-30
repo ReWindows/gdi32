@@ -1,5 +1,5 @@
-{"/rva":1343144,"/size":0,"/vaddr":6443794088,"@id":"??_C@_1BO@OLGEDDBH@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA?$AA@"}
-{"/rva":658016,"/size":500,"/vaddr":6443108960,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/rva":1343256,"/size":0,"/vaddr":6443794200,"@id":"??_C@_1BO@OLGEDDBH@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA?$AA@"}
+{"/rva":658528,"/size":500,"/vaddr":6443109472,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":139876,"/size":0,"/vaddr":6442590820,"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z"}
 {"/rva":316752,"/size":60,"/vaddr":6442767696,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":469568,"/size":32,"/vaddr":6442920512,"@id":"DvpGetVideoPortOutputFormats"}
@@ -11,12 +11,12 @@
 {"/rva":344880,"/size":0,"/vaddr":6442795824,"@id":"NtUserDestroyDCompositionHwndTarget"}
 {"/rva":346784,"/size":0,"/vaddr":6442797728,"@id":"NtUserInternalClipCursor"}
 {"/rva":478800,"/size":128,"/vaddr":6442929744,"@id":"RtlStringCchCopyW"}
-{"/rva":577328,"/size":0,"/vaddr":6443028272,"@id":"UpdateICMRegKeyA"}
+{"/rva":512416,"/size":0,"/vaddr":6442963360,"@id":"UpdateICMRegKeyA"}
 {"/rva":339888,"/size":16,"/vaddr":6442790832,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/rva":340432,"/size":16,"/vaddr":6442791376,"@id":"ZwGdiDdLock"}
 {"/rva":340736,"/size":16,"/vaddr":6442791680,"@id":"ZwGdiDestroyPhysicalMonitor"}
 {"/rva":344864,"/size":16,"/vaddr":6442795808,"@id":"ZwUserDelegateInput"}
 {"/rva":347728,"/size":16,"/vaddr":6442798672,"@id":"ZwUserRemoteRedrawScreen"}
-{"/procedure_size":103,"/rva":721600,"/size":103,"/vaddr":6443172544,"@id":"ag_action_10_proc"}
+{"/procedure_size":103,"/rva":722224,"/size":103,"/vaddr":6443173168,"@id":"ag_action_10_proc"}
 {"/rva":1458208,"/size":0,"/vaddr":6443909152,"@id":"fpEnumColorProfilesW"}
-{"/rva":1264080,"/size":0,"/vaddr":6443715024,"@id":"gCacheHandleOffsets"}
+{"/rva":1264192,"/size":0,"/vaddr":6443715136,"@id":"gCacheHandleOffsets"}

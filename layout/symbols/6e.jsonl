@@ -1,6 +1,6 @@
 {"/rva":16052,"/size":348,"/vaddr":6442466996,"@id":"?ApplyEntireRunFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAUotlFeatureDesc@@GG@Z"}
 {"/rva":278912,"/size":0,"/vaddr":6442729856,"@id":"?CtrlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":661904,"/size":384,"/vaddr":6443112848,"@id":"?GetDefaultAdv@ClientData@@UEAAJPEBVotlList@@PEAV2@@Z"}
+{"/rva":662416,"/size":384,"/vaddr":6443113360,"@id":"?GetDefaultAdv@ClientData@@UEAAJPEBVotlList@@PEAV2@@Z"}
 {"/rva":10424,"/size":0,"/vaddr":6442461368,"@id":"?Init@?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":132948,"/size":0,"/vaddr":6442583892,"@id":"?SetSize@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXH@Z"}
 {"/rva":74480,"/size":176,"/vaddr":6442525424,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}

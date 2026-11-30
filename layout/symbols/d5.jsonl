@@ -1,4 +1,4 @@
-{"/rva":349328,"/size":0,"/vaddr":6442800272,"@id":"?ReleaseCache@ClientData@@UEAAJKPEBXJ@Z"}
+{"/rva":349200,"/size":0,"/vaddr":6442800144,"@id":"?ReleaseCache@ClientData@@UEAAJKPEBXJ@Z"}
 {"/rva":319200,"/size":0,"/vaddr":6442770144,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":466336,"/size":48,"/vaddr":6442917280,"@id":"DdGetAvailDriverMemory"}
 {"/rva":589600,"/size":292,"/vaddr":6443040544,"@id":"GdiAddGlsRecord"}
@@ -14,4 +14,4 @@
 {"/rva":344256,"/size":16,"/vaddr":6442795200,"@id":"ZwTokenManagerConfirmOutstandingAnalogToken"}
 {"/rva":345648,"/size":16,"/vaddr":6442796592,"@id":"ZwUserGetGestureConfig"}
 {"/rva":831488,"/size":0,"/vaddr":6443282432,"@id":"__imp_SetProcessDefaultLayout"}
-{"/procedure_size":343,"/rva":200252,"/size":343,"/vaddr":6442651196,"@id":"otlResourceMgr::detach"}
+{"/procedure_size":343,"/rva":200340,"/size":343,"/vaddr":6442651284,"@id":"otlResourceMgr::detach"}

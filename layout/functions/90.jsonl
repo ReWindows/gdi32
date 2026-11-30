@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":577676,"/size":264,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293280,"/size":16,"@id":"CreatePatternBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291968,"/size":12,"@id":"CreateRoundRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534732,"/size":244,"@id":"GetPairKernTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534764,"/size":244,"@id":"GetPairKernTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343408,"/size":16,"@id":"NtGdiSetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346288,"/size":16,"@id":"NtUserGetTouchValidationStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346592,"/size":16,"@id":"NtUserInitTask"}

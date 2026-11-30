@@ -1,4 +1,4 @@
-{"/rva":27360,"/size":64,"/vaddr":6442478304,"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
+{"/rva":25136,"/size":56,"/vaddr":6442476080,"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
 {"/rva":68268,"/size":108,"/vaddr":6442519212,"@id":"?GetNextChar@@YAXPEB_WJPEAKPEAJ@Z"}
 {"/rva":183304,"/size":300,"/vaddr":6442634248,"@id":"?IsGsubFeatureInFont@ShapingLibraryInternal@@YA_NPEAVIShapingClient@@PEAVIShapingFont@@JJ@Z"}
 {"/rva":337024,"/size":0,"/vaddr":6442787968,"@id":"BRUSHOBJ_pvGetRbrush"}
@@ -12,7 +12,7 @@
 {"/rva":345888,"/size":0,"/vaddr":6442796832,"@id":"NtUserGetMouseMovePointsEx"}
 {"/rva":332560,"/size":0,"/vaddr":6442783504,"@id":"NtUserMapVirtualKeyEx"}
 {"/rva":332896,"/size":0,"/vaddr":6442783840,"@id":"NtUserUnhookWindowsHookEx"}
-{"/rva":644640,"/size":464,"/vaddr":6443095584,"@id":"ScriptGetFontLanguageTags"}
+{"/rva":645152,"/size":464,"/vaddr":6443096096,"@id":"ScriptGetFontLanguageTags"}
 {"/rva":337312,"/size":16,"/vaddr":6442788256,"@id":"ZwGdiCreateHatchBrushInternal"}
 {"/rva":338880,"/size":16,"/vaddr":6442789824,"@id":"ZwGdiDdDDINetDispStartMiracastDisplayDeviceEx"}
 {"/rva":345264,"/size":16,"/vaddr":6442796208,"@id":"ZwUserEnableMouseInputForCursorSuppression"}

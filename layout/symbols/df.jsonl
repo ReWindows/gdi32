@@ -1,12 +1,12 @@
-{"/rva":1273056,"/size":0,"/vaddr":6443724000,"@id":"??_C@_0BD@CMOOBMEO@Microsoft?5Himalaya?$AA@"}
+{"/rva":1273168,"/size":0,"/vaddr":6443724112,"@id":"??_C@_0BD@CMOOBMEO@Microsoft?5Himalaya?$AA@"}
 {"/rva":874704,"/size":0,"/vaddr":6443325648,"@id":"??_C@_1BA@PHMDJCDL@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$AA@"}
 {"/rva":83624,"/size":200,"/vaddr":6442534568,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
-{"/rva":349328,"/size":0,"/vaddr":6442800272,"@id":"?FreeGlyphPointCoords@COtlsClient@@UEAAJGPEAUotlPlacement@@@Z"}
-{"/rva":662444,"/size":68,"/vaddr":6443113388,"@id":"?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAJ@Z"}
-{"/rva":760460,"/size":624,"/vaddr":6443211404,"@id":"?ShapeThaiLaoText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/rva":349200,"/size":0,"/vaddr":6442800144,"@id":"?FreeGlyphPointCoords@COtlsClient@@UEAAJGPEAUotlPlacement@@@Z"}
+{"/rva":662956,"/size":68,"/vaddr":6443113900,"@id":"?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAJ@Z"}
+{"/rva":761084,"/size":624,"/vaddr":6443212028,"@id":"?ShapeThaiLaoText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
 {"/rva":243664,"/size":0,"/vaddr":6442694608,"@id":"?ShlPlaceOT@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@PEB_WHPEAGPEBUscript_charprop@@KKPEAHPEAPEAUtextrange_properties@@H8PEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":587008,"/size":648,"/vaddr":6443037952,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
-{"/rva":829828,"/size":108,"/vaddr":6443280772,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/rva":830336,"/size":108,"/vaddr":6443281280,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
 {"/procedure_size":416,"/rva":285736,"/size":416,"/vaddr":6442736680,"@id":"CacheSurrogateFontData"}
 {"/rva":338096,"/size":0,"/vaddr":6442789040,"@id":"D3DKMTCreateOutputDupl"}
 {"/rva":469664,"/size":272,"/vaddr":6442920608,"@id":"DvpUpdateVideoPort"}

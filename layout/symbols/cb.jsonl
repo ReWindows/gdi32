@@ -1,5 +1,5 @@
-{"/rva":1273472,"/size":0,"/vaddr":6443724416,"@id":"??_C@_06OJGDDLOB@Gadugi?$AA@"}
-{"/rva":1273024,"/size":0,"/vaddr":6443723968,"@id":"??_C@_07BENFBJFL@Mv?5Boli?$AA@"}
+{"/rva":1273584,"/size":0,"/vaddr":6443724528,"@id":"??_C@_06OJGDDLOB@Gadugi?$AA@"}
+{"/rva":1273136,"/size":0,"/vaddr":6443724080,"@id":"??_C@_07BENFBJFL@Mv?5Boli?$AA@"}
 {"/rva":215200,"/size":4976,"/vaddr":6442666144,"@id":"?ApplyFeatures@@YAJJPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@JJAEBUotlMetrics@@111@Z"}
 {"/rva":277056,"/size":176,"/vaddr":6442728000,"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":36848,"/size":0,"/vaddr":6442487792,"@id":"?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z"}
@@ -7,10 +7,10 @@
 {"/rva":469152,"/size":32,"/vaddr":6442920096,"@id":"DvpColorControl"}
 {"/rva":292928,"/size":44,"/vaddr":6442743872,"@id":"DwmGetSurfaceData"}
 {"/rva":55536,"/size":236,"/vaddr":6442506480,"@id":"Ellipse"}
-{"/rva":559392,"/size":64,"/vaddr":6443010336,"@id":"EngCreateSemaphore"}
+{"/rva":559424,"/size":64,"/vaddr":6443010368,"@id":"EngCreateSemaphore"}
 {"/procedure_size":1938,"/rva":70624,"/size":1938,"/vaddr":6442521568,"@id":"HangulEngineGetGlyphs"}
 {"/rva":596940,"/size":464,"/vaddr":6443047884,"@id":"MF_DoMaskBlt"}
-{"/rva":542576,"/size":140,"/vaddr":6442993520,"@id":"MirrorRgnDC"}
+{"/rva":542608,"/size":140,"/vaddr":6442993552,"@id":"MirrorRgnDC"}
 {"/rva":341008,"/size":0,"/vaddr":6442791952,"@id":"NtGdiDvpReleaseNotification"}
 {"/rva":341040,"/size":0,"/vaddr":6442791984,"@id":"NtGdiDvpWaitForVideoPortSync"}
 {"/rva":341472,"/size":0,"/vaddr":6442792416,"@id":"NtGdiEngLockSurface"}
@@ -18,7 +18,7 @@
 {"/rva":341984,"/size":0,"/vaddr":6442792928,"@id":"NtGdiGetCharABCWidthsW"}
 {"/rva":346896,"/size":0,"/vaddr":6442797840,"@id":"NtUserIsWindowBroadcastingDpiToChildren"}
 {"/procedure_size":74,"/rva":512232,"/size":74,"/vaddr":6442963176,"@id":"StringCopyWorkerW"}
-{"/procedure_size":54,"/rva":609964,"/size":54,"/vaddr":6443060908,"@id":"StringLengthWorkerA"}
+{"/procedure_size":54,"/rva":610544,"/size":54,"/vaddr":6443061488,"@id":"StringLengthWorkerA"}
 {"/procedure_size":374,"/rva":176524,"/size":374,"/vaddr":6442627468,"@id":"UpdateCache"}
 {"/rva":340080,"/size":16,"/vaddr":6442791024,"@id":"ZwGdiDdDDIWaitForSynchronizationObjectFromGpu"}
 {"/rva":341136,"/size":16,"/vaddr":6442792080,"@id":"ZwGdiEndGdiRendering"}

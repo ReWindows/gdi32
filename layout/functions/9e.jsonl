@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":743280,"/size":32,"@id":"?DefaultFree@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743904,"/size":32,"@id":"?DefaultFree@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157088,"/size":706,"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794600,"/size":408,"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795224,"/size":408,"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59536,"/size":160,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476448,"/size":48,"@id":"EnumFontFamiliesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343664,"/size":16,"@id":"NtGdiStrokePath"}
