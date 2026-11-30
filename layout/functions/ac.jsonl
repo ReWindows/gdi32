@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28144,"/size":128,"@id":"CreateEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33232,"/size":48,"@id":"_guard_dispatch_icall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34160,"/size":16,"@id":"CLIPOBJ_cEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40384,"/size":133,"@id":"CreateEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45740,"/size":20,"@id":"__imp_load_NtGdiDdReenableDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58016,"/size":48,"@id":"_guard_dispatch_icall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28544,"/size":192,"@id":"bDeleteLDC"}

@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26176,"/size":112,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46080,"/size":12,"@id":"DdEntry53"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35216,"/size":16,"@id":"GetOPMRandomNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35248,"/size":16,"@id":"GetPhysicalMonitorFromTargetInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35312,"/size":16,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53792,"/size":12,"@id":"SetRelAbs"}

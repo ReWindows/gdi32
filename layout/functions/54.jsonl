@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9820,"/size":18,"@id":"__imp_load_TextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43205,"/size":27,"@id":"__imp_load_AbortPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56111,"/size":18,"@id":"__imp_load_SetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39596,"/size":20,"@id":"__imp_load_TextOutW"}

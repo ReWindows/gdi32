@@ -1,2 +1,8 @@
-{"/rva":27856,"/size":80,"/vaddr":6442478800,"@id":"CloseEnhMetaFile_Forwarder"}
-{"/rva":16976,"/size":144,"/vaddr":6442467920,"@id":"CreateDIBSection_Forwarder"}
+{"/rva":127043,"/size":0,"/vaddr":6442577987,"@id":"D3DKMTVailConnect"}
+{"/rva":34176,"/size":16,"/vaddr":6442485120,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":162072,"/size":0,"/vaddr":6442613016,"@id":"__imp_FlattenPath"}
+{"/rva":162096,"/size":0,"/vaddr":6442613040,"@id":"__imp_GdiAddFontResourceW"}
+{"/rva":160784,"/size":0,"/vaddr":6442611728,"@id":"__imp_GetTextExtentPoint32A"}
+{"/rva":67680,"/size":0,"/vaddr":6442518624,"@id":"__imp_NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":67360,"/size":0,"/vaddr":6442518304,"@id":"__imp_NtGdiDdDDIOpenAdapterFromHdc"}
+{"/rva":50796,"/size":20,"/vaddr":6442501740,"@id":"__imp_load_GetArcDirection"}

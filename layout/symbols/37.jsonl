@@ -1,3 +1,7 @@
-{"/rva":73928,"/size":0,"/vaddr":6442524872,"@id":"__imp_GetStockObject"}
-{"/rva":41880,"/size":0,"/vaddr":6442492824,"@id":"__imp_GetSystemTimeAsFileTime"}
-{"/rva":54424,"/size":0,"/vaddr":6442505368,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":43712,"/size":12,"/vaddr":6442494656,"@id":"CopyEnhMetaFileW"}
+{"/rva":56896,"/size":112,"/vaddr":6442507840,"@id":"CreateScalableFontResourceW"}
+{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsGetTextExtentPointAPresent"}
+{"/rva":159808,"/size":0,"/vaddr":6442610752,"@id":"__imp_GetStockObject"}
+{"/rva":66520,"/size":0,"/vaddr":6442517464,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":45324,"/size":20,"/vaddr":6442496268,"@id":"__imp_load_NtGdiDdGetDriverInfo"}
+{"/rva":72960,"/size":0,"/vaddr":6442523904,"@id":"__sz_ext_ms_win_gdi_private_l1_1_0_dll"}

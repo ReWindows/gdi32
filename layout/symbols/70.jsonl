@@ -1,1 +1,6 @@
-{"/rva":73768,"/size":0,"/vaddr":6442524712,"@id":"__imp_DeleteDC"}
+{"/rva":44800,"/size":0,"/vaddr":6442495744,"@id":"DdEntry17"}
+{"/rva":4112,"/size":96,"/vaddr":6442455056,"@id":"GdiGetEntry"}
+{"/rva":140800,"/size":0,"/vaddr":6442591744,"@id":"UspFreeMem"}
+{"/rva":162712,"/size":0,"/vaddr":6442613656,"@id":"__imp_GdiReleaseLocalDC"}
+{"/rva":66344,"/size":0,"/vaddr":6442517288,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":164032,"/size":0,"/vaddr":6442614976,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-6_NULL_THUNK_DATA_DLA"}
