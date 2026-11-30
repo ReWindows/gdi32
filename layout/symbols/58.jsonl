@@ -1,14 +1,2 @@
-{"/rva":70816,"/size":64,"/vaddr":6442521760,"@id":"EndDoc"}
-{"/rva":36160,"/size":16,"/vaddr":6442487104,"@id":"NtGdiD3dValidateTextureStageState"}
-{"/rva":51952,"/size":16,"/vaddr":6442502896,"@id":"NtGdiDvpGetVideoPortLine"}
-{"/rva":52912,"/size":16,"/vaddr":6442503856,"@id":"NtGdiExtSelectClipRgn"}
-{"/rva":53152,"/size":16,"/vaddr":6442504096,"@id":"NtGdiFontIsLinked"}
-{"/rva":200216,"/size":0,"/vaddr":6442651160,"@id":"__imp_GetCharacterPlacementW"}
-{"/rva":200968,"/size":0,"/vaddr":6442651912,"@id":"__imp_NtGdiCreatePaletteInternal"}
-{"/rva":198352,"/size":0,"/vaddr":6442649296,"@id":"__imp_NtGdiDdCreateMoComp"}
-{"/rva":198392,"/size":0,"/vaddr":6442649336,"@id":"__imp_NtGdiDdDestroyMoComp"}
-{"/rva":42272,"/size":32,"/vaddr":6442493216,"@id":"__imp_load_GdiDeleteLocalDC"}
-{"/rva":44816,"/size":32,"/vaddr":6442495760,"@id":"__imp_load_GdiQueryTable"}
-{"/rva":47312,"/size":32,"/vaddr":6442498256,"@id":"__imp_load_GetMetaFileA"}
-{"/rva":50048,"/size":32,"/vaddr":6442500992,"@id":"__imp_load_NtGdiConvertMetafileRect"}
-{"/rva":55616,"/size":32,"/vaddr":6442506560,"@id":"__imp_load_NtGdiGetTextFaceW"}
+{"/rva":36784,"/size":16,"/vaddr":6442487728,"@id":"EndDoc"}
+{"/rva":10080,"/size":96,"/vaddr":6442461024,"@id":"LPtoDP_Forwarder"}

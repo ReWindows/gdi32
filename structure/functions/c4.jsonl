@@ -1,4 +1,1 @@
-{"@id":"GdiProcessSetup","symbol_ids":["GdiProcessSetup"]}
-{"@id":"NtGdiSetRectRgn","symbol_ids":["NtGdiSetRectRgn"]}
-{"@id":"__imp_load_NtGdiFONTOBJ_pfdg","symbol_ids":["__imp_load_NtGdiFONTOBJ_pfdg"]}
-{"@id":"__imp_load_NtGdiGetOutlineTextMetricsInternalW","symbol_ids":["__imp_load_NtGdiGetOutlineTextMetricsInternalW"]}
+{"@id":"GetTextCharsetInfo#1","symbol_ids":["GetTextCharsetInfo"]}

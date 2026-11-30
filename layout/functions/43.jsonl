@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35344,"/size":16,"@id":"DdEntry24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35776,"/size":16,"@id":"DdEntry32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8320,"/size":16,"@id":"DeleteDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53392,"/size":16,"@id":"NtGdiGetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62032,"/size":16,"@id":"SelectFontLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48560,"/size":32,"@id":"__imp_load_IsValidEnhMetaRecordOffExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49856,"/size":32,"@id":"__imp_load_NtGdiCloseFigure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52640,"/size":32,"@id":"__imp_load_NtGdiExcludeClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54800,"/size":32,"@id":"__imp_load_NtGdiGetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55520,"/size":32,"@id":"__imp_load_NtGdiGetTextExtent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27168,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_private_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5504,"/size":64,"@id":"DeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30176,"/size":16,"@id":"EnumFontFamiliesA#1"}

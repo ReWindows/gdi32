@@ -1,3 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30800,"/size":16,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43936,"/size":16,"@id":"GdiGetSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49840,"/size":16,"@id":"NtGdiClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":16,"@id":"GdiFlush#1"}
