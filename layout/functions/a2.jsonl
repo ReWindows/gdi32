@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31424,"/size":16,"@id":"D3DKMTShareObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39184,"/size":6,"@id":"GdiEntry14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39030,"/size":26,"@id":"__imp_load_GdiEntry1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37846,"/size":26,"@id":"__imp_load_NtGdiFONTOBJ_cGetGlyphs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31104,"/size":16,"@id":"D3DKMTShareObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39088,"/size":6,"@id":"GdiEntry14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38934,"/size":26,"@id":"__imp_load_GdiEntry1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37590,"/size":26,"@id":"__imp_load_NtGdiFONTOBJ_cGetGlyphs"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29360,"/size":16,"@id":"D3DKMTDestroyContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24032,"/size":6,"@id":"OffsetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38454,"/size":26,"@id":"__imp_load_GdiConvertBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32630,"/size":26,"@id":"__imp_load_NtGdiCLIPOBJ_cEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28976,"/size":16,"@id":"D3DKMTDestroyContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23648,"/size":6,"@id":"OffsetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38198,"/size":26,"@id":"__imp_load_GdiConvertBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32374,"/size":26,"@id":"__imp_load_NtGdiCLIPOBJ_cEnumStart"}

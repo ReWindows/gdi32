@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23552,"/size":127,"@id":"GdiFlush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23168,"/size":127,"@id":"GdiFlush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53120,"/size":64,"@id":"GetROP2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33750,"/size":26,"@id":"__imp_load_NtGdiDDCCIGetTimingReport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33846,"/size":26,"@id":"__imp_load_NtGdiDDCCISetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34198,"/size":26,"@id":"__imp_load_NtGdiDdCreateSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24714,"/size":12,"@id":"__imp_load_SetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33494,"/size":26,"@id":"__imp_load_NtGdiDDCCIGetTimingReport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33590,"/size":26,"@id":"__imp_load_NtGdiDDCCISetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33942,"/size":26,"@id":"__imp_load_NtGdiDdCreateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24330,"/size":12,"@id":"__imp_load_SetDIBits"}

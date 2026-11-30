@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15248,"/size":128,"@id":"CreateDIBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41168,"/size":6,"@id":"GetBitmapDimensionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44304,"/size":6,"@id":"SetAbortProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18592,"/size":64,"@id":"SetICMMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46624,"/size":16,"@id":"_guard_check_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15664,"/size":128,"@id":"CreateDIBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41072,"/size":6,"@id":"GetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44208,"/size":6,"@id":"SetAbortProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18032,"/size":64,"@id":"SetICMMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46528,"/size":16,"@id":"_guard_check_icall_nop"}

@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29664,"/size":16,"@id":"D3DKMTFlipOverlay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39696,"/size":6,"@id":"GdiGetCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45328,"/size":6,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29280,"/size":16,"@id":"D3DKMTFlipOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39600,"/size":6,"@id":"GdiGetCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45232,"/size":6,"@id":"NtGdiXLATEOBJ_iXlate"}

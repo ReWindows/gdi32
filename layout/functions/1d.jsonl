@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29872,"/size":16,"@id":"D3DKMTGetOverlayState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39024,"/size":6,"@id":"GdiEndPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40496,"/size":6,"@id":"GdiPlayScript"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17680,"/size":112,"@id":"GetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24256,"/size":6,"@id":"SetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29488,"/size":16,"@id":"D3DKMTGetOverlayState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38928,"/size":6,"@id":"GdiEndPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40400,"/size":6,"@id":"GdiPlayScript"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17296,"/size":112,"@id":"GetTextExtentPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23872,"/size":6,"@id":"SetPixelFormat"}

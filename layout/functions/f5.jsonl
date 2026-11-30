@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29136,"/size":16,"@id":"D3DKMTCreateDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31264,"/size":16,"@id":"D3DKMTSetMonitorColorSpaceTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36016,"/size":6,"@id":"EnableEUDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25648,"/size":6,"@id":"GetOutlineTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25462,"/size":26,"@id":"__imp_load_GetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28752,"/size":16,"@id":"D3DKMTCreateDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30928,"/size":16,"@id":"D3DKMTSetMonitorColorSpaceTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35760,"/size":6,"@id":"EnableEUDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25264,"/size":6,"@id":"GetOutlineTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25078,"/size":26,"@id":"__imp_load_GetFontFileData"}

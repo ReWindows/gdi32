@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50960,"/size":64,"@id":"DeleteEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18176,"/size":112,"@id":"GetTextExtentPoint32W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39926,"/size":26,"@id":"__imp_load_GdiGetSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46446,"/size":12,"@id":"__imp_load_Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18432,"/size":112,"@id":"GetTextExtentPoint32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39830,"/size":26,"@id":"__imp_load_GdiGetSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46350,"/size":12,"@id":"__imp_load_Pie"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32656,"/size":6,"@id":"CLIPOBJ_cEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26528,"/size":127,"@id":"CreateEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28880,"/size":16,"@id":"D3DKMTChangeVideoMemoryReservation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29760,"/size":16,"@id":"D3DKMTGetContextSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35158,"/size":26,"@id":"__imp_load_NtGdiDdReenableDirectDrawObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21184,"/size":96,"@id":"bDeleteLDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32400,"/size":6,"@id":"CLIPOBJ_cEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26144,"/size":127,"@id":"CreateEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":16,"@id":"D3DKMTChangeVideoMemoryReservation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29376,"/size":16,"@id":"D3DKMTGetContextSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34902,"/size":26,"@id":"__imp_load_NtGdiDdReenableDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20656,"/size":96,"@id":"bDeleteLDC"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30544,"/size":16,"@id":"D3DKMTOutputDuplGetFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":16,"@id":"D3DKMTRender"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37136,"/size":6,"@id":"EngPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30208,"/size":16,"@id":"D3DKMTOutputDuplGetFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30736,"/size":16,"@id":"D3DKMTRender"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36880,"/size":6,"@id":"EngPaint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52032,"/size":32,"@id":"FillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46194,"/size":12,"@id":"__imp_load_Arc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32790,"/size":26,"@id":"__imp_load_ClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42998,"/size":26,"@id":"__imp_load_GetViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44118,"/size":26,"@id":"__imp_load_NtGdiScaleValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45954,"/size":12,"@id":"__imp_load_RemoveFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46098,"/size":12,"@id":"__imp_load_Arc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32534,"/size":26,"@id":"__imp_load_ClearBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42902,"/size":26,"@id":"__imp_load_GetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44022,"/size":26,"@id":"__imp_load_NtGdiScaleValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45858,"/size":12,"@id":"__imp_load_RemoveFontResourceWImpl"}

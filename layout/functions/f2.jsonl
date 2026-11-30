@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41072,"/size":6,"@id":"GetArcDirection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42384,"/size":6,"@id":"GetMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5584,"/size":1168,"@id":"InternalDeleteObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43152,"/size":6,"@id":"IsValidEnhMetaRecordOffExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43696,"/size":6,"@id":"PolyTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24224,"/size":6,"@id":"SetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40976,"/size":6,"@id":"GetArcDirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42288,"/size":6,"@id":"GetMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6912,"/size":1168,"@id":"InternalDeleteObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43056,"/size":6,"@id":"IsValidEnhMetaRecordOffExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43600,"/size":6,"@id":"PolyTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23840,"/size":6,"@id":"SetLayout"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30000,"/size":16,"@id":"D3DKMTGetRuntimeData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30064,"/size":16,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54256,"/size":96,"@id":"PlayEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25430,"/size":26,"@id":"__imp_load_GetCharWidthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39958,"/size":26,"@id":"__imp_load_NtGdiGetSpoolMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29632,"/size":16,"@id":"D3DKMTGetRuntimeData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29696,"/size":16,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54400,"/size":96,"@id":"PlayEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25046,"/size":26,"@id":"__imp_load_GetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39862,"/size":26,"@id":"__imp_load_NtGdiGetSpoolMessage"}

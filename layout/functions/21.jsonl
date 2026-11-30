@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34672,"/size":6,"@id":"DdEntry29"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":6,"@id":"EngReleaseSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44694,"/size":26,"@id":"__imp_load_SetLayoutWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30048,"/size":16,"@id":"D3DKMTOpenKeyedMutexFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31456,"/size":16,"@id":"D3DKMTVailPromoteCompositionSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34416,"/size":6,"@id":"DdEntry29"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37008,"/size":6,"@id":"EngReleaseSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44598,"/size":26,"@id":"__imp_load_SetLayoutWidth"}

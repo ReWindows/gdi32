@@ -1,3 +1,4 @@
+{"@id":"D3DKMTGetProcessList","symbol_ids":["D3DKMTGetProcessList","NtDxgkGetProcessList"]}
 {"@id":"D3DKMTGetProcessSchedulingPriorityBand","symbol_ids":["D3DKMTGetProcessSchedulingPriorityBand","NtGdiDdDDIGetProcessSchedulingPriorityBand"]}
 {"@id":"DdEntry56","symbol_ids":["DdEntry56","NtGdiDdWaitForVerticalBlank"]}
 {"@id":"GdiSetPixelFormat","symbol_ids":["GdiSetPixelFormat"]}

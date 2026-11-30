@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30432,"/size":16,"@id":"D3DKMTOpenResource2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":6,"@id":"EndFormPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37520,"/size":6,"@id":"EngUnlockSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33878,"/size":26,"@id":"__imp_load_NtGdiDdCreateFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30096,"/size":16,"@id":"D3DKMTOpenResource2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35792,"/size":6,"@id":"EndFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":6,"@id":"EngUnlockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33622,"/size":26,"@id":"__imp_load_NtGdiDdCreateFullscreenSprite"}

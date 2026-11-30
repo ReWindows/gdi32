@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36976,"/size":6,"@id":"EngLoadModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40880,"/size":6,"@id":"GdiStartDocEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44368,"/size":6,"@id":"SetBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39862,"/size":26,"@id":"__imp_load_GdiGetPageCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26294,"/size":12,"@id":"__imp_load_GetKerningPairsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36720,"/size":6,"@id":"EngLoadModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40784,"/size":6,"@id":"GdiStartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44272,"/size":6,"@id":"SetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39766,"/size":26,"@id":"__imp_load_GdiGetPageCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25910,"/size":12,"@id":"__imp_load_GetKerningPairsA"}

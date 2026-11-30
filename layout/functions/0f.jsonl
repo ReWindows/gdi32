@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46608,"/size":16,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45104,"/size":6,"@id":"UpdateICMRegKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35958,"/size":26,"@id":"__imp_load_DwmCreatedBitmapRemotingOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41302,"/size":26,"@id":"__imp_load_GetCharABCWidthsFloatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45942,"/size":12,"@id":"__imp_load_RectangleImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46512,"/size":16,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45008,"/size":6,"@id":"UpdateICMRegKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35702,"/size":26,"@id":"__imp_load_DwmCreatedBitmapRemotingOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38582,"/size":26,"@id":"__imp_load_GdiCurrentProcessSplWow64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41206,"/size":26,"@id":"__imp_load_GetCharABCWidthsFloatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45846,"/size":12,"@id":"__imp_load_RectangleImpl"}

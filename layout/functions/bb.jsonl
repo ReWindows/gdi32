@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40720,"/size":6,"@id":"GdiResetDCEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18448,"/size":64,"@id":"GetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39446,"/size":26,"@id":"__imp_load_GdiEntry8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40694,"/size":26,"@id":"__imp_load_GdiResetDCEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43702,"/size":26,"@id":"__imp_load_PolyTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46134,"/size":12,"@id":"__imp_load_StrokePathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40624,"/size":6,"@id":"GdiResetDCEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18224,"/size":64,"@id":"GetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39350,"/size":26,"@id":"__imp_load_GdiEntry8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40598,"/size":26,"@id":"__imp_load_GdiResetDCEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43606,"/size":26,"@id":"__imp_load_PolyTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46038,"/size":12,"@id":"__imp_load_StrokePathImpl"}

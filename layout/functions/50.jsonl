@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30784,"/size":16,"@id":"D3DKMTQueryFSEBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45040,"/size":6,"@id":"StrokeAndFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45168,"/size":6,"@id":"WidenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41654,"/size":26,"@id":"__imp_load_GetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30448,"/size":16,"@id":"D3DKMTQueryFSEBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44944,"/size":6,"@id":"StrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45072,"/size":6,"@id":"WidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41558,"/size":26,"@id":"__imp_load_GetColorAdjustment"}

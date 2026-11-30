@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29456,"/size":16,"@id":"D3DKMTDestroyOutputDupl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30560,"/size":16,"@id":"D3DKMTOutputDuplGetMetaData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":16,"@id":"D3DKMTQueryClockCalibration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39088,"/size":6,"@id":"GdiEntry10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40918,"/size":26,"@id":"__imp_load_GdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42646,"/size":26,"@id":"__imp_load_GetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9920,"/size":176,"@id":"pldcGet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29072,"/size":16,"@id":"D3DKMTDestroyOutputDupl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30224,"/size":16,"@id":"D3DKMTOutputDuplGetMetaData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30432,"/size":16,"@id":"D3DKMTQueryClockCalibration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38992,"/size":6,"@id":"GdiEntry10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40822,"/size":26,"@id":"__imp_load_GdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42550,"/size":26,"@id":"__imp_load_GetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10112,"/size":192,"@id":"pldcGet"}

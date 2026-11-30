@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36630,"/size":26,"@id":"__imp_load_NtGdiEngDeleteSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37942,"/size":26,"@id":"__imp_load_NtGdiFONTOBJ_pifi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43862,"/size":26,"@id":"__imp_load_RemoveFontResourceTracking"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24702,"/size":12,"@id":"__imp_load_SetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30000,"/size":16,"@id":"D3DKMTOpenBundleObjectNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36374,"/size":26,"@id":"__imp_load_NtGdiEngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37686,"/size":26,"@id":"__imp_load_NtGdiFONTOBJ_pifi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43766,"/size":26,"@id":"__imp_load_RemoveFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24318,"/size":12,"@id":"__imp_load_SetBkColor"}

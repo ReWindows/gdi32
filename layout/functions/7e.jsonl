@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33072,"/size":6,"@id":"CopyMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28800,"/size":16,"@id":"D3DKMTAcquireKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48448,"/size":176,"@id":"D3DKMTNetDispStartMiracastDisplayDevice2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38768,"/size":6,"@id":"GdiConvertToDevmodeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42480,"/size":6,"@id":"GetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24666,"/size":12,"@id":"__imp_load_GetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33718,"/size":26,"@id":"__imp_load_NtGdiDDCCIGetCapabilitiesStringLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37014,"/size":26,"@id":"__imp_load_NtGdiEngMarkBandingSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32816,"/size":6,"@id":"CopyMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28416,"/size":16,"@id":"D3DKMTAcquireKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48336,"/size":176,"@id":"D3DKMTNetDispStartMiracastDisplayDevice2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38512,"/size":6,"@id":"GdiConvertToDevmodeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42384,"/size":6,"@id":"GetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24282,"/size":12,"@id":"__imp_load_GetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33462,"/size":26,"@id":"__imp_load_NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36758,"/size":26,"@id":"__imp_load_NtGdiEngMarkBandingSurface"}

@@ -1,6 +1,5 @@
 {"@id":"#ordinal1015","symbol_ids":["#ordinal1015","DrvQueryPrivateDisplayChangeUniqueness"]}
 {"@id":"BeginGdiRendering","symbol_ids":["BeginGdiRendering","NtGdiBeginGdiRendering"]}
-{"@id":"D3DKMTGetProcessDeviceLostSupport","symbol_ids":["D3DKMTGetProcessDeviceLostSupport","NtGdiDdDDIGetProcessDeviceLostSupport"]}
 {"@id":"DdEntry30","symbol_ids":["DdEntry30","NtGdiDdGetDC"]}
 {"@id":"DdEntry45","symbol_ids":["DdEntry45","NtGdiDdRenderMoComp"]}
 {"@id":"GetEnhMetaFilePaletteEntries","symbol_ids":["GetEnhMetaFilePaletteEntries"]}

@@ -1,3 +1,4 @@
+{"@id":"D3DKMTSetProcessDeviceRemovalSupport","symbol_ids":["D3DKMTSetProcessDeviceRemovalSupport","NtGdiDdDDISetProcessDeviceRemovalSupport"]}
 {"@id":"DdEntry23","symbol_ids":["DdEntry23","NtGdiDdDestroySurface"]}
 {"@id":"Escape","symbol_ids":["Escape"]}
 {"@id":"FONTOBJ_pfdg","symbol_ids":["FONTOBJ_pfdg","NtGdiFONTOBJ_pfdg"]}
