@@ -1,7 +1,7 @@
 {"/rva":33216,"/size":0,"/vaddr":6442484160,"@id":"CreateBitmapFromDxSurface"}
-{"/rva":75264,"/size":96,"/vaddr":6442526208,"@id":"SetWindowExtExStub"}
+{"/rva":75296,"/size":96,"/vaddr":6442526240,"@id":"SetWindowExtExStub"}
 {"/rva":13856,"/size":96,"/vaddr":6442464800,"@id":"SetWindowOrgExStub"}
-{"/rva":75360,"/size":0,"/vaddr":6442526304,"@id":"StartDocA"}
+{"/rva":75392,"/size":0,"/vaddr":6442526336,"@id":"StartDocA"}
 {"/rva":199768,"/size":0,"/vaddr":6442650712,"@id":"__imp_GdiGetCharDimensions"}
 {"/rva":200320,"/size":0,"/vaddr":6442651264,"@id":"__imp_GetFontLanguageInfo"}
 {"/rva":78416,"/size":0,"/vaddr":6442529360,"@id":"__imp_GetTickCount"}

@@ -3,7 +3,7 @@
 {"/rva":36624,"/size":0,"/vaddr":6442487568,"@id":"DdEntry49"}
 {"/rva":40368,"/size":16,"/vaddr":6442491312,"@id":"EudcLoadLinkW"}
 {"/rva":20544,"/size":0,"/vaddr":6442471488,"@id":"IsGetStockObjectPresent"}
-{"/rva":22556,"/size":0,"/vaddr":6442473500,"@id":"IsSetDIBitsPresent"}
+{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"IsSetDIBitsPresent"}
 {"/rva":30624,"/size":16,"/vaddr":6442481568,"@id":"NtGdiDdDDIUnlock2"}
 {"/rva":36096,"/size":16,"/vaddr":6442487040,"@id":"NtGdiDdLock"}
 {"/rva":56688,"/size":16,"/vaddr":6442507632,"@id":"NtGdiMoveTo"}

@@ -1,5 +1,5 @@
 {"/rva":29824,"/size":0,"/vaddr":6442480768,"@id":"D3DKMTPresent"}
-{"/rva":72528,"/size":0,"/vaddr":6442523472,"@id":"GetKerningPairsA"}
+{"/rva":72560,"/size":0,"/vaddr":6442523504,"@id":"GetKerningPairsA"}
 {"/rva":48336,"/size":16,"/vaddr":6442499280,"@id":"GetTransform"}
 {"/rva":26140,"/size":0,"/vaddr":6442477084,"@id":"IsCreateEnhMetaFileAPresent"}
 {"/rva":60048,"/size":16,"/vaddr":6442510992,"@id":"NtGdiSwapBuffers"}

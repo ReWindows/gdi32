@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":55824,"/size":16,"@id":"NtGdiGetUFIPathname"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57216,"/size":16,"@id":"NtGdiPolyPatBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63024,"/size":16,"@id":"SetSystemPaletteUse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75520,"/size":64,"@id":"StartPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75552,"/size":64,"@id":"StartPage"}

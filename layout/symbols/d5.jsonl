@@ -1,7 +1,7 @@
 {"/rva":41472,"/size":16,"/vaddr":6442492416,"@id":"GdiAddGlsRecord"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsMoveToExImplPresent"}
 {"/rva":30160,"/size":16,"/vaddr":6442481104,"@id":"NtGdiDdDDIRender"}
-{"/rva":75264,"/size":0,"/vaddr":6442526208,"@id":"SetWindowExtEx"}
+{"/rva":75296,"/size":0,"/vaddr":6442526240,"@id":"SetWindowExtEx"}
 {"/rva":190016,"/size":0,"/vaddr":6442640960,"@id":"__hmod__ext_ms_win_gdi_print_l1_1_0_dll"}
 {"/rva":196784,"/size":0,"/vaddr":6442647728,"@id":"__imp_EnumObjects"}
 {"/rva":199656,"/size":0,"/vaddr":6442650600,"@id":"__imp_GdiEntry15"}

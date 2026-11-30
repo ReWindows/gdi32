@@ -6,5 +6,5 @@
 {"/rva":202168,"/size":0,"/vaddr":6442653112,"@id":"__imp_NtGdiSTROBJ_bEnum"}
 {"/rva":38944,"/size":32,"/vaddr":6442489888,"@id":"__imp_load_EngGetCurrentCodePage"}
 {"/rva":38224,"/size":32,"/vaddr":6442489168,"@id":"__imp_load_NtGdiEngCreateBitmap"}
-{"/rva":26544,"/size":32,"/vaddr":6442477488,"@id":"__imp_load_SetMetaFileBitsEx"}
+{"/rva":26576,"/size":32,"/vaddr":6442477520,"@id":"__imp_load_SetMetaFileBitsEx"}
 {"/rva":23856,"/size":128,"/vaddr":6442474800,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_1_dll"}

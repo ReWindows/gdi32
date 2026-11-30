@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29232,"/size":16,"@id":"D3DKMTGetSetSwapChainMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50640,"/size":16,"@id":"NtGdiCreateMetafileDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61488,"/size":16,"@id":"RemoveFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75760,"/size":64,"@id":"UnrealizeObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75792,"/size":64,"@id":"UnrealizeObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42016,"/size":32,"@id":"__imp_load_GdiConvertPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49888,"/size":32,"@id":"__imp_load_NtGdiColorCorrectPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61216,"/size":32,"@id":"__imp_load_PolylineToImpl"}

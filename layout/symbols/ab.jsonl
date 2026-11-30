@@ -1,6 +1,6 @@
 {"/rva":29856,"/size":0,"/vaddr":6442480800,"@id":"D3DKMTPresentMultiPlaneOverlay2"}
 {"/rva":36384,"/size":0,"/vaddr":6442487328,"@id":"DdEntry44"}
-{"/rva":70512,"/size":0,"/vaddr":6442521456,"@id":"DeleteMetaFile"}
+{"/rva":70544,"/size":0,"/vaddr":6442521488,"@id":"DeleteMetaFile"}
 {"/rva":38256,"/size":0,"/vaddr":6442489200,"@id":"EngCreateBitmap"}
 {"/rva":41376,"/size":16,"/vaddr":6442492320,"@id":"GdiAddFontResourceW"}
 {"/rva":24080,"/size":16,"/vaddr":6442475024,"@id":"GetCharABCWidthsW"}

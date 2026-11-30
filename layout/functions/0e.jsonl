@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47760,"/size":16,"@id":"GetPixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53952,"/size":16,"@id":"NtGdiGetDCforBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4272,"/size":96,"@id":"Polygon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75136,"/size":32,"@id":"SetPolyFillMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75168,"/size":32,"@id":"SetPolyFillMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53536,"/size":32,"@id":"__imp_load_NtGdiGetCharSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60640,"/size":32,"@id":"__imp_load_NtGdiXLATEOBJ_hGetColorTransform"}

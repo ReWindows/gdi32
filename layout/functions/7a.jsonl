@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31920,"/size":16,"@id":"AddFontResourceTracking"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33360,"/size":16,"@id":"CreateColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69616,"/size":112,"@id":"CreateEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69648,"/size":112,"@id":"CreateEnhMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":16,"@id":"D3DKMTNetDispGetNextChunkInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31040,"/size":16,"@id":"GetSuggestedOPMProtectedOutputArraySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56400,"/size":16,"@id":"NtGdiMakeObjectUnXferable"}

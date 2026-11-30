@@ -1,5 +1,5 @@
 {"/rva":27424,"/size":0,"/vaddr":6442478368,"@id":"#ordinal1010"}
-{"/rva":22556,"/size":0,"/vaddr":6442473500,"@id":"IsCreatePenPresent"}
+{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"IsCreatePenPresent"}
 {"/rva":154501,"/size":0,"/vaddr":6442605445,"@id":"LpkExtTextOut"}
 {"/rva":30336,"/size":16,"/vaddr":6442481280,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
 {"/rva":200864,"/size":0,"/vaddr":6442651808,"@id":"__imp_NtGdiConvertMetafileRect"}

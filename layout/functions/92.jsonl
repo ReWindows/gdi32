@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30096,"/size":16,"@id":"D3DKMTReleaseKeyedMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34560,"/size":16,"@id":"DdEntry1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22016,"/size":16,"@id":"GetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73472,"/size":80,"@id":"InvertRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73504,"/size":80,"@id":"InvertRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41872,"/size":32,"@id":"__imp_load_GdiConvertEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48736,"/size":32,"@id":"__imp_load_MirrorRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52768,"/size":32,"@id":"__imp_load_NtGdiExtFloodFill"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33072,"/size":16,"@id":"CopyEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70256,"/size":96,"@id":"CreateScalableFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70288,"/size":96,"@id":"CreateScalableFontResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":16,"@id":"IcmDeleteLocalDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54048,"/size":16,"@id":"NtGdiGetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31472,"/size":16,"@id":"SelectClipRgnImpl"}

@@ -1,5 +1,5 @@
 {"/rva":38880,"/size":16,"/vaddr":6442489824,"@id":"EngFindResource"}
-{"/rva":71216,"/size":0,"/vaddr":6442522160,"@id":"EnumFontFamiliesExA"}
+{"/rva":71248,"/size":0,"/vaddr":6442522192,"@id":"EnumFontFamiliesExA"}
 {"/rva":24032,"/size":16,"/vaddr":6442474976,"@id":"EnumFontsW"}
 {"/rva":46416,"/size":16,"/vaddr":6442497360,"@id":"GetDeviceGammaRamp"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsGetFontDataImplPresent"}

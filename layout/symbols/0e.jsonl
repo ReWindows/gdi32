@@ -6,9 +6,9 @@
 {"/rva":35472,"/size":16,"/vaddr":6442486416,"@id":"NtGdiDdFlipToGDISurface"}
 {"/rva":53952,"/size":16,"/vaddr":6442504896,"@id":"NtGdiGetDCforBitmap"}
 {"/rva":31040,"/size":16,"/vaddr":6442481984,"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize"}
-{"/rva":73808,"/size":80,"/vaddr":6442524752,"@id":"PlayMetaFileStub"}
+{"/rva":73840,"/size":80,"/vaddr":6442524784,"@id":"PlayMetaFileStub"}
 {"/rva":4272,"/size":0,"/vaddr":6442455216,"@id":"Polygon"}
-{"/rva":75136,"/size":32,"/vaddr":6442526080,"@id":"SetPolyFillMode"}
+{"/rva":75168,"/size":32,"/vaddr":6442526112,"@id":"SetPolyFillMode"}
 {"/rva":17696,"/size":64,"/vaddr":6442468640,"@id":"SetROP2Stub"}
 {"/rva":197848,"/size":0,"/vaddr":6442648792,"@id":"__imp_AddFontResourceWImpl"}
 {"/rva":200032,"/size":0,"/vaddr":6442650976,"@id":"__imp_GdiSetBatchLimit"}

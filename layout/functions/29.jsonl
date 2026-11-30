@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39984,"/size":16,"@id":"EngUnicodeToMultiByteN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46176,"/size":16,"@id":"GetCharacterPlacementW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47856,"/size":16,"@id":"GetRelAbs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22556,"/size":84,"@id":"IsBitBltPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22640,"/size":96,"@id":"IsBitBltPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55392,"/size":16,"@id":"NtGdiGetServerMetaFileBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31408,"/size":16,"@id":"NtGdiRectInRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59808,"/size":16,"@id":"NtGdiStartPage"}

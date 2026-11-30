@@ -1,6 +1,6 @@
 {"/rva":17888,"/size":64,"/vaddr":6442468832,"@id":"CreateBrushIndirectStub"}
-{"/rva":70080,"/size":64,"/vaddr":6442521024,"@id":"CreatePenIndirectStub"}
-{"/rva":70352,"/size":0,"/vaddr":6442521296,"@id":"DPtoLP"}
+{"/rva":70112,"/size":64,"/vaddr":6442521056,"@id":"CreatePenIndirectStub"}
+{"/rva":70384,"/size":0,"/vaddr":6442521328,"@id":"DPtoLP"}
 {"/rva":37536,"/size":16,"/vaddr":6442488480,"@id":"DwmCreatedBitmapRemotingOutput"}
 {"/rva":55536,"/size":16,"/vaddr":6442506480,"@id":"NtGdiGetTextExtent"}
 {"/rva":61872,"/size":16,"/vaddr":6442512816,"@id":"ScaleWindowExtEx"}

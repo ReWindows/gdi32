@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33840,"/size":16,"@id":"CreateHatchBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29664,"/size":16,"@id":"D3DKMTOpenSyncObjectFromNtHandle2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44928,"/size":16,"@id":"GdiReleaseLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72368,"/size":16,"@id":"GetGlyphOutline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72400,"/size":16,"@id":"GetGlyphOutline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52320,"/size":16,"@id":"NtGdiEndDoc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57168,"/size":16,"@id":"NtGdiPolyDraw"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57648,"/size":16,"@id":"NtGdiRemoveMergeFont"}

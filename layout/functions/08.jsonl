@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43440,"/size":16,"@id":"GdiGetBitmapBitsSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52800,"/size":16,"@id":"NtGdiExtFloodFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54768,"/size":16,"@id":"NtGdiGetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74608,"/size":64,"@id":"ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74640,"/size":64,"@id":"ResizePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49456,"/size":32,"@id":"__imp_load_NtGdiBRUSHOBJ_DeleteRbrush"}

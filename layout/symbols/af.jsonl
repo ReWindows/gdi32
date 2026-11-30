@@ -1,6 +1,6 @@
 {"/rva":12704,"/size":144,"/vaddr":6442463648,"@id":"GetDIBitsStub"}
 {"/rva":24416,"/size":16,"/vaddr":6442475360,"@id":"GetGlyphOutlineW"}
-{"/rva":72832,"/size":64,"/vaddr":6442523776,"@id":"GetROP2Stub"}
+{"/rva":72864,"/size":64,"/vaddr":6442523808,"@id":"GetROP2Stub"}
 {"/rva":31168,"/size":16,"/vaddr":6442482112,"@id":"NtGdiCreateRectRgn"}
 {"/rva":79832,"/size":0,"/vaddr":6442530776,"@id":"__imp_GdiDllInitializeWrapper"}
 {"/rva":79920,"/size":0,"/vaddr":6442530864,"@id":"__imp_IcmDeleteLocalDC"}

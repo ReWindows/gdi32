@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29312,"/size":16,"@id":"D3DKMTLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70928,"/size":64,"@id":"EndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70960,"/size":64,"@id":"EndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57264,"/size":16,"@id":"NtGdiPolyTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60288,"/size":16,"@id":"NtGdiUnmapMemFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26128,"/size":12,"@id":"SetEnhMetaFileBits"}

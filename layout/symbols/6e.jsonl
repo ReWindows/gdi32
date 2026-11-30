@@ -2,8 +2,8 @@
 {"/rva":26224,"/size":0,"/vaddr":6442477168,"@id":"IsEnumMetaFilePresent"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsExtTextOutAImplPresent"}
 {"/rva":30128,"/size":16,"/vaddr":6442481072,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
-{"/rva":73808,"/size":0,"/vaddr":6442524752,"@id":"PlayMetaFile"}
-{"/rva":203264,"/size":0,"/vaddr":6442654208,"@id":"__imp_CreateMetaFileA"}
+{"/rva":73840,"/size":0,"/vaddr":6442524784,"@id":"PlayMetaFile"}
+{"/rva":203256,"/size":0,"/vaddr":6442654200,"@id":"__imp_CreateMetaFileA"}
 {"/rva":198880,"/size":0,"/vaddr":6442649824,"@id":"__imp_EngComputeGlyphSet"}
 {"/rva":197904,"/size":0,"/vaddr":6442648848,"@id":"__imp_NtGdiBRUSHOBJ_ulGetBrushColor"}
 {"/rva":198056,"/size":0,"/vaddr":6442649000,"@id":"__imp_NtGdiCreateBitmapFromDxSurface"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21968,"/size":16,"@id":"GetWindowExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49104,"/size":16,"@id":"NtGdiAddFontMemResourceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59040,"/size":16,"@id":"NtGdiSetFontXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74192,"/size":112,"@id":"PolyPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74224,"/size":112,"@id":"PolyPolygon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42928,"/size":32,"@id":"__imp_load_GdiEntry3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35344,"/size":32,"@id":"__imp_load_NtGdiDdEndMoCompFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37600,"/size":32,"@id":"__imp_load_NtGdiEnableEudc"}

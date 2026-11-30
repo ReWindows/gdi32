@@ -1,5 +1,5 @@
 {"/rva":28064,"/size":12,"/vaddr":6442479008,"@id":"ExcludeClipRect"}
-{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"IsSetViewportExtExPresent"}
+{"/rva":22556,"/size":0,"/vaddr":6442473500,"@id":"IsSetViewportExtExPresent"}
 {"/rva":33264,"/size":16,"/vaddr":6442484208,"@id":"NtGdiCreateBitmapFromDxSurface2"}
 {"/rva":58032,"/size":0,"/vaddr":6442508976,"@id":"NtGdiSTROBJ_dwGetCodePage"}
 {"/rva":199896,"/size":0,"/vaddr":6442650840,"@id":"__imp_GdiIsScreenDC"}

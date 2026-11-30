@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69552,"/size":64,"@id":"CreateEllipticRgnIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69584,"/size":64,"@id":"CreateEllipticRgnIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35520,"/size":16,"@id":"DdEntry28"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35952,"/size":16,"@id":"DdEntry36"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38640,"/size":16,"@id":"EngDeletePath"}

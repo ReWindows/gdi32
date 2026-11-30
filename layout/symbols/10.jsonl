@@ -1,5 +1,5 @@
 {"/rva":35904,"/size":0,"/vaddr":6442486848,"@id":"DdEntry35"}
-{"/rva":70512,"/size":64,"/vaddr":6442521456,"@id":"DeleteMetaFileStub"}
+{"/rva":70544,"/size":64,"/vaddr":6442521488,"@id":"DeleteMetaFileStub"}
 {"/rva":32496,"/size":16,"/vaddr":6442483440,"@id":"NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":36720,"/size":16,"/vaddr":6442487664,"@id":"NtGdiDdCreateSurfaceEx"}
 {"/rva":60432,"/size":16,"/vaddr":6442511376,"@id":"NtGdiUpdateTransform"}

@@ -3,7 +3,7 @@
 {"/rva":39984,"/size":16,"/vaddr":6442490928,"@id":"EngUnicodeToMultiByteN"}
 {"/rva":46176,"/size":16,"/vaddr":6442497120,"@id":"GetCharacterPlacementW"}
 {"/rva":47856,"/size":16,"/vaddr":6442498800,"@id":"GetRelAbs"}
-{"/rva":22556,"/size":0,"/vaddr":6442473500,"@id":"IsBitBltPresent"}
+{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"IsBitBltPresent"}
 {"/rva":25052,"/size":0,"/vaddr":6442475996,"@id":"IsGetKerningPairsAPresent"}
 {"/rva":28672,"/size":16,"/vaddr":6442479616,"@id":"NtGdiDdDDICreateOutputDupl"}
 {"/rva":55392,"/size":16,"/vaddr":6442506336,"@id":"NtGdiGetServerMetaFileBits"}

@@ -1,6 +1,6 @@
 {"/rva":34992,"/size":0,"/vaddr":6442485936,"@id":"DdEntry18"}
 {"/rva":38016,"/size":0,"/vaddr":6442488960,"@id":"EngAssociateSurface"}
-{"/rva":71776,"/size":112,"/vaddr":6442522720,"@id":"FrameRgnStub"}
+{"/rva":71808,"/size":112,"/vaddr":6442522752,"@id":"FrameRgnStub"}
 {"/rva":21584,"/size":16,"/vaddr":6442472528,"@id":"GdiAlphaBlend"}
 {"/rva":42288,"/size":16,"/vaddr":6442493232,"@id":"GdiDeleteLocalDC"}
 {"/rva":31072,"/size":16,"/vaddr":6442482016,"@id":"IcmReleaseCachedColorSpace"}

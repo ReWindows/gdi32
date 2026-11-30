@@ -3,7 +3,7 @@
 {"/rva":34608,"/size":0,"/vaddr":6442485552,"@id":"DdEntry10"}
 {"/rva":21680,"/size":16,"/vaddr":6442472624,"@id":"GdiGradientFill"}
 {"/rva":46368,"/size":16,"/vaddr":6442497312,"@id":"GetDCPenColor"}
-{"/rva":72144,"/size":64,"/vaddr":6442523088,"@id":"GetEnhMetaFileAStub"}
+{"/rva":72176,"/size":64,"/vaddr":6442523120,"@id":"GetEnhMetaFileAStub"}
 {"/rva":25936,"/size":16,"/vaddr":6442476880,"@id":"GetEnhMetaFileHeader"}
 {"/rva":12576,"/size":64,"/vaddr":6442463520,"@id":"GetStockObjectStub"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsAddFontResourceAPresent"}

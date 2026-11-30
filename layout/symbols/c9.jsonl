@@ -2,7 +2,7 @@
 {"/rva":32160,"/size":16,"/vaddr":6442483104,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
 {"/rva":28848,"/size":16,"/vaddr":6442479792,"@id":"NtGdiDdDDIDestroyOutputDupl"}
 {"/rva":56880,"/size":16,"/vaddr":6442507824,"@id":"PATHOBJ_vEnumStart"}
-{"/rva":73712,"/size":96,"/vaddr":6442524656,"@id":"PlayEnhMetaFileStub"}
+{"/rva":73744,"/size":96,"/vaddr":6442524688,"@id":"PlayEnhMetaFileStub"}
 {"/rva":170453,"/size":0,"/vaddr":6442621397,"@id":"ScriptBreak"}
 {"/rva":171129,"/size":0,"/vaddr":6442622073,"@id":"ScriptGetFontScriptTags"}
 {"/rva":12144,"/size":0,"/vaddr":6442463088,"@id":"SetBkColor"}

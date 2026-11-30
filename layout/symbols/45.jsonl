@@ -1,5 +1,5 @@
 {"/rva":32688,"/size":16,"/vaddr":6442483632,"@id":"Chord"}
-{"/rva":69296,"/size":64,"/vaddr":6442520240,"@id":"CloseEnhMetaFileStub"}
+{"/rva":69296,"/size":96,"/vaddr":6442520240,"@id":"CloseEnhMetaFileStub"}
 {"/rva":29008,"/size":0,"/vaddr":6442479952,"@id":"D3DKMTFreeGpuVirtualAddress"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsExtTextOutWImplPresent"}
 {"/rva":28720,"/size":16,"/vaddr":6442479664,"@id":"NtGdiDdDDICreateSwapChain"}

@@ -1,4 +1,4 @@
-{"/rva":69728,"/size":224,"/vaddr":6442520672,"@id":"CreateFontAStub"}
+{"/rva":69760,"/size":224,"/vaddr":6442520704,"@id":"CreateFontAStub"}
 {"/rva":33984,"/size":16,"/vaddr":6442484928,"@id":"CreateScalableFontResourceWImpl"}
 {"/rva":45648,"/size":16,"/vaddr":6442496592,"@id":"GetBrushAttributes"}
 {"/rva":24608,"/size":16,"/vaddr":6442475552,"@id":"GetTextCharset"}

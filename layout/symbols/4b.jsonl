@@ -2,8 +2,8 @@
 {"/rva":29712,"/size":0,"/vaddr":6442480656,"@id":"D3DKMTOutputDuplGetFrameInfo"}
 {"/rva":30160,"/size":0,"/vaddr":6442481104,"@id":"D3DKMTRender"}
 {"/rva":39456,"/size":0,"/vaddr":6442490400,"@id":"EngPaint"}
-{"/rva":71744,"/size":0,"/vaddr":6442522688,"@id":"FillRgn"}
-{"/rva":22556,"/size":0,"/vaddr":6442473500,"@id":"IsSetWindowExtExPresent"}
+{"/rva":71776,"/size":0,"/vaddr":6442522720,"@id":"FillRgn"}
+{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"IsSetWindowExtExPresent"}
 {"/rva":29520,"/size":16,"/vaddr":6442480464,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
 {"/rva":52704,"/size":16,"/vaddr":6442503648,"@id":"NtGdiExtCreatePen"}
 {"/rva":40992,"/size":16,"/vaddr":6442491936,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}

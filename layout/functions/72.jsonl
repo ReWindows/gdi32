@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":69072,"/size":160,"@id":"Arc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69952,"/size":64,"@id":"CreateFontIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69984,"/size":64,"@id":"CreateFontIndirectA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28288,"/size":16,"@id":"D3DKMTAbandonSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29072,"/size":16,"@id":"D3DKMTGetDWMVerticalBlankEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29440,"/size":16,"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx"}

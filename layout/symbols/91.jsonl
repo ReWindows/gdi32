@@ -1,8 +1,8 @@
 {"/rva":26864,"/size":12,"/vaddr":6442477808,"@id":"PathToRegion"}
 {"/rva":14752,"/size":0,"/vaddr":6442465696,"@id":"RectVisible"}
-{"/rva":74608,"/size":64,"/vaddr":6442525552,"@id":"ResizePaletteStub"}
+{"/rva":74640,"/size":64,"/vaddr":6442525584,"@id":"ResizePaletteStub"}
 {"/rva":63216,"/size":16,"/vaddr":6442514160,"@id":"SetVirtualResolution"}
-{"/rva":75824,"/size":0,"/vaddr":6442526768,"@id":"UpdateColors"}
+{"/rva":75856,"/size":0,"/vaddr":6442526800,"@id":"UpdateColors"}
 {"/rva":198160,"/size":0,"/vaddr":6442649104,"@id":"__imp_CreateHatchBrush"}
 {"/rva":199328,"/size":0,"/vaddr":6442650272,"@id":"__imp_NtGdiFONTOBJ_pQueryGlyphAttrs"}
 {"/rva":201616,"/size":0,"/vaddr":6442652560,"@id":"__imp_NtGdiGetGlyphIndicesW"}

@@ -4,7 +4,7 @@
 {"/rva":45024,"/size":16,"/vaddr":6442495968,"@id":"GdiSetAttrs"}
 {"/rva":51312,"/size":16,"/vaddr":6442502256,"@id":"NtGdiDrawEscape"}
 {"/rva":56928,"/size":0,"/vaddr":6442507872,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
-{"/rva":75584,"/size":64,"/vaddr":6442526528,"@id":"StrokePath"}
+{"/rva":75616,"/size":64,"/vaddr":6442526560,"@id":"StrokePath"}
 {"/rva":78448,"/size":0,"/vaddr":6442529392,"@id":"__imp_CreateRoundRectRgn"}
 {"/rva":198376,"/size":0,"/vaddr":6442649320,"@id":"__imp_NtGdiDdDeleteDirectDrawObject"}
 {"/rva":198528,"/size":0,"/vaddr":6442649472,"@id":"__imp_NtGdiDdGetScanLine"}

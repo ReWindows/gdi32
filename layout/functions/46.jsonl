@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32064,"/size":16,"@id":"AnyLinkedFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70080,"/size":64,"@id":"CreatePenIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70112,"/size":64,"@id":"CreatePenIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55056,"/size":16,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61584,"/size":16,"@id":"RemoveFontResourceWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26352,"/size":32,"@id":"__imp_load_CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26416,"/size":32,"@id":"__imp_load_DeleteMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26384,"/size":32,"@id":"__imp_load_CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26448,"/size":32,"@id":"__imp_load_DeleteMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53296,"/size":32,"@id":"__imp_load_NtGdiGetAppClipBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60544,"/size":32,"@id":"__imp_load_NtGdiXFORMOBJ_iGetXform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22176,"/size":32,"@id":"__imp_load_PlgBlt"}

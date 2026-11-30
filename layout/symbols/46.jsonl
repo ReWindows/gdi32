@@ -1,5 +1,5 @@
 {"/rva":32064,"/size":16,"/vaddr":6442483008,"@id":"AnyLinkedFonts"}
-{"/rva":70080,"/size":0,"/vaddr":6442521024,"@id":"CreatePenIndirect"}
+{"/rva":70112,"/size":0,"/vaddr":6442521056,"@id":"CreatePenIndirect"}
 {"/rva":29760,"/size":16,"/vaddr":6442480704,"@id":"NtGdiDdDDIOutputDuplPresent"}
 {"/rva":30016,"/size":16,"/vaddr":6442480960,"@id":"NtGdiDdDDIQueryStatistics"}
 {"/rva":55056,"/size":16,"/vaddr":6442506000,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
@@ -11,8 +11,8 @@
 {"/rva":79664,"/size":0,"/vaddr":6442530608,"@id":"__imp_NtGdiDdDDISignalSynchronizationObjectFromGpu"}
 {"/rva":201784,"/size":0,"/vaddr":6442652728,"@id":"__imp_NtGdiGetTextExtentExW"}
 {"/rva":197312,"/size":0,"/vaddr":6442648256,"@id":"__imp_TranslateCharsetInfo"}
-{"/rva":26352,"/size":32,"/vaddr":6442477296,"@id":"__imp_load_CreateMetaFileA"}
-{"/rva":26416,"/size":32,"/vaddr":6442477360,"@id":"__imp_load_DeleteMetaFile"}
+{"/rva":26384,"/size":32,"/vaddr":6442477328,"@id":"__imp_load_CreateMetaFileA"}
+{"/rva":26448,"/size":32,"/vaddr":6442477392,"@id":"__imp_load_DeleteMetaFile"}
 {"/rva":53296,"/size":32,"/vaddr":6442504240,"@id":"__imp_load_NtGdiGetAppClipBox"}
 {"/rva":60544,"/size":32,"/vaddr":6442511488,"@id":"__imp_load_NtGdiXFORMOBJ_iGetXform"}
 {"/rva":22176,"/size":32,"/vaddr":6442473120,"@id":"__imp_load_PlgBlt"}

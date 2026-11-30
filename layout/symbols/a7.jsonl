@@ -5,7 +5,7 @@
 {"/rva":48864,"/size":16,"/vaddr":6442499808,"@id":"MoveToExImpl"}
 {"/rva":31232,"/size":16,"/vaddr":6442482176,"@id":"NtGdiFlush"}
 {"/rva":56832,"/size":0,"/vaddr":6442507776,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
-{"/rva":73984,"/size":96,"/vaddr":6442524928,"@id":"PolyBezierTo"}
+{"/rva":74016,"/size":96,"/vaddr":6442524960,"@id":"PolyBezierTo"}
 {"/rva":171817,"/size":0,"/vaddr":6442622761,"@id":"ScriptPlaceOpenType"}
 {"/rva":199272,"/size":0,"/vaddr":6442650216,"@id":"__imp_ExtEscapeImpl"}
 {"/rva":199480,"/size":0,"/vaddr":6442650424,"@id":"__imp_GdiConvertBitmapV5"}
@@ -14,5 +14,5 @@
 {"/rva":201096,"/size":0,"/vaddr":6442652040,"@id":"__imp_NtGdiDvpCanCreateVideoPort"}
 {"/rva":79912,"/size":0,"/vaddr":6442530856,"@id":"__imp_NtGdiGetSuggestedOPMProtectedOutputArraySize"}
 {"/rva":37888,"/size":32,"/vaddr":6442488832,"@id":"__imp_load_EngAcquireSemaphore"}
-{"/rva":26512,"/size":32,"/vaddr":6442477456,"@id":"__imp_load_GetEnhMetaFileBits"}
+{"/rva":26544,"/size":32,"/vaddr":6442477488,"@id":"__imp_load_GetEnhMetaFileBits"}
 {"/rva":26704,"/size":32,"/vaddr":6442477648,"@id":"__imp_load_PathToRegion"}

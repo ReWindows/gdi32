@@ -7,6 +7,6 @@
 {"/rva":54096,"/size":16,"/vaddr":6442505040,"@id":"NtGdiGetDeviceWidth"}
 {"/rva":199568,"/size":0,"/vaddr":6442650512,"@id":"__imp_GdiDeleteLocalDC"}
 {"/rva":200136,"/size":0,"/vaddr":6442651080,"@id":"__imp_GetCharABCWidthsA"}
-{"/rva":203288,"/size":0,"/vaddr":6442654232,"@id":"__imp_GetEnhMetaFilePaletteEntries"}
+{"/rva":203296,"/size":0,"/vaddr":6442654240,"@id":"__imp_GetEnhMetaFilePaletteEntries"}
 {"/rva":201400,"/size":0,"/vaddr":6442652344,"@id":"__imp_NtGdiGetAndSetDCDword"}
 {"/rva":28160,"/size":32,"/vaddr":6442479104,"@id":"__imp_load_GetClipRgn"}

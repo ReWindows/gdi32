@@ -1,5 +1,5 @@
 {"/rva":32448,"/size":0,"/vaddr":6442483392,"@id":"CLIPOBJ_bEnum"}
-{"/rva":69952,"/size":64,"/vaddr":6442520896,"@id":"CreateFontIndirectAStub"}
+{"/rva":69984,"/size":64,"/vaddr":6442520928,"@id":"CreateFontIndirectAStub"}
 {"/rva":18448,"/size":0,"/vaddr":6442469392,"@id":"CreatePalette"}
 {"/rva":30112,"/size":0,"/vaddr":6442481056,"@id":"D3DKMTReleaseKeyedMutex2"}
 {"/rva":10592,"/size":592,"/vaddr":6442461536,"@id":"GetDeviceCaps"}

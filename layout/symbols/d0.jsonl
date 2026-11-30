@@ -2,7 +2,7 @@
 {"/rva":30336,"/size":0,"/vaddr":6442481280,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
 {"/rva":43824,"/size":16,"/vaddr":6442494768,"@id":"GdiGetPageCount"}
 {"/rva":31024,"/size":16,"/vaddr":6442481968,"@id":"GetRandomRgn"}
-{"/rva":72896,"/size":64,"/vaddr":6442523840,"@id":"GetRasterizerCapsStub"}
+{"/rva":72928,"/size":64,"/vaddr":6442523872,"@id":"GetRasterizerCapsStub"}
 {"/rva":56640,"/size":16,"/vaddr":6442507584,"@id":"NtGdiMonoBitmap"}
 {"/rva":60720,"/size":16,"/vaddr":6442511664,"@id":"XLATEOBJ_iXlate"}
 {"/rva":199680,"/size":0,"/vaddr":6442650624,"@id":"__imp_GdiEntry3"}

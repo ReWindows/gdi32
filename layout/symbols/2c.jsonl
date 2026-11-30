@@ -1,6 +1,6 @@
 {"/rva":18512,"/size":0,"/vaddr":6442469456,"@id":"GetPaletteEntries"}
 {"/rva":48048,"/size":16,"/vaddr":6442498992,"@id":"GetSystemPaletteUse"}
-{"/rva":73392,"/size":0,"/vaddr":6442524336,"@id":"GetTextFaceA"}
+{"/rva":73424,"/size":0,"/vaddr":6442524368,"@id":"GetTextFaceA"}
 {"/rva":29712,"/size":16,"/vaddr":6442480656,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
 {"/rva":38112,"/size":16,"/vaddr":6442489056,"@id":"NtGdiEngCheckAbort"}
 {"/rva":59760,"/size":16,"/vaddr":6442510704,"@id":"NtGdiStartDoc"}

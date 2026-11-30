@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48864,"/size":16,"@id":"MoveToExImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31232,"/size":16,"@id":"NtGdiFlush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56832,"/size":16,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73984,"/size":96,"@id":"PolyBezierTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74016,"/size":96,"@id":"PolyBezierTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37888,"/size":32,"@id":"__imp_load_EngAcquireSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26512,"/size":32,"@id":"__imp_load_GetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26544,"/size":32,"@id":"__imp_load_GetEnhMetaFileBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26704,"/size":32,"@id":"__imp_load_PathToRegion"}

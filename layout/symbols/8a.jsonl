@@ -1,10 +1,10 @@
 {"/rva":13584,"/size":64,"/vaddr":6442464528,"@id":"CreateCompatibleDCStub"}
 {"/rva":29776,"/size":0,"/vaddr":6442480720,"@id":"D3DKMTOutputDuplReleaseFrame"}
 {"/rva":29952,"/size":0,"/vaddr":6442480896,"@id":"D3DKMTQueryProcessOfferInfo"}
-{"/rva":70688,"/size":112,"/vaddr":6442521632,"@id":"EllipseStub"}
+{"/rva":70720,"/size":112,"/vaddr":6442521664,"@id":"EllipseStub"}
 {"/rva":38736,"/size":0,"/vaddr":6442489680,"@id":"EngDeleteSurface"}
-{"/rva":71328,"/size":0,"/vaddr":6442522272,"@id":"EnumMetaFile"}
-{"/rva":72384,"/size":0,"/vaddr":6442523328,"@id":"GetGlyphOutlineA"}
+{"/rva":71360,"/size":0,"/vaddr":6442522304,"@id":"EnumMetaFile"}
+{"/rva":72416,"/size":0,"/vaddr":6442523360,"@id":"GetGlyphOutlineA"}
 {"/rva":48480,"/size":0,"/vaddr":6442499424,"@id":"HT_Get8BPPMaskPalette"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsSetBitmapBitsPresent"}
 {"/rva":154579,"/size":0,"/vaddr":6442605523,"@id":"LpkGetCharacterPlacement"}

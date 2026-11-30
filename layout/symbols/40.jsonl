@@ -1,7 +1,7 @@
 {"/rva":28304,"/size":0,"/vaddr":6442479248,"@id":"D3DKMTAcquireKeyedMutex"}
 {"/rva":40608,"/size":16,"/vaddr":6442491552,"@id":"ExtSelectClipRgnImpl"}
 {"/rva":12960,"/size":80,"/vaddr":6442463904,"@id":"GetClipRgnStub"}
-{"/rva":22556,"/size":0,"/vaddr":6442473500,"@id":"IsSetWindowOrgExPresent"}
+{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"IsSetWindowOrgExPresent"}
 {"/rva":49440,"/size":16,"/vaddr":6442500384,"@id":"NtGdiArcInternal"}
 {"/rva":29584,"/size":16,"/vaddr":6442480528,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
 {"/rva":30528,"/size":16,"/vaddr":6442481472,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}

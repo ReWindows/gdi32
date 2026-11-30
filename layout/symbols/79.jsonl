@@ -1,7 +1,7 @@
 {"/rva":36000,"/size":0,"/vaddr":6442486944,"@id":"DdEntry37"}
 {"/rva":38064,"/size":0,"/vaddr":6442489008,"@id":"EngBitBlt"}
 {"/rva":56544,"/size":16,"/vaddr":6442507488,"@id":"NtGdiMirrorWindowOrg"}
-{"/rva":74528,"/size":80,"/vaddr":6442525472,"@id":"ResetDCW"}
+{"/rva":74560,"/size":80,"/vaddr":6442525504,"@id":"ResetDCW"}
 {"/rva":62976,"/size":16,"/vaddr":6442513920,"@id":"SetStretchBltModeImpl"}
 {"/rva":203208,"/size":0,"/vaddr":6442654152,"@id":"__imp_EnumMetaFile"}
 {"/rva":200016,"/size":0,"/vaddr":6442650960,"@id":"__imp_GdiResetDCEMF"}

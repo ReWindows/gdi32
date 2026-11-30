@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28448,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28608,"/size":16,"@id":"D3DKMTCreateDCFromMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55584,"/size":16,"@id":"NtGdiGetTextExtentExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74080,"/size":112,"@id":"PolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74112,"/size":112,"@id":"PolyDraw"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62352,"/size":16,"@id":"SetBrushAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63648,"/size":16,"@id":"UnloadNetworkFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53728,"/size":32,"@id":"__imp_load_NtGdiGetColorSpaceforBitmap"}

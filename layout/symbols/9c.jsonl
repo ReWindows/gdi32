@@ -1,13 +1,13 @@
 {"/rva":89008,"/size":0,"/vaddr":6442539952,"@id":"??_C@_1DG@IGEFNDBO@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAf?$AAo?$AAn?$AAt?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
 {"/rva":28448,"/size":0,"/vaddr":6442479392,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
 {"/rva":28608,"/size":0,"/vaddr":6442479552,"@id":"D3DKMTCreateDCFromMemory"}
-{"/rva":70992,"/size":112,"/vaddr":6442521936,"@id":"EnumEnhMetaFileStub"}
-{"/rva":72688,"/size":64,"/vaddr":6442523632,"@id":"GetNearestPaletteIndexStub"}
+{"/rva":71024,"/size":112,"/vaddr":6442521968,"@id":"EnumEnhMetaFileStub"}
+{"/rva":72720,"/size":64,"/vaddr":6442523664,"@id":"GetNearestPaletteIndexStub"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsPolyBezierPresent"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsTextOutAPresent"}
 {"/rva":30928,"/size":16,"/vaddr":6442481872,"@id":"NtGdiGetCertificate"}
 {"/rva":55584,"/size":16,"/vaddr":6442506528,"@id":"NtGdiGetTextExtentExW"}
-{"/rva":74080,"/size":112,"/vaddr":6442525024,"@id":"PolyDraw"}
+{"/rva":74112,"/size":112,"/vaddr":6442525056,"@id":"PolyDraw"}
 {"/rva":62352,"/size":16,"/vaddr":6442513296,"@id":"SetBrushAttributes"}
 {"/rva":63648,"/size":16,"/vaddr":6442514592,"@id":"UnloadNetworkFonts"}
 {"/rva":198192,"/size":0,"/vaddr":6442649136,"@id":"__imp_CreateSessionMappedDIBSection"}

@@ -2,7 +2,7 @@
 {"/rva":30016,"/size":0,"/vaddr":6442480960,"@id":"D3DKMTQueryStatistics"}
 {"/rva":20544,"/size":0,"/vaddr":6442471488,"@id":"IsCreatePalettePresent"}
 {"/rva":25052,"/size":0,"/vaddr":6442475996,"@id":"IsGetCharWidthAPresent"}
-{"/rva":22556,"/size":0,"/vaddr":6442473500,"@id":"IsGetDIBitsPresent"}
+{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"IsGetDIBitsPresent"}
 {"/rva":31104,"/size":16,"/vaddr":6442482048,"@id":"MF16_DeleteObject"}
 {"/rva":30416,"/size":16,"/vaddr":6442481360,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
 {"/rva":56784,"/size":0,"/vaddr":6442507728,"@id":"NtGdiPATHOBJ_bEnum"}

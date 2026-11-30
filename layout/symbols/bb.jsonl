@@ -1,4 +1,4 @@
-{"/rva":70352,"/size":96,"/vaddr":6442521296,"@id":"DPtoLPStub"}
+{"/rva":70384,"/size":96,"/vaddr":6442521328,"@id":"DPtoLPStub"}
 {"/rva":44976,"/size":16,"/vaddr":6442495920,"@id":"GdiResetDCEMF"}
 {"/rva":17632,"/size":0,"/vaddr":6442468576,"@id":"GetBkColor"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsStretchDIBitsImplPresent"}

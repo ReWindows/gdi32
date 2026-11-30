@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":45024,"/size":16,"@id":"GdiSetAttrs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51312,"/size":16,"@id":"NtGdiDrawEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56928,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75584,"/size":64,"@id":"StrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75616,"/size":64,"@id":"StrokePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45136,"/size":32,"@id":"__imp_load_GdiSetServerAttr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45424,"/size":32,"@id":"__imp_load_GetAspectRatioFilterEx"}

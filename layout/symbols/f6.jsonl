@@ -3,7 +3,7 @@
 {"/rva":33504,"/size":16,"/vaddr":6442484448,"@id":"CreateDIBPatternBrush"}
 {"/rva":40128,"/size":16,"/vaddr":6442491072,"@id":"EnumFontFamiliesW"}
 {"/rva":45984,"/size":16,"/vaddr":6442496928,"@id":"GetCharWidthFloatW"}
-{"/rva":72528,"/size":80,"/vaddr":6442523472,"@id":"GetKerningPairsAStub"}
+{"/rva":72560,"/size":80,"/vaddr":6442523504,"@id":"GetKerningPairsAStub"}
 {"/rva":50016,"/size":16,"/vaddr":6442500960,"@id":"NtGdiComputeXformCoefficients"}
 {"/rva":29024,"/size":16,"/vaddr":6442479968,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
 {"/rva":171215,"/size":0,"/vaddr":6442622159,"@id":"ScriptGetGlyphABCWidth"}

@@ -1,5 +1,5 @@
 {"/rva":29312,"/size":0,"/vaddr":6442480256,"@id":"D3DKMTLock"}
-{"/rva":70928,"/size":64,"/vaddr":6442521872,"@id":"EndPath"}
+{"/rva":70960,"/size":64,"/vaddr":6442521904,"@id":"EndPath"}
 {"/rva":30080,"/size":16,"/vaddr":6442481024,"@id":"NtGdiDdDDIReclaimAllocations2"}
 {"/rva":43344,"/size":16,"/vaddr":6442494288,"@id":"NtGdiFullscreenControl"}
 {"/rva":57264,"/size":16,"/vaddr":6442508208,"@id":"NtGdiPolyTextOutW"}

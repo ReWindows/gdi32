@@ -1,7 +1,7 @@
-{"/rva":69616,"/size":112,"/vaddr":6442520560,"@id":"CreateEnhMetaFileAStub"}
+{"/rva":69648,"/size":112,"/vaddr":6442520592,"@id":"CreateEnhMetaFileAStub"}
 {"/rva":27568,"/size":16,"/vaddr":6442478512,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":44736,"/size":16,"/vaddr":6442495680,"@id":"GdiProcessSetup"}
-{"/rva":71968,"/size":96,"/vaddr":6442522912,"@id":"GetCharWidthAStub"}
+{"/rva":72000,"/size":96,"/vaddr":6442522944,"@id":"GetCharWidthAStub"}
 {"/rva":28496,"/size":16,"/vaddr":6442479440,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
 {"/rva":29744,"/size":16,"/vaddr":6442480688,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
 {"/rva":35520,"/size":16,"/vaddr":6442486464,"@id":"NtGdiDdGetAvailDriverMemory"}

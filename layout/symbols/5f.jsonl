@@ -1,7 +1,7 @@
 {"/rva":9072,"/size":768,"/vaddr":6442460016,"@id":"CreateRectRgn"}
 {"/rva":34224,"/size":0,"/vaddr":6442485168,"@id":"DDCCIGetTimingReport"}
 {"/rva":37344,"/size":16,"/vaddr":6442488288,"@id":"DescribePixelFormat"}
-{"/rva":71104,"/size":112,"/vaddr":6442522048,"@id":"EnumFontFamiliesAStub"}
+{"/rva":71136,"/size":112,"/vaddr":6442522080,"@id":"EnumFontFamiliesAStub"}
 {"/rva":40560,"/size":16,"/vaddr":6442491504,"@id":"ExtFloodFill"}
 {"/rva":58464,"/size":16,"/vaddr":6442509408,"@id":"NtGdiSelectPen"}
 {"/rva":200176,"/size":0,"/vaddr":6442651120,"@id":"__imp_GetCharWidthFloatA"}

@@ -3,7 +3,7 @@
 {"/rva":15664,"/size":64,"/vaddr":6442466608,"@id":"GetCurrentObjectStub"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsArcPresent"}
 {"/rva":26224,"/size":0,"/vaddr":6442477168,"@id":"IsDeleteMetaFilePresent"}
-{"/rva":22556,"/size":0,"/vaddr":6442473500,"@id":"IsGetViewportOrgExPresent"}
+{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"IsGetViewportOrgExPresent"}
 {"/rva":29120,"/size":16,"/vaddr":6442480064,"@id":"NtGdiDdDDIGetMultisampleMethodList"}
 {"/rva":30064,"/size":16,"/vaddr":6442481008,"@id":"NtGdiDdDDIReclaimAllocations"}
 {"/rva":37056,"/size":16,"/vaddr":6442488000,"@id":"NtGdiDdGetDriverState"}
