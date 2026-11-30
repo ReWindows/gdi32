@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22576,"/size":80,"@id":"BeginPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26192,"/size":16,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17568,"/size":80,"@id":"SaveDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33680,"/size":12,"@id":"SetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34204,"/size":20,"@id":"__imp_load_ColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44756,"/size":18,"@id":"__imp_load_EndPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22720,"/size":80,"@id":"BeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26400,"/size":16,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17712,"/size":80,"@id":"SaveDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33888,"/size":12,"@id":"SetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34412,"/size":20,"@id":"__imp_load_ColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45188,"/size":18,"@id":"__imp_load_EndPathImpl"}

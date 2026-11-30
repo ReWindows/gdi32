@@ -1,5 +1,6 @@
 {"@id":"GetCharacterPlacementA","symbol_ids":["GetCharacterPlacementA"]}
 {"@id":"OffsetRgn","symbol_ids":["OffsetRgn"]}
 {"@id":"RemoveFontResourceTracking","symbol_ids":["RemoveFontResourceTracking"]}
+{"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
 {"@id":"__imp_load_GdiGetBitmapBitsSize","symbol_ids":["__imp_load_GdiGetBitmapBitsSize"]}
 {"@id":"__imp_load_NtGdiDdUpdateOverlay","symbol_ids":["__imp_load_NtGdiDdUpdateOverlay"]}

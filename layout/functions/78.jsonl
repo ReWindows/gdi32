@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":43248,"/size":12,"@id":"RemoveFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50960,"/size":2656,"@id":"UnrealizeObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38524,"/size":20,"@id":"__imp_load_GdiConvertPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45008,"/size":18,"@id":"__imp_load_PolylineToImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43484,"/size":20,"@id":"__imp_load_SetArcDirection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24052,"/size":220,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43680,"/size":12,"@id":"RemoveFontResourceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54096,"/size":2656,"@id":"UnrealizeObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38732,"/size":20,"@id":"__imp_load_GdiConvertPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45440,"/size":18,"@id":"__imp_load_PolylineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43916,"/size":20,"@id":"__imp_load_SetArcDirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24260,"/size":220,"@id":"__security_init_cookie"}

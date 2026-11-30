@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55952,"/size":80,"@id":"GetEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40636,"/size":20,"@id":"__imp_load_GdiSetBatchLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35996,"/size":20,"@id":"__imp_load_NtGdiDdGetFlipStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59088,"/size":80,"@id":"GetEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40844,"/size":20,"@id":"__imp_load_GdiSetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36204,"/size":20,"@id":"__imp_load_NtGdiDdGetFlipStatus"}
