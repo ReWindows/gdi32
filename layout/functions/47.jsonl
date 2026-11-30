@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45696,"/size":12,"@id":"DdEntry48"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27152,"/size":96,"@id":"GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53888,"/size":12,"@id":"UpdateICMRegKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37948,"/size":18,"@id":"__imp_load_BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47724,"/size":20,"@id":"__imp_load_GdiConvertBitmapV5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50572,"/size":20,"@id":"__imp_load_GditPushCallerInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51020,"/size":20,"@id":"__imp_load_GetCharWidthFloatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9386,"/size":18,"@id":"__imp_load_BitBlt"}

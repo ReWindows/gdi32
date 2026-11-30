@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27328,"/size":32,"@id":"#ordinal1016"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47488,"/size":12,"@id":"GdiAddGlsRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25520,"/size":112,"@id":"SetWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51340,"/size":20,"@id":"__imp_load_GetEUDCTimeStamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37504,"/size":288,"@id":"SetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4708,"/size":276,"@id":"__DllMainCRTStartup"}

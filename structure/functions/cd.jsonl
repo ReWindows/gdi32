@@ -1,4 +1,2 @@
-{"@id":"ExcludeClipRect","symbol_ids":["ExcludeClipRect"]}
-{"@id":"NtGdiSTROBJ_dwGetCodePage","symbol_ids":["NtGdiSTROBJ_dwGetCodePage","STROBJ_dwGetCodePage"]}
-{"@id":"__imp_load_GdiGetLocalBrush","symbol_ids":["__imp_load_GdiGetLocalBrush"]}
-{"@id":"__imp_load_NtGdiDdBlt","symbol_ids":["__imp_load_NtGdiDdBlt"]}
+{"@id":"ExcludeClipRect","symbol_ids":["ExcludeClipRect","ExcludeClipRect_Forwarder"]}
+{"@id":"__imp_load_FillRgn","symbol_ids":["__imp_load_FillRgn"]}
