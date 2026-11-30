@@ -1,3 +1,4 @@
-{"@id":"ExcludeClipRect","symbol_ids":["ExcludeClipRect","ExcludeClipRect_Forwarder"]}
-{"@id":"Polyline#1","symbol_ids":["Polyline"]}
-{"@id":"__imp_load_FillRgn","symbol_ids":["__imp_load_FillRgn"]}
+{"@id":"ExcludeClipRect","symbol_ids":["ExcludeClipRect"]}
+{"@id":"NtGdiSTROBJ_dwGetCodePage","symbol_ids":["NtGdiSTROBJ_dwGetCodePage","STROBJ_dwGetCodePage"]}
+{"@id":"__imp_load_GdiGetLocalBrush","symbol_ids":["__imp_load_GdiGetLocalBrush"]}
+{"@id":"__imp_load_NtGdiDdBlt","symbol_ids":["__imp_load_NtGdiDdBlt"]}

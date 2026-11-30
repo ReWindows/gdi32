@@ -1,3 +1,13 @@
-{"/rva":29856,"/size":16,"/vaddr":6442480800,"@id":"CreateFontIndirectW"}
-{"/rva":18384,"/size":0,"/vaddr":6442469328,"@id":"DeleteEnhMetaFile#1"}
-{"/rva":74640,"/size":0,"/vaddr":6442525584,"@id":"__imp_GetTextFaceA"}
+{"/rva":17232,"/size":64,"/vaddr":6442468176,"@id":"CreateFontIndirectW"}
+{"/rva":34336,"/size":0,"/vaddr":6442485280,"@id":"DDCCISaveCurrentSettings"}
+{"/rva":47728,"/size":0,"/vaddr":6442498672,"@id":"GetPhysicalMonitors"}
+{"/rva":49072,"/size":16,"/vaddr":6442500016,"@id":"NtGdiAddEmbFontToDC"}
+{"/rva":29440,"/size":16,"/vaddr":6442480384,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
+{"/rva":30800,"/size":16,"/vaddr":6442481744,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
+{"/rva":58816,"/size":16,"/vaddr":6442509760,"@id":"NtGdiSetColorAdjustment"}
+{"/rva":59680,"/size":16,"/vaddr":6442510624,"@id":"NtGdiSetUMPDSandboxState"}
+{"/rva":199792,"/size":0,"/vaddr":6442650736,"@id":"__imp_GdiGetDevmodeForPage"}
+{"/rva":197304,"/size":0,"/vaddr":6442648248,"@id":"__imp_GetTextFaceA"}
+{"/rva":201000,"/size":0,"/vaddr":6442651944,"@id":"__imp_NtGdiCreateServerMetaFile"}
+{"/rva":64560,"/size":32,"/vaddr":6442515504,"@id":"__imp_load_GetCurrentPositionEx"}
+{"/rva":38576,"/size":32,"/vaddr":6442489520,"@id":"__imp_load_NtGdiEngDeletePalette"}

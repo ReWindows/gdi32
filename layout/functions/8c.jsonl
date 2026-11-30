@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35376,"/size":16,"@id":"CreateRectRgn#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30816,"/size":32,"@id":"__imp_load_GetTextExtentExPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33664,"/size":16,"@id":"CreateFontIndirectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42208,"/size":16,"@id":"GdiCreateLocalEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47200,"/size":16,"@id":"GetICMProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73040,"/size":144,"@id":"GetTextExtentExPointA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51424,"/size":16,"@id":"NtGdiDvpAcquireNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42416,"/size":32,"@id":"__imp_load_GdiDrawStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24688,"/size":32,"@id":"__imp_load_GetTextExtentExPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35264,"/size":32,"@id":"__imp_load_NtGdiDdDestroySurface"}

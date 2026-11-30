@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30528,"/size":32,"@id":"__imp_load_GetOutlineTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45376,"/size":16,"@id":"GdiValidateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51712,"/size":16,"@id":"NtGdiDvpGetVideoPortBandwidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51760,"/size":16,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25376,"/size":32,"@id":"__imp_load_GetOutlineTextMetricsA"}

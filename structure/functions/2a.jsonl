@@ -1,2 +1,9 @@
-{"@id":"RemoveFontMemResourceEx#1","symbol_ids":["RemoveFontMemResourceEx"]}
+{"@id":"EngStretchBlt","symbol_ids":["EngStretchBlt","NtGdiEngStretchBlt"]}
+{"@id":"ExtEscapeImpl","symbol_ids":["ExtEscapeImpl"]}
+{"@id":"FrameRgn","symbol_ids":["FrameRgn","FrameRgnStub"]}
+{"@id":"GetPhysicalMonitorDescription","symbol_ids":["GetPhysicalMonitorDescription","NtGdiGetPhysicalMonitorDescription"]}
+{"@id":"NtGdiInit","symbol_ids":["NtGdiInit"]}
+{"@id":"NtGdiSetSystemPaletteUse","symbol_ids":["NtGdiSetSystemPaletteUse"]}
 {"@id":"__imp_load_GetLayout","symbol_ids":["__imp_load_GetLayout"]}
+{"@id":"__imp_load_NtGdiEngCreateClip","symbol_ids":["__imp_load_NtGdiEngCreateClip"]}
+{"@id":"__imp_load_StartDocWImpl","symbol_ids":["__imp_load_StartDocWImpl"]}
