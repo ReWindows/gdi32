@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35664,"/size":133,"@id":"GetDCOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39392,"/size":12,"@id":"TextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41134,"/size":18,"@id":"__imp_load_EnumMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55649,"/size":18,"@id":"__imp_load_GetROP2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18112,"/size":272,"@id":"GetDCOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12552,"/size":84,"@id":"IsExtEscapePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51344,"/size":288,"@id":"TextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11705,"/size":18,"@id":"__imp_load_EnumMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7538,"/size":18,"@id":"__imp_load_SelectObject"}

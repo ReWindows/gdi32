@@ -1,6 +1,4 @@
-{"/rva":44608,"/size":0,"/vaddr":6442495552,"@id":"DdEntry17"}
-{"/rva":7792,"/size":96,"/vaddr":6442458736,"@id":"GdiGetEntry"}
-{"/rva":140410,"/size":0,"/vaddr":6442591354,"@id":"UspFreeMem"}
-{"/rva":158616,"/size":0,"/vaddr":6442609560,"@id":"__imp_GdiReleaseLocalDC"}
-{"/rva":66336,"/size":0,"/vaddr":6442517280,"@id":"__imp_UnhandledExceptionFilter"}
-{"/rva":159936,"/size":0,"/vaddr":6442610880,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-6_NULL_THUNK_DATA_DLA"}
+{"/rva":80624,"/size":0,"/vaddr":6442531568,"@id":"??_C@_1CE@DKGKKJIJ@?$AAG?$AAe?$AAt?$AAW?$AAo?$AAr?$AAl?$AAd?$AAT?$AAr?$AAa?$AAn?$AAs?$AAf?$AAo@"}
+{"/rva":118824,"/size":0,"/vaddr":6442569768,"@id":"__imp_DeleteDC"}
+{"/rva":74784,"/size":0,"/vaddr":6442525728,"@id":"__imp_EventRegister"}
+{"/rva":74552,"/size":0,"/vaddr":6442525496,"@id":"__imp_UnhandledExceptionFilter"}

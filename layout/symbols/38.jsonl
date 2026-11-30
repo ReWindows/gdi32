@@ -1,8 +1,7 @@
-{"/rva":127304,"/size":0,"/vaddr":6442578248,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
-{"/rva":49440,"/size":12,"/vaddr":6442500384,"@id":"GdiGetSpoolFileHandle"}
-{"/rva":39508,"/size":0,"/vaddr":6442490452,"@id":"IsGetOutlineTextMetricsAPresent"}
-{"/rva":157064,"/size":0,"/vaddr":6442608008,"@id":"__imp_CopyEnhMetaFileA"}
-{"/rva":158088,"/size":0,"/vaddr":6442609032,"@id":"__imp_GdiConvertDC"}
-{"/rva":156544,"/size":0,"/vaddr":6442607488,"@id":"__imp_GetTextCharset"}
-{"/rva":66840,"/size":0,"/vaddr":6442517784,"@id":"__imp_NtGdiEngLockSurface"}
-{"/rva":149368,"/size":0,"/vaddr":6442600312,"@id":"pGdiSharedMemory"}
+{"/rva":83416,"/size":0,"/vaddr":6442534360,"@id":"??_C@_1CG@KHDJKPII@?$AAG?$AAe?$AAt?$AAE?$AAn?$AAh?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAB@"}
+{"/rva":43168,"/size":288,"/vaddr":6442494112,"@id":"GetCharWidthA_Forwarder"}
+{"/rva":46608,"/size":272,"/vaddr":6442497552,"@id":"GetOutlineTextMetricsW_Forwarder"}
+{"/rva":47952,"/size":256,"/vaddr":6442498896,"@id":"GetTextColor_Forwarder"}
+{"/rva":50000,"/size":272,"/vaddr":6442500944,"@id":"GetTextMetricsW_Forwarder"}
+{"/rva":9608,"/size":0,"/vaddr":6442460552,"@id":"IsGetOutlineTextMetricsAPresent"}
+{"/rva":119832,"/size":0,"/vaddr":6442570776,"@id":"__imp_GetTextCharset"}
