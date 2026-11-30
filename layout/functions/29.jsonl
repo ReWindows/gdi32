@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55944,"/size":84,"@id":"IsBitBltPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28112,"/size":12,"@id":"ArcTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33328,"/size":12,"@id":"EngUnicodeToMultiByteN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37648,"/size":12,"@id":"GetCharacterPlacementW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38736,"/size":12,"@id":"GetRelAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22828,"/size":84,"@id":"IsBitBltPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39036,"/size":20,"@id":"__imp_load_NtGdiHT_Get8BPPFormatPalette"}

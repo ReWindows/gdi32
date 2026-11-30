@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":30800,"/size":12,"@id":"DdEntry37"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32048,"/size":12,"@id":"EngBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41552,"/size":84,"@id":"IsGdiTrackHCreatePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51120,"/size":80,"@id":"ResetDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37212,"/size":20,"@id":"__imp_load_GetBoundsRect"}

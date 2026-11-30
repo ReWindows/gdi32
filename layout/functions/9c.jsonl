@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":50576,"/size":112,"@id":"PolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40464,"/size":12,"@id":"SetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41040,"/size":12,"@id":"UnloadNetworkFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40188,"/size":20,"@id":"__imp_load_ScaleWindowExtEx"}

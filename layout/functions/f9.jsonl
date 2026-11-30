@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56854,"/size":18,"@id":"__imp_load_CreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20464,"/size":16,"@id":"GetCertificateSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40784,"/size":12,"@id":"SetPixelV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23116,"/size":18,"@id":"__imp_load_CreateBitmap"}

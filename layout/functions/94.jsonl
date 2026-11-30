@@ -1,3 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21056,"/size":368,"@id":"GdiAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22224,"/size":256,"@id":"MoveToEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57466,"/size":18,"@id":"__imp_load_GdiFlush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30128,"/size":12,"@id":"DdEntry18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32016,"/size":12,"@id":"EngAssociateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21920,"/size":133,"@id":"GdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34864,"/size":12,"@id":"GdiDeleteLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11712,"/size":96,"@id":"MoveToEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41654,"/size":18,"@id":"__imp_load_DwmGetDirtyRgnImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22053,"/size":27,"@id":"__imp_load_GdiFlush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35996,"/size":20,"@id":"__imp_load_GdiGetVariationStoreDelta"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31260,"/size":20,"@id":"__imp_load_NtGdiDdCreateSurfaceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31612,"/size":20,"@id":"__imp_load_NtGdiDdNotifyFullscreenSpriteUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40444,"/size":20,"@id":"__imp_load_SetBrushAttributes"}

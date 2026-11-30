@@ -1,2 +1,9 @@
-{"@id":"RestoreDC","symbol_ids":["RestoreDC","RestoreDC_Forwarder"]}
-{"@id":"SetViewportExtEx","symbol_ids":["SetViewportExtEx","SetViewportExtEx_Forwarder"]}
+{"@id":"DdEntry19","symbol_ids":["DdEntry19","NtGdiDdCreateSurfaceObject"]}
+{"@id":"GdiArtificialDecrementDriver","symbol_ids":["GdiArtificialDecrementDriver"]}
+{"@id":"GdiDeleteSpoolFileHandle","symbol_ids":["GdiDeleteSpoolFileHandle"]}
+{"@id":"RestoreDC","symbol_ids":["RestoreDC"]}
+{"@id":"SetViewportExtEx","symbol_ids":["SetViewportExtEx","SetViewportExtExStub"]}
+{"@id":"__imp_load_CheckColorsInGamut","symbol_ids":["__imp_load_CheckColorsInGamut"]}
+{"@id":"__imp_load_DwmHLsurfSetUpdatedId","symbol_ids":["__imp_load_DwmHLsurfSetUpdatedId"]}
+{"@id":"__imp_load_NtGdiDdDestroyD3DBuffer","symbol_ids":["__imp_load_NtGdiDdDestroyD3DBuffer"]}
+{"@id":"__imp_load_NtGdiDdGetDC","symbol_ids":["__imp_load_NtGdiDdGetDC"]}
