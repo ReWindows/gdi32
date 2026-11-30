@@ -1,8 +1,2 @@
-{"@id":"CreateBitmap","symbol_ids":["CreateBitmap","CreateBitmapStub"]}
-{"@id":"NtGdiConvertMetafileRect","symbol_ids":["NtGdiConvertMetafileRect"]}
-{"@id":"NtGdiDvpCanCreateVideoPort","symbol_ids":["NtGdiDvpCanCreateVideoPort"]}
-{"@id":"NtGdiScaleViewportExtEx","symbol_ids":["NtGdiScaleViewportExtEx"]}
-{"@id":"NtGdiUnloadPrinterDriver","symbol_ids":["NtGdiUnloadPrinterDriver"]}
+{"@id":"CreateBitmap","symbol_ids":["CreateBitmap","CreateBitmap_Forwarder"]}
 {"@id":"__imp_load_GetEnhMetaFilePaletteEntries","symbol_ids":["__imp_load_GetEnhMetaFilePaletteEntries"]}
-{"@id":"__imp_load_NtGdiSetColorSpace","symbol_ids":["__imp_load_NtGdiSetColorSpace"]}
-{"@id":"__imp_load_PolyPolygon","symbol_ids":["__imp_load_PolyPolygon"]}

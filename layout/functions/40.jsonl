@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28304,"/size":16,"@id":"D3DKMTAcquireKeyedMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40608,"/size":16,"@id":"ExtSelectClipRgnImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49440,"/size":16,"@id":"NtGdiArcInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58752,"/size":16,"@id":"NtGdiSetBrushOrg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14048,"/size":80,"@id":"SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41440,"/size":32,"@id":"__imp_load_GdiAddGlsRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45856,"/size":32,"@id":"__imp_load_GetCharWidth32W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55168,"/size":32,"@id":"__imp_load_NtGdiGetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65248,"/size":32,"@id":"__imp_load_UpdateColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12912,"/size":80,"@id":"SetWorldTransform"}

@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33072,"/size":16,"@id":"CopyEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70288,"/size":96,"@id":"CreateScalableFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":16,"@id":"IcmDeleteLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54048,"/size":16,"@id":"NtGdiGetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31472,"/size":16,"@id":"SelectClipRgnImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35680,"/size":32,"@id":"__imp_load_NtGdiDdGetDriverInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51616,"/size":32,"@id":"__imp_load_NtGdiDvpFlipVideoPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56656,"/size":32,"@id":"__imp_load_NtGdiMoveTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59440,"/size":32,"@id":"__imp_load_NtGdiSetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59824,"/size":32,"@id":"__imp_load_NtGdiStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28480,"/size":16,"@id":"GdiTransparentBlt#1"}

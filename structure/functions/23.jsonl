@@ -1,3 +1,2 @@
-{"@id":"D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName","symbol_ids":["D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName","NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"]}
-{"@id":"GetStretchBltMode","symbol_ids":["GetStretchBltMode"]}
-{"@id":"NtGdiBRUSHOBJ_DeleteRbrush","symbol_ids":["NtGdiBRUSHOBJ_DeleteRbrush"]}
+{"@id":"GetClipBox#1","symbol_ids":["GetClipBox"]}
+{"@id":"__imp_load_PolyBezierTo","symbol_ids":["__imp_load_PolyBezierTo"]}

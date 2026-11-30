@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":60480,"/size":16,"@id":"NtGdiWidenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63504,"/size":16,"@id":"StretchDIBitsImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53200,"/size":32,"@id":"__imp_load_NtGdiFrameRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20896,"/size":32,"@id":"__imp_load_SelectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30032,"/size":16,"@id":"CreateFontW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25840,"/size":32,"@id":"__imp_load_SelectPalette"}

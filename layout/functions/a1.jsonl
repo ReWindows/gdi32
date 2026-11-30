@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29088,"/size":16,"@id":"D3DKMTGetDeviceState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43680,"/size":16,"@id":"GdiGetLocalBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24224,"/size":16,"@id":"GetFontFileData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61776,"/size":16,"@id":"SaveDCImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49168,"/size":32,"@id":"__imp_load_NtGdiAddRemoteFontToDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15216,"/size":112,"@id":"GetFontFileData"}
