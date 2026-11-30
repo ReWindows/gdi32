@@ -1,8 +1,9 @@
-{"/rva":66848,"/size":0,"/vaddr":6442517792,"@id":"GetCharacterPlacementW_Stub"}
-{"/rva":48544,"/size":0,"/vaddr":6442499488,"@id":"GetTextExtentExPointW"}
-{"/rva":33120,"/size":288,"/vaddr":6442484064,"@id":"Rectangle_Forwarder"}
-{"/rva":51632,"/size":272,"/vaddr":6442502576,"@id":"TranslateCharsetInfo_Forwarder"}
-{"/rva":120128,"/size":0,"/vaddr":6442571072,"@id":"__imp_FillPath"}
-{"/rva":119752,"/size":0,"/vaddr":6442570696,"@id":"__imp_GetKerningPairsW"}
-{"/rva":76464,"/size":0,"/vaddr":6442527408,"@id":"__sz_ext_ms_win_gdi_dc_l1_2_0_dll"}
-{"/rva":120424,"/size":0,"/vaddr":6442571368,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":127479,"/size":0,"/vaddr":6442578423,"@id":"D3DKMTUnregisterTrimNotification"}
+{"/rva":25808,"/size":0,"/vaddr":6442476752,"@id":"GetTextExtentExPointW"}
+{"/rva":140154,"/size":0,"/vaddr":6442591098,"@id":"ScriptTextOut"}
+{"/rva":162768,"/size":0,"/vaddr":6442613712,"@id":"__imp_GdiStartPageEMF"}
+{"/rva":160480,"/size":0,"/vaddr":6442611424,"@id":"__imp_GetKerningPairsW"}
+{"/rva":46780,"/size":20,"/vaddr":6442497724,"@id":"__imp_load_EngFindResource"}
+{"/rva":49980,"/size":20,"/vaddr":6442500924,"@id":"__imp_load_GdiPlayJournal"}
+{"/rva":54236,"/size":20,"/vaddr":6442505180,"@id":"__imp_load_gdiPlaySpoolStream"}
+{"/rva":71504,"/size":0,"/vaddr":6442522448,"@id":"__sz_ext_ms_win_gdi_dc_l1_2_0_dll"}

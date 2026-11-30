@@ -1,5 +1,11 @@
-{"/rva":76400,"/size":0,"/vaddr":6442527344,"@id":"??_C@_1DC@DBDLIHED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":25568,"/size":272,"/vaddr":6442476512,"@id":"DPtoLP_Forwarder"}
-{"/rva":6852,"/size":0,"/vaddr":6442457796,"@id":"IsSelectObjectPresent"}
-{"/rva":9008,"/size":18,"/vaddr":6442459952,"@id":"__imp_load_PolyBezierTo"}
-{"/rva":96272,"/size":0,"/vaddr":6442547216,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":71592,"/size":0,"/vaddr":6442522536,"@id":"??_C@_1DC@DBDLIHED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":19024,"/size":304,"/vaddr":6442469968,"@id":"BitBltStub"}
+{"/rva":123171,"/size":0,"/vaddr":6442574115,"@id":"D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/rva":78528,"/size":0,"/vaddr":6442529472,"@id":"Feature_Standalone_25_05_NonSec__private_descriptor"}
+{"/rva":52240,"/size":12,"/vaddr":6442503184,"@id":"GetStretchBltMode"}
+{"/rva":54256,"/size":0,"/vaddr":6442505200,"@id":"IsAnimatePalettePresent"}
+{"/rva":160856,"/size":0,"/vaddr":6442611800,"@id":"__imp_FrameRgn"}
+{"/rva":163224,"/size":0,"/vaddr":6442614168,"@id":"__imp_GetStringBitmapA"}
+{"/rva":161744,"/size":0,"/vaddr":6442612688,"@id":"__imp_NtGdiDdGetDriverState"}
+{"/rva":162784,"/size":0,"/vaddr":6442613728,"@id":"__imp_PolylineToImpl"}
+{"/rva":79960,"/size":0,"/vaddr":6442530904,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLN"}

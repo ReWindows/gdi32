@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26496,"/size":304,"@id":"GdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54576,"/size":272,"@id":"GetEnhMetaFileHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44528,"/size":12,"@id":"DdEntry10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":12,"@id":"GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51376,"/size":12,"@id":"GetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40528,"/size":133,"@id":"GetEnhMetaFileHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54256,"/size":84,"@id":"IsAddFontResourceAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46748,"/size":20,"@id":"__imp_load_EngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42373,"/size":27,"@id":"__imp_load_SetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58284,"/size":84,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}
