@@ -1,9 +1,9 @@
 {"/rva":12776,"/size":0,"/vaddr":6442463720,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
 {"/rva":1337152,"/size":0,"/vaddr":6443788096,"@id":"??_C@_1BC@LKNMKDNM@?$AAS?$AAI?$AAA?$AAM?$AAM?$AAA?$AAI?$AAN?$AA?$AA@"}
-{"/rva":713472,"/size":300,"/vaddr":6443164416,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
+{"/rva":713604,"/size":300,"/vaddr":6443164548,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
 {"/rva":78036,"/size":0,"/vaddr":6442528980,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
-{"/rva":819036,"/size":36,"/vaddr":6443269980,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
-{"/rva":818300,"/size":156,"/vaddr":6443269244,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
+{"/rva":819068,"/size":36,"/vaddr":6443270012,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/rva":818332,"/size":156,"/vaddr":6443269276,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
 {"/rva":484544,"/size":32,"/vaddr":6442935488,"@id":"DvpGetVideoPortBandwidth"}
 {"/rva":305776,"/size":276,"/vaddr":6442756720,"@id":"EndDoc"}
 {"/rva":348592,"/size":0,"/vaddr":6442799536,"@id":"NtGdiD3dValidateTextureStageState"}
@@ -14,7 +14,7 @@
 {"/rva":357184,"/size":0,"/vaddr":6442808128,"@id":"NtUserGetPointerInputTransform"}
 {"/rva":357360,"/size":0,"/vaddr":6442808304,"@id":"NtUserGetRawPointerDeviceData"}
 {"/procedure_size":293,"/rva":13336,"/size":293,"/vaddr":6442464280,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<otlGlyphInfo>"}
-{"/rva":664456,"/size":32,"/vaddr":6443115400,"@id":"ULongToInt"}
+{"/rva":664488,"/size":32,"/vaddr":6443115432,"@id":"ULongToInt"}
 {"/rva":542136,"/size":344,"/vaddr":6442993080,"@id":"UnlistObjects"}
 {"/rva":347696,"/size":16,"/vaddr":6442798640,"@id":"ZwDCompositionSetResourceReferenceArrayProperty"}
 {"/rva":356048,"/size":16,"/vaddr":6442806992,"@id":"ZwUserDisableImmersiveOwner"}

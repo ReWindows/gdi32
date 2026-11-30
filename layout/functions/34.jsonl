@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":586104,"/size":476,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586136,"/size":476,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275056,"/size":272,"@id":"BitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523124,"/size":268,"@id":"IcmTranslatePaletteEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345776,"/size":16,"@id":"NtGdiGetTransform"}

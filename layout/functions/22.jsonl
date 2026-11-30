@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":351632,"/size":16,"@id":"DdQueryVisRgnUniqueness"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45904,"/size":132,"@id":"GetMetaFileBitsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511844,"/size":124,"@id":"IcmGetProfileSignature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599324,"/size":180,"@id":"MF_ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599356,"/size":180,"@id":"MF_ModifyWorldTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345824,"/size":16,"@id":"NtUserConsoleControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342272,"/size":16,"@id":"NtUserGetThreadState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343968,"/size":16,"@id":"NtUserScrollDC"}

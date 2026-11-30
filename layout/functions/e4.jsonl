@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":99360,"/size":187,"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26124,"/size":13,"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728952,"/size":172,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729176,"/size":172,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348784,"/size":16,"@id":"DdEntry14"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142576,"/size":96,"@id":"GetTextAlign"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476672,"/size":32,"@id":"GetTextExtentPointI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520096,"/size":2144,"@id":"IcmTranslateDIB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600084,"/size":260,"@id":"MF_PolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600116,"/size":260,"@id":"MF_PolyDraw"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355712,"/size":16,"@id":"NtUserCanBrokerForceForeground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358784,"/size":16,"@id":"NtUserRegisterTouchPadCapable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527056,"/size":20,"@id":"SetICMProfileW"}

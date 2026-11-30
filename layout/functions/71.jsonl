@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":69568,"/size":119,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619056,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619088,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349760,"/size":16,"@id":"D3DKMTGetRuntimeData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349824,"/size":16,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483488,"/size":48,"@id":"DdGetMoCompBuffInfo"}

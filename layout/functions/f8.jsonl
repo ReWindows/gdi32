@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":631360,"/size":60,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631392,"/size":60,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40460,"/size":128,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611200,"/size":96,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611232,"/size":96,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336256,"/size":96,"@id":"CancelDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320484,"/size":152,"@id":"DeletePrinterHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354112,"/size":16,"@id":"NtGdiPATHOBJ_vGetBounds"}

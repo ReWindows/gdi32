@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":331056,"/size":132,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481536,"/size":48,"@id":"DdGetAvailDriverMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588048,"/size":292,"@id":"GdiAddGlsRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588080,"/size":292,"@id":"GdiAddGlsRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347520,"/size":16,"@id":"NtDCompositionRetireFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355440,"/size":16,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358944,"/size":16,"@id":"NtUserSendEventMessage"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7024,"/size":902,"@id":"?KhmerEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76612,"/size":452,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577988,"/size":228,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578020,"/size":228,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349344,"/size":16,"@id":"D3DKMTDestroyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311216,"/size":144,"@id":"InternalEndPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346880,"/size":16,"@id":"NtCreateCompositionInputSink"}

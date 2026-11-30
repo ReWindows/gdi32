@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":627232,"/size":864,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627264,"/size":864,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59992,"/size":96,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813292,"/size":368,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813324,"/size":368,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351200,"/size":16,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360448,"/size":16,"@id":"EditAdjustCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360480,"/size":16,"@id":"EditAdjustCaret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347792,"/size":16,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344240,"/size":16,"@id":"NtGdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357376,"/size":16,"@id":"NtUserGetRegisteredRawInputDevices"}

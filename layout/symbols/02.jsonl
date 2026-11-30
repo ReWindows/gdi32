@@ -18,7 +18,7 @@
 {"/rva":360016,"/size":0,"/vaddr":6442810960,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
 {"/rva":552608,"/size":144,"/vaddr":6443003552,"@id":"SetAbortProc"}
 {"/rva":114784,"/size":368,"/vaddr":6442565728,"@id":"SetICMMode"}
-{"/rva":575736,"/size":104,"/vaddr":6443026680,"@id":"UMPDStringPointerFromOffset"}
+{"/rva":575768,"/size":104,"/vaddr":6443026712,"@id":"UMPDStringPointerFromOffset"}
 {"/rva":348208,"/size":16,"/vaddr":6442799152,"@id":"ZwGdiCLIPOBJ_bEnum"}
 {"/rva":349424,"/size":16,"/vaddr":6442800368,"@id":"ZwGdiDdDDIDestroyOverlay"}
 {"/rva":353168,"/size":16,"/vaddr":6442804112,"@id":"ZwGdiGetColorSpaceforBitmap"}
@@ -28,5 +28,5 @@
 {"/rva":824040,"/size":0,"/vaddr":6443274984,"@id":"__imp_VirtualUnlock"}
 {"/rva":824696,"/size":0,"/vaddr":6443275640,"@id":"__imp_wcsnlen"}
 {"/rva":341824,"/size":22,"/vaddr":6442792768,"@id":"_guard_check_icall_nop"}
-{"/procedure_size":15,"/rva":360400,"/size":15,"/vaddr":6442811344,"@id":"ag_action_2_r_proc"}
+{"/procedure_size":15,"/rva":360432,"/size":15,"/vaddr":6442811376,"@id":"ag_action_2_r_proc"}
 {"/rva":128204,"/size":148,"/vaddr":6442579148,"@id":"plfCreateLOCALFONT"}

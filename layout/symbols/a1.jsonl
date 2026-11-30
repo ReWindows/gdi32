@@ -2,8 +2,8 @@
 {"/rva":866032,"/size":0,"/vaddr":6443316976,"@id":"??_C@_0BF@DGMBLGIL@CloseSpoolFileHandle?$AA@"}
 {"/rva":283376,"/size":0,"/vaddr":6442734320,"@id":"?Layout@@YAHPEAUSCRIPT_LAYOUT@@HH@Z"}
 {"/rva":104336,"/size":0,"/vaddr":6442555280,"@id":"?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
-{"/rva":611648,"/size":128,"/vaddr":6443062592,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":624332,"/size":124,"/vaddr":6443075276,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/rva":611680,"/size":128,"/vaddr":6443062624,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":624364,"/size":124,"/vaddr":6443075308,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/rva":349632,"/size":0,"/vaddr":6442800576,"@id":"D3DKMTGetDeviceState"}
 {"/rva":483632,"/size":48,"/vaddr":6442934576,"@id":"DdGetScanLine"}
 {"/rva":529344,"/size":0,"/vaddr":6442980288,"@id":"GdiGetLocalBrush"}

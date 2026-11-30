@@ -1,8 +1,8 @@
 {"/rva":831796,"/size":0,"/vaddr":6443282740,"@id":"??_C@_13HOIJIPNN@?$AA?5?$AA?$AA@"}
 {"/rva":117780,"/size":0,"/vaddr":6442568724,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
-{"/rva":587600,"/size":244,"/vaddr":6443038544,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
+{"/rva":587632,"/size":244,"/vaddr":6443038576,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
 {"/rva":351760,"/size":0,"/vaddr":6442802704,"@id":"DdEntry52"}
-{"/rva":732384,"/size":1072,"/vaddr":6443183328,"@id":"EditMoveSelection"}
+{"/rva":732608,"/size":1072,"/vaddr":6443183552,"@id":"EditMoveSelection"}
 {"/rva":543984,"/size":32,"/vaddr":6442994928,"@id":"GdiSetLastError"}
 {"/rva":353072,"/size":0,"/vaddr":6442804016,"@id":"GetCOPPCompatibleOPMInformation"}
 {"/rva":346960,"/size":0,"/vaddr":6442797904,"@id":"NtDCompositionBeginFrame"}
@@ -12,7 +12,7 @@
 {"/rva":344912,"/size":0,"/vaddr":6442795856,"@id":"NtUserCloseDesktop"}
 {"/rva":355968,"/size":0,"/vaddr":6442806912,"@id":"NtUserDeferWindowPosAndBand"}
 {"/rva":358704,"/size":0,"/vaddr":6442809648,"@id":"NtUserRegisterServicesProcess"}
-{"/rva":640000,"/size":352,"/vaddr":6443090944,"@id":"ScriptStringGetLogicalWidths"}
+{"/rva":640032,"/size":352,"/vaddr":6443090976,"@id":"ScriptStringGetLogicalWidths"}
 {"/rva":470832,"/size":16,"/vaddr":6442921776,"@id":"SetSystemPaletteUse"}
 {"/rva":308288,"/size":256,"/vaddr":6442759232,"@id":"StartPage"}
 {"/rva":350000,"/size":16,"/vaddr":6442800944,"@id":"ZwGdiDdDDINetDispStartMiracastDisplayDevice"}

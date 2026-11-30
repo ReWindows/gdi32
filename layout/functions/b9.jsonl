@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":809376,"/size":92,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809408,"/size":92,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38028,"/size":140,"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24224,"/size":180,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127904,"/size":144,"@id":"CreateFontIndirectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348672,"/size":16,"@id":"DDCCISaveCurrentSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353632,"/size":16,"@id":"GetPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593380,"/size":192,"@id":"MF_ColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593412,"/size":192,"@id":"MF_ColorCorrectPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348000,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354512,"/size":16,"@id":"NtGdiSetColorAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354736,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}

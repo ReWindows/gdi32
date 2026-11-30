@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":81544,"/size":198,"@id":"?Resize@?$MemoryBuffer@UotlFeatureDef@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56704,"/size":64,"@id":"?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133808,"/size":60,"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584484,"/size":244,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624176,"/size":156,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584516,"/size":244,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624208,"/size":156,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468640,"/size":32,"@id":"ClearBrushAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349008,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601056,"/size":128,"@id":"MF_Record"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601088,"/size":128,"@id":"MF_Record"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327928,"/size":232,"@id":"MyReadPrinter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344528,"/size":16,"@id":"NtGdiUnrealizeObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346000,"/size":16,"@id":"NtUserRealInternalGetMessage"}

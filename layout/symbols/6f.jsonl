@@ -1,6 +1,6 @@
 {"/rva":115760,"/size":0,"/vaddr":6442566704,"@id":"?CacheFontLinkingData@@YAXXZ"}
 {"/rva":74084,"/size":0,"/vaddr":6442525028,"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"}
-{"/rva":609072,"/size":64,"/vaddr":6443060016,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":609104,"/size":64,"/vaddr":6443060048,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1458688,"/size":0,"/vaddr":6443909632,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
 {"/rva":128048,"/size":156,"/vaddr":6442578992,"@id":"CreateFontIndirectExW"}
 {"/rva":349776,"/size":0,"/vaddr":6442800720,"@id":"D3DKMTGetScanLine"}

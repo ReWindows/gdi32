@@ -4,13 +4,13 @@
 {"/rva":471248,"/size":96,"/vaddr":6442922192,"@id":"GetCharWidthI"}
 {"/rva":176576,"/size":64,"/vaddr":6442627520,"@id":"GetTextExtentExPointWPri"}
 {"/procedure_size":202,"/rva":105560,"/size":202,"/vaddr":6442556504,"@id":"LoadGlyphMetrics"}
-{"/rva":603840,"/size":260,"/vaddr":6443054784,"@id":"MF_SetPaletteEntries"}
+{"/rva":603872,"/size":260,"/vaddr":6443054816,"@id":"MF_SetPaletteEntries"}
 {"/rva":353264,"/size":0,"/vaddr":6442804208,"@id":"NtGdiGetDhpdev"}
 {"/rva":354976,"/size":0,"/vaddr":6442805920,"@id":"NtGdiXLATEOBJ_cGetPalette"}
 {"/rva":342752,"/size":0,"/vaddr":6442793696,"@id":"NtUserCallNextHookEx"}
 {"/rva":357216,"/size":0,"/vaddr":6442808160,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
 {"/procedure_size":567,"/rva":64152,"/size":567,"/vaddr":6442515096,"@id":"ReleaseFaceCache"}
-{"/rva":605296,"/size":244,"/vaddr":6443056240,"@id":"WriteFontDataAsEMFComment"}
+{"/rva":605328,"/size":244,"/vaddr":6443056272,"@id":"WriteFontDataAsEMFComment"}
 {"/rva":343920,"/size":16,"/vaddr":6442794864,"@id":"ZwGdiGetAndSetDCDword"}
 {"/rva":1450096,"/size":0,"/vaddr":6443901040,"@id":"fpWcsGetDefaultColorProfile"}
 {"/rva":1332776,"/size":0,"/vaddr":6443783720,"@id":"giEnumPointList"}

@@ -1,10 +1,10 @@
 {"/rva":69568,"/size":0,"/vaddr":6442520512,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/rva":619056,"/size":80,"/vaddr":6443070000,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1347712,"/size":0,"/vaddr":6443798656,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":619088,"/size":80,"/vaddr":6443070032,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1348224,"/size":0,"/vaddr":6443799168,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":349760,"/size":0,"/vaddr":6442800704,"@id":"D3DKMTGetRuntimeData"}
 {"/rva":349824,"/size":0,"/vaddr":6442800768,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
 {"/rva":483488,"/size":48,"/vaddr":6442934432,"@id":"DdGetMoCompBuffInfo"}
-{"/rva":575840,"/size":48,"/vaddr":6443026784,"@id":"DwmGenerateMoveData"}
+{"/rva":575872,"/size":48,"/vaddr":6443026816,"@id":"DwmGenerateMoveData"}
 {"/rva":319308,"/size":100,"/vaddr":6442770252,"@id":"FindPrinterHandle"}
 {"/rva":347936,"/size":0,"/vaddr":6442798880,"@id":"NtDesktopCaptureBits"}
 {"/rva":351696,"/size":0,"/vaddr":6442802640,"@id":"NtGdiDdSetColorKey"}
