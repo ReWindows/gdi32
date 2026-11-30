@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":221472,"/size":216,"@id":"?GetCache@COtlsClient@@UEAAJKPEAPEBXPEAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288056,"/size":40,"@id":"?GetCharMapping@?$CShapingVector@G@@QEBAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250240,"/size":460,"@id":"?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819288,"/size":232,"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467392,"/size":80,"@id":"DdCreateMoComp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349504,"/size":16,"@id":"NtUserMagControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818816,"/size":232,"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467376,"/size":80,"@id":"DdCreateMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349488,"/size":16,"@id":"NtUserMagControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136784,"/size":992,"@id":"PlayEnhMetaFileRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73424,"/size":176,"@id":"RoundRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579532,"/size":28,"@id":"UMPDRestoreOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579516,"/size":28,"@id":"UMPDRestoreOffset"}
