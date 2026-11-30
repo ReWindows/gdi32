@@ -12,3 +12,4 @@
 {"@id":"NtGdiGetNearestColor","symbol_ids":["NtGdiGetNearestColor","ZwGdiGetNearestColor"]}
 {"@id":"NtUserCreateDCompositionHwndTarget","symbol_ids":["NtUserCreateDCompositionHwndTarget","ZwUserCreateDCompositionHwndTarget"]}
 {"@id":"NtUserWaitAvailableMessageEx","symbol_ids":["NtUserWaitAvailableMessageEx","ZwUserWaitAvailableMessageEx"]}
+{"@id":"UMPDAllocUserMem","symbol_ids":["UMPDAllocUserMem"]}

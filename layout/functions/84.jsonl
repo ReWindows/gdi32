@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":803216,"/size":72,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724636,"/size":72,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292012,"/size":111,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614736,"/size":224,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622672,"/size":224,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278768,"/size":32,"@id":"CreateICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341088,"/size":128,"@id":"GdiLoadType1Fonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333680,"/size":128,"@id":"GdiLoadType1Fonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180276,"/size":44,"@id":"MBCPtoWCCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343280,"/size":16,"@id":"NtUserCallTwoParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626100,"/size":212,"@id":"bCheckBitmapInfoHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335872,"/size":16,"@id":"NtUserCallTwoParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634036,"/size":212,"@id":"bCheckBitmapInfoHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165788,"/size":500,"@id":"bComputeTextExtent"}

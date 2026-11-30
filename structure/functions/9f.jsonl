@@ -12,4 +12,5 @@
 {"@id":"NtUserMessageCall","symbol_ids":["NtUserMessageCall","ZwUserMessageCall"]}
 {"@id":"NtUserRegisterSessionPort","symbol_ids":["NtUserRegisterSessionPort","ZwUserRegisterSessionPort"]}
 {"@id":"SetBitmapBits","symbol_ids":["SetBitmapBits"]}
+{"@id":"UMPDCopyMemory","symbol_ids":["UMPDCopyMemory"]}
 {"@id":"bIsPoly16","symbol_ids":["bIsPoly16"]}
