@@ -1,10 +1,6 @@
-{"/rva":140337,"/size":0,"/vaddr":6442591281,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
-{"/rva":141277,"/size":0,"/vaddr":6442592221,"@id":"D3DKMTCreateDCFromMemory"}
-{"/rva":142806,"/size":0,"/vaddr":6442593750,"@id":"D3DKMTDestroyDoorbell"}
-{"/rva":143931,"/size":0,"/vaddr":6442594875,"@id":"D3DKMTDisplayPortOperation"}
-{"/procedure_size":99,"/rva":24624,"/size":99,"/vaddr":6442475568,"@id":"PolyDraw"}
-{"/rva":55360,"/size":6,"/vaddr":6442506304,"@id":"SetBrushAttributes"}
-{"/rva":55904,"/size":6,"/vaddr":6442506848,"@id":"UnloadNetworkFonts"}
-{"/procedure_size":52,"/rva":34440,"/size":52,"/vaddr":6442485384,"@id":"sub_00008688"}
-{"/procedure_size":315,"/rva":67040,"/size":315,"/vaddr":6442517984,"@id":"sub_000105E0"}
-{"/procedure_size":442,"/rva":77656,"/size":442,"/vaddr":6442528600,"@id":"sub_00012F58"}
+{"/rva":45360,"/size":0,"/vaddr":6442496304,"@id":"??_C@_1EC@JNGNDDBP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":5968,"/size":0,"/vaddr":6442456912,"@id":"IsEnumObjectsPresent"}
+{"/rva":41816,"/size":0,"/vaddr":6442492760,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":74352,"/size":0,"/vaddr":6442525296,"@id":"__imp_GetWindowExtEx"}
+{"/rva":74496,"/size":0,"/vaddr":6442525440,"@id":"__imp_SwapBuffers"}
+{"/rva":12418,"/size":0,"/vaddr":6442463362,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}

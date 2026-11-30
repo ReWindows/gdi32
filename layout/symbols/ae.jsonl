@@ -1,5 +1,6 @@
-{"/rva":149696,"/size":0,"/vaddr":6442600640,"@id":"D3DKMTPollDisplayChildren"}
-{"/rva":47584,"/size":6,"/vaddr":6442498528,"@id":"DdEntry42"}
-{"/procedure_size":97,"/rva":59216,"/size":97,"/vaddr":6442510160,"@id":"SetPaletteEntries"}
-{"/procedure_size":97,"/rva":18032,"/size":97,"/vaddr":6442468976,"@id":"SetWindowOrgEx"}
-{"/procedure_size":89,"/rva":66944,"/size":89,"/vaddr":6442517888,"@id":"sub_00010580"}
+{"/rva":22240,"/size":0,"/vaddr":6442473184,"@id":"SetWindowOrgEx"}
+{"/rva":74104,"/size":0,"/vaddr":6442525048,"@id":"__imp_GdiFlush"}
+{"/rva":8136,"/size":18,"/vaddr":6442459080,"@id":"__imp_load_OffsetViewportOrgEx"}
+{"/rva":8970,"/size":0,"/vaddr":6442459914,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_0_dll"}
+{"/rva":53064,"/size":0,"/vaddr":6442504008,"@id":"ext-ms-win-gdi-dc-create-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":53808,"/size":0,"/vaddr":6442504752,"@id":"ext-ms-win-gdi-font-l1-1-2_NULL_THUNK_DATA_DLB"}

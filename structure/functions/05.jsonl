@@ -1,6 +1,1 @@
-{"@id":"EngCreateDeviceSurface","symbol_ids":["EngCreateDeviceSurface"]}
-{"@id":"GetHFONT","symbol_ids":["GetHFONT"]}
-{"@id":"SelectBrushLocal","symbol_ids":["SelectBrushLocal"]}
-{"@id":"bMakePathNameW","symbol_ids":["bMakePathNameW"]}
-{"@id":"sub_0000F570","symbol_ids":["sub_0000F570"]}
-{"@id":"sub_00013EF0","symbol_ids":["sub_00013EF0"]}
+{"@id":"DllMain","symbol_ids":["DllMain"]}

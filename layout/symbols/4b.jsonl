@@ -1,5 +1,5 @@
-{"/rva":149157,"/size":0,"/vaddr":6442600101,"@id":"D3DKMTOutputDuplGetFrameInfo"}
-{"/rva":151685,"/size":0,"/vaddr":6442602629,"@id":"D3DKMTRender"}
-{"/rva":36608,"/size":6,"/vaddr":6442487552,"@id":"EngPaint"}
-{"/rva":27936,"/size":15,"/vaddr":6442478880,"@id":"FillRgn"}
-{"/procedure_size":104,"/rva":66780,"/size":104,"/vaddr":6442517724,"@id":"sub_000104DC"}
+{"/rva":31440,"/size":0,"/vaddr":6442482384,"@id":"FillRgn"}
+{"/rva":18480,"/size":96,"/vaddr":6442469424,"@id":"GetBrushOrgEx_Forwarder"}
+{"/rva":19024,"/size":96,"/vaddr":6442469968,"@id":"GetViewportOrgEx_Forwarder"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsSetWindowExtExPresent"}
+{"/rva":9483,"/size":18,"/vaddr":6442460427,"@id":"__imp_load_CreateFontIndirectW"}

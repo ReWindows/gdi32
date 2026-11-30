@@ -1,10 +1,4 @@
-{"/rva":142745,"/size":0,"/vaddr":6442593689,"@id":"D3DKMTDestroyDevice"}
-{"/rva":145779,"/size":0,"/vaddr":6442596723,"@id":"D3DKMTGetProcessDeviceRemovalSupport"}
-{"/rva":36544,"/size":6,"/vaddr":6442487488,"@id":"EngGradientFill"}
-{"/rva":50656,"/size":6,"/vaddr":6442501600,"@id":"GdiEntry1"}
-{"/rva":50752,"/size":6,"/vaddr":6442501696,"@id":"GdiEntry12"}
-{"/procedure_size":112,"/rva":15744,"/size":112,"/vaddr":6442466688,"@id":"GetStockObject"}
-{"/rva":54208,"/size":6,"/vaddr":6442505152,"@id":"GetStringBitmapA"}
-{"/procedure_size":99,"/rva":23744,"/size":99,"/vaddr":6442474688,"@id":"GetTextExtentPoint32A"}
-{"/rva":35694,"/size":6,"/vaddr":6442486638,"@id":"sub_00008B6E"}
-{"/procedure_size":308,"/rva":70132,"/size":308,"/vaddr":6442521076,"@id":"sub_000111F4"}
+{"/rva":25968,"/size":128,"/vaddr":6442476912,"@id":"GetProcessSessionFonts_Forwarder"}
+{"/rva":15520,"/size":0,"/vaddr":6442466464,"@id":"GetStockObject"}
+{"/rva":74080,"/size":0,"/vaddr":6442525024,"@id":"__imp_GetWorldTransform"}
+{"/rva":10621,"/size":0,"/vaddr":6442461565,"@id":"__tailMerge_ext_ms_win_gdi_metafile_l1_1_0_dll"}

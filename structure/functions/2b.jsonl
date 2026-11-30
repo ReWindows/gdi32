@@ -1,4 +1,2 @@
-{"@id":"EngQueryLocalTime","symbol_ids":["EngQueryLocalTime"]}
-{"@id":"GetMapMode","symbol_ids":["GetMapMode"]}
-{"@id":"GetRegionData","symbol_ids":["GetRegionData"]}
-{"@id":"sub_00011AC0","symbol_ids":["sub_00011AC0"]}
+{"@id":"GetMapMode","symbol_ids":["GetMapMode","GetMapMode_Forwarder"]}
+{"@id":"GetRegionData","symbol_ids":["GetRegionData","GetRegionData_Forwarder"]}

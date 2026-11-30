@@ -1,4 +1,1 @@
-{"@id":"EngComputeGlyphSet","symbol_ids":["EngComputeGlyphSet"]}
-{"@id":"EngCreatePalette","symbol_ids":["EngCreatePalette"]}
-{"@id":"GdiEntry15","symbol_ids":["GdiEntry15"]}
-{"@id":"GetGlyphIndicesA","symbol_ids":["GetGlyphIndicesA"]}
+{"@id":"__imp_load_GetDIBits","symbol_ids":["__imp_load_GetDIBits"]}

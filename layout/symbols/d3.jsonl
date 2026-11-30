@@ -1,5 +1,6 @@
-{"/procedure_size":57,"/rva":27968,"/size":57,"/vaddr":6442478912,"@id":"CreateMetaFileA"}
-{"/rva":143251,"/size":0,"/vaddr":6442594195,"@id":"D3DKMTDestroyProtectedSession"}
-{"/rva":37360,"/size":6,"/vaddr":6442488304,"@id":"STROBJ_bGetAdvanceWidths"}
-{"/procedure_size":68,"/rva":15504,"/size":68,"/vaddr":6442466448,"@id":"SetTextColor"}
-{"/procedure_size":25,"/rva":82249,"/size":25,"/vaddr":6442533193,"@id":"sub_00014149"}
+{"/rva":28272,"/size":0,"/vaddr":6442479216,"@id":"CreateMetaFileA"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsSetDIBColorTablePresent"}
+{"/rva":27536,"/size":0,"/vaddr":6442478480,"@id":"SetTextColor"}
+{"/rva":74592,"/size":0,"/vaddr":6442525536,"@id":"__imp_CreateFontIndirectA"}
+{"/rva":74952,"/size":0,"/vaddr":6442525896,"@id":"__imp_GetEnhMetaFileHeader"}
+{"/rva":53280,"/size":0,"/vaddr":6442504224,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLB"}

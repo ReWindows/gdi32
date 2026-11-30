@@ -1,6 +1,1 @@
-{"@id":"CreateOPMProtectedOutput","symbol_ids":["CreateOPMProtectedOutput"]}
-{"@id":"CreatePolyPolygonRgn","symbol_ids":["CreatePolyPolygonRgn"]}
-{"@id":"DdEntry6","symbol_ids":["DdEntry6"]}
-{"@id":"EngLockSurface","symbol_ids":["EngLockSurface"]}
-{"@id":"GdiGetCharDimensions","symbol_ids":["GdiGetCharDimensions"]}
-{"@id":"sub_00008BBC","symbol_ids":["sub_00008BBC"]}
+{"@id":"__imp_load_CreatePen","symbol_ids":["__imp_load_CreatePen"]}

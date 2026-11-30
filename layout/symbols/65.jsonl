@@ -1,8 +1,6 @@
-{"/rva":139708,"/size":0,"/vaddr":6442590652,"@id":"D3DKMTAcquireSwapChain"}
-{"/rva":36160,"/size":6,"/vaddr":6442487104,"@id":"DDCCIGetCapabilitiesString"}
-{"/rva":44864,"/size":6,"/vaddr":6442495808,"@id":"DeleteColorSpace"}
-{"/rva":36816,"/size":6,"/vaddr":6442487760,"@id":"FONTOBJ_pifi"}
-{"/rva":42688,"/size":6,"/vaddr":6442493632,"@id":"GetWinMetaFileBits"}
-{"/procedure_size":143,"/rva":34732,"/size":143,"/vaddr":6442485676,"@id":"sub_000087AC"}
-{"/procedure_size":243,"/rva":75920,"/size":243,"/vaddr":6442526864,"@id":"sub_00012890"}
-{"/rva":79316,"/size":7,"/vaddr":6442530260,"@id":"sub_000135D4"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"DeleteColorSpace"}
+{"/rva":23456,"/size":128,"/vaddr":6442474400,"@id":"EnumFontFamiliesA_Forwarder"}
+{"/rva":29168,"/size":0,"/vaddr":6442480112,"@id":"GetWinMetaFileBits"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsCreateBitmapPresent"}
+{"/rva":20896,"/size":112,"/vaddr":6442471840,"@id":"SetDIBColorTable_Forwarder"}
+{"/rva":60592,"/size":0,"/vaddr":6442511536,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}

@@ -1,4 +1,1 @@
-{"@id":"CreateHalftonePalette","symbol_ids":["CreateHalftonePalette"]}
-{"@id":"DdEntry51","symbol_ids":["DdEntry51"]}
-{"@id":"DdEntry8","symbol_ids":["DdEntry8"]}
-{"@id":"sub_00011D3C","symbol_ids":["sub_00011D3C"]}
+{"@id":"CreateHalftonePalette","symbol_ids":["CreateHalftonePalette","CreateHalftonePalette_Forwarder"]}

@@ -1,7 +1,6 @@
-{"/rva":148332,"/size":0,"/vaddr":6442599276,"@id":"D3DKMTOpenKeyedMutexFromNtHandle"}
-{"/rva":155502,"/size":0,"/vaddr":6442606446,"@id":"D3DKMTVailPromoteCompositionSurface"}
-{"/rva":47104,"/size":6,"/vaddr":6442498048,"@id":"DdEntry29"}
-{"/rva":49024,"/size":6,"/vaddr":6442499968,"@id":"EngReleaseSemaphore"}
-{"/rva":183256,"/size":0,"/vaddr":6442634200,"@id":"GdiBatchLimit"}
-{"/rva":166305,"/size":0,"/vaddr":6442617249,"@id":"ScriptLayout"}
-{"/procedure_size":197,"/rva":64768,"/size":197,"/vaddr":6442515712,"@id":"sub_0000FD00"}
+{"/rva":44136,"/size":0,"/vaddr":6442495080,"@id":"??_C@_1DG@CMEMBLJF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":16592,"/size":80,"/vaddr":6442467536,"@id":"CreateBitmapIndirect_Forwarder"}
+{"/rva":25440,"/size":144,"/vaddr":6442476384,"@id":"GetGlyphOutlineW_Forwarder"}
+{"/rva":73968,"/size":0,"/vaddr":6442524912,"@id":"__imp_GetDCBrushColor"}
+{"/rva":74288,"/size":0,"/vaddr":6442525232,"@id":"__imp_OffsetViewportOrgEx"}
+{"/rva":41784,"/size":0,"/vaddr":6442492728,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

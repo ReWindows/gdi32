@@ -1,4 +1,2 @@
-{"@id":"DdEntry42","symbol_ids":["DdEntry42"]}
-{"@id":"SetPaletteEntries","symbol_ids":["SetPaletteEntries"]}
-{"@id":"SetWindowOrgEx","symbol_ids":["SetWindowOrgEx"]}
-{"@id":"sub_00010580","symbol_ids":["sub_00010580"]}
+{"@id":"SetWindowOrgEx","symbol_ids":["SetWindowOrgEx","SetWindowOrgEx_Forwarder"]}
+{"@id":"__imp_load_OffsetViewportOrgEx","symbol_ids":["__imp_load_OffsetViewportOrgEx"]}

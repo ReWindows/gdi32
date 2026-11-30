@@ -1,3 +1,2 @@
-{"@id":"DdEntry3","symbol_ids":["DdEntry3"]}
-{"@id":"StretchDIBits","symbol_ids":["StretchDIBits"]}
-{"@id":"sub_0000AA36","symbol_ids":["sub_0000AA36"]}
+{"@id":"StretchDIBits","symbol_ids":["StretchDIBits","StretchDIBits_Forwarder"]}
+{"@id":"__imp_load_CreateDIBPatternBrushPt","symbol_ids":["__imp_load_CreateDIBPatternBrushPt"]}

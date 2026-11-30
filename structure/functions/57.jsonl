@@ -1,5 +1,2 @@
-{"@id":"GdiConvertBitmapV5","symbol_ids":["GdiConvertBitmapV5"]}
-{"@id":"PlgBlt","symbol_ids":["PlgBlt"]}
-{"@id":"sub_00008324","symbol_ids":["sub_00008324"]}
-{"@id":"sub_000140E0","symbol_ids":["sub_000140E0"]}
-{"@id":"vSetPldc","symbol_ids":["vSetPldc"]}
+{"@id":"PlgBlt","symbol_ids":["PlgBlt","PlgBlt_Forwarder"]}
+{"@id":"__imp_load_CreateDCA","symbol_ids":["__imp_load_CreateDCA"]}

@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27616,"/size":99,"@id":"EnumFontFamiliesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31604,"/size":8,"@id":"sub_00007B74"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69824,"/size":98,"@id":"sub_000110C0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71332,"/size":169,"@id":"sub_000116A4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79360,"/size":32,"@id":"sub_00013600"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23456,"/size":128,"@id":"EnumFontFamiliesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10941,"/size":18,"@id":"__imp_load_CreateEnhMetaFileA"}

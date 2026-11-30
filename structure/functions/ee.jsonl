@@ -1,7 +1,2 @@
-{"@id":"FONTOBJ_pQueryGlyphAttrs","symbol_ids":["FONTOBJ_pQueryGlyphAttrs"]}
-{"@id":"GditGetCallerTLStorage","symbol_ids":["GditGetCallerTLStorage"]}
-{"@id":"GetETM","symbol_ids":["GetETM"]}
-{"@id":"GetObjectW","symbol_ids":["GetObjectW"]}
-{"@id":"sub_00007F74","symbol_ids":["sub_00007F74"]}
-{"@id":"sub_0000C3E6","symbol_ids":["sub_0000C3E6"]}
-{"@id":"sub_00011DA8","symbol_ids":["sub_00011DA8"]}
+{"@id":"GetObjectW","symbol_ids":["GetObjectW","GetObjectW_Forwarder"]}
+{"@id":"__imp_load_ChoosePixelFormat","symbol_ids":["__imp_load_ChoosePixelFormat"]}

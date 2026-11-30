@@ -1,8 +1,5 @@
-{"/rva":36000,"/size":6,"/vaddr":6442486944,"@id":"BRUSHOBJ_ulGetBrushColor"}
-{"/rva":146690,"/size":0,"/vaddr":6442597634,"@id":"D3DKMTGetYieldPercentage"}
-{"/rva":153842,"/size":0,"/vaddr":6442604786,"@id":"D3DKMTSignalSynchronizationObject"}
-{"/rva":36912,"/size":6,"/vaddr":6442487856,"@id":"GdiInitSpool"}
-{"/rva":51776,"/size":6,"/vaddr":6442502720,"@id":"GdiIsUMPDSandboxingEnabled"}
-{"/procedure_size":78,"/rva":56192,"/size":78,"/vaddr":6442507136,"@id":"sub_0000DB80"}
-{"/procedure_size":20,"/rva":79332,"/size":20,"/vaddr":6442530276,"@id":"sub_000135E4"}
-{"/procedure_size":29,"/rva":81832,"/size":29,"/vaddr":6442532776,"@id":"sub_00013FA8"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsGetWindowExtExPresent"}
+{"/rva":41928,"/size":0,"/vaddr":6442492872,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":8532,"/size":18,"/vaddr":6442459476,"@id":"__imp_load_CreateDIBSection"}
+{"/rva":7920,"/size":18,"/vaddr":6442458864,"@id":"__imp_load_SetDIBitsToDevice"}
+{"/rva":53120,"/size":0,"/vaddr":6442504064,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLB"}

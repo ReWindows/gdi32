@@ -1,4 +1,4 @@
-{"/rva":165181,"/size":0,"/vaddr":6442616125,"@id":"ScriptCacheGetHeight"}
-{"/procedure_size":219,"/rva":12368,"/size":219,"/vaddr":6442463312,"@id":"SetDIBits"}
-{"/procedure_size":705,"/rva":66068,"/size":705,"/vaddr":6442517012,"@id":"sub_00010214"}
-{"/procedure_size":104,"/rva":79532,"/size":104,"/vaddr":6442530476,"@id":"sub_000136AC"}
+{"/rva":18928,"/size":96,"/vaddr":6442469872,"@id":"GetPixel_Forwarder"}
+{"/rva":16032,"/size":96,"/vaddr":6442466976,"@id":"SelectObject_Forwarder"}
+{"/rva":21216,"/size":0,"/vaddr":6442472160,"@id":"SetDIBits"}
+{"/rva":67288,"/size":0,"/vaddr":6442518232,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_0_dll"}

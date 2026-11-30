@@ -1,8 +1,5 @@
-{"/rva":45696,"/size":6,"/vaddr":6442496640,"@id":"CreateColorSpaceA"}
-{"/rva":46816,"/size":6,"/vaddr":6442497760,"@id":"DdEntry20"}
-{"/rva":36560,"/size":6,"/vaddr":6442487504,"@id":"EngLineTo"}
-{"/rva":52032,"/size":6,"/vaddr":6442502976,"@id":"GdiPrinterThunk"}
-{"/rva":55616,"/size":6,"/vaddr":6442506560,"@id":"SetMapperFlags"}
-{"/procedure_size":119,"/rva":45830,"/size":119,"/vaddr":6442496774,"@id":"sub_0000B306"}
-{"/procedure_size":148,"/rva":74616,"/size":148,"/vaddr":6442525560,"@id":"sub_00012378"}
-{"/procedure_size":200,"/rva":76172,"/size":200,"/vaddr":6442527116,"@id":"sub_0001298C"}
+{"/rva":44448,"/size":0,"/vaddr":6442495392,"@id":"??_C@_1DO@CMEHOFGE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":14288,"/size":80,"/vaddr":6442465232,"@id":"DeleteDC_Forwarder"}
+{"/rva":21216,"/size":160,"/vaddr":6442472160,"@id":"SetDIBits_Forwarder"}
+{"/rva":73864,"/size":0,"/vaddr":6442524808,"@id":"__imp_GetPaletteEntries"}
+{"/rva":5790,"/size":139,"/vaddr":6442456734,"@id":"__imp_load_CreateDCW"}

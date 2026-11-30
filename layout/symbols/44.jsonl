@@ -1,6 +1,2 @@
-{"/rva":45760,"/size":6,"/vaddr":6442496704,"@id":"CreateDCExW"}
-{"/rva":144662,"/size":0,"/vaddr":6442595606,"@id":"D3DKMTGetAllocationPriority"}
-{"/rva":151497,"/size":0,"/vaddr":6442602441,"@id":"D3DKMTReleaseProcessVidPnSourceOwners"}
-{"/rva":48608,"/size":6,"/vaddr":6442499552,"@id":"EngDeletePalette"}
-{"/rva":50944,"/size":6,"/vaddr":6442501888,"@id":"GdiEntry4"}
-{"/procedure_size":69,"/rva":64580,"/size":69,"/vaddr":6442515524,"@id":"sub_0000FC44"}
+{"/rva":14160,"/size":128,"/vaddr":6442465104,"@id":"CreateICW_Forwarder"}
+{"/rva":47356,"/size":0,"/vaddr":6442498300,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_create_l1_1_1_dll"}

@@ -1,5 +1,3 @@
-{"/rva":151356,"/size":0,"/vaddr":6442602300,"@id":"D3DKMTReleaseKeyedMutex"}
-{"/rva":46432,"/size":6,"/vaddr":6442497376,"@id":"DdEntry1"}
-{"/rva":39424,"/size":6,"/vaddr":6442490368,"@id":"GetWindowOrgEx"}
-{"/procedure_size":75,"/rva":29104,"/size":75,"/vaddr":6442480048,"@id":"InvertRgn"}
-{"/procedure_size":30,"/rva":62928,"/size":30,"/vaddr":6442513872,"@id":"sub_0000F5D0"}
+{"/rva":19216,"/size":0,"/vaddr":6442470160,"@id":"GetWindowOrgEx"}
+{"/rva":27296,"/size":80,"/vaddr":6442478240,"@id":"RemoveFontMemResourceEx_Forwarder"}
+{"/rva":74168,"/size":0,"/vaddr":6442525112,"@id":"__imp_PatBlt"}

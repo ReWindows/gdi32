@@ -1,6 +1,5 @@
-{"/rva":139844,"/size":0,"/vaddr":6442590788,"@id":"D3DKMTAdjustFullscreenGamma"}
-{"/rva":150090,"/size":0,"/vaddr":6442601034,"@id":"D3DKMTQueryAdapterInfo"}
-{"/procedure_size":55,"/rva":58880,"/size":55,"/vaddr":6442509824,"@id":"GetEnhMetaFileA"}
-{"/rva":167116,"/size":0,"/vaddr":6442618060,"@id":"ScriptStringGetOrder"}
-{"/procedure_size":146,"/rva":77220,"/size":146,"/vaddr":6442528164,"@id":"sub_00012DA4"}
-{"/procedure_size":6,"/rva":82208,"/size":6,"/vaddr":6442533152,"@id":"sub_00014120"}
+{"/rva":45152,"/size":0,"/vaddr":6442496096,"@id":"??_C@_1EI@GKHBELDE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetEnhMetaFileA"}
+{"/rva":31648,"/size":96,"/vaddr":6442482592,"@id":"GetRegionData_Forwarder"}
+{"/rva":26592,"/size":160,"/vaddr":6442477536,"@id":"GetTextExtentExPointW_Forwarder"}
+{"/rva":75312,"/size":0,"/vaddr":6442526256,"@id":"__imp_EqualRgn"}

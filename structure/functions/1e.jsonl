@@ -1,4 +1,2 @@
-{"@id":"AngleArc","symbol_ids":["AngleArc"]}
-{"@id":"GdiCreateLocalMetaFilePict","symbol_ids":["GdiCreateLocalMetaFilePict"]}
-{"@id":"SetDeviceGammaRamp","symbol_ids":["SetDeviceGammaRamp"]}
-{"@id":"sub_0000785C","symbol_ids":["sub_0000785C"]}
+{"@id":"__imp_load_EnumFontFamiliesA","symbol_ids":["__imp_load_EnumFontFamiliesA"]}
+{"@id":"__imp_load_RealizePalette","symbol_ids":["__imp_load_RealizePalette"]}

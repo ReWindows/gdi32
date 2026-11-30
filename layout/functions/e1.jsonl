@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47552,"/size":6,"@id":"DdEntry41"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19888,"/size":67,"@id":"GetClipBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22288,"/size":75,"@id":"GetTextMetricsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39860,"/size":78,"@id":"sub_00009BB4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72076,"/size":262,"@id":"sub_0001198C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14640,"/size":96,"@id":"GetClipBox"}

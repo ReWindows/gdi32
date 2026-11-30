@@ -1,6 +1,3 @@
-{"@id":"CreateEllipticRgnIndirect","symbol_ids":["CreateEllipticRgnIndirect"]}
-{"@id":"DdEntry28","symbol_ids":["DdEntry28"]}
-{"@id":"DdEntry36","symbol_ids":["DdEntry36"]}
-{"@id":"EngDeletePath","symbol_ids":["EngDeletePath"]}
-{"@id":"GetCharWidthW","symbol_ids":["GetCharWidthW"]}
-{"@id":"GetTextFaceW","symbol_ids":["GetTextFaceW"]}
+{"@id":"GetCharWidthW","symbol_ids":["GetCharWidthW","GetCharWidthW_Forwarder"]}
+{"@id":"GetTextFaceW","symbol_ids":["GetTextFaceW","GetTextFaceW_Forwarder"]}
+{"@id":"__imp_load_SetWindowExtEx","symbol_ids":["__imp_load_SetWindowExtEx"]}

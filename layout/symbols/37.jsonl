@@ -1,2 +1,3 @@
-{"/rva":45600,"/size":6,"/vaddr":6442496544,"@id":"CopyEnhMetaFileW"}
-{"/procedure_size":97,"/rva":58656,"/size":97,"/vaddr":6442509600,"@id":"CreateScalableFontResourceW"}
+{"/rva":73928,"/size":0,"/vaddr":6442524872,"@id":"__imp_GetStockObject"}
+{"/rva":41880,"/size":0,"/vaddr":6442492824,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":54424,"/size":0,"/vaddr":6442505368,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,3 +1,2 @@
-{"@id":"AddFontResourceA","symbol_ids":["AddFontResourceA"]}
-{"@id":"GetProcessSessionFonts","symbol_ids":["GetProcessSessionFonts"]}
-{"@id":"sub_00008288","symbol_ids":["sub_00008288"]}
+{"@id":"GetProcessSessionFonts","symbol_ids":["GetProcessSessionFonts","GetProcessSessionFonts_Forwarder"]}
+{"@id":"__imp_load_SetTextAlign","symbol_ids":["__imp_load_SetTextAlign"]}

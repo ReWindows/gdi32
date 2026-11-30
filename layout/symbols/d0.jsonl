@@ -1,5 +1,4 @@
-{"/rva":152899,"/size":0,"/vaddr":6442603843,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
-{"/rva":51456,"/size":6,"/vaddr":6442502400,"@id":"GdiGetPageCount"}
-{"/rva":44896,"/size":6,"/vaddr":6442495840,"@id":"GetRandomRgn"}
-{"/rva":37536,"/size":6,"/vaddr":6442488480,"@id":"XLATEOBJ_iXlate"}
-{"/procedure_size":326,"/rva":30296,"/size":326,"/vaddr":6442481240,"@id":"sub_00007658"}
+{"/rva":31552,"/size":0,"/vaddr":6442482496,"@id":"GetRandomRgn"}
+{"/rva":32928,"/size":56,"/vaddr":6442483872,"@id":"StartPage_Forwarder"}
+{"/rva":13087,"/size":18,"/vaddr":6442464031,"@id":"__imp_load_CreatePolygonRgn"}
+{"/rva":8334,"/size":18,"/vaddr":6442459278,"@id":"__imp_load_StretchBlt"}

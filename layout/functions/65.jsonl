@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36160,"/size":6,"@id":"DDCCIGetCapabilitiesString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44864,"/size":6,"@id":"DeleteColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36816,"/size":6,"@id":"FONTOBJ_pifi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42688,"/size":6,"@id":"GetWinMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34732,"/size":143,"@id":"sub_000087AC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75920,"/size":243,"@id":"sub_00012890"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79316,"/size":7,"@id":"sub_000135D4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29168,"/size":128,"@id":"GetWinMetaFileBits"}

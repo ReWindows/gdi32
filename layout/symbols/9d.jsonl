@@ -1,4 +1,5 @@
-{"/rva":139912,"/size":0,"/vaddr":6442590856,"@id":"D3DKMTCacheHybridQueryValue"}
-{"/procedure_size":67,"/rva":22768,"/size":67,"/vaddr":6442473712,"@id":"GetCurrentPositionEx"}
-{"/rva":53472,"/size":6,"/vaddr":6442504416,"@id":"GetEnhMetaFileDescriptionW"}
-{"/rva":30628,"/size":121,"/vaddr":6442481572,"@id":"sub_000077A4"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"CreateColorSpaceW_Stub"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetCurrentPositionEx"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsOffsetRgnPresent"}
+{"/rva":75080,"/size":0,"/vaddr":6442526024,"@id":"__imp_EndPath"}
+{"/rva":74832,"/size":0,"/vaddr":6442525776,"@id":"__imp_GetTextColor"}

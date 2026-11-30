@@ -1,6 +1,7 @@
-{"/rva":154656,"/size":0,"/vaddr":6442605600,"@id":"D3DKMTTrimProcessCommitment"}
-{"/rva":36208,"/size":6,"/vaddr":6442487152,"@id":"DDCCIGetVCPFeature"}
-{"/rva":53824,"/size":6,"/vaddr":6442504768,"@id":"GetLogColorSpaceA"}
-{"/rva":55296,"/size":6,"/vaddr":6442506240,"@id":"SetBitmapDimensionEx"}
-{"/procedure_size":177,"/rva":17568,"/size":177,"/vaddr":6442468512,"@id":"StretchBlt"}
-{"/procedure_size":27,"/rva":33848,"/size":27,"/vaddr":6442484792,"@id":"sub_00008438"}
+{"/rva":29072,"/size":96,"/vaddr":6442480016,"@id":"GetMetaFileBitsEx_Forwarder"}
+{"/rva":25776,"/size":96,"/vaddr":6442476720,"@id":"GetOutlineTextMetricsA_Forwarder"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsExtCreateRegionPresent"}
+{"/rva":22448,"/size":0,"/vaddr":6442473392,"@id":"StretchBlt"}
+{"/rva":75048,"/size":0,"/vaddr":6442525992,"@id":"__imp_PlayMetaFile"}
+{"/rva":9766,"/size":18,"/vaddr":6442460710,"@id":"__imp_load_GetFontData"}
+{"/rva":12053,"/size":0,"/vaddr":6442462997,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}

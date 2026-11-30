@@ -1,5 +1,1 @@
-{"@id":"EngDeleteClip","symbol_ids":["EngDeleteClip"]}
-{"@id":"SetLayoutWidth","symbol_ids":["SetLayoutWidth"]}
-{"@id":"SetOPMSigningKeyAndSequenceNumbers","symbol_ids":["SetOPMSigningKeyAndSequenceNumbers"]}
-{"@id":"StartDocW","symbol_ids":["StartDocW"]}
-{"@id":"StartFormPage","symbol_ids":["StartFormPage"]}
+{"@id":"StartDocW","symbol_ids":["StartDocW","StartDocW_Forwarder"]}

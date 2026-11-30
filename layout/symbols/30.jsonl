@@ -1,6 +1,7 @@
-{"/rva":151632,"/size":0,"/vaddr":6442602576,"@id":"D3DKMTRemoveSurfaceFromSwapChain"}
-{"/procedure_size":85,"/rva":21456,"/size":85,"/vaddr":6442472400,"@id":"GetCurrentDpiInfo"}
-{"/procedure_size":68,"/rva":15872,"/size":68,"/vaddr":6442466816,"@id":"SetTextAlign"}
-{"/rva":35682,"/size":6,"/vaddr":6442486626,"@id":"sub_00008B62"}
-{"/procedure_size":74,"/rva":78300,"/size":74,"/vaddr":6442529244,"@id":"sub_000131DC"}
-{"/procedure_size":2,"/rva":82176,"/size":2,"/vaddr":6442533120,"@id":"sub_00014100"}
+{"/rva":30704,"/size":128,"/vaddr":6442481648,"@id":"CombineRgn_Forwarder"}
+{"/rva":23968,"/size":160,"/vaddr":6442474912,"@id":"ExtTextOutA_Forwarder"}
+{"/rva":33024,"/size":48,"/vaddr":6442483968,"@id":"GetCurrentDpiInfo"}
+{"/rva":31552,"/size":96,"/vaddr":6442482496,"@id":"GetRandomRgn_Forwarder"}
+{"/rva":12564,"/size":84,"/vaddr":6442463508,"@id":"IsSetRectRgnPresent"}
+{"/rva":27376,"/size":0,"/vaddr":6442478320,"@id":"SetTextAlign"}
+{"/rva":6257,"/size":18,"/vaddr":6442457201,"@id":"__imp_load_GetObjectA"}

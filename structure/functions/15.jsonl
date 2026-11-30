@@ -1,4 +1,4 @@
-{"@id":"DdEntry54","symbol_ids":["DdEntry54"]}
-{"@id":"EqualRgn","symbol_ids":["EqualRgn"]}
-{"@id":"GetStringBitmapW","symbol_ids":["GetStringBitmapW"]}
-{"@id":"Polyline","symbol_ids":["Polyline"]}
+{"@id":"EqualRgn","symbol_ids":["EqualRgn","EqualRgn_Forwarder"]}
+{"@id":"Polyline","symbol_ids":["Polyline","Polyline_Forwarder"]}
+{"@id":"__imp_load_EqualRgn","symbol_ids":["__imp_load_EqualRgn"]}
+{"@id":"__imp_load_SetTextColor","symbol_ids":["__imp_load_SetTextColor"]}

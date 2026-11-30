@@ -1,6 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24624,"/size":99,"@id":"PolyDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55360,"/size":6,"@id":"SetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55904,"/size":6,"@id":"UnloadNetworkFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34440,"/size":52,"@id":"sub_00008688"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67040,"/size":315,"@id":"sub_000105E0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77656,"/size":442,"@id":"sub_00012F58"}

@@ -1,8 +1,4 @@
-{"@id":"#ordinal1015","symbol_ids":["#ordinal1015"]}
-{"@id":"BeginGdiRendering","symbol_ids":["BeginGdiRendering"]}
-{"@id":"DdEntry30","symbol_ids":["DdEntry30"]}
-{"@id":"DdEntry45","symbol_ids":["DdEntry45"]}
-{"@id":"GetEnhMetaFilePaletteEntries","symbol_ids":["GetEnhMetaFilePaletteEntries"]}
-{"@id":"LpkpInitializeEditControl","symbol_ids":["LpkpInitializeEditControl"]}
-{"@id":"RemoveFontResourceA","symbol_ids":["RemoveFontResourceA"]}
-{"@id":"sub_0000F314","symbol_ids":["sub_0000F314"]}
+{"@id":"BeginGdiRendering","symbol_ids":["BeginGdiRendering","BeginGdiRendering_Forwarder"]}
+{"@id":"GetEnhMetaFilePaletteEntries","symbol_ids":["GetEnhMetaFilePaletteEntries","GetEnhMetaFilePaletteEntries_Forwarder"]}
+{"@id":"__imp_load_CloseEnhMetaFile","symbol_ids":["__imp_load_CloseEnhMetaFile"]}
+{"@id":"__imp_load_GetDIBColorTable","symbol_ids":["__imp_load_GetDIBColorTable"]}

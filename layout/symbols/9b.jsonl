@@ -1,2 +1,4 @@
-{"/rva":36144,"/size":6,"/vaddr":6442487088,"@id":"CreateOPMProtectedOutputs"}
-{"/rva":155709,"/size":0,"/vaddr":6442606653,"@id":"D3DKMTWaitForSynchronizationObject2"}
+{"/rva":74896,"/size":0,"/vaddr":6442525840,"@id":"__imp_DeleteEnhMetaFile"}
+{"/rva":9537,"/size":18,"/vaddr":6442460481,"@id":"__imp_load_CreateFontIndirectA"}
+{"/rva":12780,"/size":0,"/vaddr":6442463724,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_1_dll"}
+{"/rva":49552,"/size":0,"/vaddr":6442500496,"@id":"ext-ms-win-gdi-render-l1-1-0_NULL_THUNK_DATA_DLN"}

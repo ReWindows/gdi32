@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48864,"/size":6,"@id":"EngLoadModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52352,"/size":6,"@id":"GdiStartDocEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55264,"/size":6,"@id":"SetBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57962,"/size":119,"@id":"sub_0000E26A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9946,"/size":18,"@id":"__imp_load_GetKerningPairsA"}

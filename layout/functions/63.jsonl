@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41216,"/size":6,"@id":"GetGlyphIndicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37296,"/size":6,"@id":"PATHOBJ_vEnumStartClipLines"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55488,"/size":6,"@id":"SetFontEnumeration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21360,"/size":83,"@id":"TranslateCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25312,"/size":128,"@id":"GetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27744,"/size":112,"@id":"TranslateCharsetInfo"}

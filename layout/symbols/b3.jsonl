@@ -1,7 +1,7 @@
-{"/rva":43728,"/size":6,"/vaddr":6442494672,"@id":"#ordinal1013"}
-{"/rva":42432,"/size":6,"/vaddr":6442493376,"@id":"CreateMetaFileW"}
-{"/rva":147494,"/size":0,"/vaddr":6442598438,"@id":"D3DKMTNetDispStartMiracastDisplayDevice"}
-{"/rva":39392,"/size":6,"/vaddr":6442490336,"@id":"GetWindowExtEx"}
-{"/procedure_size":99,"/rva":26640,"/size":99,"/vaddr":6442477584,"@id":"PolyPolygon"}
-{"/rva":56128,"/size":6,"/vaddr":6442507072,"@id":"cGetTTFFromFOT"}
-{"/procedure_size":101,"/rva":35832,"/size":101,"/vaddr":6442486776,"@id":"sub_00008BF8"}
+{"/rva":28352,"/size":0,"/vaddr":6442479296,"@id":"CreateMetaFileW"}
+{"/rva":19120,"/size":0,"/vaddr":6442470064,"@id":"GetWindowExtEx"}
+{"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"IsCreateFontWPresent"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsGetBrushOrgExPresent"}
+{"/rva":41792,"/size":0,"/vaddr":6442492736,"@id":"__imp_GetProcessHeap"}
+{"/rva":8262,"/size":18,"/vaddr":6442459206,"@id":"__imp_load_StretchDIBits"}
+{"/rva":41824,"/size":0,"/vaddr":6442492768,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

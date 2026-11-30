@@ -1,6 +1,4 @@
-{"/rva":142174,"/size":0,"/vaddr":6442593118,"@id":"D3DKMTCreateSynchronizationObject"}
-{"/rva":53856,"/size":6,"/vaddr":6442504800,"@id":"GetLogColorSpaceW"}
-{"/procedure_size":65,"/rva":59072,"/size":65,"/vaddr":6442510016,"@id":"GetRasterizerCaps"}
-{"/procedure_size":65,"/rva":26816,"/size":65,"/vaddr":6442477760,"@id":"SelectClipPath"}
-{"/rva":183228,"/size":0,"/vaddr":6442634172,"@id":"gW32PID"}
-{"/rva":33604,"/size":5,"/vaddr":6442484548,"@id":"sub_00008344"}
+{"/rva":10236,"/size":0,"/vaddr":6442461180,"@id":"IsCreateEnhMetaFileWPresent"}
+{"/rva":19520,"/size":96,"/vaddr":6442470464,"@id":"LineTo_Forwarder"}
+{"/rva":15952,"/size":0,"/vaddr":6442466896,"@id":"SelectClipPath"}
+{"/rva":67208,"/size":0,"/vaddr":6442518152,"@id":"__hmod__ext_ms_win_gdi_draw_l1_1_2_dll"}

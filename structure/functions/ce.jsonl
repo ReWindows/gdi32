@@ -1,6 +1,1 @@
-{"@id":"DPtoLP","symbol_ids":["DPtoLP"]}
-{"@id":"DwmCreatedBitmapRemotingOutput","symbol_ids":["DwmCreatedBitmapRemotingOutput"]}
-{"@id":"ScaleWindowExtEx","symbol_ids":["ScaleWindowExtEx"]}
-{"@id":"sub_0000E920","symbol_ids":["sub_0000E920"]}
-{"@id":"sub_00011128","symbol_ids":["sub_00011128"]}
-{"@id":"sub_00014210","symbol_ids":["sub_00014210"]}
+{"@id":"DPtoLP","symbol_ids":["DPtoLP","DPtoLP_Forwarder"]}

@@ -1,7 +1,1 @@
-{"@id":"DDCCIGetCapabilitiesString","symbol_ids":["DDCCIGetCapabilitiesString"]}
-{"@id":"DeleteColorSpace","symbol_ids":["DeleteColorSpace"]}
-{"@id":"FONTOBJ_pifi","symbol_ids":["FONTOBJ_pifi"]}
-{"@id":"GetWinMetaFileBits","symbol_ids":["GetWinMetaFileBits"]}
-{"@id":"sub_000087AC","symbol_ids":["sub_000087AC"]}
-{"@id":"sub_00012890","symbol_ids":["sub_00012890"]}
-{"@id":"sub_000135D4","symbol_ids":["sub_000135D4"]}
+{"@id":"GetWinMetaFileBits","symbol_ids":["GetWinMetaFileBits","GetWinMetaFileBits_Forwarder"]}

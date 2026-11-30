@@ -1,5 +1,7 @@
-{"/rva":144896,"/size":0,"/vaddr":6442595840,"@id":"D3DKMTGetContextInProcessSchedulingPriority"}
-{"/rva":148199,"/size":0,"/vaddr":6442599143,"@id":"D3DKMTOpenKeyedMutex"}
-{"/rva":44880,"/size":6,"/vaddr":6442495824,"@id":"GdiSupportsFontChangeEvent"}
-{"/rva":54016,"/size":6,"/vaddr":6442504960,"@id":"GetNearestColor"}
-{"/procedure_size":119,"/rva":37750,"/size":119,"/vaddr":6442488694,"@id":"sub_00009376"}
+{"/rva":11836,"/size":205,"/vaddr":6442462780,"@id":"IsGetDeviceCapsPresent"}
+{"/rva":20384,"/size":112,"/vaddr":6442471328,"@id":"Polyline_Forwarder"}
+{"/rva":60672,"/size":0,"/vaddr":6442511616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":67376,"/size":0,"/vaddr":6442518320,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":11049,"/size":18,"/vaddr":6442461993,"@id":"__imp_load_GetWinMetaFileBits"}
+{"/rva":6576,"/size":18,"/vaddr":6442457520,"@id":"__imp_load_SelectClipPath"}
+{"/rva":6468,"/size":18,"/vaddr":6442457412,"@id":"__imp_load_SetDCBrushColor"}

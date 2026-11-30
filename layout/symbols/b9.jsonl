@@ -1,4 +1,2 @@
-{"/procedure_size":115,"/rva":17824,"/size":115,"/vaddr":6442468768,"@id":"CreateFontIndirectW"}
-{"/rva":36224,"/size":6,"/vaddr":6442487168,"@id":"DDCCISaveCurrentSettings"}
-{"/rva":37152,"/size":6,"/vaddr":6442488096,"@id":"GetPhysicalMonitors"}
-{"/procedure_size":25,"/rva":75004,"/size":25,"/vaddr":6442525948,"@id":"sub_000124FC"}
+{"/rva":23136,"/size":0,"/vaddr":6442474080,"@id":"CreateFontIndirectW"}
+{"/rva":74528,"/size":0,"/vaddr":6442525472,"@id":"__imp_GetTextFaceA"}

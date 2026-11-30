@@ -1,4 +1,6 @@
-{"/rva":37088,"/size":6,"/vaddr":6442488032,"@id":"GetOPMInformation"}
-{"/rva":164986,"/size":0,"/vaddr":6442615930,"@id":"ScriptApplyLogicalWidth"}
-{"/rva":37472,"/size":6,"/vaddr":6442488416,"@id":"XFORMOBJ_bApplyXform"}
-{"/procedure_size":354,"/rva":13632,"/size":354,"/vaddr":6442464576,"@id":"bCreateDCW"}
+{"/rva":29904,"/size":80,"/vaddr":6442480848,"@id":"FillPath_Forwarder"}
+{"/rva":5260,"/size":84,"/vaddr":6442456204,"@id":"IsDeleteDCPresent"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsExtTextOutAPresent"}
+{"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"IsGetTextExtentPoint32WPresent"}
+{"/rva":47836,"/size":0,"/vaddr":6442498780,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_render_l1_1_0_dll"}
+{"/rva":13171,"/size":0,"/vaddr":6442464115,"@id":"__tailMerge_ext_ms_win_gdi_print_l1_1_0_dll"}

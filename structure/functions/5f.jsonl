@@ -1,6 +1,4 @@
-{"@id":"CreateRectRgn","symbol_ids":["CreateRectRgn"]}
-{"@id":"DDCCIGetTimingReport","symbol_ids":["DDCCIGetTimingReport"]}
-{"@id":"DescribePixelFormat","symbol_ids":["DescribePixelFormat"]}
-{"@id":"ExtFloodFill","symbol_ids":["ExtFloodFill"]}
-{"@id":"sub_00008B00","symbol_ids":["sub_00008B00"]}
-{"@id":"sub_00011AD4","symbol_ids":["sub_00011AD4"]}
+{"@id":"CreateRectRgn","symbol_ids":["CreateRectRgn","CreateRectRgn_Forwarder"]}
+{"@id":"IsCreateRoundRectRgnPresent","symbol_ids":["IsCreateRoundRectRgnPresent","IsGetRandomRgnPresent","IsPtInRegionPresent"]}
+{"@id":"__imp_load_GetWindowExtEx","symbol_ids":["__imp_load_GetWindowExtEx"]}
+{"@id":"__imp_load_LPtoDP","symbol_ids":["__imp_load_LPtoDP"]}

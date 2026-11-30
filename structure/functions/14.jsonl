@@ -1,5 +1,3 @@
-{"@id":"GetBrushAttributes","symbol_ids":["GetBrushAttributes"]}
-{"@id":"GetTextCharset","symbol_ids":["GetTextCharset"]}
-{"@id":"IsValidEnhMetaRecord","symbol_ids":["IsValidEnhMetaRecord"]}
-{"@id":"PolyPolyline","symbol_ids":["PolyPolyline"]}
-{"@id":"sub_0000F2B8","symbol_ids":["sub_0000F2B8"]}
+{"@id":"GetTextCharset","symbol_ids":["GetTextCharset","GetTextCharset_Forwarder"]}
+{"@id":"__imp_load_BeginPath","symbol_ids":["__imp_load_BeginPath"]}
+{"@id":"__imp_load_GetCharWidthA","symbol_ids":["__imp_load_GetCharWidthA"]}

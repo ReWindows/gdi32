@@ -1,6 +1,2 @@
-{"@id":"GdiInitializeLanguagePack","symbol_ids":["GdiInitializeLanguagePack"]}
-{"@id":"GetKerningPairs","symbol_ids":["GetKerningPairs","GetKerningPairsA"]}
-{"@id":"GetTextCharacterExtra","symbol_ids":["GetTextCharacterExtra"]}
-{"@id":"PatBlt","symbol_ids":["PatBlt"]}
-{"@id":"sub_00009886","symbol_ids":["sub_00009886"]}
-{"@id":"sub_000141E0","symbol_ids":["sub_000141E0"]}
+{"@id":"PatBlt","symbol_ids":["PatBlt","PatBlt_Forwarder"]}
+{"@id":"__imp_load_CreateCompatibleDC","symbol_ids":["__imp_load_CreateCompatibleDC"]}

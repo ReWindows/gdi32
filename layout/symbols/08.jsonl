@@ -1,3 +1,5 @@
-{"/procedure_size":57,"/rva":21552,"/size":57,"/vaddr":6442472496,"@id":"CreateBrushIndirect"}
-{"/rva":51200,"/size":6,"/vaddr":6442502144,"@id":"GdiGetBitmapBitsSize"}
-{"/procedure_size":65,"/rva":29024,"/size":65,"/vaddr":6442479968,"@id":"ResizePalette"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"CreateBrushIndirect"}
+{"/rva":12340,"/size":205,"/vaddr":6442463284,"@id":"IsDeleteObjectPresent"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsGdiFlushPresent"}
+{"/rva":11697,"/size":18,"/vaddr":6442462641,"@id":"__imp_load_EndGdiRendering"}
+{"/rva":44288,"/size":0,"/vaddr":6442495232,"@id":"__sz_ext_ms_win_gdi_font_l1_1_3_dll"}

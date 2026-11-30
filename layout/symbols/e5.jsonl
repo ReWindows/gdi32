@@ -1,4 +1,4 @@
-{"/rva":152181,"/size":0,"/vaddr":6442603125,"@id":"D3DKMTSetDisplayMode"}
-{"/rva":36832,"/size":6,"/vaddr":6442487776,"@id":"FONTOBJ_pvTrueTypeFontFile"}
-{"/rva":165109,"/size":0,"/vaddr":6442616053,"@id":"ScriptCPtoX"}
-{"/procedure_size":119,"/rva":42068,"/size":119,"/vaddr":6442493012,"@id":"sub_0000A454"}
+{"/rva":5260,"/size":0,"/vaddr":6442456204,"@id":"IsCreateCompatibleDCPresent"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsGetObjectTypePresent"}
+{"/rva":45056,"/size":0,"/vaddr":6442496000,"@id":"__sz_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":6130,"/size":0,"/vaddr":6442457074,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}

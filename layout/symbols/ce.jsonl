@@ -1,6 +1,2 @@
-{"/procedure_size":83,"/rva":21904,"/size":83,"/vaddr":6442472848,"@id":"DPtoLP"}
-{"/rva":48320,"/size":6,"/vaddr":6442499264,"@id":"DwmCreatedBitmapRemotingOutput"}
-{"/rva":55104,"/size":6,"/vaddr":6442506048,"@id":"ScaleWindowExtEx"}
-{"/procedure_size":76,"/rva":59680,"/size":76,"/vaddr":6442510624,"@id":"sub_0000E920"}
-{"/procedure_size":198,"/rva":69928,"/size":198,"/vaddr":6442520872,"@id":"sub_00011128"}
-{"/procedure_size":52,"/rva":82448,"/size":52,"/vaddr":6442533392,"@id":"sub_00014210"}
+{"/rva":17520,"/size":0,"/vaddr":6442468464,"@id":"DPtoLP"}
+{"/rva":73952,"/size":0,"/vaddr":6442524896,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLA"}

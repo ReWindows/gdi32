@@ -1,5 +1,6 @@
-{"/rva":46048,"/size":6,"/vaddr":6442496992,"@id":"CreateFontIndirectExA"}
-{"/rva":50080,"/size":6,"/vaddr":6442501024,"@id":"GdiCreateLocalEnhMetaFile"}
-{"/rva":52928,"/size":6,"/vaddr":6442503872,"@id":"GetCharABCWidthsFloatI"}
-{"/rva":53792,"/size":6,"/vaddr":6442504736,"@id":"GetICMProfileW"}
-{"/procedure_size":138,"/rva":23600,"/size":138,"/vaddr":6442474544,"@id":"GetTextExtentExPointA"}
+{"/rva":15792,"/size":80,"/vaddr":6442466736,"@id":"RestoreDC_Forwarder"}
+{"/rva":21376,"/size":80,"/vaddr":6442472320,"@id":"SetGraphicsMode_Forwarder"}
+{"/rva":27536,"/size":80,"/vaddr":6442478480,"@id":"SetTextColor_Forwarder"}
+{"/rva":67360,"/size":0,"/vaddr":6442518304,"@id":"__hmod__ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
+{"/rva":75040,"/size":0,"/vaddr":6442525984,"@id":"__imp_GetEnhMetaFileW"}
+{"/rva":10108,"/size":18,"/vaddr":6442461052,"@id":"__imp_load_GetTextExtentExPointW"}

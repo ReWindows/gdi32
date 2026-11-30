@@ -1,3 +1,5 @@
-{"/rva":148260,"/size":0,"/vaddr":6442599204,"@id":"D3DKMTOpenKeyedMutex2"}
-{"/rva":151755,"/size":0,"/vaddr":6442602699,"@id":"D3DKMTReserveGpuVirtualAddress"}
-{"/rva":41248,"/size":6,"/vaddr":6442492192,"@id":"GetKerningPairsW"}
+{"/rva":24400,"/size":112,"/vaddr":6442475344,"@id":"GetCharWidth32A_Forwarder"}
+{"/rva":25680,"/size":0,"/vaddr":6442476624,"@id":"GetKerningPairsW"}
+{"/rva":41960,"/size":0,"/vaddr":6442492904,"@id":"__castguard_check_failure_os_handled_fptr"}
+{"/rva":11175,"/size":21,"/vaddr":6442462119,"@id":"__imp_load_CloseMetaFile"}
+{"/rva":41984,"/size":0,"/vaddr":6442492928,"@id":"__xi_a"}

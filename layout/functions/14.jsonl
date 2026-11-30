@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":52832,"/size":6,"@id":"GetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41344,"/size":6,"@id":"GetTextCharset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54400,"/size":6,"@id":"IsValidEnhMetaRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54784,"/size":6,"@id":"PolyPolyline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62136,"/size":37,"@id":"sub_0000F2B8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26288,"/size":64,"@id":"GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11455,"/size":18,"@id":"__imp_load_BeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9411,"/size":18,"@id":"__imp_load_GetCharWidthA"}

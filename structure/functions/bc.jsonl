@@ -1,3 +1,1 @@
-{"@id":"GdiConvertDC","symbol_ids":["GdiConvertDC"]}
-{"@id":"RectInRegion","symbol_ids":["RectInRegion"]}
-{"@id":"sub_0000F518","symbol_ids":["sub_0000F518"]}
+{"@id":"RectInRegion","symbol_ids":["RectInRegion","RectInRegion_Forwarder"]}

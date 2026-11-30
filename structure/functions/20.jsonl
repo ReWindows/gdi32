@@ -1,5 +1,2 @@
-{"@id":"DdEntry11","symbol_ids":["DdEntry11"]}
-{"@id":"GdiConvertPalette","symbol_ids":["GdiConvertPalette"]}
-{"@id":"GetTextColor","symbol_ids":["GetTextColor"]}
-{"@id":"STROBJ_dwGetCodePage","symbol_ids":["STROBJ_dwGetCodePage"]}
-{"@id":"sub_0000EC60","symbol_ids":["sub_0000EC60"]}
+{"@id":"GetTextColor","symbol_ids":["GetTextColor","GetTextColor_Forwarder"]}
+{"@id":"__imp_load_GetFontFileInfo","symbol_ids":["__imp_load_GetFontFileInfo"]}

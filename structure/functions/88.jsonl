@@ -1,6 +1,1 @@
-{"@id":"#ordinal1003","symbol_ids":["#ordinal1003"]}
-{"@id":"DdEntry39","symbol_ids":["DdEntry39"]}
-{"@id":"GdiCleanCacheDC","symbol_ids":["GdiCleanCacheDC"]}
-{"@id":"GetObjectType","symbol_ids":["GetObjectType"]}
-{"@id":"sub_0000E974","symbol_ids":["sub_0000E974"]}
-{"@id":"sub_00012784","symbol_ids":["sub_00012784"]}
+{"@id":"GetObjectType","symbol_ids":["GetObjectType","GetObjectType_Forwarder"]}

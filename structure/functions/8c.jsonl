@@ -1,5 +1,1 @@
-{"@id":"CreateFontIndirectExA","symbol_ids":["CreateFontIndirectExA"]}
-{"@id":"GdiCreateLocalEnhMetaFile","symbol_ids":["GdiCreateLocalEnhMetaFile"]}
-{"@id":"GetCharABCWidthsFloatI","symbol_ids":["GetCharABCWidthsFloatI"]}
-{"@id":"GetICMProfileW","symbol_ids":["GetICMProfileW"]}
-{"@id":"GetTextExtentExPointA","symbol_ids":["GetTextExtentExPointA"]}
+{"@id":"__imp_load_GetTextExtentExPointW","symbol_ids":["__imp_load_GetTextExtentExPointW"]}

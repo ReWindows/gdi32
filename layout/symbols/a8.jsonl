@@ -1,7 +1,5 @@
-{"/rva":49728,"/size":6,"/vaddr":6442500672,"@id":"GdiConvertAndCheckDC"}
-{"/procedure_size":305,"/rva":12848,"/size":305,"/vaddr":6442463792,"@id":"GdiReleaseDC"}
-{"/rva":54048,"/size":6,"/vaddr":6442504992,"@id":"GetPath"}
-{"/rva":37488,"/size":6,"/vaddr":6442488432,"@id":"XFORMOBJ_iGetXform"}
-{"/procedure_size":41,"/rva":62180,"/size":41,"/vaddr":6442513124,"@id":"sub_0000F2E4"}
-{"/procedure_size":250,"/rva":76964,"/size":250,"/vaddr":6442527908,"@id":"sub_00012CA4"}
-{"/procedure_size":42,"/rva":78252,"/size":42,"/vaddr":6442529196,"@id":"sub_000131AC"}
+{"/rva":44320,"/size":0,"/vaddr":6442495264,"@id":"??_C@_1DO@IGEOCNOP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":31840,"/size":128,"/vaddr":6442482784,"@id":"IntersectClipRect_Forwarder"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsSetMapModePresent"}
+{"/rva":74072,"/size":0,"/vaddr":6442525016,"@id":"__imp_CreateDIBSection"}
+{"/rva":10748,"/size":18,"/vaddr":6442461692,"@id":"__imp_load_GetMetaFileBitsEx"}

@@ -1,3 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37088,"/size":6,"@id":"GetOPMInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37472,"/size":6,"@id":"XFORMOBJ_bApplyXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13632,"/size":354,"@id":"bCreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8808,"/size":84,"@id":"IsExtTextOutAPresent"}

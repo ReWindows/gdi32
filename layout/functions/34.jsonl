@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15952,"/size":283,"@id":"BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50406,"/size":119,"@id":"sub_0000C4E6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70768,"/size":210,"@id":"sub_00011470"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79808,"/size":184,"@id":"sub_000137C0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16320,"/size":176,"@id":"BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7758,"/size":18,"@id":"__imp_load_CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6293,"/size":139,"@id":"__imp_load_GetCurrentObject"}

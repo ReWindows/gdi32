@@ -1,8 +1,2 @@
-{"@id":"DdEntry19","symbol_ids":["DdEntry19"]}
-{"@id":"GdiArtificialDecrementDriver","symbol_ids":["GdiArtificialDecrementDriver"]}
-{"@id":"GdiDeleteSpoolFileHandle","symbol_ids":["GdiDeleteSpoolFileHandle"]}
-{"@id":"RestoreDC","symbol_ids":["RestoreDC"]}
-{"@id":"SetViewportExtEx","symbol_ids":["SetViewportExtEx"]}
-{"@id":"sub_00003370","symbol_ids":["sub_00003370"]}
-{"@id":"sub_000096A6","symbol_ids":["sub_000096A6"]}
-{"@id":"sub_00013400","symbol_ids":["sub_00013400"]}
+{"@id":"RestoreDC","symbol_ids":["RestoreDC","RestoreDC_Forwarder"]}
+{"@id":"SetViewportExtEx","symbol_ids":["SetViewportExtEx","SetViewportExtEx_Forwarder"]}

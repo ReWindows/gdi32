@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36112,"/size":6,"@id":"CreateBitmapFromDxSurface2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46368,"/size":6,"@id":"CreateSessionMappedDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73400,"/size":559,"@id":"sub_00011EB8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79408,"/size":29,"@id":"sub_00013630"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30160,"/size":144,"@id":"CreateBitmapFromDxSurface2"}

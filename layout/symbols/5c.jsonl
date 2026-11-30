@@ -1,4 +1,5 @@
-{"/rva":152587,"/size":0,"/vaddr":6442603531,"@id":"D3DKMTSetMemoryBudgetTarget"}
-{"/rva":36512,"/size":6,"/vaddr":6442487456,"@id":"EngEraseSurface"}
-{"/procedure_size":155,"/rva":29936,"/size":155,"/vaddr":6442480880,"@id":"Pie"}
-{"/procedure_size":240,"/rva":79068,"/size":240,"/vaddr":6442530012,"@id":"sub_000134DC"}
+{"/rva":30928,"/size":80,"/vaddr":6442481872,"@id":"CreateRectRgnIndirect_Forwarder"}
+{"/rva":6860,"/size":0,"/vaddr":6442457804,"@id":"IsSetPixelFormatPresent"}
+{"/rva":74520,"/size":0,"/vaddr":6442525464,"@id":"__imp_GetTextMetricsW"}
+{"/rva":12943,"/size":18,"/vaddr":6442463887,"@id":"__imp_load_RectInRegion"}
+{"/rva":48376,"/size":0,"/vaddr":6442499320,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLN"}

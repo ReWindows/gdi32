@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28432,"/size":52,"@id":"CreateBitmapIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51648,"/size":6,"@id":"GdiIsMetaFileDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55424,"/size":6,"@id":"SetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43734,"/size":119,"@id":"sub_0000AAD6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16592,"/size":80,"@id":"CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5241,"/size":19,"@id":"__imp_load_RectVisible"}

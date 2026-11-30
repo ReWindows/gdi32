@@ -1,4 +1,1 @@
-{"@id":"STROBJ_bEnum","symbol_ids":["STROBJ_bEnum"]}
-{"@id":"SetDIBitsToDevice","symbol_ids":["SetDIBitsToDevice"]}
-{"@id":"sub_0000DBD4","symbol_ids":["sub_0000DBD4"]}
-{"@id":"sub_0000FF6C","symbol_ids":["sub_0000FF6C"]}
+{"@id":"SetDIBitsToDevice","symbol_ids":["SetDIBitsToDevice","SetDIBitsToDevice_Forwarder"]}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48000,"/size":6,"@id":"DdEntry54"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18384,"/size":139,"@id":"EqualRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37168,"/size":6,"@id":"GetStringBitmapW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23488,"/size":96,"@id":"Polyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31248,"/size":96,"@id":"EqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20384,"/size":112,"@id":"Polyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13069,"/size":18,"@id":"__imp_load_EqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9784,"/size":18,"@id":"__imp_load_SetTextColor"}

@@ -1,4 +1,4 @@
-{"/rva":145101,"/size":0,"/vaddr":6442596045,"@id":"D3DKMTGetDeviceState"}
-{"/rva":51360,"/size":6,"/vaddr":6442502304,"@id":"GdiGetLocalBrush"}
-{"/rva":41120,"/size":6,"/vaddr":6442492064,"@id":"GetFontFileData"}
-{"/procedure_size":798,"/rva":69020,"/size":798,"/vaddr":6442519964,"@id":"sub_00010D9C"}
+{"/rva":30544,"/size":80,"/vaddr":6442481488,"@id":"GetDeviceCaps_Forwarder"}
+{"/rva":24864,"/size":0,"/vaddr":6442475808,"@id":"GetFontFileData"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsSetBkModePresent"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"SetROP2_Stub"}

@@ -1,8 +1,4 @@
-{"/rva":143394,"/size":0,"/vaddr":6442594338,"@id":"D3DKMTDestroyTrackedWorkload"}
-{"/rva":46496,"/size":6,"/vaddr":6442497440,"@id":"DdEntry11"}
-{"/rva":49984,"/size":6,"/vaddr":6442500928,"@id":"GdiConvertPalette"}
-{"/procedure_size":57,"/rva":21728,"/size":57,"/vaddr":6442472672,"@id":"GetTextColor"}
-{"/rva":37376,"/size":6,"/vaddr":6442488320,"@id":"STROBJ_dwGetCodePage"}
-{"/rva":166883,"/size":0,"/vaddr":6442617827,"@id":"ScriptStringCPtoX"}
-{"/rva":167764,"/size":0,"/vaddr":6442618708,"@id":"ScriptXtoCP"}
-{"/procedure_size":169,"/rva":60512,"/size":169,"/vaddr":6442511456,"@id":"sub_0000EC60"}
+{"/rva":22944,"/size":112,"/vaddr":6442473888,"@id":"AddFontMemResourceEx_Forwarder"}
+{"/rva":26352,"/size":0,"/vaddr":6442477296,"@id":"GetTextColor"}
+{"/rva":74816,"/size":0,"/vaddr":6442525760,"@id":"__imp_GetProcessSessionFonts"}
+{"/rva":10162,"/size":18,"/vaddr":6442461106,"@id":"__imp_load_GetFontFileInfo"}

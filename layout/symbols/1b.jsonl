@@ -1,4 +1,1 @@
-{"/rva":48864,"/size":6,"/vaddr":6442499808,"@id":"EngLoadModule"}
-{"/rva":52352,"/size":6,"/vaddr":6442503296,"@id":"GdiStartDocEMF"}
-{"/rva":55264,"/size":6,"/vaddr":6442506208,"@id":"SetBitmapAttributes"}
-{"/procedure_size":119,"/rva":57962,"/size":119,"/vaddr":6442508906,"@id":"sub_0000E26A"}
+{"/rva":9946,"/size":18,"/vaddr":6442460890,"@id":"__imp_load_GetKerningPairsA"}

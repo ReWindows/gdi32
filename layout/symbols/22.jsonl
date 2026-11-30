@@ -1,9 +1,5 @@
-{"/rva":150507,"/size":0,"/vaddr":6442601451,"@id":"D3DKMTQueryProtectedSessionInfoFromNtHandle"}
-{"/rva":150958,"/size":0,"/vaddr":6442601902,"@id":"D3DKMTQueryVidPnExclusiveOwnership"}
-{"/rva":154728,"/size":0,"/vaddr":6442605672,"@id":"D3DKMTUnOrderedPresentSwapChain"}
-{"/rva":47008,"/size":6,"/vaddr":6442497952,"@id":"DdEntry26"}
-{"/rva":36304,"/size":6,"/vaddr":6442487248,"@id":"DdQueryVisRgnUniqueness"}
-{"/procedure_size":94,"/rva":25712,"/size":94,"/vaddr":6442476656,"@id":"GetMetaFileBitsEx"}
-{"/procedure_size":23,"/rva":30976,"/size":23,"/vaddr":6442481920,"@id":"sub_00007900"}
-{"/procedure_size":21,"/rva":32752,"/size":21,"/vaddr":6442483696,"@id":"sub_00007FF0"}
-{"/rva":35670,"/size":6,"/vaddr":6442486614,"@id":"sub_00008B56"}
+{"/rva":29072,"/size":0,"/vaddr":6442480016,"@id":"GetMetaFileBitsEx"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsCreateDIBitmapPresent"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsCreateRectRgnIndirectPresent"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsSetBkColorPresent"}
+{"/rva":5205,"/size":18,"/vaddr":6442456149,"@id":"__imp_load_ExcludeClipRect"}

@@ -1,4 +1,1 @@
-{"/rva":36176,"/size":6,"/vaddr":6442487120,"@id":"DDCCIGetCapabilitiesStringLength"}
-{"/rva":49600,"/size":6,"/vaddr":6442500544,"@id":"GdiAddInitialFonts"}
-{"/rva":53920,"/size":6,"/vaddr":6442504864,"@id":"GetMetaFileW"}
-{"/procedure_size":86,"/rva":70984,"/size":86,"/vaddr":6442521928,"@id":"sub_00011548"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetMetaFileW"}

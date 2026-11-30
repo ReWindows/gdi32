@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36096,"/size":6,"@id":"CreateBitmapFromDxSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50144,"/size":6,"@id":"GdiCurrentProcessSplWow64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59328,"/size":67,"@id":"StartDocA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81032,"/size":135,"@id":"sub_00013C88"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32768,"/size":80,"@id":"StartDocA"}

@@ -1,8 +1,3 @@
-{"/rva":43920,"/size":6,"/vaddr":6442494864,"@id":"#ordinal1003"}
-{"/rva":143993,"/size":0,"/vaddr":6442594937,"@id":"D3DKMTDuplicateHandle"}
-{"/rva":153019,"/size":0,"/vaddr":6442603963,"@id":"D3DKMTSetQueuedLimit"}
-{"/rva":47456,"/size":6,"/vaddr":6442498400,"@id":"DdEntry39"}
-{"/rva":49664,"/size":6,"/vaddr":6442500608,"@id":"GdiCleanCacheDC"}
-{"/procedure_size":115,"/rva":15168,"/size":115,"/vaddr":6442466112,"@id":"GetObjectType"}
-{"/rva":59764,"/size":10,"/vaddr":6442510708,"@id":"sub_0000E974"}
-{"/procedure_size":260,"/rva":75652,"/size":260,"/vaddr":6442526596,"@id":"sub_00012784"}
+{"/rva":14448,"/size":80,"/vaddr":6442465392,"@id":"CreatePalette_Forwarder"}
+{"/rva":15232,"/size":0,"/vaddr":6442466176,"@id":"GetObjectType"}
+{"/rva":74336,"/size":0,"/vaddr":6442525280,"@id":"__imp_GetWindowOrgEx"}

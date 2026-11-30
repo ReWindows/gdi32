@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7328,"/size":119,"@id":"DeleteObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50880,"/size":6,"@id":"GdiEntry2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53280,"/size":6,"@id":"GetDCDpiScaleValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35742,"/size":6,"@id":"sub_00008B9E"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30624,"/size":80,"@id":"DeleteObject"}

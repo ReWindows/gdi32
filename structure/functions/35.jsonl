@@ -1,7 +1,1 @@
-{"@id":"GdiPlayJournal","symbol_ids":["GdiPlayJournal"]}
-{"@id":"GetEnhMetaFileDescriptionA","symbol_ids":["GetEnhMetaFileDescriptionA"]}
-{"@id":"PtVisible","symbol_ids":["PtVisible"]}
-{"@id":"sub_00008410","symbol_ids":["sub_00008410"]}
-{"@id":"sub_0000EB50","symbol_ids":["sub_0000EB50"]}
-{"@id":"sub_00012494","symbol_ids":["sub_00012494"]}
-{"@id":"sub_0001251C","symbol_ids":["sub_0001251C"]}
+{"@id":"__imp_load_GetGlyphIndicesW","symbol_ids":["__imp_load_GetGlyphIndicesW"]}

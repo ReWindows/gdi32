@@ -1,4 +1,1 @@
-{"@id":"DeleteObject","symbol_ids":["DeleteObject"]}
-{"@id":"GdiEntry2","symbol_ids":["GdiEntry2"]}
-{"@id":"GetDCDpiScaleValue","symbol_ids":["GetDCDpiScaleValue"]}
-{"@id":"sub_00008B9E","symbol_ids":["sub_00008B9E"]}
+{"@id":"DeleteObject","symbol_ids":["DeleteObject","DeleteObject_Forwarder"]}

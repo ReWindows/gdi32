@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44112,"/size":6,"@id":"#ordinal1002"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37248,"/size":6,"@id":"PATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26112,"/size":96,"@id":"PolylineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31400,"/size":37,"@id":"sub_00007AA8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62792,"/size":31,"@id":"sub_0000F548"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76380,"/size":100,"@id":"sub_00012A5C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11715,"/size":18,"@id":"__imp_load_CreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6504,"/size":18,"@id":"__imp_load_CreatePalette"}

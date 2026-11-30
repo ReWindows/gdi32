@@ -1,6 +1,2 @@
-{"@id":"DdEntry16","symbol_ids":["DdEntry16"]}
-{"@id":"GdiSwapBuffers","symbol_ids":["GdiSwapBuffers"]}
-{"@id":"SetMetaFileBitsEx","symbol_ids":["SetMetaFileBitsEx"]}
-{"@id":"sub_00007B50","symbol_ids":["sub_00007B50"]}
-{"@id":"sub_0000EAC0","symbol_ids":["sub_0000EAC0"]}
-{"@id":"sub_00012EE0","symbol_ids":["sub_00012EE0"]}
+{"@id":"SetMetaFileBitsEx","symbol_ids":["SetMetaFileBitsEx","SetMetaFileBitsEx_Forwarder"]}
+{"@id":"__imp_load_GetTextExtentPointW","symbol_ids":["__imp_load_GetTextExtentPointW"]}

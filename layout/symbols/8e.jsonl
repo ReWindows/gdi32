@@ -1,3 +1,5 @@
-{"/procedure_size":57,"/rva":25456,"/size":57,"/vaddr":6442476400,"@id":"DeleteEnhMetaFile"}
-{"/procedure_size":169,"/rva":17088,"/size":169,"/vaddr":6442468032,"@id":"GetTextExtentPoint32W"}
-{"/procedure_size":186,"/rva":63996,"/size":186,"/vaddr":6442514940,"@id":"sub_0000F9FC"}
+{"/rva":28432,"/size":0,"/vaddr":6442479376,"@id":"DeleteEnhMetaFile"}
+{"/rva":14992,"/size":80,"/vaddr":6442465936,"@id":"GetLayout_Forwarder"}
+{"/rva":26752,"/size":0,"/vaddr":6442477696,"@id":"GetTextExtentPoint32W"}
+{"/rva":60712,"/size":0,"/vaddr":6442511656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":73808,"/size":0,"/vaddr":6442524752,"@id":"__imp_CreateDCA"}

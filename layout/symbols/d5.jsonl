@@ -1,5 +1,7 @@
-{"/rva":23952,"/size":14,"/vaddr":6442474896,"@id":"#ordinal1016"}
-{"/rva":155307,"/size":0,"/vaddr":6442606251,"@id":"D3DKMTUpdateTrackedWorkload"}
-{"/rva":49568,"/size":6,"/vaddr":6442500512,"@id":"GdiAddGlsRecord"}
-{"/procedure_size":97,"/rva":22384,"/size":97,"/vaddr":6442473328,"@id":"SetWindowExtEx"}
-{"/procedure_size":187,"/rva":81176,"/size":187,"/vaddr":6442532120,"@id":"sub_00013D18"}
+{"/rva":27008,"/size":96,"/vaddr":6442477952,"@id":"GetTextFaceA_Forwarder"}
+{"/rva":22128,"/size":0,"/vaddr":6442473072,"@id":"SetWindowExtEx"}
+{"/rva":4404,"/size":276,"/vaddr":6442455348,"@id":"__DllMainCRTStartup"}
+{"/rva":67400,"/size":0,"/vaddr":6442518344,"@id":"__hmod__ext_ms_win_gdi_print_l1_1_0_dll"}
+{"/rva":73984,"/size":0,"/vaddr":6442524928,"@id":"__imp_EnumObjects"}
+{"/rva":73920,"/size":0,"/vaddr":6442524864,"@id":"__imp_GetSystemPaletteEntries"}
+{"/rva":73832,"/size":0,"/vaddr":6442524776,"@id":"__imp_SelectObject"}

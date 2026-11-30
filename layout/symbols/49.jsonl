@@ -1,7 +1,6 @@
-{"/rva":143586,"/size":0,"/vaddr":6442594530,"@id":"D3DKMTDispMgrSourceOperation"}
-{"/rva":36528,"/size":6,"/vaddr":6442487472,"@id":"EngFillPath"}
-{"/rva":36848,"/size":6,"/vaddr":6442487792,"@id":"FONTOBJ_pxoGetXform"}
-{"/procedure_size":67,"/rva":17376,"/size":67,"/vaddr":6442468320,"@id":"GetClipRgn"}
-{"/rva":37056,"/size":6,"/vaddr":6442488000,"@id":"GetFontUnicodeRanges"}
-{"/procedure_size":364,"/rva":33920,"/size":364,"/vaddr":6442484864,"@id":"sub_00008480"}
-{"/rva":79648,"/size":3,"/vaddr":6442530592,"@id":"sub_00013720"}
+{"/rva":13632,"/size":0,"/vaddr":6442464576,"@id":"GetClipRgn"}
+{"/rva":25216,"/size":0,"/vaddr":6442476160,"@id":"GetFontUnicodeRanges"}
+{"/rva":8724,"/size":84,"/vaddr":6442459668,"@id":"IsTranslateCharsetInfoPresent"}
+{"/rva":42028,"/size":0,"/vaddr":6442492972,"@id":"__guard_fids_table"}
+{"/rva":74616,"/size":0,"/vaddr":6442525560,"@id":"__imp_GetGlyphOutlineW"}
+{"/rva":6432,"/size":18,"/vaddr":6442457376,"@id":"__imp_load_EnumObjects"}

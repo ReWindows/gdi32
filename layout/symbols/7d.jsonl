@@ -1,9 +1,8 @@
-{"/rva":141146,"/size":0,"/vaddr":6442592090,"@id":"D3DKMTCreateContext"}
-{"/rva":145165,"/size":0,"/vaddr":6442596109,"@id":"D3DKMTGetDisplayModeList"}
-{"/rva":149630,"/size":0,"/vaddr":6442600574,"@id":"D3DKMTPinResources"}
-{"/rva":151895,"/size":0,"/vaddr":6442602839,"@id":"D3DKMTResizeRingBuffer"}
-{"/rva":151963,"/size":0,"/vaddr":6442602907,"@id":"D3DKMTSetAllocationPriority"}
-{"/rva":52224,"/size":6,"/vaddr":6442503168,"@id":"GdiSetAttrs"}
-{"/procedure_size":55,"/rva":25520,"/size":55,"/vaddr":6442476464,"@id":"StrokePath"}
-{"/rva":4464,"/size":12,"/vaddr":6442455408,"@id":"sub_00001170"}
-{"/rva":35820,"/size":6,"/vaddr":6442486764,"@id":"sub_00008BEC"}
+{"/rva":28432,"/size":80,"/vaddr":6442479376,"@id":"DeleteEnhMetaFile_Forwarder"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetGlyphOutlineWPresent"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"StrokePath"}
+{"/rva":27616,"/size":128,"/vaddr":6442478560,"@id":"TextOutW_Forwarder"}
+{"/rva":75392,"/size":0,"/vaddr":6442526336,"@id":"__imp_CreateRoundRectRgn"}
+{"/rva":75088,"/size":0,"/vaddr":6442526032,"@id":"__imp_PathToRegion"}
+{"/rva":11401,"/size":18,"/vaddr":6442462345,"@id":"__imp_load_CloseFigure"}
+{"/rva":41736,"/size":0,"/vaddr":6442492680,"@id":"api-ms-win-core-crt-l2-1-0_NULL_THUNK_DATA"}

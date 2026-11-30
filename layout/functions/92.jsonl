@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46432,"/size":6,"@id":"DdEntry1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39424,"/size":6,"@id":"GetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29104,"/size":75,"@id":"InvertRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62928,"/size":30,"@id":"sub_0000F5D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19216,"/size":96,"@id":"GetWindowOrgEx"}

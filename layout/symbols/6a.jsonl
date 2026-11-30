@@ -1,5 +1,1 @@
-{"/rva":155944,"/size":0,"/vaddr":6442606888,"@id":"D3DKMTWaitForVerticalBlankEvent"}
-{"/rva":37328,"/size":6,"/vaddr":6442488272,"@id":"STROBJ_bEnum"}
-{"/procedure_size":304,"/rva":10784,"/size":304,"/vaddr":6442461728,"@id":"SetDIBitsToDevice"}
-{"/procedure_size":78,"/rva":56276,"/size":78,"/vaddr":6442507220,"@id":"sub_0000DBD4"}
-{"/procedure_size":62,"/rva":65388,"/size":62,"/vaddr":6442516332,"@id":"sub_0000FF6C"}
+{"/rva":21008,"/size":0,"/vaddr":6442471952,"@id":"SetDIBitsToDevice"}

@@ -1,6 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":43728,"/size":6,"@id":"#ordinal1013"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42432,"/size":6,"@id":"CreateMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39392,"/size":6,"@id":"GetWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26640,"/size":99,"@id":"PolyPolygon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56128,"/size":6,"@id":"cGetTTFFromFOT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35832,"/size":101,"@id":"sub_00008BF8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28352,"/size":80,"@id":"CreateMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19120,"/size":96,"@id":"GetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8262,"/size":18,"@id":"__imp_load_StretchDIBits"}

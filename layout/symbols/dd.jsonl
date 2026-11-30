@@ -1,8 +1,7 @@
-{"/rva":44112,"/size":6,"/vaddr":6442495056,"@id":"#ordinal1002"}
-{"/rva":148473,"/size":0,"/vaddr":6442599417,"@id":"D3DKMTOpenNtHandleFromName"}
-{"/rva":153084,"/size":0,"/vaddr":6442604028,"@id":"D3DKMTSetStablePowerState"}
-{"/rva":37248,"/size":6,"/vaddr":6442488192,"@id":"PATHOBJ_bEnum"}
-{"/procedure_size":96,"/rva":26112,"/size":96,"/vaddr":6442477056,"@id":"PolylineTo"}
-{"/procedure_size":37,"/rva":31400,"/size":37,"/vaddr":6442482344,"@id":"sub_00007AA8"}
-{"/procedure_size":31,"/rva":62792,"/size":31,"/vaddr":6442513736,"@id":"sub_0000F548"}
-{"/procedure_size":100,"/rva":76380,"/size":100,"/vaddr":6442527324,"@id":"sub_00012A5C"}
+{"/rva":24288,"/size":112,"/vaddr":6442475232,"@id":"GetCharABCWidthsW_Forwarder"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetTextExtentExPointWPresent"}
+{"/rva":22448,"/size":192,"/vaddr":6442473392,"@id":"StretchBlt_Forwarder"}
+{"/rva":11715,"/size":18,"/vaddr":6442462659,"@id":"__imp_load_CreateBitmapFromDxSurface2"}
+{"/rva":6504,"/size":18,"/vaddr":6442457448,"@id":"__imp_load_CreatePalette"}
+{"/rva":41752,"/size":0,"/vaddr":6442492696,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":54456,"/size":0,"/vaddr":6442505400,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}

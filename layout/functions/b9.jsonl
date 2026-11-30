@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17824,"/size":115,"@id":"CreateFontIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36224,"/size":6,"@id":"DDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37152,"/size":6,"@id":"GetPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75004,"/size":25,"@id":"sub_000124FC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23136,"/size":80,"@id":"CreateFontIndirectW"}

@@ -1,4 +1,1 @@
-{"@id":"GetLogColorSpaceW","symbol_ids":["GetLogColorSpaceW"]}
-{"@id":"GetRasterizerCaps","symbol_ids":["GetRasterizerCaps"]}
-{"@id":"SelectClipPath","symbol_ids":["SelectClipPath"]}
-{"@id":"sub_00008344","symbol_ids":["sub_00008344"]}
+{"@id":"SelectClipPath","symbol_ids":["SelectClipPath","SelectClipPath_Forwarder"]}

@@ -1,3 +1,3 @@
-{"/rva":47136,"/size":6,"/vaddr":6442498080,"@id":"DdEntry3"}
-{"/procedure_size":211,"/rva":18896,"/size":211,"/vaddr":6442469840,"@id":"StretchDIBits"}
-{"/procedure_size":119,"/rva":43574,"/size":119,"/vaddr":6442494518,"@id":"sub_0000AA36"}
+{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"StretchDIBits"}
+{"/rva":74120,"/size":0,"/vaddr":6442525064,"@id":"__imp_CreateSolidBrush"}
+{"/rva":8154,"/size":18,"/vaddr":6442459098,"@id":"__imp_load_CreateDIBPatternBrushPt"}

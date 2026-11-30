@@ -1,7 +1,4 @@
-{"/rva":142688,"/size":0,"/vaddr":6442593632,"@id":"D3DKMTDestroyDCFromMemory"}
-{"/procedure_size":119,"/rva":7328,"/size":119,"/vaddr":6442458272,"@id":"DeleteObject"}
-{"/rva":50880,"/size":6,"/vaddr":6442501824,"@id":"GdiEntry2"}
-{"/rva":53280,"/size":6,"/vaddr":6442504224,"@id":"GetDCDpiScaleValue"}
-{"/rva":163448,"/size":0,"/vaddr":6442614392,"@id":"LpkGetTextExtentExPoint"}
-{"/rva":166605,"/size":0,"/vaddr":6442617549,"@id":"ScriptRecordDigitSubstitution"}
-{"/rva":35742,"/size":6,"/vaddr":6442486686,"@id":"sub_00008B9E"}
+{"/rva":30624,"/size":0,"/vaddr":6442481568,"@id":"DeleteObject"}
+{"/rva":5968,"/size":0,"/vaddr":6442456912,"@id":"IsGetNearestPaletteIndexPresent"}
+{"/rva":74912,"/size":0,"/vaddr":6442525856,"@id":"__imp_GetEnhMetaFileBits"}
+{"/rva":74504,"/size":0,"/vaddr":6442525448,"@id":"ext-ms-win-gdi-draw-l1-1-3_NULL_THUNK_DATA_DLA"}

@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":49216,"/size":6,"@id":"EnumICMProfilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52480,"/size":6,"@id":"GdiTrackHDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52736,"/size":6,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11196,"/size":205,"@id":"IsBeginPathPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12319,"/size":21,"@id":"__imp_load_DeleteObject"}

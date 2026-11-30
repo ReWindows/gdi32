@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47008,"/size":6,"@id":"DdEntry26"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36304,"/size":6,"@id":"DdQueryVisRgnUniqueness"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25712,"/size":94,"@id":"GetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30976,"/size":23,"@id":"sub_00007900"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32752,"/size":21,"@id":"sub_00007FF0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35670,"/size":6,"@id":"sub_00008B56"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29072,"/size":96,"@id":"GetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5205,"/size":18,"@id":"__imp_load_ExcludeClipRect"}

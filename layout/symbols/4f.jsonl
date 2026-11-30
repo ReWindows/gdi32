@@ -1,3 +1,7 @@
-{"/procedure_size":55,"/rva":58352,"/size":55,"/vaddr":6442509296,"@id":"AddFontResourceA"}
-{"/rva":41312,"/size":6,"/vaddr":6442492256,"@id":"GetProcessSessionFonts"}
-{"/procedure_size":36,"/rva":33416,"/size":36,"/vaddr":6442484360,"@id":"sub_00008288"}
+{"/rva":25968,"/size":0,"/vaddr":6442476912,"@id":"GetProcessSessionFonts"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsLineToPresent"}
+{"/rva":41760,"/size":0,"/vaddr":6442492704,"@id":"__imp_ResolveDelayLoadedAPI"}
+{"/rva":73904,"/size":0,"/vaddr":6442524848,"@id":"__imp_SelectPalette"}
+{"/rva":74304,"/size":0,"/vaddr":6442525248,"@id":"__imp_SetBkColor"}
+{"/rva":74640,"/size":0,"/vaddr":6442525584,"@id":"__imp_SetTextAlign"}
+{"/rva":9429,"/size":18,"/vaddr":6442460373,"@id":"__imp_load_SetTextAlign"}

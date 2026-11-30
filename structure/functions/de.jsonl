@@ -1,5 +1,2 @@
-{"@id":"CLIPOBJ_ppoGetPath","symbol_ids":["CLIPOBJ_ppoGetPath"]}
-{"@id":"EngQueryEMFInfo","symbol_ids":["EngQueryEMFInfo"]}
-{"@id":"GetEnhMetaFileW","symbol_ids":["GetEnhMetaFileW"]}
-{"@id":"GetFontData","symbol_ids":["GetFontData"]}
-{"@id":"sub_00011330","symbol_ids":["sub_00011330"]}
+{"@id":"GetEnhMetaFileW","symbol_ids":["GetEnhMetaFileW","GetEnhMetaFileW_Forwarder"]}
+{"@id":"GetFontData","symbol_ids":["GetFontData","GetFontData_Forwarder"]}

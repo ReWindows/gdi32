@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45312,"/size":6,"@id":"CancelDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52608,"/size":6,"@id":"GditPopCallerInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37408,"/size":6,"@id":"ScaleRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65872,"/size":107,"@id":"sub_00010150"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80912,"/size":113,"@id":"sub_00013C10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13298,"/size":18,"@id":"__imp_load_EndPage"}

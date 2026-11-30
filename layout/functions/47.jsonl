@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47776,"/size":6,"@id":"DdEntry48"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23856,"/size":81,"@id":"GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55968,"/size":6,"@id":"UpdateICMRegKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4288,"/size":99,"@id":"sub_000010C0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31288,"/size":54,"@id":"sub_00007A38"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31648,"/size":29,"@id":"sub_00007BA0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8586,"/size":18,"@id":"__imp_load_BitBlt"}

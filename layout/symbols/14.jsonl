@@ -1,6 +1,5 @@
-{"/rva":52832,"/size":6,"/vaddr":6442503776,"@id":"GetBrushAttributes"}
-{"/rva":41344,"/size":6,"/vaddr":6442492288,"@id":"GetTextCharset"}
-{"/rva":54400,"/size":6,"/vaddr":6442505344,"@id":"IsValidEnhMetaRecord"}
-{"/rva":163656,"/size":0,"/vaddr":6442614600,"@id":"LpkPresent"}
-{"/rva":54784,"/size":6,"/vaddr":6442505728,"@id":"PolyPolyline"}
-{"/procedure_size":37,"/rva":62136,"/size":37,"/vaddr":6442513080,"@id":"sub_0000F2B8"}
+{"/rva":16800,"/size":96,"/vaddr":6442467744,"@id":"CreateCompatibleBitmap_Forwarder"}
+{"/rva":31120,"/size":128,"/vaddr":6442482064,"@id":"CreateRoundRectRgn_Forwarder"}
+{"/rva":26288,"/size":0,"/vaddr":6442477232,"@id":"GetTextCharset"}
+{"/rva":11455,"/size":18,"/vaddr":6442462399,"@id":"__imp_load_BeginPath"}
+{"/rva":9411,"/size":18,"/vaddr":6442460355,"@id":"__imp_load_GetCharWidthA"}

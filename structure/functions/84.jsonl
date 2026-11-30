@@ -1,7 +1,3 @@
-{"@id":"CreateICA","symbol_ids":["CreateICA"]}
-{"@id":"GdiLoadType1Fonts","symbol_ids":["GdiLoadType1Fonts"]}
-{"@id":"sub_00007BD0","symbol_ids":["sub_00007BD0"]}
-{"@id":"sub_00008844","symbol_ids":["sub_00008844"]}
-{"@id":"sub_00008BB0","symbol_ids":["sub_00008BB0"]}
-{"@id":"sub_0000FC30","symbol_ids":["sub_0000FC30"]}
-{"@id":"sub_00013118","symbol_ids":["sub_00013118"]}
+{"@id":"__imp_load_CreateRectRgn","symbol_ids":["__imp_load_CreateRectRgn"]}
+{"@id":"__imp_load_GetMapMode","symbol_ids":["__imp_load_GetMapMode"]}
+{"@id":"__imp_load_GetTextFaceW","symbol_ids":["__imp_load_GetTextFaceW"]}

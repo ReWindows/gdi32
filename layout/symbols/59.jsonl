@@ -1,2 +1,3 @@
-{"/rva":153494,"/size":0,"/vaddr":6442604438,"@id":"D3DKMTSetVidPnSourceOwner2"}
-{"/rva":166821,"/size":0,"/vaddr":6442617765,"@id":"ScriptStringAnalyse"}
+{"/rva":24736,"/size":128,"/vaddr":6442475680,"@id":"GetFontData_Forwarder"}
+{"/rva":41688,"/size":0,"/vaddr":6442492632,"@id":"__imp_ApiSetQueryApiSetPresence"}
+{"/rva":75328,"/size":0,"/vaddr":6442526272,"@id":"__imp_CombineRgn"}

@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":49728,"/size":6,"@id":"GdiConvertAndCheckDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12848,"/size":305,"@id":"GdiReleaseDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54048,"/size":6,"@id":"GetPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37488,"/size":6,"@id":"XFORMOBJ_iGetXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62180,"/size":41,"@id":"sub_0000F2E4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76964,"/size":250,"@id":"sub_00012CA4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78252,"/size":42,"@id":"sub_000131AC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10748,"/size":18,"@id":"__imp_load_GetMetaFileBitsEx"}

@@ -1,3 +1,5 @@
-{"/procedure_size":88,"/rva":12272,"/size":88,"/vaddr":6442463216,"@id":"D3DKMTOpenAdapterFromHdc"}
-{"/rva":150581,"/size":0,"/vaddr":6442601525,"@id":"D3DKMTQueryProtectedSessionStatus"}
-{"/procedure_size":78,"/rva":43496,"/size":78,"/vaddr":6442494440,"@id":"sub_0000A9E8"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"AbortDoc_Stub"}
+{"/rva":67256,"/size":0,"/vaddr":6442518200,"@id":"__hmod__ext_ms_win_gdi_font_l1_1_3_dll"}
+{"/rva":74664,"/size":0,"/vaddr":6442525608,"@id":"__imp_GetCharWidthA"}
+{"/rva":74544,"/size":0,"/vaddr":6442525488,"@id":"__imp_GetFontFileInfo"}
+{"/rva":9501,"/size":18,"/vaddr":6442460445,"@id":"__imp_load_RemoveFontMemResourceEx"}

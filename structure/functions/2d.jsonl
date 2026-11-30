@@ -1,5 +1,2 @@
-{"@id":"CreateDCW","symbol_ids":["CreateDCW"]}
-{"@id":"GdiQueryFonts","symbol_ids":["GdiQueryFonts"]}
-{"@id":"hGetPEBHandle","symbol_ids":["hGetPEBHandle"]}
-{"@id":"sub_00008058","symbol_ids":["sub_00008058"]}
-{"@id":"sub_000125E0","symbol_ids":["sub_000125E0"]}
+{"@id":"CreateDCW","symbol_ids":["CreateDCW","CreateDCW_Forwarder"]}
+{"@id":"__imp_load_SetMapMode","symbol_ids":["__imp_load_SetMapMode"]}

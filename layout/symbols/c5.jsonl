@@ -1,7 +1,6 @@
-{"/rva":43984,"/size":6,"/vaddr":6442494928,"@id":"#ordinal1007"}
-{"/rva":151559,"/size":0,"/vaddr":6442602503,"@id":"D3DKMTReleaseSwapChain"}
-{"/rva":154781,"/size":0,"/vaddr":6442605725,"@id":"D3DKMTUnlock"}
-{"/rva":36624,"/size":6,"/vaddr":6442487568,"@id":"EngPlgBlt"}
-{"/rva":49696,"/size":6,"/vaddr":6442500640,"@id":"GdiConsoleTextOut"}
-{"/rva":51104,"/size":6,"/vaddr":6442502048,"@id":"GdiEntry9"}
-{"/procedure_size":124,"/rva":62400,"/size":124,"/vaddr":6442513344,"@id":"sub_0000F3C0"}
+{"/rva":23216,"/size":240,"/vaddr":6442474160,"@id":"CreateFontW_Forwarder"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"CreateHatchBrush_Stub"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsMoveToExPresent"}
+{"/rva":74224,"/size":0,"/vaddr":6442525168,"@id":"__imp_DPtoLP"}
+{"/rva":74232,"/size":0,"/vaddr":6442525176,"@id":"__imp_GetBkColor"}
+{"/rva":49472,"/size":0,"/vaddr":6442500416,"@id":"ext-ms-win-gdi-path-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -1,5 +1,5 @@
-{"/rva":141332,"/size":0,"/vaddr":6442592276,"@id":"D3DKMTCreateDevice"}
-{"/rva":152663,"/size":0,"/vaddr":6442603607,"@id":"D3DKMTSetMonitorColorSpaceTransform"}
-{"/rva":36352,"/size":6,"/vaddr":6442487296,"@id":"EnableEUDC"}
-{"/rva":41280,"/size":6,"/vaddr":6442492224,"@id":"GetOutlineTextMetricsW"}
-{"/rva":35718,"/size":6,"/vaddr":6442486662,"@id":"sub_00008B86"}
+{"/rva":25872,"/size":0,"/vaddr":6442476816,"@id":"GetOutlineTextMetricsW"}
+{"/rva":11196,"/size":0,"/vaddr":6442462140,"@id":"IsCloseFigurePresent"}
+{"/rva":5929,"/size":18,"/vaddr":6442456873,"@id":"__imp_load_CreateICW"}
+{"/rva":10018,"/size":18,"/vaddr":6442460962,"@id":"__imp_load_GetFontFileData"}
+{"/rva":7794,"/size":18,"/vaddr":6442458738,"@id":"__imp_load_SetStretchBltMode"}

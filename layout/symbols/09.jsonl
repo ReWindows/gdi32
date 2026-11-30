@@ -1,5 +1,6 @@
-{"/rva":36096,"/size":6,"/vaddr":6442487040,"@id":"CreateBitmapFromDxSurface"}
-{"/rva":143864,"/size":0,"/vaddr":6442594808,"@id":"D3DKMTDisplayMuxSwitchPrepare"}
-{"/rva":50144,"/size":6,"/vaddr":6442501088,"@id":"GdiCurrentProcessSplWow64"}
-{"/procedure_size":67,"/rva":59328,"/size":67,"/vaddr":6442510272,"@id":"StartDocA"}
-{"/procedure_size":135,"/rva":81032,"/size":135,"/vaddr":6442531976,"@id":"sub_00013C88"}
+{"/rva":43432,"/size":0,"/vaddr":6442494376,"@id":"??_C@_1DC@IJIHOACG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":43728,"/size":0,"/vaddr":6442494672,"@id":"??_C@_1DG@IAOPIGDN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":32768,"/size":0,"/vaddr":6442483712,"@id":"StartDocA"}
+{"/rva":41872,"/size":0,"/vaddr":6442492816,"@id":"__imp_GetTickCount"}
+{"/rva":74888,"/size":0,"/vaddr":6442525832,"@id":"__imp_SetEnhMetaFileBits"}
+{"/rva":74160,"/size":0,"/vaddr":6442525104,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLA"}

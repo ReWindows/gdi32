@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45440,"/size":6,"@id":"ClearBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4176,"/size":95,"@id":"sub_00001050"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31152,"/size":65,"@id":"sub_000079B0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60320,"/size":93,"@id":"sub_0000EBA0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7511,"/size":18,"@id":"__imp_load_SetPixelFormat"}

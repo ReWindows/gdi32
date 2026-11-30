@@ -1,5 +1,4 @@
-{"/procedure_size":55,"/rva":19824,"/size":55,"/vaddr":6442470768,"@id":"CreateSolidBrush"}
-{"/rva":154429,"/size":0,"/vaddr":6442605373,"@id":"D3DKMTSubmitPresentToHwQueue"}
-{"/rva":53248,"/size":6,"/vaddr":6442504192,"@id":"GetColorSpace"}
-{"/procedure_size":81,"/rva":19520,"/size":81,"/vaddr":6442470464,"@id":"GetObjectA"}
-{"/rva":54944,"/size":6,"/vaddr":6442505888,"@id":"RemoveFontResourceExA"}
+{"/rva":17440,"/size":0,"/vaddr":6442468384,"@id":"CreateSolidBrush"}
+{"/rva":15136,"/size":0,"/vaddr":6442466080,"@id":"GetObjectA"}
+{"/rva":10404,"/size":0,"/vaddr":6442461348,"@id":"IsDeleteEnhMetaFilePresent"}
+{"/rva":6450,"/size":18,"/vaddr":6442457394,"@id":"__imp_load_RestoreDC"}

@@ -1,8 +1,1 @@
-{"@id":"DdEntry53","symbol_ids":["DdEntry53"]}
-{"@id":"GetOPMRandomNumber","symbol_ids":["GetOPMRandomNumber"]}
-{"@id":"GetPhysicalMonitorFromTargetInternal","symbol_ids":["GetPhysicalMonitorFromTargetInternal"]}
-{"@id":"GetTextCharsetInfo","symbol_ids":["GetTextCharsetInfo"]}
-{"@id":"SetRelAbs","symbol_ids":["SetRelAbs"]}
-{"@id":"sub_0000795C","symbol_ids":["sub_0000795C"]}
-{"@id":"sub_00007B84","symbol_ids":["sub_00007B84"]}
-{"@id":"sub_0000F630","symbol_ids":["sub_0000F630"]}
+{"@id":"GetTextCharsetInfo","symbol_ids":["GetTextCharsetInfo","GetTextCharsetInfo_Forwarder"]}

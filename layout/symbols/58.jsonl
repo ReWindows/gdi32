@@ -1,4 +1,2 @@
-{"/rva":142930,"/size":0,"/vaddr":6442593874,"@id":"D3DKMTDestroyHwQueue"}
-{"/procedure_size":52,"/rva":29616,"/size":52,"/vaddr":6442480560,"@id":"EndDoc"}
-{"/procedure_size":119,"/rva":58101,"/size":119,"/vaddr":6442509045,"@id":"sub_0000E2F5"}
-{"/rva":78592,"/size":45,"/vaddr":6442529536,"@id":"sub_00013300"}
+{"/rva":32640,"/size":0,"/vaddr":6442483584,"@id":"EndDoc"}
+{"/rva":19408,"/size":112,"/vaddr":6442470352,"@id":"LPtoDP_Forwarder"}

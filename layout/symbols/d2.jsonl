@@ -1,7 +1,6 @@
-{"/rva":40544,"/size":6,"/vaddr":6442491488,"@id":"AddFontMemResourceEx"}
-{"/rva":141658,"/size":0,"/vaddr":6442592602,"@id":"D3DKMTCreateKeyedMutex"}
-{"/rva":48832,"/size":6,"/vaddr":6442499776,"@id":"EngGetPrinterDataFileName"}
-{"/rva":44832,"/size":6,"/vaddr":6442495776,"@id":"ModerncoreGdiInit"}
-{"/rva":39488,"/size":6,"/vaddr":6442490432,"@id":"OffsetViewportOrgEx"}
-{"/procedure_size":61,"/rva":21280,"/size":61,"/vaddr":6442472224,"@id":"sub_00005320"}
-{"/rva":35808,"/size":6,"/vaddr":6442486752,"@id":"sub_00008BE0"}
+{"/rva":22944,"/size":0,"/vaddr":6442473888,"@id":"AddFontMemResourceEx"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetGlyphIndicesWPresent"}
+{"/rva":19728,"/size":0,"/vaddr":6442470672,"@id":"OffsetViewportOrgEx"}
+{"/rva":73960,"/size":0,"/vaddr":6442524904,"@id":"__imp_CreateHalftonePalette"}
+{"/rva":8046,"/size":18,"/vaddr":6442458990,"@id":"__imp_load_CreatePatternBrush"}
+{"/rva":8352,"/size":18,"/vaddr":6442459296,"@id":"__imp_load_SetGraphicsMode"}

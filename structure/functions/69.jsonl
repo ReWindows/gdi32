@@ -1,6 +1,1 @@
-{"@id":"#ordinal1008","symbol_ids":["#ordinal1008"]}
-{"@id":"EngTextOut","symbol_ids":["EngTextOut"]}
-{"@id":"GdiGetSpoolMessage","symbol_ids":["GdiGetSpoolMessage"]}
-{"@id":"GetBrushOrgEx","symbol_ids":["GetBrushOrgEx"]}
-{"@id":"GetGlyphOutlineWow","symbol_ids":["GetGlyphOutlineWow"]}
-{"@id":"sub_0000E386","symbol_ids":["sub_0000E386"]}
+{"@id":"GetBrushOrgEx","symbol_ids":["GetBrushOrgEx","GetBrushOrgEx_Forwarder"]}

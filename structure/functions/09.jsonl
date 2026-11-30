@@ -1,4 +1,1 @@
-{"@id":"CreateBitmapFromDxSurface","symbol_ids":["CreateBitmapFromDxSurface"]}
-{"@id":"GdiCurrentProcessSplWow64","symbol_ids":["GdiCurrentProcessSplWow64"]}
-{"@id":"StartDocA","symbol_ids":["StartDocA"]}
-{"@id":"sub_00013C88","symbol_ids":["sub_00013C88"]}
+{"@id":"StartDocA","symbol_ids":["StartDocA","StartDocA_Forwarder"]}

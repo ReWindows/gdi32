@@ -1,7 +1,5 @@
-{"/rva":45632,"/size":6,"/vaddr":6442496576,"@id":"CopyMetaFileA"}
-{"/rva":53440,"/size":6,"/vaddr":6442504384,"@id":"GetEUDCTimeStampExW"}
-{"/rva":53760,"/size":6,"/vaddr":6442504704,"@id":"GetICMProfileA"}
-{"/rva":54368,"/size":6,"/vaddr":6442505312,"@id":"GetViewportExtEx"}
-{"/rva":165908,"/size":0,"/vaddr":6442616852,"@id":"ScriptGetLogicalWidths"}
-{"/rva":55744,"/size":6,"/vaddr":6442506688,"@id":"SetTextJustification"}
-{"/procedure_size":119,"/rva":40550,"/size":119,"/vaddr":6442491494,"@id":"sub_00009E66"}
+{"/rva":29664,"/size":80,"/vaddr":6442480608,"@id":"BeginPath_Forwarder"}
+{"/rva":26288,"/size":64,"/vaddr":6442477232,"@id":"GetTextCharset_Forwarder"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetViewportExtEx"}
+{"/rva":11473,"/size":19,"/vaddr":6442462417,"@id":"__imp_load_FillPath"}
+{"/rva":6684,"/size":18,"/vaddr":6442457628,"@id":"__imp_load_GetPaletteEntries"}

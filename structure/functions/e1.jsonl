@@ -1,5 +1,1 @@
-{"@id":"DdEntry41","symbol_ids":["DdEntry41"]}
-{"@id":"GetClipBox","symbol_ids":["GetClipBox"]}
-{"@id":"GetTextMetricsA","symbol_ids":["GetTextMetricsA"]}
-{"@id":"sub_00009BB4","symbol_ids":["sub_00009BB4"]}
-{"@id":"sub_0001198C","symbol_ids":["sub_0001198C"]}
+{"@id":"GetClipBox","symbol_ids":["GetClipBox","GetClipBox_Forwarder"]}

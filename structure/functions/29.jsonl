@@ -1,5 +1,1 @@
-{"@id":"ArcTo","symbol_ids":["ArcTo"]}
-{"@id":"EngUnicodeToMultiByteN","symbol_ids":["EngUnicodeToMultiByteN"]}
-{"@id":"GetCharacterPlacementW","symbol_ids":["GetCharacterPlacementW"]}
-{"@id":"GetRelAbs","symbol_ids":["GetRelAbs"]}
-{"@id":"sub_00015010","symbol_ids":["sub_00015010"]}
+{"@id":"IsBitBltPresent","symbol_ids":["IsBitBltPresent","IsCreateBitmapPresent","IsCreateCompatibleBitmapPresent","IsCreateDIBSectionPresent","IsCreateSolidBrushPresent","IsGdiFlushPresent","IsGetBitmapBitsPresent","IsGetDIBitsPresent","IsGetWorldTransformPresent","IsLineToPresent","IsMoveToExPresent","IsPolyBezierToPresent","IsSetDIBitsPresent","IsSetGraphicsModePresent","IsSetLayoutPresent","IsSetWorldTransformPresent","IsStretchBltPresent","IsStretchDIBitsPresent"]}

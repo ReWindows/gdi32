@@ -1,2 +1,4 @@
-{"/rva":143655,"/size":0,"/vaddr":6442594599,"@id":"D3DKMTDispMgrTargetOperation"}
-{"/rva":155426,"/size":0,"/vaddr":6442606370,"@id":"D3DKMTVailDisconnect"}
+{"/rva":23056,"/size":80,"/vaddr":6442474000,"@id":"CreateFontIndirectA_Forwarder"}
+{"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"IsGetTextExtentPointWPresent"}
+{"/rva":11570,"/size":0,"/vaddr":6442462514,"@id":"__tailMerge_ext_ms_win_gdi_render_l1_1_0_dll"}
+{"/rva":12192,"/size":0,"/vaddr":6442463136,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}

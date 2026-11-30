@@ -1,2 +1,2 @@
-{"/rva":51040,"/size":6,"/vaddr":6442501984,"@id":"GdiEntry7"}
-{"/rva":165471,"/size":0,"/vaddr":6442616415,"@id":"ScriptGetFontFeatureTags"}
+{"/rva":74768,"/size":0,"/vaddr":6442525712,"@id":"__imp_CreateFontW"}
+{"/rva":11274,"/size":0,"/vaddr":6442462218,"@id":"__tailMerge_ext_ms_win_gdi_path_l1_1_0_dll"}

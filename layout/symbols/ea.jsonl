@@ -1,5 +1,8 @@
-{"/procedure_size":52,"/rva":28432,"/size":52,"/vaddr":6442479376,"@id":"CreateBitmapIndirect"}
-{"/rva":140710,"/size":0,"/vaddr":6442591654,"@id":"D3DKMTCheckVidPnExclusiveOwnership"}
-{"/rva":51648,"/size":6,"/vaddr":6442502592,"@id":"GdiIsMetaFileDC"}
-{"/rva":55424,"/size":6,"/vaddr":6442506368,"@id":"SetColorSpace"}
-{"/procedure_size":119,"/rva":43734,"/size":119,"/vaddr":6442494678,"@id":"sub_0000AAD6"}
+{"/rva":16592,"/size":0,"/vaddr":6442467536,"@id":"CreateBitmapIndirect"}
+{"/rva":14640,"/size":96,"/vaddr":6442465584,"@id":"GetClipBox_Forwarder"}
+{"/rva":13336,"/size":84,"/vaddr":6442464280,"@id":"IsStartPagePresent"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"SetColorSpace"}
+{"/rva":47388,"/size":0,"/vaddr":6442498332,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":67392,"/size":0,"/vaddr":6442518336,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_1_dll"}
+{"/rva":74848,"/size":0,"/vaddr":6442525792,"@id":"__imp_SetTextCharacterExtra"}
+{"/rva":5241,"/size":19,"/vaddr":6442456185,"@id":"__imp_load_RectVisible"}

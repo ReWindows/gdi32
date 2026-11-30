@@ -1,3 +1,7 @@
-{"/rva":153769,"/size":0,"/vaddr":6442604713,"@id":"D3DKMTSharedPrimaryUnLockNotification"}
-{"/rva":47808,"/size":6,"/vaddr":6442498752,"@id":"DdEntry49"}
-{"/rva":49248,"/size":6,"/vaddr":6442500192,"@id":"EudcLoadLinkW"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsGetStockObjectPresent"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsSetDIBitsPresent"}
+{"/rva":47772,"/size":0,"/vaddr":6442498716,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_metafile_l1_1_1_dll"}
+{"/rva":9519,"/size":18,"/vaddr":6442460463,"@id":"__imp_load_GetGlyphOutlineW"}
+{"/rva":9555,"/size":139,"/vaddr":6442460499,"@id":"__imp_load_GetTextColor"}
+{"/rva":65600,"/size":0,"/vaddr":6442516544,"@id":"__security_cookie_complement"}
+{"/rva":73784,"/size":0,"/vaddr":6442524728,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLA"}

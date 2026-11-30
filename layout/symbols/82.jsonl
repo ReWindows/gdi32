@@ -1,5 +1,3 @@
-{"/procedure_size":57,"/rva":30112,"/size":57,"/vaddr":6442481056,"@id":"CreateHalftonePalette"}
-{"/rva":142562,"/size":0,"/vaddr":6442593506,"@id":"D3DKMTDestroyAllocation2"}
-{"/rva":47904,"/size":6,"/vaddr":6442498848,"@id":"DdEntry51"}
-{"/rva":48160,"/size":6,"/vaddr":6442499104,"@id":"DdEntry8"}
-{"/procedure_size":101,"/rva":73020,"/size":101,"/vaddr":6442523964,"@id":"sub_00011D3C"}
+{"/rva":14368,"/size":0,"/vaddr":6442465312,"@id":"CreateHalftonePalette"}
+{"/rva":19952,"/size":128,"/vaddr":6442470896,"@id":"PatBlt_Forwarder"}
+{"/rva":32432,"/size":80,"/vaddr":6442483376,"@id":"SetPolyFillMode_Forwarder"}

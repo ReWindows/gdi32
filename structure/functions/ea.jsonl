@@ -1,4 +1,2 @@
-{"@id":"CreateBitmapIndirect","symbol_ids":["CreateBitmapIndirect"]}
-{"@id":"GdiIsMetaFileDC","symbol_ids":["GdiIsMetaFileDC"]}
-{"@id":"SetColorSpace","symbol_ids":["SetColorSpace"]}
-{"@id":"sub_0000AAD6","symbol_ids":["sub_0000AAD6"]}
+{"@id":"CreateBitmapIndirect","symbol_ids":["CreateBitmapIndirect","CreateBitmapIndirect_Forwarder"]}
+{"@id":"__imp_load_RectVisible","symbol_ids":["__imp_load_RectVisible"]}

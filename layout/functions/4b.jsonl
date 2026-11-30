@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36608,"/size":6,"@id":"EngPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27936,"/size":15,"@id":"FillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66780,"/size":104,"@id":"sub_000104DC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31440,"/size":112,"@id":"FillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9483,"/size":18,"@id":"__imp_load_CreateFontIndirectW"}

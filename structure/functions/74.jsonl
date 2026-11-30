@@ -1,2 +1,3 @@
-{"@id":"DdEntry0","symbol_ids":["DdEntry0"]}
-{"@id":"GdiStartPageEMF","symbol_ids":["GdiStartPageEMF"]}
+{"@id":"IsBeginGdiRenderingPresent","symbol_ids":["IsBeginGdiRenderingPresent","IsCreateBitmapFromDxSurface2Present","IsEndGdiRenderingPresent"]}
+{"@id":"__DllMainCRTStartup$filt$2","symbol_ids":["__DllMainCRTStartup$filt$2"]}
+{"@id":"__imp_load_GetBkColor","symbol_ids":["__imp_load_GetBkColor"]}

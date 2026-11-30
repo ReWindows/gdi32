@@ -1,3 +1,4 @@
-{"/rva":45504,"/size":6,"/vaddr":6442496448,"@id":"ColorMatchToTarget"}
-{"/rva":36752,"/size":6,"/vaddr":6442487696,"@id":"FONTOBJ_cGetAllGlyphHandles"}
-{"/procedure_size":48,"/rva":30756,"/size":48,"/vaddr":6442481700,"@id":"sub_00007824"}
+{"/rva":30624,"/size":80,"/vaddr":6442481568,"@id":"DeleteObject_Forwarder"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsRestoreDCPresent"}
+{"/rva":67296,"/size":0,"/vaddr":6442518240,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_1_dll"}
+{"/rva":53024,"/size":0,"/vaddr":6442503968,"@id":"ext-ms-win-gdi-dc-create-l1-1-2_NULL_THUNK_DATA_DLB"}

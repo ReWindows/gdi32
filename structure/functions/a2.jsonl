@@ -1,2 +1,1 @@
-{"@id":"GdiEntry14","symbol_ids":["GdiEntry14"]}
-{"@id":"sub_00008B10","symbol_ids":["sub_00008B10"]}
+{"@id":"IsAddFontMemResourceExPresent","symbol_ids":["IsAddFontMemResourceExPresent","IsCreateFontWPresent","IsEnumFontsWPresent","IsGetFontUnicodeRangesPresent","IsGetProcessSessionFontsPresent","IsGetTextAlignPresent","IsGetTextCharsetPresent","IsGetTextColorPresent","IsGetTextExtentPoint32WPresent","IsGetTextExtentPointWPresent","IsRemoveFontMemResourceExPresent","IsSetTextCharacterExtraPresent"]}

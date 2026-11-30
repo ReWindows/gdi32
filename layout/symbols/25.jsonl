@@ -1,3 +1,2 @@
-{"/rva":155365,"/size":0,"/vaddr":6442606309,"@id":"D3DKMTVailConnect"}
-{"/rva":59840,"/size":5,"/vaddr":6442510784,"@id":"sub_0000E9C0"}
-{"/procedure_size":38,"/rva":61792,"/size":38,"/vaddr":6442512736,"@id":"sub_0000F160"}
+{"/rva":27856,"/size":80,"/vaddr":6442478800,"@id":"CloseEnhMetaFile_Forwarder"}
+{"/rva":16976,"/size":144,"/vaddr":6442467920,"@id":"CreateDIBSection_Forwarder"}

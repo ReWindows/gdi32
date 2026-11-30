@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47936,"/size":6,"@id":"DdEntry52"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29904,"/size":13,"@id":"GdiSetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36960,"/size":6,"@id":"GetCOPPCompatibleOPMInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55712,"/size":6,"@id":"SetSystemPaletteUse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29680,"/size":52,"@id":"StartPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38886,"/size":119,"@id":"sub_000097E6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10236,"/size":84,"@id":"IsCloseEnhMetaFilePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32928,"/size":56,"@id":"StartPage"}

@@ -1,5 +1,2 @@
-{"@id":"#ordinal1000","symbol_ids":["#ordinal1000"]}
-{"@id":"GdiGetDevmodeForPage","symbol_ids":["GdiGetDevmodeForPage"]}
-{"@id":"SetBrushOrgEx","symbol_ids":["SetBrushOrgEx"]}
-{"@id":"sub_00007D40","symbol_ids":["sub_00007D40"]}
-{"@id":"sub_000095C0","symbol_ids":["sub_000095C0"]}
+{"@id":"IsCreateBitmapIndirectPresent","symbol_ids":["IsCreateBitmapIndirectPresent","IsCreatePatternBrushPresent","IsCreatePenPresent","IsDPtoLPPresent","IsGdiAlphaBlendPresent","IsGetBkColorPresent","IsGetBkModePresent","IsGetPixelPresent","IsGetViewportOrgExPresent","IsOffsetViewportOrgExPresent","IsPatBltPresent","IsPolylinePresent","IsRectanglePresent","IsSetBkColorPresent","IsSetBkModePresent","IsSetStretchBltModePresent","IsSetWindowExtExPresent","IsSetWindowOrgExPresent"]}
+{"@id":"SetBrushOrgEx","symbol_ids":["SetBrushOrgEx","SetBrushOrgEx_Forwarder"]}

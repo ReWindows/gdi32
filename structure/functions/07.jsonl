@@ -1,2 +1,2 @@
-{"@id":"EndPath","symbol_ids":["EndPath"]}
-{"@id":"SetEnhMetaFileBits","symbol_ids":["SetEnhMetaFileBits"]}
+{"@id":"EndPath","symbol_ids":["EndPath","EndPath_Forwarder"]}
+{"@id":"SetEnhMetaFileBits","symbol_ids":["SetEnhMetaFileBits","SetEnhMetaFileBits_Forwarder"]}

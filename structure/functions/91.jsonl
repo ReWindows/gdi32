@@ -1,6 +1,3 @@
-{"@id":"PathToRegion","symbol_ids":["PathToRegion"]}
-{"@id":"RectVisible","symbol_ids":["RectVisible"]}
-{"@id":"SetVirtualResolution","symbol_ids":["SetVirtualResolution"]}
-{"@id":"UpdateColors","symbol_ids":["UpdateColors"]}
-{"@id":"sub_0000E394","symbol_ids":["sub_0000E394"]}
-{"@id":"sub_00011B9C","symbol_ids":["sub_00011B9C"]}
+{"@id":"PathToRegion","symbol_ids":["PathToRegion","PathToRegion_Forwarder"]}
+{"@id":"RectVisible","symbol_ids":["RectVisible","RectVisible_Forwarder"]}
+{"@id":"__imp_load_GetDCOrgEx","symbol_ids":["__imp_load_GetDCOrgEx"]}

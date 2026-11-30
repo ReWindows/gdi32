@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48064,"/size":6,"@id":"DdEntry56"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52288,"/size":6,"@id":"GdiSetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37520,"/size":6,"@id":"XLATEOBJ_hGetColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32692,"/size":52,"@id":"sub_00007FB4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6612,"/size":18,"@id":"__imp_load_GetClipBox"}

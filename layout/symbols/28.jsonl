@@ -1,5 +1,3 @@
-{"/rva":36864,"/size":6,"/vaddr":6442487808,"@id":"FONTOBJ_vGetInfo"}
-{"/rva":52320,"/size":6,"/vaddr":6442503264,"@id":"GdiSetServerAttr"}
-{"/rva":54560,"/size":6,"/vaddr":6442505504,"@id":"ModifyWorldTransform"}
-{"/procedure_size":152,"/rva":33256,"/size":152,"/vaddr":6442484200,"@id":"sub_000081E8"}
-{"/procedure_size":119,"/rva":42278,"/size":119,"/vaddr":6442493222,"@id":"sub_0000A526"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsGetPixelPresent"}
+{"/rva":13728,"/size":96,"/vaddr":6442464672,"@id":"RectVisible_Forwarder"}
+{"/rva":48976,"/size":0,"/vaddr":6442499920,"@id":"ext-ms-win-gdi-font-l1-1-0_NULL_THUNK_DATA_DLN"}

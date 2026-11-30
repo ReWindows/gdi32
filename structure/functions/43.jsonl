@@ -1,4 +1,1 @@
-{"@id":"DdEntry24","symbol_ids":["DdEntry24"]}
-{"@id":"DdEntry32","symbol_ids":["DdEntry32"]}
-{"@id":"DeleteDC","symbol_ids":["DeleteDC"]}
-{"@id":"SelectFontLocal","symbol_ids":["SelectFontLocal"]}
+{"@id":"DeleteDC","symbol_ids":["DeleteDC","DeleteDC_Forwarder"]}

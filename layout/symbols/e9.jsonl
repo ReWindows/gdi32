@@ -1,2 +1,5 @@
-{"/procedure_size":105,"/rva":18272,"/size":105,"/vaddr":6442469216,"@id":"CreateBitmap"}
-{"/procedure_size":23,"/rva":62712,"/size":23,"/vaddr":6442513656,"@id":"sub_0000F4F8"}
+{"/rva":16672,"/size":0,"/vaddr":6442467616,"@id":"CreateBitmap"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"Ellipse_Stub"}
+{"/rva":48028,"/size":0,"/vaddr":6442498972,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_print_l1_1_0_dll"}
+{"/rva":73992,"/size":0,"/vaddr":6442524936,"@id":"__imp_SelectClipPath"}
+{"/rva":10995,"/size":18,"/vaddr":6442461939,"@id":"__imp_load_GetEnhMetaFilePaletteEntries"}

@@ -1,5 +1,3 @@
-{"@id":"CLIPOBJ_bEnum","symbol_ids":["CLIPOBJ_bEnum"]}
-{"@id":"CreatePalette","symbol_ids":["CreatePalette"]}
-{"@id":"GetDeviceCaps","symbol_ids":["GetDeviceCaps"]}
-{"@id":"HT_Get8BPPFormatPalette","symbol_ids":["HT_Get8BPPFormatPalette"]}
-{"@id":"sub_0000EA1C","symbol_ids":["sub_0000EA1C"]}
+{"@id":"CreatePalette","symbol_ids":["CreatePalette","CreatePalette_Forwarder"]}
+{"@id":"GetDeviceCaps","symbol_ids":["GetDeviceCaps","GetDeviceCaps_Forwarder"]}
+{"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}

@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36128,"/size":6,"@id":"CreateOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28592,"/size":99,"@id":"CreatePolyPolygonRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48096,"/size":6,"@id":"DdEntry6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36576,"/size":6,"@id":"EngLockSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51232,"/size":6,"@id":"GdiGetCharDimensions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35772,"/size":6,"@id":"sub_00008BBC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7938,"/size":18,"@id":"__imp_load_CreatePen"}
