@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34464,"/size":16,"@id":"EnableEUDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39392,"/size":12,"@id":"GetOutlineTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39244,"/size":20,"@id":"__imp_load_GetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46608,"/size":272,"@id":"GetOutlineTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6729,"/size":18,"@id":"__imp_load_CreateICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10818,"/size":18,"@id":"__imp_load_GetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8594,"/size":18,"@id":"__imp_load_SetStretchBltMode"}

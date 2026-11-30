@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46368,"/size":12,"@id":"DeviceCapabilitiesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54556,"/size":84,"@id":"IsTraceLoggingGdiBatchInProcessingPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22192,"/size":96,"@id":"LineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23616,"/size":80,"@id":"SetROP2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37420,"/size":20,"@id":"__imp_load_GetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39436,"/size":20,"@id":"__imp_load_GetProcessSessionFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45516,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":272,"@id":"LineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8522,"/size":18,"@id":"__imp_load_GetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10872,"/size":18,"@id":"__imp_load_GetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7556,"/size":20,"@id":"__imp_load_SaveDC"}

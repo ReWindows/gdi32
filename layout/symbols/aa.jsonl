@@ -1,8 +1,5 @@
-{"/rva":36832,"/size":133,"/vaddr":6442487776,"@id":"CreateDIBPatternBrushPt"}
-{"/rva":45408,"/size":12,"/vaddr":6442496352,"@id":"NtGdiDdGetInternalMoCompInfo"}
-{"/rva":78696,"/size":0,"/vaddr":6442529640,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_1_dll"}
-{"/rva":66520,"/size":0,"/vaddr":6442517464,"@id":"__imp_GetProcessMitigationPolicy"}
-{"/rva":67072,"/size":0,"/vaddr":6442518016,"@id":"__imp_NtGdiInitSpool"}
-{"/rva":66672,"/size":0,"/vaddr":6442517616,"@id":"__imp_SetPolyFillModeImpl"}
-{"/rva":73056,"/size":0,"/vaddr":6442524000,"@id":"__sz_ext_ms_win_gdi_wcs_l1_1_0_dll"}
-{"/rva":57180,"/size":228,"/vaddr":6442508124,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/rva":83496,"/size":0,"/vaddr":6442534440,"@id":"??_C@_1CG@EJDLKBKO@?$AAS?$AAe?$AAt?$AAE?$AAn?$AAh?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAB@"}
+{"/rva":23872,"/size":0,"/vaddr":6442474816,"@id":"CreateDIBPatternBrushPt"}
+{"/rva":66848,"/size":0,"/vaddr":6442517792,"@id":"GetCharacterPlacementA_Stub"}
+{"/rva":48880,"/size":288,"/vaddr":6442499824,"@id":"GetTextExtentPoint32W_Forwarder"}
+{"/rva":95376,"/size":0,"/vaddr":6442546320,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_1_dll"}

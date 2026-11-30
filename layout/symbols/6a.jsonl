@@ -1,11 +1,2 @@
-{"/rva":128160,"/size":0,"/vaddr":6442579104,"@id":"D3DKMTWaitForVerticalBlankEvent"}
-{"/rva":60304,"/size":192,"/vaddr":6442511248,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
-{"/rva":35440,"/size":16,"/vaddr":6442486384,"@id":"STROBJ_bEnum"}
-{"/rva":8896,"/size":0,"/vaddr":6442459840,"@id":"SetDIBitsToDevice"}
-{"/rva":162360,"/size":0,"/vaddr":6442613304,"@id":"__imp_GdiEntry12"}
-{"/rva":67112,"/size":0,"/vaddr":6442518056,"@id":"__imp_NtGdiGetCertificateByHandle"}
-{"/rva":161008,"/size":0,"/vaddr":6442611952,"@id":"__imp_StartPageImpl"}
-{"/rva":48460,"/size":20,"/vaddr":6442499404,"@id":"__imp_load_GdiDeleteSpoolFileHandle"}
-{"/rva":54640,"/size":18,"/vaddr":6442505584,"@id":"__imp_load_MF_DeleteObjectHelper"}
-{"/rva":55445,"/size":18,"/vaddr":6442506389,"@id":"__imp_load_SetWorldTransformImpl"}
-{"/rva":54670,"/size":0,"/vaddr":6442505614,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_6_dll"}
+{"/rva":34528,"/size":0,"/vaddr":6442485472,"@id":"SetDIBitsToDevice"}
+{"/rva":108584,"/size":0,"/vaddr":6442559528,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
