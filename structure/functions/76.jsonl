@@ -4,6 +4,7 @@
 {"@id":"?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z","symbol_ids":["?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z","MemoryBuffer<INDIC_FONT_CACHE_DATA>::Resize"]}
 {"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z","symbol_ids":["?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"]}
+{"@id":"?lookupCount@otlFeatureTable@@QEBAGXZ","symbol_ids":["?lookupCount@otlFeatureTable@@QEBAGXZ"]}
 {"@id":"GdiRealizationInfo","symbol_ids":["GdiRealizationInfo"]}
 {"@id":"GetBitmap16Size","symbol_ids":["GetBitmap16Size"]}
 {"@id":"MF16_RecordParmsPoly","symbol_ids":["MF16_RecordParmsPoly"]}
