@@ -1,0 +1,10 @@
+{"@id":"D3DKMTCheckMultiPlaneOverlaySupport2","symbol_ids":["D3DKMTCheckMultiPlaneOverlaySupport2","NtGdiDdDDICheckMultiPlaneOverlaySupport2"]}
+{"@id":"D3DKMTCreateDCFromMemory","symbol_ids":["D3DKMTCreateDCFromMemory","NtGdiDdDDICreateDCFromMemory"]}
+{"@id":"NtGdiGetTextExtentExW","symbol_ids":["NtGdiGetTextExtentExW"]}
+{"@id":"PolyDraw","symbol_ids":["PolyDraw"]}
+{"@id":"SetBrushAttributes","symbol_ids":["SetBrushAttributes"]}
+{"@id":"UnloadNetworkFonts","symbol_ids":["UnloadNetworkFonts"]}
+{"@id":"__imp_load_NtGdiGetColorSpaceforBitmap","symbol_ids":["__imp_load_NtGdiGetColorSpaceforBitmap"]}
+{"@id":"__imp_load_NtGdiGetDhpdev","symbol_ids":["__imp_load_NtGdiGetDhpdev"]}
+{"@id":"__imp_load_NtGdiIcmBrushInfo","symbol_ids":["__imp_load_NtGdiIcmBrushInfo"]}
+{"@id":"__imp_load_ScaleWindowExtEx","symbol_ids":["__imp_load_ScaleWindowExtEx"]}

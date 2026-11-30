@@ -1,0 +1,3 @@
+{"@id":"D3DKMTWaitForVerticalBlankEvent2","symbol_ids":["D3DKMTWaitForVerticalBlankEvent2","NtGdiDdDDIWaitForVerticalBlankEvent2"]}
+{"@id":"GdiGetSpoolFileHandle","symbol_ids":["GdiGetSpoolFileHandle"]}
+{"@id":"NtGdiClearBrushAttributes","symbol_ids":["NtGdiClearBrushAttributes"]}

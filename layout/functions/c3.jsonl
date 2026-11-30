@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":38688,"/size":16,"@id":"EngDeleteSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23984,"/size":16,"@id":"EnumFontFamiliesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55104,"/size":16,"@id":"NtGdiGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13552,"/size":32,"@id":"SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33712,"/size":32,"@id":"__imp_load_CreateFontIndirectWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55792,"/size":32,"@id":"__imp_load_NtGdiGetUFIPathname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57760,"/size":32,"@id":"__imp_load_NtGdiRestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59104,"/size":32,"@id":"__imp_load_NtGdiSetLayout"}

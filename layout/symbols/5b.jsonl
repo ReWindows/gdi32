@@ -1,0 +1,8 @@
+{"/rva":71552,"/size":128,"/vaddr":6442522496,"@id":"ExtEscape"}
+{"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsStrokePathImplPresent"}
+{"/rva":28960,"/size":16,"/vaddr":6442479904,"@id":"NtGdiDdDDIEvict"}
+{"/rva":35232,"/size":16,"/vaddr":6442486176,"@id":"NtGdiDdDestroyMoComp"}
+{"/rva":57600,"/size":16,"/vaddr":6442508544,"@id":"NtGdiRemoveFontResourceW"}
+{"/rva":198440,"/size":0,"/vaddr":6442649384,"@id":"__imp_NtGdiDdGetAvailDriverMemory"}
+{"/rva":41488,"/size":32,"/vaddr":6442492432,"@id":"__imp_load_GdiArtificialDecrementDriver"}
+{"/rva":41056,"/size":32,"/vaddr":6442492000,"@id":"__imp_load_NtGdiFONTOBJ_vGetInfo"}

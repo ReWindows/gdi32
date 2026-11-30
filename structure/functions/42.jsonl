@@ -1,0 +1,8 @@
+{"@id":"DdEntry52","symbol_ids":["DdEntry52","NtGdiDdUnattachSurface"]}
+{"@id":"GdiSetLastError","symbol_ids":["GdiSetLastError"]}
+{"@id":"GetCOPPCompatibleOPMInformation","symbol_ids":["GetCOPPCompatibleOPMInformation","NtGdiGetCOPPCompatibleOPMInformation"]}
+{"@id":"IsCloseEnhMetaFilePresent","symbol_ids":["IsCloseEnhMetaFilePresent","IsCreateEnhMetaFileAPresent","IsPlayEnhMetaFilePresent","IsPlayMetaFilePresent"]}
+{"@id":"NtGdiGetUFIPathname","symbol_ids":["NtGdiGetUFIPathname"]}
+{"@id":"NtGdiPolyPatBlt","symbol_ids":["NtGdiPolyPatBlt"]}
+{"@id":"SetSystemPaletteUse","symbol_ids":["SetSystemPaletteUse"]}
+{"@id":"StartPage","symbol_ids":["StartPage"]}

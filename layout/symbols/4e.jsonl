@@ -1,0 +1,10 @@
+{"/rva":29760,"/size":0,"/vaddr":6442480704,"@id":"D3DKMTOutputDuplPresent"}
+{"/rva":27664,"/size":16,"/vaddr":6442478608,"@id":"DwmHLsurfSetUpdatedId"}
+{"/rva":18016,"/size":80,"/vaddr":6442468960,"@id":"GetPixelStub"}
+{"/rva":13952,"/size":32,"/vaddr":6442464896,"@id":"IntersectClipRect"}
+{"/rva":189976,"/size":0,"/vaddr":6442640920,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_2_dll"}
+{"/rva":199456,"/size":0,"/vaddr":6442650400,"@id":"__imp_GdiConsoleTextOut"}
+{"/rva":199728,"/size":0,"/vaddr":6442650672,"@id":"__imp_GdiEntry9"}
+{"/rva":201720,"/size":0,"/vaddr":6442652664,"@id":"__imp_NtGdiGetPixel"}
+{"/rva":197512,"/size":0,"/vaddr":6442648456,"@id":"__imp_SetBitmapBits"}
+{"/rva":52864,"/size":32,"/vaddr":6442503808,"@id":"__imp_load_NtGdiExtSelectClipRgn"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":33984,"/size":16,"@id":"CreateScalableFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45648,"/size":16,"@id":"GetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24608,"/size":16,"@id":"GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48528,"/size":16,"@id":"IsValidEnhMetaRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61104,"/size":16,"@id":"PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33280,"/size":32,"@id":"__imp_load_CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25328,"/size":32,"@id":"__imp_load_GetCharWidthA"}

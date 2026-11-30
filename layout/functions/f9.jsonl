@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":30384,"/size":16,"@id":"D3DKMTSetStereoEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30960,"/size":16,"@id":"GetCertificateSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59280,"/size":16,"@id":"NtGdiSetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62880,"/size":16,"@id":"SetPixelV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22800,"/size":32,"@id":"__imp_load_CreateBitmap"}

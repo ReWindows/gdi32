@@ -1,0 +1,6 @@
+{"@id":"D3DKMTPresent","symbol_ids":["D3DKMTPresent","NtGdiDdDDIPresent"]}
+{"@id":"GetTransform","symbol_ids":["GetTransform"]}
+{"@id":"NtGdiSwapBuffers","symbol_ids":["NtGdiSwapBuffers"]}
+{"@id":"__imp_load_DwmGetRedirectionStyle","symbol_ids":["__imp_load_DwmGetRedirectionStyle"]}
+{"@id":"__imp_load_GetFontDataImpl","symbol_ids":["__imp_load_GetFontDataImpl"]}
+{"@id":"__imp_load_NtGdiInitSpool","symbol_ids":["__imp_load_NtGdiInitSpool"]}

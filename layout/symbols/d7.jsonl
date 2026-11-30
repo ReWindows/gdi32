@@ -1,0 +1,15 @@
+{"/rva":69728,"/size":0,"/vaddr":6442520672,"@id":"CreateFontA"}
+{"/rva":36528,"/size":0,"/vaddr":6442487472,"@id":"DdEntry47"}
+{"/rva":37248,"/size":0,"/vaddr":6442488192,"@id":"DdNotifyFullscreenSpriteUpdate"}
+{"/rva":42960,"/size":16,"/vaddr":6442493904,"@id":"GdiEntry3"}
+{"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsBeginPathImplPresent"}
+{"/rva":32256,"/size":16,"/vaddr":6442483200,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/rva":29968,"/size":16,"/vaddr":6442480912,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/rva":57744,"/size":16,"/vaddr":6442508688,"@id":"NtGdiResizePalette"}
+{"/rva":62640,"/size":16,"/vaddr":6442513584,"@id":"SetICMProfileA"}
+{"/rva":198728,"/size":0,"/vaddr":6442649672,"@id":"__imp_NtGdiDdNotifyFullscreenSpriteUpdate"}
+{"/rva":80040,"/size":0,"/vaddr":6442530984,"@id":"__imp_NtGdiGetEntry"}
+{"/rva":197056,"/size":0,"/vaddr":6442648000,"@id":"__imp_SetBrushOrgEx"}
+{"/rva":37024,"/size":32,"/vaddr":6442487968,"@id":"__imp_load_NtGdiDdGetDriverState"}
+{"/rva":52288,"/size":32,"/vaddr":6442503232,"@id":"__imp_load_NtGdiEndDoc"}
+{"/rva":64992,"/size":32,"/vaddr":6442515936,"@id":"__imp_load_RemoveFontResourceA"}

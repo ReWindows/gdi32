@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28240,"/size":16,"@id":"ConfigureOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18176,"/size":16,"@id":"LpkGetEditControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50448,"/size":16,"@id":"NtGdiCreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54912,"/size":16,"@id":"NtGdiGetNearestColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25552,"/size":32,"@id":"__imp_load_CreateEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27536,"/size":32,"@id":"__imp_load_DwmHLSurfSetSignalOnDirty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39616,"/size":32,"@id":"__imp_load_EngReleaseSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34432,"/size":32,"@id":"__imp_load_NtGdiDdDestroyFullscreenSprite"}

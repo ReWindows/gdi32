@@ -1,0 +1,11 @@
+{"/rva":35616,"/size":0,"/vaddr":6442486560,"@id":"DdEntry3"}
+{"/rva":35808,"/size":16,"/vaddr":6442486752,"@id":"NtGdiDdGetFlipStatus"}
+{"/rva":57312,"/size":16,"/vaddr":6442508256,"@id":"NtGdiPtInRegion"}
+{"/rva":13168,"/size":224,"/vaddr":6442464112,"@id":"StretchDIBits"}
+{"/rva":196952,"/size":0,"/vaddr":6442647896,"@id":"__imp_CreateSolidBrush"}
+{"/rva":199240,"/size":0,"/vaddr":6442650184,"@id":"__imp_EscapeImpl"}
+{"/rva":199648,"/size":0,"/vaddr":6442650592,"@id":"__imp_GdiEntry14"}
+{"/rva":201760,"/size":0,"/vaddr":6442652704,"@id":"__imp_NtGdiGetStats"}
+{"/rva":21376,"/size":32,"/vaddr":6442472320,"@id":"__imp_load_CreateDIBPatternBrushPt"}
+{"/rva":56848,"/size":32,"/vaddr":6442507792,"@id":"__imp_load_NtGdiPATHOBJ_vEnumStart"}
+{"/rva":31568,"/size":16,"/vaddr":6442482512,"@id":"plinkGet"}

@@ -1,0 +1,12 @@
+{"/rva":30784,"/size":0,"/vaddr":6442481728,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
+{"/rva":43920,"/size":16,"/vaddr":6442494864,"@id":"GdiGetSpoolFileHandle"}
+{"/rva":25052,"/size":0,"/vaddr":6442475996,"@id":"IsGetOutlineTextMetricsAPresent"}
+{"/rva":49824,"/size":16,"/vaddr":6442500768,"@id":"NtGdiClearBrushAttributes"}
+{"/rva":29952,"/size":16,"/vaddr":6442480896,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
+{"/rva":198024,"/size":0,"/vaddr":6442648968,"@id":"__imp_CopyEnhMetaFileA"}
+{"/rva":199496,"/size":0,"/vaddr":6442650440,"@id":"__imp_GdiConvertDC"}
+{"/rva":197440,"/size":0,"/vaddr":6442648384,"@id":"__imp_GetTextCharset"}
+{"/rva":200704,"/size":0,"/vaddr":6442651648,"@id":"__imp_NtGdiAddFontMemResourceEx"}
+{"/rva":199064,"/size":0,"/vaddr":6442650008,"@id":"__imp_NtGdiEngLockSurface"}
+{"/rva":202504,"/size":0,"/vaddr":6442653448,"@id":"__imp_NtGdiStretchDIBitsInternal"}
+{"/rva":188448,"/size":0,"/vaddr":6442639392,"@id":"pGdiSharedMemory"}

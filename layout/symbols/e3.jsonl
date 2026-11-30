@@ -1,0 +1,12 @@
+{"/rva":36048,"/size":0,"/vaddr":6442486992,"@id":"DdEntry38"}
+{"/rva":22556,"/size":0,"/vaddr":6442473500,"@id":"IsCreateCompatibleBitmapPresent"}
+{"/rva":49248,"/size":16,"/vaddr":6442500192,"@id":"NtGdiAddRemoteMMInstanceToDC"}
+{"/rva":200920,"/size":0,"/vaddr":6442651864,"@id":"__imp_NtGdiCreateDIBBrush"}
+{"/rva":198304,"/size":0,"/vaddr":6442649248,"@id":"__imp_NtGdiDdCanCreateSurface"}
+{"/rva":200200,"/size":0,"/vaddr":6442651144,"@id":"__imp_NtGdiGetCharWidthInfo"}
+{"/rva":202016,"/size":0,"/vaddr":6442652960,"@id":"__imp_NtGdiPATHOBJ_vGetBounds"}
+{"/rva":33568,"/size":32,"/vaddr":6442484512,"@id":"__imp_load_CreateEllipticRgn"}
+{"/rva":26384,"/size":32,"/vaddr":6442477328,"@id":"__imp_load_DeleteEnhMetaFile"}
+{"/rva":27680,"/size":32,"/vaddr":6442478624,"@id":"__imp_load_DwmQueryCompositionId"}
+{"/rva":47584,"/size":32,"/vaddr":6442498528,"@id":"__imp_load_GetPath"}
+{"/rva":50128,"/size":32,"/vaddr":6442501072,"@id":"__imp_load_NtGdiCreateClientObj"}

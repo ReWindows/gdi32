@@ -1,0 +1,9 @@
+{"@id":"GdiDllInitializeWrapper","symbol_ids":["GdiDllInitializeWrapper"]}
+{"@id":"GetFontResourceInfoW","symbol_ids":["GetFontResourceInfoW"]}
+{"@id":"NtGdiTransparentBlt","symbol_ids":["NtGdiTransparentBlt"]}
+{"@id":"PaintRgn","symbol_ids":["PaintRgn"]}
+{"@id":"__imp_load_CreateDCExW","symbol_ids":["__imp_load_CreateDCExW"]}
+{"@id":"__imp_load_ExtSelectClipRgnImpl","symbol_ids":["__imp_load_ExtSelectClipRgnImpl"]}
+{"@id":"__imp_load_NtGdiDdUnlock","symbol_ids":["__imp_load_NtGdiDdUnlock"]}
+{"@id":"__imp_load_NtGdiGetBitmapBits","symbol_ids":["__imp_load_NtGdiGetBitmapBits"]}
+{"@id":"__imp_load_SetBoundsRect","symbol_ids":["__imp_load_SetBoundsRect"]}

@@ -1,0 +1,8 @@
+{"@id":"CreateDiscardableBitmap","symbol_ids":["CreateDiscardableBitmap"]}
+{"@id":"CreateScalableFontResourceA","symbol_ids":["CreateScalableFontResourceA"]}
+{"@id":"DdEntry4","symbol_ids":["DdEntry4","NtGdiD3dValidateTextureStageState"]}
+{"@id":"DdEntry5","symbol_ids":["DdEntry5","NtGdiD3dDrawPrimitives2"]}
+{"@id":"FontIsLinked","symbol_ids":["FontIsLinked"]}
+{"@id":"GetCertificateSizeByHandle","symbol_ids":["GetCertificateSizeByHandle","NtGdiGetCertificateSizeByHandle"]}
+{"@id":"NtGdiSetIcmMode","symbol_ids":["NtGdiSetIcmMode"]}
+{"@id":"__imp_load_NtGdiGetFontUnicodeRanges","symbol_ids":["__imp_load_NtGdiGetFontUnicodeRanges"]}

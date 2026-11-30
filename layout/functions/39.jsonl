@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":34176,"/size":16,"@id":"DDCCIGetCapabilitiesStringLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47376,"/size":16,"@id":"GetMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49728,"/size":16,"@id":"NtGdiCheckBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39568,"/size":32,"@id":"__imp_load_EngQueryLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50560,"/size":32,"@id":"__imp_load_NtGdiCreateHatchBrushInternal"}

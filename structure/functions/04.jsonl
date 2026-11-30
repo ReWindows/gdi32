@@ -1,0 +1,5 @@
+{"@id":"DdCreateFullscreenSprite","symbol_ids":["DdCreateFullscreenSprite","NtGdiDdCreateFullscreenSprite"]}
+{"@id":"GdiConvertBitmap","symbol_ids":["GdiConvertBitmap"]}
+{"@id":"NtGdiCreateHatchBrushInternal","symbol_ids":["NtGdiCreateHatchBrushInternal"]}
+{"@id":"NtGdiGetEntry","symbol_ids":["NtGdiGetEntry"]}
+{"@id":"NtGdiPathToRegion","symbol_ids":["NtGdiPathToRegion"]}

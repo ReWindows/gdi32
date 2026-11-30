@@ -1,0 +1,8 @@
+{"@id":"D3DKMTSignalSynchronizationObjectFromGpu2","symbol_ids":["D3DKMTSignalSynchronizationObjectFromGpu2","NtGdiDdDDISignalSynchronizationObjectFromGpu2"]}
+{"@id":"DdEntry7","symbol_ids":["DdEntry7","NtGdiDdAddAttachedSurface"]}
+{"@id":"GdiIsPlayMetafileDC","symbol_ids":["GdiIsPlayMetafileDC"]}
+{"@id":"GetBkMode","symbol_ids":["GetBkMode"]}
+{"@id":"GetBoundsRect","symbol_ids":["GetBoundsRect"]}
+{"@id":"NtGdiGetCharSet","symbol_ids":["NtGdiGetCharSet"]}
+{"@id":"__imp_load_NtGdiSelectClipPath","symbol_ids":["__imp_load_NtGdiSelectClipPath"]}
+{"@id":"__imp_load_ResizePalette","symbol_ids":["__imp_load_ResizePalette"]}

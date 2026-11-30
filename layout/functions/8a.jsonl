@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29776,"/size":16,"@id":"D3DKMTOutputDuplReleaseFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29952,"/size":16,"@id":"D3DKMTQueryProcessOfferInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38736,"/size":16,"@id":"EngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71328,"/size":112,"@id":"EnumMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72384,"/size":144,"@id":"GetGlyphOutlineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48480,"/size":16,"@id":"HT_Get8BPPMaskPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60912,"/size":16,"@id":"PlayMetaFileRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24000,"/size":32,"@id":"__imp_load_EnumFontsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52048,"/size":32,"@id":"__imp_load_NtGdiDvpReleaseNotification"}

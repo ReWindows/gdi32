@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31968,"/size":16,"@id":"AddFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29792,"/size":16,"@id":"D3DKMTPinDirectFlipResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70864,"/size":64,"@id":"EndPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41424,"/size":16,"@id":"GdiAddGlsBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14832,"/size":96,"@id":"LPtoDP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50928,"/size":16,"@id":"NtGdiCreateSessionMappedDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53664,"/size":16,"@id":"NtGdiGetCharacterPlacementW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31376,"/size":16,"@id":"NtGdiOpenDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59952,"/size":16,"@id":"NtGdiStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22304,"/size":16,"@id":"SetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33520,"/size":32,"@id":"__imp_load_CreateDiscardableBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44896,"/size":32,"@id":"__imp_load_GdiReleaseLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45472,"/size":32,"@id":"__imp_load_GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38608,"/size":32,"@id":"__imp_load_NtGdiEngDeletePath"}

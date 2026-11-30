@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":30432,"/size":16,"@id":"D3DKMTSetVidPnSourceOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37872,"/size":16,"@id":"EndPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41856,"/size":16,"@id":"GdiConvertDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19056,"/size":256,"@id":"RectInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33760,"/size":32,"@id":"__imp_load_NtGdiCreateHalftonePalette"}

@@ -1,0 +1,15 @@
+{"/rva":36000,"/size":0,"/vaddr":6442486944,"@id":"DdEntry37"}
+{"/rva":38064,"/size":0,"/vaddr":6442489008,"@id":"EngBitBlt"}
+{"/rva":56544,"/size":16,"/vaddr":6442507488,"@id":"NtGdiMirrorWindowOrg"}
+{"/rva":74528,"/size":80,"/vaddr":6442525472,"@id":"ResetDCW"}
+{"/rva":62976,"/size":16,"/vaddr":6442513920,"@id":"SetStretchBltModeImpl"}
+{"/rva":203208,"/size":0,"/vaddr":6442654152,"@id":"__imp_EnumMetaFile"}
+{"/rva":200016,"/size":0,"/vaddr":6442650960,"@id":"__imp_GdiResetDCEMF"}
+{"/rva":197240,"/size":0,"/vaddr":6442648184,"@id":"__imp_GetCharWidthW"}
+{"/rva":79536,"/size":0,"/vaddr":6442530480,"@id":"__imp_NtGdiDdDDISetFSEBlock"}
+{"/rva":79624,"/size":0,"/vaddr":6442530568,"@id":"__imp_NtGdiDdDDIShareObjects"}
+{"/rva":201256,"/size":0,"/vaddr":6442652200,"@id":"__imp_NtGdiEndPath"}
+{"/rva":202984,"/size":0,"/vaddr":6442653928,"@id":"__imp_SetMapperFlags"}
+{"/rva":45568,"/size":32,"/vaddr":6442496512,"@id":"__imp_load_GetBoundsRect"}
+{"/rva":55744,"/size":32,"/vaddr":6442506688,"@id":"__imp_load_NtGdiGetUFI"}
+{"/rva":60160,"/size":32,"/vaddr":6442511104,"@id":"__imp_load_NtGdiUMPDEngFreeUserMem"}

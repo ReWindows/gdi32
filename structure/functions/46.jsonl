@@ -1,0 +1,9 @@
+{"@id":"AnyLinkedFonts","symbol_ids":["AnyLinkedFonts"]}
+{"@id":"CreatePenIndirect","symbol_ids":["CreatePenIndirect","CreatePenIndirectStub"]}
+{"@id":"NtGdiGetOutlineTextMetricsInternalW","symbol_ids":["NtGdiGetOutlineTextMetricsInternalW"]}
+{"@id":"RemoveFontResourceWImpl","symbol_ids":["RemoveFontResourceWImpl"]}
+{"@id":"__imp_load_CreateMetaFileA","symbol_ids":["__imp_load_CreateMetaFileA"]}
+{"@id":"__imp_load_DeleteMetaFile","symbol_ids":["__imp_load_DeleteMetaFile"]}
+{"@id":"__imp_load_NtGdiGetAppClipBox","symbol_ids":["__imp_load_NtGdiGetAppClipBox"]}
+{"@id":"__imp_load_NtGdiXFORMOBJ_iGetXform","symbol_ids":["__imp_load_NtGdiXFORMOBJ_iGetXform"]}
+{"@id":"__imp_load_PlgBlt","symbol_ids":["__imp_load_PlgBlt"]}

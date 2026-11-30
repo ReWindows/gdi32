@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":35472,"/size":16,"@id":"DdEntry27"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56592,"/size":16,"@id":"NtGdiModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63072,"/size":16,"@id":"SetTextAlignImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35488,"/size":32,"@id":"__imp_load_NtGdiDdGetAvailDriverMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":32,"@id":"__imp_load_NtGdiDdQueryVisRgnUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34480,"/size":32,"@id":"__imp_load_NtGdiDxgGenericThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53680,"/size":32,"@id":"__imp_load_NtGdiGetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54160,"/size":32,"@id":"__imp_load_NtGdiGetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61120,"/size":32,"@id":"__imp_load_PolyTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22272,"/size":32,"@id":"__imp_load_SetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19952,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_1_dll"}

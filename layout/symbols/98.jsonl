@@ -1,0 +1,17 @@
+{"/rva":34704,"/size":0,"/vaddr":6442485648,"@id":"DdEntry12"}
+{"/rva":37488,"/size":16,"/vaddr":6442488432,"@id":"DrawEscape"}
+{"/rva":28832,"/size":16,"/vaddr":6442479776,"@id":"NtGdiDdDDIDestroyKeyedMutex"}
+{"/rva":37392,"/size":16,"/vaddr":6442488336,"@id":"NtGdiDestroyPhysicalMonitor"}
+{"/rva":54336,"/size":16,"/vaddr":6442505280,"@id":"NtGdiGetEudcTimeStampEx"}
+{"/rva":61056,"/size":16,"/vaddr":6442512000,"@id":"PolyPatBlt"}
+{"/rva":31456,"/size":16,"/vaddr":6442482400,"@id":"PtInRegion"}
+{"/rva":74880,"/size":64,"/vaddr":6442525824,"@id":"SetMetaFileBitsExStub"}
+{"/rva":175624,"/size":0,"/vaddr":6442626568,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":200720,"/size":0,"/vaddr":6442651664,"@id":"__imp_NtGdiAddRemoteFontToDC"}
+{"/rva":198544,"/size":0,"/vaddr":6442649488,"@id":"__imp_NtGdiD3dValidateTextureStageState"}
+{"/rva":79552,"/size":0,"/vaddr":6442530496,"@id":"__imp_NtGdiDdDDISetHwProtectionTeardownRecovery"}
+{"/rva":43360,"/size":32,"/vaddr":6442494304,"@id":"__imp_load_GdiGetBatchLimit"}
+{"/rva":24624,"/size":32,"/vaddr":6442475568,"@id":"__imp_load_GetTextExtentExPointI"}
+{"/rva":36640,"/size":32,"/vaddr":6442487584,"@id":"__imp_load_NtGdiD3dDrawPrimitives2"}
+{"/rva":58576,"/size":32,"/vaddr":6442509520,"@id":"__imp_load_NtGdiSetBitmapDimension"}
+{"/rva":62128,"/size":32,"/vaddr":6442513072,"@id":"__imp_load_SetBitmapAttributes"}

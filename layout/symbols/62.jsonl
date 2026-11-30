@@ -1,0 +1,16 @@
+{"/rva":69552,"/size":0,"/vaddr":6442520496,"@id":"CreateEllipticRgnIndirect"}
+{"/rva":35520,"/size":0,"/vaddr":6442486464,"@id":"DdEntry28"}
+{"/rva":35952,"/size":0,"/vaddr":6442486896,"@id":"DdEntry36"}
+{"/rva":38640,"/size":0,"/vaddr":6442489584,"@id":"EngDeletePath"}
+{"/rva":24176,"/size":16,"/vaddr":6442475120,"@id":"GetCharWidthW"}
+{"/rva":24848,"/size":16,"/vaddr":6442475792,"@id":"GetTextFaceW"}
+{"/rva":28560,"/size":16,"/vaddr":6442479504,"@id":"NtGdiDdDDICreateAllocation"}
+{"/rva":51024,"/size":16,"/vaddr":6442501968,"@id":"NtGdiDeleteClientObj"}
+{"/rva":40944,"/size":16,"/vaddr":6442491888,"@id":"NtGdiFONTOBJ_pifi"}
+{"/rva":198720,"/size":0,"/vaddr":6442649664,"@id":"__imp_NtGdiDdAttachSurface"}
+{"/rva":79352,"/size":0,"/vaddr":6442530296,"@id":"__imp_NtGdiDdDDIQueryClockCalibration"}
+{"/rva":45664,"/size":32,"/vaddr":6442496608,"@id":"__imp_load_GetCharABCWidthsA"}
+{"/rva":54256,"/size":32,"/vaddr":6442505200,"@id":"__imp_load_NtGdiGetEmbedFonts"}
+{"/rva":55216,"/size":32,"/vaddr":6442506160,"@id":"__imp_load_NtGdiGetRandomRgn"}
+{"/rva":23408,"/size":32,"/vaddr":6442474352,"@id":"__imp_load_SetWindowExtEx"}
+{"/rva":31600,"/size":16,"/vaddr":6442482544,"@id":"vFreeUFIHashTable"}

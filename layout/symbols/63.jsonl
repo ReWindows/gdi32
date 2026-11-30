@@ -1,0 +1,16 @@
+{"/rva":24368,"/size":16,"/vaddr":6442475312,"@id":"GetGlyphIndicesW"}
+{"/rva":28256,"/size":16,"/vaddr":6442479200,"@id":"NtGdiCreateOPMProtectedOutput"}
+{"/rva":30608,"/size":16,"/vaddr":6442481552,"@id":"NtGdiDdDDIUnlock"}
+{"/rva":51840,"/size":16,"/vaddr":6442502784,"@id":"NtGdiDvpGetVideoPortFlipStatus"}
+{"/rva":56928,"/size":16,"/vaddr":6442507872,"@id":"PATHOBJ_vEnumStartClipLines"}
+{"/rva":62544,"/size":16,"/vaddr":6442513488,"@id":"SetFontEnumeration"}
+{"/rva":10224,"/size":0,"/vaddr":6442461168,"@id":"TranslateCharsetInfo"}
+{"/rva":198704,"/size":0,"/vaddr":6442649648,"@id":"__imp_NtGdiDdAddAttachedSurface"}
+{"/rva":198464,"/size":0,"/vaddr":6442649408,"@id":"__imp_NtGdiDdGetDC"}
+{"/rva":201496,"/size":0,"/vaddr":6442652440,"@id":"__imp_NtGdiGetDCObject"}
+{"/rva":202424,"/size":0,"/vaddr":6442653368,"@id":"__imp_NtGdiSetPixel"}
+{"/rva":197528,"/size":0,"/vaddr":6442648472,"@id":"__imp_ResizePalette"}
+{"/rva":45328,"/size":32,"/vaddr":6442496272,"@id":"__imp_load_GdiValidateHandle"}
+{"/rva":64704,"/size":32,"/vaddr":6442515648,"@id":"__imp_load_GetTextCharacterExtra"}
+{"/rva":38176,"/size":32,"/vaddr":6442489120,"@id":"__imp_load_NtGdiEngCopyBits"}
+{"/rva":89120,"/size":0,"/vaddr":6442540064,"@id":"__sz_ext_ms_win_gdi_metafile_l1_1_2_dll"}

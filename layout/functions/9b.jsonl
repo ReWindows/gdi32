@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28272,"/size":16,"@id":"CreateOPMProtectedOutputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30720,"/size":16,"@id":"D3DKMTWaitForSynchronizationObject2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53280,"/size":16,"@id":"NtGdiGetAndSetDCDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53328,"/size":16,"@id":"NtGdiGetAppClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25232,"/size":32,"@id":"__imp_load_CreateFontIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47920,"/size":32,"@id":"__imp_load_GetStringBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32128,"/size":32,"@id":"__imp_load_NtGdiBRUSHOBJ_hGetColorTransform"}

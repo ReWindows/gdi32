@@ -1,0 +1,7 @@
+{"@id":"CloseMetaFile","symbol_ids":["CloseMetaFile","CloseMetaFileStub"]}
+{"@id":"GetCharABCWidthsI","symbol_ids":["GetCharABCWidthsI"]}
+{"@id":"GetCharWidth32W","symbol_ids":["GetCharWidth32W"]}
+{"@id":"OffsetClipRgn","symbol_ids":["OffsetClipRgn"]}
+{"@id":"__imp_load_GetCharABCWidthsI","symbol_ids":["__imp_load_GetCharABCWidthsI"]}
+{"@id":"__imp_load_NtGdiAbortDoc","symbol_ids":["__imp_load_NtGdiAbortDoc"]}
+{"@id":"__imp_load_NtGdiHLSurfSetInformation","symbol_ids":["__imp_load_NtGdiHLSurfSetInformation"]}

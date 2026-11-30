@@ -1,0 +1,11 @@
+{"/rva":40320,"/size":16,"/vaddr":6442491264,"@id":"EscapeImpl"}
+{"/rva":32544,"/size":16,"/vaddr":6442483488,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":49872,"/size":16,"/vaddr":6442500816,"@id":"NtGdiCloseFigure"}
+{"/rva":199392,"/size":0,"/vaddr":6442650336,"@id":"__imp_FlattenPath"}
+{"/rva":199416,"/size":0,"/vaddr":6442650360,"@id":"__imp_GdiAddFontResourceW"}
+{"/rva":197592,"/size":0,"/vaddr":6442648536,"@id":"__imp_GetTextExtentPoint32A"}
+{"/rva":197880,"/size":0,"/vaddr":6442648824,"@id":"__imp_NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":79152,"/size":0,"/vaddr":6442530096,"@id":"__imp_NtGdiDdDDIOpenAdapterFromHdc"}
+{"/rva":79208,"/size":0,"/vaddr":6442530152,"@id":"__imp_NtGdiDdDDIOpenSwapChain"}
+{"/rva":201328,"/size":0,"/vaddr":6442652272,"@id":"__imp_NtGdiExtGetObjectW"}
+{"/rva":45376,"/size":32,"/vaddr":6442496320,"@id":"__imp_load_GetArcDirection"}

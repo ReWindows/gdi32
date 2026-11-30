@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29520,"/size":16,"@id":"D3DKMTOpenAdapterFromHdc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50976,"/size":16,"@id":"NtGdiCreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39952,"/size":32,"@id":"__imp_load_EngUnicodeToMultiByteN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55120,"/size":32,"@id":"__imp_load_NtGdiGetPerBandInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24912,"/size":32,"@id":"__imp_load_RemoveFontMemResourceEx"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13584,"/size":64,"@id":"CreateCompatibleDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28592,"/size":16,"@id":"D3DKMTCreateContextVirtual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34752,"/size":16,"@id":"DdEntry13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39792,"/size":16,"@id":"EngStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24320,"/size":16,"@id":"GetFontRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60576,"/size":16,"@id":"NtGdiXFORMOBJ_iGetXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40288,"/size":32,"@id":"__imp_load_EscapeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37744,"/size":32,"@id":"__imp_load_NtGdiEndGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60496,"/size":32,"@id":"__imp_load_NtGdiXFORMOBJ_bApplyXform"}

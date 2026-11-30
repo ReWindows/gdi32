@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":27712,"/size":16,"@id":"#ordinal1005"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27520,"/size":16,"@id":"#ordinal1009"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33504,"/size":16,"@id":"CreateDIBPatternBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40128,"/size":16,"@id":"EnumFontFamiliesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45984,"/size":16,"@id":"GetCharWidthFloatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50016,"/size":16,"@id":"NtGdiComputeXformCoefficients"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52240,"/size":32,"@id":"__imp_load_NtGdiEllipse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38800,"/size":32,"@id":"__imp_load_NtGdiEngFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41008,"/size":32,"@id":"__imp_load_NtGdiFONTOBJ_pxoGetXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55696,"/size":32,"@id":"__imp_load_NtGdiGetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24960,"/size":32,"@id":"__imp_load_SetTextCharacterExtra"}

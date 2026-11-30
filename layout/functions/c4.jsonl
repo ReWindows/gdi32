@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":44736,"/size":16,"@id":"GdiProcessSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31440,"/size":16,"@id":"NtGdiSetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40864,"/size":32,"@id":"__imp_load_NtGdiFONTOBJ_pfdg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55024,"/size":32,"@id":"__imp_load_NtGdiGetOutlineTextMetricsInternalW"}

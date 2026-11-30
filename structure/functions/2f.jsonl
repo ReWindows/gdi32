@@ -1,0 +1,10 @@
+{"@id":"AbortDoc","symbol_ids":["AbortDoc"]}
+{"@id":"DdEntry15","symbol_ids":["DdEntry15","NtGdiDdCreateDirectDrawObject"]}
+{"@id":"GetAspectRatioFilterEx","symbol_ids":["GetAspectRatioFilterEx"]}
+{"@id":"GetCertificateByHandle","symbol_ids":["GetCertificateByHandle","NtGdiGetCertificateByHandle"]}
+{"@id":"__imp_load_EnumICMProfilesA","symbol_ids":["__imp_load_EnumICMProfilesA"]}
+{"@id":"__imp_load_GdiConvertBrush","symbol_ids":["__imp_load_GdiConvertBrush"]}
+{"@id":"__imp_load_GdiEntry14","symbol_ids":["__imp_load_GdiEntry14"]}
+{"@id":"__imp_load_GetRasterizerCaps","symbol_ids":["__imp_load_GetRasterizerCaps"]}
+{"@id":"__imp_load_NtGdiMakeObjectXferable","symbol_ids":["__imp_load_NtGdiMakeObjectXferable"]}
+{"@id":"__imp_load_SetEnhMetaFileBits","symbol_ids":["__imp_load_SetEnhMetaFileBits"]}

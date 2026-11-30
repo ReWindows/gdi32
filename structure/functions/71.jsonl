@@ -1,0 +1,11 @@
+{"@id":"D3DKMTGetRuntimeData","symbol_ids":["D3DKMTGetRuntimeData","NtGdiDdDDIGetRuntimeData"]}
+{"@id":"D3DKMTGetSharedResourceAdapterLuid","symbol_ids":["D3DKMTGetSharedResourceAdapterLuid","NtGdiDdDDIGetSharedResourceAdapterLuid"]}
+{"@id":"GetTextMetricsAImpl","symbol_ids":["GetTextMetricsAImpl"]}
+{"@id":"NtGdiEudcLoadUnloadLink","symbol_ids":["NtGdiEudcLoadUnloadLink"]}
+{"@id":"NtGdiGetColorSpaceforBitmap","symbol_ids":["NtGdiGetColorSpaceforBitmap"]}
+{"@id":"PlayEnhMetaFile","symbol_ids":["PlayEnhMetaFile","PlayEnhMetaFileStub"]}
+{"@id":"SetPolyFillModeImpl","symbol_ids":["SetPolyFillModeImpl"]}
+{"@id":"__imp_load_GetCharWidthW","symbol_ids":["__imp_load_GetCharWidthW"]}
+{"@id":"__imp_load_NtGdiCreateBitmap","symbol_ids":["__imp_load_NtGdiCreateBitmap"]}
+{"@id":"__imp_load_NtGdiGetDCPoint","symbol_ids":["__imp_load_NtGdiGetDCPoint"]}
+{"@id":"__imp_load_NtGdiGetSpoolMessage","symbol_ids":["__imp_load_NtGdiGetSpoolMessage"]}

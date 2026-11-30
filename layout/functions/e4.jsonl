@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":34800,"/size":16,"@id":"DdEntry14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17952,"/size":64,"@id":"GetTextAlign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48192,"/size":16,"@id":"GetTextExtentPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60960,"/size":16,"@id":"PolyBezierToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62688,"/size":16,"@id":"SetICMProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22832,"/size":32,"@id":"__imp_load_CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23344,"/size":32,"@id":"__imp_load_DPtoLP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20800,"/size":32,"@id":"__imp_load_GetSystemPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54304,"/size":32,"@id":"__imp_load_NtGdiGetEudcTimeStampEx"}

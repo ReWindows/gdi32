@@ -1,0 +1,12 @@
+{"@id":"CreatePolygonRgn","symbol_ids":["CreatePolygonRgn"]}
+{"@id":"D3DKMTCheckExclusiveOwnership","symbol_ids":["D3DKMTCheckExclusiveOwnership","NtGdiDdDDICheckExclusiveOwnership"]}
+{"@id":"ExtCreatePen","symbol_ids":["ExtCreatePen"]}
+{"@id":"SetBkModeImpl","symbol_ids":["SetBkModeImpl"]}
+{"@id":"__imp_load_EngDeleteSemaphore","symbol_ids":["__imp_load_EngDeleteSemaphore"]}
+{"@id":"__imp_load_GetDCBrushColor","symbol_ids":["__imp_load_GetDCBrushColor"]}
+{"@id":"__imp_load_NtGdiDdColorControl","symbol_ids":["__imp_load_NtGdiDdColorControl"]}
+{"@id":"__imp_load_NtGdiDdCreateD3DBuffer","symbol_ids":["__imp_load_NtGdiDdCreateD3DBuffer"]}
+{"@id":"__imp_load_NtGdiDdSetColorKey","symbol_ids":["__imp_load_NtGdiDdSetColorKey"]}
+{"@id":"__imp_load_NtGdiGetTextCharsetInfo","symbol_ids":["__imp_load_NtGdiGetTextCharsetInfo"]}
+{"@id":"__imp_load_NtGdiSetIcmMode","symbol_ids":["__imp_load_NtGdiSetIcmMode"]}
+{"@id":"__imp_load_SelectFontLocal","symbol_ids":["__imp_load_SelectFontLocal"]}

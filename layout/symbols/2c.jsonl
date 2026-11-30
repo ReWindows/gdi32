@@ -1,0 +1,17 @@
+{"/rva":18512,"/size":0,"/vaddr":6442469456,"@id":"GetPaletteEntries"}
+{"/rva":48048,"/size":16,"/vaddr":6442498992,"@id":"GetSystemPaletteUse"}
+{"/rva":73392,"/size":0,"/vaddr":6442524336,"@id":"GetTextFaceA"}
+{"/rva":29712,"/size":16,"/vaddr":6442480656,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
+{"/rva":38112,"/size":16,"/vaddr":6442489056,"@id":"NtGdiEngCheckAbort"}
+{"/rva":59760,"/size":16,"/vaddr":6442510704,"@id":"NtGdiStartDoc"}
+{"/rva":172802,"/size":0,"/vaddr":6442623746,"@id":"ScriptString_pLogAttr"}
+{"/rva":13040,"/size":0,"/vaddr":6442463984,"@id":"SetViewportOrgEx"}
+{"/rva":63840,"/size":16,"/vaddr":6442514784,"@id":"XLATEOBJ_piVector"}
+{"/rva":197008,"/size":0,"/vaddr":6442647952,"@id":"__imp_CreatePatternBrush"}
+{"/rva":200440,"/size":0,"/vaddr":6442651384,"@id":"__imp_GetNearestColor"}
+{"/rva":200736,"/size":0,"/vaddr":6442651680,"@id":"__imp_NtGdiAlphaBlend"}
+{"/rva":200832,"/size":0,"/vaddr":6442651776,"@id":"__imp_NtGdiCloseFigure"}
+{"/rva":23472,"/size":32,"/vaddr":6442474416,"@id":"__imp_load_CreateDIBitmap"}
+{"/rva":45904,"/size":32,"/vaddr":6442496848,"@id":"__imp_load_GetCharWidthFloatA"}
+{"/rva":51808,"/size":32,"/vaddr":6442502752,"@id":"__imp_load_NtGdiDvpGetVideoPortFlipStatus"}
+{"/rva":88384,"/size":0,"/vaddr":6442539328,"@id":"gwszDisplayDevice"}

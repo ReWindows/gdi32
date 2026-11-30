@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":71552,"/size":128,"@id":"ExtEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57600,"/size":16,"@id":"NtGdiRemoveFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41488,"/size":32,"@id":"__imp_load_GdiArtificialDecrementDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41056,"/size":32,"@id":"__imp_load_NtGdiFONTOBJ_vGetInfo"}

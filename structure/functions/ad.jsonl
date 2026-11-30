@@ -1,0 +1,6 @@
+{"@id":"AddFontResourceExA","symbol_ids":["AddFontResourceExA"]}
+{"@id":"GetTextExtentExPointI","symbol_ids":["GetTextExtentExPointI"]}
+{"@id":"NtGdiCreateBitmap","symbol_ids":["NtGdiCreateBitmap"]}
+{"@id":"SetBkMode","symbol_ids":["SetBkMode"]}
+{"@id":"__imp_load_GdiCleanCacheDC","symbol_ids":["__imp_load_GdiCleanCacheDC"]}
+{"@id":"__imp_load_GetETM","symbol_ids":["__imp_load_GetETM"]}

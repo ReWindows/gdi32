@@ -1,0 +1,7 @@
+{"@id":"D3DKMTGetSharedPrimaryHandle","symbol_ids":["D3DKMTGetSharedPrimaryHandle","NtGdiDdDDIGetSharedPrimaryHandle"]}
+{"@id":"FlattenPath","symbol_ids":["FlattenPath"]}
+{"@id":"GetCharABCWidthsFloatW","symbol_ids":["GetCharABCWidthsFloatW"]}
+{"@id":"NtGdiGetRandomRgn","symbol_ids":["NtGdiGetRandomRgn"]}
+{"@id":"SetWinMetaFileBits","symbol_ids":["SetWinMetaFileBits"]}
+{"@id":"__imp_load_EnumFontFamiliesExW","symbol_ids":["__imp_load_EnumFontFamiliesExW"]}
+{"@id":"__imp_load_SetROP2","symbol_ids":["__imp_load_SetROP2"]}

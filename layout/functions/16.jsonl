@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":38208,"/size":16,"@id":"EngCopyBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41808,"/size":16,"@id":"GdiConvertBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50608,"/size":32,"@id":"__imp_load_NtGdiCreateMetafileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58192,"/size":32,"@id":"__imp_load_NtGdiScaleWindowExtEx"}

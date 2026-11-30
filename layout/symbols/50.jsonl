@@ -1,0 +1,13 @@
+{"/rva":29936,"/size":0,"/vaddr":6442480880,"@id":"D3DKMTQueryFSEBlock"}
+{"/rva":63552,"/size":16,"/vaddr":6442514496,"@id":"StrokeAndFillPath"}
+{"/rva":63792,"/size":16,"/vaddr":6442514736,"@id":"WidenPath"}
+{"/rva":197920,"/size":0,"/vaddr":6442648864,"@id":"__imp_BeginPathImpl"}
+{"/rva":197136,"/size":0,"/vaddr":6442648080,"@id":"__imp_GdiTransparentBlt"}
+{"/rva":196776,"/size":0,"/vaddr":6442647720,"@id":"__imp_GetNearestPaletteIndex"}
+{"/rva":198432,"/size":0,"/vaddr":6442649376,"@id":"__imp_NtGdiDdFlipToGDISurface"}
+{"/rva":198952,"/size":0,"/vaddr":6442649896,"@id":"__imp_NtGdiEngDeletePalette"}
+{"/rva":201984,"/size":0,"/vaddr":6442652928,"@id":"__imp_NtGdiPATHOBJ_bEnum"}
+{"/rva":202208,"/size":0,"/vaddr":6442653152,"@id":"__imp_NtGdiSaveDC"}
+{"/rva":196856,"/size":0,"/vaddr":6442647800,"@id":"__imp_SetDIBits"}
+{"/rva":203272,"/size":0,"/vaddr":6442654216,"@id":"__imp_SetMetaFileBitsEx"}
+{"/rva":46240,"/size":32,"/vaddr":6442497184,"@id":"__imp_load_GetColorAdjustment"}

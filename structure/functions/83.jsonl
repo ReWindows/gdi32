@@ -1,0 +1,12 @@
+{"@id":"EngDeleteClip","symbol_ids":["EngDeleteClip","NtGdiEngDeleteClip"]}
+{"@id":"NtGdiClearBitmapAttributes","symbol_ids":["NtGdiClearBitmapAttributes"]}
+{"@id":"NtGdiCreateColorTransform","symbol_ids":["NtGdiCreateColorTransform"]}
+{"@id":"SetLayoutWidth","symbol_ids":["SetLayoutWidth"]}
+{"@id":"StartDocW","symbol_ids":["StartDocW"]}
+{"@id":"StartFormPage","symbol_ids":["StartFormPage"]}
+{"@id":"__imp_load_EnumICMProfilesW","symbol_ids":["__imp_load_EnumICMProfilesW"]}
+{"@id":"__imp_load_GetMetaFileW","symbol_ids":["__imp_load_GetMetaFileW"]}
+{"@id":"__imp_load_NtGdiCombineTransform","symbol_ids":["__imp_load_NtGdiCombineTransform"]}
+{"@id":"__imp_load_NtGdiCreateDIBitmapInternal","symbol_ids":["__imp_load_NtGdiCreateDIBitmapInternal"]}
+{"@id":"__imp_load_NtGdiDdReleaseDC","symbol_ids":["__imp_load_NtGdiDdReleaseDC"]}
+{"@id":"__tailMerge_ext_ms_win_gdi_dc_create_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_dc_create_l1_1_1_dll"]}

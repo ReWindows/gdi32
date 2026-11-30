@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32016,"/size":16,"@id":"AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29904,"/size":16,"@id":"D3DKMTQueryAllocationResidency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42240,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8256,"/size":64,"@id":"IS_INDEX_IN_USER_SHARED_ARRAY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27888,"/size":16,"@id":"SetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25296,"/size":32,"@id":"__imp_load_EnumFontFamiliesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45520,"/size":32,"@id":"__imp_load_GetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46672,"/size":32,"@id":"__imp_load_GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52576,"/size":32,"@id":"__imp_load_NtGdiEudcLoadUnloadLink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55072,"/size":32,"@id":"__imp_load_NtGdiGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56128,"/size":32,"@id":"__imp_load_NtGdiIntersectClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57520,"/size":32,"@id":"__imp_load_NtGdiRemoveFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58432,"/size":32,"@id":"__imp_load_NtGdiSelectPen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60832,"/size":32,"@id":"__imp_load_PlayEnhMetaFileRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20864,"/size":32,"@id":"__imp_load_RealizePalette"}

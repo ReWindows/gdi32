@@ -1,0 +1,16 @@
+{"/rva":38784,"/size":0,"/vaddr":6442489728,"@id":"EngEraseSurface"}
+{"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsUnrealizeObjectPresent"}
+{"/rva":35616,"/size":16,"/vaddr":6442486560,"@id":"NtGdiD3dContextDestroyAll"}
+{"/rva":30144,"/size":16,"/vaddr":6442481088,"@id":"NtGdiDdDDIReleaseSwapChain"}
+{"/rva":30304,"/size":16,"/vaddr":6442481248,"@id":"NtGdiDdDDISetGammaRamp"}
+{"/rva":51552,"/size":16,"/vaddr":6442502496,"@id":"NtGdiDvpCreateVideoPort"}
+{"/rva":58848,"/size":16,"/vaddr":6442509792,"@id":"NtGdiSetColorSpace"}
+{"/rva":73552,"/size":0,"/vaddr":6442524496,"@id":"Pie"}
+{"/rva":197360,"/size":0,"/vaddr":6442648304,"@id":"__imp_GetTextMetricsW"}
+{"/rva":200792,"/size":0,"/vaddr":6442651736,"@id":"__imp_NtGdiCancelDC"}
+{"/rva":200808,"/size":0,"/vaddr":6442651752,"@id":"__imp_NtGdiCheckBitmapBits"}
+{"/rva":79336,"/size":0,"/vaddr":6442530280,"@id":"__imp_NtGdiDdDDIQueryAdapterInfo"}
+{"/rva":198552,"/size":0,"/vaddr":6442649496,"@id":"__imp_NtGdiDdLockD3D"}
+{"/rva":201144,"/size":0,"/vaddr":6442652088,"@id":"__imp_NtGdiDvpGetVideoPortConnectInfo"}
+{"/rva":37936,"/size":32,"/vaddr":6442488880,"@id":"__imp_load_NtGdiEngAlphaBlend"}
+{"/rva":93256,"/size":0,"/vaddr":6442544200,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLN"}

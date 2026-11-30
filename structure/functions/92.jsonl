@@ -1,0 +1,7 @@
+{"@id":"D3DKMTReleaseKeyedMutex","symbol_ids":["D3DKMTReleaseKeyedMutex","NtGdiDdDDIReleaseKeyedMutex"]}
+{"@id":"DdEntry1","symbol_ids":["DdEntry1","NtGdiD3dContextCreate"]}
+{"@id":"GetWindowOrgEx","symbol_ids":["GetWindowOrgEx"]}
+{"@id":"InvertRgn","symbol_ids":["InvertRgn","InvertRgnStub"]}
+{"@id":"__imp_load_GdiConvertEnhMetaFile","symbol_ids":["__imp_load_GdiConvertEnhMetaFile"]}
+{"@id":"__imp_load_MirrorRgn","symbol_ids":["__imp_load_MirrorRgn"]}
+{"@id":"__imp_load_NtGdiExtFloodFill","symbol_ids":["__imp_load_NtGdiExtFloodFill"]}

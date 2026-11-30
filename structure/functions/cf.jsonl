@@ -1,0 +1,8 @@
+{"@id":"D3DKMTOpenKeyedMutex2","symbol_ids":["D3DKMTOpenKeyedMutex2","NtGdiDdDDIOpenKeyedMutex2"]}
+{"@id":"D3DKMTReserveGpuVirtualAddress","symbol_ids":["D3DKMTReserveGpuVirtualAddress","NtGdiDdDDIReserveGpuVirtualAddress"]}
+{"@id":"GetKerningPairsW","symbol_ids":["GetKerningPairsW"]}
+{"@id":"NtGdiForceUFIMapping","symbol_ids":["NtGdiForceUFIMapping"]}
+{"@id":"__imp_load_CloseMetaFile","symbol_ids":["__imp_load_CloseMetaFile"]}
+{"@id":"__imp_load_GdiConvertMetaFilePict","symbol_ids":["__imp_load_GdiConvertMetaFilePict"]}
+{"@id":"__imp_load_NtGdiDvpGetVideoPortOutputFormats","symbol_ids":["__imp_load_NtGdiDvpGetVideoPortOutputFormats"]}
+{"@id":"__imp_load_RestoreDCImpl","symbol_ids":["__imp_load_RestoreDCImpl"]}

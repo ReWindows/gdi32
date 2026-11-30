@@ -1,0 +1,6 @@
+{"@id":"CreateBrushIndirect","symbol_ids":["CreateBrushIndirect","CreateBrushIndirectStub"]}
+{"@id":"GdiGetBitmapBitsSize","symbol_ids":["GdiGetBitmapBitsSize"]}
+{"@id":"NtGdiExtFloodFill","symbol_ids":["NtGdiExtFloodFill"]}
+{"@id":"NtGdiGetLinkedUFIs","symbol_ids":["NtGdiGetLinkedUFIs"]}
+{"@id":"ResizePalette","symbol_ids":["ResizePalette","ResizePaletteStub"]}
+{"@id":"__imp_load_NtGdiBRUSHOBJ_DeleteRbrush","symbol_ids":["__imp_load_NtGdiBRUSHOBJ_DeleteRbrush"]}

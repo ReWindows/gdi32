@@ -1,0 +1,5 @@
+{"@id":"D3DKMTOpenSwapChain","symbol_ids":["D3DKMTOpenSwapChain","NtGdiDdDDIOpenSwapChain"]}
+{"@id":"GetCharWidthInfo","symbol_ids":["GetCharWidthInfo","NtGdiGetCharWidthInfo"]}
+{"@id":"NtGdiGetGlyphIndicesWInternal","symbol_ids":["NtGdiGetGlyphIndicesWInternal"]}
+{"@id":"SetBitmapBits","symbol_ids":["SetBitmapBits","SetBitmapBitsStub"]}
+{"@id":"__imp_load_GetViewportOrgEx","symbol_ids":["__imp_load_GetViewportOrgEx"]}

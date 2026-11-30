@@ -1,0 +1,10 @@
+{"@id":"DdEntry43","symbol_ids":["DdEntry43","NtGdiDdReenableDirectDrawObject"]}
+{"@id":"ExtCreateRegion","symbol_ids":["ExtCreateRegion"]}
+{"@id":"GdiEntry5","symbol_ids":["GdiEntry5"]}
+{"@id":"GdiGetBatchLimit","symbol_ids":["GdiGetBatchLimit"]}
+{"@id":"NtGdiHfontCreate","symbol_ids":["NtGdiHfontCreate"]}
+{"@id":"NtGdiSelectBrush","symbol_ids":["NtGdiSelectBrush"]}
+{"@id":"NtGdiSetDIBitsToDeviceInternal","symbol_ids":["NtGdiSetDIBitsToDeviceInternal"]}
+{"@id":"SetGraphicsMode","symbol_ids":["SetGraphicsMode"]}
+{"@id":"__imp_load_GetEnhMetaFileDescriptionA","symbol_ids":["__imp_load_GetEnhMetaFileDescriptionA"]}
+{"@id":"__imp_load_SetTextAlignImpl","symbol_ids":["__imp_load_SetTextAlignImpl"]}

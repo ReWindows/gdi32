@@ -1,0 +1,9 @@
+{"@id":"#ordinal1003","symbol_ids":["#ordinal1003","DwmGetSurfaceData"]}
+{"@id":"D3DKMTSetQueuedLimit","symbol_ids":["D3DKMTSetQueuedLimit","NtGdiDdDDISetQueuedLimit"]}
+{"@id":"DdEntry39","symbol_ids":["DdEntry39","NtGdiDdLock"]}
+{"@id":"GdiCleanCacheDC","symbol_ids":["GdiCleanCacheDC"]}
+{"@id":"GetObjectType","symbol_ids":["GetObjectType","GetObjectTypeStub"]}
+{"@id":"NtGdiSelectClipPath","symbol_ids":["NtGdiSelectClipPath"]}
+{"@id":"__imp_load_GetCharWidthI","symbol_ids":["__imp_load_GetCharWidthI"]}
+{"@id":"__imp_load_NtGdiEngAssociateSurface","symbol_ids":["__imp_load_NtGdiEngAssociateSurface"]}
+{"@id":"__imp_load_NtGdiSetSystemPaletteUse","symbol_ids":["__imp_load_NtGdiSetSystemPaletteUse"]}

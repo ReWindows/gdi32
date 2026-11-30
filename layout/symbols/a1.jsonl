@@ -1,0 +1,6 @@
+{"/rva":29088,"/size":0,"/vaddr":6442480032,"@id":"D3DKMTGetDeviceState"}
+{"/rva":43680,"/size":16,"/vaddr":6442494624,"@id":"GdiGetLocalBrush"}
+{"/rva":24224,"/size":16,"/vaddr":6442475168,"@id":"GetFontFileData"}
+{"/rva":61776,"/size":16,"/vaddr":6442512720,"@id":"SaveDCImpl"}
+{"/rva":197728,"/size":0,"/vaddr":6442648672,"@id":"__imp_Arc"}
+{"/rva":49168,"/size":32,"/vaddr":6442500112,"@id":"__imp_load_NtGdiAddRemoteFontToDC"}

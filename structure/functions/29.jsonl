@@ -1,0 +1,11 @@
+{"@id":"ArcTo","symbol_ids":["ArcTo"]}
+{"@id":"D3DKMTSetContextSchedulingPriority","symbol_ids":["D3DKMTSetContextSchedulingPriority","NtGdiDdDDISetContextSchedulingPriority"]}
+{"@id":"EngUnicodeToMultiByteN","symbol_ids":["EngUnicodeToMultiByteN"]}
+{"@id":"GetCharacterPlacementW","symbol_ids":["GetCharacterPlacementW"]}
+{"@id":"GetRelAbs","symbol_ids":["GetRelAbs"]}
+{"@id":"IsBitBltPresent","symbol_ids":["IsBitBltPresent","IsCreateBitmapIndirectPresent","IsCreateBitmapPresent","IsCreateCompatibleBitmapPresent","IsCreateDIBSectionPresent","IsCreatePatternBrushPresent","IsCreatePenPresent","IsCreateSolidBrushPresent","IsDPtoLPPresent","IsGetBitmapBitsPresent","IsGetBkColorPresent","IsGetDIBitsPresent","IsGetPixelPresent","IsGetViewportOrgExPresent","IsPatBltPresent","IsPolylinePresent","IsSetBkColorPresent","IsSetDIBitsPresent","IsSetWindowExtExPresent","IsSetWindowOrgExPresent","IsStretchBltPresent"]}
+{"@id":"NtGdiGetServerMetaFileBits","symbol_ids":["NtGdiGetServerMetaFileBits"]}
+{"@id":"NtGdiRectInRegion","symbol_ids":["NtGdiRectInRegion"]}
+{"@id":"NtGdiStartPage","symbol_ids":["NtGdiStartPage"]}
+{"@id":"NtGdiStretchBlt","symbol_ids":["NtGdiStretchBlt"]}
+{"@id":"__imp_load_NtGdiHT_Get8BPPFormatPalette","symbol_ids":["__imp_load_NtGdiHT_Get8BPPFormatPalette"]}

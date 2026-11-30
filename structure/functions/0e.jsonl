@@ -1,0 +1,8 @@
+{"@id":"CreateICW","symbol_ids":["CreateICW"]}
+{"@id":"D3DKMTRegisterTrimNotification","symbol_ids":["D3DKMTRegisterTrimNotification"]}
+{"@id":"GetPixelFormat","symbol_ids":["GetPixelFormat"]}
+{"@id":"NtGdiGetDCforBitmap","symbol_ids":["NtGdiGetDCforBitmap"]}
+{"@id":"Polygon","symbol_ids":["Polygon","PolygonStub"]}
+{"@id":"SetPolyFillMode","symbol_ids":["SetPolyFillMode"]}
+{"@id":"__imp_load_NtGdiGetCharSet","symbol_ids":["__imp_load_NtGdiGetCharSet"]}
+{"@id":"__imp_load_NtGdiXLATEOBJ_hGetColorTransform","symbol_ids":["__imp_load_NtGdiXLATEOBJ_hGetColorTransform"]}

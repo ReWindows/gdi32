@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28656,"/size":16,"@id":"D3DKMTCreateKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29152,"/size":16,"@id":"D3DKMTGetPresentHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63120,"/size":16,"@id":"SetTextColorImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22864,"/size":32,"@id":"__imp_load_CreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42832,"/size":32,"@id":"__imp_load_GdiEntry16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49504,"/size":32,"@id":"__imp_load_NtGdiBeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36064,"/size":32,"@id":"__imp_load_NtGdiDdLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53584,"/size":32,"@id":"__imp_load_NtGdiGetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61408,"/size":32,"@id":"__imp_load_RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62416,"/size":32,"@id":"__imp_load_SetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64032,"/size":12,"@id":"gdiPlaySpoolStream"}

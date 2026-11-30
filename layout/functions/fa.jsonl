@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28784,"/size":16,"@id":"D3DKMTDestroyContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31328,"/size":16,"@id":"NtGdiGetRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22160,"/size":16,"@id":"OffsetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41680,"/size":32,"@id":"__imp_load_GdiConvertBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32464,"/size":32,"@id":"__imp_load_NtGdiCLIPOBJ_cEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60112,"/size":32,"@id":"__imp_load_NtGdiTransparentBlt"}

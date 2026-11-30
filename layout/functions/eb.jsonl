@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13424,"/size":128,"@id":"CreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29744,"/size":16,"@id":"D3DKMTOutputDuplGetPointerShapeData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30256,"/size":16,"@id":"D3DKMTSetDisplayPrivateDriverFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35088,"/size":16,"@id":"DdEntry2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36960,"/size":16,"@id":"DdEntry55"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50304,"/size":16,"@id":"NtGdiCreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58992,"/size":16,"@id":"NtGdiSetFontEnumeration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60192,"/size":16,"@id":"NtGdiUMPDEngFreeUserMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37456,"/size":32,"@id":"__imp_load_DrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48016,"/size":32,"@id":"__imp_load_GetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24720,"/size":32,"@id":"__imp_load_GetTextExtentPoint32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33232,"/size":32,"@id":"__imp_load_NtGdiCreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55648,"/size":32,"@id":"__imp_load_NtGdiGetTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22512,"/size":32,"@id":"__imp_load_SwapBuffers"}

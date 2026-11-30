@@ -1,0 +1,16 @@
+{"/rva":28880,"/size":0,"/vaddr":6442479824,"@id":"D3DKMTDestroyPagingQueue"}
+{"/rva":26224,"/size":0,"/vaddr":6442477168,"@id":"IsGetEnhMetaFileBitsPresent"}
+{"/rva":30192,"/size":16,"/vaddr":6442481136,"@id":"NtGdiDdDDISetAllocationPriority"}
+{"/rva":36432,"/size":16,"/vaddr":6442487376,"@id":"NtGdiDdRenderMoComp"}
+{"/rva":39792,"/size":16,"/vaddr":6442490736,"@id":"NtGdiEngStrokeAndFillPath"}
+{"/rva":57360,"/size":16,"/vaddr":6442508304,"@id":"NtGdiPtVisible"}
+{"/rva":59136,"/size":16,"/vaddr":6442510080,"@id":"NtGdiSetLayout"}
+{"/rva":59472,"/size":16,"/vaddr":6442510416,"@id":"NtGdiSetPixelFormat"}
+{"/rva":198840,"/size":0,"/vaddr":6442649784,"@id":"__imp_EngAcquireSemaphore"}
+{"/rva":197112,"/size":0,"/vaddr":6442648056,"@id":"__imp_GetMapMode"}
+{"/rva":197936,"/size":0,"/vaddr":6442648880,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
+{"/rva":201176,"/size":0,"/vaddr":6442652120,"@id":"__imp_NtGdiDvpGetVideoPortLine"}
+{"/rva":196808,"/size":0,"/vaddr":6442647752,"@id":"__imp_SetWindowOrgEx"}
+{"/rva":43216,"/size":32,"/vaddr":6442494160,"@id":"__imp_load_GdiEntry9"}
+{"/rva":40720,"/size":32,"/vaddr":6442491664,"@id":"__imp_load_NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/rva":54544,"/size":32,"/vaddr":6442505488,"@id":"__imp_load_NtGdiGetGlyphIndicesW"}

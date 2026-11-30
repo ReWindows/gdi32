@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":35328,"/size":16,"@id":"DdEntry24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35760,"/size":16,"@id":"DdEntry32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8320,"/size":16,"@id":"DeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53376,"/size":16,"@id":"NtGdiGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62016,"/size":16,"@id":"SelectFontLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48544,"/size":32,"@id":"__imp_load_IsValidEnhMetaRecordOffExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49840,"/size":32,"@id":"__imp_load_NtGdiCloseFigure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52624,"/size":32,"@id":"__imp_load_NtGdiExcludeClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54784,"/size":32,"@id":"__imp_load_NtGdiGetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55504,"/size":32,"@id":"__imp_load_NtGdiGetTextExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27152,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_private_l1_1_0_dll"}

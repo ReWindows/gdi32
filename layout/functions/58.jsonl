@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":70800,"/size":64,"@id":"EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51936,"/size":16,"@id":"NtGdiDvpGetVideoPortLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52896,"/size":16,"@id":"NtGdiExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53136,"/size":16,"@id":"NtGdiFontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42256,"/size":32,"@id":"__imp_load_GdiDeleteLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44800,"/size":32,"@id":"__imp_load_GdiQueryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47296,"/size":32,"@id":"__imp_load_GetMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50032,"/size":32,"@id":"__imp_load_NtGdiConvertMetafileRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55600,"/size":32,"@id":"__imp_load_NtGdiGetTextFaceW"}

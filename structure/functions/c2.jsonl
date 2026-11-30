@@ -1,0 +1,9 @@
+{"@id":"BRUSHOBJ_pvGetRbrush","symbol_ids":["BRUSHOBJ_pvGetRbrush","NtGdiBRUSHOBJ_pvGetRbrush"]}
+{"@id":"EngGetCurrentCodePage","symbol_ids":["EngGetCurrentCodePage"]}
+{"@id":"GdiEntry8","symbol_ids":["GdiEntry8"]}
+{"@id":"GetFontAssocStatus","symbol_ids":["GetFontAssocStatus"]}
+{"@id":"IsStartDocAPresent","symbol_ids":["IsStartDocAPresent"]}
+{"@id":"__imp_load_NtGdiDestroyPhysicalMonitor","symbol_ids":["__imp_load_NtGdiDestroyPhysicalMonitor"]}
+{"@id":"__imp_load_NtGdiGetFontData","symbol_ids":["__imp_load_NtGdiGetFontData"]}
+{"@id":"__imp_load_NtGdiPATHOBJ_bEnum","symbol_ids":["__imp_load_NtGdiPATHOBJ_bEnum"]}
+{"@id":"__imp_load_NtGdiSelectFont","symbol_ids":["__imp_load_NtGdiSelectFont"]}

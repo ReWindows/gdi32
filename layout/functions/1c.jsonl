@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28480,"/size":16,"@id":"D3DKMTCheckOcclusion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38928,"/size":16,"@id":"EngFreeModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31184,"/size":16,"@id":"NtGdiDeleteObjectApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53232,"/size":16,"@id":"NtGdiFrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24432,"/size":32,"@id":"__imp_load_GetKerningPairsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47200,"/size":32,"@id":"__imp_load_GetLogColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39136,"/size":32,"@id":"__imp_load_NtGdiEngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39472,"/size":32,"@id":"__imp_load_NtGdiEngPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59392,"/size":32,"@id":"__imp_load_NtGdiSetPixel"}

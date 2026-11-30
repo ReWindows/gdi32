@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28976,"/size":16,"@id":"D3DKMTFlipOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43536,"/size":16,"@id":"GdiGetCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60720,"/size":16,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55840,"/size":32,"@id":"__imp_load_NtGdiGetWidthTable"}

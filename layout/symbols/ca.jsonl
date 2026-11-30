@@ -1,0 +1,12 @@
+{"/rva":35184,"/size":0,"/vaddr":6442486128,"@id":"DdEntry21"}
+{"/rva":43776,"/size":16,"/vaddr":6442494720,"@id":"GdiGetLocalFont"}
+{"/rva":72384,"/size":144,"/vaddr":6442523328,"@id":"GetGlyphOutlineAStub"}
+{"/rva":51216,"/size":16,"/vaddr":6442502160,"@id":"NtGdiDoBanding"}
+{"/rva":56016,"/size":16,"/vaddr":6442506960,"@id":"NtGdiHLSurfSetInformation"}
+{"/rva":189896,"/size":0,"/vaddr":6442640840,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":199904,"/size":0,"/vaddr":6442650848,"@id":"__imp_GdiIsUMPDSandboxingEnabled"}
+{"/rva":200648,"/size":0,"/vaddr":6442651592,"@id":"__imp_MirrorRgn"}
+{"/rva":201832,"/size":0,"/vaddr":6442652776,"@id":"__imp_NtGdiGetWidthTable"}
+{"/rva":49312,"/size":32,"/vaddr":6442500256,"@id":"__imp_load_NtGdiAngleArc"}
+{"/rva":58528,"/size":32,"/vaddr":6442509472,"@id":"__imp_load_NtGdiSetBitmapBits"}
+{"/rva":63136,"/size":32,"/vaddr":6442514080,"@id":"__imp_load_SetTextJustification"}

@@ -1,0 +1,13 @@
+{"/rva":89208,"/size":0,"/vaddr":6442540152,"@id":"??_C@_1DO@DOPCEKIK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAm?$AAe?$AAt?$AAa?$AAf?$AAi?$AAl?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
+{"/rva":30032,"/size":0,"/vaddr":6442480976,"@id":"D3DKMTQueryVidPnExclusiveOwnership"}
+{"/rva":35424,"/size":0,"/vaddr":6442486368,"@id":"DdEntry26"}
+{"/rva":37296,"/size":0,"/vaddr":6442488240,"@id":"DdQueryVisRgnUniqueness"}
+{"/rva":72608,"/size":0,"/vaddr":6442523552,"@id":"GetMetaFileBitsEx"}
+{"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsCloseFigureImplPresent"}
+{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"IsCreateDIBitmapPresent"}
+{"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsExtEscapeImplPresent"}
+{"/rva":22556,"/size":0,"/vaddr":6442473500,"@id":"IsSetBkColorPresent"}
+{"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsSetROP2Present"}
+{"/rva":200416,"/size":0,"/vaddr":6442651360,"@id":"__imp_GetMetaFileW"}
+{"/rva":27904,"/size":32,"/vaddr":6442478848,"@id":"__imp_load_ExcludeClipRect"}
+{"/rva":62896,"/size":32,"/vaddr":6442513840,"@id":"__imp_load_SetRelAbs"}

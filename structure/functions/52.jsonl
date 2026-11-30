@@ -1,0 +1,8 @@
+{"@id":"CloseFigureImpl","symbol_ids":["CloseFigureImpl"]}
+{"@id":"D3DKMTQueryVideoMemoryInfo","symbol_ids":["D3DKMTQueryVideoMemoryInfo","NtGdiDdDDIQueryVideoMemoryInfo"]}
+{"@id":"NtGdiPatBlt","symbol_ids":["NtGdiPatBlt"]}
+{"@id":"SetPixel","symbol_ids":["SetPixel","SetPixelStub"]}
+{"@id":"__imp_load_CreateFontA","symbol_ids":["__imp_load_CreateFontA"]}
+{"@id":"__imp_load_GetEnhMetaFileHeader","symbol_ids":["__imp_load_GetEnhMetaFileHeader"]}
+{"@id":"__imp_load_NtGdiDdSetOverlayPosition","symbol_ids":["__imp_load_NtGdiDdSetOverlayPosition"]}
+{"@id":"bInitSystemAndFontsDirectoriesW","symbol_ids":["bInitSystemAndFontsDirectoriesW"]}

@@ -1,0 +1,9 @@
+{"@id":"GetPaletteEntries","symbol_ids":["GetPaletteEntries","GetPaletteEntriesStub"]}
+{"@id":"GetSystemPaletteUse","symbol_ids":["GetSystemPaletteUse"]}
+{"@id":"GetTextFaceA","symbol_ids":["GetTextFaceA","GetTextFaceAStub"]}
+{"@id":"NtGdiStartDoc","symbol_ids":["NtGdiStartDoc"]}
+{"@id":"SetViewportOrgEx","symbol_ids":["SetViewportOrgEx","SetViewportOrgExStub"]}
+{"@id":"XLATEOBJ_piVector","symbol_ids":["XLATEOBJ_piVector"]}
+{"@id":"__imp_load_CreateDIBitmap","symbol_ids":["__imp_load_CreateDIBitmap"]}
+{"@id":"__imp_load_GetCharWidthFloatA","symbol_ids":["__imp_load_GetCharWidthFloatA"]}
+{"@id":"__imp_load_NtGdiDvpGetVideoPortFlipStatus","symbol_ids":["__imp_load_NtGdiDvpGetVideoPortFlipStatus"]}

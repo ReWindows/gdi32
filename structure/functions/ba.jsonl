@@ -1,0 +1,10 @@
+{"@id":"D3DKMTSetGammaRamp","symbol_ids":["D3DKMTSetGammaRamp","NtGdiDdDDISetGammaRamp"]}
+{"@id":"D3DKMTSetVidPnSourceHwProtection","symbol_ids":["D3DKMTSetVidPnSourceHwProtection","NtGdiDdDDISetVidPnSourceHwProtection"]}
+{"@id":"DdQueryDisplaySettingsUniqueness","symbol_ids":["DdQueryDisplaySettingsUniqueness","GdiEntry13"]}
+{"@id":"DeleteRegion","symbol_ids":["DeleteRegion"]}
+{"@id":"IsCreateFontIndirectAPresent","symbol_ids":["IsCreateFontIndirectAPresent","IsEnumFontFamiliesAPresent","IsEnumFontFamiliesExAPresent","IsGetCharWidthAPresent","IsGetKerningPairsAPresent","IsGetOutlineTextMetricsAPresent","IsGetTextFaceAPresent","IsTranslateCharsetInfoPresent"]}
+{"@id":"__imp_load_CreatePolyPolygonRgn","symbol_ids":["__imp_load_CreatePolyPolygonRgn"]}
+{"@id":"__imp_load_EnumFontsA","symbol_ids":["__imp_load_EnumFontsA"]}
+{"@id":"__imp_load_GetObjectType","symbol_ids":["__imp_load_GetObjectType"]}
+{"@id":"__imp_load_NtGdiDvpCanCreateVideoPort","symbol_ids":["__imp_load_NtGdiDvpCanCreateVideoPort"]}
+{"@id":"__imp_load_PatBlt","symbol_ids":["__imp_load_PatBlt"]}

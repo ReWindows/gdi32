@@ -1,0 +1,8 @@
+{"@id":"EngLoadModule","symbol_ids":["EngLoadModule"]}
+{"@id":"GdiStartDocEMF","symbol_ids":["GdiStartDocEMF"]}
+{"@id":"NtGdiAngleArc","symbol_ids":["NtGdiAngleArc"]}
+{"@id":"NtGdiDvpGetVideoPortField","symbol_ids":["NtGdiDvpGetVideoPortField"]}
+{"@id":"SetBitmapAttributes","symbol_ids":["SetBitmapAttributes"]}
+{"@id":"StrokePathImpl","symbol_ids":["StrokePathImpl"]}
+{"@id":"__imp_load_GdiGetPageCount","symbol_ids":["__imp_load_GdiGetPageCount"]}
+{"@id":"__imp_load_GetKerningPairsA","symbol_ids":["__imp_load_GetKerningPairsA"]}

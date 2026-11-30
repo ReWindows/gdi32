@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32928,"/size":16,"@id":"ColorMatchToTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40752,"/size":16,"@id":"FONTOBJ_cGetAllGlyphHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31936,"/size":32,"@id":"__imp_load_AddFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44752,"/size":32,"@id":"__imp_load_NtGdiQueryFonts"}

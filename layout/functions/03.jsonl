@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":35280,"/size":16,"@id":"DdEntry23"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71440,"/size":112,"@id":"Escape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40896,"/size":16,"@id":"FONTOBJ_pfdg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18784,"/size":112,"@id":"Rectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48256,"/size":32,"@id":"__imp_load_GetTextMetricsAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37168,"/size":32,"@id":"__imp_load_NtGdiDdAttachSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54832,"/size":32,"@id":"__imp_load_NtGdiGetMonitorID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55408,"/size":32,"@id":"__imp_load_NtGdiGetStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56320,"/size":32,"@id":"__imp_load_NtGdiMakeInfoDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58864,"/size":32,"@id":"__imp_load_NtGdiSetDIBitsToDeviceInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22224,"/size":32,"@id":"__imp_load_SetBrushOrgEx"}

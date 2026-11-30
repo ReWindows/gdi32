@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":30736,"/size":16,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49296,"/size":16,"@id":"NtGdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48304,"/size":32,"@id":"__imp_load_GetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57904,"/size":32,"@id":"__imp_load_NtGdiSTROBJ_bEnumPositionsOnly"}
