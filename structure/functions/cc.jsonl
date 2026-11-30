@@ -1,5 +1,4 @@
-{"@id":"FillPath","symbol_ids":["FillPath"]}
+{"@id":"FillPath","symbol_ids":["FillPath","FillPath_Forwarder"]}
 {"@id":"IsGetTextExtentExPointIPresent","symbol_ids":["IsGetTextExtentExPointIPresent"]}
-{"@id":"SelectClipRgn","symbol_ids":["SelectClipRgn"]}
-{"@id":"__imp_load_NtGdiXLATEOBJ_cGetPalette","symbol_ids":["__imp_load_NtGdiXLATEOBJ_cGetPalette"]}
+{"@id":"SelectClipRgn","symbol_ids":["SelectClipRgn","SelectClipRgn_Forwarder"]}
 {"@id":"__imp_load_SetViewportOrgEx","symbol_ids":["__imp_load_SetViewportOrgEx"]}

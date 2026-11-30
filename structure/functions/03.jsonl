@@ -1,9 +1,3 @@
-{"@id":"D3DKMTSetProcessDeviceRemovalSupport","symbol_ids":["D3DKMTSetProcessDeviceRemovalSupport","NtGdiDdDDISetProcessDeviceRemovalSupport"]}
-{"@id":"DdEntry23","symbol_ids":["DdEntry23","NtGdiDdDestroySurface"]}
-{"@id":"Escape","symbol_ids":["Escape"]}
-{"@id":"FONTOBJ_pfdg","symbol_ids":["FONTOBJ_pfdg","NtGdiFONTOBJ_pfdg"]}
-{"@id":"Rectangle","symbol_ids":["Rectangle"]}
-{"@id":"__imp_load_GetCharABCWidthsFloatI","symbol_ids":["__imp_load_GetCharABCWidthsFloatI"]}
-{"@id":"__imp_load_GetTextMetricsAImpl","symbol_ids":["__imp_load_GetTextMetricsAImpl"]}
-{"@id":"__imp_load_NtGdiDdAttachSurface","symbol_ids":["__imp_load_NtGdiDdAttachSurface"]}
+{"@id":"IsCreateDIBPatternBrushPtPresent","symbol_ids":["IsCreateDIBPatternBrushPtPresent","IsCreateDIBitmapPresent","IsGdiGradientFillPresent","IsGdiTransparentBltPresent","IsGetBrushOrgExPresent","IsGetDIBColorTablePresent","IsGetMapModePresent","IsGetWindowExtExPresent","IsGetWindowOrgExPresent","IsLPtoDPPresent","IsOffsetWindowOrgExPresent","IsSetBrushOrgExPresent","IsSetDIBColorTablePresent","IsSetDIBitsToDevicePresent","IsSetMapModePresent","IsSetPixelPresent","IsSetViewportExtExPresent","IsSetViewportOrgExPresent"]}
+{"@id":"Rectangle","symbol_ids":["Rectangle","Rectangle_Forwarder"]}
 {"@id":"__imp_load_SetBrushOrgEx","symbol_ids":["__imp_load_SetBrushOrgEx"]}

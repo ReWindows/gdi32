@@ -1,7 +1,2 @@
-{"@id":"D3DKMTGetResourcePresentPrivateDriverData","symbol_ids":["D3DKMTGetResourcePresentPrivateDriverData","NtGdiDdDDIGetResourcePresentPrivateDriverData"]}
-{"@id":"FONTOBJ_pQueryGlyphAttrs","symbol_ids":["FONTOBJ_pQueryGlyphAttrs","NtGdiFONTOBJ_pQueryGlyphAttrs"]}
-{"@id":"GditGetCallerTLStorage","symbol_ids":["GditGetCallerTLStorage"]}
-{"@id":"GetETM","symbol_ids":["GetETM"]}
-{"@id":"GetObjectW","symbol_ids":["GetObjectW"]}
+{"@id":"GetObjectW","symbol_ids":["GetObjectW","GetObjectW_Forwarder"]}
 {"@id":"__imp_load_ChoosePixelFormat","symbol_ids":["__imp_load_ChoosePixelFormat"]}
-{"@id":"__imp_load_EngWideCharToMultiByte","symbol_ids":["__imp_load_EngWideCharToMultiByte"]}
