@@ -1,6 +1,6 @@
-{"/rva":1332680,"/size":0,"/vaddr":6443783624,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
+{"/rva":1332568,"/size":0,"/vaddr":6443783512,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
 {"/rva":187360,"/size":3852,"/vaddr":6442638304,"@id":"?ArabicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/rva":609952,"/size":36,"/vaddr":6443060896,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
+{"/rva":609768,"/size":36,"/vaddr":6443060712,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
 {"/rva":294080,"/size":192,"/vaddr":6442745024,"@id":"CreateFontW"}
 {"/rva":466384,"/size":32,"/vaddr":6442917328,"@id":"DdGetBltStatus"}
 {"/rva":44880,"/size":208,"/vaddr":6442495824,"@id":"MF_EOF"}
@@ -15,5 +15,5 @@
 {"/rva":348080,"/size":16,"/vaddr":6442799024,"@id":"ZwUserSetGestureConfig"}
 {"/rva":331104,"/size":16,"/vaddr":6442782048,"@id":"ZwUserSetSensorPresence"}
 {"/rva":348848,"/size":16,"/vaddr":6442799792,"@id":"ZwUserUnregisterSessionPort"}
-{"/rva":1446684,"/size":0,"/vaddr":6443897628,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
+{"/rva":1446540,"/size":0,"/vaddr":6443897484,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
 {"/rva":873656,"/size":0,"/vaddr":6443324600,"@id":"gszDisplayDevice"}

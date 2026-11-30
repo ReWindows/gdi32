@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":105224,"/size":1052,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197920,"/size":96,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473376,"/size":16,"@id":"AddFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627476,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626820,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598108,"/size":300,"@id":"MF_DoTransparentBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332528,"/size":16,"@id":"NtUserGetKeyboardLayoutList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348128,"/size":16,"@id":"NtUserSetImeOwnerWindow"}

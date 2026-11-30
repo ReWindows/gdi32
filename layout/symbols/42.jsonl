@@ -2,8 +2,8 @@
 {"/rva":115412,"/size":0,"/vaddr":6442566356,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
 {"/rva":589152,"/size":244,"/vaddr":6443040096,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
 {"/rva":340624,"/size":0,"/vaddr":6442791568,"@id":"DdEntry52"}
-{"/rva":735456,"/size":1072,"/vaddr":6443186400,"@id":"EditMoveSelection"}
-{"/rva":528848,"/size":32,"/vaddr":6442979792,"@id":"GdiSetLastError"}
+{"/rva":735424,"/size":1072,"/vaddr":6443186368,"@id":"EditMoveSelection"}
+{"/rva":528816,"/size":32,"/vaddr":6442979760,"@id":"GdiSetLastError"}
 {"/rva":341936,"/size":0,"/vaddr":6442792880,"@id":"GetCOPPCompatibleOPMInformation"}
 {"/rva":335808,"/size":0,"/vaddr":6442786752,"@id":"NtDCompositionBeginFrame"}
 {"/rva":336224,"/size":0,"/vaddr":6442787168,"@id":"NtDCompositionOpenSharedResourceHandle"}
@@ -12,7 +12,7 @@
 {"/rva":333760,"/size":0,"/vaddr":6442784704,"@id":"NtUserCloseDesktop"}
 {"/rva":344832,"/size":0,"/vaddr":6442795776,"@id":"NtUserDeferWindowPosAndBand"}
 {"/rva":347568,"/size":0,"/vaddr":6442798512,"@id":"NtUserRegisterServicesProcess"}
-{"/rva":643520,"/size":352,"/vaddr":6443094464,"@id":"ScriptStringGetLogicalWidths"}
+{"/rva":642992,"/size":352,"/vaddr":6443093936,"@id":"ScriptStringGetLogicalWidths"}
 {"/rva":455632,"/size":16,"/vaddr":6442906576,"@id":"SetSystemPaletteUse"}
 {"/rva":303888,"/size":416,"/vaddr":6442754832,"@id":"StartPage"}
 {"/rva":338864,"/size":16,"/vaddr":6442789808,"@id":"ZwGdiDdDDINetDispStartMiracastDisplayDevice"}
@@ -22,6 +22,6 @@
 {"/rva":343680,"/size":16,"/vaddr":6442794624,"@id":"ZwGdiSwapBuffers"}
 {"/rva":331600,"/size":16,"/vaddr":6442782544,"@id":"ZwUserCallNextHookEx"}
 {"/rva":344960,"/size":16,"/vaddr":6442795904,"@id":"ZwUserDiscardPointerFrameMessages"}
-{"/rva":1446564,"/size":0,"/vaddr":6443897508,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
-{"/rva":833008,"/size":0,"/vaddr":6443283952,"@id":"__imp_RtlAllocateHeap"}
+{"/rva":1446420,"/size":0,"/vaddr":6443897364,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
+{"/rva":832968,"/size":0,"/vaddr":6443283912,"@id":"__imp_RtlAllocateHeap"}
 {"/rva":1458168,"/size":0,"/vaddr":6443909112,"@id":"fpTranslateBitmapBits"}

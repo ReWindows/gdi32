@@ -1,9 +1,9 @@
-{"/rva":1273120,"/size":0,"/vaddr":6443724064,"@id":"??_C@_05CJHHMHB@Tunga?$AA@"}
+{"/rva":1273008,"/size":0,"/vaddr":6443723952,"@id":"??_C@_05CJHHMHB@Tunga?$AA@"}
 {"/rva":875408,"/size":0,"/vaddr":6443326352,"@id":"??_C@_0BK@CFJIKCPL@WcsGetDefaultColorProfile?$AA@"}
-{"/rva":1341088,"/size":0,"/vaddr":6443792032,"@id":"??_C@_1HE@KHKFDJCJ@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":659028,"/size":264,"/vaddr":6443109972,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
+{"/rva":1340976,"/size":0,"/vaddr":6443791920,"@id":"??_C@_1HE@KHKFDJCJ@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":658500,"/size":264,"/vaddr":6443109444,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
 {"/rva":13152,"/size":0,"/vaddr":6442464096,"@id":"?IndicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":755424,"/size":168,"/vaddr":6443206368,"@id":"?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
+{"/rva":755392,"/size":168,"/vaddr":6443206336,"@id":"?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":57832,"/size":0,"/vaddr":6442508776,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
 {"/rva":181180,"/size":0,"/vaddr":6442632124,"@id":"?Resize@?$MemoryBuffer@UotlFeatureDesc@@@@QEAAHJ@Z"}
 {"/rva":473776,"/size":416,"/vaddr":6442924720,"@id":"AddFontResourceTracking"}
@@ -25,5 +25,5 @@
 {"/rva":341280,"/size":16,"/vaddr":6442792224,"@id":"ZwGdiEngCreateClip"}
 {"/rva":341632,"/size":16,"/vaddr":6442792576,"@id":"ZwGdiEngUnlockSurface"}
 {"/rva":345248,"/size":16,"/vaddr":6442796192,"@id":"ZwUserEnableMouseInPointer"}
-{"/rva":832272,"/size":0,"/vaddr":6443283216,"@id":"__imp_GetProfileStringW"}
+{"/rva":832264,"/size":0,"/vaddr":6443283208,"@id":"__imp_GetProfileStringW"}
 {"/rva":831704,"/size":0,"/vaddr":6443282648,"@id":"__imp_ReleaseDC"}

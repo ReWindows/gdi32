@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":452232,"/size":88,"@id":"?FindLookupList@otlTableCacheData@@QEAAPEAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222976,"/size":371,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731732,"/size":140,"@id":"?GetReorderClass@@YAE_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731700,"/size":140,"@id":"?GetReorderClass@@YAE_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20432,"/size":743,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611152,"/size":128,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610464,"/size":128,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451448,"/size":40,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527488,"/size":16,"@id":"CreateEllipticRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527456,"/size":16,"@id":"CreateEllipticRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340288,"/size":16,"@id":"DdEntry31"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341488,"/size":16,"@id":"EngMarkBandingSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341584,"/size":16,"@id":"EngStrokePath"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267536,"/size":848,"@id":"GetDIBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495768,"/size":84,"@id":"IcmGetFirstNonUsedColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147920,"/size":128,"@id":"LpkDrawTextEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546364,"/size":252,"@id":"MFP_EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546332,"/size":252,"@id":"MFP_EndDoc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332736,"/size":16,"@id":"NtGdiInvertRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332624,"/size":16,"@id":"NtUserPostThreadMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273640,"/size":128,"@id":"hCreateClientObjLink"}

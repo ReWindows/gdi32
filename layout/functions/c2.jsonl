@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25136,"/size":56,"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27360,"/size":64,"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68268,"/size":108,"@id":"?GetNextChar@@YAXPEB_WJPEAKPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183304,"/size":300,"@id":"?IsGsubFeatureInFont@ShapingLibraryInternal@@YA_NPEAVIShapingClient@@PEAVIShapingFont@@JJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337024,"/size":16,"@id":"BRUSHOBJ_pvGetRbrush"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":345888,"/size":16,"@id":"NtUserGetMouseMovePointsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332560,"/size":16,"@id":"NtUserMapVirtualKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332896,"/size":16,"@id":"NtUserUnhookWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645152,"/size":464,"@id":"ScriptGetFontLanguageTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644624,"/size":464,"@id":"ScriptGetFontLanguageTags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329876,"/size":60,"@id":"__raise_securityfailure"}

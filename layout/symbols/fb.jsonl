@@ -1,6 +1,6 @@
 {"/rva":10656,"/size":72,"/vaddr":6442461600,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
 {"/rva":324480,"/size":80,"/vaddr":6442775424,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
-{"/rva":748820,"/size":360,"/vaddr":6443199764,"@id":"?FixLtrInvalidBaseOrder@@YAJPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
+{"/rva":748788,"/size":360,"/vaddr":6443199732,"@id":"?FixLtrInvalidBaseOrder@@YAJPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
 {"/procedure_size":288,"/rva":286500,"/size":288,"/vaddr":6442737444,"@id":"CopySurrogatePlaneListFromRegKey"}
 {"/rva":464048,"/size":32,"/vaddr":6442914992,"@id":"DdAddAttachedSurface"}
 {"/rva":484448,"/size":160,"/vaddr":6442935392,"@id":"EnumICMProfilesW"}
@@ -16,6 +16,6 @@
 {"/rva":338160,"/size":16,"/vaddr":6442789104,"@id":"ZwGdiDdDDICreateSynchronizationObject"}
 {"/rva":340048,"/size":16,"/vaddr":6442790992,"@id":"ZwGdiDdDDIWaitForSynchronizationObject"}
 {"/rva":340688,"/size":16,"/vaddr":6442791632,"@id":"ZwGdiDeleteColorTransform"}
-{"/rva":832848,"/size":0,"/vaddr":6443283792,"@id":"__imp_NtQueryInformationFile"}
-{"/rva":832552,"/size":0,"/vaddr":6443283496,"@id":"__imp_lstrlenA"}
+{"/rva":832840,"/size":0,"/vaddr":6443283784,"@id":"__imp_NtQueryInformationFile"}
+{"/rva":832536,"/size":0,"/vaddr":6443283480,"@id":"__imp_lstrlenA"}
 {"/rva":84644,"/size":236,"/vaddr":6442535588,"@id":"bGetTextMetricsWInternal"}

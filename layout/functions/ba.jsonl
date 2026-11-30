@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29972,"/size":645,"@id":"?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39776,"/size":224,"@id":"?FindLigGlyph@@YA?AVotlLigGlyphTable@@AEBVotlGDefHeader@@PEBEG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745856,"/size":288,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745824,"/size":288,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176364,"/size":160,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61292,"/size":636,"@id":"?apply@otlSinglePosLookup@@QEAAJPEAVotlList@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818064,"/size":32,"@id":"?coverageCount@otlGlyphSetTable@@QEBAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817536,"/size":32,"@id":"?coverageCount@otlGlyphSetTable@@QEBAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339680,"/size":16,"@id":"D3DKMTSetGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339776,"/size":16,"@id":"D3DKMTSetVidPnSourceHwProtection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541992,"/size":248,"@id":"DeleteRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541960,"/size":248,"@id":"DeleteRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332864,"/size":16,"@id":"NtUserFindWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345632,"/size":16,"@id":"NtUserGetDpiSystemMetrics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334704,"/size":16,"@id":"NtUserSetInformationThread"}

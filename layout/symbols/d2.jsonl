@@ -2,10 +2,10 @@
 {"/rva":874632,"/size":0,"/vaddr":6443325576,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW?$AA@"}
 {"/rva":98516,"/size":60,"/vaddr":6442549460,"@id":"?GetEscapementID@@YAIJ@Z"}
 {"/rva":585148,"/size":100,"/vaddr":6443036092,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/rva":1468964,"/size":0,"/vaddr":6443919908,"@id":"?gfMemoryInitFailed@@3HA"}
+{"/rva":1468960,"/size":0,"/vaddr":6443919904,"@id":"?gfMemoryInitFailed@@3HA"}
 {"/rva":473296,"/size":80,"/vaddr":6442924240,"@id":"AddFontMemResourceEx"}
 {"/rva":338064,"/size":0,"/vaddr":6442789008,"@id":"D3DKMTCreateKeyedMutex"}
-{"/rva":559792,"/size":64,"/vaddr":6443010736,"@id":"EngGetPrinterDataFileName"}
+{"/rva":559760,"/size":64,"/vaddr":6443010704,"@id":"EngGetPrinterDataFileName"}
 {"/rva":337792,"/size":0,"/vaddr":6442788736,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":338880,"/size":0,"/vaddr":6442789824,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDeviceEx"}
 {"/rva":339344,"/size":0,"/vaddr":6442790288,"@id":"NtGdiDdDDIQueryClockCalibration"}
@@ -21,6 +21,6 @@
 {"/rva":343984,"/size":16,"/vaddr":6442794928,"@id":"ZwQueryCompositionInputQueueAndTransform"}
 {"/rva":335440,"/size":16,"/vaddr":6442786384,"@id":"ZwUserCountClipboardFormats"}
 {"/rva":345376,"/size":16,"/vaddr":6442796320,"@id":"ZwUserGetAutoRotationState"}
-{"/rva":1446704,"/size":0,"/vaddr":6443897648,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
-{"/rva":832136,"/size":0,"/vaddr":6443283080,"@id":"__imp_IsValidLocale"}
-{"/rva":832904,"/size":0,"/vaddr":6443283848,"@id":"__imp_NtSecureConnectPort"}
+{"/rva":1446560,"/size":0,"/vaddr":6443897504,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
+{"/rva":832160,"/size":0,"/vaddr":6443283104,"@id":"__imp_IsValidLocale"}
+{"/rva":832936,"/size":0,"/vaddr":6443283880,"@id":"__imp_NtSecureConnectPort"}

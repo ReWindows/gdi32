@@ -1,4 +1,4 @@
-{"/rva":657188,"/size":876,"/vaddr":6443108132,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":656660,"/size":876,"/vaddr":6443107604,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":74656,"/size":0,"/vaddr":6442525600,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/rva":168800,"/size":80,"/vaddr":6442619744,"@id":"BeginPath"}
 {"/rva":339280,"/size":0,"/vaddr":6442790224,"@id":"D3DKMTPresentMultiPlaneOverlay"}
@@ -14,7 +14,7 @@
 {"/rva":146736,"/size":224,"/vaddr":6442597680,"@id":"SaveDC"}
 {"/rva":164336,"/size":96,"/vaddr":6442615280,"@id":"SetMetaRgn"}
 {"/rva":512380,"/size":36,"/vaddr":6442963324,"@id":"ULongLongAdd"}
-{"/rva":577248,"/size":64,"/vaddr":6443028192,"@id":"ValidateDevModeBuffer"}
+{"/rva":577216,"/size":64,"/vaddr":6443028160,"@id":"ValidateDevModeBuffer"}
 {"/rva":338352,"/size":16,"/vaddr":6442789296,"@id":"ZwGdiDdDDIEnumAdapters2"}
 {"/rva":333680,"/size":16,"/vaddr":6442784624,"@id":"ZwGdiDdDeleteSurfaceObject"}
 {"/rva":343648,"/size":16,"/vaddr":6442794592,"@id":"ZwGdiStrokeAndFillPath"}

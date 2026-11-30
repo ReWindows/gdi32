@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":195232,"/size":2688,"@id":"?BuildTableCache@@YA_NJPEAXJAEAVotlResourceMgr@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24580,"/size":196,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26804,"/size":196,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179220,"/size":127,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338608,"/size":16,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297632,"/size":192,"@id":"EditCreate"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":334944,"/size":16,"@id":"NtGdiCombineTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342272,"/size":16,"@id":"NtGdiGetGlyphIndicesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334384,"/size":16,"@id":"NtUserValidateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576756,"/size":64,"@id":"UMPDPointerFromOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576724,"/size":64,"@id":"UMPDPointerFromOffset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133632,"/size":3088,"@id":"bInternalPlayEMF"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":222912,"/size":64,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580604,"/size":88,"@id":"?IsValidEmbeddedMetafile@@YA_NQEAUtagENHMETAHEADER@@QEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@H_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791040,"/size":60,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791008,"/size":60,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337712,"/size":16,"@id":"DdEntry18"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341184,"/size":16,"@id":"EngAssociateSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272288,"/size":272,"@id":"GdiAlphaBlend"}

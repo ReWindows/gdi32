@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":333488,"/size":16,"@id":"NtUserSetWindowFNID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279648,"/size":256,"@id":"OffsetWindowOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117008,"/size":40,"@id":"ScriptGetProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545180,"/size":176,"@id":"bSetUpUnicodeStringDBCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545148,"/size":176,"@id":"bSetUpUnicodeStringDBCS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124816,"/size":80,"@id":"vFreeCFONTCrit"}

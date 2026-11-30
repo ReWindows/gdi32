@@ -1,7 +1,7 @@
 {"/rva":609504,"/size":52,"/vaddr":6443060448,"@id":"??1BitmapInfoPtr@@QEAA@XZ"}
 {"/rva":874184,"/size":0,"/vaddr":6443325128,"@id":"??_C@_0BA@CNGEEEAO@DrvEnableDriver?$AA@"}
 {"/rva":1464708,"/size":0,"/vaddr":6443915652,"@id":"?g_ulLastUmpdCookie@@3JA"}
-{"/rva":1280928,"/size":0,"/vaddr":6443731872,"@id":"?s_ThaiCharClass@ShapingLibraryInternal@@3QBEB"}
+{"/rva":1280816,"/size":0,"/vaddr":6443731760,"@id":"?s_ThaiCharClass@ShapingLibraryInternal@@3QBEB"}
 {"/rva":456048,"/size":96,"/vaddr":6442906992,"@id":"GetCharWidthI"}
 {"/rva":174016,"/size":64,"/vaddr":6442624960,"@id":"GetTextExtentExPointWPri"}
 {"/procedure_size":202,"/rva":103192,"/size":202,"/vaddr":6442554136,"@id":"LoadGlyphMetrics"}
@@ -14,4 +14,4 @@
 {"/rva":606848,"/size":244,"/vaddr":6443057792,"@id":"WriteFontDataAsEMFComment"}
 {"/rva":332768,"/size":16,"/vaddr":6442783712,"@id":"ZwGdiGetAndSetDCDword"}
 {"/rva":1458288,"/size":0,"/vaddr":6443909232,"@id":"fpWcsGetDefaultColorProfile"}
-{"/rva":1341208,"/size":0,"/vaddr":6443792152,"@id":"giEnumPointList"}
+{"/rva":1341096,"/size":0,"/vaddr":6443792040,"@id":"giEnumPointList"}

@@ -1,11 +1,11 @@
-{"/rva":814060,"/size":168,"/vaddr":6443265004,"@id":"?InitDclPage@ShapingLibraryInternal@@YAXPEAT_DCL_Structtag@1@T21@_W@Z"}
+{"/rva":813588,"/size":168,"/vaddr":6443264532,"@id":"?InitDclPage@ShapingLibraryInternal@@YAXPEAT_DCL_Structtag@1@T21@_W@Z"}
 {"/rva":103784,"/size":216,"/vaddr":6442554728,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
 {"/rva":171476,"/size":0,"/vaddr":6442622420,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":168144,"/size":0,"/vaddr":6442619088,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":200212,"/size":0,"/vaddr":6442651156,"@id":"?reallocOtlList@otlResourceMgr@@QEAAJPEAVotlList@@GKW4otlReallocOptions@@@Z"}
+{"/rva":200124,"/size":0,"/vaddr":6442651068,"@id":"?reallocOtlList@otlResourceMgr@@QEAAJPEAVotlList@@GKW4otlReallocOptions@@@Z"}
 {"/rva":464080,"/size":48,"/vaddr":6442915024,"@id":"DdAlphaBlt"}
-{"/rva":543440,"/size":80,"/vaddr":6442994384,"@id":"EudcUnloadLinkW"}
-{"/rva":534336,"/size":32,"/vaddr":6442985280,"@id":"FloodFill"}
+{"/rva":543408,"/size":80,"/vaddr":6442994352,"@id":"EudcUnloadLinkW"}
+{"/rva":534304,"/size":32,"/vaddr":6442985248,"@id":"FloodFill"}
 {"/rva":308928,"/size":336,"/vaddr":6442759872,"@id":"IcmInitLocalDC"}
 {"/rva":333696,"/size":0,"/vaddr":6442784640,"@id":"NtGdiDdCanCreateSurface"}
 {"/rva":331968,"/size":0,"/vaddr":6442782912,"@id":"NtGdiGetDCObject"}
@@ -16,6 +16,6 @@
 {"/rva":342480,"/size":16,"/vaddr":6442793424,"@id":"ZwGdiGetPhysicalMonitorDescription"}
 {"/rva":333920,"/size":16,"/vaddr":6442784864,"@id":"ZwUserRegisterClassExWOW"}
 {"/rva":331760,"/size":16,"/vaddr":6442782704,"@id":"ZwUserVkKeyScanEx"}
-{"/rva":545356,"/size":164,"/vaddr":6442996300,"@id":"bToUnicodeNx"}
-{"/rva":1264208,"/size":0,"/vaddr":6443715152,"@id":"gHandleCacheSize"}
+{"/rva":545324,"/size":164,"/vaddr":6442996268,"@id":"bToUnicodeNx"}
+{"/rva":1264096,"/size":0,"/vaddr":6443715040,"@id":"gHandleCacheSize"}
 {"/procedure_size":185,"/rva":201712,"/size":185,"/vaddr":6442652656,"@id":"otlClassDef::getClass"}

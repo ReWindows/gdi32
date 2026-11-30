@@ -1,5 +1,5 @@
-{"/rva":1341688,"/size":0,"/vaddr":6443792632,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
-{"/rva":1354832,"/size":0,"/vaddr":6443805776,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":1341576,"/size":0,"/vaddr":6443792520,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
+{"/rva":1355072,"/size":0,"/vaddr":6443806016,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":1098,"/rva":89880,"/size":1098,"/vaddr":6442540824,"@id":"FillCMAP"}
 {"/rva":592524,"/size":284,"/vaddr":6443043468,"@id":"MF_AnyClipRect"}
 {"/rva":337056,"/size":0,"/vaddr":6442788000,"@id":"NtGdiBeginGdiRendering"}
@@ -10,7 +10,7 @@
 {"/rva":344688,"/size":16,"/vaddr":6442795632,"@id":"ZwUserChildWindowFromPointEx"}
 {"/rva":347232,"/size":16,"/vaddr":6442798176,"@id":"ZwUserPerMonitorDPIPhysicalToLogicalPoint"}
 {"/rva":335280,"/size":16,"/vaddr":6442786224,"@id":"ZwUserUnhookWinEvent"}
-{"/rva":832240,"/size":0,"/vaddr":6443283184,"@id":"__imp_CreateFileMappingW"}
+{"/rva":832232,"/size":0,"/vaddr":6443283176,"@id":"__imp_CreateFileMappingW"}
 {"/rva":832400,"/size":0,"/vaddr":6443283344,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":1455168,"/size":0,"/vaddr":6443906112,"@id":"ghbrDCPen"}
 {"/rva":275084,"/size":1972,"/vaddr":6442726028,"@id":"hdcCreateDCW"}

@@ -1,10 +1,10 @@
-{"/rva":1341592,"/size":0,"/vaddr":6443792536,"@id":"??_C@_0BF@KOEIAGCE@wglChoosePixelFormat?$AA@"}
-{"/rva":1341560,"/size":0,"/vaddr":6443792504,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8?$AA?$AA@"}
-{"/rva":815688,"/size":396,"/vaddr":6443266632,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/rva":1341480,"/size":0,"/vaddr":6443792424,"@id":"??_C@_0BF@KOEIAGCE@wglChoosePixelFormat?$AA@"}
+{"/rva":1341448,"/size":0,"/vaddr":6443792392,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8?$AA?$AA@"}
+{"/rva":815160,"/size":396,"/vaddr":6443266104,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":222000,"/size":0,"/vaddr":6442672944,"@id":"?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z"}
 {"/rva":168048,"/size":96,"/vaddr":6442618992,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":326592,"/size":32,"/vaddr":6442777536,"@id":"ClearBitmapAttributes"}
-{"/rva":513680,"/size":272,"/vaddr":6442964624,"@id":"LineDDA"}
+{"/rva":513648,"/size":272,"/vaddr":6442964592,"@id":"LineDDA"}
 {"/rva":1454832,"/size":0,"/vaddr":6443905776,"@id":"ListIcmInfo"}
 {"/rva":339040,"/size":0,"/vaddr":6442789984,"@id":"NtGdiDdDDIOpenResource"}
 {"/rva":334496,"/size":0,"/vaddr":6442785440,"@id":"NtGdiFillRgn"}
@@ -13,9 +13,9 @@
 {"/rva":345536,"/size":0,"/vaddr":6442796480,"@id":"NtUserGetDManipHookInitFunction"}
 {"/rva":332704,"/size":0,"/vaddr":6442783648,"@id":"NtUserGetWindowDC"}
 {"/rva":478784,"/size":16,"/vaddr":6442929728,"@id":"RemoveFontResourceW"}
-{"/rva":647904,"/size":1232,"/vaddr":6443098848,"@id":"ScriptShapeOpenType"}
+{"/rva":647376,"/size":1232,"/vaddr":6443098320,"@id":"ScriptShapeOpenType"}
 {"/rva":343840,"/size":0,"/vaddr":6442794784,"@id":"XLATEOBJ_cGetPalette"}
 {"/rva":1469172,"/size":0,"/vaddr":6443920116,"@id":"__@@_PchSym_@00@drmwldhUxlivUhszkrmtUlgohUhixUlyquivUznwGEUkxsOlyq@otls"}
 {"/rva":1469168,"/size":0,"/vaddr":6443920112,"@id":"__@@_PchSym_@00@drmwldhUxlivUxhokpUokpUwzbglmzUlyquivUznwGEUkivxlnkOlyq@lpk"}
 {"/rva":831648,"/size":0,"/vaddr":6443282592,"@id":"__imp_PeekMessageW"}
-{"/rva":832992,"/size":0,"/vaddr":6443283936,"@id":"__imp__strnicmp"}
+{"/rva":833024,"/size":0,"/vaddr":6443283968,"@id":"__imp__strnicmp"}

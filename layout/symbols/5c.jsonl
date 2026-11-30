@@ -1,7 +1,7 @@
-{"/rva":1341520,"/size":0,"/vaddr":6443792464,"@id":"??_C@_17EMLNABHC@?$AAI?$AAC?$AAM?$AA?$AA@"}
+{"/rva":1341408,"/size":0,"/vaddr":6443792352,"@id":"??_C@_17EMLNABHC@?$AAI?$AAC?$AAM?$AA?$AA@"}
 {"/rva":107776,"/size":0,"/vaddr":6442558720,"@id":"?UspInitMemory@@YAHXZ"}
-{"/rva":613664,"/size":272,"/vaddr":6443064608,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":883232,"/size":0,"/vaddr":6443334176,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
+{"/rva":612976,"/size":272,"/vaddr":6443063920,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":883120,"/size":0,"/vaddr":6443334064,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
 {"/rva":341408,"/size":0,"/vaddr":6442792352,"@id":"EngEraseSurface"}
 {"/rva":324956,"/size":148,"/vaddr":6442775900,"@id":"GetDefaultDestinationProfile"}
 {"/rva":316508,"/size":244,"/vaddr":6442767452,"@id":"MemMapReadPrinter"}
@@ -14,7 +14,7 @@
 {"/rva":344704,"/size":0,"/vaddr":6442795648,"@id":"NtUserClearForeground"}
 {"/rva":346704,"/size":0,"/vaddr":6442797648,"@id":"NtUserInjectGesture"}
 {"/rva":332608,"/size":0,"/vaddr":6442783552,"@id":"NtUserMoveWindow"}
-{"/rva":535792,"/size":432,"/vaddr":6442986736,"@id":"Pie"}
+{"/rva":535760,"/size":432,"/vaddr":6442986704,"@id":"Pie"}
 {"/rva":338112,"/size":16,"/vaddr":6442789056,"@id":"ZwGdiDdDDICreateOverlay"}
 {"/rva":331296,"/size":16,"/vaddr":6442782240,"@id":"ZwGdiSelectBitmap"}
 {"/rva":333376,"/size":16,"/vaddr":6442784320,"@id":"ZwGdiUnrealizeObject"}

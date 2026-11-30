@@ -1,7 +1,7 @@
 {"/rva":874232,"/size":0,"/vaddr":6443325176,"@id":"??_C@_0BA@CDMIAJEH@CommitSpoolData?$AA@"}
 {"/rva":221104,"/size":0,"/vaddr":6442672048,"@id":"?AllocMem@COtlsClient@@UEAAJHPEAPEAX@Z"}
 {"/rva":62424,"/size":0,"/vaddr":6442513368,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":1333664,"/size":0,"/vaddr":6443784608,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
+{"/rva":1333552,"/size":0,"/vaddr":6443784496,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
 {"/rva":338448,"/size":0,"/vaddr":6442789392,"@id":"D3DKMTGetContextInProcessSchedulingPriority"}
 {"/rva":338992,"/size":0,"/vaddr":6442789936,"@id":"D3DKMTOpenKeyedMutex"}
 {"/rva":329728,"/size":0,"/vaddr":6442780672,"@id":"GdiSupportsFontChangeEvent"}
@@ -15,6 +15,6 @@
 {"/rva":340240,"/size":16,"/vaddr":6442791184,"@id":"ZwGdiDdGetAvailDriverMemory"}
 {"/rva":342560,"/size":16,"/vaddr":6442793504,"@id":"ZwGdiGetStats"}
 {"/rva":345008,"/size":16,"/vaddr":6442795952,"@id":"ZwUserDoSoundConnect"}
-{"/rva":1446744,"/size":0,"/vaddr":6443897688,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
-{"/rva":832728,"/size":0,"/vaddr":6443283672,"@id":"__imp_NtVdmControl"}
+{"/rva":1446600,"/size":0,"/vaddr":6443897544,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
+{"/rva":832784,"/size":0,"/vaddr":6443283728,"@id":"__imp_NtVdmControl"}
 {"/rva":331044,"/size":28,"/vaddr":6442781988,"@id":"memset"}
