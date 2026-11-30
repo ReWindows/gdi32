@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19312,"/size":64,"@id":"CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41440,"/size":12,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41504,"/size":12,"@id":"GetColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18336,"/size":96,"@id":"GetObjectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31776,"/size":84,"@id":"IsDeleteEnhMetaFilePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43136,"/size":12,"@id":"RemoveFontResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36588,"/size":20,"@id":"__imp_load_NtGdiDdUnattachSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31840,"/size":84,"@id":"IsDeleteEnhMetaFilePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43200,"/size":12,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36652,"/size":20,"@id":"__imp_load_NtGdiDdUnattachSurface"}

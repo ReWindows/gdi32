@@ -677,6 +677,48 @@
       "first_windows": "10.0.19041.0",
       "key": "4189633408-D69673E1C0F0B4692E65A70632F48FB4-1",
       "sha256": "2d1d64087ee51e833b74990979e34f199e1abfb158c84acdcdaa417fed968262"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.19041.329",
+      "key": "2183617492-E4E8E3B7CDEC3A9727EE5933481CFBE0-1",
+      "sha256": "a75cc5f9e189ce7208afc1517ca7b85caa47cac4fcd8187f427aab8c1e1185ca"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.19041.546",
+      "key": "3801715001-00893F7823806A21EE9DFE8C34531B07-1",
+      "sha256": "f0bc1c0d7f39eaec1b1cf6338f614ee656c0469d3d87af077f3b66ad912ad3e2"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.19041.572",
+      "key": "1077777438-81CFDEB7F2172E641D92B1549A044C9C-1",
+      "sha256": "ac373a60bc1c5529077a3c439c7ed6d71c1d99aa8d1f10d3dac6c2593f0f4ebc"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.19041.685",
+      "key": "1741504923-E15B53C09D2A134B156E9A70DB608089-1",
+      "sha256": "5662f8798d8b2e90a96f390bc2585510f071df298abbc061a6391b30e230994f"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.19041.789",
+      "key": "2711466340-26374D0C904F7078CBA564E8FCA58EE7-1",
+      "sha256": "81970a3b94913b34cb34925f3f9cfa043ed652a5689d7e4e5b7eef79d31934e2"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.19041.1202",
+      "key": "3233378958-570B48EFE51E2F00F2CBA1218F7E79E8-1",
+      "sha256": "0f723466431427857312bd4de0aca5862ffc19febbe81d0ef69364c397239e71"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.19041.1237",
+      "key": "2689762583-0A5721FF94743AF624AAC312F594064E-1",
+      "sha256": "1038a9651e0dd5df2cc0ee901a20b7da61ce2faf2ff8ba6339d8fa1ad4ea0956"
     }
   ],
   "format": 2,
