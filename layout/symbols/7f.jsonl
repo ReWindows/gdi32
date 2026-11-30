@@ -1,8 +1,5 @@
-{"/rva":153728,"/size":0,"/vaddr":6442604672,"@id":"Feature_ImplVal__private_featureState"}
-{"/rva":51232,"/size":12,"/vaddr":6442502176,"@id":"GetCharWidthI"}
-{"/rva":52384,"/size":12,"/vaddr":6442503328,"@id":"GetTextExtentExPointWPri"}
-{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsEllipsePresent"}
-{"/rva":35616,"/size":0,"/vaddr":6442486560,"@id":"NtGdiXLATEOBJ_cGetPalette"}
-{"/rva":141988,"/size":0,"/vaddr":6442592932,"@id":"__IMPORT_DESCRIPTOR_win32u"}
-{"/rva":161216,"/size":0,"/vaddr":6442612160,"@id":"__imp_CreateDIBPatternBrush"}
-{"/rva":37804,"/size":20,"/vaddr":6442488748,"@id":"__imp_load_SetLayout"}
+{"/rva":29744,"/size":80,"/vaddr":6442480688,"@id":"CloseFigure_Forwarder"}
+{"/rva":25120,"/size":96,"/vaddr":6442476064,"@id":"GetFontRealizationInfo_Forwarder"}
+{"/rva":9393,"/size":18,"/vaddr":6442460337,"@id":"__imp_load_ExtTextOutW"}
+{"/rva":8244,"/size":18,"/vaddr":6442459188,"@id":"__imp_load_SetLayout"}
+{"/rva":54408,"/size":0,"/vaddr":6442505352,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-1_NULL_THUNK_DATA_DLB"}

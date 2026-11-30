@@ -1,5 +1,2 @@
-{"@id":"AddFontResourceExA","symbol_ids":["AddFontResourceExA"]}
-{"@id":"GetTextExtentExPointI","symbol_ids":["GetTextExtentExPointI","GetTextExtentExPointIStub"]}
-{"@id":"SetBkMode","symbol_ids":["SetBkMode"]}
-{"@id":"__imp_load_GdiCleanCacheDC","symbol_ids":["__imp_load_GdiCleanCacheDC"]}
-{"@id":"__imp_load_GetETM","symbol_ids":["__imp_load_GetETM"]}
+{"@id":"GetTextExtentExPointI","symbol_ids":["GetTextExtentExPointI","GetTextExtentExPointI_Forwarder"]}
+{"@id":"SetBkMode","symbol_ids":["SetBkMode","SetBkMode_Forwarder"]}

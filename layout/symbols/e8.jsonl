@@ -1,11 +1,5 @@
-{"/rva":113409,"/size":0,"/vaddr":6442564353,"@id":"D3DKMTCreateAllocation2"}
-{"/rva":11888,"/size":64,"/vaddr":6442462832,"@id":"HANDLE_TO_INDEX"}
-{"/rva":34400,"/size":16,"/vaddr":6442485344,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
-{"/rva":160104,"/size":0,"/vaddr":6442611048,"@id":"__imp_GdiAlphaBlend"}
-{"/rva":67496,"/size":0,"/vaddr":6442518440,"@id":"__imp_NtGdiGetRegionData"}
-{"/rva":55643,"/size":18,"/vaddr":6442506587,"@id":"__imp_load_CreateEllipticRgnIndirect"}
-{"/rva":39988,"/size":18,"/vaddr":6442490932,"@id":"__imp_load_EnumFontFamiliesExA"}
-{"/rva":47500,"/size":20,"/vaddr":6442498444,"@id":"__imp_load_FixBrushOrgEx"}
-{"/rva":45484,"/size":20,"/vaddr":6442496428,"@id":"__imp_load_NtGdiDdGetMoCompGuids"}
-{"/rva":56129,"/size":18,"/vaddr":6442507073,"@id":"__imp_load_SetPaletteEntries"}
-{"/rva":94992,"/size":0,"/vaddr":6442545936,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":6860,"/size":84,"/vaddr":6442457804,"@id":"IsSwapBuffersPresent"}
+{"/rva":74192,"/size":0,"/vaddr":6442525136,"@id":"__imp_GdiAlphaBlend"}
+{"/rva":74272,"/size":0,"/vaddr":6442525216,"@id":"__imp_SetBkMode"}
+{"/rva":9928,"/size":18,"/vaddr":6442460872,"@id":"__imp_load_EnumFontFamiliesExA"}
+{"/rva":53040,"/size":0,"/vaddr":6442503984,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLB"}
