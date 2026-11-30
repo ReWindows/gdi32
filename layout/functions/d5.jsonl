@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":307664,"/size":132,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182260,"/size":23,"@id":"?markFilteringSet@otlLookupTable@@QEBAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486064,"/size":48,"@id":"DdGetAvailDriverMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592240,"/size":292,"@id":"GdiAddGlsRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324784,"/size":16,"@id":"NtDCompositionRetireFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332704,"/size":16,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336208,"/size":16,"@id":"NtUserSendEventMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337184,"/size":16,"@id":"NtUserUndelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307584,"/size":132,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483536,"/size":48,"@id":"DdGetAvailDriverMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589680,"/size":292,"@id":"GdiAddGlsRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324704,"/size":16,"@id":"NtDCompositionRetireFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332624,"/size":16,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336128,"/size":16,"@id":"NtUserSendEventMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337104,"/size":16,"@id":"NtUserUndelegateInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48336,"/size":416,"@id":"SetWindowExtEx"}

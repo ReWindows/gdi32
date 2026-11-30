@@ -1,5 +1,4 @@
 {"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSETCOLORSPACE::bPlay"]}
-{"@id":"?markFilteringSet@otlLookupTable@@QEBAGPEBE@Z","symbol_ids":["?markFilteringSet@otlLookupTable@@QEBAGPEBE@Z","otlLookupTable::markFilteringSet"]}
 {"@id":"DdGetAvailDriverMemory","symbol_ids":["DdGetAvailDriverMemory"]}
 {"@id":"GdiAddGlsRecord","symbol_ids":["GdiAddGlsRecord"]}
 {"@id":"NtDCompositionRetireFrame","symbol_ids":["NtDCompositionRetireFrame","ZwDCompositionRetireFrame"]}
