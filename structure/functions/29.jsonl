@@ -3,4 +3,3 @@
 {"@id":"GetCharacterPlacementW","symbol_ids":["GetCharacterPlacementW"]}
 {"@id":"GetRelAbs","symbol_ids":["GetRelAbs"]}
 {"@id":"IsBitBltPresent","symbol_ids":["IsBitBltPresent","IsCreateBitmapPresent","IsCreateCompatibleBitmapPresent","IsCreateDIBSectionPresent","IsCreateSolidBrushPresent","IsGetBitmapBitsPresent","IsGetDIBitsPresent","IsSetDIBitsPresent","IsStretchBltPresent"]}
-{"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"]}
