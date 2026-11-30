@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59402,"/size":18,"@id":"__imp_load_GdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62081,"/size":18,"@id":"__imp_load_PlayEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25168,"/size":16,"@id":"DestroyOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25184,"/size":16,"@id":"DestroyPhysicalMonitorInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46460,"/size":104,"@id":"Feature_Servicing_Type1_Telemetry__private_IsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34924,"/size":20,"@id":"__imp_load_CreateScalableFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45278,"/size":18,"@id":"__imp_load_ExtTextOutWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28021,"/size":27,"@id":"__imp_load_GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32136,"/size":18,"@id":"__imp_load_PlayEnhMetaFile"}

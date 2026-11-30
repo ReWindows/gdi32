@@ -1,3 +1,5 @@
-{"@id":"ChoosePixelFormat","symbol_ids":["ChoosePixelFormat","ChoosePixelFormat_Forwarder"]}
-{"@id":"SetMapMode","symbol_ids":["SetMapMode","SetMapMode_Forwarder"]}
+{"@id":"AddFontResourceExW","symbol_ids":["AddFontResourceExW"]}
+{"@id":"ChoosePixelFormat","symbol_ids":["ChoosePixelFormat"]}
+{"@id":"D3DKMTUnpinDirectFlipResources","symbol_ids":["D3DKMTUnpinDirectFlipResources"]}
+{"@id":"SetMapMode","symbol_ids":["SetMapMode","SetMapModeStub"]}
 {"@id":"__imp_load_GetTextFaceA","symbol_ids":["__imp_load_GetTextFaceA"]}

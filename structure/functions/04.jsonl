@@ -1,1 +1,2 @@
-{"@id":"__DllMainCRTStartup$filt$1","symbol_ids":["__DllMainCRTStartup$filt$1"]}
+{"@id":"DdCreateFullscreenSprite","symbol_ids":["DdCreateFullscreenSprite","NtGdiDdCreateFullscreenSprite"]}
+{"@id":"GdiConvertBitmap","symbol_ids":["GdiConvertBitmap"]}

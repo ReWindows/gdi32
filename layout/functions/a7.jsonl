@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23632,"/size":256,"@id":"PolyBezierTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61937,"/size":18,"@id":"__imp_load_GetEnhMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62397,"/size":18,"@id":"__imp_load_PathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24800,"/size":16,"@id":"BRUSHOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25232,"/size":16,"@id":"EngAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26096,"/size":16,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22720,"/size":96,"@id":"PolyBezierTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37132,"/size":20,"@id":"__imp_load_EngAcquireSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32082,"/size":18,"@id":"__imp_load_GetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32172,"/size":20,"@id":"__imp_load_PathToRegion"}
