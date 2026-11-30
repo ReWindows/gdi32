@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42912,"/size":12,"@id":"SetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36332,"/size":20,"@id":"__imp_load_EngGetCurrentCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31028,"/size":18,"@id":"__imp_load_SetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44448,"/size":12,"@id":"SetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37836,"/size":20,"@id":"__imp_load_EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32340,"/size":18,"@id":"__imp_load_SetMetaFileBitsEx"}

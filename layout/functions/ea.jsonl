@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47216,"/size":80,"@id":"CreateBitmapIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39200,"/size":12,"@id":"GdiIsMetaFileDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25104,"/size":16,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43008,"/size":12,"@id":"SetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33836,"/size":20,"@id":"__imp_load_CreateFontIndirectExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35308,"/size":20,"@id":"__imp_load_NtGdiDdQueryDirectDrawObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32350,"/size":18,"@id":"__imp_load_RectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48864,"/size":80,"@id":"CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40736,"/size":12,"@id":"GdiIsMetaFileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26416,"/size":16,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44544,"/size":12,"@id":"SetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35148,"/size":20,"@id":"__imp_load_CreateFontIndirectExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36620,"/size":20,"@id":"__imp_load_NtGdiDdQueryDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33662,"/size":18,"@id":"__imp_load_RectVisible"}

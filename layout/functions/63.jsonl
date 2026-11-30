@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28992,"/size":12,"@id":"GetGlyphIndicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43072,"/size":12,"@id":"SetFontEnumeration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18560,"/size":96,"@id":"TranslateCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40076,"/size":20,"@id":"__imp_load_GdiValidateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45022,"/size":18,"@id":"__imp_load_GetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30304,"/size":12,"@id":"GetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44608,"/size":12,"@id":"SetFontEnumeration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18848,"/size":96,"@id":"TranslateCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41612,"/size":20,"@id":"__imp_load_GdiValidateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46558,"/size":18,"@id":"__imp_load_GetTextCharacterExtra"}

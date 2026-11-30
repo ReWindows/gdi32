@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21552,"/size":80,"@id":"EndPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30496,"/size":136,"@id":"SetEnhMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38956,"/size":20,"@id":"__imp_load_GdiGetLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39052,"/size":20,"@id":"__imp_load_GdiGetPageHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41420,"/size":20,"@id":"__imp_load_GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34540,"/size":20,"@id":"__imp_load_NtGdiD3dContextDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22960,"/size":80,"@id":"EndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31808,"/size":136,"@id":"SetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40460,"/size":20,"@id":"__imp_load_GdiGetLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40556,"/size":20,"@id":"__imp_load_GdiGetPageHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42956,"/size":20,"@id":"__imp_load_GetLogColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35852,"/size":20,"@id":"__imp_load_NtGdiD3dContextDestroy"}

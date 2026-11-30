@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36480,"/size":12,"@id":"EngMultiByteToUnicodeN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37504,"/size":12,"@id":"GdiConvertFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20096,"/size":96,"@id":"GetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50480,"/size":112,"@id":"GetTextExtentPointA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37984,"/size":12,"@id":"EngMultiByteToUnicodeN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39008,"/size":12,"@id":"GdiConvertFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21504,"/size":96,"@id":"GetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52128,"/size":112,"@id":"GetTextExtentPointA"}

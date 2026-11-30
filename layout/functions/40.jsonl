@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16832,"/size":80,"@id":"SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37132,"/size":20,"@id":"__imp_load_GdiAddGlsRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40588,"/size":20,"@id":"__imp_load_GetCharWidth32W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45346,"/size":18,"@id":"__imp_load_UpdateColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17120,"/size":80,"@id":"SetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38636,"/size":20,"@id":"__imp_load_GdiAddGlsRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42124,"/size":20,"@id":"__imp_load_GetCharWidth32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46882,"/size":18,"@id":"__imp_load_UpdateColors"}
