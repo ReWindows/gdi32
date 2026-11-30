@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":303060,"/size":177,"@id":"?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@JPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815908,"/size":200,"@id":"?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816020,"/size":200,"@id":"?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59688,"/size":48,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344640,"/size":16,"@id":"DdEntry48"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322608,"/size":96,"@id":"GdiComment"}

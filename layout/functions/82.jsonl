@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":342256,"/size":16,"@id":"D3DKMTDestroyAllocation2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344672,"/size":16,"@id":"DdEntry51"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341648,"/size":16,"@id":"DdEntry8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633312,"/size":260,"@id":"GetBrushBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633424,"/size":260,"@id":"GetBrushBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344880,"/size":16,"@id":"NtGdiDvpColorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345904,"/size":16,"@id":"NtGdiFlattenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336128,"/size":16,"@id":"NtGdiRestoreDC"}

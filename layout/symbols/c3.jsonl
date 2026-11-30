@@ -1,6 +1,6 @@
 {"/rva":1343112,"/size":0,"/vaddr":6443794056,"@id":"??_C@_0BM@PNGNLPNL@Control?5Panel?2International?$AA@"}
 {"/rva":875568,"/size":0,"/vaddr":6443326512,"@id":"??_C@_1DK@EOIIINNL@?$AAs?$AAR?$AAG?$AAB?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?5?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?5?$AAP?$AAr?$AAo?$AAf?$AAi?$AAl?$AAe?$AA?4?$AAi?$AAc?$AAm?$AA?$AA@"}
-{"/rva":665692,"/size":124,"/vaddr":6443116636,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
+{"/rva":665804,"/size":124,"/vaddr":6443116748,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
 {"/rva":298088,"/size":0,"/vaddr":6442749032,"@id":"?NumGdipLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/rva":127792,"/size":0,"/vaddr":6442578736,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":176912,"/size":0,"/vaddr":6442627856,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -11,7 +11,7 @@
 {"/rva":98032,"/size":84,"/vaddr":6442548976,"@id":"EnumFontFamiliesExW"}
 {"/rva":494772,"/size":76,"/vaddr":6442945716,"@id":"GetFileNameFromPath"}
 {"/procedure_size":56,"/rva":80400,"/size":56,"/vaddr":6442531344,"@id":"HebrewSimpleLoadTbl"}
-{"/rva":610072,"/size":92,"/vaddr":6443061016,"@id":"MF_SetFontXform"}
+{"/rva":610184,"/size":92,"/vaddr":6443061128,"@id":"MF_SetFontXform"}
 {"/rva":343824,"/size":0,"/vaddr":6442794768,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
 {"/rva":346512,"/size":0,"/vaddr":6442797456,"@id":"NtGdiGetPath"}
 {"/rva":141120,"/size":1008,"/vaddr":6442592064,"@id":"SelectObject"}

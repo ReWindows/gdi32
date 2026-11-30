@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":110672,"/size":194,"@id":"?UspInitMemory@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619440,"/size":272,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619552,"/size":272,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345472,"/size":16,"@id":"EngEraseSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329036,"/size":148,"@id":"GetDefaultDestinationProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321292,"/size":244,"@id":"MemMapReadPrinter"}

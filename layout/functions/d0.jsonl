@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":827376,"/size":264,"@id":"??0otlChainClassRuleTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616052,"/size":64,"@id":"??4BitmapInfoPtr@@QEAAAEAV0@AEAV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662404,"/size":176,"@id":"?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642808,"/size":128,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827488,"/size":264,"@id":"??0otlChainClassRuleTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616164,"/size":64,"@id":"??4BitmapInfoPtr@@QEAAAEAV0@AEAV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662516,"/size":176,"@id":"?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642920,"/size":128,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459736,"/size":72,"@id":"?extensionSubTable@otlExtensionLookup@@QEBA?AVotlLookupFormat@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76132,"/size":132,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595892,"/size":156,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596004,"/size":156,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46036,"/size":1096,"@id":"CommonEnumMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343760,"/size":16,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553552,"/size":128,"@id":"GdiGetPageCount"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":348448,"/size":16,"@id":"NtUnBindCompositionSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350976,"/size":16,"@id":"NtUserLayoutCompleted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339376,"/size":16,"@id":"NtUserLockWindowUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645720,"/size":408,"@id":"ScriptItemizeGCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645832,"/size":408,"@id":"ScriptItemizeGCP"}

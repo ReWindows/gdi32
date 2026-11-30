@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":725704,"/size":60,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616448,"/size":96,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726648,"/size":60,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616560,"/size":96,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277856,"/size":36,"@id":"CreateICW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471648,"/size":288,"@id":"D3DKMTRegisterTrimNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44864,"/size":56,"@id":"GetPixelFormat"}

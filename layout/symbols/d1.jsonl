@@ -1,7 +1,7 @@
 {"/rva":1274440,"/size":0,"/vaddr":6443725384,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
 {"/rva":26812,"/size":52,"/vaddr":6442477756,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/rva":195112,"/size":320,"/vaddr":6442646056,"@id":"?GetScriptFeatureLookupLists@@YAJJAEAVotlResourceMgr@@PEAVotlScriptListTable@@PEAVotlFeatureListTable@@PEAVotlLookupListTable@@PEAPEBE@Z"}
-{"/rva":827992,"/size":924,"/vaddr":6443278936,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/rva":828104,"/size":924,"/vaddr":6443279048,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/rva":170144,"/size":52,"/vaddr":6442621088,"@id":"CheckUpdateNLSScriptSettings"}
 {"/rva":342768,"/size":0,"/vaddr":6442793712,"@id":"D3DKMTInvalidateActiveVidPn"}
 {"/rva":343472,"/size":0,"/vaddr":6442794416,"@id":"D3DKMTQueryStatistics"}

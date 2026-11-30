@@ -1,5 +1,5 @@
 {"/rva":1343080,"/size":0,"/vaddr":6443794024,"@id":"??_C@_1BO@OLGEDDBH@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA?$AA@"}
-{"/rva":663920,"/size":500,"/vaddr":6443114864,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/rva":664032,"/size":500,"/vaddr":6443114976,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":142772,"/size":0,"/vaddr":6442593716,"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z"}
 {"/rva":321536,"/size":60,"/vaddr":6442772480,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":477456,"/size":32,"/vaddr":6442928400,"@id":"DvpGetVideoPortOutputFormats"}
@@ -17,6 +17,6 @@
 {"/rva":344800,"/size":16,"/vaddr":6442795744,"@id":"ZwGdiDestroyPhysicalMonitor"}
 {"/rva":348928,"/size":16,"/vaddr":6442799872,"@id":"ZwUserDelegateInput"}
 {"/rva":351792,"/size":16,"/vaddr":6442802736,"@id":"ZwUserRemoteRedrawScreen"}
-{"/procedure_size":103,"/rva":727344,"/size":103,"/vaddr":6443178288,"@id":"ag_action_10_proc"}
+{"/procedure_size":103,"/rva":728288,"/size":103,"/vaddr":6443179232,"@id":"ag_action_10_proc"}
 {"/rva":1458208,"/size":0,"/vaddr":6443909152,"@id":"fpEnumColorProfilesW"}
 {"/rva":1265296,"/size":0,"/vaddr":6443716240,"@id":"gCacheHandleOffsets"}

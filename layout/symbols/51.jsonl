@@ -1,12 +1,12 @@
 {"/rva":96504,"/size":124,"/vaddr":6442547448,"@id":"?BuildOtlCache@@YAJPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
-{"/rva":642936,"/size":136,"/vaddr":6443093880,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
+{"/rva":643048,"/size":136,"/vaddr":6443093992,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
 {"/rva":327152,"/size":80,"/vaddr":6442778096,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":149424,"/size":0,"/vaddr":6442600368,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":30,"/rva":142880,"/size":30,"/vaddr":6442593824,"@id":"CheckInitUspMemory"}
 {"/procedure_size":645,"/rva":30772,"/size":645,"/vaddr":6442481716,"@id":"ComposeLChars"}
 {"/rva":321088,"/size":204,"/vaddr":6442772032,"@id":"CreateTempSpoolFile"}
 {"/rva":338304,"/size":0,"/vaddr":6442789248,"@id":"DdEntry19"}
-{"/rva":643664,"/size":204,"/vaddr":6443094608,"@id":"GdiArtificialDecrementDriver"}
+{"/rva":643776,"/size":204,"/vaddr":6443094720,"@id":"GdiArtificialDecrementDriver"}
 {"/rva":327776,"/size":304,"/vaddr":6442778720,"@id":"GdiDeleteSpoolFileHandle"}
 {"/rva":468492,"/size":868,"/vaddr":6442919436,"@id":"GetTextExtentPointAInternal"}
 {"/rva":344048,"/size":0,"/vaddr":6442794992,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
@@ -28,7 +28,7 @@
 {"/rva":833264,"/size":0,"/vaddr":6443284208,"@id":"__guard_check_icall_fptr"}
 {"/rva":831816,"/size":0,"/vaddr":6443282760,"@id":"__imp_SetFilePointer"}
 {"/rva":877204,"/size":0,"/vaddr":6443328148,"@id":"__real@41200000"}
-{"/procedure_size":151,"/rva":727456,"/size":151,"/vaddr":6443178400,"@id":"ag_action_11_proc"}
+{"/procedure_size":151,"/rva":728400,"/size":151,"/vaddr":6443179344,"@id":"ag_action_11_proc"}
 {"/rva":1455088,"/size":0,"/vaddr":6443906032,"@id":"fpGetPrinterDriverW"}
 {"/procedure_size":254,"/rva":56852,"/size":254,"/vaddr":6442507796,"@id":"vFreeMHE"}
 {"/rva":832216,"/size":0,"/vaddr":6443283160,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

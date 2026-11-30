@@ -1,7 +1,7 @@
 {"/rva":84480,"/size":0,"/vaddr":6442535424,"@id":"?HebrewEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":737924,"/size":68,"/vaddr":6443188868,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
+{"/rva":738868,"/size":68,"/vaddr":6443189812,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
 {"/rva":170860,"/size":0,"/vaddr":6442621804,"@id":"?ValidateLogClust@@YAXHHHKPEAG@Z"}
-{"/rva":618560,"/size":160,"/vaddr":6443069504,"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":618672,"/size":160,"/vaddr":6443069616,"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":194460,"/size":200,"/vaddr":6442645404,"@id":"?getCoverageTable@otlSingleSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":547744,"/size":112,"/vaddr":6442998688,"@id":"AbortPath"}
 {"/rva":343664,"/size":0,"/vaddr":6442794608,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
@@ -9,7 +9,7 @@
 {"/rva":466828,"/size":772,"/vaddr":6442917772,"@id":"GetOutlineTextMetricsInternalA"}
 {"/rva":268128,"/size":144,"/vaddr":6442719072,"@id":"GetPixel"}
 {"/procedure_size":189,"/rva":61456,"/size":189,"/vaddr":6442512400,"@id":"HangulLoadTbl"}
-{"/rva":612148,"/size":176,"/vaddr":6443063092,"@id":"MF_SetPixelFormat"}
+{"/rva":612260,"/size":176,"/vaddr":6443063204,"@id":"MF_SetPixelFormat"}
 {"/rva":341184,"/size":0,"/vaddr":6442792128,"@id":"NtGdiCancelDC"}
 {"/rva":346960,"/size":0,"/vaddr":6442797904,"@id":"NtGdiOffsetClipRgn"}
 {"/rva":349712,"/size":0,"/vaddr":6442800656,"@id":"NtUserGetGestureConfig"}

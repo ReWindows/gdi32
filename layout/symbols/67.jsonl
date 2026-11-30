@@ -1,13 +1,13 @@
 {"/rva":1274464,"/size":0,"/vaddr":6443725408,"@id":"??_C@_0BC@FDFENALG@Microsoft?5PhagsPa?$AA@"}
-{"/rva":795852,"/size":232,"/vaddr":6443246796,"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/rva":628256,"/size":64,"/vaddr":6443079200,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":796796,"/size":232,"/vaddr":6443247740,"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
+{"/rva":628368,"/size":64,"/vaddr":6443079312,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1459752,"/size":0,"/vaddr":6443910696,"@id":"?ghUniStore@@3PEAXEA"}
 {"/procedure_size":78,"/rva":249440,"/size":78,"/vaddr":6442700384,"@id":"CShapingString::CopyString"}
 {"/rva":341856,"/size":0,"/vaddr":6442792800,"@id":"D3DKMTAdjustFullscreenGamma"}
 {"/rva":343376,"/size":0,"/vaddr":6442794320,"@id":"D3DKMTQueryAdapterInfo"}
 {"/rva":476672,"/size":48,"/vaddr":6442927616,"@id":"DdSetExclusiveMode"}
 {"/procedure_size":129,"/rva":312888,"/size":129,"/vaddr":6442763832,"@id":"FindUserModePrinterDriver"}
-{"/rva":588000,"/size":176,"/vaddr":6443038944,"@id":"GetEnhMetaFileA"}
+{"/rva":588176,"/size":176,"/vaddr":6443039120,"@id":"GetEnhMetaFileA"}
 {"/procedure_size":31,"/rva":306176,"/size":31,"/vaddr":6442757120,"@id":"MF::bValidBoundedSize"}
 {"/procedure_size":194,"/rva":149424,"/size":194,"/vaddr":6442600368,"@id":"MRSAVEDC::bPlay"}
 {"/rva":339840,"/size":0,"/vaddr":6442790784,"@id":"NtCreateImplicitCompositionInputSink"}
@@ -22,6 +22,6 @@
 {"/rva":351392,"/size":16,"/vaddr":6442802336,"@id":"ZwUserQueryDisplayConfig"}
 {"/rva":831560,"/size":0,"/vaddr":6443282504,"@id":"__imp_CreateCaret"}
 {"/rva":832376,"/size":0,"/vaddr":6443283320,"@id":"__imp_ProcessIdToSessionId"}
-{"/procedure_size":66,"/rva":729072,"/size":66,"/vaddr":6443180016,"@id":"ag_action_4_r_proc"}
+{"/procedure_size":66,"/rva":730016,"/size":66,"/vaddr":6443180960,"@id":"ag_action_4_r_proc"}
 {"/rva":296376,"/size":152,"/vaddr":6442747320,"@id":"bDeleteLink"}
 {"/rva":1455176,"/size":0,"/vaddr":6443906120,"@id":"fpSplDriverUnloadComplete"}

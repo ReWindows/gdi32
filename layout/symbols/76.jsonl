@@ -3,12 +3,12 @@
 {"/rva":64976,"/size":0,"/vaddr":6442515920,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/rva":13764,"/size":0,"/vaddr":6442464708,"@id":"?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z"}
 {"/rva":306224,"/size":96,"/vaddr":6442757168,"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":824824,"/size":176,"/vaddr":6443275768,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
+{"/rva":824936,"/size":176,"/vaddr":6443275880,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
 {"/rva":196000,"/size":32,"/vaddr":6442646944,"@id":"?lookupCount@otlFeatureTable@@QEBAGXZ"}
 {"/rva":102752,"/size":112,"/vaddr":6442553696,"@id":"GdiRealizationInfo"}
 {"/rva":523156,"/size":124,"/vaddr":6442974100,"@id":"GetBitmap16Size"}
 {"/rva":530704,"/size":212,"/vaddr":6442981648,"@id":"MF16_RecordParmsPoly"}
-{"/rva":604904,"/size":172,"/vaddr":6443055848,"@id":"MF_ExtFloodFill"}
+{"/rva":605016,"/size":172,"/vaddr":6443055960,"@id":"MF_ExtFloodFill"}
 {"/rva":340960,"/size":0,"/vaddr":6442791904,"@id":"NtGdiAddRemoteFontToDC"}
 {"/rva":337936,"/size":0,"/vaddr":6442788880,"@id":"NtGdiCreatePaletteInternal"}
 {"/rva":341808,"/size":0,"/vaddr":6442792752,"@id":"NtGdiDdDDIAcquireKeyedMutex"}
