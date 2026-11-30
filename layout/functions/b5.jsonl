@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177776,"/size":320,"@id":"?ShlLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350336,"/size":16,"@id":"D3DKMTOpenAdapterFromDeviceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346544,"/size":16,"@id":"NtGdiGetBitmapDimension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355152,"/size":16,"@id":"NtGdiUpdateColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357728,"/size":16,"@id":"NtUserGetWindowBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359584,"/size":16,"@id":"NtUserSetManipulationInputTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360384,"/size":16,"@id":"NtUserUserHandleGrantAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492960,"/size":240,"@id":"RemoveFontResourceEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177856,"/size":320,"@id":"?ShlLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350416,"/size":16,"@id":"D3DKMTOpenAdapterFromDeviceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346624,"/size":16,"@id":"NtGdiGetBitmapDimension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355232,"/size":16,"@id":"NtGdiUpdateColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357808,"/size":16,"@id":"NtUserGetWindowBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359664,"/size":16,"@id":"NtUserSetManipulationInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360464,"/size":16,"@id":"NtUserUserHandleGrantAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493040,"/size":240,"@id":"RemoveFontResourceEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113728,"/size":208,"@id":"SetTextCharacterExtra"}
