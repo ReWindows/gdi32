@@ -4,8 +4,8 @@
 {"/rva":50432,"/size":0,"/vaddr":6442501376,"@id":"Ellipse"}
 {"/rva":35664,"/size":6,"/vaddr":6442486608,"@id":"EngCreateSemaphore"}
 {"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsCreatePolyPolygonRgnPresent"}
-{"/rva":26008,"/size":0,"/vaddr":6442476952,"@id":"IsEnumFontFamiliesAPresent"}
-{"/rva":26008,"/size":0,"/vaddr":6442476952,"@id":"IsEnumFontFamiliesExAPresent"}
+{"/rva":25928,"/size":0,"/vaddr":6442476872,"@id":"IsEnumFontFamiliesAPresent"}
+{"/rva":25928,"/size":0,"/vaddr":6442476872,"@id":"IsEnumFontFamiliesExAPresent"}
 {"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsFrameRgnPresent"}
 {"/rva":36176,"/size":6,"/vaddr":6442487120,"@id":"NtGdiEngLockSurface"}
 {"/rva":37232,"/size":6,"/vaddr":6442488176,"@id":"NtGdiFONTOBJ_vGetInfo"}

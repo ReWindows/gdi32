@@ -3,7 +3,7 @@
 {"/rva":35984,"/size":6,"/vaddr":6442486928,"@id":"EngGetCurrentCodePage"}
 {"/rva":38640,"/size":6,"/vaddr":6442489584,"@id":"GdiEntry8"}
 {"/rva":41168,"/size":6,"/vaddr":6442492112,"@id":"GetFontAssocStatus"}
-{"/rva":25928,"/size":0,"/vaddr":6442476872,"@id":"IsGetTextColorPresent"}
+{"/rva":26008,"/size":0,"/vaddr":6442476952,"@id":"IsGetTextColorPresent"}
 {"/rva":27208,"/size":78,"/vaddr":6442478152,"@id":"IsStartDocAPresent"}
 {"/rva":28880,"/size":16,"/vaddr":6442479824,"@id":"NtGdiDdDDIDestroyContext"}
 {"/rva":30864,"/size":16,"/vaddr":6442481808,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
