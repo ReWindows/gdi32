@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":164620,"/size":340,"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107592,"/size":1052,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199496,"/size":112,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486720,"/size":16,"@id":"AddFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622516,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594492,"/size":300,"@id":"MF_DoTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341824,"/size":16,"@id":"NtUserGetKeyboardLayoutList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357408,"/size":16,"@id":"NtUserSetImeOwnerWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339588,"/size":140,"@id":"__report_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488576,"/size":16,"@id":"AddFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624628,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596556,"/size":300,"@id":"MF_DoTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343680,"/size":16,"@id":"NtUserGetKeyboardLayoutList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359264,"/size":16,"@id":"NtUserSetImeOwnerWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341444,"/size":140,"@id":"__report_securityfailure"}

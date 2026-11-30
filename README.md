@@ -3,7 +3,7 @@
 What `gdi32` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-23 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+24 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -66,3 +66,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `1583310974-93712182984E49A3ABCA8A30D107CBC7-1` | Windows 10.0.10240.18519 | 3 |
 | `1585633515-DA956A09F7624AA7AA8FFBAE452E836B-1` | Windows 10.0.10240.18545 | 3 |
 | `1588646937-74C65C7B8AC246A5B76233C99E7A67ED-1` | Windows 10.0.10240.18575 | 3 |
+| `1591081607-2F53EA2AE6814EC4B712CC1FAE61F20E-1` | Windows 10.0.10240.18608 | 3 |

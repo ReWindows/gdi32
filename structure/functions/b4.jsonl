@@ -9,4 +9,5 @@
 {"@id":"MF_CreateColorSpaceW","symbol_ids":["MF_CreateColorSpaceW"]}
 {"@id":"NtGdiGetUFI","symbol_ids":["NtGdiGetUFI","ZwGdiGetUFI"]}
 {"@id":"NtUserRegisterDManipHook","symbol_ids":["NtUserRegisterDManipHook","ZwUserRegisterDManipHook"]}
+{"@id":"UMPDOffsetFromPointer","symbol_ids":["UMPDOffsetFromPointer"]}
 {"@id":"bAddGlyphIndices","symbol_ids":["bAddGlyphIndices"]}
