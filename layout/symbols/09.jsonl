@@ -1,4 +1,4 @@
-{"/rva":630000,"/size":2208,"/vaddr":6443080944,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
+{"/rva":629968,"/size":2208,"/vaddr":6443080912,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
 {"/procedure_size":587,"/rva":93104,"/size":587,"/vaddr":6442544048,"@id":"CUspShapingCacheWriter::SubmitCacheSlot"}
 {"/procedure_size":371,"/rva":209056,"/size":371,"/vaddr":6442660000,"@id":"CUspShapingFont::GetDefaultGlyphs#1"}
 {"/rva":326192,"/size":0,"/vaddr":6442777136,"@id":"CreateBitmapFromDxSurface"}
@@ -10,7 +10,7 @@
 {"/rva":333904,"/size":0,"/vaddr":6442784848,"@id":"NtUserDiscardPointerFrameMessages"}
 {"/rva":320272,"/size":0,"/vaddr":6442771216,"@id":"NtUserWaitMessage"}
 {"/procedure_size":1195,"/rva":157760,"/size":1195,"/vaddr":6442608704,"@id":"ShlShapeOT"}
-{"/rva":554720,"/size":416,"/vaddr":6443005664,"@id":"StartDocA"}
+{"/rva":554688,"/size":416,"/vaddr":6443005632,"@id":"StartDocA"}
 {"/procedure_size":651,"/rva":190000,"/size":651,"/vaddr":6442640944,"@id":"SubstituteOtlGlyphs"}
 {"/rva":325664,"/size":16,"/vaddr":6442776608,"@id":"ZwDCompositionTelemetryTouchInteractionBegin"}
 {"/rva":329056,"/size":16,"/vaddr":6442780000,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent2"}

@@ -1,8 +1,8 @@
 {"/rva":1337832,"/size":0,"/vaddr":6443788776,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF?$AA?$AA@"}
-{"/rva":716620,"/size":428,"/vaddr":6443167564,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
-{"/rva":787960,"/size":28,"/vaddr":6443238904,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
+{"/rva":715968,"/size":428,"/vaddr":6443166912,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/rva":787320,"/size":28,"/vaddr":6443238264,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
 {"/rva":327904,"/size":0,"/vaddr":6442778848,"@id":"D3DKMTOpenAdapterFromHdc"}
-{"/rva":565204,"/size":944,"/vaddr":6443016148,"@id":"MFP_StartDocW"}
+{"/rva":565172,"/size":944,"/vaddr":6443016116,"@id":"MFP_StartDocW"}
 {"/rva":324928,"/size":0,"/vaddr":6442775872,"@id":"NtDCompositionCurrentBatchId"}
 {"/rva":323008,"/size":0,"/vaddr":6442773952,"@id":"NtGdiCreateSolidBrush"}
 {"/rva":327072,"/size":0,"/vaddr":6442778016,"@id":"NtGdiDdDDICreatePagingQueue"}

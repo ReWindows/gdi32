@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":749572,"/size":188,"@id":"?StoreUserFeatureRecord@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@PEBUTEXTRANGE_FEATURE_RECORD@@PEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532284,"/size":256,"@id":"CreateBitmapForDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573748,"/size":80,"@id":"GlmfBeginGlsBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748932,"/size":188,"@id":"?StoreUserFeatureRecord@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@PEBUTEXTRANGE_FEATURE_RECORD@@PEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532248,"/size":256,"@id":"CreateBitmapForDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573716,"/size":80,"@id":"GlmfBeginGlsBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515272,"/size":28,"@id":"IcmIsCacheable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335808,"/size":16,"@id":"NtUserIsTopLevelWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557232,"/size":160,"@id":"PathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557200,"/size":160,"@id":"PathToRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280448,"/size":16,"@id":"RectVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472352,"/size":16,"@id":"SetVirtualResolution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556560,"/size":28,"@id":"UpdateColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556528,"/size":28,"@id":"UpdateColors"}

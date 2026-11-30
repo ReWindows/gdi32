@@ -7,7 +7,7 @@
 {"/procedure_size":1632,"/rva":150224,"/size":1632,"/vaddr":6442601168,"@id":"CUspShapingDrawingSurface::GenericGlyphOut"}
 {"/rva":486144,"/size":32,"/vaddr":6442937088,"@id":"DdUnlockD3D"}
 {"/rva":474976,"/size":16,"/vaddr":6442925920,"@id":"GetGlyphIndicesW"}
-{"/rva":605248,"/size":180,"/vaddr":6443056192,"@id":"MF_SetLinkedUFIs"}
+{"/rva":605216,"/size":180,"/vaddr":6443056160,"@id":"MF_SetLinkedUFIs"}
 {"/rva":328896,"/size":0,"/vaddr":6442779840,"@id":"NtGdiDdDDIUnlock"}
 {"/rva":329872,"/size":0,"/vaddr":6442780816,"@id":"NtGdiDvpGetVideoPortFlipStatus"}
 {"/rva":324384,"/size":0,"/vaddr":6442775328,"@id":"NtUserModifyUserStartupInfoFlags"}
@@ -20,4 +20,4 @@
 {"/rva":332944,"/size":16,"/vaddr":6442783888,"@id":"ZwQueryCompositionInputSink"}
 {"/rva":335616,"/size":16,"/vaddr":6442786560,"@id":"ZwUserInitializeTouchInjection"}
 {"/rva":1321136,"/size":0,"/vaddr":6443772080,"@id":"__real@3f800000"}
-{"/procedure_size":233,"/rva":721168,"/size":233,"/vaddr":6443172112,"@id":"ag_action_4_er_proc"}
+{"/procedure_size":233,"/rva":720528,"/size":233,"/vaddr":6443171472,"@id":"ag_action_4_er_proc"}

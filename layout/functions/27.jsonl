@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":283360,"/size":80,"@id":"??0otlPairPosSubTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809420,"/size":444,"@id":"?AppendLangSysTags@@YAJAEBVotlScriptListTable@@JPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809400,"/size":444,"@id":"?AppendLangSysTags@@YAJAEBVotlScriptListTable@@JPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62276,"/size":155,"@id":"?GetDefaultGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@HHAEAVCShapingString@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137152,"/size":60,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610544,"/size":144,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610512,"/size":144,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117408,"/size":112,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469912,"/size":68,"@id":"?subTable@otlLookupTable@@QEBA?AVotlLookupFormat@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636136,"/size":168,"@id":"AbortPrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636104,"/size":168,"@id":"AbortPrinterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34832,"/size":80,"@id":"ExtTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539564,"/size":92,"@id":"MF16_RecordParms5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539532,"/size":92,"@id":"MF16_RecordParms5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325648,"/size":16,"@id":"NtDCompositionTelemetrySetApplicationId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325824,"/size":16,"@id":"NtGdiAddFontResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338240,"/size":27,"@id":"ag_action_7_proc"}

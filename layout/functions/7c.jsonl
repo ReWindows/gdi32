@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":661112,"/size":64,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661080,"/size":64,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78772,"/size":429,"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169324,"/size":99,"@id":"?Release@?$MemoryBuffer@K@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311024,"/size":472,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":329216,"/size":16,"@id":"DdEntry30"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329488,"/size":16,"@id":"DdEntry45"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285664,"/size":100,"@id":"EditVerifyText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582080,"/size":288,"@id":"GetEnhMetaFilePaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582048,"/size":288,"@id":"GetEnhMetaFilePaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298728,"/size":96,"@id":"IcmDeleteCachedColorTransforms"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287812,"/size":152,"@id":"LoadUserModePrinterDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333152,"/size":16,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}

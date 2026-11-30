@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":469660,"/size":60,"@id":"??1CTempMemory@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281232,"/size":435,"@id":"?ArabicEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728256,"/size":412,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727616,"/size":412,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173176,"/size":112,"@id":"?PositionStretchGlyphs@ShapingLibraryInternal@@YAXPEBUSHAPING_PROPERTIES@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJ3PEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788396,"/size":72,"@id":"?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611840,"/size":64,"@id":"?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725172,"/size":56,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787756,"/size":72,"@id":"?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611808,"/size":64,"@id":"?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724532,"/size":56,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486272,"/size":48,"@id":"DdWaitForVerticalBlank"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281920,"/size":64,"@id":"GetCurrentDpiInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134576,"/size":240,"@id":"SetTextAlign"}

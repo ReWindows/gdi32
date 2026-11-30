@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":327296,"/size":16,"@id":"D3DKMTEnumAdapters2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483664,"/size":1792,"@id":"DdGetDriverInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271508,"/size":412,"@id":"EnumFontsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607888,"/size":160,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607856,"/size":160,"@id":"GdiConvertMetaFilePict"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489920,"/size":16,"@id":"GdiEntry6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331328,"/size":16,"@id":"GetNumberOfPhysicalMonitors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324784,"/size":16,"@id":"NtDCompositionCapturePointer"}

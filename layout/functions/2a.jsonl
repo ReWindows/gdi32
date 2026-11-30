@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":629676,"/size":212,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585244,"/size":32,"@id":"?SizeOf_MRESCAPE@MRESCAPE@@SAHHPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611440,"/size":96,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629644,"/size":212,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585212,"/size":32,"@id":"?SizeOf_MRESCAPE@MRESCAPE@@SAHHPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611408,"/size":96,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330480,"/size":16,"@id":"EngStretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551472,"/size":288,"@id":"FrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551440,"/size":288,"@id":"FrameRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331424,"/size":16,"@id":"GetPhysicalMonitorDescription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573916,"/size":80,"@id":"GlmfEndGlsBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573884,"/size":80,"@id":"GlmfEndGlsBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513244,"/size":248,"@id":"IcmGetOrCreateColorSpaceByColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331696,"/size":16,"@id":"NtGdiInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332512,"/size":16,"@id":"NtGdiSetSystemPaletteUse"}

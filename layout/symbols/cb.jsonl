@@ -7,10 +7,10 @@
 {"/rva":486400,"/size":32,"/vaddr":6442937344,"@id":"DvpColorControl"}
 {"/rva":281872,"/size":48,"/vaddr":6442732816,"@id":"DwmGetSurfaceData"}
 {"/rva":44048,"/size":236,"/vaddr":6442494992,"@id":"Ellipse"}
-{"/rva":576528,"/size":64,"/vaddr":6443027472,"@id":"EngCreateSemaphore"}
+{"/rva":576496,"/size":64,"/vaddr":6443027440,"@id":"EngCreateSemaphore"}
 {"/procedure_size":1938,"/rva":62912,"/size":1938,"/vaddr":6442513856,"@id":"HangulEngineGetGlyphs"}
-{"/rva":597100,"/size":464,"/vaddr":6443048044,"@id":"MF_DoMaskBlt"}
-{"/rva":559712,"/size":140,"/vaddr":6443010656,"@id":"MirrorRgnDC"}
+{"/rva":597068,"/size":464,"/vaddr":6443048012,"@id":"MF_DoMaskBlt"}
+{"/rva":559680,"/size":140,"/vaddr":6443010624,"@id":"MirrorRgnDC"}
 {"/rva":329952,"/size":0,"/vaddr":6442780896,"@id":"NtGdiDvpReleaseNotification"}
 {"/rva":329984,"/size":0,"/vaddr":6442780928,"@id":"NtGdiDvpWaitForVideoPortSync"}
 {"/rva":330416,"/size":0,"/vaddr":6442781360,"@id":"NtGdiEngLockSurface"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208720,"/size":255,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305840,"/size":976,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619904,"/size":144,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619872,"/size":144,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42848,"/size":64,"@id":"AddToHandleTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329328,"/size":16,"@id":"DdEntry37"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330144,"/size":16,"@id":"EngBitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331792,"/size":16,"@id":"NtGdiMirrorWindowOrg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546144,"/size":16,"@id":"ResetDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546112,"/size":16,"@id":"ResetDCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529520,"/size":62,"@id":"StringLengthWorkerW"}

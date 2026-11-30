@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":90476,"/size":310,"@id":"?AllocSizeCache@@YAJHPEAPEAUSIZE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811964,"/size":612,"@id":"?ApplyLookupToSingleGlyph@@YAJJAEBVotlLookupTable@@JAEBUotlMetrics@@PEBEPEAGPEAJPEAUotlPlacement@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618048,"/size":240,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811944,"/size":612,"@id":"?ApplyLookupToSingleGlyph@@YAJJAEBVotlLookupTable@@JAEBUotlMetrics@@PEBEPEAGPEAJPEAUotlPlacement@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618016,"/size":240,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329312,"/size":16,"@id":"DdEntry35"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332720,"/size":16,"@id":"NtGdiUpdateTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335088,"/size":16,"@id":"NtUserGetQueueEventStatus"}

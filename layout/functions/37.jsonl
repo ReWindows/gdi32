@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":743268,"/size":64,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802556,"/size":428,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742628,"/size":64,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802536,"/size":428,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19608,"/size":84,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240080,"/size":1327,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220528,"/size":1093,"@id":"?ShapingGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WJPEAGPEAUSHAPING_CHARPROP@@J6PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581328,"/size":352,"@id":"CopyEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581296,"/size":352,"@id":"CopyEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493264,"/size":432,"@id":"CreateScalableFontResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297932,"/size":180,"@id":"IcmDeleteLocalDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324736,"/size":16,"@id":"NtDCompositionAddCrossDeviceVisualChild"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":334400,"/size":16,"@id":"NtUserGetClipboardViewer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335152,"/size":16,"@id":"NtUserGetRawInputDeviceList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336640,"/size":16,"@id":"NtUserRemoteConnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575724,"/size":256,"@id":"PrintMfWithGl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575692,"/size":256,"@id":"PrintMfWithGl"}

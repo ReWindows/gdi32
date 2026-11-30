@@ -12,7 +12,7 @@
 {"/rva":328752,"/size":0,"/vaddr":6442779696,"@id":"NtGdiDdDDISetVidPnSourceOwner1"}
 {"/rva":330544,"/size":0,"/vaddr":6442781488,"@id":"NtGdiEngTextOut"}
 {"/rva":113376,"/size":336,"/vaddr":6442564320,"@id":"ReadDisableMetaFilesRegKey"}
-{"/rva":533108,"/size":364,"/vaddr":6442984052,"@id":"UseStretchDIB"}
+{"/rva":533076,"/size":364,"/vaddr":6442984020,"@id":"UseStretchDIB"}
 {"/rva":327408,"/size":16,"/vaddr":6442778352,"@id":"ZwGdiDdDDIGetContextSchedulingPriority"}
 {"/rva":332016,"/size":16,"/vaddr":6442782960,"@id":"ZwGdiPtVisible"}
 {"/rva":332192,"/size":16,"/vaddr":6442783136,"@id":"ZwGdiSTROBJ_vEnumStart"}
@@ -20,4 +20,4 @@
 {"/rva":334736,"/size":16,"/vaddr":6442785680,"@id":"ZwUserGetKeyNameText"}
 {"/rva":337584,"/size":16,"/vaddr":6442788528,"@id":"ZwUserShutdownReasonDestroy"}
 {"/rva":824920,"/size":0,"/vaddr":6443275864,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":105,"/rva":721056,"/size":105,"/vaddr":6443172000,"@id":"ag_action_3_r_proc"}
+{"/procedure_size":105,"/rva":720416,"/size":105,"/vaddr":6443171360,"@id":"ag_action_3_r_proc"}

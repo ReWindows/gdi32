@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":789364,"/size":420,"@id":"?AddUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788724,"/size":420,"@id":"?AddUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99208,"/size":561,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609212,"/size":120,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751588,"/size":576,"@id":"?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609180,"/size":120,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750948,"/size":576,"@id":"?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169432,"/size":236,"@id":"?Resize@?$MemoryBuffer@K@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249864,"/size":360,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647644,"/size":244,"@id":"?UspAllocStatic@@YAJHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647612,"/size":244,"@id":"?UspAllocStatic@@YAJHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325952,"/size":16,"@id":"BRUSHOBJ_pvAllocRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576832,"/size":48,"@id":"EngGetDriverName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576800,"/size":48,"@id":"EngGetDriverName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330896,"/size":16,"@id":"GetCertificate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280160,"/size":32,"@id":"GetWorldTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508964,"/size":108,"@id":"IcmCreateProfileFromLCS"}

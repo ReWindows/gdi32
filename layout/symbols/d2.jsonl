@@ -4,7 +4,7 @@
 {"/rva":1460752,"/size":0,"/vaddr":6443911696,"@id":"?gfMemoryInitFailed@@3HA"}
 {"/rva":490544,"/size":80,"/vaddr":6442941488,"@id":"AddFontMemResourceEx"}
 {"/rva":327008,"/size":0,"/vaddr":6442777952,"@id":"D3DKMTCreateKeyedMutex"}
-{"/rva":576880,"/size":48,"/vaddr":6443027824,"@id":"EngGetPrinterDataFileName"}
+{"/rva":576848,"/size":48,"/vaddr":6443027792,"@id":"EngGetPrinterDataFileName"}
 {"/rva":326736,"/size":0,"/vaddr":6442777680,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":327824,"/size":0,"/vaddr":6442778768,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDeviceEx"}
 {"/rva":328288,"/size":0,"/vaddr":6442779232,"@id":"NtGdiDdDDIQueryClockCalibration"}

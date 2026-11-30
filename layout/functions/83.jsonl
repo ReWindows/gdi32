@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209712,"/size":32,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717512,"/size":324,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":754956,"/size":160,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716860,"/size":324,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754316,"/size":160,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71816,"/size":72,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330288,"/size":16,"@id":"EngDeleteClip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506072,"/size":1048,"@id":"IcmCreateColorSpaceByColorSpace"}
@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":322016,"/size":16,"@id":"NtUserGetControlBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337312,"/size":16,"@id":"NtUserSetSysColors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283648,"/size":112,"@id":"ScriptItemize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643936,"/size":208,"@id":"ScriptItemizeOpenType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643904,"/size":208,"@id":"ScriptItemizeOpenType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472208,"/size":144,"@id":"SetLayoutWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555136,"/size":1408,"@id":"StartDocW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556544,"/size":16,"@id":"StartFormPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572936,"/size":176,"@id":"bWriteUFItoDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555104,"/size":1408,"@id":"StartDocW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556512,"/size":16,"@id":"StartFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572904,"/size":176,"@id":"bWriteUFItoDC"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":327392,"/size":16,"@id":"D3DKMTGetContextInProcessSchedulingPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327936,"/size":16,"@id":"D3DKMTOpenKeyedMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283440,"/size":12,"@id":"GetNearestColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596800,"/size":300,"@id":"MF_DoBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596768,"/size":300,"@id":"MF_DoBitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45348,"/size":156,"@id":"MF_SetD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322608,"/size":16,"@id":"NtGdiCreateDIBitmapInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335888,"/size":16,"@id":"NtUserLoadKeyboardLayoutEx"}

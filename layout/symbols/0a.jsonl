@@ -1,9 +1,9 @@
 {"/rva":285448,"/size":88,"/vaddr":6442736392,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
-{"/rva":577768,"/size":152,"/vaddr":6443028712,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
-{"/rva":610912,"/size":144,"/vaddr":6443061856,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":577736,"/size":152,"/vaddr":6443028680,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
+{"/rva":610880,"/size":144,"/vaddr":6443061824,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":327472,"/size":0,"/vaddr":6442778416,"@id":"D3DKMTGetMultisampleMethodList"}
 {"/rva":328416,"/size":0,"/vaddr":6442779360,"@id":"D3DKMTReclaimAllocations2"}
-{"/rva":605976,"/size":204,"/vaddr":6443056920,"@id":"MF_SetPixelV"}
+{"/rva":605944,"/size":204,"/vaddr":6443056888,"@id":"MF_SetPixelV"}
 {"/rva":326624,"/size":0,"/vaddr":6442777568,"@id":"NtGdiDdCreateDirectDrawObject"}
 {"/rva":332416,"/size":0,"/vaddr":6442783360,"@id":"NtGdiSetMagicColors"}
 {"/rva":332992,"/size":0,"/vaddr":6442783936,"@id":"NtQueryCompositionSurfaceBinding"}

@@ -1,7 +1,7 @@
 {"/rva":831816,"/size":0,"/vaddr":6443282760,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
-{"/rva":728864,"/size":320,"/vaddr":6443179808,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":728224,"/size":320,"/vaddr":6443179168,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/rva":115040,"/size":0,"/vaddr":6442565984,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":614448,"/size":416,"/vaddr":6443065392,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":614416,"/size":416,"/vaddr":6443065360,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":285536,"/size":128,"/vaddr":6442736480,"@id":"D3DKMTUnregisterTrimNotification"}
 {"/rva":1333784,"/size":0,"/vaddr":6443784728,"@id":"GUID_NTCallbacks"}
 {"/rva":37760,"/size":96,"/vaddr":6442488704,"@id":"GetTextExtentExPointW"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":800792,"/size":232,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741952,"/size":356,"@id":"?RotateGlyphClusterSideways@@YAX_NJJPEAJPEBJ22PEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800772,"/size":232,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741312,"/size":356,"@id":"?RotateGlyphClusterSideways@@YAX_NJJPEAJPEBJ22PEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241424,"/size":2794,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165372,"/size":374,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547008,"/size":288,"@id":"AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546976,"/size":288,"@id":"AngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328272,"/size":16,"@id":"D3DKMTQueryAllocationResidency"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608064,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608032,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320688,"/size":16,"@id":"NtUserEndDeferWindowPosEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337280,"/size":16,"@id":"NtUserSetProcessUIAccessZorder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321472,"/size":16,"@id":"NtUserShowWindow"}

@@ -1,12 +1,12 @@
 {"/rva":280992,"/size":0,"/vaddr":6442731936,"@id":"#ordinal1000"}
-{"/rva":810920,"/size":72,"/vaddr":6443261864,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
+{"/rva":810900,"/size":72,"/vaddr":6443261844,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
 {"/rva":13800,"/size":0,"/vaddr":6442464744,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
 {"/rva":206736,"/size":0,"/vaddr":6442657680,"@id":"?Release@COtlsClient@@QEAAXXZ"}
 {"/rva":162256,"/size":0,"/vaddr":6442613200,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/rva":116784,"/size":176,"/vaddr":6442567728,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":327920,"/size":0,"/vaddr":6442778864,"@id":"D3DKMTOpenAdapterFromLuid"}
 {"/rva":302832,"/size":136,"/vaddr":6442753776,"@id":"GdiGetDevmodeForPage"}
-{"/rva":558172,"/size":84,"/vaddr":6443009116,"@id":"GetAPI"}
+{"/rva":558140,"/size":84,"/vaddr":6443009084,"@id":"GetAPI"}
 {"/rva":324672,"/size":0,"/vaddr":6442775616,"@id":"NtCompositionInputThread"}
 {"/rva":324864,"/size":0,"/vaddr":6442775808,"@id":"NtDCompositionCreateChannel"}
 {"/rva":324496,"/size":0,"/vaddr":6442775440,"@id":"NtUserPaintDesktop"}

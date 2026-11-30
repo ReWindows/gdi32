@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32572,"/size":160,"@id":"??0otlDeviceTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703352,"/size":504,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703320,"/size":504,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280320,"/size":48,"@id":"?bPlay@MRBEGINPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321040,"/size":16,"@id":"NtUserGetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131152,"/size":116,"@id":"UspAllocTemp"}

@@ -12,7 +12,7 @@
 {"/rva":334832,"/size":0,"/vaddr":6442785776,"@id":"NtUserGetMouseMovePointsEx"}
 {"/rva":321520,"/size":0,"/vaddr":6442772464,"@id":"NtUserMapVirtualKeyEx"}
 {"/rva":321856,"/size":0,"/vaddr":6442772800,"@id":"NtUserUnhookWindowsHookEx"}
-{"/rva":643184,"/size":464,"/vaddr":6443094128,"@id":"ScriptGetFontLanguageTags"}
+{"/rva":643152,"/size":464,"/vaddr":6443094096,"@id":"ScriptGetFontLanguageTags"}
 {"/rva":326256,"/size":16,"/vaddr":6442777200,"@id":"ZwGdiCreateHatchBrushInternal"}
 {"/rva":327824,"/size":16,"/vaddr":6442778768,"@id":"ZwGdiDdDDINetDispStartMiracastDisplayDeviceEx"}
 {"/rva":334208,"/size":16,"/vaddr":6442785152,"@id":"ZwUserEnableMouseInputForCursorSuppression"}

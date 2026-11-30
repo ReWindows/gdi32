@@ -1,7 +1,7 @@
 {"/rva":231840,"/size":0,"/vaddr":6442682784,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":808856,"/size":256,"/vaddr":6443259800,"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"}
+{"/rva":808836,"/size":256,"/vaddr":6443259780,"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"}
 {"/rva":326848,"/size":0,"/vaddr":6442777792,"@id":"D3DKMTCheckOcclusion"}
-{"/rva":576816,"/size":16,"/vaddr":6443027760,"@id":"EngFreeModule"}
+{"/rva":576784,"/size":16,"/vaddr":6443027728,"@id":"EngFreeModule"}
 {"/rva":322640,"/size":0,"/vaddr":6442773584,"@id":"NtGdiDdDeleteSurfaceObject"}
 {"/rva":323232,"/size":0,"/vaddr":6442774176,"@id":"NtGdiDdUnlockD3D"}
 {"/rva":320640,"/size":0,"/vaddr":6442771584,"@id":"NtGdiDeleteObjectApp"}

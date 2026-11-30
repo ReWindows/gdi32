@@ -4,7 +4,7 @@
 {"/rva":123624,"/size":168,"/vaddr":6442574568,"@id":"CBImage"}
 {"/rva":327872,"/size":0,"/vaddr":6442778816,"@id":"D3DKMTOfferAllocations"}
 {"/rva":481552,"/size":48,"/vaddr":6442932496,"@id":"DdCanCreateSurface"}
-{"/rva":548528,"/size":12,"/vaddr":6442999472,"@id":"DeviceCapabilitiesExW"}
+{"/rva":548496,"/size":12,"/vaddr":6442999440,"@id":"DeviceCapabilitiesExW"}
 {"/rva":271272,"/size":152,"/vaddr":6442722216,"@id":"EnumFontsInternalA"}
 {"/rva":117696,"/size":880,"/vaddr":6442568640,"@id":"ExtSelectClipRgn"}
 {"/rva":529760,"/size":112,"/vaddr":6442980704,"@id":"GetDCBrushColor"}

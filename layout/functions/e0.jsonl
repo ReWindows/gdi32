@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":116784,"/size":176,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327920,"/size":16,"@id":"D3DKMTOpenAdapterFromLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302832,"/size":136,"@id":"GdiGetDevmodeForPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558172,"/size":84,"@id":"GetAPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558140,"/size":84,"@id":"GetAPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324672,"/size":16,"@id":"NtCompositionInputThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324864,"/size":16,"@id":"NtDCompositionCreateChannel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324496,"/size":16,"@id":"NtUserPaintDesktop"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":665096,"/size":280,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665064,"/size":280,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137760,"/size":226,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28624,"/size":56,"@id":"?ligatureArray@MkLigaPosSubTable@@QEAA?AVotlLigatureArrayTable@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471180,"/size":152,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537164,"/size":60,"@id":"MF16_DeleteRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537132,"/size":60,"@id":"MF16_DeleteRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331248,"/size":16,"@id":"NtGdiGetGlyphOutline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334080,"/size":16,"@id":"NtUserDwmGetRemoteSessionOcclusionEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334624,"/size":16,"@id":"NtUserGetGestureInfo"}

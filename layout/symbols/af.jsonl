@@ -2,11 +2,11 @@
 {"/rva":296740,"/size":0,"/vaddr":6442747684,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/rva":82060,"/size":0,"/vaddr":6442533004,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
 {"/rva":338288,"/size":0,"/vaddr":6442789232,"@id":"?GetDefaultAdv@COtlsClient@@UEAAJPEBVotlList@@PEAV2@@Z"}
-{"/rva":820284,"/size":284,"/vaddr":6443271228,"@id":"?applyToSingleGlyph@otlSinglePosLookup@@QEAAJGAEBUotlMetrics@@PEBEPEAJPEAUotlPlacement@@@Z"}
+{"/rva":820264,"/size":284,"/vaddr":6443271208,"@id":"?applyToSingleGlyph@otlSinglePosLookup@@QEAAJGAEBUotlMetrics@@PEBEPEAJPEAUotlPlacement@@@Z"}
 {"/rva":1150400,"/size":0,"/vaddr":6443601344,"@id":"?scriptDigits@@3QAY09$$CBKA"}
 {"/rva":105692,"/size":252,"/vaddr":6442556636,"@id":"GdiProcessShutdown"}
 {"/rva":318416,"/size":56,"/vaddr":6442769360,"@id":"GetGlyphOutlineW"}
-{"/rva":540432,"/size":152,"/vaddr":6442991376,"@id":"MF16_ResizePalette"}
+{"/rva":540400,"/size":152,"/vaddr":6442991344,"@id":"MF16_ResizePalette"}
 {"/rva":322176,"/size":0,"/vaddr":6442773120,"@id":"NtGdiCreateRectRgn"}
 {"/rva":327264,"/size":16,"/vaddr":6442778208,"@id":"ZwGdiDdDDIDestroySynchronizationObject"}
 {"/rva":330544,"/size":16,"/vaddr":6442781488,"@id":"ZwGdiEngTextOut"}

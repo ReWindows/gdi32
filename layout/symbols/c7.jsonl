@@ -1,16 +1,16 @@
-{"/rva":786128,"/size":488,"/vaddr":6443237072,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
+{"/rva":785488,"/size":488,"/vaddr":6443236432,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
 {"/rva":110888,"/size":0,"/vaddr":6442561832,"@id":"?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z"}
 {"/rva":80180,"/size":156,"/vaddr":6442531124,"@id":"?UnicodeICmp@@YAHPEA_W0@Z"}
 {"/rva":266320,"/size":144,"/vaddr":6442717264,"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":177232,"/size":0,"/vaddr":6442628176,"@id":"?coverage@otlCalculatedSingleSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":193920,"/size":0,"/vaddr":6442644864,"@id":"?getCoverageTable@otlChainingLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":1451664,"/size":0,"/vaddr":6443902608,"@id":"?iStandardFallback@@3PAHA"}
-{"/rva":556688,"/size":144,"/vaddr":6443007632,"@id":"AnimatePalette"}
+{"/rva":556656,"/size":144,"/vaddr":6443007600,"@id":"AnimatePalette"}
 {"/rva":499168,"/size":672,"/vaddr":6442950112,"@id":"ColorCorrectPalette"}
 {"/rva":323168,"/size":0,"/vaddr":6442774112,"@id":"DdEntry50"}
-{"/rva":551808,"/size":60,"/vaddr":6443002752,"@id":"GdiSetBatchLimit"}
-{"/rva":560720,"/size":32,"/vaddr":6443011664,"@id":"GetEUDCTimeStamp"}
-{"/rva":546000,"/size":16,"/vaddr":6442996944,"@id":"GetNearestPaletteIndex"}
+{"/rva":551776,"/size":60,"/vaddr":6443002720,"@id":"GdiSetBatchLimit"}
+{"/rva":560688,"/size":32,"/vaddr":6443011632,"@id":"GetEUDCTimeStamp"}
+{"/rva":545968,"/size":16,"/vaddr":6442996912,"@id":"GetNearestPaletteIndex"}
 {"/rva":282576,"/size":272,"/vaddr":6442733520,"@id":"GetSystemPaletteEntries"}
 {"/rva":512456,"/size":256,"/vaddr":6442963400,"@id":"IcmGetDefaultCamp"}
 {"/rva":45048,"/size":168,"/vaddr":6442495992,"@id":"MF_SetDD"}
@@ -29,4 +29,4 @@
 {"/rva":332528,"/size":16,"/vaddr":6442783472,"@id":"ZwGdiSetTextJustification"}
 {"/rva":336832,"/size":16,"/vaddr":6442787776,"@id":"ZwUserSetBrokeredForeground"}
 {"/rva":337280,"/size":16,"/vaddr":6442788224,"@id":"ZwUserSetProcessUIAccessZorder"}
-{"/rva":562624,"/size":144,"/vaddr":6443013568,"@id":"vSetCheckDBCSTrailByte"}
+{"/rva":562592,"/size":144,"/vaddr":6443013536,"@id":"vSetCheckDBCSTrailByte"}

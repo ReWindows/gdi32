@@ -1,7 +1,7 @@
-{"/rva":810784,"/size":136,"/vaddr":6443261728,"@id":"??0otlContextCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/rva":810764,"/size":136,"/vaddr":6443261708,"@id":"??0otlContextCoverageSubTable@@QEAA@PEBE0@Z"}
 {"/rva":1332584,"/size":0,"/vaddr":6443783528,"@id":"??_C@_1BA@DMMGCODP@?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AA?$AA@"}
 {"/rva":34288,"/size":144,"/vaddr":6442485232,"@id":"?DeleteGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/rva":725228,"/size":280,"/vaddr":6443176172,"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/rva":724588,"/size":280,"/vaddr":6443175532,"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/procedure_size":129,"/rva":181328,"/size":129,"/vaddr":6442632272,"@id":"AppendElement"}
 {"/rva":327120,"/size":0,"/vaddr":6442778064,"@id":"D3DKMTDestroyAllocation"}
 {"/rva":330496,"/size":0,"/vaddr":6442781440,"@id":"EngStretchBltROP"}

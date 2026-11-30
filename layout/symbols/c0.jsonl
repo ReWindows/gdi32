@@ -1,14 +1,14 @@
 {"/rva":469980,"/size":164,"/vaddr":6442920924,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
 {"/rva":153984,"/size":0,"/vaddr":6442604928,"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z"}
 {"/rva":49364,"/size":44,"/vaddr":6442500308,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":806920,"/size":168,"/vaddr":6443257864,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
+{"/rva":806900,"/size":168,"/vaddr":6443257844,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
 {"/rva":60456,"/size":0,"/vaddr":6442511400,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
 {"/rva":326912,"/size":0,"/vaddr":6442777856,"@id":"D3DKMTConfigureSharedResource"}
 {"/rva":327536,"/size":0,"/vaddr":6442778480,"@id":"D3DKMTGetProcessSchedulingPriorityClass"}
 {"/rva":327744,"/size":0,"/vaddr":6442778688,"@id":"D3DKMTMarkDeviceAsError"}
 {"/rva":273696,"/size":216,"/vaddr":6442724640,"@id":"D3DKMTOpenResource"}
 {"/rva":486112,"/size":32,"/vaddr":6442937056,"@id":"DdUnlock"}
-{"/rva":576416,"/size":112,"/vaddr":6443027360,"@id":"EngComputeGlyphSet"}
+{"/rva":576384,"/size":112,"/vaddr":6443027328,"@id":"EngComputeGlyphSet"}
 {"/rva":330272,"/size":0,"/vaddr":6442781216,"@id":"EngCreatePalette"}
 {"/rva":488016,"/size":48,"/vaddr":6442938960,"@id":"GdiEntry15"}
 {"/rva":474480,"/size":496,"/vaddr":6442925424,"@id":"GetGlyphIndicesA"}

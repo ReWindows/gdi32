@@ -1,9 +1,9 @@
 {"/rva":1265920,"/size":0,"/vaddr":6443716864,"@id":"??_C@_05CJHHMHB@Tunga?$AA@"}
 {"/rva":867136,"/size":0,"/vaddr":6443318080,"@id":"??_C@_0BK@CFJIKCPL@WcsGetDefaultColorProfile?$AA@"}
 {"/rva":1332624,"/size":0,"/vaddr":6443783568,"@id":"??_C@_1HE@KHKFDJCJ@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":656996,"/size":264,"/vaddr":6443107940,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
+{"/rva":656964,"/size":264,"/vaddr":6443107908,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
 {"/rva":8272,"/size":0,"/vaddr":6442459216,"@id":"?IndicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":753712,"/size":168,"/vaddr":6443204656,"@id":"?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
+{"/rva":753072,"/size":168,"/vaddr":6443204016,"@id":"?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":45924,"/size":0,"/vaddr":6442496868,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
 {"/rva":172936,"/size":0,"/vaddr":6442623880,"@id":"?Resize@?$MemoryBuffer@UotlFeatureDesc@@@@QEAAHJ@Z"}
 {"/rva":491024,"/size":416,"/vaddr":6442941968,"@id":"AddFontResourceTracking"}
