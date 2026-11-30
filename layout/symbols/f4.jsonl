@@ -1,5 +1,5 @@
-{"/rva":79452,"/size":116,"/vaddr":6442530396,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
-{"/rva":154688,"/size":0,"/vaddr":6442605632,"@id":"D3DKMTTrimProcessCommitment"}
+{"/rva":79532,"/size":116,"/vaddr":6442530476,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
+{"/rva":154672,"/size":0,"/vaddr":6442605616,"@id":"D3DKMTTrimProcessCommitment"}
 {"/rva":36208,"/size":0,"/vaddr":6442487152,"@id":"DDCCIGetVCPFeature"}
 {"/rva":53824,"/size":12,"/vaddr":6442504768,"@id":"GetLogColorSpaceA"}
 {"/rva":55296,"/size":12,"/vaddr":6442506240,"@id":"SetBitmapDimensionEx"}

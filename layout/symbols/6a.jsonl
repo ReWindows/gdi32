@@ -1,6 +1,6 @@
 {"/rva":182744,"/size":0,"/vaddr":6442633688,"@id":"?g_pfnNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@@_EEA"}
-{"/rva":155976,"/size":0,"/vaddr":6442606920,"@id":"D3DKMTWaitForVerticalBlankEvent"}
-{"/rva":81664,"/size":184,"/vaddr":6442532608,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
+{"/rva":155960,"/size":0,"/vaddr":6442606904,"@id":"D3DKMTWaitForVerticalBlankEvent"}
+{"/rva":81648,"/size":184,"/vaddr":6442532592,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
 {"/rva":37328,"/size":16,"/vaddr":6442488272,"@id":"STROBJ_bEnum"}
 {"/rva":10784,"/size":0,"/vaddr":6442461728,"@id":"SetDIBitsToDevice"}
 {"/rva":195128,"/size":0,"/vaddr":6442646072,"@id":"__imp_GdiEntry12"}

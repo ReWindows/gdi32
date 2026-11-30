@@ -1,5 +1,5 @@
-{"/rva":144492,"/size":0,"/vaddr":6442595436,"@id":"D3DKMTFlipOverlay"}
-{"/rva":145475,"/size":0,"/vaddr":6442596419,"@id":"D3DKMTGetNativeFenceLogDetail"}
+{"/rva":144476,"/size":0,"/vaddr":6442595420,"@id":"D3DKMTFlipOverlay"}
+{"/rva":145459,"/size":0,"/vaddr":6442596403,"@id":"D3DKMTGetNativeFenceLogDetail"}
 {"/rva":51264,"/size":0,"/vaddr":6442502208,"@id":"GdiGetCodePage"}
 {"/rva":47840,"/size":12,"/vaddr":6442498784,"@id":"NtGdiD3dDrawPrimitives2"}
 {"/rva":47392,"/size":12,"/vaddr":6442498336,"@id":"NtGdiDdGetMoCompFormats"}

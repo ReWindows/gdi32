@@ -1,7 +1,7 @@
 {"/rva":36128,"/size":0,"/vaddr":6442487072,"@id":"CreateOPMProtectedOutput"}
 {"/rva":28592,"/size":0,"/vaddr":6442479536,"@id":"CreatePolyPolygonRgn"}
-{"/rva":140004,"/size":0,"/vaddr":6442590948,"@id":"D3DKMTCancelPresents"}
-{"/rva":152551,"/size":0,"/vaddr":6442603495,"@id":"D3DKMTSetHwProtectionTeardownRecovery"}
+{"/rva":139988,"/size":0,"/vaddr":6442590932,"@id":"D3DKMTCancelPresents"}
+{"/rva":152535,"/size":0,"/vaddr":6442603479,"@id":"D3DKMTSetHwProtectionTeardownRecovery"}
 {"/rva":48096,"/size":0,"/vaddr":6442499040,"@id":"DdEntry6"}
 {"/rva":36576,"/size":0,"/vaddr":6442487520,"@id":"EngLockSurface"}
 {"/rva":51232,"/size":12,"/vaddr":6442502176,"@id":"GdiGetCharDimensions"}

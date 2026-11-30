@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 717819217U || rva >= image_size) return nullptr;
+if (live_timestamp != 2641385874U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "460f78196f2aac05e62379a477ac2eec9de56ee30708645ea7b9aaf8cb85df68"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "b6d9accac4178a7686e6c096ddebdefa62710da9136785a5ac5230de764b4160"; }
 
 // RVA 0x7658; ?SetRectRgnInternal@@YAHPEAUHRGN__@@HHHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SetRectRgnInternal(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3, std::int32_t p4) {

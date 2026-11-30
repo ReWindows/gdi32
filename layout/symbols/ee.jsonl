@@ -1,5 +1,5 @@
 {"/rva":70448,"/size":320,"/vaddr":6442521392,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/rva":146172,"/size":0,"/vaddr":6442597116,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
+{"/rva":146156,"/size":0,"/vaddr":6442597100,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
 {"/rva":36784,"/size":0,"/vaddr":6442487728,"@id":"FONTOBJ_pQueryGlyphAttrs"}
 {"/rva":52576,"/size":12,"/vaddr":6442503520,"@id":"GditGetCallerTLStorage"}
 {"/rva":53376,"/size":12,"/vaddr":6442504320,"@id":"GetETM"}

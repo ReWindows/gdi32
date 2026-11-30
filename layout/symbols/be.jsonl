@@ -4,7 +4,7 @@
 {"/rva":27200,"/size":96,"/vaddr":6442478144,"@id":"GetTextFaceAStub"}
 {"/rva":37168,"/size":16,"/vaddr":6442488112,"@id":"NtGdiGetStringBitmapW"}
 {"/rva":18144,"/size":0,"/vaddr":6442469088,"@id":"PatBlt"}
-{"/rva":106800,"/size":0,"/vaddr":6442557744,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_uap_init_l1_1_0_dll"}
+{"/rva":106792,"/size":0,"/vaddr":6442557736,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_uap_init_l1_1_0_dll"}
 {"/rva":192928,"/size":0,"/vaddr":6442643872,"@id":"__imp_CreateBitmapIndirect"}
 {"/rva":193320,"/size":0,"/vaddr":6442644264,"@id":"__imp_GetOutlineTextMetricsA"}
 {"/rva":193544,"/size":0,"/vaddr":6442644488,"@id":"__imp_GetTextExtentPointI"}
@@ -15,4 +15,4 @@
 {"/rva":57014,"/size":18,"/vaddr":6442507958,"@id":"__imp_load_SaveDCImpl"}
 {"/rva":55500,"/size":20,"/vaddr":6442506444,"@id":"__imp_load_SetFontEnumeration"}
 {"/rva":91304,"/size":0,"/vaddr":6442542248,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":123536,"/size":0,"/vaddr":6442574480,"@id":"ext-ms-win-gdi-path-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":123528,"/size":0,"/vaddr":6442574472,"@id":"ext-ms-win-gdi-path-l1-1-0_NULL_THUNK_DATA_DLB"}

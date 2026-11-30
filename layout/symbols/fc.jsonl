@@ -1,7 +1,7 @@
 {"/rva":62572,"/size":36,"/vaddr":6442513516,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/rva":100600,"/size":0,"/vaddr":6442551544,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_FOR_SRUM@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":100640,"/size":0,"/vaddr":6442551584,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_FOR_SRUM@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":10272,"/size":160,"/vaddr":6442461216,"@id":"CreatePolygonRgn"}
-{"/rva":140149,"/size":0,"/vaddr":6442591093,"@id":"D3DKMTCheckExclusiveOwnership"}
+{"/rva":140133,"/size":0,"/vaddr":6442591077,"@id":"D3DKMTCheckExclusiveOwnership"}
 {"/rva":49312,"/size":12,"/vaddr":6442500256,"@id":"ExtCreatePen"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsSetTextAlignImplPresent"}
 {"/rva":195120,"/size":0,"/vaddr":6442646064,"@id":"__imp_GdiEntry11"}

@@ -1,6 +1,6 @@
 {"/rva":22848,"/size":64,"/vaddr":6442473792,"@id":"BeginPath"}
-{"/rva":149851,"/size":0,"/vaddr":6442600795,"@id":"D3DKMTPresentMultiPlaneOverlay"}
-{"/rva":154251,"/size":0,"/vaddr":6442605195,"@id":"D3DKMTSubmitCommand"}
+{"/rva":149835,"/size":0,"/vaddr":6442600779,"@id":"D3DKMTPresentMultiPlaneOverlay"}
+{"/rva":154235,"/size":0,"/vaddr":6442605179,"@id":"D3DKMTSubmitCommand"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsGetEnhMetaFileDescriptionAPresent"}
 {"/rva":36208,"/size":16,"/vaddr":6442487152,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/rva":37024,"/size":16,"/vaddr":6442487968,"@id":"NtGdiGetCertificateSizeByHandle"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":69020,"/size":804,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7W4FailureFlags@2@PEAUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77372,"/size":164,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79236,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79316,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24800,"/size":112,"@id":"GetPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54240,"/size":12,"@id":"GetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27200,"/size":96,"@id":"GetTextFaceA"}

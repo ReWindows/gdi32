@@ -1,10 +1,10 @@
 {"/rva":31348,"/size":0,"/vaddr":6442482292,"@id":"??$GdiTrackTCreateIfPresent@PEAUHDC__@@@@YAPEAUHDC__@@PEAU0@@Z"}
-{"/rva":100520,"/size":0,"/vaddr":6442551464,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_4@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":147361,"/size":0,"/vaddr":6442598305,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceStatus"}
-{"/rva":153948,"/size":0,"/vaddr":6442604892,"@id":"D3DKMTSignalSynchronizationObject2"}
+{"/rva":100560,"/size":0,"/vaddr":6442551504,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_4@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":147345,"/size":0,"/vaddr":6442598289,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":153932,"/size":0,"/vaddr":6442604876,"@id":"D3DKMTSignalSynchronizationObject2"}
 {"/rva":36320,"/size":0,"/vaddr":6442487264,"@id":"DestroyOPMProtectedOutput"}
 {"/rva":36336,"/size":0,"/vaddr":6442487280,"@id":"DestroyPhysicalMonitorInternal"}
-{"/rva":163624,"/size":0,"/vaddr":6442614568,"@id":"LpkPSMTextOut"}
+{"/rva":163608,"/size":0,"/vaddr":6442614552,"@id":"LpkPSMTextOut"}
 {"/rva":194528,"/size":0,"/vaddr":6442645472,"@id":"__imp_NtGdiDdAlphaBlt"}
 {"/rva":196264,"/size":0,"/vaddr":6442647208,"@id":"__imp_SetBitmapDimensionEx"}
 {"/rva":46188,"/size":20,"/vaddr":6442497132,"@id":"__imp_load_CreateScalableFontResourceA"}

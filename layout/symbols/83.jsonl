@@ -1,11 +1,11 @@
 {"/rva":35584,"/size":16,"/vaddr":6442486528,"@id":"??3@YAXPEAX@Z"}
 {"/rva":99576,"/size":0,"/vaddr":6442550520,"@id":"??_C@_00CNPNBAHC@@"}
-{"/rva":153591,"/size":0,"/vaddr":6442604535,"@id":"D3DKMTSetYieldPercentage"}
+{"/rva":153575,"/size":0,"/vaddr":6442604519,"@id":"D3DKMTSetYieldPercentage"}
 {"/rva":36480,"/size":0,"/vaddr":6442487424,"@id":"EngDeleteClip"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsStartPageImplPresent"}
 {"/rva":47936,"/size":12,"/vaddr":6442498880,"@id":"NtGdiDdUnattachSurface"}
-{"/rva":166136,"/size":0,"/vaddr":6442617080,"@id":"ScriptItemize"}
-{"/rva":166196,"/size":0,"/vaddr":6442617140,"@id":"ScriptItemizeOpenType"}
+{"/rva":166120,"/size":0,"/vaddr":6442617064,"@id":"ScriptItemize"}
+{"/rva":166180,"/size":0,"/vaddr":6442617124,"@id":"ScriptItemizeOpenType"}
 {"/rva":55584,"/size":12,"/vaddr":6442506528,"@id":"SetLayoutWidth"}
 {"/rva":37456,"/size":16,"/vaddr":6442488400,"@id":"SetOPMSigningKeyAndSequenceNumbers"}
 {"/rva":28944,"/size":80,"/vaddr":6442479888,"@id":"StartDocW"}

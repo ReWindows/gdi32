@@ -1,6 +1,6 @@
 {"/rva":182848,"/size":0,"/vaddr":6442633792,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDX_EEA"}
-{"/rva":148292,"/size":0,"/vaddr":6442599236,"@id":"D3DKMTOpenKeyedMutex2"}
-{"/rva":151787,"/size":0,"/vaddr":6442602731,"@id":"D3DKMTReserveGpuVirtualAddress"}
+{"/rva":148276,"/size":0,"/vaddr":6442599220,"@id":"D3DKMTOpenKeyedMutex2"}
+{"/rva":151771,"/size":0,"/vaddr":6442602715,"@id":"D3DKMTReserveGpuVirtualAddress"}
 {"/rva":41248,"/size":12,"/vaddr":6442492192,"@id":"GetKerningPairsW"}
 {"/rva":92912,"/size":0,"/vaddr":6442543856,"@id":"__castguard_check_failure_os_handled_fptr"}
 {"/rva":196112,"/size":0,"/vaddr":6442647056,"@id":"__imp_PlayEnhMetaFileRecord"}

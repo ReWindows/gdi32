@@ -1,10 +1,10 @@
-{"/rva":142206,"/size":0,"/vaddr":6442593150,"@id":"D3DKMTCreateSynchronizationObject"}
+{"/rva":142190,"/size":0,"/vaddr":6442593134,"@id":"D3DKMTCreateSynchronizationObject"}
 {"/rva":53856,"/size":12,"/vaddr":6442504800,"@id":"GetLogColorSpaceW"}
 {"/rva":25712,"/size":112,"/vaddr":6442476656,"@id":"GetMetaFileBitsExStub"}
 {"/rva":59072,"/size":0,"/vaddr":6442510016,"@id":"GetRasterizerCaps"}
 {"/rva":36496,"/size":16,"/vaddr":6442487440,"@id":"NtGdiEngDeletePath"}
 {"/rva":26816,"/size":80,"/vaddr":6442477760,"@id":"SelectClipPath"}
-{"/rva":106992,"/size":0,"/vaddr":6442557936,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_6_dll"}
+{"/rva":106984,"/size":0,"/vaddr":6442557928,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_6_dll"}
 {"/rva":182352,"/size":0,"/vaddr":6442633296,"@id":"__hmod__ext_ms_win_gdi_draw_l1_1_2_dll"}
 {"/rva":92856,"/size":0,"/vaddr":6442543800,"@id":"__imp_NtGdiBeginGdiRendering"}
 {"/rva":194144,"/size":0,"/vaddr":6442645088,"@id":"__imp_NtGdiDdCreateDirectDrawObject"}

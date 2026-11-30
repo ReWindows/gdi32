@@ -6,7 +6,7 @@
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsGetClipBoxImplPresent"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsSelectClipPathImplPresent"}
 {"/rva":99572,"/size":0,"/vaddr":6442550516,"@id":"LpkpEditControlSize"}
-{"/rva":169864,"/size":0,"/vaddr":6442620808,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":169848,"/size":0,"/vaddr":6442620792,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":194784,"/size":0,"/vaddr":6442645728,"@id":"__imp_EnumICMProfilesA"}
 {"/rva":192664,"/size":0,"/vaddr":6442643608,"@id":"__imp_GetLayout"}
 {"/rva":91992,"/size":0,"/vaddr":6442542936,"@id":"__imp_NtGdiEngPaint"}

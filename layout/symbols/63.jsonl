@@ -4,7 +4,7 @@
 {"/rva":37296,"/size":16,"/vaddr":6442488240,"@id":"PATHOBJ_vEnumStartClipLines"}
 {"/rva":55488,"/size":12,"/vaddr":6442506432,"@id":"SetFontEnumeration"}
 {"/rva":21360,"/size":0,"/vaddr":6442472304,"@id":"TranslateCharsetInfo"}
-{"/rva":82000,"/size":0,"/vaddr":6442532944,"@id":"__chkstk"}
+{"/rva":81984,"/size":0,"/vaddr":6442532928,"@id":"__chkstk"}
 {"/rva":194520,"/size":0,"/vaddr":6442645464,"@id":"__imp_NtGdiDdAddAttachedSurface"}
 {"/rva":194280,"/size":0,"/vaddr":6442645224,"@id":"__imp_NtGdiDdGetDC"}
 {"/rva":91392,"/size":0,"/vaddr":6442542336,"@id":"__imp_OpenSemaphoreW"}

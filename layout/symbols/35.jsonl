@@ -1,6 +1,6 @@
 {"/rva":28592,"/size":112,"/vaddr":6442479536,"@id":"CreatePolyPolygonRgnStub"}
-{"/rva":142132,"/size":0,"/vaddr":6442593076,"@id":"D3DKMTCreateSwapChain"}
-{"/rva":145735,"/size":0,"/vaddr":6442596679,"@id":"D3DKMTGetPresentQueueEvent"}
+{"/rva":142116,"/size":0,"/vaddr":6442593060,"@id":"D3DKMTCreateSwapChain"}
+{"/rva":145719,"/size":0,"/vaddr":6442596663,"@id":"D3DKMTGetPresentQueueEvent"}
 {"/rva":51904,"/size":12,"/vaddr":6442502848,"@id":"GdiPlayJournal"}
 {"/rva":58944,"/size":0,"/vaddr":6442509888,"@id":"GetEnhMetaFileDescriptionA"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsCreatePenIndirectPresent"}

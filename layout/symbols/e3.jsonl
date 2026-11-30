@@ -1,7 +1,7 @@
-{"/rva":100536,"/size":0,"/vaddr":6442551480,"@id":"?__WIL_WNF_WIL_FEATURE_DEVICE_USAGE_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":100576,"/size":0,"/vaddr":6442551520,"@id":"?__WIL_WNF_WIL_FEATURE_DEVICE_USAGE_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":47424,"/size":0,"/vaddr":6442498368,"@id":"DdEntry38"}
 {"/rva":39776,"/size":0,"/vaddr":6442490720,"@id":"IsCreateCompatibleBitmapPresent"}
-{"/rva":106416,"/size":0,"/vaddr":6442557360,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_2_dll"}
+{"/rva":106408,"/size":0,"/vaddr":6442557352,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_2_dll"}
 {"/rva":194120,"/size":0,"/vaddr":6442645064,"@id":"__imp_NtGdiDdCanCreateSurface"}
 {"/rva":92160,"/size":0,"/vaddr":6442543104,"@id":"__imp_NtGdiGetBitmapDpiScaleValue"}
 {"/rva":92208,"/size":0,"/vaddr":6442543152,"@id":"__imp_NtGdiGetCharWidthInfo"}

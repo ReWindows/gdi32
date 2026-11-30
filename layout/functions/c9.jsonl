@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":49612,"/size":20,"@id":"__imp_load_GdiAddInitialFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41196,"/size":20,"@id":"__imp_load_GetFontRealizationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55532,"/size":20,"@id":"__imp_load_SetICMProfileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82528,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82512,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

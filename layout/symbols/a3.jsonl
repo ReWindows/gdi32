@@ -4,7 +4,7 @@
 {"/rva":23424,"/size":0,"/vaddr":6442474368,"@id":"GetROP2"}
 {"/rva":39944,"/size":0,"/vaddr":6442490888,"@id":"IsLPtoDPPresent"}
 {"/rva":36256,"/size":16,"/vaddr":6442487200,"@id":"NtGdiDdCreateFullscreenSprite"}
-{"/rva":169804,"/size":0,"/vaddr":6442620748,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
+{"/rva":169788,"/size":0,"/vaddr":6442620732,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
 {"/rva":197080,"/size":0,"/vaddr":6442648024,"@id":"__imp_DwmHLSurfGetDirtyRgn"}
 {"/rva":195104,"/size":0,"/vaddr":6442646048,"@id":"__imp_GdiEntry1"}
 {"/rva":192824,"/size":0,"/vaddr":6442643768,"@id":"__imp_Polyline"}

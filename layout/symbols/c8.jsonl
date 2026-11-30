@@ -3,7 +3,7 @@
 {"/rva":53152,"/size":12,"/vaddr":6442504096,"@id":"GetCharacterPlacementA"}
 {"/rva":6544,"/size":464,"/vaddr":6442457488,"@id":"OffsetRgn"}
 {"/rva":55008,"/size":12,"/vaddr":6442505952,"@id":"RemoveFontResourceTracking"}
-{"/rva":81848,"/size":36,"/vaddr":6442532792,"@id":"__GSHandlerCheck"}
+{"/rva":81832,"/size":36,"/vaddr":6442532776,"@id":"__GSHandlerCheck"}
 {"/rva":195688,"/size":0,"/vaddr":6442646632,"@id":"__imp_GetCharABCWidthsI"}
 {"/rva":193392,"/size":0,"/vaddr":6442644336,"@id":"__imp_GetTextExtentPointW"}
 {"/rva":194472,"/size":0,"/vaddr":6442645416,"@id":"__imp_NtGdiDdUnattachSurface"}

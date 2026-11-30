@@ -1,4 +1,4 @@
-{"/rva":78576,"/size":96,"/vaddr":6442529520,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/rva":78656,"/size":96,"/vaddr":6442529600,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/rva":58246,"/size":14,"/vaddr":6442509190,"@id":"ApiSetQueryApiSetPresence"}
 {"/rva":24048,"/size":144,"/vaddr":6442474992,"@id":"RoundRectStub"}
 {"/rva":55936,"/size":12,"/vaddr":6442506880,"@id":"UpdateICMRegKeyA"}

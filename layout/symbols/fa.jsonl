@@ -1,9 +1,9 @@
-{"/rva":100768,"/size":0,"/vaddr":6442551712,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
+{"/rva":100808,"/size":0,"/vaddr":6442551752,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
 {"/rva":72908,"/size":56,"/vaddr":6442523852,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/rva":142655,"/size":0,"/vaddr":6442593599,"@id":"D3DKMTDestroyContext"}
+{"/rva":142639,"/size":0,"/vaddr":6442593583,"@id":"D3DKMTDestroyContext"}
 {"/rva":29504,"/size":112,"/vaddr":6442480448,"@id":"GetTextExtentPointIStub"}
 {"/rva":39520,"/size":12,"/vaddr":6442490464,"@id":"OffsetWindowOrgEx"}
-{"/rva":166007,"/size":0,"/vaddr":6442616951,"@id":"ScriptGetProperties"}
+{"/rva":165991,"/size":0,"/vaddr":6442616935,"@id":"ScriptGetProperties"}
 {"/rva":193952,"/size":0,"/vaddr":6442644896,"@id":"__imp_CopyMetaFileW"}
 {"/rva":194792,"/size":0,"/vaddr":6442645736,"@id":"__imp_EnumICMProfilesW"}
 {"/rva":195720,"/size":0,"/vaddr":6442646664,"@id":"__imp_GetCharWidthI"}

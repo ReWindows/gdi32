@@ -1,5 +1,5 @@
 {"/rva":182752,"/size":0,"/vaddr":6442633696,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
-{"/rva":141055,"/size":0,"/vaddr":6442591999,"@id":"D3DKMTCreateAllocation2"}
+{"/rva":141039,"/size":0,"/vaddr":6442591983,"@id":"D3DKMTCreateAllocation2"}
 {"/rva":12672,"/size":80,"/vaddr":6442463616,"@id":"HANDLE_TO_INDEX"}
 {"/rva":36288,"/size":16,"/vaddr":6442487232,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
 {"/rva":192872,"/size":0,"/vaddr":6442643816,"@id":"__imp_GdiAlphaBlend"}
@@ -9,4 +9,4 @@
 {"/rva":49388,"/size":20,"/vaddr":6442500332,"@id":"__imp_load_FixBrushOrgEx"}
 {"/rva":47372,"/size":20,"/vaddr":6442498316,"@id":"__imp_load_NtGdiDdGetMoCompGuids"}
 {"/rva":57842,"/size":18,"/vaddr":6442508786,"@id":"__imp_load_SetPaletteEntries"}
-{"/rva":122600,"/size":0,"/vaddr":6442573544,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":122592,"/size":0,"/vaddr":6442573536,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLB"}

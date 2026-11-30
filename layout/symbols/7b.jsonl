@@ -1,6 +1,6 @@
 {"/rva":98184,"/size":0,"/vaddr":6442549128,"@id":"??_C@_1DO@DOPCEKIK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":79728,"/size":192,"/vaddr":6442530672,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/rva":144144,"/size":0,"/vaddr":6442595088,"@id":"D3DKMTEnumAdapters2"}
+{"/rva":79808,"/size":192,"/vaddr":6442530752,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":144128,"/size":0,"/vaddr":6442595072,"@id":"D3DKMTEnumAdapters2"}
 {"/rva":49952,"/size":12,"/vaddr":6442500896,"@id":"GdiConvertMetaFilePict"}
 {"/rva":51008,"/size":12,"/vaddr":6442501952,"@id":"GdiEntry6"}
 {"/rva":37072,"/size":0,"/vaddr":6442488016,"@id":"GetNumberOfPhysicalMonitors"}

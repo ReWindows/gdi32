@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":79920,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80000,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49792,"/size":12,"@id":"GdiConvertBitmapV5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39552,"/size":12,"@id":"PlgBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5008,"/size":192,"@id":"vSetPldc"}

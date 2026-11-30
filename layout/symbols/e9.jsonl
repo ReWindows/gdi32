@@ -1,5 +1,5 @@
 {"/rva":18272,"/size":0,"/vaddr":6442469216,"@id":"CreateBitmap"}
-{"/rva":106672,"/size":0,"/vaddr":6442557616,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_print_l1_1_0_dll"}
+{"/rva":106664,"/size":0,"/vaddr":6442557608,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_print_l1_1_0_dll"}
 {"/rva":42636,"/size":20,"/vaddr":6442493580,"@id":"__imp_load_GetEnhMetaFilePaletteEntries"}
 {"/rva":44780,"/size":20,"/vaddr":6442495724,"@id":"__imp_load_ModerncoreCreateICW"}
 {"/rva":57734,"/size":18,"/vaddr":6442508678,"@id":"__imp_load_PolyPolygon"}

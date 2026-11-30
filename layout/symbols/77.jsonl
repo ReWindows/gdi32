@@ -1,6 +1,6 @@
 {"/rva":182840,"/size":0,"/vaddr":6442633784,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
 {"/rva":20736,"/size":0,"/vaddr":6442471680,"@id":"CreatePen"}
-{"/rva":144084,"/size":0,"/vaddr":6442595028,"@id":"D3DKMTEnumAdapters"}
+{"/rva":144068,"/size":0,"/vaddr":6442595012,"@id":"D3DKMTEnumAdapters"}
 {"/rva":53216,"/size":12,"/vaddr":6442504160,"@id":"GetColorAdjustment"}
 {"/rva":19216,"/size":0,"/vaddr":6442470160,"@id":"GetViewportOrgEx"}
 {"/rva":30192,"/size":104,"/vaddr":6442481136,"@id":"IsEdgeGdiInitializePresent"}

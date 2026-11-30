@@ -1,5 +1,5 @@
 {"/rva":46080,"/size":12,"/vaddr":6442497024,"@id":"CreateFontIndirectExW"}
-{"/rva":146290,"/size":0,"/vaddr":6442597234,"@id":"D3DKMTGetScanLine"}
+{"/rva":146274,"/size":0,"/vaddr":6442597218,"@id":"D3DKMTGetScanLine"}
 {"/rva":49184,"/size":12,"/vaddr":6442500128,"@id":"EnumICMProfilesA"}
 {"/rva":44608,"/size":133,"/vaddr":6442495552,"@id":"GdiDllInitialize"}
 {"/rva":26304,"/size":0,"/vaddr":6442477248,"@id":"GetCharWidthA"}

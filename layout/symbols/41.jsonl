@@ -1,10 +1,10 @@
-{"/rva":153801,"/size":0,"/vaddr":6442604745,"@id":"D3DKMTSharedPrimaryUnLockNotification"}
+{"/rva":153785,"/size":0,"/vaddr":6442604729,"@id":"D3DKMTSharedPrimaryUnLockNotification"}
 {"/rva":47808,"/size":0,"/vaddr":6442498752,"@id":"DdEntry49"}
 {"/rva":49248,"/size":12,"/vaddr":6442500192,"@id":"EudcLoadLinkW"}
 {"/rva":37968,"/size":0,"/vaddr":6442488912,"@id":"IsGetStockObjectPresent"}
 {"/rva":39776,"/size":0,"/vaddr":6442490720,"@id":"IsSetDIBitsPresent"}
 {"/rva":47456,"/size":12,"/vaddr":6442498400,"@id":"NtGdiDdLock"}
-{"/rva":106576,"/size":0,"/vaddr":6442557520,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_metafile_l1_1_1_dll"}
+{"/rva":106568,"/size":0,"/vaddr":6442557512,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_metafile_l1_1_1_dll"}
 {"/rva":92048,"/size":0,"/vaddr":6442542992,"@id":"__imp_NtGdiEngTransparentBlt"}
 {"/rva":41930,"/size":18,"/vaddr":6442492874,"@id":"__imp_load_GetGlyphOutlineW"}
 {"/rva":42038,"/size":18,"/vaddr":6442492982,"@id":"__imp_load_GetTextColor"}

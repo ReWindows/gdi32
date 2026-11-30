@@ -1,5 +1,5 @@
 {"/rva":99816,"/size":0,"/vaddr":6442550760,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
-{"/rva":145605,"/size":0,"/vaddr":6442596549,"@id":"D3DKMTGetPostCompositionCaps"}
+{"/rva":145589,"/size":0,"/vaddr":6442596533,"@id":"D3DKMTGetPostCompositionCaps"}
 {"/rva":44080,"/size":12,"/vaddr":6442495024,"@id":"DwmHLsurfSetPresentFlags"}
 {"/rva":48640,"/size":12,"/vaddr":6442499584,"@id":"EngDeleteSemaphore"}
 {"/rva":40704,"/size":133,"/vaddr":6442491648,"@id":"EnumFontFamiliesExW"}

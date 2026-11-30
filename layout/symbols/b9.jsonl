@@ -1,6 +1,6 @@
 {"/rva":69928,"/size":204,"/vaddr":6442520872,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/rva":78672,"/size":96,"/vaddr":6442529616,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/rva":79580,"/size":48,"/vaddr":6442530524,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":78752,"/size":96,"/vaddr":6442529696,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/rva":79660,"/size":48,"/vaddr":6442530604,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":17824,"/size":128,"/vaddr":6442468768,"@id":"CreateFontIndirectW"}
 {"/rva":36224,"/size":0,"/vaddr":6442487168,"@id":"DDCCISaveCurrentSettings"}
 {"/rva":37152,"/size":0,"/vaddr":6442488096,"@id":"GetPhysicalMonitors"}

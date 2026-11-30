@@ -1,7 +1,7 @@
 {"/rva":182888,"/size":0,"/vaddr":6442633832,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
 {"/rva":16512,"/size":224,"/vaddr":6442467456,"@id":"CreateDIBSectionStub"}
-{"/rva":152474,"/size":0,"/vaddr":6442603418,"@id":"D3DKMTSetGammaRamp"}
-{"/rva":153327,"/size":0,"/vaddr":6442604271,"@id":"D3DKMTSetVidPnSourceHwProtection"}
+{"/rva":152458,"/size":0,"/vaddr":6442603402,"@id":"D3DKMTSetGammaRamp"}
+{"/rva":153311,"/size":0,"/vaddr":6442604255,"@id":"D3DKMTSetVidPnSourceHwProtection"}
 {"/rva":15136,"/size":0,"/vaddr":6442466080,"@id":"DdQueryDisplaySettingsUniqueness"}
 {"/rva":13216,"/size":416,"/vaddr":6442464160,"@id":"DeleteRegion"}
 {"/rva":41504,"/size":0,"/vaddr":6442492448,"@id":"IsCreateFontIndirectAPresent"}

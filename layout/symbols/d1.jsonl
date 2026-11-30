@@ -1,9 +1,9 @@
 {"/rva":70132,"/size":316,"/vaddr":6442521076,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/rva":183040,"/size":0,"/vaddr":6442633984,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
-{"/rva":146790,"/size":0,"/vaddr":6442597734,"@id":"D3DKMTInvalidateActiveVidPn"}
-{"/rva":150387,"/size":0,"/vaddr":6442601331,"@id":"D3DKMTQueryFeatureInterface"}
-{"/rva":150916,"/size":0,"/vaddr":6442601860,"@id":"D3DKMTQueryStatistics"}
-{"/rva":151324,"/size":0,"/vaddr":6442602268,"@id":"D3DKMTRegisterVailProcess"}
+{"/rva":146774,"/size":0,"/vaddr":6442597718,"@id":"D3DKMTInvalidateActiveVidPn"}
+{"/rva":150371,"/size":0,"/vaddr":6442601315,"@id":"D3DKMTQueryFeatureInterface"}
+{"/rva":150900,"/size":0,"/vaddr":6442601844,"@id":"D3DKMTQueryStatistics"}
+{"/rva":151308,"/size":0,"/vaddr":6442602252,"@id":"D3DKMTRegisterVailProcess"}
 {"/rva":37968,"/size":0,"/vaddr":6442488912,"@id":"IsCreatePalettePresent"}
 {"/rva":41588,"/size":0,"/vaddr":6442492532,"@id":"IsGetCharWidthAPresent"}
 {"/rva":39776,"/size":0,"/vaddr":6442490720,"@id":"IsGetDIBitsPresent"}

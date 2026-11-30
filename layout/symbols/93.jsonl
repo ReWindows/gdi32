@@ -2,7 +2,7 @@
 {"/rva":24800,"/size":112,"/vaddr":6442475744,"@id":"GetPaletteEntriesStub"}
 {"/rva":54464,"/size":12,"/vaddr":6442505408,"@id":"LineDDA"}
 {"/rva":29440,"/size":64,"/vaddr":6442480384,"@id":"RemoveFontResourceW"}
-{"/rva":166774,"/size":0,"/vaddr":6442617718,"@id":"ScriptShapeOpenType"}
+{"/rva":166758,"/size":0,"/vaddr":6442617702,"@id":"ScriptShapeOpenType"}
 {"/rva":37504,"/size":16,"/vaddr":6442488448,"@id":"XLATEOBJ_cGetPalette"}
 {"/rva":196992,"/size":0,"/vaddr":6442647936,"@id":"__imp_CloseEnhMetaFile"}
 {"/rva":194016,"/size":0,"/vaddr":6442644960,"@id":"__imp_CreateEllipticRgn"}

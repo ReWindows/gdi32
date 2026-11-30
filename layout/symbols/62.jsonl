@@ -5,7 +5,7 @@
 {"/rva":41088,"/size":12,"/vaddr":6442492032,"@id":"GetCharWidthW"}
 {"/rva":41376,"/size":12,"/vaddr":6442492320,"@id":"GetTextFaceW"}
 {"/rva":36816,"/size":16,"/vaddr":6442487760,"@id":"NtGdiFONTOBJ_pifi"}
-{"/rva":170124,"/size":0,"/vaddr":6442621068,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":170108,"/size":0,"/vaddr":6442621052,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":91176,"/size":0,"/vaddr":6442542120,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":194536,"/size":0,"/vaddr":6442645480,"@id":"__imp_NtGdiDdAttachSurface"}
 {"/rva":51596,"/size":20,"/vaddr":6442502540,"@id":"__imp_load_GdiHandleBeingTracked"}

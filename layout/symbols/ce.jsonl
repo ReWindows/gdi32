@@ -13,5 +13,5 @@
 {"/rva":47020,"/size":20,"/vaddr":6442497964,"@id":"__imp_load_NtGdiDdFlip"}
 {"/rva":56140,"/size":20,"/vaddr":6442507084,"@id":"__imp_load_cGetTTFFromFOT"}
 {"/rva":91736,"/size":0,"/vaddr":6442542680,"@id":"__imp_memset"}
-{"/procedure_size":20,"/rva":82290,"/size":20,"/vaddr":6442533234,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}
+{"/procedure_size":20,"/rva":82274,"/size":20,"/vaddr":6442533218,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}
 {"/rva":192656,"/size":0,"/vaddr":6442643600,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLA"}

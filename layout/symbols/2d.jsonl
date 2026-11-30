@@ -1,6 +1,6 @@
 {"/rva":62792,"/size":40,"/vaddr":6442513736,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
 {"/rva":10000,"/size":128,"/vaddr":6442460944,"@id":"CreateDCW"}
-{"/rva":144845,"/size":0,"/vaddr":6442595789,"@id":"D3DKMTGetCachedHybridQueryValue"}
+{"/rva":144829,"/size":0,"/vaddr":6442595773,"@id":"D3DKMTGetCachedHybridQueryValue"}
 {"/rva":36928,"/size":0,"/vaddr":6442487872,"@id":"GdiQueryFonts"}
 {"/rva":47168,"/size":12,"/vaddr":6442498112,"@id":"NtGdiDdGetDC"}
 {"/rva":193848,"/size":0,"/vaddr":6442644792,"@id":"__imp_AnyLinkedFonts"}

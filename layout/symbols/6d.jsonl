@@ -2,7 +2,7 @@
 {"/rva":65012,"/size":376,"/vaddr":6442515956,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
 {"/rva":183016,"/size":0,"/vaddr":6442633960,"@id":"?s_pfnRtlDllShutdownInProgress@?1??RtlDllShutdownInProgress@details@wil@@YAEXZ@4P6AEX_EEA"}
 {"/rva":19824,"/size":64,"/vaddr":6442470768,"@id":"CreateSolidBrushStub"}
-{"/rva":143149,"/size":0,"/vaddr":6442594093,"@id":"D3DKMTDestroyOverlay"}
+{"/rva":143133,"/size":0,"/vaddr":6442594077,"@id":"D3DKMTDestroyOverlay"}
 {"/rva":46464,"/size":0,"/vaddr":6442497408,"@id":"DdEntry10"}
 {"/rva":39200,"/size":12,"/vaddr":6442490144,"@id":"GdiGradientFill"}
 {"/rva":53312,"/size":12,"/vaddr":6442504256,"@id":"GetDCPenColor"}
@@ -11,7 +11,7 @@
 {"/rva":15744,"/size":128,"/vaddr":6442466688,"@id":"GetStockObjectStub"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsAddFontResourceAPresent"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsSaveDCImplPresent"}
-{"/rva":163831,"/size":0,"/vaddr":6442614775,"@id":"LpkUseGDIWidthCache"}
+{"/rva":163815,"/size":0,"/vaddr":6442614759,"@id":"LpkUseGDIWidthCache"}
 {"/rva":92296,"/size":0,"/vaddr":6442543240,"@id":"__imp_NtGdiHT_Get8BPPFormatPalette"}
 {"/rva":196280,"/size":0,"/vaddr":6442647224,"@id":"__imp_SetBrushAttributes"}
 {"/rva":91648,"/size":0,"/vaddr":6442542592,"@id":"__imp__wcsnicmp"}

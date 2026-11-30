@@ -1,6 +1,6 @@
-{"/rva":79628,"/size":100,"/vaddr":6442530572,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
-{"/rva":147831,"/size":0,"/vaddr":6442598775,"@id":"D3DKMTNotifyWorkSubmission"}
-{"/rva":153724,"/size":0,"/vaddr":6442604668,"@id":"D3DKMTSharedPrimaryLockNotification"}
+{"/rva":79708,"/size":100,"/vaddr":6442530652,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
+{"/rva":147815,"/size":0,"/vaddr":6442598759,"@id":"D3DKMTNotifyWorkSubmission"}
+{"/rva":153708,"/size":0,"/vaddr":6442604652,"@id":"D3DKMTSharedPrimaryLockNotification"}
 {"/rva":47552,"/size":0,"/vaddr":6442498496,"@id":"DdEntry41"}
 {"/rva":19888,"/size":80,"/vaddr":6442470832,"@id":"GetClipBox"}
 {"/rva":15168,"/size":128,"/vaddr":6442466112,"@id":"GetObjectTypeStub"}

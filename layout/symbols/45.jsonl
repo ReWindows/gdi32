@@ -1,7 +1,7 @@
 {"/rva":183000,"/size":0,"/vaddr":6442633944,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/rva":45376,"/size":12,"/vaddr":6442496320,"@id":"Chord"}
 {"/rva":6256,"/size":112,"/vaddr":6442457200,"@id":"CloseEnhMetaFileStub"}
-{"/rva":144626,"/size":0,"/vaddr":6442595570,"@id":"D3DKMTFreeGpuVirtualAddress"}
+{"/rva":144610,"/size":0,"/vaddr":6442595554,"@id":"D3DKMTFreeGpuVirtualAddress"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsExtTextOutWImplPresent"}
 {"/rva":194128,"/size":0,"/vaddr":6442645072,"@id":"__imp_NtGdiDdCanCreateD3DBuffer"}
 {"/rva":194240,"/size":0,"/vaddr":6442645184,"@id":"__imp_NtGdiDdFlip"}

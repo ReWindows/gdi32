@@ -1,4 +1,4 @@
-{"/rva":150782,"/size":0,"/vaddr":6442601726,"@id":"D3DKMTQueryResourceInfo"}
+{"/rva":150766,"/size":0,"/vaddr":6442601710,"@id":"D3DKMTQueryResourceInfo"}
 {"/rva":46496,"/size":12,"/vaddr":6442497440,"@id":"NtGdiDdBlt"}
 {"/rva":194760,"/size":0,"/vaddr":6442645704,"@id":"__imp_EngWideCharToMultiByte"}
 {"/rva":195408,"/size":0,"/vaddr":6442646352,"@id":"__imp_GdiPlayEMF"}

@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":72076,"/size":268,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46208,"/size":133,"@id":"CreateScaledCompatibleBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42249,"/size":23,"@id":"__imp_load_GetTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82316,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82300,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}

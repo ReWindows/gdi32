@@ -1,4 +1,4 @@
-{"/rva":151664,"/size":0,"/vaddr":6442602608,"@id":"D3DKMTRemoveSurfaceFromSwapChain"}
+{"/rva":151648,"/size":0,"/vaddr":6442602592,"@id":"D3DKMTRemoveSurfaceFromSwapChain"}
 {"/rva":21456,"/size":96,"/vaddr":6442472400,"@id":"GetCurrentDpiInfo"}
 {"/rva":46464,"/size":12,"/vaddr":6442497408,"@id":"NtGdiDdBeginMoCompFrame"}
 {"/rva":15872,"/size":80,"/vaddr":6442466816,"@id":"SetTextAlign"}

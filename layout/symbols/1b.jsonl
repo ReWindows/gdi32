@@ -1,5 +1,5 @@
 {"/rva":182984,"/size":0,"/vaddr":6442633928,"@id":"?pfnRtlDisownModuleHeapAllocation@?1??ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z@4P6AJPEAX1@_EEA"}
-{"/rva":80188,"/size":488,"/vaddr":6442531132,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
+{"/rva":80268,"/size":488,"/vaddr":6442531212,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/rva":48864,"/size":12,"/vaddr":6442499808,"@id":"EngLoadModule"}
 {"/rva":52352,"/size":12,"/vaddr":6442503296,"@id":"GdiStartDocEMF"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsEndPathImplPresent"}
@@ -14,5 +14,5 @@
 {"/rva":91624,"/size":0,"/vaddr":6442542568,"@id":"__imp__o__seh_filter_dll"}
 {"/rva":51468,"/size":20,"/vaddr":6442502412,"@id":"__imp_load_GdiGetPageCount"}
 {"/rva":42002,"/size":18,"/vaddr":6442492946,"@id":"__imp_load_GetKerningPairsA"}
-{"/rva":106168,"/size":0,"/vaddr":6442557112,"@id":"wil_details_CppFeature_Descriptors2_end_marker"}
+{"/rva":106160,"/size":0,"/vaddr":6442557104,"@id":"wil_details_CppFeature_Descriptors2_end_marker"}
 {"/rva":196784,"/size":0,"/vaddr":6442647728,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-4_NULL_THUNK_DATA_DLA"}

@@ -1,11 +1,11 @@
-{"/rva":141546,"/size":0,"/vaddr":6442592490,"@id":"D3DKMTCreateHwQueue"}
+{"/rva":141530,"/size":0,"/vaddr":6442592474,"@id":"D3DKMTCreateHwQueue"}
 {"/rva":46752,"/size":0,"/vaddr":6442497696,"@id":"DdEntry19"}
 {"/rva":49632,"/size":12,"/vaddr":6442500576,"@id":"GdiArtificialDecrementDriver"}
 {"/rva":50336,"/size":12,"/vaddr":6442501280,"@id":"GdiDeleteSpoolFileHandle"}
 {"/rva":12608,"/size":64,"/vaddr":6442463552,"@id":"IsEdgeGdiProcess"}
 {"/rva":19696,"/size":80,"/vaddr":6442470640,"@id":"RestoreDC"}
 {"/rva":22000,"/size":0,"/vaddr":6442472944,"@id":"SetViewportExtEx"}
-{"/rva":106288,"/size":0,"/vaddr":6442557232,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_3_dll"}
+{"/rva":106280,"/size":0,"/vaddr":6442557224,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_3_dll"}
 {"/rva":92872,"/size":0,"/vaddr":6442543816,"@id":"__guard_check_icall_fptr"}
 {"/rva":193888,"/size":0,"/vaddr":6442644832,"@id":"__imp_ClearBitmapAttributes"}
 {"/rva":194048,"/size":0,"/vaddr":6442644992,"@id":"__imp_CreateICA"}

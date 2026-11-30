@@ -1,6 +1,6 @@
 {"/rva":96984,"/size":0,"/vaddr":6442547928,"@id":"??_C@_1DC@DBDLIHED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":15952,"/size":304,"/vaddr":6442466896,"@id":"BitBltStub"}
-{"/rva":150700,"/size":0,"/vaddr":6442601644,"@id":"D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/rva":150684,"/size":0,"/vaddr":6442601628,"@id":"D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName"}
 {"/rva":54176,"/size":12,"/vaddr":6442505120,"@id":"GetStretchBltMode"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsAnimatePalettePresent"}
 {"/rva":193632,"/size":0,"/vaddr":6442644576,"@id":"__imp_FrameRgn"}
@@ -9,4 +9,4 @@
 {"/rva":195560,"/size":0,"/vaddr":6442646504,"@id":"__imp_PolylineToImpl"}
 {"/rva":31620,"/size":28,"/vaddr":6442482564,"@id":"__local_stdio_scanf_options"}
 {"/rva":96840,"/size":0,"/vaddr":6442547784,"@id":"_pRawDllMain"}
-{"/rva":107232,"/size":0,"/vaddr":6442558176,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":107224,"/size":0,"/vaddr":6442558168,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLN"}

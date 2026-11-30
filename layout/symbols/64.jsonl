@@ -3,10 +3,10 @@
 {"/rva":76172,"/size":208,"/vaddr":6442527116,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
 {"/rva":182736,"/size":0,"/vaddr":6442633680,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
 {"/rva":180672,"/size":0,"/vaddr":6442631616,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
-{"/rva":143757,"/size":0,"/vaddr":6442594701,"@id":"D3DKMTDisplayMuxSwitchExecute"}
+{"/rva":143741,"/size":0,"/vaddr":6442594685,"@id":"D3DKMTDisplayMuxSwitchExecute"}
 {"/rva":37120,"/size":16,"/vaddr":6442488064,"@id":"NtGdiGetPhysicalMonitorDescription"}
 {"/rva":194960,"/size":0,"/vaddr":6442645904,"@id":"__imp_GdiConvertEnhMetaFile"}
 {"/rva":195896,"/size":0,"/vaddr":6442646840,"@id":"__imp_GetLogColorSpaceA"}
 {"/rva":43322,"/size":22,"/vaddr":6442494266,"@id":"__imp_load_PlayMetaFile"}
 {"/rva":91696,"/size":0,"/vaddr":6442542640,"@id":"__imp_memcpy"}
-{"/rva":169449,"/size":0,"/vaddr":6442620393,"@id":"ftsWordBreak"}
+{"/rva":169433,"/size":0,"/vaddr":6442620377,"@id":"ftsWordBreak"}

@@ -1,5 +1,5 @@
 {"/rva":72604,"/size":240,"/vaddr":6442523548,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/rva":146965,"/size":0,"/vaddr":6442597909,"@id":"D3DKMTLock"}
+{"/rva":146949,"/size":0,"/vaddr":6442597893,"@id":"D3DKMTLock"}
 {"/rva":22912,"/size":64,"/vaddr":6442473856,"@id":"EndPath"}
 {"/rva":36880,"/size":16,"/vaddr":6442487824,"@id":"NtGdiFullscreenControl"}
 {"/rva":42720,"/size":133,"/vaddr":6442493664,"@id":"SetEnhMetaFileBits"}

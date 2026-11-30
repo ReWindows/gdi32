@@ -1,12 +1,12 @@
 {"/rva":99832,"/size":0,"/vaddr":6442550776,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}
-{"/rva":100512,"/size":0,"/vaddr":6442551456,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":100552,"/size":0,"/vaddr":6442551496,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":46528,"/size":0,"/vaddr":6442497472,"@id":"DdEntry12"}
 {"/rva":48288,"/size":12,"/vaddr":6442499232,"@id":"DrawEscape"}
 {"/rva":36336,"/size":16,"/vaddr":6442487280,"@id":"NtGdiDestroyPhysicalMonitor"}
 {"/rva":54752,"/size":12,"/vaddr":6442505696,"@id":"PolyPatBlt"}
 {"/rva":44928,"/size":16,"/vaddr":6442495872,"@id":"PtInRegion"}
 {"/rva":26896,"/size":80,"/vaddr":6442477840,"@id":"SetMetaFileBitsExStub"}
-{"/rva":170104,"/size":0,"/vaddr":6442621048,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":170088,"/size":0,"/vaddr":6442621032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":194360,"/size":0,"/vaddr":6442645304,"@id":"__imp_NtGdiD3dValidateTextureStageState"}
 {"/rva":91568,"/size":0,"/vaddr":6442542512,"@id":"__imp__errno"}
 {"/rva":51180,"/size":20,"/vaddr":6442502124,"@id":"__imp_load_GdiGetBatchLimit"}
