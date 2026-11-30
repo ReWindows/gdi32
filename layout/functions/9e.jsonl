@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13920,"/size":112,"@id":"EnumFontFamiliesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26160,"/size":16,"@id":"GetObjectW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32848,"/size":32,"@id":"__imp_load_CreateEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71120,"/size":112,"@id":"EnumFontFamiliesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60016,"/size":16,"@id":"NtGdiStrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26624,"/size":32,"@id":"__imp_load_CreateEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44624,"/size":32,"@id":"__imp_load_GdiPlayScript"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47552,"/size":32,"@id":"__imp_load_NtGdiGetNumberOfPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60944,"/size":32,"@id":"__imp_load_PolyBezierToImpl"}

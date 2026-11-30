@@ -1,1 +1,11 @@
+{"@id":"D3DKMTConfigureSharedResource","symbol_ids":["D3DKMTConfigureSharedResource","NtGdiDdDDIConfigureSharedResource"]}
+{"@id":"D3DKMTGetProcessSchedulingPriorityClass","symbol_ids":["D3DKMTGetProcessSchedulingPriorityClass","NtGdiDdDDIGetProcessSchedulingPriorityClass"]}
+{"@id":"D3DKMTMarkDeviceAsError","symbol_ids":["D3DKMTMarkDeviceAsError","NtGdiDdDDIMarkDeviceAsError"]}
+{"@id":"D3DKMTOpenResource","symbol_ids":["D3DKMTOpenResource"]}
+{"@id":"EngComputeGlyphSet","symbol_ids":["EngComputeGlyphSet"]}
+{"@id":"EngCreatePalette","symbol_ids":["EngCreatePalette","NtGdiEngCreatePalette"]}
+{"@id":"GdiEntry15","symbol_ids":["GdiEntry15"]}
+{"@id":"GetGlyphIndicesA","symbol_ids":["GetGlyphIndicesA"]}
 {"@id":"__imp_load_GetDIBits","symbol_ids":["__imp_load_GetDIBits"]}
+{"@id":"__imp_load_NtGdiCreateBitmapFromDxSurface","symbol_ids":["__imp_load_NtGdiCreateBitmapFromDxSurface"]}
+{"@id":"__imp_load_TextOutA","symbol_ids":["__imp_load_TextOutA"]}

@@ -1,3 +1,6 @@
-{"@id":"GetCharWidthW#1","symbol_ids":["GetCharWidthW"]}
-{"@id":"GetEnhMetaFileW#1","symbol_ids":["GetEnhMetaFileW"]}
-{"@id":"SwapBuffers","symbol_ids":["SwapBuffers","SwapBuffers_Forwarder"]}
+{"@id":"GetFontLanguageInfo","symbol_ids":["GetFontLanguageInfo"]}
+{"@id":"PolylineToImpl","symbol_ids":["PolylineToImpl"]}
+{"@id":"SwapBuffers","symbol_ids":["SwapBuffers"]}
+{"@id":"__imp_load_NtGdiDwmCreatedBitmapRemotingOutput","symbol_ids":["__imp_load_NtGdiDwmCreatedBitmapRemotingOutput"]}
+{"@id":"__imp_load_NtGdiEnumFonts","symbol_ids":["__imp_load_NtGdiEnumFonts"]}
+{"@id":"__imp_load_NtGdiGetFontResourceInfoInternalW","symbol_ids":["__imp_load_NtGdiGetFontResourceInfoInternalW"]}

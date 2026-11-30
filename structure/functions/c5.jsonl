@@ -1,3 +1,9 @@
-{"@id":"CreateBitmapIndirect#1","symbol_ids":["CreateBitmapIndirect"]}
-{"@id":"PlayEnhMetaFile#1","symbol_ids":["PlayEnhMetaFile"]}
-{"@id":"SetDIBitsToDevice#1","symbol_ids":["SetDIBitsToDevice"]}
+{"@id":"#ordinal1007","symbol_ids":["#ordinal1007","DwmHLSurfGetDirtyRgn"]}
+{"@id":"D3DKMTReleaseSwapChain","symbol_ids":["D3DKMTReleaseSwapChain","NtGdiDdDDIReleaseSwapChain"]}
+{"@id":"D3DKMTUnlock","symbol_ids":["D3DKMTUnlock","NtGdiDdDDIUnlock"]}
+{"@id":"EngPlgBlt","symbol_ids":["EngPlgBlt","NtGdiEngPlgBlt"]}
+{"@id":"GdiConsoleTextOut","symbol_ids":["GdiConsoleTextOut"]}
+{"@id":"GdiEntry9","symbol_ids":["GdiEntry9"]}
+{"@id":"__imp_load_ExtEscapeImpl","symbol_ids":["__imp_load_ExtEscapeImpl"]}
+{"@id":"__imp_load_GdiEndPageEMF","symbol_ids":["__imp_load_GdiEndPageEMF"]}
+{"@id":"__imp_load_NtGdiDeleteClientObj","symbol_ids":["__imp_load_NtGdiDeleteClientObj"]}

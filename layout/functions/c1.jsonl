@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29712,"/size":16,"@id":"D3DKMTOpenSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30016,"/size":16,"@id":"D3DKMTQueryResourceInfoFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52384,"/size":16,"@id":"NtGdiEndPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58528,"/size":16,"@id":"NtGdiSetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37712,"/size":32,"@id":"__imp_load_EndFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57488,"/size":32,"@id":"__imp_load_NtGdiRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60224,"/size":32,"@id":"__imp_load_NtGdiUnloadPrinterDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62672,"/size":32,"@id":"__imp_load_SetICMProfileW"}

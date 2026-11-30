@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31808,"/size":16,"@id":"GetFontFileInfo#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25776,"/size":16,"@id":"SaveDC#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35952,"/size":32,"@id":"__imp_load_OffsetRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28912,"/size":16,"@id":"D3DKMTDestroySynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29632,"/size":16,"@id":"D3DKMTOpenResourceFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42400,"/size":16,"@id":"GdiDescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48736,"/size":16,"@id":"MaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33056,"/size":32,"@id":"__imp_load_CopyEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37424,"/size":32,"@id":"__imp_load_DeviceCapabilitiesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47120,"/size":32,"@id":"__imp_load_GetICMProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47504,"/size":32,"@id":"__imp_load_GetNearestColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36128,"/size":32,"@id":"__imp_load_NtGdiD3dValidateTextureStageState"}

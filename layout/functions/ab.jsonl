@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18448,"/size":64,"@id":"DeleteMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14656,"/size":112,"@id":"GetCharABCWidthsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27376,"/size":16,"@id":"GetDIBits#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29872,"/size":16,"@id":"D3DKMTPresentMultiPlaneOverlay2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36400,"/size":16,"@id":"DdEntry44"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70528,"/size":64,"@id":"DeleteMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38272,"/size":16,"@id":"EngCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41392,"/size":16,"@id":"GdiAddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24096,"/size":16,"@id":"GetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46768,"/size":16,"@id":"GetFontDataImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46112,"/size":32,"@id":"__imp_load_GetCharacterPlacementA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36176,"/size":32,"@id":"__imp_load_NtGdiDdLockD3D"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39920,"/size":32,"@id":"__imp_load_NtGdiEngTransparentBlt"}
