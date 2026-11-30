@@ -1,7 +1,7 @@
 {"/rva":867080,"/size":0,"/vaddr":6443318024,"@id":"??_C@_0BF@JOOMDNJJ@WcsOpenColorProfileW?$AA@"}
-{"/rva":606256,"/size":96,"/vaddr":6443057200,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":606352,"/size":96,"/vaddr":6443057296,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":166576,"/size":80,"/vaddr":6442617520,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":720680,"/size":940,"/vaddr":6443171624,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/rva":721000,"/size":940,"/vaddr":6443171944,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
 {"/rva":346560,"/size":0,"/vaddr":6442797504,"@id":"D3DKMTDestroyDCFromMemory"}
 {"/rva":125984,"/size":1184,"/vaddr":6442576928,"@id":"DeleteObject"}
 {"/rva":1333784,"/size":0,"/vaddr":6443784728,"@id":"GUID_D3DCallbacks3"}

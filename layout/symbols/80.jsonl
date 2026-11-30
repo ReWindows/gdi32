@@ -5,7 +5,7 @@
 {"/rva":75584,"/size":112,"/vaddr":6442526528,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
 {"/rva":104704,"/size":64,"/vaddr":6442555648,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
 {"/rva":304400,"/size":92,"/vaddr":6442755344,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
-{"/rva":616400,"/size":240,"/vaddr":6443067344,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":616544,"/size":240,"/vaddr":6443067488,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1337344,"/size":0,"/vaddr":6443788288,"@id":"?byArabicCharAttribute@@3QBEB"}
 {"/rva":527840,"/size":424,"/vaddr":6442978784,"@id":"CheckAndGetBitmapBits"}
 {"/procedure_size":137,"/rva":24444,"/size":137,"/vaddr":6442475388,"@id":"IndicEngineGsubFontFeatures::CollectIndicFontFeatures"}

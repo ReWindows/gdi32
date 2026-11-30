@@ -1,4 +1,5 @@
 {"@id":"?GetEscapementID@@YAIJ@Z","symbol_ids":["?GetEscapementID@@YAIJ@Z"]}
+{"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?StringCchLengthW@@YAJPEBG_KPEA_K@Z"]}
 {"@id":"AddFontMemResourceEx","symbol_ids":["AddFontMemResourceEx"]}
 {"@id":"D3DKMTCreateKeyedMutex","symbol_ids":["D3DKMTCreateKeyedMutex","NtGdiDdDDICreateKeyedMutex","ZwGdiDdDDICreateKeyedMutex"]}
 {"@id":"EngGetPrinterDataFileName","symbol_ids":["EngGetPrinterDataFileName"]}

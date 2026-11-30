@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":107272,"/size":1052,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198552,"/size":112,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486640,"/size":16,"@id":"AddFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622164,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594220,"/size":300,"@id":"MF_DoTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622308,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594316,"/size":300,"@id":"MF_DoTransparentBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340880,"/size":16,"@id":"NtUserGetKeyboardLayoutList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356464,"/size":16,"@id":"NtUserSetImeOwnerWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338644,"/size":140,"@id":"__report_securityfailure"}

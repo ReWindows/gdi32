@@ -1,10 +1,10 @@
 {"/rva":866072,"/size":0,"/vaddr":6443317016,"@id":"??_C@_0BD@EBANGBLJ@GetSpoolFileHandle?$AA@"}
 {"/rva":868952,"/size":0,"/vaddr":6443319896,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":656656,"/size":156,"/vaddr":6443107600,"@id":"?GetDefaultGlyphs@ClientData@@UEAAJPEBVotlList@@PEAV2@@Z"}
+{"/rva":656800,"/size":156,"/vaddr":6443107744,"@id":"?GetDefaultGlyphs@ClientData@@UEAAJPEBVotlList@@PEAV2@@Z"}
 {"/rva":61380,"/size":0,"/vaddr":6442512324,"@id":"?InitReverseCmap@@YAJPEAUFACE_CACHE@@PEAUHangulFontProperties@@@Z"}
-{"/rva":657528,"/size":548,"/vaddr":6443108472,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
-{"/rva":812548,"/size":68,"/vaddr":6443263492,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
-{"/rva":607168,"/size":64,"/vaddr":6443058112,"@id":"?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":657672,"/size":548,"/vaddr":6443108616,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
+{"/rva":812696,"/size":68,"/vaddr":6443263640,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
+{"/rva":607264,"/size":64,"/vaddr":6443058208,"@id":"?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1451568,"/size":0,"/vaddr":6443902512,"@id":"?ghHeap@@3PEAXEA"}
 {"/rva":1451552,"/size":0,"/vaddr":6443902496,"@id":"?guLockCreated@@3IA"}
 {"/rva":1280912,"/size":0,"/vaddr":6443731856,"@id":"?s_ArSyShapeTransNext@ShapingLibraryInternal@@3QBEB"}
@@ -19,7 +19,7 @@
 {"/rva":350688,"/size":0,"/vaddr":6442801632,"@id":"NtGdiGetMiterLimit"}
 {"/rva":340416,"/size":0,"/vaddr":6442791360,"@id":"NtGdiSaveDC"}
 {"/rva":354752,"/size":0,"/vaddr":6442805696,"@id":"NtUserGetWindowMinimizeRect"}
-{"/rva":636544,"/size":192,"/vaddr":6443087488,"@id":"ScriptLayout"}
+{"/rva":636688,"/size":192,"/vaddr":6443087632,"@id":"ScriptLayout"}
 {"/rva":344928,"/size":16,"/vaddr":6442795872,"@id":"ZwDCompositionSetVisualInputSink"}
 {"/rva":345232,"/size":16,"/vaddr":6442796176,"@id":"ZwGdiAddRemoteFontToDC"}
 {"/rva":343696,"/size":16,"/vaddr":6442794640,"@id":"ZwGdiBeginPath"}
@@ -29,5 +29,5 @@
 {"/rva":353120,"/size":16,"/vaddr":6442804064,"@id":"ZwUserCreateInputContext"}
 {"/rva":823712,"/size":0,"/vaddr":6443274656,"@id":"__imp_CloseHandle"}
 {"/rva":824512,"/size":0,"/vaddr":6443275456,"@id":"__imp_GetSidSubAuthority"}
-{"/procedure_size":248,"/rva":716944,"/size":248,"/vaddr":6443167888,"@id":"ag_action_3_er_proc"}
+{"/procedure_size":248,"/rva":717264,"/size":248,"/vaddr":6443168208,"@id":"ag_action_3_er_proc"}
 {"/rva":1446776,"/size":0,"/vaddr":6443897720,"@id":"fpQueryRemoteFonts"}

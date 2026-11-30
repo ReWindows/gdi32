@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":798000,"/size":380,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798320,"/size":380,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81672,"/size":57,"@id":"?Release@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193860,"/size":36,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577152,"/size":208,"@id":"CopyEnhMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270016,"/size":336,"@id":"CreateRectRgnIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544572,"/size":308,"@id":"DoReverseMap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603728,"/size":128,"@id":"GdiConvertEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603824,"/size":128,"@id":"GdiConvertEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304640,"/size":100,"@id":"GdiEndDocEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333552,"/size":32,"@id":"GdiGetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350992,"/size":16,"@id":"NtGdiGradientFill"}

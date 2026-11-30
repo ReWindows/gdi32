@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":100564,"/size":60,"@id":"?GetEscapementID@@YAIJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581356,"/size":100,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486560,"/size":80,"@id":"AddFontMemResourceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346400,"/size":16,"@id":"D3DKMTCreateKeyedMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572912,"/size":48,"@id":"EngGetPrinterDataFileName"}

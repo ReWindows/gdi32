@@ -1,6 +1,6 @@
 {"/rva":289736,"/size":0,"/vaddr":6442740680,"@id":"?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":221532,"/size":0,"/vaddr":6442672476,"@id":"?GlyphsSubstituted@otlCacheManager@@QEAAXPEAVotlList@@GGGAEAVotlResourceMgr@@@Z"}
-{"/rva":607824,"/size":144,"/vaddr":6443058768,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":607920,"/size":144,"/vaddr":6443058864,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":345856,"/size":0,"/vaddr":6442796800,"@id":"DDCCIGetVCPFeature"}
 {"/rva":482864,"/size":32,"/vaddr":6442933808,"@id":"DvpGetVideoSignalStatus"}
 {"/rva":500912,"/size":368,"/vaddr":6442951856,"@id":"GetLogColorSpaceA"}

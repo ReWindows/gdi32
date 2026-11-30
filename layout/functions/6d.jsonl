@@ -7,9 +7,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":289104,"/size":288,"@id":"GdiGradientFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525888,"/size":112,"@id":"GetDCPenColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296144,"/size":192,"@id":"GetEnhMetaFileHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736048,"/size":256,"@id":"LpkUseGDIWidthCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591868,"/size":304,"@id":"MF_CreateColorSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595964,"/size":184,"@id":"MF_GdiCommentBeginGroupEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736368,"/size":256,"@id":"LpkUseGDIWidthCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591964,"/size":304,"@id":"MF_CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596060,"/size":184,"@id":"MF_GdiCommentBeginGroupEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356768,"/size":16,"@id":"NtUserSetThreadLayoutHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343616,"/size":16,"@id":"NtUserSetWinEventHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356832,"/size":16,"@id":"NtUserSetWindowCompositionTransition"}

@@ -1,7 +1,7 @@
-{"/rva":653148,"/size":596,"/vaddr":6443104092,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
+{"/rva":653292,"/size":596,"/vaddr":6443104236,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
 {"/rva":12704,"/size":0,"/vaddr":6442463648,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
-{"/rva":609488,"/size":96,"/vaddr":6443060432,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":612288,"/size":112,"/vaddr":6443063232,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":609632,"/size":96,"/vaddr":6443060576,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":612432,"/size":112,"/vaddr":6443063376,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1366656,"/size":0,"/vaddr":6443817600,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
 {"/rva":346640,"/size":0,"/vaddr":6442797584,"@id":"D3DKMTDestroyPagingQueue"}
 {"/rva":345072,"/size":0,"/vaddr":6442796016,"@id":"NtDCompositionTelemetryTouchInteractionEnd"}
