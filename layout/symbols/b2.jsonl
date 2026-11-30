@@ -1,10 +1,10 @@
-{"/rva":874968,"/size":0,"/vaddr":6443325912,"@id":"??_C@_1BE@DJBIFEFD@?$AAm?$AAs?$AAc?$AAm?$AAs?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":808340,"/size":24,"/vaddr":6443259284,"@id":"?CheckCalculationOverflow@ShapingLibraryInternal@@YAJKPEAK@Z"}
-{"/rva":720316,"/size":88,"/vaddr":6443171260,"@id":"?GetFSMPutOutRec@ShapingLibraryInternal@@YAKPEAUPUTOUTINFO_Structtag@1@G@Z"}
-{"/rva":666100,"/size":420,"/vaddr":6443117044,"@id":"?OtlSubstituteSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAG@Z"}
-{"/rva":788680,"/size":532,"/vaddr":6443239624,"@id":"?SerializeArabicFsmData@@YAJPEBUARABIC_SHAPEStructtag@ShapingLibraryInternal@@PEAVIShapingCacheWriterBuffer@@PEAJ@Z"}
+{"/rva":879064,"/size":0,"/vaddr":6443330008,"@id":"??_C@_1BE@DJBIFEFD@?$AAm?$AAs?$AAc?$AAm?$AAs?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":809092,"/size":24,"/vaddr":6443260036,"@id":"?CheckCalculationOverflow@ShapingLibraryInternal@@YAJKPEAK@Z"}
+{"/rva":811860,"/size":88,"/vaddr":6443262804,"@id":"?GetFSMPutOutRec@ShapingLibraryInternal@@YAKPEAUPUTOUTINFO_Structtag@1@G@Z"}
+{"/rva":667028,"/size":420,"/vaddr":6443117972,"@id":"?OtlSubstituteSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAG@Z"}
+{"/rva":789432,"/size":532,"/vaddr":6443240376,"@id":"?SerializeArabicFsmData@@YAJPEBUARABIC_SHAPEStructtag@ShapingLibraryInternal@@PEAVIShapingCacheWriterBuffer@@PEAJ@Z"}
 {"/rva":266320,"/size":192,"/vaddr":6442717264,"@id":"?SortEntries@@YAXPEAUCacheEntry@@G@Z"}
-{"/rva":623200,"/size":80,"/vaddr":6443074144,"@id":"?bPlay@MRRESIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":624128,"/size":80,"/vaddr":6443075072,"@id":"?bPlay@MRRESIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":323264,"/size":128,"/vaddr":6442774208,"@id":"?bPlay@MRSETLAYOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":341936,"/size":0,"/vaddr":6442792880,"@id":"D3DKMTUpdateOverlay"}
 {"/rva":273216,"/size":160,"/vaddr":6442724160,"@id":"D3DKMTWaitForSynchronizationObject"}
@@ -20,4 +20,4 @@
 {"/rva":344352,"/size":16,"/vaddr":6442795296,"@id":"ZwGdiGetObjectBitmapHandle"}
 {"/rva":336560,"/size":16,"/vaddr":6442787504,"@id":"ZwGdiGetTransform"}
 {"/rva":347520,"/size":16,"/vaddr":6442798464,"@id":"ZwUserGetDisplayConfigBufferSizes"}
-{"/rva":1468984,"/size":0,"/vaddr":6443919928,"@id":"gcDirectDraw"}
+{"/rva":1473080,"/size":0,"/vaddr":6443924024,"@id":"gcDirectDraw"}

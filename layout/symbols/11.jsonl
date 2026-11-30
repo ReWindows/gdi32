@@ -1,4 +1,4 @@
-{"/rva":814528,"/size":168,"/vaddr":6443265472,"@id":"?InitDclPage@ShapingLibraryInternal@@YAXPEAT_DCL_Structtag@1@T21@_W@Z"}
+{"/rva":815296,"/size":168,"/vaddr":6443266240,"@id":"?InitDclPage@ShapingLibraryInternal@@YAXPEAT_DCL_Structtag@1@T21@_W@Z"}
 {"/rva":103704,"/size":216,"/vaddr":6442554648,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
 {"/rva":171396,"/size":0,"/vaddr":6442622340,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":168064,"/size":0,"/vaddr":6442619008,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -17,5 +17,5 @@
 {"/rva":335856,"/size":16,"/vaddr":6442786800,"@id":"ZwUserRegisterClassExWOW"}
 {"/rva":333696,"/size":16,"/vaddr":6442784640,"@id":"ZwUserVkKeyScanEx"}
 {"/rva":547772,"/size":164,"/vaddr":6442998716,"@id":"bToUnicodeNx"}
-{"/rva":1264064,"/size":0,"/vaddr":6443715008,"@id":"gHandleCacheSize"}
+{"/rva":1268160,"/size":0,"/vaddr":6443719104,"@id":"gHandleCacheSize"}
 {"/procedure_size":185,"/rva":201616,"/size":185,"/vaddr":6442652560,"@id":"otlClassDef::getClass"}

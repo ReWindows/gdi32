@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":759692,"/size":36,"@id":"?UShortAdd@@YAJGGPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615984,"/size":112,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760444,"/size":36,"@id":"?UShortAdd@@YAJGGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616912,"/size":112,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132032,"/size":217,"@id":"?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32576,"/size":52,"@id":"?markArray@MkLigaPosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483432,"/size":408,"@id":"BuildIcmProfilePath"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":333168,"/size":16,"@id":"NtUserMessageCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349504,"/size":16,"@id":"NtUserRegisterSessionPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299744,"/size":16,"@id":"SetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577836,"/size":44,"@id":"UMPDCopyMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609884,"/size":64,"@id":"bIsPoly16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578652,"/size":44,"@id":"UMPDCopyMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610812,"/size":64,"@id":"bIsPoly16"}

@@ -1,9 +1,9 @@
 {"/rva":185348,"/size":212,"/vaddr":6442636292,"@id":"??0otlClassPairPosSubTable@@QEAA@PEBE0@Z"}
-{"/rva":632076,"/size":112,"/vaddr":6443083020,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
-{"/rva":634468,"/size":204,"/vaddr":6443085412,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/rva":579108,"/size":84,"/vaddr":6443030052,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
-{"/rva":750788,"/size":728,"/vaddr":6443201732,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
-{"/rva":1454152,"/size":0,"/vaddr":6443905096,"@id":"?gFontLinkingData@@3PEA_WEA"}
+{"/rva":633004,"/size":112,"/vaddr":6443083948,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
+{"/rva":635396,"/size":204,"/vaddr":6443086340,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":580036,"/size":84,"/vaddr":6443030980,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
+{"/rva":751540,"/size":728,"/vaddr":6443202484,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
+{"/rva":1458248,"/size":0,"/vaddr":6443909192,"@id":"?gFontLinkingData@@3PEA_WEA"}
 {"/rva":342016,"/size":0,"/vaddr":6442792960,"@id":"D3DKMTWaitForVerticalBlankEvent"}
 {"/procedure_size":303,"/rva":169464,"/size":303,"/vaddr":6442620408,"@id":"GetEscapementVector"}
 {"/rva":333888,"/size":0,"/vaddr":6442784832,"@id":"NtGdiCombineRgn"}
@@ -18,6 +18,6 @@
 {"/rva":350288,"/size":16,"/vaddr":6442801232,"@id":"ZwUserSetSysColors"}
 {"/rva":335424,"/size":16,"/vaddr":6442786368,"@id":"ZwUserSetWindowFNID"}
 {"/rva":350992,"/size":16,"/vaddr":6442801936,"@id":"ZwUserWaitForRedirectionStartComplete"}
-{"/rva":832384,"/size":0,"/vaddr":6443283328,"@id":"__imp_GetCurrentThread"}
-{"/rva":1458720,"/size":0,"/vaddr":6443909664,"@id":"aplHash"}
+{"/rva":836480,"/size":0,"/vaddr":6443287424,"@id":"__imp_GetCurrentThread"}
+{"/rva":1462816,"/size":0,"/vaddr":6443913760,"@id":"aplHash"}
 {"/rva":554944,"/size":1144,"/vaddr":6443005888,"@id":"bDoFontChange"}

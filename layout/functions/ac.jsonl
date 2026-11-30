@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":818876,"/size":240,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819808,"/size":240,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339008,"/size":16,"@id":"CLIPOBJ_cEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42192,"/size":192,"@id":"CreateEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339744,"/size":16,"@id":"D3DKMTChangeVideoMemoryReservation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340384,"/size":16,"@id":"D3DKMTGetContextSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600360,"/size":660,"@id":"MF_GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601288,"/size":660,"@id":"MF_GdiComment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335888,"/size":16,"@id":"NtUserGetAncestor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335712,"/size":16,"@id":"NtUserOpenDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333936,"/size":16,"@id":"NtUserRegisterWindowMessage"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":288608,"/size":340,"@id":"?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613088,"/size":80,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614112,"/size":80,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340768,"/size":16,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478944,"/size":48,"@id":"EnumFontsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548592,"/size":64,"@id":"GdiPlayPrivatePageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582912,"/size":176,"@id":"GetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583840,"/size":176,"@id":"GetEnhMetaFileBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345168,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335280,"/size":16,"@id":"NtUserSetWindowsHookEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39168,"/size":80,"@id":"TextOutA"}

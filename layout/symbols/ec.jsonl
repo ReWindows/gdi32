@@ -1,5 +1,5 @@
 {"/rva":89156,"/size":0,"/vaddr":6442540100,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/rva":1376784,"/size":0,"/vaddr":6443827728,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
+{"/rva":1380880,"/size":0,"/vaddr":6443831824,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
 {"/rva":131024,"/size":160,"/vaddr":6442581968,"@id":"CBImage"}
 {"/rva":340848,"/size":0,"/vaddr":6442791792,"@id":"D3DKMTOfferAllocations"}
 {"/rva":466752,"/size":48,"/vaddr":6442917696,"@id":"DdCanCreateSurface"}
@@ -20,4 +20,4 @@
 {"/rva":348944,"/size":16,"/vaddr":6442799888,"@id":"ZwUserMNDragLeave"}
 {"/rva":335120,"/size":16,"/vaddr":6442786064,"@id":"ZwUserSendInput"}
 {"/rva":350064,"/size":16,"/vaddr":6442801008,"@id":"ZwUserSetImmersiveBackgroundWindow"}
-{"/rva":832768,"/size":0,"/vaddr":6443283712,"@id":"__imp_TpSimpleTryPost"}
+{"/rva":836864,"/size":0,"/vaddr":6443287808,"@id":"__imp_TpSimpleTryPost"}

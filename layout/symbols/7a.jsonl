@@ -1,9 +1,9 @@
-{"/rva":1272944,"/size":0,"/vaddr":6443723888,"@id":"??_C@_05CJHHMHB@Tunga?$AA@"}
-{"/rva":875392,"/size":0,"/vaddr":6443326336,"@id":"??_C@_0BK@CFJIKCPL@WcsGetDefaultColorProfile?$AA@"}
-{"/rva":1340912,"/size":0,"/vaddr":6443791856,"@id":"??_C@_1HE@KHKFDJCJ@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":659284,"/size":264,"/vaddr":6443110228,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
+{"/rva":1277040,"/size":0,"/vaddr":6443727984,"@id":"??_C@_05CJHHMHB@Tunga?$AA@"}
+{"/rva":879488,"/size":0,"/vaddr":6443330432,"@id":"??_C@_0BK@CFJIKCPL@WcsGetDefaultColorProfile?$AA@"}
+{"/rva":1345008,"/size":0,"/vaddr":6443795952,"@id":"??_C@_1HE@KHKFDJCJ@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":660212,"/size":264,"/vaddr":6443111156,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
 {"/rva":12144,"/size":0,"/vaddr":6442463088,"@id":"?IndicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":756896,"/size":168,"/vaddr":6443207840,"@id":"?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
+{"/rva":757648,"/size":168,"/vaddr":6443208592,"@id":"?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":56840,"/size":0,"/vaddr":6442507784,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
 {"/rva":181100,"/size":0,"/vaddr":6442632044,"@id":"?Resize@?$MemoryBuffer@UotlFeatureDesc@@@@QEAAHJ@Z"}
 {"/rva":476224,"/size":416,"/vaddr":6442927168,"@id":"AddFontResourceTracking"}
@@ -25,5 +25,5 @@
 {"/rva":343200,"/size":16,"/vaddr":6442794144,"@id":"ZwGdiEngCreateClip"}
 {"/rva":343552,"/size":16,"/vaddr":6442794496,"@id":"ZwGdiEngUnlockSurface"}
 {"/rva":347168,"/size":16,"/vaddr":6442798112,"@id":"ZwUserEnableMouseInPointer"}
-{"/rva":832272,"/size":0,"/vaddr":6443283216,"@id":"__imp_GetProfileStringW"}
-{"/rva":831696,"/size":0,"/vaddr":6443282640,"@id":"__imp_ReleaseDC"}
+{"/rva":836368,"/size":0,"/vaddr":6443287312,"@id":"__imp_GetProfileStringW"}
+{"/rva":835792,"/size":0,"/vaddr":6443286736,"@id":"__imp_ReleaseDC"}

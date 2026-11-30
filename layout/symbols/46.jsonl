@@ -1,4 +1,4 @@
-{"/rva":874664,"/size":0,"/vaddr":6443325608,"@id":"??_C@_17JMDIDLMB@?$AAS?$AAP?$AAL?$AA?$AA@"}
+{"/rva":878760,"/size":0,"/vaddr":6443329704,"@id":"??_C@_17JMDIDLMB@?$AAS?$AAP?$AAL?$AA?$AA@"}
 {"/rva":179772,"/size":120,"/vaddr":6442630716,"@id":"?Release@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":194848,"/size":60,"/vaddr":6442645792,"@id":"?glyphClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
 {"/rva":476784,"/size":16,"/vaddr":6442927728,"@id":"AnyLinkedFonts"}
@@ -17,6 +17,6 @@
 {"/rva":334224,"/size":16,"/vaddr":6442785168,"@id":"ZwUserSetCapture"}
 {"/rva":277196,"/size":304,"/vaddr":6442728140,"@id":"bCreateDCA"}
 {"/rva":95552,"/size":96,"/vaddr":6442546496,"@id":"bEnumFonts"}
-{"/rva":1464704,"/size":0,"/vaddr":6443915648,"@id":"g_bUMPDLegacyWindowParenting"}
-{"/rva":1454976,"/size":0,"/vaddr":6443905920,"@id":"ghICM"}
+{"/rva":1468800,"/size":0,"/vaddr":6443919744,"@id":"g_bUMPDLegacyWindowParenting"}
+{"/rva":1459072,"/size":0,"/vaddr":6443910016,"@id":"ghICM"}
 {"/rva":256944,"/size":688,"/vaddr":6442707888,"@id":"pcfLocateCFONT"}

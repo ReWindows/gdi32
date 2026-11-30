@@ -1,12 +1,12 @@
-{"/rva":874216,"/size":0,"/vaddr":6443325160,"@id":"??_C@_0BA@CDMIAJEH@CommitSpoolData?$AA@"}
+{"/rva":878312,"/size":0,"/vaddr":6443329256,"@id":"??_C@_0BA@CDMIAJEH@CommitSpoolData?$AA@"}
 {"/rva":221696,"/size":0,"/vaddr":6442672640,"@id":"?AllocMem@COtlsClient@@UEAAJHPEAPEAX@Z"}
 {"/rva":62344,"/size":0,"/vaddr":6442513288,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":1333488,"/size":0,"/vaddr":6443784432,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
+{"/rva":1337584,"/size":0,"/vaddr":6443788528,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
 {"/rva":340368,"/size":0,"/vaddr":6442791312,"@id":"D3DKMTGetContextInProcessSchedulingPriority"}
 {"/rva":340912,"/size":0,"/vaddr":6442791856,"@id":"D3DKMTOpenKeyedMutex"}
 {"/rva":331664,"/size":24,"/vaddr":6442782608,"@id":"GdiSupportsFontChangeEvent"}
 {"/rva":297264,"/size":16,"/vaddr":6442748208,"@id":"GetNearestColor"}
-{"/rva":597808,"/size":300,"/vaddr":6443048752,"@id":"MF_DoBitBlt"}
+{"/rva":598736,"/size":300,"/vaddr":6443049680,"@id":"MF_DoBitBlt"}
 {"/rva":56036,"/size":156,"/vaddr":6442506980,"@id":"MF_SetD"}
 {"/rva":335584,"/size":0,"/vaddr":6442786528,"@id":"NtGdiCreateDIBitmapInternal"}
 {"/rva":348864,"/size":0,"/vaddr":6442799808,"@id":"NtUserLoadKeyboardLayoutEx"}
@@ -15,6 +15,6 @@
 {"/rva":342160,"/size":16,"/vaddr":6442793104,"@id":"ZwGdiDdGetAvailDriverMemory"}
 {"/rva":344480,"/size":16,"/vaddr":6442795424,"@id":"ZwGdiGetStats"}
 {"/rva":346928,"/size":16,"/vaddr":6442797872,"@id":"ZwUserDoSoundConnect"}
-{"/rva":1446504,"/size":0,"/vaddr":6443897448,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
-{"/rva":832936,"/size":0,"/vaddr":6443283880,"@id":"__imp_NtVdmControl"}
+{"/rva":1450600,"/size":0,"/vaddr":6443901544,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
+{"/rva":837032,"/size":0,"/vaddr":6443287976,"@id":"__imp_NtVdmControl"}
 {"/rva":332980,"/size":28,"/vaddr":6442783924,"@id":"memset"}

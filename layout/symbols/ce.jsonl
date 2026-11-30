@@ -1,14 +1,14 @@
-{"/rva":875632,"/size":0,"/vaddr":6443326576,"@id":"??_C@_17BPAADKPP@?$AAR?$AAA?$AAW?$AA?$AA@"}
+{"/rva":879728,"/size":0,"/vaddr":6443330672,"@id":"??_C@_17BPAADKPP@?$AAR?$AAA?$AAW?$AA?$AA@"}
 {"/rva":79760,"/size":0,"/vaddr":6442530704,"@id":"?Clear@?$AutoBuffer@UotlFeatureDef@@$0BE@@@QEAAXXZ"}
 {"/rva":79760,"/size":44,"/vaddr":6442530704,"@id":"?Clear@?$AutoBuffer@_W$0BA@@@QEAAXXZ"}
 {"/rva":181020,"/size":80,"/vaddr":6442631964,"@id":"?FillRpTags@@YAXAEAUotlRunProp@@PEBUSHAPING_PROPERTIES@@@Z"}
-{"/rva":1454360,"/size":0,"/vaddr":6443905304,"@id":"?GeorFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":751516,"/size":268,"/vaddr":6443202460,"@id":"?Resize@?$MemoryBuffer@USHAPING_GLYPHPROP@@@@QEAAHJ@Z"}
-{"/rva":636576,"/size":532,"/vaddr":6443087520,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAE0K_N@Z"}
+{"/rva":1458456,"/size":0,"/vaddr":6443909400,"@id":"?GeorFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":752268,"/size":268,"/vaddr":6443203212,"@id":"?Resize@?$MemoryBuffer@USHAPING_GLYPHPROP@@@@QEAAHJ@Z"}
+{"/rva":637504,"/size":532,"/vaddr":6443088448,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAE0K_N@Z"}
 {"/rva":147440,"/size":0,"/vaddr":6442598384,"@id":"?bPlay@MREXTTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":620832,"/size":176,"/vaddr":6443071776,"@id":"?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":621760,"/size":176,"/vaddr":6443072704,"@id":"?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":34344,"/size":136,"/vaddr":6442485288,"@id":"?baseArray@MkBasePosSubTable@@QEAA?AVotlBaseArray@@PEBE@Z"}
-{"/rva":1454304,"/size":0,"/vaddr":6443905248,"@id":"?rclInfinity@@3U_RECTL@@A"}
+{"/rva":1458400,"/size":0,"/vaddr":6443909344,"@id":"?rclInfinity@@3U_RECTL@@A"}
 {"/rva":144128,"/size":200,"/vaddr":6442595072,"@id":"DPtoLP"}
 {"/rva":328608,"/size":16,"/vaddr":6442779552,"@id":"DwmCreatedBitmapRemotingOutput"}
 {"/procedure_size":2518,"/rva":140576,"/size":2518,"/vaddr":6442591520,"@id":"MultiPartStringOut"}
@@ -21,5 +21,5 @@
 {"/rva":344496,"/size":16,"/vaddr":6442795440,"@id":"ZwGdiGetStringBitmapW"}
 {"/rva":345744,"/size":16,"/vaddr":6442796688,"@id":"ZwGdiXFORMOBJ_iGetXform"}
 {"/rva":347728,"/size":16,"/vaddr":6442798672,"@id":"ZwUserGetKeyboardLayoutName"}
-{"/rva":833248,"/size":0,"/vaddr":6443284192,"@id":"__imp_memset"}
+{"/rva":837344,"/size":0,"/vaddr":6443288288,"@id":"__imp_memset"}
 {"/rva":75440,"/size":848,"/vaddr":6442526384,"@id":"pmf16AllocMF16"}

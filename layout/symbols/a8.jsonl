@@ -1,4 +1,4 @@
-{"/rva":717672,"/size":100,"/vaddr":6443168616,"@id":"?CopyStaticFSM@ShapingLibraryInternal@@YAHPEAU_FSMCELL_Structtag@1@K@Z"}
+{"/rva":718600,"/size":100,"/vaddr":6443169544,"@id":"?CopyStaticFSM@ShapingLibraryInternal@@YAHPEAU_FSMCELL_Structtag@1@K@Z"}
 {"/rva":77488,"/size":0,"/vaddr":6442528432,"@id":"?LoadHebrewShapingTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_HEBREW_SHAPE_Structtag@@@Z"}
 {"/rva":265408,"/size":0,"/vaddr":6442716352,"@id":"?MergeCharClass@@YAFFPEAF@Z"}
 {"/rva":194080,"/size":16,"/vaddr":6442645024,"@id":"?isValid@otlTable@@QEBA_NXZ"}
@@ -15,4 +15,4 @@
 {"/rva":336672,"/size":16,"/vaddr":6442787616,"@id":"ZwUserGetControlColor"}
 {"/rva":350320,"/size":16,"/vaddr":6442801264,"@id":"ZwUserSetSystemTimer"}
 {"/rva":99488,"/size":48,"/vaddr":6442550432,"@id":"cwcCutOffStrLen"}
-{"/rva":1457024,"/size":0,"/vaddr":6443907968,"@id":"semLocal"}
+{"/rva":1461120,"/size":0,"/vaddr":6443912064,"@id":"semLocal"}

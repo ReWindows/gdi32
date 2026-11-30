@@ -1,5 +1,5 @@
-{"/rva":1343080,"/size":0,"/vaddr":6443794024,"@id":"??_C@_1BO@OLGEDDBH@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA?$AA@"}
-{"/rva":658784,"/size":500,"/vaddr":6443109728,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/rva":1347176,"/size":0,"/vaddr":6443798120,"@id":"??_C@_1BO@OLGEDDBH@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA?$AA@"}
+{"/rva":659712,"/size":500,"/vaddr":6443110656,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":139796,"/size":0,"/vaddr":6442590740,"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z"}
 {"/rva":318688,"/size":60,"/vaddr":6442769632,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":472016,"/size":32,"/vaddr":6442922960,"@id":"DvpGetVideoPortOutputFormats"}
@@ -11,12 +11,12 @@
 {"/rva":346800,"/size":0,"/vaddr":6442797744,"@id":"NtUserDestroyDCompositionHwndTarget"}
 {"/rva":348704,"/size":0,"/vaddr":6442799648,"@id":"NtUserInternalClipCursor"}
 {"/rva":481248,"/size":128,"/vaddr":6442932192,"@id":"RtlStringCchCopyW"}
-{"/rva":578496,"/size":0,"/vaddr":6443029440,"@id":"UpdateICMRegKeyA"}
+{"/rva":579424,"/size":0,"/vaddr":6443030368,"@id":"UpdateICMRegKeyA"}
 {"/rva":341808,"/size":16,"/vaddr":6442792752,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/rva":342352,"/size":16,"/vaddr":6442793296,"@id":"ZwGdiDdLock"}
 {"/rva":342656,"/size":16,"/vaddr":6442793600,"@id":"ZwGdiDestroyPhysicalMonitor"}
 {"/rva":346784,"/size":16,"/vaddr":6442797728,"@id":"ZwUserDelegateInput"}
 {"/rva":349648,"/size":16,"/vaddr":6442800592,"@id":"ZwUserRemoteRedrawScreen"}
-{"/procedure_size":103,"/rva":723088,"/size":103,"/vaddr":6443174032,"@id":"ag_action_10_proc"}
-{"/rva":1458208,"/size":0,"/vaddr":6443909152,"@id":"fpEnumColorProfilesW"}
-{"/rva":1264048,"/size":0,"/vaddr":6443714992,"@id":"gCacheHandleOffsets"}
+{"/procedure_size":103,"/rva":723840,"/size":103,"/vaddr":6443174784,"@id":"ag_action_10_proc"}
+{"/rva":1462304,"/size":0,"/vaddr":6443913248,"@id":"fpEnumColorProfilesW"}
+{"/rva":1268144,"/size":0,"/vaddr":6443719088,"@id":"gCacheHandleOffsets"}

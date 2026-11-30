@@ -1,4 +1,4 @@
-{"/rva":667384,"/size":280,"/vaddr":6443118328,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
+{"/rva":668312,"/size":280,"/vaddr":6443119256,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
 {"/rva":145328,"/size":0,"/vaddr":6442596272,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":184912,"/size":112,"/vaddr":6442635856,"@id":"?ligatureArray@MkLigaPosSubTable@@QEAA?AVotlLigatureArrayTable@@PEBE@Z"}
 {"/rva":455788,"/size":204,"/vaddr":6442906732,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
@@ -15,4 +15,4 @@
 {"/rva":346816,"/size":16,"/vaddr":6442797760,"@id":"ZwUserDestroyInputContext"}
 {"/rva":347600,"/size":16,"/vaddr":6442798544,"@id":"ZwUserGetGestureInfo"}
 {"/rva":337168,"/size":16,"/vaddr":6442788112,"@id":"ZwUserSetMenuDefaultItem"}
-{"/rva":1454096,"/size":0,"/vaddr":6443905040,"@id":"__security_cookie"}
+{"/rva":1458192,"/size":0,"/vaddr":6443909136,"@id":"__security_cookie"}

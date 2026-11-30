@@ -1,11 +1,11 @@
 {"/rva":191608,"/size":0,"/vaddr":6442642552,"@id":"??0otlContextClassRuleSetTable@@QEAA@PEBE0@Z"}
 {"/rva":454684,"/size":88,"/vaddr":6442905628,"@id":"?FindLookupList@otlTableCacheData@@QEAAPEAGG@Z"}
 {"/rva":223568,"/size":0,"/vaddr":6442674512,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
-{"/rva":733204,"/size":140,"/vaddr":6443184148,"@id":"?GetReorderClass@@YAE_W@Z"}
+{"/rva":733956,"/size":140,"/vaddr":6443184900,"@id":"?GetReorderClass@@YAE_W@Z"}
 {"/rva":19424,"/size":0,"/vaddr":6442470368,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
-{"/rva":611632,"/size":128,"/vaddr":6443062576,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":612656,"/size":128,"/vaddr":6443063600,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":453920,"/size":48,"/vaddr":6442904864,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
-{"/procedure_size":456,"/rva":239600,"/size":456,"/vaddr":6442690544,"@id":"CUspShapingClient::GetCharClassification#1"}
+{"/procedure_size":269,"/rva":64464,"/size":269,"/vaddr":6442515408,"@id":"CUspShapingClient::GetCharClassification#1"}
 {"/rva":529904,"/size":16,"/vaddr":6442980848,"@id":"CreateEllipticRgn"}
 {"/rva":342208,"/size":0,"/vaddr":6442793152,"@id":"DdEntry31"}
 {"/rva":343408,"/size":0,"/vaddr":6442794352,"@id":"EngMarkBandingSurface"}
@@ -21,7 +21,7 @@
 {"/rva":334560,"/size":0,"/vaddr":6442785504,"@id":"NtUserPostThreadMessage"}
 {"/rva":344560,"/size":16,"/vaddr":6442795504,"@id":"ZwGdiGetUFIPathname"}
 {"/rva":348224,"/size":16,"/vaddr":6442799168,"@id":"ZwUserGetUpdatedClipboardFormats"}
-{"/rva":831936,"/size":0,"/vaddr":6443282880,"@id":"__imp_HeapFree"}
-{"/rva":1458248,"/size":0,"/vaddr":6443909192,"@id":"fpCreateMultiProfileTransform"}
-{"/rva":1468952,"/size":0,"/vaddr":6443919896,"@id":"gbICMEnabledOnceBefore"}
+{"/rva":836032,"/size":0,"/vaddr":6443286976,"@id":"__imp_HeapFree"}
+{"/rva":1462344,"/size":0,"/vaddr":6443913288,"@id":"fpCreateMultiProfileTransform"}
+{"/rva":1473048,"/size":0,"/vaddr":6443923992,"@id":"gbICMEnabledOnceBefore"}
 {"/rva":276056,"/size":128,"/vaddr":6442727000,"@id":"hCreateClientObjLink"}

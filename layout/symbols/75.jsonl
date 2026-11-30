@@ -1,9 +1,9 @@
-{"/rva":873864,"/size":0,"/vaddr":6443324808,"@id":"??_C@_07FFKIMNIL@Plane?$CFd?$AA@"}
-{"/rva":630728,"/size":144,"/vaddr":6443081672,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
-{"/rva":754224,"/size":548,"/vaddr":6443205168,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
-{"/rva":580268,"/size":160,"/vaddr":6443031212,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
-{"/rva":1281008,"/size":0,"/vaddr":6443731952,"@id":"?s_ArabicSyriacCharClass@ShapingLibraryInternal@@3QBEB"}
-{"/rva":627960,"/size":44,"/vaddr":6443078904,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
+{"/rva":877960,"/size":0,"/vaddr":6443328904,"@id":"??_C@_07FFKIMNIL@Plane?$CFd?$AA@"}
+{"/rva":631656,"/size":144,"/vaddr":6443082600,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
+{"/rva":754976,"/size":548,"/vaddr":6443205920,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":581196,"/size":160,"/vaddr":6443032140,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
+{"/rva":1285104,"/size":0,"/vaddr":6443736048,"@id":"?s_ArabicSyriacCharClass@ShapingLibraryInternal@@3QBEB"}
+{"/rva":628888,"/size":44,"/vaddr":6443079832,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
 {"/rva":500880,"/size":116,"/vaddr":6442951824,"@id":"IcmSelectExtPen"}
 {"/rva":336016,"/size":0,"/vaddr":6442786960,"@id":"NtGdiCreateClientObj"}
 {"/rva":343472,"/size":0,"/vaddr":6442794416,"@id":"NtGdiEngStretchBltROP"}
@@ -15,4 +15,4 @@
 {"/rva":346128,"/size":16,"/vaddr":6442797072,"@id":"ZwSetCompositionSurfaceIndependentFlipInfo"}
 {"/rva":336816,"/size":16,"/vaddr":6442787760,"@id":"ZwUserAttachThreadInput"}
 {"/rva":334624,"/size":16,"/vaddr":6442785568,"@id":"ZwUserInternalGetWindowText"}
-{"/rva":1455032,"/size":0,"/vaddr":6443905976,"@id":"fpCloseSpoolFileHandle"}
+{"/rva":1459128,"/size":0,"/vaddr":6443910072,"@id":"fpCloseSpoolFileHandle"}

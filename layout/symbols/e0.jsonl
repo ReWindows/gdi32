@@ -18,4 +18,4 @@
 {"/rva":336928,"/size":16,"/vaddr":6442787872,"@id":"ZwUserGetAltTabInfo"}
 {"/rva":334384,"/size":16,"/vaddr":6442785328,"@id":"ZwUserGetUpdateRect"}
 {"/rva":351024,"/size":16,"/vaddr":6442801968,"@id":"ZwValidateCompositionSurfaceHandle"}
-{"/rva":831880,"/size":0,"/vaddr":6443282824,"@id":"api-ms-win-core-file-l1-2-1_NULL_THUNK_DATA"}
+{"/rva":835976,"/size":0,"/vaddr":6443286920,"@id":"api-ms-win-core-file-l1-2-1_NULL_THUNK_DATA"}

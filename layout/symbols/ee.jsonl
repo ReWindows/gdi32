@@ -1,8 +1,8 @@
-{"/rva":1341792,"/size":0,"/vaddr":6443792736,"@id":"??_C@_0BF@HABDPBMA@wglGetCurrentContext?$AA@"}
+{"/rva":1345888,"/size":0,"/vaddr":6443796832,"@id":"??_C@_0BF@HABDPBMA@wglGetCurrentContext?$AA@"}
 {"/rva":195136,"/size":2680,"/vaddr":6442646080,"@id":"?BuildTableCache@@YA_NJPEAXJAEAVotlResourceMgr@@PEAG@Z"}
 {"/rva":25796,"/size":196,"/vaddr":6442476740,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
 {"/rva":179140,"/size":0,"/vaddr":6442630084,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
-{"/rva":1464736,"/size":0,"/vaddr":6443915680,"@id":"?csCache@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":1468832,"/size":0,"/vaddr":6443919776,"@id":"?csCache@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":340528,"/size":0,"/vaddr":6442791472,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
 {"/rva":300080,"/size":192,"/vaddr":6442751024,"@id":"EditCreate"}
 {"/rva":343664,"/size":0,"/vaddr":6442794608,"@id":"FONTOBJ_pQueryGlyphAttrs"}
@@ -17,11 +17,11 @@
 {"/rva":344192,"/size":0,"/vaddr":6442795136,"@id":"NtGdiGetGlyphIndicesW"}
 {"/rva":336320,"/size":0,"/vaddr":6442787264,"@id":"NtUserValidateRect"}
 {"/procedure_size":133,"/rva":72836,"/size":133,"/vaddr":6442523780,"@id":"SelectItemFont"}
-{"/rva":578048,"/size":64,"/vaddr":6443028992,"@id":"UMPDPointerFromOffset"}
+{"/rva":578864,"/size":64,"/vaddr":6443029808,"@id":"UMPDPointerFromOffset"}
 {"/rva":340224,"/size":16,"/vaddr":6442791168,"@id":"ZwGdiDdDDIDestroyPagingQueue"}
-{"/rva":832064,"/size":0,"/vaddr":6443283008,"@id":"__imp_FindResourceExW"}
-{"/rva":832544,"/size":0,"/vaddr":6443283488,"@id":"__imp_lstrcmpiW"}
+{"/rva":836160,"/size":0,"/vaddr":6443287104,"@id":"__imp_FindResourceExW"}
+{"/rva":836640,"/size":0,"/vaddr":6443287584,"@id":"__imp_lstrcmpiW"}
 {"/rva":133552,"/size":3088,"/vaddr":6442584496,"@id":"bInternalPlayEMF"}
-{"/rva":1455064,"/size":0,"/vaddr":6443906008,"@id":"g_ppScriptProperties"}
+{"/rva":1459160,"/size":0,"/vaddr":6443910104,"@id":"g_ppScriptProperties"}
 {"/procedure_size":294,"/rva":60652,"/size":294,"/vaddr":6442511596,"@id":"otlEnablesCache::Refresh"}
-{"/rva":832200,"/size":0,"/vaddr":6443283144,"@id":"api-ms-win-core-localization-l1-2-1_NULL_THUNK_DATA"}
+{"/rva":836296,"/size":0,"/vaddr":6443287240,"@id":"api-ms-win-core-localization-l1-2-1_NULL_THUNK_DATA"}

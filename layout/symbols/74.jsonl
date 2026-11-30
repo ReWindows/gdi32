@@ -13,5 +13,5 @@
 {"/rva":344592,"/size":16,"/vaddr":6442795536,"@id":"ZwGdiHLSurfGetInformation"}
 {"/rva":333728,"/size":16,"/vaddr":6442784672,"@id":"ZwUserCallTwoParam"}
 {"/rva":350224,"/size":16,"/vaddr":6442801168,"@id":"ZwUserSetProcessDpiAwareness"}
-{"/rva":832328,"/size":0,"/vaddr":6443283272,"@id":"__imp_TlsGetValue"}
-{"/rva":1458528,"/size":0,"/vaddr":6443909472,"@id":"semDxTrimNotification"}
+{"/rva":836424,"/size":0,"/vaddr":6443287368,"@id":"__imp_TlsGetValue"}
+{"/rva":1462624,"/size":0,"/vaddr":6443913568,"@id":"semDxTrimNotification"}

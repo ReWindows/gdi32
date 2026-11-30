@@ -7,3 +7,4 @@
 {"@id":"NtUserDiscardPointerFrameMessages","symbol_ids":["NtUserDiscardPointerFrameMessages","ZwUserDiscardPointerFrameMessages"]}
 {"@id":"NtUserWaitMessage","symbol_ids":["NtUserWaitMessage","ZwUserWaitMessage"]}
 {"@id":"StartDocA","symbol_ids":["StartDocA"]}
+{"@id":"UMPDValidateParameters","symbol_ids":["UMPDValidateParameters"]}

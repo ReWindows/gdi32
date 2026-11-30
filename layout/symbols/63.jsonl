@@ -1,5 +1,5 @@
 {"/rva":179080,"/size":60,"/vaddr":6442630024,"@id":"??0?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/rva":1273392,"/size":0,"/vaddr":6443724336,"@id":"??_C@_0O@MBHPCOGK@Javanese?5Text?$AA@"}
+{"/rva":1277488,"/size":0,"/vaddr":6443728432,"@id":"??_C@_0O@MBHPCOGK@Javanese?5Text?$AA@"}
 {"/rva":297280,"/size":0,"/vaddr":6442748224,"@id":"?ArabicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":31224,"/size":0,"/vaddr":6442482168,"@id":"?ConsumeConsonant@ShapingLibraryInternal@@YA?AW4ConsonantState@1@AEAUSylAttributes@1@GGGW421@PEAG@Z"}
 {"/rva":454772,"/size":144,"/vaddr":6442905716,"@id":"?Detach@otlCacheManager@@QEAAXAEAVotlResourceMgr@@@Z"}
@@ -7,7 +7,7 @@
 {"/procedure_size":1632,"/rva":157776,"/size":1632,"/vaddr":6442608720,"@id":"CUspShapingDrawingSurface::GenericGlyphOut"}
 {"/rva":471344,"/size":32,"/vaddr":6442922288,"@id":"DdUnlockD3D"}
 {"/rva":460176,"/size":16,"/vaddr":6442911120,"@id":"GetGlyphIndicesW"}
-{"/rva":606268,"/size":180,"/vaddr":6443057212,"@id":"MF_SetLinkedUFIs"}
+{"/rva":607196,"/size":180,"/vaddr":6443058140,"@id":"MF_SetLinkedUFIs"}
 {"/rva":341872,"/size":0,"/vaddr":6442792816,"@id":"NtGdiDdDDIUnlock"}
 {"/rva":342848,"/size":0,"/vaddr":6442793792,"@id":"NtGdiDvpGetVideoPortFlipStatus"}
 {"/rva":337360,"/size":0,"/vaddr":6442788304,"@id":"NtUserModifyUserStartupInfoFlags"}
@@ -19,5 +19,5 @@
 {"/rva":336832,"/size":16,"/vaddr":6442787776,"@id":"ZwGdiCreateHalftonePalette"}
 {"/rva":345920,"/size":16,"/vaddr":6442796864,"@id":"ZwQueryCompositionInputSink"}
 {"/rva":348592,"/size":16,"/vaddr":6442799536,"@id":"ZwUserInitializeTouchInjection"}
-{"/rva":1329424,"/size":0,"/vaddr":6443780368,"@id":"__real@3f800000"}
-{"/procedure_size":233,"/rva":724288,"/size":233,"/vaddr":6443175232,"@id":"ag_action_4_er_proc"}
+{"/rva":1333520,"/size":0,"/vaddr":6443784464,"@id":"__real@3f800000"}
+{"/procedure_size":233,"/rva":725040,"/size":233,"/vaddr":6443175984,"@id":"ag_action_4_er_proc"}

@@ -1,10 +1,10 @@
-{"/rva":797464,"/size":420,"/vaddr":6443248408,"@id":"?AddUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
+{"/rva":798216,"/size":420,"/vaddr":6443249160,"@id":"?AddUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
 {"/rva":107896,"/size":0,"/vaddr":6442558840,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
-{"/rva":610236,"/size":120,"/vaddr":6443061180,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
-{"/rva":754772,"/size":576,"/vaddr":6443205716,"@id":"?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z"}
+{"/rva":611164,"/size":120,"/vaddr":6443062108,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
+{"/rva":755524,"/size":576,"/vaddr":6443206468,"@id":"?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z"}
 {"/rva":178476,"/size":0,"/vaddr":6442629420,"@id":"?Resize@?$MemoryBuffer@K@@QEAAHJ@Z"}
 {"/rva":285832,"/size":0,"/vaddr":6442736776,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
-{"/rva":649868,"/size":244,"/vaddr":6443100812,"@id":"?UspAllocStatic@@YAJHPEAPEAX@Z"}
+{"/rva":650796,"/size":244,"/vaddr":6443101740,"@id":"?UspAllocStatic@@YAJHPEAPEAX@Z"}
 {"/rva":338928,"/size":0,"/vaddr":6442789872,"@id":"BRUSHOBJ_pvAllocRbrush"}
 {"/rva":562144,"/size":64,"/vaddr":6443013088,"@id":"EngGetDriverName"}
 {"/rva":343872,"/size":0,"/vaddr":6442794816,"@id":"GetCertificate"}
@@ -20,4 +20,4 @@
 {"/rva":334656,"/size":16,"/vaddr":6442785600,"@id":"ZwGdiD3dDrawPrimitives2"}
 {"/rva":333712,"/size":16,"/vaddr":6442784656,"@id":"ZwGdiSetDIBitsToDeviceInternal"}
 {"/rva":348256,"/size":16,"/vaddr":6442799200,"@id":"ZwUserGetWindowBand"}
-{"/rva":832616,"/size":0,"/vaddr":6443283560,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
+{"/rva":836712,"/size":0,"/vaddr":6443287656,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}

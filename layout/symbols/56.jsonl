@@ -1,4 +1,4 @@
-{"/rva":827468,"/size":280,"/vaddr":6443278412,"@id":"??0otlChainRuleTable@@QEAA@PEBE0@Z"}
+{"/rva":828400,"/size":280,"/vaddr":6443279344,"@id":"??0otlChainRuleTable@@QEAA@PEBE0@Z"}
 {"/rva":180212,"/size":0,"/vaddr":6442631156,"@id":"?Resize@?$MemoryBuffer@UotlGlyphInfo@@@@QEAAHJ@Z"}
 {"/rva":178476,"/size":0,"/vaddr":6442629420,"@id":"?Resize@?$MemoryBuffer@Utag_OtlShapeInfo@ShapingLibraryInternal@@@@QEAAHJ@Z"}
 {"/rva":191672,"/size":732,"/vaddr":6442642616,"@id":"?SubstituteOtlChars@@YAJPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@PEBV2@111@Z"}
@@ -12,5 +12,5 @@
 {"/rva":340256,"/size":16,"/vaddr":6442791200,"@id":"ZwGdiDdDDIEnumAdapters"}
 {"/rva":342896,"/size":16,"/vaddr":6442793840,"@id":"ZwGdiDvpGetVideoPortOutputFormats"}
 {"/rva":336784,"/size":16,"/vaddr":6442787728,"@id":"ZwUserRealInternalGetMessage"}
-{"/rva":833056,"/size":0,"/vaddr":6443284000,"@id":"__imp_NtCreateSection"}
+{"/rva":837152,"/size":0,"/vaddr":6443288096,"@id":"__imp_NtCreateSection"}
 {"/rva":351104,"/size":16,"/vaddr":6442802048,"@id":"_guard_dispatch_icall_nop"}

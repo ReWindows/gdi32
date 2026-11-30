@@ -1,6 +1,6 @@
 {"/rva":24904,"/size":100,"/vaddr":6442475848,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
 {"/rva":183188,"/size":36,"/vaddr":6442634132,"@id":"?AddFeatureDetails@@YAXJAEBVotlFeatureRecord@@PEAUotlFeatureDef@@@Z"}
-{"/rva":762572,"/size":296,"/vaddr":6443213516,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":763324,"/size":296,"/vaddr":6443214268,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":186388,"/size":64,"/vaddr":6442637332,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
 {"/rva":341680,"/size":0,"/vaddr":6442792624,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
 {"/rva":342000,"/size":0,"/vaddr":6442792944,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}
@@ -17,8 +17,8 @@
 {"/rva":337088,"/size":16,"/vaddr":6442788032,"@id":"ZwUserConvertMemHandle"}
 {"/rva":334336,"/size":16,"/vaddr":6442785280,"@id":"ZwUserExcludeUpdateRgn"}
 {"/rva":347264,"/size":16,"/vaddr":6442798208,"@id":"ZwUserFrostCrashedWindow"}
-{"/rva":1469016,"/size":0,"/vaddr":6443919960,"@id":"gfpCreateFontPackage"}
+{"/rva":1473112,"/size":0,"/vaddr":6443924056,"@id":"gfpCreateFontPackage"}
 {"/procedure_size":220,"/rva":60424,"/size":220,"/vaddr":6442511368,"@id":"otlEnablesCache::Refresh#1"}
 {"/rva":145044,"/size":284,"/vaddr":6442595988,"@id":"pcfCreateCFONT"}
 {"/rva":312160,"/size":88,"/vaddr":6442763104,"@id":"vSetPldc"}
-{"/rva":832576,"/size":0,"/vaddr":6443283520,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":836672,"/size":0,"/vaddr":6443287616,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}

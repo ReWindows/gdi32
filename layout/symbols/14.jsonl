@@ -1,14 +1,14 @@
-{"/rva":750112,"/size":180,"/vaddr":6443201056,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/rva":750864,"/size":180,"/vaddr":6443201808,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
 {"/rva":26304,"/size":48,"/vaddr":6442477248,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
-{"/rva":621008,"/size":112,"/vaddr":6443071952,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1358144,"/size":0,"/vaddr":6443809088,"@id":"?gidBmpHebrewBasic@@3QBGB"}
+{"/rva":621936,"/size":112,"/vaddr":6443072880,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1362240,"/size":0,"/vaddr":6443813184,"@id":"?gidBmpHebrewBasic@@3QBGB"}
 {"/rva":467280,"/size":1088,"/vaddr":6442918224,"@id":"DdCreateSurface"}
 {"/rva":456064,"/size":32,"/vaddr":6442907008,"@id":"GetBrushAttributes"}
 {"/rva":301520,"/size":16,"/vaddr":6442752464,"@id":"GetTextCharset"}
 {"/rva":500996,"/size":1696,"/vaddr":6442951940,"@id":"IcmSetDestinationColorSpace"}
 {"/rva":511280,"/size":264,"/vaddr":6442962224,"@id":"IcmUpdateDCColorInfo"}
-{"/rva":584272,"/size":112,"/vaddr":6443035216,"@id":"IsValidEnhMetaRecord"}
-{"/rva":639168,"/size":32,"/vaddr":6443090112,"@id":"LpkPresent"}
+{"/rva":585200,"/size":112,"/vaddr":6443036144,"@id":"IsValidEnhMetaRecord"}
+{"/rva":640096,"/size":32,"/vaddr":6443091040,"@id":"LpkPresent"}
 {"/rva":544176,"/size":232,"/vaddr":6442995120,"@id":"PolyPolyline"}
 {"/rva":456152,"/size":40,"/vaddr":6442907096,"@id":"ULongMult"}
 {"/rva":345152,"/size":16,"/vaddr":6442796096,"@id":"ZwGdiSTROBJ_dwGetCodePage"}
@@ -16,5 +16,5 @@
 {"/rva":333008,"/size":16,"/vaddr":6442783952,"@id":"ZwUserGetOwnerTransformedMonitorRect"}
 {"/rva":347824,"/size":16,"/vaddr":6442798768,"@id":"ZwUserGetPhysicalDeviceRect"}
 {"/rva":348416,"/size":16,"/vaddr":6442799360,"@id":"ZwUserHidePointerContactVisualization"}
-{"/rva":832712,"/size":0,"/vaddr":6443283656,"@id":"__imp_GetSidSubAuthorityCount"}
-{"/rva":1455072,"/size":0,"/vaddr":6443906016,"@id":"pAFRTNodeList"}
+{"/rva":836808,"/size":0,"/vaddr":6443287752,"@id":"__imp_GetSidSubAuthorityCount"}
+{"/rva":1459168,"/size":0,"/vaddr":6443910112,"@id":"pAFRTNodeList"}

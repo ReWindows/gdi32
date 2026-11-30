@@ -1,14 +1,14 @@
 {"/rva":293088,"/size":0,"/vaddr":6442744032,"@id":"#ordinal1005"}
 {"/rva":295696,"/size":0,"/vaddr":6442746640,"@id":"#ordinal1009"}
-{"/rva":661744,"/size":48,"/vaddr":6443112688,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
-{"/rva":630560,"/size":60,"/vaddr":6443081504,"@id":"?IsBenignSpace@@YA_NG@Z"}
+{"/rva":662672,"/size":48,"/vaddr":6443113616,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
+{"/rva":631488,"/size":60,"/vaddr":6443082432,"@id":"?IsBenignSpace@@YA_NG@Z"}
 {"/rva":529760,"/size":80,"/vaddr":6442980704,"@id":"CreateDIBPatternBrush"}
 {"/rva":84800,"/size":48,"/vaddr":6442535744,"@id":"EnumFontFamiliesW"}
 {"/rva":458464,"/size":32,"/vaddr":6442909408,"@id":"GetCharWidthFloatW"}
 {"/rva":338512,"/size":0,"/vaddr":6442789456,"@id":"NtDCompositionSetVisualInputSink"}
 {"/rva":335264,"/size":0,"/vaddr":6442786208,"@id":"NtGdiComputeXformCoefficients"}
 {"/rva":340352,"/size":0,"/vaddr":6442791296,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
-{"/rva":640048,"/size":176,"/vaddr":6443090992,"@id":"ScriptGetGlyphABCWidth"}
+{"/rva":640976,"/size":176,"/vaddr":6443091920,"@id":"ScriptGetGlyphABCWidth"}
 {"/procedure_size":317,"/rva":172056,"/size":317,"/vaddr":6442623000,"@id":"ShapingGetBreakingProperties"}
 {"/rva":338112,"/size":16,"/vaddr":6442789056,"@id":"ZwDCompositionGetFrameStatistics"}
 {"/rva":338240,"/size":16,"/vaddr":6442789184,"@id":"ZwDCompositionReleaseResource"}
@@ -17,4 +17,4 @@
 {"/rva":346416,"/size":16,"/vaddr":6442797360,"@id":"ZwUserBlockInput"}
 {"/rva":346864,"/size":16,"/vaddr":6442797808,"@id":"ZwUserDisableThreadIme"}
 {"/rva":348336,"/size":16,"/vaddr":6442799280,"@id":"ZwUserGetWindowMinimizeRect"}
-{"/rva":1446064,"/size":0,"/vaddr":6443897008,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":1450160,"/size":0,"/vaddr":6443901104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}

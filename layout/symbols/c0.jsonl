@@ -1,7 +1,7 @@
 {"/rva":454520,"/size":164,"/vaddr":6442905464,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
 {"/rva":247584,"/size":0,"/vaddr":6442698528,"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z"}
 {"/rva":60260,"/size":40,"/vaddr":6442511204,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":814740,"/size":168,"/vaddr":6443265684,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
+{"/rva":815508,"/size":168,"/vaddr":6443266452,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
 {"/rva":62920,"/size":0,"/vaddr":6442513864,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
 {"/rva":339888,"/size":0,"/vaddr":6442790832,"@id":"D3DKMTConfigureSharedResource"}
 {"/rva":340512,"/size":0,"/vaddr":6442791456,"@id":"D3DKMTGetProcessSchedulingPriorityClass"}
@@ -22,6 +22,6 @@
 {"/rva":344336,"/size":16,"/vaddr":6442795280,"@id":"ZwGdiGetOPMRandomNumber"}
 {"/rva":335392,"/size":16,"/vaddr":6442786336,"@id":"ZwUserGetScrollBarInfo"}
 {"/rva":349520,"/size":16,"/vaddr":6442800464,"@id":"ZwUserRegisterShellPTPListener"}
-{"/rva":832816,"/size":0,"/vaddr":6443283760,"@id":"__imp_RtlRaiseException"}
-{"/rva":832360,"/size":0,"/vaddr":6443283304,"@id":"__imp_TlsFree"}
-{"/rva":1458696,"/size":0,"/vaddr":6443909640,"@id":"gpwcDBCSCharSet"}
+{"/rva":836912,"/size":0,"/vaddr":6443287856,"@id":"__imp_RtlRaiseException"}
+{"/rva":836456,"/size":0,"/vaddr":6443287400,"@id":"__imp_TlsFree"}
+{"/rva":1462792,"/size":0,"/vaddr":6443913736,"@id":"gpwcDBCSCharSet"}
