@@ -1,13 +1,4 @@
-{"/rva":70480,"/size":0,"/vaddr":6442521424,"@id":"DeleteEnhMetaFile"}
-{"/rva":24752,"/size":16,"/vaddr":6442475696,"@id":"GetTextExtentPoint32W"}
-{"/rva":30432,"/size":16,"/vaddr":6442481376,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
-{"/rva":30736,"/size":16,"/vaddr":6442481680,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
-{"/rva":35568,"/size":16,"/vaddr":6442486512,"@id":"NtGdiDdGetBltStatus"}
-{"/rva":75856,"/size":51,"/vaddr":6442526800,"@id":"UpdateColorsStub"}
-{"/rva":79448,"/size":0,"/vaddr":6442530392,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex2"}
-{"/rva":202328,"/size":0,"/vaddr":6442653272,"@id":"__imp_NtGdiSetColorSpace"}
-{"/rva":202816,"/size":0,"/vaddr":6442653760,"@id":"__imp_SaveDCImpl"}
-{"/rva":202960,"/size":0,"/vaddr":6442653904,"@id":"__imp_SetICMProfileA"}
-{"/rva":203000,"/size":0,"/vaddr":6442653944,"@id":"__imp_SetPixelV"}
-{"/rva":43888,"/size":32,"/vaddr":6442494832,"@id":"__imp_load_GdiGetSpoolFileHandle"}
-{"/rva":64864,"/size":32,"/vaddr":6442515808,"@id":"__imp_load_Pie"}
+{"/rva":32976,"/size":16,"/vaddr":6442483920,"@id":"DeleteEnhMetaFile"}
+{"/rva":6112,"/size":64,"/vaddr":6442457056,"@id":"GetLayout_Forwarder"}
+{"/rva":30800,"/size":16,"/vaddr":6442481744,"@id":"GetTextExtentPoint32W"}
+{"/rva":73800,"/size":0,"/vaddr":6442524744,"@id":"__imp_CreateDCA"}

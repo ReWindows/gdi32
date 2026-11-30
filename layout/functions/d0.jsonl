@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30336,"/size":16,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43824,"/size":16,"@id":"GdiGetPageCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31024,"/size":16,"@id":"GetRandomRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56640,"/size":16,"@id":"NtGdiMonoBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22768,"/size":32,"@id":"__imp_load_StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21168,"/size":80,"@id":"GetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36288,"/size":32,"@id":"__imp_load_CreatePolygonRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28256,"/size":32,"@id":"__imp_load_StretchBlt"}

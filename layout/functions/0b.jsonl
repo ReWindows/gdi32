@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29040,"/size":16,"@id":"D3DKMTGetContextInProcessSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":16,"@id":"D3DKMTOpenKeyedMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30896,"/size":16,"@id":"GdiSupportsFontChangeEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47520,"/size":16,"@id":"GetNearestColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50496,"/size":16,"@id":"NtGdiCreateDIBitmapInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44992,"/size":32,"@id":"__imp_load_GdiSetAttrs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26048,"/size":32,"@id":"__imp_load_GetWinMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51040,"/size":32,"@id":"__imp_load_NtGdiDeleteColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20416,"/size":32,"@id":"__imp_load_SetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65466,"/size":22,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34800,"/size":96,"@id":"IsGetDeviceCapsPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33184,"/size":32,"@id":"__imp_load_GetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26032,"/size":32,"@id":"__imp_load_SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25888,"/size":32,"@id":"__imp_load_SetDCBrushColor"}

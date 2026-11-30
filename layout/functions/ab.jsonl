@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29856,"/size":16,"@id":"D3DKMTPresentMultiPlaneOverlay2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36384,"/size":16,"@id":"DdEntry44"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70544,"/size":64,"@id":"DeleteMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38256,"/size":16,"@id":"EngCreateBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41376,"/size":16,"@id":"GdiAddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24080,"/size":16,"@id":"GetCharABCWidthsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46752,"/size":16,"@id":"GetFontDataImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46096,"/size":32,"@id":"__imp_load_GetCharacterPlacementA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36160,"/size":32,"@id":"__imp_load_NtGdiDdLockD3D"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39904,"/size":32,"@id":"__imp_load_NtGdiEngTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18448,"/size":64,"@id":"DeleteMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14656,"/size":112,"@id":"GetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27376,"/size":16,"@id":"GetDIBits#1"}

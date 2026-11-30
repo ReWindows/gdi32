@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27376,"/size":16,"@id":"#ordinal1003"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30352,"/size":16,"@id":"D3DKMTSetQueuedLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36096,"/size":16,"@id":"DdEntry39"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41568,"/size":16,"@id":"GdiCleanCacheDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13712,"/size":64,"@id":"GetObjectType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58368,"/size":16,"@id":"NtGdiSelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46000,"/size":32,"@id":"__imp_load_GetCharWidthI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37984,"/size":32,"@id":"__imp_load_NtGdiEngAssociateSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59536,"/size":32,"@id":"__imp_load_NtGdiSetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6336,"/size":64,"@id":"GetObjectType"}

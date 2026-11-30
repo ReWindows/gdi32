@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23808,"/size":16,"@id":"CreateFontW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55440,"/size":16,"@id":"NtGdiGetStats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62592,"/size":16,"@id":"SetICMModeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33952,"/size":32,"@id":"__imp_load_CreateScalableFontResourceWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41584,"/size":32,"@id":"__imp_load_GdiConsoleTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13696,"/size":224,"@id":"CreateFontW"}
