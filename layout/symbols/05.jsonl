@@ -1,0 +1,12 @@
+{"/rva":105261,"/size":0,"/vaddr":6442556205,"@id":"D3DKMTNetDispStopMiracastDisplayDevice"}
+{"/rva":32272,"/size":0,"/vaddr":6442483216,"@id":"EngCreateDeviceSurface"}
+{"/rva":38224,"/size":12,"/vaddr":6442489168,"@id":"GetHFONT"}
+{"/rva":40240,"/size":12,"/vaddr":6442491184,"@id":"SelectBrushLocal"}
+{"/rva":143840,"/size":0,"/vaddr":6442594784,"@id":"__imp_NtGdiCreateHalftonePalette"}
+{"/rva":28732,"/size":20,"/vaddr":6442479676,"@id":"__imp_load_CopyMetaFileW"}
+{"/rva":27036,"/size":20,"/vaddr":6442477980,"@id":"__imp_load_DwmHLSurfGetDirtyRgn"}
+{"/rva":33724,"/size":20,"/vaddr":6442484668,"@id":"__imp_load_NtGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/rva":42266,"/size":18,"/vaddr":6442493210,"@id":"__imp_load_SetStretchBltModeImpl"}
+{"/rva":41392,"/size":12,"/vaddr":6442492336,"@id":"bMakePathNameW"}
+{"/rva":139688,"/size":0,"/vaddr":6442590632,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLA"}
+{"/rva":68496,"/size":0,"/vaddr":6442519440,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-3_NULL_THUNK_DATA_DLN"}

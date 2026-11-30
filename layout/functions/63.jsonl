@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":24288,"/size":12,"@id":"GetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40592,"/size":12,"@id":"SetFontEnumeration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13088,"/size":96,"@id":"TranslateCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37020,"/size":20,"@id":"__imp_load_GdiValidateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42716,"/size":18,"@id":"__imp_load_GetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32124,"/size":20,"@id":"__imp_load_NtGdiEngCopyBits"}

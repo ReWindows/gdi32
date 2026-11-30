@@ -1,0 +1,16 @@
+{"/rva":26800,"/size":0,"/vaddr":6442477744,"@id":"#ordinal1013"}
+{"/rva":25504,"/size":12,"/vaddr":6442476448,"@id":"CreateMetaFileW"}
+{"/rva":105022,"/size":0,"/vaddr":6442555966,"@id":"D3DKMTNetDispStartMiracastDisplayDevice"}
+{"/rva":22432,"/size":12,"/vaddr":6442473376,"@id":"GetWindowExtEx"}
+{"/rva":41468,"/size":0,"/vaddr":6442492412,"@id":"IsCreateDCAImplPresent"}
+{"/rva":31216,"/size":12,"/vaddr":6442482160,"@id":"NtGdiDdSetGammaRamp"}
+{"/rva":50688,"/size":0,"/vaddr":6442501632,"@id":"PolyPolygon"}
+{"/rva":140400,"/size":0,"/vaddr":6442591344,"@id":"__imp_CreateFontA"}
+{"/rva":142808,"/size":0,"/vaddr":6442593752,"@id":"__imp_GetCharABCWidthsFloatI"}
+{"/rva":141056,"/size":0,"/vaddr":6442592000,"@id":"__imp_NtGdiDdDeleteSurfaceObject"}
+{"/rva":35292,"/size":20,"/vaddr":6442486236,"@id":"__imp_load_GdiEntry3"}
+{"/rva":30364,"/size":20,"/vaddr":6442481308,"@id":"__imp_load_NtGdiDdEndMoCompFrame"}
+{"/rva":31836,"/size":20,"/vaddr":6442482780,"@id":"__imp_load_NtGdiEnableEudc"}
+{"/rva":39516,"/size":20,"/vaddr":6442490460,"@id":"__imp_load_PaintRgn"}
+{"/rva":41424,"/size":12,"/vaddr":6442492368,"@id":"cGetTTFFromFOT"}
+{"/rva":53992,"/size":0,"/vaddr":6442504936,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

@@ -1,0 +1,16 @@
+{"/rva":20368,"/size":0,"/vaddr":6442471312,"@id":"CreateOPMProtectedOutput"}
+{"/rva":46560,"/size":0,"/vaddr":6442497504,"@id":"CreatePolyPolygonRgn"}
+{"/rva":109742,"/size":0,"/vaddr":6442560686,"@id":"D3DKMTSetHwProtectionTeardownRecovery"}
+{"/rva":31504,"/size":0,"/vaddr":6442482448,"@id":"DdEntry6"}
+{"/rva":32848,"/size":0,"/vaddr":6442483792,"@id":"EngLockSurface"}
+{"/rva":35664,"/size":12,"/vaddr":6442486608,"@id":"GdiGetCharDimensions"}
+{"/rva":14624,"/size":80,"/vaddr":6442465568,"@id":"GetObjectAStub"}
+{"/rva":132560,"/size":0,"/vaddr":6442583504,"@id":"__hmod__ext_ms_win_gdi_draw_l1_1_1_dll"}
+{"/rva":144312,"/size":0,"/vaddr":6442595256,"@id":"__imp_CreateEnhMetaFileW"}
+{"/rva":142448,"/size":0,"/vaddr":6442593392,"@id":"__imp_GdiGetPageHandle"}
+{"/rva":41690,"/size":18,"/vaddr":6442492634,"@id":"__imp_load_BeginPathImpl"}
+{"/rva":23170,"/size":18,"/vaddr":6442474114,"@id":"__imp_load_CreatePen"}
+{"/rva":29340,"/size":20,"/vaddr":6442480284,"@id":"__imp_load_CreateScaledCompatibleBitmap"}
+{"/rva":34908,"/size":20,"/vaddr":6442485852,"@id":"__imp_load_GdiDescribePixelFormat"}
+{"/rva":38716,"/size":20,"/vaddr":6442489660,"@id":"__imp_load_GetRelAbs"}
+{"/rva":40220,"/size":20,"/vaddr":6442491164,"@id":"__imp_load_SelectBrushLocal"}

@@ -1,0 +1,16 @@
+{"/rva":58128,"/size":0,"/vaddr":6442509072,"@id":"??_C@_0BI@PPNNEHE@GdiDllInitializeWrapper@"}
+{"/rva":45584,"/size":0,"/vaddr":6442496528,"@id":"Arc"}
+{"/rva":46368,"/size":0,"/vaddr":6442497312,"@id":"CreateFontIndirectA"}
+{"/rva":98254,"/size":0,"/vaddr":6442549198,"@id":"D3DKMTAbandonSwapChain"}
+{"/rva":102842,"/size":0,"/vaddr":6442553786,"@id":"D3DKMTGetDWMVerticalBlankEvent"}
+{"/rva":105183,"/size":0,"/vaddr":6442556127,"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx"}
+{"/rva":30928,"/size":0,"/vaddr":6442481872,"@id":"DdEntry40"}
+{"/rva":35536,"/size":12,"/vaddr":6442486480,"@id":"GdiFixUpHandle"}
+{"/rva":22828,"/size":0,"/vaddr":6442473772,"@id":"IsGetBitmapBitsPresent"}
+{"/rva":39728,"/size":12,"/vaddr":6442490672,"@id":"PolyTextOutW"}
+{"/rva":140256,"/size":0,"/vaddr":6442591200,"@id":"__imp_Pie"}
+{"/rva":37788,"/size":20,"/vaddr":6442488732,"@id":"__imp_load_GetDeviceGammaRamp"}
+{"/rva":38268,"/size":20,"/vaddr":6442489212,"@id":"__imp_load_GetICMProfileW"}
+{"/rva":33340,"/size":20,"/vaddr":6442484284,"@id":"__imp_load_NtGdiEngUnlockSurface"}
+{"/rva":39740,"/size":20,"/vaddr":6442490684,"@id":"__imp_load_PtVisible"}
+{"/rva":22086,"/size":0,"/vaddr":6442473030,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_0_dll"}

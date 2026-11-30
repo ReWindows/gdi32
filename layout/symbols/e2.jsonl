@@ -1,0 +1,13 @@
+{"/rva":4256,"/size":144,"/vaddr":6442455200,"@id":"D3DKMTOpenAdapterFromGdiDisplayName"}
+{"/rva":111240,"/size":0,"/vaddr":6442562184,"@id":"D3DKMTSignalSynchronizationObjectFromGpu"}
+{"/rva":37488,"/size":12,"/vaddr":6442488432,"@id":"GetCharWidthFloatA"}
+{"/rva":38704,"/size":12,"/vaddr":6442489648,"@id":"GetPolyFillMode"}
+{"/rva":122136,"/size":0,"/vaddr":6442573080,"@id":"ScriptFreeCache"}
+{"/rva":140152,"/size":0,"/vaddr":6442591096,"@id":"__imp_GetTextExtentPoint32W"}
+{"/rva":140888,"/size":0,"/vaddr":6442591832,"@id":"__imp_NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/rva":34396,"/size":20,"/vaddr":6442485340,"@id":"__imp_load_GdiConvertDC"}
+{"/rva":35196,"/size":20,"/vaddr":6442486140,"@id":"__imp_load_GdiEntry15"}
+{"/rva":39772,"/size":20,"/vaddr":6442490716,"@id":"__imp_load_QueryFontAssocStatus"}
+{"/rva":40764,"/size":20,"/vaddr":6442491708,"@id":"__imp_load_SetPixelV"}
+{"/rva":23590,"/size":0,"/vaddr":6442474534,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_2_dll"}
+{"/rva":81600,"/size":0,"/vaddr":6442532544,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLB"}

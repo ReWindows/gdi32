@@ -1,0 +1,11 @@
+{"/rva":104349,"/size":0,"/vaddr":6442555293,"@id":"D3DKMTInvalidateActiveVidPn"}
+{"/rva":108180,"/size":0,"/vaddr":6442559124,"@id":"D3DKMTQueryStatistics"}
+{"/rva":108588,"/size":0,"/vaddr":6442559532,"@id":"D3DKMTRegisterVailProcess"}
+{"/rva":21004,"/size":0,"/vaddr":6442471948,"@id":"IsCreatePalettePresent"}
+{"/rva":24672,"/size":0,"/vaddr":6442475616,"@id":"IsGetCharWidthAPresent"}
+{"/rva":22828,"/size":0,"/vaddr":6442473772,"@id":"IsGetDIBitsPresent"}
+{"/rva":39376,"/size":0,"/vaddr":6442490320,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/rva":40496,"/size":12,"/vaddr":6442491440,"@id":"SetColorAdjustment"}
+{"/rva":141336,"/size":0,"/vaddr":6442592280,"@id":"__imp_NtGdiDdUnlock"}
+{"/rva":140464,"/size":0,"/vaddr":6442591408,"@id":"__imp_StrokePathImpl"}
+{"/rva":140032,"/size":0,"/vaddr":6442590976,"@id":"__imp_TextOutW"}

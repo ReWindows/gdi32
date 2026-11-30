@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":20496,"/size":16,"@id":"GetOPMInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28572,"/size":20,"@id":"__imp_load_ColorMatchToTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38140,"/size":20,"@id":"__imp_load_GetGlyphOutlineWow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42734,"/size":18,"@id":"__imp_load_GetTextExtentExPointA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15088,"/size":304,"@id":"bCreateDCW"}

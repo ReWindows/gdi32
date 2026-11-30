@@ -1,0 +1,5 @@
+{"/rva":38608,"/size":12,"/vaddr":6442489552,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/rva":142104,"/size":0,"/vaddr":6442593048,"@id":"__imp_GdiConvertEnhMetaFile"}
+{"/rva":143048,"/size":0,"/vaddr":6442593992,"@id":"__imp_GetLogColorSpaceA"}
+{"/rva":26378,"/size":18,"/vaddr":6442477322,"@id":"__imp_load_PlayMetaFile"}
+{"/rva":126296,"/size":0,"/vaddr":6442577240,"@id":"ftsWordBreak"}

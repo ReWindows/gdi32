@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":39856,"/size":12,"@id":"RemoveFontResourceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52096,"/size":64,"@id":"UnrealizeObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34524,"/size":20,"@id":"__imp_load_GdiConvertPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42050,"/size":18,"@id":"__imp_load_PolylineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40316,"/size":20,"@id":"__imp_load_SetArcDirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19796,"/size":220,"@id":"__security_init_cookie"}

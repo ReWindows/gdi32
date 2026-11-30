@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":21004,"/size":84,"@id":"IsCreatePalettePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24672,"/size":84,"@id":"IsGetCharWidthAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39376,"/size":12,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40496,"/size":12,"@id":"SetColorAdjustment"}

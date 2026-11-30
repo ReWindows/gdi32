@@ -1,0 +1,10 @@
+{"/rva":58328,"/size":0,"/vaddr":6442509272,"@id":"??_C@_1DC@DBDLIHED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":11952,"/size":160,"/vaddr":6442462896,"@id":"BitBltStub"}
+{"/rva":107964,"/size":0,"/vaddr":6442558908,"@id":"D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/rva":38768,"/size":12,"/vaddr":6442489712,"@id":"GetStretchBltMode"}
+{"/rva":41468,"/size":0,"/vaddr":6442492412,"@id":"IsAnimatePalettePresent"}
+{"/rva":140360,"/size":0,"/vaddr":6442591304,"@id":"__imp_FrameRgn"}
+{"/rva":143168,"/size":0,"/vaddr":6442594112,"@id":"__imp_GetStringBitmapA"}
+{"/rva":141368,"/size":0,"/vaddr":6442592312,"@id":"__imp_NtGdiDdGetDriverState"}
+{"/rva":144024,"/size":0,"/vaddr":6442594968,"@id":"__imp_PolylineToImpl"}
+{"/rva":63752,"/size":0,"/vaddr":6442514696,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLN"}

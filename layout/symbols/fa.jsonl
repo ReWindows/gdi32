@@ -1,0 +1,13 @@
+{"/rva":100880,"/size":0,"/vaddr":6442551824,"@id":"D3DKMTDestroyContext"}
+{"/rva":49872,"/size":112,"/vaddr":6442500816,"@id":"GetTextExtentPointIStub"}
+{"/rva":22560,"/size":12,"/vaddr":6442473504,"@id":"OffsetWindowOrgEx"}
+{"/rva":122854,"/size":0,"/vaddr":6442573798,"@id":"ScriptGetProperties"}
+{"/rva":140728,"/size":0,"/vaddr":6442591672,"@id":"__imp_CopyMetaFileW"}
+{"/rva":141872,"/size":0,"/vaddr":6442592816,"@id":"__imp_EnumICMProfilesW"}
+{"/rva":142856,"/size":0,"/vaddr":6442593800,"@id":"__imp_GetCharWidthI"}
+{"/rva":142936,"/size":0,"/vaddr":6442593880,"@id":"__imp_GetEUDCTimeStamp"}
+{"/rva":34300,"/size":20,"/vaddr":6442485244,"@id":"__imp_load_GdiConvertBitmap"}
+{"/rva":28316,"/size":20,"/vaddr":6442479260,"@id":"__imp_load_NtGdiCLIPOBJ_cEnumStart"}
+{"/rva":59376,"/size":0,"/vaddr":6442510320,"@id":"__sz_ext_ms_win_gdi_metafile_l1_1_1_dll"}
+{"/rva":139840,"/size":0,"/vaddr":6442590784,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLA"}
+{"/rva":144256,"/size":0,"/vaddr":6442595200,"@id":"ext-ms-win-gdi-metafile-l1-1-1_NULL_THUNK_DATA_DLA"}

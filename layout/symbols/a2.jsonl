@@ -1,0 +1,11 @@
+{"/rva":110781,"/size":0,"/vaddr":6442561725,"@id":"D3DKMTShareObjects"}
+{"/rva":35184,"/size":12,"/vaddr":6442486128,"@id":"GdiEntry14"}
+{"/rva":15808,"/size":80,"/vaddr":6442466752,"@id":"SetBitmapBitsStub"}
+{"/rva":52096,"/size":64,"/vaddr":6442503040,"@id":"UnrealizeObjectStub"}
+{"/rva":63124,"/size":0,"/vaddr":6442514068,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_1_dll"}
+{"/rva":141824,"/size":0,"/vaddr":6442592768,"@id":"__imp_EngUnicodeToMultiByteN"}
+{"/rva":142016,"/size":0,"/vaddr":6442592960,"@id":"__imp_GdiAddGlsBounds"}
+{"/rva":139984,"/size":0,"/vaddr":6442590928,"@id":"__imp_GetOutlineTextMetricsW"}
+{"/rva":143696,"/size":0,"/vaddr":6442594640,"@id":"__imp_SetVirtualResolution"}
+{"/rva":35036,"/size":20,"/vaddr":6442485980,"@id":"__imp_load_GdiEntry1"}
+{"/rva":33692,"/size":20,"/vaddr":6442484636,"@id":"__imp_load_NtGdiFONTOBJ_cGetGlyphs"}

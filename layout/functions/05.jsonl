@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32272,"/size":12,"@id":"EngCreateDeviceSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38224,"/size":12,"@id":"GetHFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40240,"/size":12,"@id":"SelectBrushLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28732,"/size":20,"@id":"__imp_load_CopyMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27036,"/size":20,"@id":"__imp_load_DwmHLSurfGetDirtyRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33724,"/size":20,"@id":"__imp_load_NtGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42266,"/size":18,"@id":"__imp_load_SetStretchBltModeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41392,"/size":12,"@id":"bMakePathNameW"}

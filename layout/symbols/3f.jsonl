@@ -1,0 +1,12 @@
+{"/rva":20496,"/size":0,"/vaddr":6442471440,"@id":"GetOPMInformation"}
+{"/rva":24756,"/size":0,"/vaddr":6442475700,"@id":"IsGetTextExtentPoint32WPresent"}
+{"/rva":121865,"/size":0,"/vaddr":6442572809,"@id":"ScriptApplyLogicalWidth"}
+{"/rva":13088,"/size":96,"/vaddr":6442464032,"@id":"TranslateCharsetInfoStub"}
+{"/rva":41168,"/size":12,"/vaddr":6442492112,"@id":"XFORMOBJ_bApplyXform"}
+{"/rva":142832,"/size":0,"/vaddr":6442593776,"@id":"__imp_GetCharWidth32W"}
+{"/rva":143984,"/size":0,"/vaddr":6442594928,"@id":"__imp_GetFontDataImpl"}
+{"/rva":28572,"/size":20,"/vaddr":6442479516,"@id":"__imp_load_ColorMatchToTarget"}
+{"/rva":38140,"/size":20,"/vaddr":6442489084,"@id":"__imp_load_GetGlyphOutlineWow"}
+{"/rva":42734,"/size":18,"/vaddr":6442493678,"@id":"__imp_load_GetTextExtentExPointA"}
+{"/rva":26648,"/size":0,"/vaddr":6442477592,"@id":"__tailMerge_ext_ms_win_gdi_print_l1_1_0_dll"}
+{"/rva":15088,"/size":304,"/vaddr":6442466032,"@id":"bCreateDCW"}

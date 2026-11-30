@@ -1,0 +1,15 @@
+{"/rva":108928,"/size":0,"/vaddr":6442559872,"@id":"D3DKMTRemoveSurfaceFromSwapChain"}
+{"/rva":17056,"/size":64,"/vaddr":6442468000,"@id":"GetCurrentDpiInfo"}
+{"/rva":29872,"/size":12,"/vaddr":6442480816,"@id":"NtGdiDdBeginMoCompFrame"}
+{"/rva":11872,"/size":80,"/vaddr":6442462816,"@id":"SetTextAlign"}
+{"/rva":140712,"/size":0,"/vaddr":6442591656,"@id":"__imp_CopyEnhMetaFileW"}
+{"/rva":142352,"/size":0,"/vaddr":6442593296,"@id":"__imp_GdiFixUpHandle"}
+{"/rva":142784,"/size":0,"/vaddr":6442593728,"@id":"__imp_GetBrushAttributes"}
+{"/rva":140880,"/size":0,"/vaddr":6442591824,"@id":"__imp_NtGdiDDCCIGetCapabilitiesString"}
+{"/rva":141472,"/size":0,"/vaddr":6442592416,"@id":"__imp_NtGdiEndGdiRendering"}
+{"/rva":141560,"/size":0,"/vaddr":6442592504,"@id":"__imp_NtGdiEngCreateDeviceSurface"}
+{"/rva":141968,"/size":0,"/vaddr":6442592912,"@id":"__imp_NtGdiFONTOBJ_vGetInfo"}
+{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"__imp__wcsicmp"}
+{"/rva":36860,"/size":20,"/vaddr":6442487804,"@id":"__imp_load_GdiStartDocEMF"}
+{"/rva":21208,"/size":18,"/vaddr":6442472152,"@id":"__imp_load_GetObjectA"}
+{"/rva":6192,"/size":128,"/vaddr":6442457136,"@id":"iRectRelation"}

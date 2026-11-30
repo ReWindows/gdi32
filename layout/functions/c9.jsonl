@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":12400,"/size":64,"@id":"SetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20992,"/size":12,"@id":"SetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34140,"/size":20,"@id":"__imp_load_GdiAddInitialFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24236,"/size":20,"@id":"__imp_load_GetFontRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40604,"/size":20,"@id":"__imp_load_SetICMProfileA"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":36752,"/size":12,"@id":"GdiSetAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39472,"/size":12,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51920,"/size":64,"@id":"StrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36828,"/size":20,"@id":"__imp_load_GdiSetServerAttr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37084,"/size":20,"@id":"__imp_load_GetAspectRatioFilterEx"}

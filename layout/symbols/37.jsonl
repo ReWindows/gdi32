@@ -1,0 +1,7 @@
+{"/rva":28688,"/size":12,"/vaddr":6442479632,"@id":"CopyEnhMetaFileW"}
+{"/rva":46672,"/size":96,"/vaddr":6442497616,"@id":"CreateScalableFontResourceW"}
+{"/rva":41468,"/size":0,"/vaddr":6442492412,"@id":"IsGetTextExtentPointAPresent"}
+{"/rva":139336,"/size":0,"/vaddr":6442590280,"@id":"__imp_GetStockObject"}
+{"/rva":54080,"/size":0,"/vaddr":6442505024,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":30588,"/size":20,"/vaddr":6442481532,"@id":"__imp_load_NtGdiDdGetDriverInfo"}
+{"/rva":59792,"/size":0,"/vaddr":6442510736,"@id":"__sz_ext_ms_win_gdi_private_l1_1_0_dll"}

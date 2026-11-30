@@ -1,0 +1,7 @@
+{"/rva":12288,"/size":112,"/vaddr":6442463232,"@id":"PatBltStub"}
+{"/rva":39568,"/size":12,"/vaddr":6442490512,"@id":"PlayEnhMetaFileRecord"}
+{"/rva":51264,"/size":0,"/vaddr":6442502208,"@id":"RoundRect"}
+{"/rva":141464,"/size":0,"/vaddr":6442592408,"@id":"__imp_EndFormPage"}
+{"/rva":142312,"/size":0,"/vaddr":6442593256,"@id":"__imp_GdiEntry5"}
+{"/rva":143432,"/size":0,"/vaddr":6442594376,"@id":"__imp_RemoveFontResourceExW"}
+{"/rva":36348,"/size":20,"/vaddr":6442487292,"@id":"__imp_load_GdiPlayEMF"}

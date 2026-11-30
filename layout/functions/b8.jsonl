@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28720,"/size":12,"@id":"CopyMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37904,"/size":12,"@id":"GetEUDCTimeStampExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38256,"/size":12,"@id":"GetICMProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39024,"/size":12,"@id":"GetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39440,"/size":12,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40880,"/size":12,"@id":"SetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33404,"/size":20,"@id":"__imp_load_EnumFontFamiliesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21244,"/size":18,"@id":"__imp_load_GetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38812,"/size":20,"@id":"__imp_load_NtGdiGetStringBitmapW"}

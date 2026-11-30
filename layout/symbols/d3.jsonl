@@ -1,0 +1,11 @@
+{"/rva":46432,"/size":0,"/vaddr":6442497376,"@id":"CreateMetaFileA"}
+{"/rva":101446,"/size":0,"/vaddr":6442552390,"@id":"D3DKMTDestroyProtectedSession"}
+{"/rva":40016,"/size":12,"/vaddr":6442490960,"@id":"STROBJ_bGetAdvanceWidths"}
+{"/rva":12112,"/size":80,"/vaddr":6442463056,"@id":"SetTextColor"}
+{"/rva":139928,"/size":0,"/vaddr":6442590872,"@id":"__imp_CreateFontIndirectA"}
+{"/rva":143904,"/size":0,"/vaddr":6442594848,"@id":"__imp_EndPageImpl"}
+{"/rva":144248,"/size":0,"/vaddr":6442595192,"@id":"__imp_GetEnhMetaFileHeader"}
+{"/rva":141144,"/size":0,"/vaddr":6442592088,"@id":"__imp_NtGdiDdGetDriverInfo"}
+{"/rva":143632,"/size":0,"/vaddr":6442594576,"@id":"__imp_SetICMProfileW"}
+{"/rva":40380,"/size":20,"/vaddr":6442491324,"@id":"__imp_load_SetBitmapDimensionEx"}
+{"/rva":81784,"/size":0,"/vaddr":6442532728,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLB"}

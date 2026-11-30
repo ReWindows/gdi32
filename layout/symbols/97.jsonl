@@ -1,0 +1,8 @@
+{"/rva":102087,"/size":0,"/vaddr":6442553031,"@id":"D3DKMTEscape"}
+{"/rva":30672,"/size":0,"/vaddr":6442481616,"@id":"DdEntry33"}
+{"/rva":31920,"/size":0,"/vaddr":6442482864,"@id":"EndGdiRendering"}
+{"/rva":141760,"/size":0,"/vaddr":6442592704,"@id":"__imp_EngQueryLocalTime"}
+{"/rva":142600,"/size":0,"/vaddr":6442593544,"@id":"__imp_GdiPrinterThunk"}
+{"/rva":140264,"/size":0,"/vaddr":6442591208,"@id":"__imp_InvertRgn"}
+{"/rva":25477,"/size":27,"/vaddr":6442476421,"@id":"__imp_load_CreateMetaFileW"}
+{"/rva":23948,"/size":20,"/vaddr":6442474892,"@id":"__imp_load_GetCharABCWidthsW"}

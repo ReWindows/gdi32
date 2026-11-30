@@ -1,0 +1,5 @@
+{"/rva":41468,"/size":0,"/vaddr":6442492412,"@id":"IsRestoreDCImplPresent"}
+{"/rva":21004,"/size":84,"/vaddr":6442471948,"@id":"IsSelectPalettePresent"}
+{"/rva":139680,"/size":0,"/vaddr":6442590624,"@id":"__imp_CreatePen"}
+{"/rva":143392,"/size":0,"/vaddr":6442594336,"@id":"__imp_PolyTextOutA"}
+{"/rva":21316,"/size":18,"/vaddr":6442472260,"@id":"__imp_load_SelectPalette"}

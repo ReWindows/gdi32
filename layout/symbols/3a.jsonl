@@ -1,0 +1,12 @@
+{"/rva":104857,"/size":0,"/vaddr":6442555801,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":111079,"/size":0,"/vaddr":6442562023,"@id":"D3DKMTSignalSynchronizationObject2"}
+{"/rva":20400,"/size":0,"/vaddr":6442471344,"@id":"DestroyOPMProtectedOutput"}
+{"/rva":31728,"/size":0,"/vaddr":6442482672,"@id":"DestroyPhysicalMonitorInternal"}
+{"/rva":120510,"/size":0,"/vaddr":6442571454,"@id":"LpkPSMTextOut"}
+{"/rva":141384,"/size":0,"/vaddr":6442592328,"@id":"__imp_NtGdiDdAlphaBlt"}
+{"/rva":143568,"/size":0,"/vaddr":6442594512,"@id":"__imp_SetBitmapDimensionEx"}
+{"/rva":29308,"/size":20,"/vaddr":6442480252,"@id":"__imp_load_CreateScalableFontResourceA"}
+{"/rva":41888,"/size":18,"/vaddr":6442492832,"@id":"__imp_load_ExtTextOutWImpl"}
+{"/rva":22213,"/size":27,"/vaddr":6442473157,"@id":"__imp_load_GdiGradientFill"}
+{"/rva":29628,"/size":20,"/vaddr":6442480572,"@id":"__imp_load_NtGdiDDCCIGetVCPFeature"}
+{"/rva":26360,"/size":18,"/vaddr":6442477304,"@id":"__imp_load_PlayEnhMetaFile"}

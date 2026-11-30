@@ -1,0 +1,4 @@
+{"/rva":13920,"/size":0,"/vaddr":6442464864,"@id":"CreateBitmap"}
+{"/rva":63316,"/size":0,"/vaddr":6442514260,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_print_l1_1_0_dll"}
+{"/rva":25669,"/size":27,"/vaddr":6442476613,"@id":"__imp_load_GetEnhMetaFilePaletteEntries"}
+{"/rva":42860,"/size":18,"/vaddr":6442493804,"@id":"__imp_load_PolyPolygon"}

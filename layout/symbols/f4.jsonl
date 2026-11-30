@@ -1,0 +1,11 @@
+{"/rva":111819,"/size":0,"/vaddr":6442562763,"@id":"D3DKMTTrimProcessCommitment"}
+{"/rva":29648,"/size":0,"/vaddr":6442480592,"@id":"DDCCIGetVCPFeature"}
+{"/rva":38320,"/size":12,"/vaddr":6442489264,"@id":"GetLogColorSpaceA"}
+{"/rva":40400,"/size":12,"/vaddr":6442491344,"@id":"SetBitmapDimensionEx"}
+{"/rva":15952,"/size":0,"/vaddr":6442466896,"@id":"StretchBlt"}
+{"/rva":140696,"/size":0,"/vaddr":6442591640,"@id":"__imp_CombineTransform"}
+{"/rva":143912,"/size":0,"/vaddr":6442594856,"@id":"__imp_EndPathImpl"}
+{"/rva":142464,"/size":0,"/vaddr":6442593408,"@id":"__imp_NtGdiGetSpoolMessage"}
+{"/rva":144288,"/size":0,"/vaddr":6442595232,"@id":"__imp_PlayMetaFile"}
+{"/rva":35740,"/size":20,"/vaddr":6442486684,"@id":"__imp_load_GdiGetDevmodeForPage"}
+{"/rva":32028,"/size":20,"/vaddr":6442482972,"@id":"__imp_load_NtGdiEngBitBlt"}

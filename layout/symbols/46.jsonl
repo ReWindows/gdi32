@@ -1,0 +1,12 @@
+{"/rva":28080,"/size":12,"/vaddr":6442479024,"@id":"AnyLinkedFonts"}
+{"/rva":46496,"/size":0,"/vaddr":6442497440,"@id":"CreatePenIndirect"}
+{"/rva":122529,"/size":0,"/vaddr":6442573473,"@id":"ScriptGetFontProperties"}
+{"/rva":144416,"/size":0,"/vaddr":6442595360,"@id":"__imp_DwmHLsurfSetPresentFlags"}
+{"/rva":142552,"/size":0,"/vaddr":6442593496,"@id":"__imp_GdiPlayDCScript"}
+{"/rva":143992,"/size":0,"/vaddr":6442594936,"@id":"__imp_LineToImpl"}
+{"/rva":139904,"/size":0,"/vaddr":6442590848,"@id":"__imp_TranslateCharsetInfo"}
+{"/rva":26216,"/size":18,"/vaddr":6442477160,"@id":"__imp_load_CreateMetaFileA"}
+{"/rva":26252,"/size":18,"/vaddr":6442477196,"@id":"__imp_load_DeleteMetaFile"}
+{"/rva":41180,"/size":20,"/vaddr":6442492124,"@id":"__imp_load_NtGdiXFORMOBJ_iGetXform"}
+{"/rva":22572,"/size":20,"/vaddr":6442473516,"@id":"__imp_load_PlgBlt"}
+{"/rva":132968,"/size":0,"/vaddr":6442583912,"@id":"ghICM"}

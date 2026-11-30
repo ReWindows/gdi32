@@ -1,0 +1,16 @@
+{"/rva":29168,"/size":12,"/vaddr":6442480112,"@id":"CreateEllipticRgn"}
+{"/rva":30608,"/size":0,"/vaddr":6442481552,"@id":"DdEntry31"}
+{"/rva":32880,"/size":0,"/vaddr":6442483824,"@id":"EngMarkBandingSurface"}
+{"/rva":33232,"/size":0,"/vaddr":6442484176,"@id":"EngStrokePath"}
+{"/rva":35568,"/size":0,"/vaddr":6442486512,"@id":"GdiFullscreenControl"}
+{"/rva":14208,"/size":0,"/vaddr":6442465152,"@id":"GetDIBits"}
+{"/rva":120100,"/size":0,"/vaddr":6442571044,"@id":"LpkDrawTextEx"}
+{"/rva":20416,"/size":16,"/vaddr":6442471360,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
+{"/rva":39088,"/size":12,"/vaddr":6442490032,"@id":"NtGdiHT_Get8BPPMaskPalette"}
+{"/rva":141568,"/size":0,"/vaddr":6442592512,"@id":"__imp_NtGdiEngCreatePalette"}
+{"/rva":142360,"/size":0,"/vaddr":6442593304,"@id":"__imp_NtGdiFullscreenControl"}
+{"/rva":143600,"/size":0,"/vaddr":6442594544,"@id":"__imp_SetColorSpace"}
+{"/rva":143800,"/size":0,"/vaddr":6442594744,"@id":"__imp_XLATEOBJ_piVector"}
+{"/rva":37724,"/size":20,"/vaddr":6442488668,"@id":"__imp_load_GetDCDpiScaleValue"}
+{"/rva":38684,"/size":20,"/vaddr":6442489628,"@id":"__imp_load_GetPolyFillMode"}
+{"/rva":53888,"/size":0,"/vaddr":6442504832,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

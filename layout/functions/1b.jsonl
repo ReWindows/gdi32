@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32816,"/size":12,"@id":"EngLoadModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36880,"/size":12,"@id":"GdiStartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40368,"/size":12,"@id":"SetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35868,"/size":20,"@id":"__imp_load_GdiGetPageCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25068,"/size":18,"@id":"__imp_load_GetKerningPairsA"}

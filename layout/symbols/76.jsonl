@@ -1,0 +1,7 @@
+{"/rva":14704,"/size":144,"/vaddr":6442465648,"@id":"Gdi32DllInitialize"}
+{"/rva":36656,"/size":12,"/vaddr":6442487600,"@id":"GdiRealizationInfo"}
+{"/rva":30608,"/size":12,"/vaddr":6442481552,"@id":"NtGdiDdGetDriverInfo"}
+{"/rva":142184,"/size":0,"/vaddr":6442593128,"@id":"__imp_GdiDeleteLocalDC"}
+{"/rva":142792,"/size":0,"/vaddr":6442593736,"@id":"__imp_GetCharABCWidthsA"}
+{"/rva":144264,"/size":0,"/vaddr":6442595208,"@id":"__imp_GetEnhMetaFilePaletteEntries"}
+{"/rva":27628,"/size":18,"/vaddr":6442478572,"@id":"__imp_load_GetClipRgn"}

@@ -1,0 +1,13 @@
+{"/rva":17296,"/size":0,"/vaddr":6442468240,"@id":"CreatePatternBrush"}
+{"/rva":16720,"/size":0,"/vaddr":6442467664,"@id":"CreateRoundRectRgn"}
+{"/rva":22828,"/size":0,"/vaddr":6442473772,"@id":"IsCreateDIBSectionPresent"}
+{"/rva":41468,"/size":0,"/vaddr":6442492412,"@id":"IsCreateFontIndirectWImplPresent"}
+{"/rva":16480,"/size":0,"/vaddr":6442467424,"@id":"SelectPalette"}
+{"/rva":132980,"/size":0,"/vaddr":6442583924,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUmgtwrUxorvmgUyzhvUmzgrevUlyquivUznwGEUkivxlnkOlyq@gdi32"}
+{"/rva":142904,"/size":0,"/vaddr":6442593848,"@id":"__imp_GetDCDpiScaleValue"}
+{"/rva":29493,"/size":27,"/vaddr":6442480437,"@id":"__imp_load_CreateSessionMappedDIBSection"}
+{"/rva":27068,"/size":20,"/vaddr":6442478012,"@id":"__imp_load_DwmHLSurfOpenCompositorRef"}
+{"/rva":36252,"/size":20,"/vaddr":6442487196,"@id":"__imp_load_GdiIsUMPDSandboxingEnabled"}
+{"/rva":36540,"/size":20,"/vaddr":6442487484,"@id":"__imp_load_GdiProcessSetup"}
+{"/rva":82544,"/size":0,"/vaddr":6442533488,"@id":"ext-ms-win-gdi-metafile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":144344,"/size":0,"/vaddr":6442595288,"@id":"ext-ms-win-gdi-path-l1-1-0_NULL_THUNK_DATA_DLA"}

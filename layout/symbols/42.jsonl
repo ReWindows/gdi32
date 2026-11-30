@@ -1,0 +1,10 @@
+{"/rva":45968,"/size":64,"/vaddr":6442496912,"@id":"CreateEllipticRgnIndirectStub"}
+{"/rva":31344,"/size":0,"/vaddr":6442482288,"@id":"DdEntry52"}
+{"/rva":17360,"/size":32,"/vaddr":6442468304,"@id":"GdiSetLastError"}
+{"/rva":20416,"/size":0,"/vaddr":6442471360,"@id":"GetCOPPCompatibleOPMInformation"}
+{"/rva":25928,"/size":0,"/vaddr":6442476872,"@id":"IsCloseEnhMetaFilePresent"}
+{"/rva":123906,"/size":0,"/vaddr":6442574850,"@id":"ScriptStringGetLogicalWidths"}
+{"/rva":40848,"/size":12,"/vaddr":6442491792,"@id":"SetSystemPaletteUse"}
+{"/rva":18880,"/size":64,"/vaddr":6442469824,"@id":"StartPage"}
+{"/rva":143728,"/size":0,"/vaddr":6442594672,"@id":"__imp_UnloadNetworkFonts"}
+{"/rva":144464,"/size":0,"/vaddr":6442595408,"@id":"ext-ms-win-gdi-wcs-l1-1-0_NULL_THUNK_DATA_DLA"}

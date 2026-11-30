@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":33136,"/size":12,"@id":"EngStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47968,"/size":112,"@id":"FrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37200,"/size":12,"@id":"GetBitmapDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38608,"/size":12,"@id":"GetPhysicalMonitorDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20901,"/size":27,"@id":"__imp_load_GetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32188,"/size":20,"@id":"__imp_load_NtGdiEngCreateClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42302,"/size":18,"@id":"__imp_load_StartDocWImpl"}
