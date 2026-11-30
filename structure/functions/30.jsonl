@@ -1,3 +1,4 @@
 {"@id":"GetCurrentDpiInfo","symbol_ids":["GetCurrentDpiInfo"]}
-{"@id":"SetTextAlign","symbol_ids":["SetTextAlign","SetTextAlign_Forwarder"]}
+{"@id":"SetTextAlign","symbol_ids":["SetTextAlign"]}
+{"@id":"__imp_load_GdiStartDocEMF","symbol_ids":["__imp_load_GdiStartDocEMF"]}
 {"@id":"__imp_load_GetObjectA","symbol_ids":["__imp_load_GetObjectA"]}

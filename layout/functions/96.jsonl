@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30704,"/size":128,"@id":"CombineRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72844,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8400,"/size":1072,"@id":"CombineRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36432,"/size":16,"@id":"EngCheckAbort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52044,"/size":20,"@id":"__imp_load_GdiPrinterThunk"}

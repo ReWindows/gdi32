@@ -1,2 +1,6 @@
-{"@id":"GetMapMode","symbol_ids":["GetMapMode","GetMapMode_Forwarder"]}
-{"@id":"GetRegionData","symbol_ids":["GetRegionData","GetRegionData_Forwarder"]}
+{"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z","symbol_ids":["?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"]}
+{"@id":"EngQueryLocalTime","symbol_ids":["EngQueryLocalTime"]}
+{"@id":"GetMapMode","symbol_ids":["GetMapMode"]}
+{"@id":"GetRegionData","symbol_ids":["GetRegionData"]}
+{"@id":"__imp_load_FillPathImpl","symbol_ids":["__imp_load_FillPathImpl"]}
+{"@id":"__imp_load_GdiEntry5","symbol_ids":["__imp_load_GdiEntry5"]}
