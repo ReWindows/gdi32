@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":606444,"/size":284,"@id":"MF_AnyClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360416,"/size":32,"@id":"NtUserInternalGetWindowIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361440,"/size":32,"@id":"NtUserQueryBSDRWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362016,"/size":32,"@id":"NtUserRegisterShellPTPListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271644,"/size":1172,"@id":"hdcCreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606252,"/size":284,"@id":"MF_AnyClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362448,"/size":32,"@id":"NtUserInternalGetWindowIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363472,"/size":32,"@id":"NtUserQueryBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364048,"/size":32,"@id":"NtUserRegisterShellPTPListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271852,"/size":1172,"@id":"hdcCreateDCW"}
