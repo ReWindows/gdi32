@@ -1,4 +1,11 @@
-{"/rva":5456,"/size":0,"/vaddr":6442456400,"@id":"CreateDCW"}
-{"/rva":105128,"/size":0,"/vaddr":6442556072,"@id":"HotPatchSpareGlobal11"}
-{"/rva":63524,"/size":0,"/vaddr":6442514468,"@id":"IsGetRgnBoxPresent"}
-{"/rva":58664,"/size":18,"/vaddr":6442509608,"@id":"__imp_load_SetMapMode"}
+{"/rva":5200,"/size":128,"/vaddr":6442456144,"@id":"CreateDCW"}
+{"/rva":115133,"/size":0,"/vaddr":6442566077,"@id":"D3DKMTGetCachedHybridQueryValue"}
+{"/rva":25648,"/size":0,"/vaddr":6442476592,"@id":"GdiQueryFonts"}
+{"/rva":149696,"/size":0,"/vaddr":6442600640,"@id":"HotPatchSpareGlobal11"}
+{"/rva":35808,"/size":12,"/vaddr":6442486752,"@id":"NtGdiDdGetDC"}
+{"/rva":161064,"/size":0,"/vaddr":6442612008,"@id":"__imp_AnyLinkedFonts"}
+{"/rva":162816,"/size":0,"/vaddr":6442613760,"@id":"__imp_GetAspectRatioFilterEx"}
+{"/rva":161512,"/size":0,"/vaddr":6442612456,"@id":"__imp_NtGdiDdGetDxHandle"}
+{"/rva":67184,"/size":0,"/vaddr":6442518128,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
+{"/rva":28796,"/size":18,"/vaddr":6442479740,"@id":"__imp_load_SetMapMode"}
+{"/rva":6384,"/size":368,"/vaddr":6442457328,"@id":"hGetPEBHandle"}

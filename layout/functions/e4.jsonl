@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37632,"/size":240,"@id":"GetTextAlign"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59348,"/size":18,"@id":"__imp_load_CreateBitmapIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58489,"/size":18,"@id":"__imp_load_DPtoLP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57518,"/size":18,"@id":"__imp_load_GetSystemPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35232,"/size":12,"@id":"DdEntry14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20528,"/size":64,"@id":"GetTextAlign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57168,"/size":112,"@id":"GetTextExtentPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26128,"/size":16,"@id":"NtGdiScaleValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44128,"/size":12,"@id":"SetICMProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28850,"/size":18,"@id":"__imp_load_CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29102,"/size":18,"@id":"__imp_load_DPtoLP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26926,"/size":18,"@id":"__imp_load_GetSystemPaletteEntries"}
