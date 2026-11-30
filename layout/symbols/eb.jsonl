@@ -4,7 +4,7 @@
 {"/rva":323328,"/size":48,"/vaddr":6442774272,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":104704,"/size":96,"/vaddr":6442555648,"@id":"?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
 {"/rva":1464776,"/size":0,"/vaddr":6443915720,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/rva":1354528,"/size":0,"/vaddr":6443805472,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
+{"/rva":1354464,"/size":0,"/vaddr":6443805408,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
 {"/rva":588840,"/size":296,"/vaddr":6443039784,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
 {"/rva":130032,"/size":44,"/vaddr":6442580976,"@id":"CreateDIBSection"}
 {"/rva":339168,"/size":0,"/vaddr":6442790112,"@id":"D3DKMTOutputDuplGetPointerShapeData"}

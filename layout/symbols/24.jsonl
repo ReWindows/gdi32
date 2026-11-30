@@ -5,8 +5,8 @@
 {"/rva":611360,"/size":64,"/vaddr":6443062304,"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":321456,"/size":104,"/vaddr":6442772400,"@id":"?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":624816,"/size":544,"/vaddr":6443075760,"@id":"?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1357984,"/size":0,"/vaddr":6443808928,"@id":"?gidBmpHebrewLigature@@3QBGB"}
-{"/rva":1352752,"/size":0,"/vaddr":6443803696,"@id":"?s_HebrewPresentCharClass@ShapingLibraryInternal@@3QBEB"}
+{"/rva":1357920,"/size":0,"/vaddr":6443808864,"@id":"?gidBmpHebrewLigature@@3QBGB"}
+{"/rva":1374496,"/size":0,"/vaddr":6443825440,"@id":"?s_HebrewPresentCharClass@ShapingLibraryInternal@@3QBEB"}
 {"/rva":453728,"/size":16,"/vaddr":6442904672,"@id":"CombineTransform"}
 {"/rva":527664,"/size":32,"/vaddr":6442978608,"@id":"CreateHatchBrush"}
 {"/rva":339088,"/size":0,"/vaddr":6442790032,"@id":"D3DKMTOpenSyncObjectFromNtHandle2"}

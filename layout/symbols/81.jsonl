@@ -6,7 +6,7 @@
 {"/rva":754316,"/size":300,"/vaddr":6443205260,"@id":"?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/rva":675580,"/size":116,"/vaddr":6443126524,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
 {"/rva":622096,"/size":96,"/vaddr":6443073040,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1352752,"/size":0,"/vaddr":6443803696,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
+{"/rva":1374496,"/size":0,"/vaddr":6443825440,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
 {"/rva":151520,"/size":128,"/vaddr":6442602464,"@id":"GetLayout"}
 {"/procedure_size":973,"/rva":8784,"/size":973,"/vaddr":6442459728,"@id":"IndicEngineGetGlyphPositions"}
 {"/rva":521756,"/size":692,"/vaddr":6442972700,"@id":"MF16_RecordDIBits"}
