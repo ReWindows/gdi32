@@ -1,5 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7744,"/size":96,"@id":"CreateCompatibleBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5168,"/size":112,"@id":"CreateDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26992,"/size":16,"@id":"CreateDIBPatternBrushPt#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31760,"/size":16,"@id":"GetKerningPairsW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23322,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68896,"/size":64,"@id":"AddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13792,"/size":80,"@id":"CreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14512,"/size":112,"@id":"CreateDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28752,"/size":16,"@id":"D3DKMTCreateSynchronizationObject2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29376,"/size":16,"@id":"D3DKMTMapGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35872,"/size":16,"@id":"DdEntry34"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38320,"/size":16,"@id":"EngCreateClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8336,"/size":624,"@id":"InternalDeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49552,"/size":16,"@id":"NtGdiBeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37664,"/size":32,"@id":"__imp_load_EndDocImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40544,"/size":32,"@id":"__imp_load_ExtFloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42656,"/size":32,"@id":"__imp_load_GdiEntry11"}

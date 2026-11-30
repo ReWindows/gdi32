@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28048,"/size":16,"@id":"SetGraphicsMode#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32752,"/size":16,"@id":"ClearBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48640,"/size":16,"@id":"LineDDA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53056,"/size":16,"@id":"NtGdiFillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74480,"/size":64,"@id":"RemoveFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32096,"/size":32,"@id":"__imp_load_ArcTo"}

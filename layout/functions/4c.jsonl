@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24656,"/size":16,"@id":"CreateICW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34192,"/size":16,"@id":"EndGdiRendering#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27584,"/size":32,"@id":"__imp_load_GetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23440,"/size":400,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39952,"/size":16,"@id":"EngTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44416,"/size":16,"@id":"GdiPlayDCScript"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51136,"/size":16,"@id":"NtGdiDeleteColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61360,"/size":16,"@id":"QueryFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22000,"/size":32,"@id":"__imp_load_GetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51248,"/size":32,"@id":"__imp_load_NtGdiDoPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62816,"/size":32,"@id":"__imp_load_SetMiterLimitImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19600,"/size":336,"@id":"__report_gsfailure"}

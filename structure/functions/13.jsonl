@@ -1,2 +1,7 @@
-{"@id":"RemoveFontMemResourceEx","symbol_ids":["RemoveFontMemResourceEx","RemoveFontMemResourceEx_Forwarder"]}
+{"@id":"DdEntry22","symbol_ids":["DdEntry22","NtGdiDdDestroyMoComp"]}
+{"@id":"GdiIsScreenDC","symbol_ids":["GdiIsScreenDC"]}
+{"@id":"GetGraphicsMode","symbol_ids":["GetGraphicsMode"]}
+{"@id":"NtGdiSetBitmapDimension","symbol_ids":["NtGdiSetBitmapDimension"]}
+{"@id":"RemoveFontMemResourceEx","symbol_ids":["RemoveFontMemResourceEx"]}
 {"@id":"__imp_load_GetWorldTransform","symbol_ids":["__imp_load_GetWorldTransform"]}
+{"@id":"__imp_load_NtGdiDdUnlockD3D","symbol_ids":["__imp_load_NtGdiDdUnlockD3D"]}

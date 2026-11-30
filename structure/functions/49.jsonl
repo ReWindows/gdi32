@@ -1,4 +1,14 @@
-{"@id":"GetClipRgn","symbol_ids":["GetClipRgn","GetClipRgn_Forwarder"]}
-{"@id":"GetFontUnicodeRanges","symbol_ids":["GetFontUnicodeRanges","GetFontUnicodeRanges_Forwarder"]}
-{"@id":"PlayMetaFile#1","symbol_ids":["PlayMetaFile"]}
+{"@id":"EngFillPath","symbol_ids":["EngFillPath","NtGdiEngFillPath"]}
+{"@id":"FONTOBJ_pxoGetXform","symbol_ids":["FONTOBJ_pxoGetXform","NtGdiFONTOBJ_pxoGetXform"]}
+{"@id":"GetClipRgn","symbol_ids":["GetClipRgn","GetClipRgnStub"]}
+{"@id":"GetFontUnicodeRanges","symbol_ids":["GetFontUnicodeRanges","NtGdiGetFontUnicodeRanges"]}
+{"@id":"NtGdiExtGetObjectW","symbol_ids":["NtGdiExtGetObjectW"]}
+{"@id":"NtGdiLineTo","symbol_ids":["NtGdiLineTo"]}
+{"@id":"__imp_load_CreatePenIndirect","symbol_ids":["__imp_load_CreatePenIndirect"]}
+{"@id":"__imp_load_EngMultiByteToUnicodeN","symbol_ids":["__imp_load_EngMultiByteToUnicodeN"]}
 {"@id":"__imp_load_EnumObjects","symbol_ids":["__imp_load_EnumObjects"]}
+{"@id":"__imp_load_GdiConvertAndCheckDC","symbol_ids":["__imp_load_GdiConvertAndCheckDC"]}
+{"@id":"__imp_load_GdiConvertFont","symbol_ids":["__imp_load_GdiConvertFont"]}
+{"@id":"__imp_load_NtGdiCLIPOBJ_ppoGetPath","symbol_ids":["__imp_load_NtGdiCLIPOBJ_ppoGetPath"]}
+{"@id":"__imp_load_NtGdiDvpCreateVideoPort","symbol_ids":["__imp_load_NtGdiDvpCreateVideoPort"]}
+{"@id":"__imp_load_NtGdiGetRealizationInfo","symbol_ids":["__imp_load_NtGdiGetRealizationInfo"]}

@@ -1,3 +1,8 @@
-{"@id":"ExtEscape#1","symbol_ids":["ExtEscape"]}
-{"@id":"IsChoosePixelFormatPresent","symbol_ids":["IsChoosePixelFormatPresent","IsCreateDIBPatternBrushPtPresent","IsCreateDIBitmapPresent","IsGdiGradientFillPresent","IsGdiTransparentBltPresent","IsGetBrushOrgExPresent","IsGetDIBColorTablePresent","IsGetMapModePresent","IsGetWindowExtExPresent","IsGetWindowOrgExPresent","IsLPtoDPPresent","IsOffsetWindowOrgExPresent","IsPlgBltPresent","IsSetBrushOrgExPresent","IsSetDIBColorTablePresent","IsSetDIBitsToDevicePresent","IsSetMapModePresent","IsSetPixelFormatPresent","IsSetPixelPresent","IsSetViewportExtExPresent","IsSetViewportOrgExPresent","IsSwapBuffersPresent"]}
-{"@id":"__imp_load_EndPath","symbol_ids":["__imp_load_EndPath"]}
+{"@id":"CreateDiscardableBitmap","symbol_ids":["CreateDiscardableBitmap"]}
+{"@id":"CreateScalableFontResourceA","symbol_ids":["CreateScalableFontResourceA"]}
+{"@id":"DdEntry4","symbol_ids":["DdEntry4","NtGdiD3dValidateTextureStageState"]}
+{"@id":"DdEntry5","symbol_ids":["DdEntry5","NtGdiD3dDrawPrimitives2"]}
+{"@id":"FontIsLinked","symbol_ids":["FontIsLinked"]}
+{"@id":"GetCertificateSizeByHandle","symbol_ids":["GetCertificateSizeByHandle","NtGdiGetCertificateSizeByHandle"]}
+{"@id":"NtGdiSetIcmMode","symbol_ids":["NtGdiSetIcmMode"]}
+{"@id":"__imp_load_NtGdiGetFontUnicodeRanges","symbol_ids":["__imp_load_NtGdiGetFontUnicodeRanges"]}
