@@ -5,4 +5,3 @@
 {"@id":"__imp_load_NtGdiDdAlphaBlt","symbol_ids":["__imp_load_NtGdiDdAlphaBlt"]}
 {"@id":"__imp_load_NtGdiDdWaitForVerticalBlank","symbol_ids":["__imp_load_NtGdiDdWaitForVerticalBlank"]}
 {"@id":"__imp_load_SetDCPenColor","symbol_ids":["__imp_load_SetDCPenColor"]}
-{"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_3_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_font_l1_1_3_dll"]}

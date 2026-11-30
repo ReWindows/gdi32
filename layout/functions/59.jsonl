@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54448,"/size":16,"@id":"NtGdiGetFontFileData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59728,"/size":16,"@id":"NtGdiSetVirtualResolution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63328,"/size":16,"@id":"SetWorldTransformImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41360,"/size":32,"@id":"__imp_load_GdiAddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45632,"/size":32,"@id":"__imp_load_GetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49136,"/size":32,"@id":"__imp_load_NtGdiAddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34976,"/size":32,"@id":"__imp_load_NtGdiDdCreateMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37318,"/size":26,"@id":"__imp_load_GdiAddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40358,"/size":26,"@id":"__imp_load_GetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33382,"/size":26,"@id":"__imp_load_NtGdiDdCreateMoComp"}

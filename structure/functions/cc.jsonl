@@ -1,7 +1,4 @@
 {"@id":"FillPath","symbol_ids":["FillPath"]}
-{"@id":"NtGdiRectangle","symbol_ids":["NtGdiRectangle"]}
 {"@id":"SelectClipRgn","symbol_ids":["SelectClipRgn"]}
-{"@id":"__imp_load_NtGdiSetTextJustification","symbol_ids":["__imp_load_NtGdiSetTextJustification"]}
 {"@id":"__imp_load_NtGdiXLATEOBJ_cGetPalette","symbol_ids":["__imp_load_NtGdiXLATEOBJ_cGetPalette"]}
 {"@id":"__imp_load_SetViewportOrgEx","symbol_ids":["__imp_load_SetViewportOrgEx"]}
-{"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_3_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_draw_l1_1_3_dll"]}

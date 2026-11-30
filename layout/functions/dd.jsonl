@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27680,"/size":16,"@id":"#ordinal1002"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29600,"/size":16,"@id":"D3DKMTOpenNtHandleFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30384,"/size":16,"@id":"D3DKMTSetStablePowerState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74320,"/size":96,"@id":"PolylineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61744,"/size":16,"@id":"RestoreDCImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20848,"/size":32,"@id":"__imp_load_CreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50240,"/size":32,"@id":"__imp_load_NtGdiCreateColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59360,"/size":32,"@id":"__imp_load_NtGdiSetPUMPDOBJ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64912,"/size":32,"@id":"__imp_load_PolyBezier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27776,"/size":6,"@id":"#ordinal1002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29760,"/size":16,"@id":"D3DKMTOpenNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30576,"/size":16,"@id":"D3DKMTSetStablePowerState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20672,"/size":96,"@id":"PolylineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23262,"/size":12,"@id":"__imp_load_CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45466,"/size":12,"@id":"__imp_load_PolyBezier"}

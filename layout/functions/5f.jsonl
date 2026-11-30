@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9088,"/size":768,"@id":"CreateRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34240,"/size":16,"@id":"DDCCIGetTimingReport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37360,"/size":16,"@id":"DescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40576,"/size":16,"@id":"ExtFloodFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58480,"/size":16,"@id":"NtGdiSelectPen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33872,"/size":32,"@id":"__imp_load_CreateICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21952,"/size":32,"@id":"__imp_load_GetWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23520,"/size":32,"@id":"__imp_load_LPtoDP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50384,"/size":32,"@id":"__imp_load_NtGdiCreateDIBBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21472,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10560,"/size":784,"@id":"CreateRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32896,"/size":6,"@id":"DDCCIGetTimingReport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34976,"/size":6,"@id":"DescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36928,"/size":6,"@id":"ExtFloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32678,"/size":26,"@id":"__imp_load_CreateICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24086,"/size":26,"@id":"__imp_load_GetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24950,"/size":12,"@id":"__imp_load_LPtoDP"}

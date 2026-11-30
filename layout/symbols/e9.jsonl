@@ -1,12 +1,5 @@
-{"/rva":14144,"/size":0,"/vaddr":6442465088,"@id":"CreateBitmap"}
-{"/rva":50080,"/size":16,"/vaddr":6442501024,"@id":"NtGdiConvertMetafileRect"}
+{"/rva":14848,"/size":0,"/vaddr":6442465792,"@id":"CreateBitmap"}
 {"/rva":28624,"/size":16,"/vaddr":6442479568,"@id":"NtGdiDdDDICreateDCFromMemory"}
-{"/rva":51472,"/size":16,"/vaddr":6442502416,"@id":"NtGdiDvpCanCreateVideoPort"}
-{"/rva":58192,"/size":16,"/vaddr":6442509136,"@id":"NtGdiScaleViewportExtEx"}
-{"/rva":60256,"/size":16,"/vaddr":6442511200,"@id":"NtGdiUnloadPrinterDriver"}
-{"/rva":92852,"/size":0,"/vaddr":6442543796,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_print_l1_1_0_dll"}
-{"/rva":201048,"/size":0,"/vaddr":6442651992,"@id":"__imp_NtGdiDescribePixelFormat"}
-{"/rva":202360,"/size":0,"/vaddr":6442653304,"@id":"__imp_NtGdiSetFontXform"}
-{"/rva":25968,"/size":32,"/vaddr":6442476912,"@id":"__imp_load_GetEnhMetaFilePaletteEntries"}
-{"/rva":58832,"/size":32,"/vaddr":6442509776,"@id":"__imp_load_NtGdiSetColorSpace"}
-{"/rva":64944,"/size":32,"/vaddr":6442515888,"@id":"__imp_load_PolyPolygon"}
+{"/rva":69016,"/size":0,"/vaddr":6442519960,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_print_l1_1_0_dll"}
+{"/rva":26566,"/size":26,"/vaddr":6442477510,"@id":"__imp_load_GetEnhMetaFilePaletteEntries"}
+{"/rva":45478,"/size":12,"/vaddr":6442496422,"@id":"__imp_load_PolyPolygon"}

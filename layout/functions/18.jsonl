@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41200,"/size":16,"@id":"FixBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64496,"/size":32,"@id":"__imp_load_FrameRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53024,"/size":32,"@id":"__imp_load_NtGdiFillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37216,"/size":6,"@id":"FixBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45298,"/size":12,"@id":"__imp_load_FrameRgn"}

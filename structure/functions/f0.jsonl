@@ -1,12 +1,5 @@
 {"@id":"CreateSolidBrush","symbol_ids":["CreateSolidBrush","CreateSolidBrushStub"]}
 {"@id":"GetColorSpace","symbol_ids":["GetColorSpace"]}
 {"@id":"GetObjectA","symbol_ids":["GetObjectA","GetObjectAStub"]}
-{"@id":"NtGdiDvpUpdateVideoPort","symbol_ids":["NtGdiDvpUpdateVideoPort"]}
-{"@id":"NtGdiEnumObjects","symbol_ids":["NtGdiEnumObjects"]}
 {"@id":"RemoveFontResourceExA","symbol_ids":["RemoveFontResourceExA"]}
 {"@id":"__imp_load_NtGdiDdUnattachSurface","symbol_ids":["__imp_load_NtGdiDdUnattachSurface"]}
-{"@id":"__imp_load_NtGdiEngComputeGlyphSet","symbol_ids":["__imp_load_NtGdiEngComputeGlyphSet"]}
-{"@id":"__imp_load_NtGdiExtCreatePen","symbol_ids":["__imp_load_NtGdiExtCreatePen"]}
-{"@id":"__imp_load_NtGdiGetSystemPaletteUse","symbol_ids":["__imp_load_NtGdiGetSystemPaletteUse"]}
-{"@id":"__imp_load_NtGdiPolyPatBlt","symbol_ids":["__imp_load_NtGdiPolyPatBlt"]}
-{"@id":"__imp_load_NtGdiSetFontEnumeration","symbol_ids":["__imp_load_NtGdiSetFontEnumeration"]}

@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20368,"/size":16,"@id":"GetLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32432,"/size":32,"@id":"__imp_load_NtGdiCLIPOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50720,"/size":32,"@id":"__imp_load_NtGdiCreatePatternBrushInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59792,"/size":32,"@id":"__imp_load_NtGdiStartPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59936,"/size":32,"@id":"__imp_load_NtGdiStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22960,"/size":6,"@id":"GetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31846,"/size":26,"@id":"__imp_load_NtGdiCLIPOBJ_bEnum"}

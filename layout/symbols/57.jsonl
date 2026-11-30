@@ -1,9 +1,7 @@
-{"/rva":30416,"/size":0,"/vaddr":6442481360,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
-{"/rva":30768,"/size":0,"/vaddr":6442481712,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}
-{"/rva":41776,"/size":16,"/vaddr":6442492720,"@id":"GdiConvertBitmapV5"}
-{"/rva":22224,"/size":16,"/vaddr":6442473168,"@id":"PlgBlt"}
-{"/rva":31504,"/size":16,"/vaddr":6442482448,"@id":"SelectObjectImpl"}
-{"/rva":199400,"/size":0,"/vaddr":6442650344,"@id":"__imp_FloodFill"}
-{"/rva":54032,"/size":32,"/vaddr":6442504976,"@id":"__imp_load_NtGdiGetDeviceGammaRamp"}
-{"/rva":68400,"/size":128,"/vaddr":6442519344,"@id":"vSetPldc"}
-{"/rva":99720,"/size":0,"/vaddr":6442550664,"@id":"ext-ms-win-gdi-metafile-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":30608,"/size":0,"/vaddr":6442481552,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
+{"/rva":31024,"/size":0,"/vaddr":6442481968,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}
+{"/rva":37632,"/size":6,"/vaddr":6442488576,"@id":"GdiConvertBitmapV5"}
+{"/rva":24272,"/size":6,"/vaddr":6442475216,"@id":"PlgBlt"}
+{"/rva":146016,"/size":0,"/vaddr":6442596960,"@id":"__imp_FloodFill"}
+{"/rva":21392,"/size":128,"/vaddr":6442472336,"@id":"vSetPldc"}
+{"/rva":74120,"/size":0,"/vaddr":6442525064,"@id":"ext-ms-win-gdi-metafile-l1-1-1_NULL_THUNK_DATA_DLN"}

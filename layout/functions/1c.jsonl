@@ -1,9 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":16,"@id":"D3DKMTCheckOcclusion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38944,"/size":16,"@id":"EngFreeModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31200,"/size":16,"@id":"NtGdiDeleteObjectApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53248,"/size":16,"@id":"NtGdiFrameRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24448,"/size":32,"@id":"__imp_load_GetKerningPairsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47216,"/size":32,"@id":"__imp_load_GetLogColorSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39152,"/size":32,"@id":"__imp_load_NtGdiEngLineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39488,"/size":32,"@id":"__imp_load_NtGdiEngPlgBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59408,"/size":32,"@id":"__imp_load_NtGdiSetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35904,"/size":6,"@id":"EngFreeModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25590,"/size":26,"@id":"__imp_load_GetKerningPairsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41414,"/size":26,"@id":"__imp_load_GetLogColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36038,"/size":26,"@id":"__imp_load_NtGdiEngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36262,"/size":26,"@id":"__imp_load_NtGdiEngPlgBlt"}

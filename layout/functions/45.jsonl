@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32704,"/size":16,"@id":"Chord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29024,"/size":16,"@id":"D3DKMTFreeGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58432,"/size":16,"@id":"NtGdiSelectFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42176,"/size":32,"@id":"__imp_load_GdiCreateLocalEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46832,"/size":32,"@id":"__imp_load_GetFontResourceInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47648,"/size":32,"@id":"__imp_load_NtGdiGetPhysicalMonitorDescription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61088,"/size":32,"@id":"__imp_load_PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32032,"/size":6,"@id":"Chord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29088,"/size":16,"@id":"D3DKMTFreeGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37894,"/size":26,"@id":"__imp_load_GdiCreateLocalEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41158,"/size":26,"@id":"__imp_load_GetFontResourceInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41702,"/size":26,"@id":"__imp_load_NtGdiGetPhysicalMonitorDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42758,"/size":26,"@id":"__imp_load_PolyPolyline"}

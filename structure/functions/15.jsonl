@@ -2,8 +2,6 @@
 {"@id":"DdEntry54","symbol_ids":["DdEntry54","NtGdiDdUnlockD3D"]}
 {"@id":"EqualRgn","symbol_ids":["EqualRgn"]}
 {"@id":"GetStringBitmapW","symbol_ids":["GetStringBitmapW","NtGdiGetStringBitmapW"]}
-{"@id":"NtGdiGetEmbUFI","symbol_ids":["NtGdiGetEmbUFI"]}
-{"@id":"NtGdiGetRasterizerCaps","symbol_ids":["NtGdiGetRasterizerCaps"]}
 {"@id":"Polyline","symbol_ids":["Polyline","PolylineStub"]}
 {"@id":"__imp_load_CancelDC","symbol_ids":["__imp_load_CancelDC"]}
 {"@id":"__imp_load_GdiIsScreenDC","symbol_ids":["__imp_load_GdiIsScreenDC"]}

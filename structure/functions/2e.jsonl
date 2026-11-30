@@ -1,6 +1,5 @@
 {"@id":"DeviceCapabilitiesExA","symbol_ids":["DeviceCapabilitiesExA"]}
 {"@id":"LineTo","symbol_ids":["LineTo"]}
-{"@id":"NtGdiQueryFontAssocInfo","symbol_ids":["NtGdiQueryFontAssocInfo"]}
 {"@id":"SetROP2","symbol_ids":["SetROP2","SetROP2Stub"]}
 {"@id":"__imp_load_GetBrushOrgEx","symbol_ids":["__imp_load_GetBrushOrgEx"]}
 {"@id":"__imp_load_GetProcessSessionFonts","symbol_ids":["__imp_load_GetProcessSessionFonts"]}

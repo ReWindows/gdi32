@@ -1,7 +1,3 @@
 {"@id":"D3DKMTDestroyPagingQueue","symbol_ids":["D3DKMTDestroyPagingQueue","NtGdiDdDDIDestroyPagingQueue"]}
-{"@id":"NtGdiPtVisible","symbol_ids":["NtGdiPtVisible"]}
-{"@id":"NtGdiSetLayout","symbol_ids":["NtGdiSetLayout"]}
-{"@id":"NtGdiSetPixelFormat","symbol_ids":["NtGdiSetPixelFormat"]}
 {"@id":"__imp_load_GdiEntry9","symbol_ids":["__imp_load_GdiEntry9"]}
 {"@id":"__imp_load_NtGdiFONTOBJ_cGetAllGlyphHandles","symbol_ids":["__imp_load_NtGdiFONTOBJ_cGetAllGlyphHandles"]}
-{"@id":"__imp_load_NtGdiGetGlyphIndicesW","symbol_ids":["__imp_load_NtGdiGetGlyphIndicesW"]}

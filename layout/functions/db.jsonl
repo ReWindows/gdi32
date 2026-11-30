@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33568,"/size":16,"@id":"CreateDiscardableBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33952,"/size":16,"@id":"CreateScalableFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36160,"/size":16,"@id":"DdEntry4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36688,"/size":16,"@id":"DdEntry5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41344,"/size":16,"@id":"FontIsLinked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30992,"/size":16,"@id":"GetCertificateSizeByHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59104,"/size":16,"@id":"NtGdiSetIcmMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46880,"/size":32,"@id":"__imp_load_NtGdiGetFontUnicodeRanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32544,"/size":6,"@id":"CreateDiscardableBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32736,"/size":6,"@id":"CreateScalableFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34176,"/size":6,"@id":"DdEntry4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34528,"/size":6,"@id":"DdEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37312,"/size":6,"@id":"FontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31200,"/size":16,"@id":"GetCertificateSizeByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41190,"/size":26,"@id":"__imp_load_NtGdiGetFontUnicodeRanges"}

@@ -1,9 +1,6 @@
 {"@id":"EnumICMProfilesW","symbol_ids":["EnumICMProfilesW"]}
+{"@id":"GdiTrackHDelete","symbol_ids":["GdiTrackHDelete"]}
 {"@id":"GetBitmapAttributes","symbol_ids":["GetBitmapAttributes"]}
-{"@id":"NtGdiGetRegionData","symbol_ids":["NtGdiGetRegionData"]}
-{"@id":"NtGdiHLSurfGetInformation","symbol_ids":["NtGdiHLSurfGetInformation"]}
-{"@id":"NtGdiIntersectClipRect","symbol_ids":["NtGdiIntersectClipRect"]}
-{"@id":"NtGdiSetLinkedUFIs","symbol_ids":["NtGdiSetLinkedUFIs"]}
 {"@id":"__imp_load_AddFontResourceExA","symbol_ids":["__imp_load_AddFontResourceExA"]}
 {"@id":"__imp_load_GetCharacterPlacementW","symbol_ids":["__imp_load_GetCharacterPlacementW"]}
 {"@id":"__imp_load_IsValidEnhMetaRecord","symbol_ids":["__imp_load_IsValidEnhMetaRecord"]}

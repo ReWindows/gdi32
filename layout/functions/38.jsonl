@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30800,"/size":16,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43936,"/size":16,"@id":"GdiGetSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49840,"/size":16,"@id":"NtGdiClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":16,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39072,"/size":6,"@id":"GdiGetSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39334,"/size":26,"@id":"__imp_load_GdiIsTrackingEnabled"}

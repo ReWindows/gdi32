@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71120,"/size":112,"@id":"EnumFontFamiliesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60016,"/size":16,"@id":"NtGdiStrokePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26624,"/size":32,"@id":"__imp_load_CreateEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44624,"/size":32,"@id":"__imp_load_GdiPlayScript"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47552,"/size":32,"@id":"__imp_load_NtGdiGetNumberOfPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60944,"/size":32,"@id":"__imp_load_PolyBezierToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50624,"/size":112,"@id":"EnumFontFamiliesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26962,"/size":12,"@id":"__imp_load_CreateEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39590,"/size":26,"@id":"__imp_load_GdiPlayScript"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41638,"/size":26,"@id":"__imp_load_NtGdiGetNumberOfPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44914,"/size":12,"@id":"__imp_load_PolyBezierToImpl"}

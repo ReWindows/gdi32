@@ -1,7 +1,4 @@
 {"@id":"BitBlt","symbol_ids":["BitBlt","BitBltStub"]}
-{"@id":"LineToImpl","symbol_ids":["LineToImpl"]}
-{"@id":"NtGdiGetTransform","symbol_ids":["NtGdiGetTransform"]}
-{"@id":"NtGdiSetBitmapBits","symbol_ids":["NtGdiSetBitmapBits"]}
 {"@id":"__imp_load_AddFontResourceExW","symbol_ids":["__imp_load_AddFontResourceExW"]}
 {"@id":"__imp_load_CreateSolidBrush","symbol_ids":["__imp_load_CreateSolidBrush"]}
 {"@id":"__imp_load_EngGetPrinterDataFileName","symbol_ids":["__imp_load_EngGetPrinterDataFileName"]}

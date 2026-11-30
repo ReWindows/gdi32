@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31792,"/size":16,"@id":"AbortPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30224,"/size":16,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":16,"@id":"DdEntry46"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18032,"/size":80,"@id":"GetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49648,"/size":16,"@id":"NtGdiCancelDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56752,"/size":16,"@id":"NtGdiOffsetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49232,"/size":32,"@id":"__imp_load_NtGdiAddRemoteMMInstanceToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34304,"/size":32,"@id":"__imp_load_NtGdiDDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26976,"/size":32,"@id":"__imp_load_StartDocA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31488,"/size":6,"@id":"AbortPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30384,"/size":16,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34400,"/size":6,"@id":"DdEntry46"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19120,"/size":80,"@id":"GetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32934,"/size":26,"@id":"__imp_load_NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27238,"/size":133,"@id":"__imp_load_StartDocA"}

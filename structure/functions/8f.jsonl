@@ -5,14 +5,8 @@
 {"@id":"GetStockObject","symbol_ids":["GetStockObject","GetStockObjectStub"]}
 {"@id":"GetStringBitmapA","symbol_ids":["GetStringBitmapA"]}
 {"@id":"GetTextExtentPoint32A","symbol_ids":["GetTextExtentPoint32A","GetTextExtentPoint32AStub"]}
-{"@id":"NtGdiColorCorrectPalette","symbol_ids":["NtGdiColorCorrectPalette"]}
-{"@id":"PolyDrawImpl","symbol_ids":["PolyDrawImpl"]}
 {"@id":"__imp_load_ClearBrushAttributes","symbol_ids":["__imp_load_ClearBrushAttributes"]}
 {"@id":"__imp_load_GdiGetDC","symbol_ids":["__imp_load_GdiGetDC"]}
 {"@id":"__imp_load_GetGlyphIndicesA","symbol_ids":["__imp_load_GetGlyphIndicesA"]}
 {"@id":"__imp_load_GetGlyphOutlineA","symbol_ids":["__imp_load_GetGlyphOutlineA"]}
-{"@id":"__imp_load_NtGdiAddEmbFontToDC","symbol_ids":["__imp_load_NtGdiAddEmbFontToDC"]}
-{"@id":"__imp_load_NtGdiCreateCompatibleDC","symbol_ids":["__imp_load_NtGdiCreateCompatibleDC"]}
-{"@id":"__imp_load_NtGdiPolyDraw","symbol_ids":["__imp_load_NtGdiPolyDraw"]}
-{"@id":"__imp_load_NtGdiUpdateTransform","symbol_ids":["__imp_load_NtGdiUpdateTransform"]}
 {"@id":"__imp_load_SetWinMetaFileBits","symbol_ids":["__imp_load_SetWinMetaFileBits"]}

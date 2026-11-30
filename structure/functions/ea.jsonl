@@ -1,9 +1,6 @@
 {"@id":"CreateBitmapIndirect","symbol_ids":["CreateBitmapIndirect","CreateBitmapIndirectStub"]}
 {"@id":"D3DKMTCheckVidPnExclusiveOwnership","symbol_ids":["D3DKMTCheckVidPnExclusiveOwnership","NtGdiDdDDICheckVidPnExclusiveOwnership"]}
-{"@id":"DwmGetDirtyRgnImpl","symbol_ids":["DwmGetDirtyRgnImpl"]}
-{"@id":"EndPageImpl","symbol_ids":["EndPageImpl"]}
 {"@id":"GdiIsMetaFileDC","symbol_ids":["GdiIsMetaFileDC"]}
-{"@id":"NtGdiCreatePatternBrushInternal","symbol_ids":["NtGdiCreatePatternBrushInternal"]}
 {"@id":"NtGdiSTROBJ_bEnumPositionsOnly","symbol_ids":["NtGdiSTROBJ_bEnumPositionsOnly","STROBJ_bEnumPositionsOnly"]}
 {"@id":"SetColorSpace","symbol_ids":["SetColorSpace"]}
 {"@id":"__imp_load_CreateFontIndirectExW","symbol_ids":["__imp_load_CreateFontIndirectExW"]}

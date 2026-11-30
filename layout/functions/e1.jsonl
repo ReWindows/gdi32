@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30496,"/size":16,"@id":"D3DKMTSharedPrimaryLockNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":16,"@id":"DdEntry41"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30832,"/size":16,"@id":"DeleteEMFSpoolData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30864,"/size":16,"@id":"DocumentEventEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15040,"/size":80,"@id":"GetClipBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18720,"/size":80,"@id":"GetTextMetricsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59216,"/size":32,"@id":"__imp_load_NtGdiSetMagicColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63440,"/size":32,"@id":"__imp_load_StartPageImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30704,"/size":16,"@id":"D3DKMTSharedPrimaryLockNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34240,"/size":6,"@id":"DdEntry41"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15616,"/size":80,"@id":"GetClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21680,"/size":80,"@id":"GetTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43814,"/size":26,"@id":"__imp_load_NtGdiSetMagicColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45118,"/size":12,"@id":"__imp_load_StartPageImpl"}

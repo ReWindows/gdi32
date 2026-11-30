@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14624,"/size":144,"@id":"SetDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33008,"/size":32,"@id":"__imp_load_CopyEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57872,"/size":32,"@id":"__imp_load_NtGdiSTROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60896,"/size":32,"@id":"__imp_load_PlayMetaFileRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63728,"/size":32,"@id":"__imp_load_UpdateICMRegKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15376,"/size":144,"@id":"SetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32198,"/size":26,"@id":"__imp_load_CopyEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43046,"/size":26,"@id":"__imp_load_NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42694,"/size":26,"@id":"__imp_load_PlayMetaFileRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44198,"/size":26,"@id":"__imp_load_UpdateICMRegKeyW"}

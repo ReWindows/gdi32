@@ -1,6 +1,4 @@
 {"@id":"DdEntry3","symbol_ids":["DdEntry3","NtGdiD3dContextDestroyAll"]}
-{"@id":"NtGdiPtInRegion","symbol_ids":["NtGdiPtInRegion"]}
 {"@id":"StretchDIBits","symbol_ids":["StretchDIBits"]}
 {"@id":"__imp_load_CreateDIBPatternBrushPt","symbol_ids":["__imp_load_CreateDIBPatternBrushPt"]}
 {"@id":"__imp_load_NtGdiPATHOBJ_vEnumStart","symbol_ids":["__imp_load_NtGdiPATHOBJ_vEnumStart"]}
-{"@id":"plinkGet","symbol_ids":["plinkGet"]}

@@ -1,4 +1,3 @@
+{"@id":"D3DKMTCreateHwContext","symbol_ids":["D3DKMTCreateHwContext","NtGdiDdDDICreateHwContext"]}
 {"@id":"EngCopyBits","symbol_ids":["EngCopyBits","NtGdiEngCopyBits"]}
 {"@id":"GdiConvertBrush","symbol_ids":["GdiConvertBrush"]}
-{"@id":"__imp_load_NtGdiCreateMetafileDC","symbol_ids":["__imp_load_NtGdiCreateMetafileDC"]}
-{"@id":"__imp_load_NtGdiScaleWindowExtEx","symbol_ids":["__imp_load_NtGdiScaleWindowExtEx"]}

@@ -1,6 +1,3 @@
-{"/rva":28976,"/size":0,"/vaddr":6442479920,"@id":"D3DKMTEvict"}
-{"/rva":22572,"/size":84,"/vaddr":6442473516,"@id":"IsSetViewportOrgExPresent"}
-{"/rva":51280,"/size":16,"/vaddr":6442502224,"@id":"NtGdiDoPalette"}
-{"/rva":58720,"/size":16,"/vaddr":6442509664,"@id":"NtGdiSetBrushAttributes"}
-{"/rva":59536,"/size":16,"/vaddr":6442510480,"@id":"NtGdiSetSizeDevice"}
-{"/rva":79528,"/size":0,"/vaddr":6442530472,"@id":"__imp_NtGdiDdDDISetDodIndirectSwapchain"}
+{"/rva":29040,"/size":0,"/vaddr":6442479984,"@id":"D3DKMTEvict"}
+{"/rva":24504,"/size":80,"/vaddr":6442475448,"@id":"IsSetViewportOrgExPresent"}
+{"/rva":59160,"/size":0,"/vaddr":6442510104,"@id":"__imp_NtGdiDdDDISetDodIndirectSwapchain"}

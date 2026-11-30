@@ -1,9 +1,8 @@
 {"@id":"DdEntry14","symbol_ids":["DdEntry14","NtGdiDdColorControl"]}
 {"@id":"GetTextAlign","symbol_ids":["GetTextAlign","GetTextAlignStub"]}
-{"@id":"GetTextExtentPointI","symbol_ids":["GetTextExtentPointI"]}
-{"@id":"PolyBezierToImpl","symbol_ids":["PolyBezierToImpl"]}
+{"@id":"GetTextExtentPointI","symbol_ids":["GetTextExtentPointI","GetTextExtentPointIStub"]}
+{"@id":"NtGdiScaleValues","symbol_ids":["NtGdiScaleValues","ScaleValues"]}
 {"@id":"SetICMProfileW","symbol_ids":["SetICMProfileW"]}
 {"@id":"__imp_load_CreateBitmapIndirect","symbol_ids":["__imp_load_CreateBitmapIndirect"]}
 {"@id":"__imp_load_DPtoLP","symbol_ids":["__imp_load_DPtoLP"]}
 {"@id":"__imp_load_GetSystemPaletteEntries","symbol_ids":["__imp_load_GetSystemPaletteEntries"]}
-{"@id":"__imp_load_NtGdiGetEudcTimeStampEx","symbol_ids":["__imp_load_NtGdiGetEudcTimeStampEx"]}

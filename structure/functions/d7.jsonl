@@ -2,8 +2,6 @@
 {"@id":"DdEntry47","symbol_ids":["DdEntry47","NtGdiDdSetColorKey"]}
 {"@id":"DdNotifyFullscreenSpriteUpdate","symbol_ids":["DdNotifyFullscreenSpriteUpdate","NtGdiDdNotifyFullscreenSpriteUpdate"]}
 {"@id":"GdiEntry3","symbol_ids":["GdiEntry3"]}
-{"@id":"NtGdiResizePalette","symbol_ids":["NtGdiResizePalette"]}
 {"@id":"SetICMProfileA","symbol_ids":["SetICMProfileA"]}
 {"@id":"__imp_load_NtGdiDdGetDriverState","symbol_ids":["__imp_load_NtGdiDdGetDriverState"]}
-{"@id":"__imp_load_NtGdiEndDoc","symbol_ids":["__imp_load_NtGdiEndDoc"]}
 {"@id":"__imp_load_RemoveFontResourceA","symbol_ids":["__imp_load_RemoveFontResourceA"]}

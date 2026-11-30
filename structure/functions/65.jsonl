@@ -3,9 +3,5 @@
 {"@id":"DeleteColorSpace","symbol_ids":["DeleteColorSpace"]}
 {"@id":"FONTOBJ_pifi","symbol_ids":["FONTOBJ_pifi","NtGdiFONTOBJ_pifi"]}
 {"@id":"GetWinMetaFileBits","symbol_ids":["GetWinMetaFileBits"]}
-{"@id":"NtGdiDvpGetVideoSignalStatus","symbol_ids":["NtGdiDvpGetVideoSignalStatus"]}
 {"@id":"__imp_load_ExtCreatePen","symbol_ids":["__imp_load_ExtCreatePen"]}
-{"@id":"__imp_load_NtGdiCreateCompatibleBitmap","symbol_ids":["__imp_load_NtGdiCreateCompatibleBitmap"]}
-{"@id":"__imp_load_NtGdiModifyWorldTransform","symbol_ids":["__imp_load_NtGdiModifyWorldTransform"]}
-{"@id":"__imp_load_NtGdiRoundRect","symbol_ids":["__imp_load_NtGdiRoundRect"]}
 {"@id":"__imp_load_UpdateICMRegKeyA","symbol_ids":["__imp_load_UpdateICMRegKeyA"]}

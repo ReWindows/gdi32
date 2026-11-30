@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30416,"/size":16,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":16,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41776,"/size":16,"@id":"GdiConvertBitmapV5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22224,"/size":16,"@id":"PlgBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31504,"/size":16,"@id":"SelectObjectImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54032,"/size":32,"@id":"__imp_load_NtGdiGetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68400,"/size":128,"@id":"vSetPldc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":16,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31024,"/size":16,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37632,"/size":6,"@id":"GdiConvertBitmapV5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24272,"/size":6,"@id":"PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21392,"/size":128,"@id":"vSetPldc"}

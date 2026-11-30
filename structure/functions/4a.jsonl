@@ -1,4 +1,5 @@
 {"@id":"D3DKMTDestroyAllocation","symbol_ids":["D3DKMTDestroyAllocation","NtGdiDdDDIDestroyAllocation"]}
+{"@id":"D3DKMTSetProcessSchedulingPriorityBand","symbol_ids":["D3DKMTSetProcessSchedulingPriorityBand","NtGdiDdDDISetProcessSchedulingPriorityBand"]}
 {"@id":"EngStretchBltROP","symbol_ids":["EngStretchBltROP","NtGdiEngStretchBltROP"]}
 {"@id":"GdiIsMetaPrintDC","symbol_ids":["GdiIsMetaPrintDC"]}
 {"@id":"GetCharABCWidthsFloatA","symbol_ids":["GetCharABCWidthsFloatA"]}

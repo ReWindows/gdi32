@@ -1,9 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28576,"/size":16,"@id":"D3DKMTCreateAllocation2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8192,"/size":64,"@id":"HANDLE_TO_INDEX"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64304,"/size":32,"@id":"__imp_load_CreateEllipticRgnIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25280,"/size":32,"@id":"__imp_load_EnumFontFamiliesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41168,"/size":32,"@id":"__imp_load_FixBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35936,"/size":32,"@id":"__imp_load_NtGdiDdGetMoCompGuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52400,"/size":32,"@id":"__imp_load_NtGdiEndPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59984,"/size":32,"@id":"__imp_load_NtGdiStrokePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65136,"/size":32,"@id":"__imp_load_SetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8544,"/size":64,"@id":"HANDLE_TO_INDEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45226,"/size":12,"@id":"__imp_load_CreateEllipticRgnIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26050,"/size":12,"@id":"__imp_load_EnumFontFamiliesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37190,"/size":26,"@id":"__imp_load_FixBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34022,"/size":26,"@id":"__imp_load_NtGdiDdGetMoCompGuids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45550,"/size":12,"@id":"__imp_load_SetPaletteEntries"}

@@ -3,7 +3,5 @@
 {"@id":"EngQueryLocalTime","symbol_ids":["EngQueryLocalTime"]}
 {"@id":"GetMapMode","symbol_ids":["GetMapMode"]}
 {"@id":"GetRegionData","symbol_ids":["GetRegionData"]}
-{"@id":"NtGdiResetDC","symbol_ids":["NtGdiResetDC"]}
 {"@id":"__imp_load_FillPathImpl","symbol_ids":["__imp_load_FillPathImpl"]}
 {"@id":"__imp_load_GdiEntry5","symbol_ids":["__imp_load_GdiEntry5"]}
-{"@id":"__imp_load_NtGdiSetBrushOrg","symbol_ids":["__imp_load_NtGdiSetBrushOrg"]}

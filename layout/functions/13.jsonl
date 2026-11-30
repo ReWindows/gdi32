@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35248,"/size":16,"@id":"DdEntry22"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44272,"/size":16,"@id":"GdiIsScreenDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47056,"/size":16,"@id":"GetGraphicsMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58624,"/size":16,"@id":"NtGdiSetBitmapDimension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24960,"/size":16,"@id":"RemoveFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22048,"/size":32,"@id":"__imp_load_GetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36896,"/size":32,"@id":"__imp_load_NtGdiDdUnlockD3D"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33568,"/size":6,"@id":"DdEntry22"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39328,"/size":6,"@id":"GdiIsScreenDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41312,"/size":6,"@id":"GetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25808,"/size":6,"@id":"RemoveFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24150,"/size":26,"@id":"__imp_load_GetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34662,"/size":26,"@id":"__imp_load_NtGdiDdUnlockD3D"}

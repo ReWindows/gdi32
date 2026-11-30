@@ -1,6 +1,3 @@
 {"@id":"Gdi32DllInitialize","symbol_ids":["Gdi32DllInitialize"]}
 {"@id":"GdiRealizationInfo","symbol_ids":["GdiRealizationInfo"]}
-{"@id":"NtGdiAddRemoteFontToDC","symbol_ids":["NtGdiAddRemoteFontToDC"]}
-{"@id":"NtGdiCreatePaletteInternal","symbol_ids":["NtGdiCreatePaletteInternal"]}
-{"@id":"NtGdiGetDeviceWidth","symbol_ids":["NtGdiGetDeviceWidth"]}
 {"@id":"__imp_load_GetClipRgn","symbol_ids":["__imp_load_GetClipRgn"]}

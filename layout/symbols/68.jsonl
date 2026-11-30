@@ -1,11 +1,6 @@
-{"/rva":46816,"/size":16,"/vaddr":6442497760,"@id":"GetFontLanguageInfo"}
-{"/rva":30512,"/size":16,"/vaddr":6442481456,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
-{"/rva":39184,"/size":16,"/vaddr":6442490128,"@id":"NtGdiEngLineTo"}
-{"/rva":61264,"/size":16,"/vaddr":6442512208,"@id":"PolylineToImpl"}
-{"/rva":171870,"/size":0,"/vaddr":6442622814,"@id":"ScriptPositionSingleGlyph"}
-{"/rva":22560,"/size":12,"/vaddr":6442473504,"@id":"SwapBuffers"}
-{"/rva":203456,"/size":0,"/vaddr":6442654400,"@id":"__imp_DwmHLsurfSetUpdatedId"}
-{"/rva":201112,"/size":0,"/vaddr":6442652056,"@id":"__imp_NtGdiDvpCreateVideoPort"}
-{"/rva":52208,"/size":32,"/vaddr":6442503152,"@id":"__imp_load_NtGdiDwmCreatedBitmapRemotingOutput"}
-{"/rva":52496,"/size":32,"/vaddr":6442503440,"@id":"__imp_load_NtGdiEnumFonts"}
-{"/rva":54512,"/size":32,"/vaddr":6442505456,"@id":"__imp_load_NtGdiGetFontResourceInfoInternalW"}
+{"/rva":41152,"/size":6,"/vaddr":6442492096,"@id":"GetFontLanguageInfo"}
+{"/rva":30720,"/size":16,"/vaddr":6442481664,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/rva":36064,"/size":6,"/vaddr":6442487008,"@id":"NtGdiEngLineTo"}
+{"/rva":118750,"/size":0,"/vaddr":6442569694,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":24496,"/size":8,"/vaddr":6442475440,"@id":"SwapBuffers"}
+{"/rva":148448,"/size":0,"/vaddr":6442599392,"@id":"__imp_DwmHLsurfSetUpdatedId"}

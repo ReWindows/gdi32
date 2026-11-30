@@ -1,7 +1,5 @@
 {"@id":"D3DKMTCreateOutputDupl","symbol_ids":["D3DKMTCreateOutputDupl","NtGdiDdDDICreateOutputDupl"]}
 {"@id":"GetDCOrgEx","symbol_ids":["GetDCOrgEx"]}
-{"@id":"NtGdiGetKerningPairs","symbol_ids":["NtGdiGetKerningPairs"]}
-{"@id":"NtGdiScaleWindowExtEx","symbol_ids":["NtGdiScaleWindowExtEx"]}
 {"@id":"TextOutW","symbol_ids":["TextOutW"]}
 {"@id":"__imp_load_EnumMetaFile","symbol_ids":["__imp_load_EnumMetaFile"]}
 {"@id":"__imp_load_GetROP2","symbol_ids":["__imp_load_GetROP2"]}

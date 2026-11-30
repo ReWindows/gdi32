@@ -2,6 +2,7 @@
 {"@id":"D3DKMTGetProcessSchedulingPriorityClass","symbol_ids":["D3DKMTGetProcessSchedulingPriorityClass","NtGdiDdDDIGetProcessSchedulingPriorityClass"]}
 {"@id":"D3DKMTMarkDeviceAsError","symbol_ids":["D3DKMTMarkDeviceAsError","NtGdiDdDDIMarkDeviceAsError"]}
 {"@id":"D3DKMTOpenResource","symbol_ids":["D3DKMTOpenResource"]}
+{"@id":"D3DKMTSubmitWaitForSyncObjectsToHwQueue","symbol_ids":["D3DKMTSubmitWaitForSyncObjectsToHwQueue","NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"]}
 {"@id":"EngComputeGlyphSet","symbol_ids":["EngComputeGlyphSet"]}
 {"@id":"EngCreatePalette","symbol_ids":["EngCreatePalette","NtGdiEngCreatePalette"]}
 {"@id":"GdiEntry15","symbol_ids":["GdiEntry15"]}

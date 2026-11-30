@@ -1,7 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28288,"/size":16,"@id":"CreateOPMProtectedOutputs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30736,"/size":16,"@id":"D3DKMTWaitForSynchronizationObject2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53296,"/size":16,"@id":"NtGdiGetAndSetDCDword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53344,"/size":16,"@id":"NtGdiGetAppClipBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25248,"/size":32,"@id":"__imp_load_CreateFontIndirectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47936,"/size":32,"@id":"__imp_load_GetStringBitmapA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32144,"/size":32,"@id":"__imp_load_NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30992,"/size":16,"@id":"D3DKMTWaitForSynchronizationObject2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26038,"/size":12,"@id":"__imp_load_CreateFontIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41894,"/size":26,"@id":"__imp_load_GetStringBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31686,"/size":26,"@id":"__imp_load_NtGdiBRUSHOBJ_hGetColorTransform"}

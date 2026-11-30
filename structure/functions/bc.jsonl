@@ -1,5 +1,4 @@
 {"@id":"D3DKMTSetVidPnSourceOwner","symbol_ids":["D3DKMTSetVidPnSourceOwner","NtGdiDdDDISetVidPnSourceOwner"]}
-{"@id":"EndPathImpl","symbol_ids":["EndPathImpl"]}
 {"@id":"GdiConvertDC","symbol_ids":["GdiConvertDC"]}
 {"@id":"RectInRegion","symbol_ids":["RectInRegion"]}
 {"@id":"__imp_load_NtGdiCreateHalftonePalette","symbol_ids":["__imp_load_NtGdiCreateHalftonePalette"]}

@@ -3,4 +3,3 @@
 {"@id":"D3DKMTUnpinDirectFlipResources","symbol_ids":["D3DKMTUnpinDirectFlipResources","NtGdiDdDDIUnpinDirectFlipResources"]}
 {"@id":"SetMapMode","symbol_ids":["SetMapMode","SetMapModeStub"]}
 {"@id":"__imp_load_GetTextFaceA","symbol_ids":["__imp_load_GetTextFaceA"]}
-{"@id":"__imp_load_NtGdiGetCharABCWidthsW","symbol_ids":["__imp_load_NtGdiGetCharABCWidthsW"]}

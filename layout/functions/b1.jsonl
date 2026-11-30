@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11632,"/size":128,"@id":"D3DKMTCreateSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47296,"/size":16,"@id":"GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72912,"/size":64,"@id":"GetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74832,"/size":64,"@id":"SelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33632,"/size":32,"@id":"__imp_load_CreateFontIndirectExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40640,"/size":32,"@id":"__imp_load_ExtTextOutAImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32288,"/size":32,"@id":"__imp_load_NtGdiBRUSHOBJ_ulGetBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57680,"/size":32,"@id":"__imp_load_NtGdiResetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12464,"/size":128,"@id":"D3DKMTCreateSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41472,"/size":6,"@id":"GetLogColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52224,"/size":64,"@id":"GetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20384,"/size":64,"@id":"SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32582,"/size":26,"@id":"__imp_load_CreateFontIndirectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44818,"/size":12,"@id":"__imp_load_ExtTextOutAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31782,"/size":26,"@id":"__imp_load_NtGdiBRUSHOBJ_ulGetBrushColor"}

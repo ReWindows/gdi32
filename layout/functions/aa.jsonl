@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21424,"/size":16,"@id":"CreateDIBPatternBrushPt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53648,"/size":32,"@id":"__imp_load_NtGdiGetCharacterPlacementW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65470,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23696,"/size":6,"@id":"CreateDIBPatternBrushPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45770,"/size":6,"@id":"memcpy"}

@@ -1,6 +1,5 @@
 {"@id":"D3DKMTGetOverlayState","symbol_ids":["D3DKMTGetOverlayState","NtGdiDdDDIGetOverlayState"]}
 {"@id":"GdiEndPageEMF","symbol_ids":["GdiEndPageEMF"]}
 {"@id":"GdiPlayScript","symbol_ids":["GdiPlayScript"]}
-{"@id":"GetTextExtentPointW","symbol_ids":["GetTextExtentPointW"]}
-{"@id":"NtGdiDrawStream","symbol_ids":["NtGdiDrawStream"]}
+{"@id":"GetTextExtentPointW","symbol_ids":["GetTextExtentPointW","GetTextExtentPointWStub"]}
 {"@id":"SetPixelFormat","symbol_ids":["SetPixelFormat"]}

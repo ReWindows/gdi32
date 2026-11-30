@@ -8,5 +8,4 @@
 {"@id":"__imp_load_CreatePen","symbol_ids":["__imp_load_CreatePen"]}
 {"@id":"__imp_load_GdiDescribePixelFormat","symbol_ids":["__imp_load_GdiDescribePixelFormat"]}
 {"@id":"__imp_load_GetRelAbs","symbol_ids":["__imp_load_GetRelAbs"]}
-{"@id":"__imp_load_NtGdiAnyLinkedFonts","symbol_ids":["__imp_load_NtGdiAnyLinkedFonts"]}
 {"@id":"__imp_load_SelectBrushLocal","symbol_ids":["__imp_load_SelectBrushLocal"]}

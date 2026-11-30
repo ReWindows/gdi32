@@ -3,6 +3,5 @@
 {"@id":"EngCheckAbort","symbol_ids":["EngCheckAbort","NtGdiEngCheckAbort"]}
 {"@id":"__imp_load_GdiPrinterThunk","symbol_ids":["__imp_load_GdiPrinterThunk"]}
 {"@id":"__imp_load_NtGdiBRUSHOBJ_pvAllocRbrush","symbol_ids":["__imp_load_NtGdiBRUSHOBJ_pvAllocRbrush"]}
-{"@id":"__imp_load_NtGdiGetGlyphIndicesWInternal","symbol_ids":["__imp_load_NtGdiGetGlyphIndicesWInternal"]}
 {"@id":"__imp_load_NtGdiGetPhysicalMonitors","symbol_ids":["__imp_load_NtGdiGetPhysicalMonitors"]}
 {"@id":"__imp_load_NtGdiXLATEOBJ_iXlate","symbol_ids":["__imp_load_NtGdiXLATEOBJ_iXlate"]}

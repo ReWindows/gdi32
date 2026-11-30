@@ -1,11 +1,4 @@
 {"@id":"D3DKMTSetDisplayMode","symbol_ids":["D3DKMTSetDisplayMode","NtGdiDdDDISetDisplayMode"]}
 {"@id":"FONTOBJ_pvTrueTypeFontFile","symbol_ids":["FONTOBJ_pvTrueTypeFontFile","NtGdiFONTOBJ_pvTrueTypeFontFile"]}
 {"@id":"IsCreateCompatibleDCPresent","symbol_ids":["IsCreateCompatibleDCPresent"]}
-{"@id":"NtGdiCreateServerMetaFile","symbol_ids":["NtGdiCreateServerMetaFile"]}
-{"@id":"NtGdiGetETM","symbol_ids":["NtGdiGetETM"]}
-{"@id":"NtGdiGetEmbedFonts","symbol_ids":["NtGdiGetEmbedFonts"]}
-{"@id":"NtGdiSetPUMPDOBJ","symbol_ids":["NtGdiSetPUMPDOBJ"]}
 {"@id":"__imp_load_NtGdiEngCreateDeviceSurface","symbol_ids":["__imp_load_NtGdiEngCreateDeviceSurface"]}
-{"@id":"__imp_load_NtGdiPathToRegion","symbol_ids":["__imp_load_NtGdiPathToRegion"]}
-{"@id":"__imp_load_NtGdiSetUMPDSandboxState","symbol_ids":["__imp_load_NtGdiSetUMPDSandboxState"]}
-{"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"]}

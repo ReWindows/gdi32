@@ -5,7 +5,6 @@
 {"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx","symbol_ids":["D3DKMTNetDispStartMiracastDisplayDeviceEx","NtGdiDdDDINetDispStartMiracastDisplayDevice"]}
 {"@id":"DdEntry40","symbol_ids":["DdEntry40","NtGdiDdLockD3D"]}
 {"@id":"GdiFixUpHandle","symbol_ids":["GdiFixUpHandle"]}
-{"@id":"NtGdiGetSystemPaletteUse","symbol_ids":["NtGdiGetSystemPaletteUse"]}
 {"@id":"PolyTextOutW","symbol_ids":["PolyTextOutW"]}
 {"@id":"__imp_load_GetDeviceGammaRamp","symbol_ids":["__imp_load_GetDeviceGammaRamp"]}
 {"@id":"__imp_load_GetICMProfileW","symbol_ids":["__imp_load_GetICMProfileW"]}

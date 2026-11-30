@@ -1,4 +1,2 @@
 {"@id":"GdiValidateHandle","symbol_ids":["GdiValidateHandle"]}
-{"@id":"NtGdiDvpGetVideoPortBandwidth","symbol_ids":["NtGdiDvpGetVideoPortBandwidth"]}
-{"@id":"NtGdiDvpGetVideoPortConnectInfo","symbol_ids":["NtGdiDvpGetVideoPortConnectInfo"]}
 {"@id":"__imp_load_GetOutlineTextMetricsA","symbol_ids":["__imp_load_GetOutlineTextMetricsA"]}

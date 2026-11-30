@@ -1,7 +1,3 @@
 {"@id":"DdEntry21","symbol_ids":["DdEntry21","NtGdiDdDeleteSurfaceObject"]}
 {"@id":"GdiGetLocalFont","symbol_ids":["GdiGetLocalFont"]}
-{"@id":"NtGdiDoBanding","symbol_ids":["NtGdiDoBanding"]}
-{"@id":"NtGdiHLSurfSetInformation","symbol_ids":["NtGdiHLSurfSetInformation"]}
-{"@id":"__imp_load_NtGdiAngleArc","symbol_ids":["__imp_load_NtGdiAngleArc"]}
-{"@id":"__imp_load_NtGdiSetBitmapBits","symbol_ids":["__imp_load_NtGdiSetBitmapBits"]}
 {"@id":"__imp_load_SetTextJustification","symbol_ids":["__imp_load_SetTextJustification"]}

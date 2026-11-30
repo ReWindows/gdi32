@@ -1,5 +1,3 @@
 {"@id":"D3DKMTGetDeviceState","symbol_ids":["D3DKMTGetDeviceState","NtGdiDdDDIGetDeviceState"]}
 {"@id":"GdiGetLocalBrush","symbol_ids":["GdiGetLocalBrush"]}
 {"@id":"GetFontFileData","symbol_ids":["GetFontFileData"]}
-{"@id":"SaveDCImpl","symbol_ids":["SaveDCImpl"]}
-{"@id":"__imp_load_NtGdiAddRemoteFontToDC","symbol_ids":["__imp_load_NtGdiAddRemoteFontToDC"]}

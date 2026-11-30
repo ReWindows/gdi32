@@ -1,6 +1,4 @@
 {"@id":"GetCharWidthI","symbol_ids":["GetCharWidthI"]}
 {"@id":"GetTextExtentExPointWPri","symbol_ids":["GetTextExtentExPointWPri"]}
-{"@id":"NtGdiGetDhpdev","symbol_ids":["NtGdiGetDhpdev"]}
 {"@id":"NtGdiXLATEOBJ_cGetPalette","symbol_ids":["NtGdiXLATEOBJ_cGetPalette","XLATEOBJ_cGetPalette"]}
-{"@id":"__imp_load_NtGdiDvpDestroyVideoPort","symbol_ids":["__imp_load_NtGdiDvpDestroyVideoPort"]}
 {"@id":"__imp_load_SetLayout","symbol_ids":["__imp_load_SetLayout"]}

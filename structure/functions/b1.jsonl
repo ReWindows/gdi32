@@ -5,4 +5,3 @@
 {"@id":"__imp_load_CreateFontIndirectExA","symbol_ids":["__imp_load_CreateFontIndirectExA"]}
 {"@id":"__imp_load_ExtTextOutAImpl","symbol_ids":["__imp_load_ExtTextOutAImpl"]}
 {"@id":"__imp_load_NtGdiBRUSHOBJ_ulGetBrushColor","symbol_ids":["__imp_load_NtGdiBRUSHOBJ_ulGetBrushColor"]}
-{"@id":"__imp_load_NtGdiResetDC","symbol_ids":["__imp_load_NtGdiResetDC"]}

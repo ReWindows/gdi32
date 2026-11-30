@@ -1,10 +1,7 @@
-{"/rva":28992,"/size":0,"/vaddr":6442479936,"@id":"D3DKMTFlipOverlay"}
-{"/rva":43552,"/size":0,"/vaddr":6442494496,"@id":"GdiGetCodePage"}
-{"/rva":36688,"/size":16,"/vaddr":6442487632,"@id":"NtGdiD3dDrawPrimitives2"}
-{"/rva":30288,"/size":16,"/vaddr":6442481232,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
-{"/rva":36016,"/size":16,"/vaddr":6442486960,"@id":"NtGdiDdGetMoCompFormats"}
-{"/rva":60736,"/size":0,"/vaddr":6442511680,"@id":"NtGdiXLATEOBJ_iXlate"}
-{"/rva":79840,"/size":0,"/vaddr":6442530784,"@id":"__imp_GdiSupportsFontChangeEvent"}
-{"/rva":201128,"/size":0,"/vaddr":6442652072,"@id":"__imp_NtGdiDvpFlipVideoPort"}
-{"/rva":201296,"/size":0,"/vaddr":6442652240,"@id":"__imp_NtGdiExcludeClipRect"}
-{"/rva":55856,"/size":32,"/vaddr":6442506800,"@id":"__imp_load_NtGdiGetWidthTable"}
+{"/rva":29056,"/size":0,"/vaddr":6442480000,"@id":"D3DKMTFlipOverlay"}
+{"/rva":38816,"/size":0,"/vaddr":6442489760,"@id":"GdiGetCodePage"}
+{"/rva":34528,"/size":6,"/vaddr":6442485472,"@id":"NtGdiD3dDrawPrimitives2"}
+{"/rva":30448,"/size":16,"/vaddr":6442481392,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/rva":34080,"/size":6,"/vaddr":6442485024,"@id":"NtGdiDdGetMoCompFormats"}
+{"/rva":44416,"/size":0,"/vaddr":6442495360,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/rva":59496,"/size":0,"/vaddr":6442510440,"@id":"__imp_GdiSupportsFontChangeEvent"}

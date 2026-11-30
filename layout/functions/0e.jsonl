@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16752,"/size":48,"@id":"CreateICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15744,"/size":256,"@id":"D3DKMTRegisterTrimNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47776,"/size":16,"@id":"GetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53968,"/size":16,"@id":"NtGdiGetDCforBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4272,"/size":96,"@id":"Polygon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75152,"/size":32,"@id":"SetPolyFillMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53552,"/size":32,"@id":"__imp_load_NtGdiGetCharSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60656,"/size":32,"@id":"__imp_load_NtGdiXLATEOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17120,"/size":128,"@id":"CreateICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16432,"/size":256,"@id":"D3DKMTRegisterTrimNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41792,"/size":6,"@id":"GetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":96,"@id":"Polygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20352,"/size":32,"@id":"SetPolyFillMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44358,"/size":26,"@id":"__imp_load_NtGdiXLATEOBJ_hGetColorTransform"}

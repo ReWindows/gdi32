@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31840,"/size":16,"@id":"AddFontResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24672,"/size":16,"@id":"GetTextExtentExPointI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50128,"/size":16,"@id":"NtGdiCreateBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12656,"/size":64,"@id":"SetBkMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41552,"/size":32,"@id":"__imp_load_GdiCleanCacheDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46448,"/size":32,"@id":"__imp_load_GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31520,"/size":6,"@id":"AddFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52496,"/size":144,"@id":"GetTextExtentExPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13184,"/size":64,"@id":"SetBkMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37478,"/size":26,"@id":"__imp_load_GdiCleanCacheDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40934,"/size":26,"@id":"__imp_load_GetETM"}

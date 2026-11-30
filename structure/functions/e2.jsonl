@@ -1,11 +1,8 @@
 {"@id":"D3DKMTOpenAdapterFromGdiDisplayName","symbol_ids":["D3DKMTOpenAdapterFromGdiDisplayName"]}
 {"@id":"D3DKMTSignalSynchronizationObjectFromGpu","symbol_ids":["D3DKMTSignalSynchronizationObjectFromGpu","NtGdiDdDDISignalSynchronizationObjectFromGpu"]}
-{"@id":"ExtTextOutWImpl","symbol_ids":["ExtTextOutWImpl"]}
 {"@id":"GetCharWidthFloatA","symbol_ids":["GetCharWidthFloatA"]}
 {"@id":"GetPolyFillMode","symbol_ids":["GetPolyFillMode"]}
-{"@id":"NtGdiRemoveFontMemResourceEx","symbol_ids":["NtGdiRemoveFontMemResourceEx"]}
 {"@id":"__imp_load_GdiConvertDC","symbol_ids":["__imp_load_GdiConvertDC"]}
 {"@id":"__imp_load_GdiEntry15","symbol_ids":["__imp_load_GdiEntry15"]}
-{"@id":"__imp_load_NtGdiDrawEscape","symbol_ids":["__imp_load_NtGdiDrawEscape"]}
 {"@id":"__imp_load_QueryFontAssocStatus","symbol_ids":["__imp_load_QueryFontAssocStatus"]}
 {"@id":"__imp_load_SetPixelV","symbol_ids":["__imp_load_SetPixelV"]}

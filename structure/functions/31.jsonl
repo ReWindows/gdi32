@@ -3,6 +3,3 @@
 {"@id":"GdiConvertFont","symbol_ids":["GdiConvertFont"]}
 {"@id":"GetBitmapBits","symbol_ids":["GetBitmapBits","GetBitmapBitsStub"]}
 {"@id":"GetTextExtentPointA","symbol_ids":["GetTextExtentPointA","GetTextExtentPointAStub"]}
-{"@id":"NtGdiChangeGhostFont","symbol_ids":["NtGdiChangeGhostFont"]}
-{"@id":"NtGdiDvpDestroyVideoPort","symbol_ids":["NtGdiDvpDestroyVideoPort"]}
-{"@id":"NtGdiGetPixel","symbol_ids":["NtGdiGetPixel"]}

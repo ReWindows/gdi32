@@ -4,6 +4,4 @@
 {"@id":"__imp_load_EnumFontFamiliesExA","symbol_ids":["__imp_load_EnumFontFamiliesExA"]}
 {"@id":"__imp_load_FixBrushOrgEx","symbol_ids":["__imp_load_FixBrushOrgEx"]}
 {"@id":"__imp_load_NtGdiDdGetMoCompGuids","symbol_ids":["__imp_load_NtGdiDdGetMoCompGuids"]}
-{"@id":"__imp_load_NtGdiEndPath","symbol_ids":["__imp_load_NtGdiEndPath"]}
-{"@id":"__imp_load_NtGdiStrokePath","symbol_ids":["__imp_load_NtGdiStrokePath"]}
 {"@id":"__imp_load_SetPaletteEntries","symbol_ids":["__imp_load_SetPaletteEntries"]}

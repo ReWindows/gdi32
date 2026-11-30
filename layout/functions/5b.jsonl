@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71568,"/size":128,"@id":"ExtEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57616,"/size":16,"@id":"NtGdiRemoveFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41504,"/size":32,"@id":"__imp_load_GdiArtificialDecrementDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41072,"/size":32,"@id":"__imp_load_NtGdiFONTOBJ_vGetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21264,"/size":128,"@id":"ExtEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37446,"/size":26,"@id":"__imp_load_GdiArtificialDecrementDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37158,"/size":26,"@id":"__imp_load_NtGdiFONTOBJ_vGetInfo"}

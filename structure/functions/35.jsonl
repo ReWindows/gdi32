@@ -2,7 +2,6 @@
 {"@id":"D3DKMTGetPresentQueueEvent","symbol_ids":["D3DKMTGetPresentQueueEvent","NtGdiDdDDIGetPresentQueueEvent"]}
 {"@id":"GdiPlayJournal","symbol_ids":["GdiPlayJournal"]}
 {"@id":"GetEnhMetaFileDescriptionA","symbol_ids":["GetEnhMetaFileDescriptionA","GetEnhMetaFileDescriptionAStub"]}
-{"@id":"IntersectClipRectImpl","symbol_ids":["IntersectClipRectImpl"]}
 {"@id":"PtVisible","symbol_ids":["PtVisible"]}
 {"@id":"__imp_load_GetGlyphIndicesW","symbol_ids":["__imp_load_GetGlyphIndicesW"]}
 {"@id":"__imp_load_SetVirtualResolution","symbol_ids":["__imp_load_SetVirtualResolution"]}

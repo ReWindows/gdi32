@@ -1,4 +1,3 @@
-{"@id":"GetGlyphOutlineW","symbol_ids":["GetGlyphOutlineW"]}
-{"@id":"NtGdiCreateRectRgn","symbol_ids":["NtGdiCreateRectRgn"]}
+{"@id":"GdiGetVariationStoreDelta","symbol_ids":["GdiGetVariationStoreDelta"]}
+{"@id":"GetGlyphOutlineW","symbol_ids":["GetGlyphOutlineW","GetGlyphOutlineWStub"]}
 {"@id":"__imp_load_GetMetaRgn","symbol_ids":["__imp_load_GetMetaRgn"]}
-{"@id":"__imp_load_NtGdiStartDoc","symbol_ids":["__imp_load_NtGdiStartDoc"]}

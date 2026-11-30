@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37024,"/size":16,"@id":"DdEntry56"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45136,"/size":16,"@id":"GdiSetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53728,"/size":16,"@id":"NtGdiGetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50000,"/size":32,"@id":"__imp_load_NtGdiComputeXformCoefficients"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34688,"/size":32,"@id":"__imp_load_NtGdiDdCanCreateSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43328,"/size":32,"@id":"__imp_load_NtGdiFullscreenControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54464,"/size":32,"@id":"__imp_load_NtGdiGetFontFileInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56624,"/size":32,"@id":"__imp_load_NtGdiMonoBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59504,"/size":32,"@id":"__imp_load_NtGdiSetSizeDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29328,"/size":16,"@id":"D3DKMTGetProcessSchedulingPriorityBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34752,"/size":6,"@id":"DdEntry56"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39936,"/size":6,"@id":"GdiSetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33190,"/size":26,"@id":"__imp_load_NtGdiDdCanCreateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38662,"/size":26,"@id":"__imp_load_NtGdiFullscreenControl"}

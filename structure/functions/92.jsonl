@@ -4,4 +4,3 @@
 {"@id":"InvertRgn","symbol_ids":["InvertRgn","InvertRgnStub"]}
 {"@id":"__imp_load_GdiConvertEnhMetaFile","symbol_ids":["__imp_load_GdiConvertEnhMetaFile"]}
 {"@id":"__imp_load_MirrorRgn","symbol_ids":["__imp_load_MirrorRgn"]}
-{"@id":"__imp_load_NtGdiExtFloodFill","symbol_ids":["__imp_load_NtGdiExtFloodFill"]}

@@ -4,4 +4,3 @@
 {"@id":"SetRelAbs","symbol_ids":["SetRelAbs"]}
 {"@id":"__imp_load_NtGdiDDCCIGetCapabilitiesString","symbol_ids":["__imp_load_NtGdiDDCCIGetCapabilitiesString"]}
 {"@id":"__imp_load_NtGdiPATHOBJ_bEnumClipLines","symbol_ids":["__imp_load_NtGdiPATHOBJ_bEnumClipLines"]}
-{"@id":"__imp_load_NtGdiSetMetaRgn","symbol_ids":["__imp_load_NtGdiSetMetaRgn"]}

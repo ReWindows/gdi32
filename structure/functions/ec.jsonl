@@ -1,5 +1,5 @@
 {"@id":"D3DKMTOfferAllocations","symbol_ids":["D3DKMTOfferAllocations","NtGdiDdDDIOfferAllocations"]}
 {"@id":"ExtSelectClipRgn","symbol_ids":["ExtSelectClipRgn"]}
 {"@id":"GetDCBrushColor","symbol_ids":["GetDCBrushColor"]}
+{"@id":"__guard_ss_verify_failure","symbol_ids":["__guard_ss_verify_failure"]}
 {"@id":"__imp_load_GetEnhMetaFileW","symbol_ids":["__imp_load_GetEnhMetaFileW"]}
-{"@id":"__imp_load_NtGdiPtVisible","symbol_ids":["__imp_load_NtGdiPtVisible"]}

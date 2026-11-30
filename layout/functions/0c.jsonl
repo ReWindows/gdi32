@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29360,"/size":16,"@id":"D3DKMTMakeResident"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63376,"/size":16,"@id":"StartDocWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39200,"/size":32,"@id":"__imp_load_EngLoadModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29520,"/size":16,"@id":"D3DKMTMakeResident"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36070,"/size":26,"@id":"__imp_load_EngLoadModule"}

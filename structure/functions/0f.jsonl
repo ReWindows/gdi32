@@ -1,6 +1,4 @@
 {"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
-{"@id":"NtGdiGetDCDword","symbol_ids":["NtGdiGetDCDword"]}
-{"@id":"StartPageImpl","symbol_ids":["StartPageImpl"]}
 {"@id":"UpdateICMRegKeyA","symbol_ids":["UpdateICMRegKeyA"]}
 {"@id":"__imp_load_DwmCreatedBitmapRemotingOutput","symbol_ids":["__imp_load_DwmCreatedBitmapRemotingOutput"]}
 {"@id":"__imp_load_GetCharABCWidthsFloatA","symbol_ids":["__imp_load_GetCharABCWidthsFloatA"]}

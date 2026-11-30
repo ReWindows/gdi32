@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27584,"/size":16,"@id":"#ordinal1000"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":16,"@id":"D3DKMTOpenAdapterFromLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43648,"/size":16,"@id":"GdiGetDevmodeForPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22272,"/size":16,"@id":"SetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50528,"/size":32,"@id":"__imp_load_NtGdiCreateEllipticRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58064,"/size":32,"@id":"__imp_load_NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27712,"/size":6,"@id":"#ordinal1000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29712,"/size":16,"@id":"D3DKMTOpenAdapterFromLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38880,"/size":6,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24304,"/size":6,"@id":"SetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43174,"/size":26,"@id":"__imp_load_NtGdiSTROBJ_vEnumStart"}

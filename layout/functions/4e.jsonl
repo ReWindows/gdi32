@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29776,"/size":16,"@id":"D3DKMTOutputDuplPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13968,"/size":32,"@id":"IntersectClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52880,"/size":32,"@id":"__imp_load_NtGdiExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29936,"/size":16,"@id":"D3DKMTOutputDuplPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14480,"/size":32,"@id":"IntersectClipRect"}

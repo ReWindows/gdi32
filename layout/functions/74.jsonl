@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34528,"/size":16,"@id":"DdEntry0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45280,"/size":16,"@id":"GdiStartPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31232,"/size":16,"@id":"NtGdiExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57904,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23008,"/size":32,"@id":"__imp_load_GetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50912,"/size":32,"@id":"__imp_load_NtGdiCreateSessionMappedDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61808,"/size":32,"@id":"__imp_load_ScaleViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62384,"/size":32,"@id":"__imp_load_SetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63632,"/size":32,"@id":"__imp_load_UnloadNetworkFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33088,"/size":6,"@id":"DdEntry0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40032,"/size":6,"@id":"GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43072,"/size":6,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24758,"/size":12,"@id":"__imp_load_GetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43270,"/size":26,"@id":"__imp_load_ScaleViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43590,"/size":26,"@id":"__imp_load_SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44134,"/size":26,"@id":"__imp_load_UnloadNetworkFonts"}

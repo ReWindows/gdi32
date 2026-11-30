@@ -1,7 +1,5 @@
 {"@id":"ConfigureOPMProtectedOutput","symbol_ids":["ConfigureOPMProtectedOutput","NtGdiConfigureOPMProtectedOutput"]}
 {"@id":"LpkGetEditControl","symbol_ids":["LpkGetEditControl"]}
-{"@id":"NtGdiCreateDIBSection","symbol_ids":["NtGdiCreateDIBSection"]}
-{"@id":"NtGdiGetNearestColor","symbol_ids":["NtGdiGetNearestColor"]}
 {"@id":"__imp_load_CreateEnhMetaFileW","symbol_ids":["__imp_load_CreateEnhMetaFileW"]}
 {"@id":"__imp_load_DwmHLSurfSetSignalOnDirty","symbol_ids":["__imp_load_DwmHLSurfSetSignalOnDirty"]}
 {"@id":"__imp_load_EngReleaseSemaphore","symbol_ids":["__imp_load_EngReleaseSemaphore"]}

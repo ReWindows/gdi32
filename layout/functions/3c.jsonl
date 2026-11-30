@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":52768,"/size":16,"@id":"NtGdiExtEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47456,"/size":32,"@id":"__imp_load_GetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36272,"/size":32,"@id":"__imp_load_NtGdiDdQueryMoCompStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58496,"/size":32,"@id":"__imp_load_NtGdiSetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41574,"/size":26,"@id":"__imp_load_GetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34246,"/size":26,"@id":"__imp_load_NtGdiDdQueryMoCompStatus"}

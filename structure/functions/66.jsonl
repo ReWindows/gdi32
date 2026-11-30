@@ -2,7 +2,6 @@
 {"@id":"GdiDrawStream","symbol_ids":["GdiDrawStream"]}
 {"@id":"GdiEntry16","symbol_ids":["GdiEntry16"]}
 {"@id":"GetCharABCWidthsA","symbol_ids":["GetCharABCWidthsA"]}
-{"@id":"GetClipBoxImpl","symbol_ids":["GetClipBoxImpl"]}
 {"@id":"GetFontFileInfo","symbol_ids":["GetFontFileInfo"]}
 {"@id":"GetOutlineTextMetricsA","symbol_ids":["GetOutlineTextMetricsA","GetOutlineTextMetricsAStub"]}
 {"@id":"GetTextFaceAliasW","symbol_ids":["GetTextFaceAliasW"]}
@@ -10,5 +9,3 @@
 {"@id":"__imp_load_GdiCreateLocalMetaFilePict","symbol_ids":["__imp_load_GdiCreateLocalMetaFilePict"]}
 {"@id":"__imp_load_NtGdiBRUSHOBJ_pvGetRbrush","symbol_ids":["__imp_load_NtGdiBRUSHOBJ_pvGetRbrush"]}
 {"@id":"__imp_load_NtGdiFONTOBJ_pvTrueTypeFontFile","symbol_ids":["__imp_load_NtGdiFONTOBJ_pvTrueTypeFontFile"]}
-{"@id":"__imp_load_NtGdiMakeFontDir","symbol_ids":["__imp_load_NtGdiMakeFontDir"]}
-{"@id":"__imp_load_NtGdiQueryFontAssocInfo","symbol_ids":["__imp_load_NtGdiQueryFontAssocInfo"]}

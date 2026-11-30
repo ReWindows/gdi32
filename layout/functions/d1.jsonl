@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29296,"/size":16,"@id":"D3DKMTInvalidateActiveVidPn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30032,"/size":16,"@id":"D3DKMTQueryStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20560,"/size":96,"@id":"IsCreatePalettePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31120,"/size":16,"@id":"MF16_DeleteObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56800,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62416,"/size":16,"@id":"SetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53072,"/size":32,"@id":"__imp_load_NtGdiFlattenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53984,"/size":32,"@id":"__imp_load_NtGdiGetDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29456,"/size":16,"@id":"D3DKMTInvalidateActiveVidPn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30192,"/size":16,"@id":"D3DKMTQueryStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23112,"/size":78,"@id":"IsCreatePalettePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42496,"/size":6,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43616,"/size":6,"@id":"SetColorAdjustment"}

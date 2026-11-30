@@ -4,5 +4,5 @@
 {"@id":"EngStrokePath","symbol_ids":["EngStrokePath","NtGdiEngStrokePath"]}
 {"@id":"GdiFullscreenControl","symbol_ids":["GdiFullscreenControl","NtGdiFullscreenControl"]}
 {"@id":"GetDIBits","symbol_ids":["GetDIBits","GetDIBitsStub"]}
-{"@id":"NtGdiInvertRgn","symbol_ids":["NtGdiInvertRgn"]}
+{"@id":"__imp_load_GetDCDpiScaleValue","symbol_ids":["__imp_load_GetDCDpiScaleValue"]}
 {"@id":"__imp_load_GetPolyFillMode","symbol_ids":["__imp_load_GetPolyFillMode"]}

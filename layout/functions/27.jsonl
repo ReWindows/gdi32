@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4464,"/size":160,"@id":"ExtTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49168,"/size":16,"@id":"NtGdiAddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21440,"/size":32,"@id":"__imp_load_GdiAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52928,"/size":32,"@id":"__imp_load_NtGdiExtTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63008,"/size":32,"@id":"__imp_load_SetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4704,"/size":160,"@id":"ExtTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23702,"/size":154,"@id":"__imp_load_GdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43942,"/size":26,"@id":"__imp_load_SetSystemPaletteUse"}

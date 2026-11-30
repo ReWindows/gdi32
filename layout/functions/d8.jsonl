@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31888,"/size":16,"@id":"AddFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21376,"/size":16,"@id":"ChoosePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30656,"/size":16,"@id":"D3DKMTUnpinDirectFlipResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17472,"/size":64,"@id":"SetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25440,"/size":32,"@id":"__imp_load_GetTextFaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53504,"/size":32,"@id":"__imp_load_NtGdiGetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31552,"/size":6,"@id":"AddFontResourceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23664,"/size":6,"@id":"ChoosePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30912,"/size":16,"@id":"D3DKMTUnpinDirectFlipResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4496,"/size":64,"@id":"SetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26122,"/size":12,"@id":"__imp_load_GetTextFaceA"}

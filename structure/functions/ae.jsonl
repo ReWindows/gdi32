@@ -1,7 +1,5 @@
 {"@id":"D3DKMTPollDisplayChildren","symbol_ids":["D3DKMTPollDisplayChildren","NtGdiDdDDIPollDisplayChildren"]}
 {"@id":"DdEntry42","symbol_ids":["DdEntry42","NtGdiDdQueryMoCompStatus"]}
-{"@id":"NtGdiAbortPath","symbol_ids":["NtGdiAbortPath"]}
-{"@id":"NtGdiExtTextOutW","symbol_ids":["NtGdiExtTextOutW"]}
 {"@id":"SetPaletteEntries","symbol_ids":["SetPaletteEntries","SetPaletteEntriesStub"]}
 {"@id":"SetWindowOrgEx","symbol_ids":["SetWindowOrgEx","SetWindowOrgExStub"]}
 {"@id":"__imp_load_GdiEntry12","symbol_ids":["__imp_load_GdiEntry12"]}

@@ -1,8 +1,5 @@
+{"@id":"D3DKMTGetPostCompositionCaps","symbol_ids":["D3DKMTGetPostCompositionCaps","NtGdiDdDDIGetPostCompositionCaps"]}
 {"@id":"EngDeleteSemaphore","symbol_ids":["EngDeleteSemaphore"]}
 {"@id":"EnumFontFamiliesExW","symbol_ids":["EnumFontFamiliesExW"]}
-{"@id":"NtGdiGetPath","symbol_ids":["NtGdiGetPath"]}
 {"@id":"SelectObject","symbol_ids":["SelectObject"]}
 {"@id":"__imp_load_CreateFontIndirectWImpl","symbol_ids":["__imp_load_CreateFontIndirectWImpl"]}
-{"@id":"__imp_load_NtGdiGetUFIPathname","symbol_ids":["__imp_load_NtGdiGetUFIPathname"]}
-{"@id":"__imp_load_NtGdiRestoreDC","symbol_ids":["__imp_load_NtGdiRestoreDC"]}
-{"@id":"__imp_load_NtGdiSetLayout","symbol_ids":["__imp_load_NtGdiSetLayout"]}

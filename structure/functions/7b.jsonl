@@ -4,7 +4,3 @@
 {"@id":"GetNumberOfPhysicalMonitors","symbol_ids":["GetNumberOfPhysicalMonitors","NtGdiGetNumberOfPhysicalMonitors"]}
 {"@id":"__imp_load_EngComputeGlyphSet","symbol_ids":["__imp_load_EngComputeGlyphSet"]}
 {"@id":"__imp_load_GetBkMode","symbol_ids":["__imp_load_GetBkMode"]}
-{"@id":"__imp_load_NtGdiDescribePixelFormat","symbol_ids":["__imp_load_NtGdiDescribePixelFormat"]}
-{"@id":"__imp_load_NtGdiDvpGetVideoPortLine","symbol_ids":["__imp_load_NtGdiDvpGetVideoPortLine"]}
-{"@id":"__imp_load_NtGdiSetLinkedUFIs","symbol_ids":["__imp_load_NtGdiSetLinkedUFIs"]}
-{"@id":"vDeleteLOCALFONT","symbol_ids":["vDeleteLOCALFONT"]}
