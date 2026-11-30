@@ -1,6 +1,6 @@
 {"/rva":31840,"/size":16,"/vaddr":6442482784,"@id":"AddFontResourceExA"}
 {"/rva":24672,"/size":16,"/vaddr":6442475616,"@id":"GetTextExtentExPointI"}
-{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"IsPlayEnhMetaFilePresent"}
+{"/rva":26156,"/size":0,"/vaddr":6442477100,"@id":"IsPlayEnhMetaFilePresent"}
 {"/rva":64060,"/size":0,"/vaddr":6442515004,"@id":"IsResizePalettePresent"}
 {"/rva":50128,"/size":16,"/vaddr":6442501072,"@id":"NtGdiCreateBitmap"}
 {"/rva":28448,"/size":16,"/vaddr":6442479392,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}

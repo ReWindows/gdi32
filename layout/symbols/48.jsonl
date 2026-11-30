@@ -2,7 +2,7 @@
 {"/rva":28720,"/size":0,"/vaddr":6442479664,"@id":"D3DKMTCreatePagingQueue"}
 {"/rva":29664,"/size":0,"/vaddr":6442480608,"@id":"D3DKMTOpenSyncObjectFromNtHandle"}
 {"/rva":64060,"/size":0,"/vaddr":6442515004,"@id":"IsPolygonPresent"}
-{"/rva":26156,"/size":84,"/vaddr":6442477100,"@id":"IsSetMetaFileBitsExPresent"}
+{"/rva":26240,"/size":96,"/vaddr":6442477184,"@id":"IsSetMetaFileBitsExPresent"}
 {"/rva":64060,"/size":84,"/vaddr":6442515004,"@id":"IsUpdateColorsPresent"}
 {"/rva":37024,"/size":16,"/vaddr":6442487968,"@id":"NtGdiDdWaitForVerticalBlank"}
 {"/rva":38848,"/size":16,"/vaddr":6442489792,"@id":"NtGdiEngFillPath"}

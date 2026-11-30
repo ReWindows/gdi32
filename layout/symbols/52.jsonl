@@ -2,7 +2,7 @@
 {"/rva":30064,"/size":0,"/vaddr":6442481008,"@id":"D3DKMTQueryVideoMemoryInfo"}
 {"/rva":15680,"/size":64,"/vaddr":6442466624,"@id":"GetCurrentObjectStub"}
 {"/rva":64060,"/size":0,"/vaddr":6442515004,"@id":"IsArcPresent"}
-{"/rva":26156,"/size":0,"/vaddr":6442477100,"@id":"IsDeleteMetaFilePresent"}
+{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"IsDeleteMetaFilePresent"}
 {"/rva":22572,"/size":0,"/vaddr":6442473516,"@id":"IsGetViewportOrgExPresent"}
 {"/rva":29136,"/size":16,"/vaddr":6442480080,"@id":"NtGdiDdDDIGetMultisampleMethodList"}
 {"/rva":30080,"/size":16,"/vaddr":6442481024,"@id":"NtGdiDdDDIReclaimAllocations"}

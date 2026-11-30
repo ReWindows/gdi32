@@ -3,7 +3,7 @@
 {"/rva":36832,"/size":0,"/vaddr":6442487776,"@id":"DdEntry52"}
 {"/rva":68528,"/size":20,"/vaddr":6442519472,"@id":"GdiSetLastError"}
 {"/rva":30928,"/size":0,"/vaddr":6442481872,"@id":"GetCOPPCompatibleOPMInformation"}
-{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"IsCloseEnhMetaFilePresent"}
+{"/rva":26156,"/size":0,"/vaddr":6442477100,"@id":"IsCloseEnhMetaFilePresent"}
 {"/rva":55840,"/size":16,"/vaddr":6442506784,"@id":"NtGdiGetUFIPathname"}
 {"/rva":57232,"/size":16,"/vaddr":6442508176,"@id":"NtGdiPolyPatBlt"}
 {"/rva":172387,"/size":0,"/vaddr":6442623331,"@id":"ScriptStringGetLogicalWidths"}
