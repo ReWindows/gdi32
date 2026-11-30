@@ -8,7 +8,7 @@
 {"/rva":38384,"/size":6,"/vaddr":6442489328,"@id":"GdiEntry15"}
 {"/rva":41296,"/size":6,"/vaddr":6442492240,"@id":"GetGlyphIndicesA"}
 {"/rva":4560,"/size":144,"/vaddr":6442455504,"@id":"GetTextExtentExPointWStub"}
-{"/rva":23080,"/size":0,"/vaddr":6442474024,"@id":"IsGetSystemPaletteEntriesPresent"}
+{"/rva":23160,"/size":0,"/vaddr":6442474104,"@id":"IsGetSystemPaletteEntriesPresent"}
 {"/rva":36304,"/size":6,"/vaddr":6442487248,"@id":"NtGdiEngPaint"}
 {"/rva":58144,"/size":0,"/vaddr":6442509088,"@id":"__imp_NtGdiDdDDICheckExclusiveOwnership"}
 {"/rva":59304,"/size":0,"/vaddr":6442510248,"@id":"__imp_NtGdiDdDDISignalSynchronizationObject"}

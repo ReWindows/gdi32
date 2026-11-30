@@ -3,7 +3,7 @@
 {"/rva":38448,"/size":6,"/vaddr":6442489392,"@id":"GdiEntry2"}
 {"/rva":40912,"/size":6,"/vaddr":6442491856,"@id":"GetDCDpiScaleValue"}
 {"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsExtSelectClipRgnImplPresent"}
-{"/rva":23160,"/size":78,"/vaddr":6442474104,"@id":"IsGetNearestPaletteIndexPresent"}
+{"/rva":23080,"/size":80,"/vaddr":6442474024,"@id":"IsGetNearestPaletteIndexPresent"}
 {"/rva":115695,"/size":0,"/vaddr":6442566639,"@id":"LpkGetTextExtentExPoint"}
 {"/rva":43280,"/size":0,"/vaddr":6442494224,"@id":"NtGdiScaleRgn"}
 {"/rva":118813,"/size":0,"/vaddr":6442569757,"@id":"ScriptRecordDigitSubstitution"}

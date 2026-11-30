@@ -1,6 +1,6 @@
 {"/rva":33392,"/size":0,"/vaddr":6442484336,"@id":"DdEntry16"}
 {"/rva":40112,"/size":6,"/vaddr":6442491056,"@id":"GdiSwapBuffers"}
-{"/rva":23080,"/size":0,"/vaddr":6442474024,"@id":"IsRealizePalettePresent"}
+{"/rva":23160,"/size":0,"/vaddr":6442474104,"@id":"IsRealizePalettePresent"}
 {"/rva":36560,"/size":6,"/vaddr":6442487504,"@id":"NtGdiEngStrokePath"}
 {"/rva":37200,"/size":6,"/vaddr":6442488144,"@id":"NtGdiFONTOBJ_pxoGetXform"}
 {"/rva":54400,"/size":0,"/vaddr":6442505344,"@id":"SetMetaFileBitsEx"}
