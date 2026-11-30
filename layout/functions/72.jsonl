@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57808,"/size":176,"@id":"Arc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49392,"/size":80,"@id":"CreateFontIndirectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36864,"/size":12,"@id":"DdEntry40"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40480,"/size":12,"@id":"GdiFixUpHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44224,"/size":12,"@id":"PolyTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42700,"/size":20,"@id":"__imp_load_GetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43148,"/size":20,"@id":"__imp_load_GetICMProfileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44236,"/size":20,"@id":"__imp_load_PtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57616,"/size":176,"@id":"Arc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49200,"/size":80,"@id":"CreateFontIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36832,"/size":12,"@id":"DdEntry40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40448,"/size":12,"@id":"GdiFixUpHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44160,"/size":12,"@id":"PolyTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42636,"/size":20,"@id":"__imp_load_GetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43084,"/size":20,"@id":"__imp_load_GetICMProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44172,"/size":20,"@id":"__imp_load_PtVisible"}

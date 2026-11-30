@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38336,"/size":12,"@id":"EngQueryLocalTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28704,"/size":12,"@id":"GetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16624,"/size":128,"@id":"GetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46106,"/size":18,"@id":"__imp_load_FillPathImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40300,"/size":20,"@id":"__imp_load_GdiEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38304,"/size":12,"@id":"EngQueryLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28672,"/size":12,"@id":"GetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16592,"/size":128,"@id":"GetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46042,"/size":18,"@id":"__imp_load_FillPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40268,"/size":20,"@id":"__imp_load_GdiEntry5"}

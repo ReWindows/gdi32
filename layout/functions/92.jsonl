@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35776,"/size":12,"@id":"DdEntry1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28768,"/size":12,"@id":"GetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59488,"/size":80,"@id":"InvertRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39212,"/size":20,"@id":"__imp_load_GdiConvertEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43884,"/size":20,"@id":"__imp_load_MirrorRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35744,"/size":12,"@id":"DdEntry1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28736,"/size":12,"@id":"GetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59296,"/size":80,"@id":"InvertRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39180,"/size":20,"@id":"__imp_load_GdiConvertEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43820,"/size":20,"@id":"__imp_load_MirrorRgn"}

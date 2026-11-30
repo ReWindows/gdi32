@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35008,"/size":12,"@id":"CopyMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39392,"/size":12,"@id":"GdiConvertToDevmodeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43360,"/size":12,"@id":"GetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29604,"/size":18,"@id":"__imp_load_GetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34976,"/size":12,"@id":"CopyMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39360,"/size":12,"@id":"GdiConvertToDevmodeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43296,"/size":12,"@id":"GetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29572,"/size":18,"@id":"__imp_load_GetPixel"}

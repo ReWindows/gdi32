@@ -1,9 +1,9 @@
-{"/rva":9760,"/size":992,"/vaddr":6442460704,"@id":"CombineRgn"}
-{"/rva":122156,"/size":0,"/vaddr":6442573100,"@id":"D3DKMTUpdateAllocationProperty"}
-{"/rva":25776,"/size":0,"/vaddr":6442476720,"@id":"EngCheckAbort"}
-{"/rva":25488,"/size":16,"/vaddr":6442476432,"@id":"NtGdiCreateOPMProtectedOutputs"}
-{"/rva":17808,"/size":80,"/vaddr":6442468752,"@id":"RectVisibleStub"}
+{"/rva":9728,"/size":992,"/vaddr":6442460672,"@id":"CombineRgn"}
+{"/rva":121926,"/size":0,"/vaddr":6442572870,"@id":"D3DKMTUpdateAllocationProperty"}
+{"/rva":25744,"/size":0,"/vaddr":6442476688,"@id":"EngCheckAbort"}
+{"/rva":25456,"/size":16,"/vaddr":6442476400,"@id":"NtGdiCreateOPMProtectedOutputs"}
+{"/rva":17776,"/size":80,"/vaddr":6442468720,"@id":"RectVisibleStub"}
 {"/rva":152600,"/size":0,"/vaddr":6442603544,"@id":"__imp_GetTextExtentExPointA"}
-{"/rva":155544,"/size":0,"/vaddr":6442606488,"@id":"__imp_MF_DeleteObjectHelper"}
+{"/rva":155536,"/size":0,"/vaddr":6442606480,"@id":"__imp_MF_DeleteObjectHelper"}
 {"/rva":62568,"/size":0,"/vaddr":6442513512,"@id":"__imp_RtlInitUnicodeString"}
-{"/rva":41388,"/size":20,"/vaddr":6442492332,"@id":"__imp_load_GdiPrinterThunk"}
+{"/rva":41324,"/size":20,"/vaddr":6442492268,"@id":"__imp_load_GdiPrinterThunk"}

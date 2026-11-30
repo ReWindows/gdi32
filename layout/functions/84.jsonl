@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35488,"/size":12,"@id":"CreateICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41184,"/size":12,"@id":"GdiLoadType1Fonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28684,"/size":20,"@id":"__imp_load_GetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30700,"/size":20,"@id":"__imp_load_GetTextFaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35756,"/size":20,"@id":"__imp_load_NtGdiD3dContextCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36172,"/size":20,"@id":"__imp_load_NtGdiDdDeleteSurfaceObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35456,"/size":12,"@id":"CreateICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41120,"/size":12,"@id":"GdiLoadType1Fonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28652,"/size":20,"@id":"__imp_load_GetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30668,"/size":20,"@id":"__imp_load_GetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35724,"/size":20,"@id":"__imp_load_NtGdiD3dContextCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36140,"/size":20,"@id":"__imp_load_NtGdiDdDeleteSurfaceObject"}

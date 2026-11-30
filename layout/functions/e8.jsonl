@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9344,"/size":64,"@id":"HANDLE_TO_INDEX"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46682,"/size":18,"@id":"__imp_load_CreateEllipticRgnIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31200,"/size":18,"@id":"__imp_load_EnumFontFamiliesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38700,"/size":20,"@id":"__imp_load_FixBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36684,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompGuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47168,"/size":18,"@id":"__imp_load_SetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9312,"/size":64,"@id":"HANDLE_TO_INDEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46618,"/size":18,"@id":"__imp_load_CreateEllipticRgnIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31168,"/size":18,"@id":"__imp_load_EnumFontFamiliesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38668,"/size":20,"@id":"__imp_load_FixBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36652,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompGuids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47104,"/size":18,"@id":"__imp_load_SetPaletteEntries"}

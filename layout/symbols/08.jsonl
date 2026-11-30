@@ -1,8 +1,8 @@
 {"/rva":4496,"/size":0,"/vaddr":6442455440,"@id":"CreateBrushIndirect"}
-{"/rva":50112,"/size":112,"/vaddr":6442501056,"@id":"EnumMetaFileStub"}
-{"/rva":40544,"/size":12,"/vaddr":6442491488,"@id":"GdiGetBitmapBitsSize"}
-{"/rva":60448,"/size":0,"/vaddr":6442511392,"@id":"ResizePalette"}
+{"/rva":49920,"/size":112,"/vaddr":6442500864,"@id":"EnumMetaFileStub"}
+{"/rva":40512,"/size":12,"/vaddr":6442491456,"@id":"GdiGetBitmapBitsSize"}
+{"/rva":60256,"/size":0,"/vaddr":6442511200,"@id":"ResizePalette"}
 {"/rva":153808,"/size":0,"/vaddr":6442604752,"@id":"__imp_EnumFontFamiliesW"}
 {"/rva":154624,"/size":0,"/vaddr":6442605568,"@id":"__imp_MoveToExImpl"}
 {"/rva":152640,"/size":0,"/vaddr":6442603584,"@id":"__imp_SetPaletteEntries"}
-{"/rva":68400,"/size":0,"/vaddr":6442519344,"@id":"__sz_ext_ms_win_gdi_font_l1_1_3_dll"}
+{"/rva":68384,"/size":0,"/vaddr":6442519328,"@id":"__sz_ext_ms_win_gdi_font_l1_1_3_dll"}

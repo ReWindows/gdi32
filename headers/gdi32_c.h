@@ -715,7 +715,6 @@ extern "C" {
 // Export: GdiIsMetaPrintDC (ABI unverified)
 // Export: GdiIsPlayMetafileDC (ABI unverified)
 // Export: GdiIsScreenDC (ABI unverified)
-// Export: GdiIsTrackingEnabled (ABI unverified)
 // Export: GdiIsUMPDSandboxingEnabled (ABI unverified)
 // Export: GdiLoadType1Fonts (ABI unverified)
 // Export: GdiPlayDCScript (ABI unverified)
