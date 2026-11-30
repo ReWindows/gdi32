@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":799296,"/size":2032,"@id":"?BuildFixedStateDyanmicInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275360,"/size":12,"@id":"?UspFreeForUniStore@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190224,"/size":2119,"@id":"?apply@otlPairPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614288,"/size":128,"@id":"?bCheckRecord@MRNAMEDESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617968,"/size":144,"@id":"?bPlay@MRCREATEDIBPATTERNBRUSHPT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811952,"/size":104,"@id":"?glyphSets@otlGDefHeader@@QEBA?AVotlGlyphSetTable@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262124,"/size":537,"@id":"?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322304,"/size":16,"@id":"NtDCompositionTelemetryAnimationScenarioReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319200,"/size":16,"@id":"NtGdiExcludeClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331360,"/size":16,"@id":"NtUserGetImeHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333344,"/size":16,"@id":"NtUserRemoteRedrawRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319824,"/size":16,"@id":"NtUserSetClassLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333744,"/size":16,"@id":"NtUserSetImeInfoEx"}

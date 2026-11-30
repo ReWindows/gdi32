@@ -1,0 +1,5 @@
+{"@id":"D3DKMTPresent","symbol_ids":["D3DKMTPresent","NtGdiDdDDIPresent","ZwGdiDdDDIPresent"]}
+{"@id":"GetTransform","symbol_ids":["GetTransform"]}
+{"@id":"NtGdiSwapBuffers","symbol_ids":["NtGdiSwapBuffers","ZwGdiSwapBuffers"]}
+{"@id":"NtRIMUpdateInputObserverRegistration","symbol_ids":["NtRIMUpdateInputObserverRegistration","ZwRIMUpdateInputObserverRegistration"]}
+{"@id":"bAddUFIandWriteSpool","symbol_ids":["bAddUFIandWriteSpool"]}

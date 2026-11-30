@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":820592,"/size":280,"@id":"??0otlChainRuleTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170464,"/size":208,"@id":"?Resize@?$MemoryBuffer@UotlGlyphInfo@@@@QEAAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180408,"/size":589,"@id":"?SubstituteOtlChars@@YAJPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@PEBV2@111@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300736,"/size":64,"@id":"?bCheckRecord@MRFORCEUFIMAPPING@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71024,"/size":288,"@id":"GdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561680,"/size":84,"@id":"MirrorRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322112,"/size":16,"@id":"NtDCompositionSetResourceCallbackId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319936,"/size":16,"@id":"NtGdiGetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331552,"/size":16,"@id":"NtUserGetPointerCursorId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334816,"/size":16,"@id":"_guard_dispatch_icall_nop"}

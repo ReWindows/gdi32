@@ -1,0 +1,9 @@
+{"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z","symbol_ids":["?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z","CUspShapingFont::GetFontTable"]}
+{"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRGDICOMMENT::bPlay"]}
+{"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"AddToHandleTable","symbol_ids":["AddToHandleTable"]}
+{"@id":"DdEntry37","symbol_ids":["DdEntry37","NtGdiDdGetMoCompFormats","ZwGdiDdGetMoCompFormats"]}
+{"@id":"EngBitBlt","symbol_ids":["EngBitBlt","NtGdiEngBitBlt","ZwGdiEngBitBlt"]}
+{"@id":"NtGdiMirrorWindowOrg","symbol_ids":["NtGdiMirrorWindowOrg","ZwGdiMirrorWindowOrg"]}
+{"@id":"ResetDCW","symbol_ids":["ResetDCW"]}
+{"@id":"StringLengthWorkerW","symbol_ids":["StringLengthWorkerW"]}

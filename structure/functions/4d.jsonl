@@ -1,0 +1,11 @@
+{"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z","symbol_ids":["?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z","ShapingLibraryInternal::GetArabicCharClass"]}
+{"@id":"CreateCompatibleDC","symbol_ids":["CreateCompatibleDC"]}
+{"@id":"D3DKMTCreateContextVirtual","symbol_ids":["D3DKMTCreateContextVirtual","NtGdiDdDDICreateContextVirtual","ZwGdiDdDDICreateContextVirtual"]}
+{"@id":"DdEntry13","symbol_ids":["DdEntry13","NtGdiDdCanCreateD3DBuffer","ZwGdiDdCanCreateD3DBuffer"]}
+{"@id":"EngStrokeAndFillPath","symbol_ids":["EngStrokeAndFillPath","NtGdiEngStrokeAndFillPath","ZwGdiEngStrokeAndFillPath"]}
+{"@id":"GetDCDWord","symbol_ids":["GetDCDWord"]}
+{"@id":"GetFontRealizationInfo","symbol_ids":["GetFontRealizationInfo"]}
+{"@id":"InternalGdiPlayPageEMF","symbol_ids":["InternalGdiPlayPageEMF"]}
+{"@id":"NtDCompositionSignalGpuFence","symbol_ids":["NtDCompositionSignalGpuFence","ZwDCompositionSignalGpuFence"]}
+{"@id":"NtGdiXFORMOBJ_iGetXform","symbol_ids":["NtGdiXFORMOBJ_iGetXform","XFORMOBJ_iGetXform","ZwGdiXFORMOBJ_iGetXform"]}
+{"@id":"NtUserGetMenuBarInfo","symbol_ids":["NtUserGetMenuBarInfo","ZwUserGetMenuBarInfo"]}

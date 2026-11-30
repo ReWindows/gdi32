@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":12952,"/size":777,"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAKPEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284592,"/size":32,"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472368,"/size":60,"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320544,"/size":16,"@id":"CreateHalftonePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323824,"/size":16,"@id":"D3DKMTDestroyAllocation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326240,"/size":16,"@id":"DdEntry51"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323216,"/size":16,"@id":"DdEntry8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628276,"/size":260,"@id":"GetBrushBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326448,"/size":16,"@id":"NtGdiDvpColorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327472,"/size":16,"@id":"NtGdiFlattenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317696,"/size":16,"@id":"NtGdiRestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330752,"/size":16,"@id":"NtUserDrawMenuBarTemp"}

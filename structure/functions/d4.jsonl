@@ -1,0 +1,5 @@
+{"@id":"MF_AnyClipRect","symbol_ids":["MF_AnyClipRect"]}
+{"@id":"NtUserInternalGetWindowIcon","symbol_ids":["NtUserInternalGetWindowIcon","ZwUserInternalGetWindowIcon"]}
+{"@id":"NtUserQueryBSDRWindow","symbol_ids":["NtUserQueryBSDRWindow","ZwUserQueryBSDRWindow"]}
+{"@id":"NtUserRegisterShellPTPListener","symbol_ids":["NtUserRegisterShellPTPListener","ZwUserRegisterShellPTPListener"]}
+{"@id":"hdcCreateDCW","symbol_ids":["hdcCreateDCW"]}

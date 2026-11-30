@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":744228,"/size":112,"@id":"?OtlErrorToSherr@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309776,"/size":80,"@id":"CloseFigure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325296,"/size":16,"@id":"D3DKMTSetDodIndirectSwapchain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578736,"/size":16,"@id":"EngAcquireSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301584,"/size":224,"@id":"GdiGetPageHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300656,"/size":80,"@id":"IcmDeleteColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163136,"/size":492,"@id":"ScriptShape"}

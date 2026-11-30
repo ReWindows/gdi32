@@ -1,0 +1,15 @@
+{"@id":"??0otlGDefHeader@@QEAA@PEBE0@Z","symbol_ids":["??0otlGDefHeader@@QEAA@PEBE0@Z"]}
+{"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ","symbol_ids":["??1CUspShapingDrawingSurface@@QEAA@XZ","CUspShapingDrawingSurface::~CUspShapingDrawingSurface"]}
+{"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z","symbol_ids":["?Init@EMFSpoolData@@QEAAHPEAXH@Z"]}
+{"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z","symbol_ids":["?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"]}
+{"@id":"?Resize@?$MemoryBuffer@USHAPING_CHAR_FLAGS@@@@QEAAHJ@Z","symbol_ids":["?Resize@?$MemoryBuffer@USHAPING_CHAR_FLAGS@@@@QEAAHJ@Z","MemoryBuffer<SHAPING_CHAR_FLAGS>::Resize"]}
+{"@id":"?apply@otlMkBasePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z","symbol_ids":["?apply@otlMkBasePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z","otlMkBasePosLookup::apply"]}
+{"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"ConfigureOPMProtectedOutput","symbol_ids":["ConfigureOPMProtectedOutput","NtGdiConfigureOPMProtectedOutput","ZwGdiConfigureOPMProtectedOutput"]}
+{"@id":"DvpGetVideoPortInputFormats","symbol_ids":["DvpGetVideoPortInputFormats"]}
+{"@id":"NtDCompositionGetAnimationTime","symbol_ids":["NtDCompositionGetAnimationTime","ZwDCompositionGetAnimationTime"]}
+{"@id":"NtGdiCreateDIBSection","symbol_ids":["NtGdiCreateDIBSection","ZwGdiCreateDIBSection"]}
+{"@id":"NtGdiGetNearestColor","symbol_ids":["NtGdiGetNearestColor","ZwGdiGetNearestColor"]}
+{"@id":"NtUserCreateDCompositionHwndTarget","symbol_ids":["NtUserCreateDCompositionHwndTarget","ZwUserCreateDCompositionHwndTarget"]}
+{"@id":"NtUserWaitAvailableMessageEx","symbol_ids":["NtUserWaitAvailableMessageEx","ZwUserWaitAvailableMessageEx"]}

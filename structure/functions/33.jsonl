@@ -1,0 +1,10 @@
+{"@id":"?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z","symbol_ids":["?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z"]}
+{"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAPEAEK@Z","symbol_ids":["?ThunkMemBlock@PROXYPORT@@QEAAHPEAPEAEK@Z"]}
+{"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceSupport","symbol_ids":["D3DKMTNetDispQueryMiracastDisplayDeviceSupport","NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport","ZwGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"]}
+{"@id":"EnumFontsA","symbol_ids":["EnumFontsA"]}
+{"@id":"GdiPlayPrivatePageEMF","symbol_ids":["GdiPlayPrivatePageEMF"]}
+{"@id":"GetEnhMetaFileBits","symbol_ids":["GetEnhMetaFileBits"]}
+{"@id":"NtGdiSTROBJ_vEnumStart","symbol_ids":["NtGdiSTROBJ_vEnumStart","STROBJ_vEnumStart","ZwGdiSTROBJ_vEnumStart"]}
+{"@id":"NtUserSetWindowsHookEx","symbol_ids":["NtUserSetWindowsHookEx","ZwUserSetWindowsHookEx"]}
+{"@id":"TextOutA","symbol_ids":["TextOutA"]}

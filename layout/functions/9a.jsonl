@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":86152,"/size":930,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171704,"/size":82,"@id":"?PositionStretchGlyphs@StretchGlyphPositioner@ShapingLibraryInternal@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749680,"/size":236,"@id":"?ReverseCopyArabicString@ShapingLibraryInternal@@YAXAEBVCShapingString@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823328,"/size":95,"@id":"?exitAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326272,"/size":16,"@id":"DdEntry53"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328048,"/size":16,"@id":"GetOPMRandomNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318000,"/size":16,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515524,"/size":248,"@id":"IcmGetOrCreateColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330176,"/size":16,"@id":"NtUserCalculatePopupWindowPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318032,"/size":16,"@id":"NtUserGetIconInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334480,"/size":16,"@id":"NtUserUnregisterSessionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334736,"/size":16,"@id":"NtValidateCompositionSurfaceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532816,"/size":48,"@id":"SetRelAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582648,"/size":24,"@id":"WriteEMFSpoolData"}

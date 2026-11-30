@@ -1,0 +1,13 @@
+{"@id":"?AnsiDup@@YAXPEAGPEADH@Z","symbol_ids":["?AnsiDup@@YAXPEAGPEADH@Z","AnsiDup"]}
+{"@id":"?CopyString@CShapingString@@QEAAXPEAK@Z","symbol_ids":["?CopyString@CShapingString@@QEAAXPEAK@Z","CShapingString::CopyString"]}
+{"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z","symbol_ids":["?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z","ReleaseSizeCache"]}
+{"@id":"?UnicodeCmp@@YAHPEA_W0@Z","symbol_ids":["?UnicodeCmp@@YAHPEA_W0@Z"]}
+{"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z","symbol_ids":["?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"]}
+{"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSELECTOBJECT::bPlay"]}
+{"@id":"DDCCIGetCapabilitiesStringLength","symbol_ids":["DDCCIGetCapabilitiesStringLength","NtGdiDDCCIGetCapabilitiesStringLength","ZwGdiDDCCIGetCapabilitiesStringLength"]}
+{"@id":"GetMetaFileW","symbol_ids":["GetMetaFileW"]}
+{"@id":"MF16_RealizePalette","symbol_ids":["MF16_RealizePalette"]}
+{"@id":"MF_InvertPaintRgn","symbol_ids":["MF_InvertPaintRgn"]}
+{"@id":"NtGdiCheckBitmapBits","symbol_ids":["NtGdiCheckBitmapBits","ZwGdiCheckBitmapBits"]}
+{"@id":"NtSetCompositionSurfaceStatistics","symbol_ids":["NtSetCompositionSurfaceStatistics","ZwSetCompositionSurfaceStatistics"]}
+{"@id":"NtUserRemoveProp","symbol_ids":["NtUserRemoveProp","ZwUserRemoveProp"]}

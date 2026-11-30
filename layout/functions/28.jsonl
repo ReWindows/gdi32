@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":83548,"/size":352,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652144,"/size":2444,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562528,"/size":256,"@id":"ConvertDxArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327456,"/size":16,"@id":"FONTOBJ_vGetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519500,"/size":1880,"@id":"IcmSetTargetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605536,"/size":116,"@id":"MF_SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124000,"/size":324,"@id":"ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320288,"/size":16,"@id":"NtUserDestroyMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317312,"/size":16,"@id":"NtUserGetProcessWindowStation"}

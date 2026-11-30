@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":183472,"/size":2217,"@id":"?BuildTableCache@@YA_NJPEAXJAEAVotlResourceMgr@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21924,"/size":196,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169392,"/size":127,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324240,"/size":16,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283344,"/size":192,"@id":"EditCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327376,"/size":16,"@id":"FONTOBJ_pQueryGlyphAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476528,"/size":80,"@id":"GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265152,"/size":192,"@id":"GetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320592,"/size":16,"@id":"NtGdiCombineTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327904,"/size":16,"@id":"NtGdiGetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320032,"/size":16,"@id":"NtUserValidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125008,"/size":3088,"@id":"bInternalPlayEMF"}

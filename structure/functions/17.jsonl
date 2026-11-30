@@ -1,0 +1,10 @@
+{"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z","symbol_ids":["?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"]}
+{"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"D3DKMTOpenResource2","symbol_ids":["D3DKMTOpenResource2","NtGdiDdDDIOpenResource","ZwGdiDdDDIOpenResource"]}
+{"@id":"EndFormPage","symbol_ids":["EndFormPage"]}
+{"@id":"EngUnlockSurface","symbol_ids":["EngUnlockSurface","NtGdiEngUnlockSurface","ZwGdiEngUnlockSurface"]}
+{"@id":"LeftEdgeX","symbol_ids":["LeftEdgeX"]}
+{"@id":"NtGdiMakeObjectXferable","symbol_ids":["NtGdiMakeObjectXferable","ZwGdiMakeObjectXferable"]}
+{"@id":"NtOpenCompositionSurfaceDirtyRegion","symbol_ids":["NtOpenCompositionSurfaceDirtyRegion","ZwOpenCompositionSurfaceDirtyRegion"]}
+{"@id":"NtUserCallHwnd","symbol_ids":["NtUserCallHwnd","ZwUserCallHwnd"]}
+{"@id":"NtUserGetComboBoxInfo","symbol_ids":["NtUserGetComboBoxInfo","ZwUserGetComboBoxInfo"]}

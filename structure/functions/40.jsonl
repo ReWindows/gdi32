@@ -1,0 +1,9 @@
+{"@id":"?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z","symbol_ids":["?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z","ShapingLibraryInternal::UniversalEngineGsubFontFeatures::AddDefaultFeatures"]}
+{"@id":"D3DKMTAcquireKeyedMutex","symbol_ids":["D3DKMTAcquireKeyedMutex","NtGdiDdDDIAcquireKeyedMutex","ZwGdiDdDDIAcquireKeyedMutex"]}
+{"@id":"FreeCallback","symbol_ids":["FreeCallback"]}
+{"@id":"IcmTranslateColorObjects","symbol_ids":["IcmTranslateColorObjects"]}
+{"@id":"NtGdiArcInternal","symbol_ids":["NtGdiArcInternal","ZwGdiArcInternal"]}
+{"@id":"NtGdiSetBrushOrg","symbol_ids":["NtGdiSetBrushOrg","ZwGdiSetBrushOrg"]}
+{"@id":"NtUserSetParent","symbol_ids":["NtUserSetParent","ZwUserSetParent"]}
+{"@id":"SetWorldTransform","symbol_ids":["SetWorldTransform"]}
+{"@id":"pmf16AllocMF16$filt$0","symbol_ids":["pmf16AllocMF16$filt$0"]}

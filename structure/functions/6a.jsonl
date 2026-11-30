@@ -1,0 +1,11 @@
+{"@id":"??0otlClassPairPosSubTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlClassPairPosSubTable@@QEAA@PEBE0@Z"]}
+{"@id":"?Close@PROXYPORT@@QEAAXXZ","symbol_ids":["?Close@PROXYPORT@@QEAAXXZ"]}
+{"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z","symbol_ids":["?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"]}
+{"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ","symbol_ids":["?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"]}
+{"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z","symbol_ids":["?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"]}
+{"@id":"D3DKMTWaitForVerticalBlankEvent","symbol_ids":["D3DKMTWaitForVerticalBlankEvent","NtGdiDdDDIWaitForVerticalBlankEvent","ZwGdiDdDDIWaitForVerticalBlankEvent"]}
+{"@id":"NtGdiCombineRgn","symbol_ids":["NtGdiCombineRgn","ZwGdiCombineRgn"]}
+{"@id":"NtGdiDvpFlipVideoPort","symbol_ids":["NtGdiDvpFlipVideoPort","ZwGdiDvpFlipVideoPort"]}
+{"@id":"NtGdiEngComputeGlyphSet","symbol_ids":["NtGdiEngComputeGlyphSet","ZwGdiEngComputeGlyphSet"]}
+{"@id":"SetDIBitsToDevice","symbol_ids":["SetDIBitsToDevice"]}
+{"@id":"bDoFontChange","symbol_ids":["bDoFontChange"]}

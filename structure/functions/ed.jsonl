@@ -1,0 +1,14 @@
+{"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z","symbol_ids":["?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"]}
+{"@id":"?Release@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ","symbol_ids":["?Release@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ","ShapingLibraryInternal::CCacheSlot<HANGUL_FONT_CACHE_DATA,293,65536>::Release"]}
+{"@id":"?format@otlLookupFormat@@QEBAGXZ","symbol_ids":["?format@otlLookupFormat@@QEBAGXZ","?lookupType@otlLookupTable@@QEBAGXZ"]}
+{"@id":"CopyEnhMetaFileA","symbol_ids":["CopyEnhMetaFileA"]}
+{"@id":"CreateRectRgnIndirect","symbol_ids":["CreateRectRgnIndirect"]}
+{"@id":"DoReverseMap","symbol_ids":["DoReverseMap"]}
+{"@id":"GdiConvertEnhMetaFile","symbol_ids":["GdiConvertEnhMetaFile"]}
+{"@id":"GdiEndDocEMF","symbol_ids":["GdiEndDocEMF"]}
+{"@id":"GdiGetDC","symbol_ids":["GdiGetDC"]}
+{"@id":"NtGdiGradientFill","symbol_ids":["NtGdiGradientFill","ZwGdiGradientFill"]}
+{"@id":"NtUserEnumDisplayDevices","symbol_ids":["NtUserEnumDisplayDevices","ZwUserEnumDisplayDevices"]}
+{"@id":"NtUserGetControlColor","symbol_ids":["NtUserGetControlColor","ZwUserGetControlColor"]}
+{"@id":"NtUserSetWindowLongPtr","symbol_ids":["NtUserSetWindowLongPtr","ZwUserSetWindowLongPtr"]}
+{"@id":"StringCchCatNW","symbol_ids":["StringCchCatNW"]}

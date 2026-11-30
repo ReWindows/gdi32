@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":805404,"/size":2828,"@id":"?HandleOldArabicTTFFont@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759480,"/size":24980,"@id":"?LegacyArabicShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WJJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206784,"/size":16,"@id":"?ReallocOtlList@COtlsClient@@UEAAJPEAVotlList@@GGW4otlReallocOptions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167348,"/size":92,"@id":"?UnicodeCopyString@@YAHPEA_W0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323072,"/size":16,"@id":"DdEntry3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328688,"/size":16,"@id":"NtGdiPtInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331440,"/size":16,"@id":"NtUserGetKeyboardLayoutName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332272,"/size":16,"@id":"NtUserInitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333104,"/size":16,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118560,"/size":2864,"@id":"StretchDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47148,"/size":144,"@id":"plinkGet"}

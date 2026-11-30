@@ -1,0 +1,8 @@
+{"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z","symbol_ids":["?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z","RenderItemNoFallback"]}
+{"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z","symbol_ids":["?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"]}
+{"@id":"D3DKMTCheckOcclusion","symbol_ids":["D3DKMTCheckOcclusion","NtGdiDdDDICheckOcclusion","ZwGdiDdDDICheckOcclusion"]}
+{"@id":"EngFreeModule","symbol_ids":["EngFreeModule"]}
+{"@id":"NtGdiDeleteObjectApp","symbol_ids":["NtGdiDeleteObjectApp","ZwGdiDeleteObjectApp"]}
+{"@id":"NtGdiFrameRgn","symbol_ids":["NtGdiFrameRgn","ZwGdiFrameRgn"]}
+{"@id":"NtUserEnableMouseInputForCursorSuppression","symbol_ids":["NtUserEnableMouseInputForCursorSuppression","ZwUserEnableMouseInputForCursorSuppression"]}
+{"@id":"NtUserGetClipboardFormatName","symbol_ids":["NtUserGetClipboardFormatName","ZwUserGetClipboardFormatName"]}

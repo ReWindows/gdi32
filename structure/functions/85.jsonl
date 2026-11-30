@@ -1,0 +1,14 @@
+{"@id":"??0otlAlternateSubTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlAlternateSubTable@@QEAA@PEBE0@Z","??0otlLigatureSubTable@@QEAA@PEBE0@Z","??0otlListSingleSubTable@@QEAA@PEBE0@Z","??0otlMultiSubTable@@QEAA@PEBE0@Z"]}
+{"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z","symbol_ids":["?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"]}
+{"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z","symbol_ids":["?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z","ScriptStringBreakoutMissingGlyphs"]}
+{"@id":"?SetFontFeature@IndicEngineGsubFontFeatures@@AEAAXAEBUSylAttributes@ShapingLibraryInternal@@PEAGAEAHKPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z","symbol_ids":["?SetFontFeature@IndicEngineGsubFontFeatures@@AEAAXAEBUSylAttributes@ShapingLibraryInternal@@PEAGAEAHKPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z","IndicEngineGsubFontFeatures::SetFontFeature"]}
+{"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"FONTOBJ_cGetGlyphs","symbol_ids":["FONTOBJ_cGetGlyphs","NtGdiFONTOBJ_cGetGlyphs","ZwGdiFONTOBJ_cGetGlyphs"]}
+{"@id":"GetMetaRgn","symbol_ids":["GetMetaRgn"]}
+{"@id":"NamedEscape","symbol_ids":["NamedEscape"]}
+{"@id":"NtUserIsTouchWindow","symbol_ids":["NtUserIsTouchWindow","ZwUserIsTouchWindow"]}
+{"@id":"NtUserSetKeyboardState","symbol_ids":["NtUserSetKeyboardState","ZwUserSetKeyboardState"]}
+{"@id":"ScriptPlace","symbol_ids":["ScriptPlace"]}
+{"@id":"WriteDesignVectorToSpoolFile","symbol_ids":["WriteDesignVectorToSpoolFile"]}
+{"@id":"bDdCreateSurfaceObject","symbol_ids":["bDdCreateSurfaceObject"]}

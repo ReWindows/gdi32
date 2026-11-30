@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":634512,"/size":60,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34528,"/size":128,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614752,"/size":96,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311504,"/size":96,"@id":"CancelDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296420,"/size":152,"@id":"DeletePrinterHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328608,"/size":16,"@id":"NtGdiPATHOBJ_vGetBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329520,"/size":16,"@id":"NtHWCursorUpdatePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317744,"/size":16,"@id":"NtUserShowScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285280,"/size":32,"@id":"ScriptString_pcOutChars"}

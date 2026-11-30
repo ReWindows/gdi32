@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":183172,"/size":64,"@id":"?glyphClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493712,"/size":16,"@id":"AnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47616,"/size":32,"@id":"CreatePenIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307376,"/size":976,"@id":"IcmInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321888,"/size":16,"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319616,"/size":16,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535340,"/size":104,"@id":"PlayIntoAMetafile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283536,"/size":208,"@id":"ScriptGetFontProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263052,"/size":304,"@id":"bCreateDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270000,"/size":96,"@id":"bEnumFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235072,"/size":688,"@id":"pcfLocateCFONT"}

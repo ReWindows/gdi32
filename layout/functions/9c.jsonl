@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":713236,"/size":532,"@id":"?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715800,"/size":196,"@id":"?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756188,"/size":1576,"@id":"?GetMyanmarSyllable@MyanmarCluster@ShapingLibraryInternal@@AEAAXAEBVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162616,"/size":148,"@id":"?ShapingLoadScriptEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161232,"/size":144,"@id":"?ShlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323520,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323664,"/size":16,"@id":"D3DKMTCreateDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328240,"/size":16,"@id":"NtGdiGetTextExtentExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560976,"/size":224,"@id":"PolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473600,"/size":32,"@id":"SetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498320,"/size":16,"@id":"UnloadNetworkFonts"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":611700,"/size":60,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324784,"/size":16,"@id":"D3DKMTOutputDuplGetFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325184,"/size":16,"@id":"D3DKMTRender"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327136,"/size":16,"@id":"EngPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553520,"/size":256,"@id":"FillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319488,"/size":16,"@id":"NtGdiExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328432,"/size":16,"@id":"NtGdiMakeInfoDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320720,"/size":16,"@id":"NtUserEmptyClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290512,"/size":528,"@id":"PrintBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574340,"/size":580,"@id":"bMergeSubsetFont"}

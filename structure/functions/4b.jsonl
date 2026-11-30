@@ -1,0 +1,10 @@
+{"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ","symbol_ids":["?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"]}
+{"@id":"D3DKMTOutputDuplGetFrameInfo","symbol_ids":["D3DKMTOutputDuplGetFrameInfo","NtGdiDdDDIOutputDuplGetFrameInfo","ZwGdiDdDDIOutputDuplGetFrameInfo"]}
+{"@id":"D3DKMTRender","symbol_ids":["D3DKMTRender","NtGdiDdDDIRender","ZwGdiDdDDIRender"]}
+{"@id":"EngPaint","symbol_ids":["EngPaint","NtGdiEngPaint","ZwGdiEngPaint"]}
+{"@id":"FillRgn","symbol_ids":["FillRgn"]}
+{"@id":"NtGdiExtCreatePen","symbol_ids":["NtGdiExtCreatePen","ZwGdiExtCreatePen"]}
+{"@id":"NtGdiMakeInfoDC","symbol_ids":["NtGdiMakeInfoDC","ZwGdiMakeInfoDC"]}
+{"@id":"NtUserEmptyClipboard","symbol_ids":["NtUserEmptyClipboard","ZwUserEmptyClipboard"]}
+{"@id":"PrintBand","symbol_ids":["PrintBand"]}
+{"@id":"bMergeSubsetFont","symbol_ids":["bMergeSubsetFont"]}

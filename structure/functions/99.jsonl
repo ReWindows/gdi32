@@ -1,0 +1,5 @@
+{"@id":"#ordinal1004","symbol_ids":["#ordinal1004","DrvQueryAdapterPopulationUniqueness"]}
+{"@id":"DdSetColorKey","symbol_ids":["DdSetColorKey"]}
+{"@id":"NtBindCompositionSurface","symbol_ids":["NtBindCompositionSurface","ZwBindCompositionSurface"]}
+{"@id":"NtGdiGetTextFaceW","symbol_ids":["NtGdiGetTextFaceW","ZwGdiGetTextFaceW"]}
+{"@id":"NtUserCreateCaret","symbol_ids":["NtUserCreateCaret","ZwUserCreateCaret"]}

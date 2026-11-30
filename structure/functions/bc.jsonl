@@ -1,0 +1,12 @@
+{"@id":"?AssignGlyphTypes@@YAJPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z","symbol_ids":["?AssignGlyphTypes@@YAJPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"]}
+{"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z","symbol_ids":["?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"]}
+{"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z","symbol_ids":["?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"]}
+{"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z","symbol_ids":["?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"]}
+{"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"D3DKMTSetVidPnSourceOwner","symbol_ids":["D3DKMTSetVidPnSourceOwner","NtGdiDdDDISetVidPnSourceOwner","ZwGdiDdDDISetVidPnSourceOwner"]}
+{"@id":"InternalTextOut","symbol_ids":["InternalTextOut"]}
+{"@id":"NtDCompositionSetResourceBufferProperty","symbol_ids":["NtDCompositionSetResourceBufferProperty","ZwDCompositionSetResourceBufferProperty"]}
+{"@id":"NtUserGetCaretPos","symbol_ids":["NtUserGetCaretPos","ZwUserGetCaretPos"]}
+{"@id":"NtUserInjectKeyboardInput","symbol_ids":["NtUserInjectKeyboardInput","ZwUserInjectKeyboardInput"]}
+{"@id":"RectInRegion","symbol_ids":["RectInRegion"]}
+{"@id":"ScriptString_pSize","symbol_ids":["ScriptString_pSize"]}

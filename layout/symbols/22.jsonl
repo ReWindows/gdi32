@@ -1,0 +1,12 @@
+{"/rva":325056,"/size":0,"/vaddr":6442776000,"@id":"D3DKMTQueryVidPnExclusiveOwnership"}
+{"/rva":325840,"/size":0,"/vaddr":6442776784,"@id":"DdEntry26"}
+{"/rva":326128,"/size":0,"/vaddr":6442777072,"@id":"DdQueryVisRgnUniqueness"}
+{"/rva":39920,"/size":132,"/vaddr":6442490864,"@id":"GetMetaFileBitsEx"}
+{"/rva":515924,"/size":124,"/vaddr":6442966868,"@id":"IcmGetProfileSignature"}
+{"/rva":603308,"/size":180,"/vaddr":6443054252,"@id":"MF_ModifyWorldTransform"}
+{"/rva":320320,"/size":0,"/vaddr":6442771264,"@id":"NtUserConsoleControl"}
+{"/rva":316768,"/size":0,"/vaddr":6442767712,"@id":"NtUserGetThreadState"}
+{"/rva":318464,"/size":0,"/vaddr":6442769408,"@id":"NtUserScrollDC"}
+{"/rva":317680,"/size":16,"/vaddr":6442768624,"@id":"ZwGdiSelectFont"}
+{"/rva":1454120,"/size":0,"/vaddr":6443905064,"@id":"fpGetStandardColorSpaceProfileW"}
+{"/rva":1451048,"/size":0,"/vaddr":6443901992,"@id":"fpLoadSplWow64"}

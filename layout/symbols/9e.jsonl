@@ -1,0 +1,14 @@
+{"/rva":742720,"/size":32,"/vaddr":6443193664,"@id":"?DefaultFree@@YAJPEAX@Z"}
+{"/rva":147872,"/size":0,"/vaddr":6442598816,"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"}
+{"/rva":789060,"/size":408,"/vaddr":6443240004,"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":47648,"/size":160,"/vaddr":6442498592,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":495824,"/size":48,"/vaddr":6442946768,"@id":"EnumFontFamiliesA"}
+{"/rva":323184,"/size":0,"/vaddr":6442774128,"@id":"NtGdiDDCCISetVCPFeature"}
+{"/rva":324256,"/size":0,"/vaddr":6442775200,"@id":"NtGdiDdDDIGetRuntimeData"}
+{"/rva":325248,"/size":0,"/vaddr":6442776192,"@id":"NtGdiDdDDISetContextSchedulingPriority"}
+{"/rva":329296,"/size":0,"/vaddr":6442780240,"@id":"NtGdiStrokePath"}
+{"/rva":331216,"/size":0,"/vaddr":6442782160,"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":327424,"/size":16,"/vaddr":6442778368,"@id":"ZwGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/rva":318064,"/size":16,"/vaddr":6442769008,"@id":"ZwUserSetFocus"}
+{"/rva":1451104,"/size":0,"/vaddr":6443902048,"@id":"g_dwLoadedShapingDLLs"}
+{"/procedure_size":162,"/rva":270324,"/size":162,"/vaddr":6442721268,"@id":"vNewTextMetricExWToNewTextMetricExA"}

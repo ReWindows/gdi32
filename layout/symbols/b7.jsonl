@@ -1,0 +1,24 @@
+{"/rva":787688,"/size":340,"/vaddr":6443238632,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/rva":870400,"/size":0,"/vaddr":6443321344,"@id":"??_C@_0BC@KGHILPAH@CloseColorProfile?$AA@"}
+{"/rva":1270400,"/size":0,"/vaddr":6443721344,"@id":"?BreakClassFromCharClass@@3QBGB"}
+{"/rva":169528,"/size":0,"/vaddr":6442620472,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"}
+{"/rva":1450296,"/size":0,"/vaddr":6443901240,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":578992,"/size":160,"/vaddr":6443029936,"@id":"EngFindResource"}
+{"/rva":269280,"/size":72,"/vaddr":6442720224,"@id":"EnumFontFamiliesExA"}
+{"/rva":495920,"/size":48,"/vaddr":6442946864,"@id":"EnumFontsW"}
+{"/rva":506096,"/size":52,"/vaddr":6442957040,"@id":"GetDeviceGammaRamp"}
+{"/rva":297248,"/size":140,"/vaddr":6442748192,"@id":"IcmCleanupIcmInfo"}
+{"/rva":567264,"/size":156,"/vaddr":6443018208,"@id":"MFP_ResetBanding"}
+{"/rva":321664,"/size":0,"/vaddr":6442772608,"@id":"NtDCompositionDiscardFrame"}
+{"/rva":322384,"/size":0,"/vaddr":6442773328,"@id":"NtDCompositionTelemetryTouchInteractionUpdate"}
+{"/rva":326048,"/size":0,"/vaddr":6442776992,"@id":"NtGdiDdGetScanLine"}
+{"/rva":327168,"/size":0,"/vaddr":6442778112,"@id":"NtGdiEngStretchBlt"}
+{"/rva":318432,"/size":0,"/vaddr":6442769376,"@id":"NtGdiMaskBlt"}
+{"/rva":331760,"/size":0,"/vaddr":6442782704,"@id":"NtUserGetProcessUIContextInformation"}
+{"/procedure_size":771,"/rva":168512,"/size":771,"/vaddr":6442619456,"@id":"ShapingLibraryInternal::ShapeArabicText"}
+{"/procedure_size":256,"/rva":4652,"/size":256,"/vaddr":6442455596,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned long>"}
+{"/rva":329664,"/size":16,"/vaddr":6442780608,"@id":"ZwQueryCompositionInputSinkViewId"}
+{"/rva":317760,"/size":16,"/vaddr":6442768704,"@id":"ZwUserFindExistingCursorIcon"}
+{"/rva":332544,"/size":16,"/vaddr":6442783488,"@id":"ZwUserLayoutCompleted"}
+{"/rva":333440,"/size":16,"/vaddr":6442784384,"@id":"ZwUserSendEventMessage"}
+{"/rva":828688,"/size":0,"/vaddr":6443279632,"@id":"__imp__vsnwprintf"}

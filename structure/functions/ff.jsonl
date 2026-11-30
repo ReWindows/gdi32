@@ -1,0 +1,15 @@
+{"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z","symbol_ids":["?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"]}
+{"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z","symbol_ids":["?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"]}
+{"@id":"CreatePolyPolygonRgn","symbol_ids":["CreatePolyPolygonRgn"]}
+{"@id":"DdEntry6","symbol_ids":["DdEntry6","NtGdiDdGetDriverState","ZwGdiDdGetDriverState"]}
+{"@id":"DdGetFlipStatus","symbol_ids":["DdGetFlipStatus"]}
+{"@id":"EngLockSurface","symbol_ids":["EngLockSurface","NtGdiEngLockSurface","ZwGdiEngLockSurface"]}
+{"@id":"GdiGetCharDimensions","symbol_ids":["GdiGetCharDimensions"]}
+{"@id":"IcmDeleteDCColorTransforms","symbol_ids":["IcmDeleteDCColorTransforms"]}
+{"@id":"IcmEnumColorProfile","symbol_ids":["IcmEnumColorProfile"]}
+{"@id":"MF_AnyBitBlt","symbol_ids":["MF_AnyBitBlt"]}
+{"@id":"NtUserSendInput","symbol_ids":["NtUserSendInput","ZwUserSendInput"]}
+{"@id":"NtUserSetFocus","symbol_ids":["NtUserSetFocus","ZwUserSetFocus"]}
+{"@id":"UMPDFreeMemory","symbol_ids":["UMPDFreeMemory"]}
+{"@id":"ag_action_2_proc","symbol_ids":["ag_action_2_proc"]}
+{"@id":"bAddPrinterHandle","symbol_ids":["bAddPrinterHandle"]}

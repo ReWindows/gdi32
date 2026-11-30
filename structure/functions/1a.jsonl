@@ -1,0 +1,14 @@
+{"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z","symbol_ids":["?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z","LoadUvsTable"]}
+{"@id":"?WriteClusterToFullBuffers@UniversalEngineShaper@@IEAAXPEAGPEAUotlGlyphInfo@@GG@Z","symbol_ids":["?WriteClusterToFullBuffers@UniversalEngineShaper@@IEAAXPEAGPEAUotlGlyphInfo@@GG@Z"]}
+{"@id":"AddFontResourceW","symbol_ids":["AddFontResourceW"]}
+{"@id":"CreateCompatibleBitmap","symbol_ids":["CreateCompatibleBitmap"]}
+{"@id":"CreateDCA","symbol_ids":["CreateDCA"]}
+{"@id":"D3DKMTCreateSynchronizationObject2","symbol_ids":["D3DKMTCreateSynchronizationObject2","NtGdiDdDDICreateSynchronizationObject","ZwGdiDdDDICreateSynchronizationObject"]}
+{"@id":"D3DKMTMapGpuVirtualAddress","symbol_ids":["D3DKMTMapGpuVirtualAddress","NtGdiDdDDIMapGpuVirtualAddress","ZwGdiDdDDIMapGpuVirtualAddress"]}
+{"@id":"DdEntry34","symbol_ids":["DdEntry34","NtGdiDdGetInternalMoCompInfo","ZwGdiDdGetInternalMoCompInfo"]}
+{"@id":"EngCreateClip","symbol_ids":["EngCreateClip","NtGdiEngCreateClip","ZwGdiEngCreateClip"]}
+{"@id":"IcmRealizeColorProfile","symbol_ids":["IcmRealizeColorProfile"]}
+{"@id":"InternalDeleteDC","symbol_ids":["InternalDeleteDC"]}
+{"@id":"NtGdiBeginPath","symbol_ids":["NtGdiBeginPath","ZwGdiBeginPath"]}
+{"@id":"NtUserGetCursorFrameInfo","symbol_ids":["NtUserGetCursorFrameInfo","ZwUserGetCursorFrameInfo"]}
+{"@id":"NtUserYieldTask","symbol_ids":["NtUserYieldTask","ZwUserYieldTask"]}

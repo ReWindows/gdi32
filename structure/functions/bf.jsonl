@@ -1,0 +1,11 @@
+{"@id":"??0otlScriptTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlScriptTable@@QEAA@PEBE0@Z"]}
+{"@id":"?FreeMem@ClientData@@UEAAJPEAX@Z","symbol_ids":["?FreeMem@ClientData@@UEAAJPEAX@Z"]}
+{"@id":"?ShapingGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@PEB_WJPEAUSHAPING_BREAKINGPROP@@@Z","symbol_ids":["?ShapingGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@PEB_WJPEAUSHAPING_BREAKINGPROP@@@Z","ShapingGetBreakingProperties"]}
+{"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"CloseMetaFile","symbol_ids":["CloseMetaFile"]}
+{"@id":"GetCharABCWidthsI","symbol_ids":["GetCharABCWidthsI"]}
+{"@id":"GetCharWidth32W","symbol_ids":["GetCharWidth32W"]}
+{"@id":"NtUserGetPointerDeviceCursors","symbol_ids":["NtUserGetPointerDeviceCursors","ZwUserGetPointerDeviceCursors"]}
+{"@id":"NtUserSetDisplayAutoRotationPreferences","symbol_ids":["NtUserSetDisplayAutoRotationPreferences","ZwUserSetDisplayAutoRotationPreferences"]}
+{"@id":"OffsetClipRgn","symbol_ids":["OffsetClipRgn"]}
+{"@id":"ag_action_3_proc","symbol_ids":["ag_action_3_proc"]}

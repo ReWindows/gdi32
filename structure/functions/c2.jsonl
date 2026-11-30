@@ -1,0 +1,13 @@
+{"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z","symbol_ids":["??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"]}
+{"@id":"?GetNextChar@@YAXPEB_WJPEAKPEAJ@Z","symbol_ids":["?GetNextChar@@YAXPEB_WJPEAKPEAJ@Z"]}
+{"@id":"?IsGsubFeatureInFont@ShapingLibraryInternal@@YA_NPEAVIShapingClient@@PEAVIShapingFont@@JJ@Z","symbol_ids":["?IsGsubFeatureInFont@ShapingLibraryInternal@@YA_NPEAVIShapingClient@@PEAVIShapingFont@@JJ@Z"]}
+{"@id":"BRUSHOBJ_pvGetRbrush","symbol_ids":["BRUSHOBJ_pvGetRbrush","NtGdiBRUSHOBJ_pvGetRbrush","ZwGdiBRUSHOBJ_pvGetRbrush"]}
+{"@id":"DdFlip","symbol_ids":["DdFlip"]}
+{"@id":"EngGetCurrentCodePage","symbol_ids":["EngGetCurrentCodePage"]}
+{"@id":"GdiEntry8","symbol_ids":["GdiEntry8"]}
+{"@id":"GetFontAssocStatus","symbol_ids":["GetFontAssocStatus"]}
+{"@id":"NtUserGetMouseMovePointsEx","symbol_ids":["NtUserGetMouseMovePointsEx","ZwUserGetMouseMovePointsEx"]}
+{"@id":"NtUserMapVirtualKeyEx","symbol_ids":["NtUserMapVirtualKeyEx","ZwUserMapVirtualKeyEx"]}
+{"@id":"NtUserUnhookWindowsHookEx","symbol_ids":["NtUserUnhookWindowsHookEx","ZwUserUnhookWindowsHookEx"]}
+{"@id":"ScriptGetFontLanguageTags","symbol_ids":["ScriptGetFontLanguageTags"]}
+{"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

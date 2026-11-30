@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":207936,"/size":64,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786276,"/size":60,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323344,"/size":16,"@id":"DdEntry18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326816,"/size":16,"@id":"EngAssociateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260400,"/size":272,"@id":"GdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297388,"/size":108,"@id":"IcmReleaseCachedColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606100,"/size":1432,"@id":"MF_SetICMProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134224,"/size":256,"@id":"MoveToEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317952,"/size":16,"@id":"NtUserEnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330976,"/size":16,"@id":"NtUserFrostCrashedWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331600,"/size":16,"@id":"NtUserGetPointerDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316832,"/size":16,"@id":"NtUserInvalidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332624,"/size":16,"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319984,"/size":16,"@id":"NtUserSetWindowRgn"}

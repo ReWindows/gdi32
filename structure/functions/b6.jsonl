@@ -1,0 +1,10 @@
+{"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z","symbol_ids":["?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"]}
+{"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z","symbol_ids":["?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"]}
+{"@id":"D3DKMTOpenAdapterFromHdc","symbol_ids":["D3DKMTOpenAdapterFromHdc","NtGdiDdDDIOpenAdapterFromHdc","ZwGdiDdDDIOpenAdapterFromHdc"]}
+{"@id":"MFP_StartDocW","symbol_ids":["MFP_StartDocW"]}
+{"@id":"NtDCompositionCurrentBatchId","symbol_ids":["NtDCompositionCurrentBatchId","ZwDCompositionCurrentBatchId"]}
+{"@id":"NtGdiCreateSolidBrush","symbol_ids":["NtGdiCreateSolidBrush","ZwGdiCreateSolidBrush"]}
+{"@id":"NtTokenManagerGetOutOfFrameDirectFlipSurfaceUpdates","symbol_ids":["NtTokenManagerGetOutOfFrameDirectFlipSurfaceUpdates","ZwTokenManagerGetOutOfFrameDirectFlipSurfaceUpdates"]}
+{"@id":"NtUserSetCursorIconData","symbol_ids":["NtUserSetCursorIconData","ZwUserSetCursorIconData"]}
+{"@id":"NtUserSetInternalWindowPos","symbol_ids":["NtUserSetInternalWindowPos","ZwUserSetInternalWindowPos"]}
+{"@id":"pldcCreate","symbol_ids":["pldcCreate"]}

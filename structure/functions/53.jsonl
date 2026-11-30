@@ -1,0 +1,12 @@
+{"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z","symbol_ids":["?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"]}
+{"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z","MRD::bCheckRecord"]}
+{"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"D3DKMTUnregisterTrimNotification","symbol_ids":["D3DKMTUnregisterTrimNotification"]}
+{"@id":"GetTextExtentExPointW","symbol_ids":["GetTextExtentExPointW"]}
+{"@id":"NtGdiGetPerBandInfo","symbol_ids":["NtGdiGetPerBandInfo","ZwGdiGetPerBandInfo"]}
+{"@id":"NtUserFlashWindowEx","symbol_ids":["NtUserFlashWindowEx","ZwUserFlashWindowEx"]}
+{"@id":"NtUserGetPriorityClipboardFormat","symbol_ids":["NtUserGetPriorityClipboardFormat","ZwUserGetPriorityClipboardFormat"]}
+{"@id":"NtUserHidePointerContactVisualization","symbol_ids":["NtUserHidePointerContactVisualization","ZwUserHidePointerContactVisualization"]}
+{"@id":"NtUserImpersonateDdeClientWindow","symbol_ids":["NtUserImpersonateDdeClientWindow","ZwUserImpersonateDdeClientWindow"]}
+{"@id":"ScriptTextOut","symbol_ids":["ScriptTextOut"]}
+{"@id":"bGetCharWidthA","symbol_ids":["bGetCharWidthA"]}

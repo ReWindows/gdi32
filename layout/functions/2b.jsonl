@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":804884,"/size":192,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626736,"/size":48,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324752,"/size":16,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325632,"/size":16,"@id":"D3DKMTUpdateGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579376,"/size":144,"@id":"EngQueryLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275552,"/size":116,"@id":"GetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569932,"/size":100,"@id":"GetRecdEmbedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260832,"/size":28,"@id":"GetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604328,"/size":356,"@id":"MF_PolyPoly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328768,"/size":16,"@id":"NtGdiResetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333904,"/size":16,"@id":"NtUserSetObjectInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316976,"/size":16,"@id":"NtUserTranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562188,"/size":116,"@id":"OrderRects"}

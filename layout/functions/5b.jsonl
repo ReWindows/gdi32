@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":488752,"/size":48,"@id":"DvpGetVideoPortConnectInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311696,"/size":544,"@id":"ExtEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509152,"/size":212,"@id":"IcmCreateColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328736,"/size":16,"@id":"NtGdiRemoveFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319312,"/size":16,"@id":"NtUserOpenWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334032,"/size":16,"@id":"NtUserSetSystemTimer"}

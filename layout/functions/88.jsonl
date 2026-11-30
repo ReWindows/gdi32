@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":280272,"/size":48,"@id":"#ordinal1003"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77828,"/size":172,"@id":"??0CFontTable@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625664,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325344,"/size":16,"@id":"D3DKMTSetQueuedLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326064,"/size":16,"@id":"DdEntry39"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533344,"/size":48,"@id":"GdiCleanCacheDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251520,"/size":192,"@id":"GetObjectType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328944,"/size":16,"@id":"NtGdiSelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331536,"/size":16,"@id":"NtUserGetPhysicalDeviceRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332832,"/size":16,"@id":"NtUserOpenThreadDesktop"}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":49408,"/size":1957,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323984,"/size":16,"@id":"D3DKMTEnumAdapters2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485792,"/size":1792,"@id":"DdGetDriverInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269588,"/size":412,"@id":"EnumFontsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610176,"/size":160,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492048,"/size":16,"@id":"GdiEntry6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328016,"/size":16,"@id":"GetNumberOfPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321472,"/size":16,"@id":"NtDCompositionCapturePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321808,"/size":16,"@id":"NtDCompositionGetFrameLegacyTokens"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322448,"/size":16,"@id":"NtDuplicateCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317488,"/size":16,"@id":"NtUserNotifyWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533660,"/size":132,"@id":"vDeleteLOCALFONT"}

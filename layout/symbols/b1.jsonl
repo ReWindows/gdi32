@@ -1,0 +1,15 @@
+{"/rva":1269000,"/size":0,"/vaddr":6443719944,"@id":"??_C@_07LEFDGOLF@Gautami?$AA@"}
+{"/rva":816604,"/size":60,"/vaddr":6443267548,"@id":"?coverage@otlChainSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
+{"/rva":257216,"/size":128,"/vaddr":6442708160,"@id":"D3DKMTCreateSynchronizationObject"}
+{"/rva":732808,"/size":644,"/vaddr":6443183752,"@id":"EditCreateCaretFromFont"}
+{"/rva":507296,"/size":204,"/vaddr":6442958240,"@id":"GetLogColorSpaceW"}
+{"/rva":497056,"/size":16,"/vaddr":6442948000,"@id":"GetRasterizerCaps"}
+{"/rva":324048,"/size":0,"/vaddr":6442774992,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
+{"/rva":327008,"/size":0,"/vaddr":6442777952,"@id":"NtGdiEngDeletePath"}
+{"/rva":332000,"/size":0,"/vaddr":6442782944,"@id":"NtUserGetWindowCompositionInfo"}
+{"/rva":333088,"/size":0,"/vaddr":6442784032,"@id":"NtUserRegisterEdgy"}
+{"/procedure_size":1994,"/rva":226364,"/size":1994,"/vaddr":6442677308,"@id":"ScriptStringBreakoutMissingGlyphs"}
+{"/rva":309200,"/size":96,"/vaddr":6442760144,"@id":"SelectClipPath"}
+{"/rva":328352,"/size":16,"/vaddr":6442779296,"@id":"ZwGdiHT_Get8BPPMaskPalette"}
+{"/rva":319088,"/size":16,"/vaddr":6442770032,"@id":"ZwUserGetDCEx"}
+{"/rva":1451128,"/size":0,"/vaddr":6443902072,"@id":"gW32PID"}

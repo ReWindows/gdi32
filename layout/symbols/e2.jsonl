@@ -1,0 +1,14 @@
+{"/rva":835896,"/size":0,"/vaddr":6443286840,"@id":"??_C@_19DKDACPMA@?$AAd?$AAM?$AAr?$AA?$CC?$AA?$AA@"}
+{"/rva":1336968,"/size":0,"/vaddr":6443787912,"@id":"??_C@_1BI@INHMGOPP@?$AAP?$AAr?$AAi?$AAn?$AAt?$AA?5?$AAt?$AAe?$AAs?$AAt?$AA?$AA?$AA?$AA@"}
+{"/rva":1336352,"/size":0,"/vaddr":6443787296,"@id":"??_C@_1BI@JIGAANM@?$AAf?$AAo?$AAn?$AAt?$AAs?$AAu?$AAb?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":581364,"/size":72,"/vaddr":6443032308,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
+{"/rva":77216,"/size":128,"/vaddr":6442528160,"@id":"D3DKMTOpenAdapterFromGdiDisplayName"}
+{"/rva":325536,"/size":0,"/vaddr":6442776480,"@id":"D3DKMTSignalSynchronizationObjectFromGpu"}
+{"/rva":475360,"/size":32,"/vaddr":6442926304,"@id":"GetCharWidthFloatA"}
+{"/procedure_size":467,"/rva":82060,"/size":467,"/vaddr":6442533004,"@id":"GetCmapFontPagesPresent"}
+{"/rva":532064,"/size":96,"/vaddr":6442983008,"@id":"GetPolyFillMode"}
+{"/procedure_size":75,"/rva":45924,"/size":75,"/vaddr":6442496868,"@id":"MDC::ReallocMem"}
+{"/rva":321152,"/size":0,"/vaddr":6442772096,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/rva":59552,"/size":108,"/vaddr":6442510496,"@id":"ScriptFreeCache"}
+{"/rva":326448,"/size":16,"/vaddr":6442777392,"@id":"ZwGdiDvpColorControl"}
+{"/rva":1452800,"/size":0,"/vaddr":6443903744,"@id":"semUMPD"}

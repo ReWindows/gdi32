@@ -1,0 +1,17 @@
+{"@id":"?GetOtlTables@@YAJPEAUHDC__@@PEAPEAUFontDescriptor@@@Z","symbol_ids":["?GetOtlTables@@YAJPEAUHDC__@@PEAPEAUFontDescriptor@@@Z","GetOtlTables"]}
+{"@id":"?RecordOutput@UniversalEngineShaper@@IEAAJAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","symbol_ids":["?RecordOutput@UniversalEngineShaper@@IEAAJAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","UniversalEngineShaper::RecordOutput"]}
+{"@id":"?bPlay@MRENDPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRENDPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?vFreeMHE@@YAXPEAXK@Z","symbol_ids":["?vFreeMHE@@YAXPEAXK@Z","vFreeMHE"]}
+{"@id":"D3DKMTCreateSwapChain","symbol_ids":["D3DKMTCreateSwapChain","NtGdiDdDDICreateSwapChain","ZwGdiDdDDICreateSwapChain"]}
+{"@id":"D3DKMTGetPresentQueueEvent","symbol_ids":["D3DKMTGetPresentQueueEvent","NtGdiDdDDIGetPresentQueueEvent","ZwGdiDdDDIGetPresentQueueEvent"]}
+{"@id":"GetEnhMetaFileDescriptionA","symbol_ids":["GetEnhMetaFileDescriptionA"]}
+{"@id":"IcmStretchBlt","symbol_ids":["IcmStretchBlt"]}
+{"@id":"NtDCompositionGetFrameSurfaceUpdates","symbol_ids":["NtDCompositionGetFrameSurfaceUpdates","ZwDCompositionGetFrameSurfaceUpdates"]}
+{"@id":"NtTokenManagerThread","symbol_ids":["NtTokenManagerThread","ZwTokenManagerThread"]}
+{"@id":"NtUserGetMenuIndex","symbol_ids":["NtUserGetMenuIndex","ZwUserGetMenuIndex"]}
+{"@id":"NtUserSetProcessRestrictionExemption","symbol_ids":["NtUserSetProcessRestrictionExemption","ZwUserSetProcessRestrictionExemption"]}
+{"@id":"PtVisible","symbol_ids":["PtVisible"]}
+{"@id":"ag_ra","symbol_ids":["ag_ra"]}
+{"@id":"bDIBSectionSelected","symbol_ids":["bDIBSectionSelected"]}

@@ -1,0 +1,7 @@
+{"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z","symbol_ids":["?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"]}
+{"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z","symbol_ids":["?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z","GDIPlace"]}
+{"@id":"D3DKMTReleaseKeyedMutex","symbol_ids":["D3DKMTReleaseKeyedMutex","NtGdiDdDDIReleaseKeyedMutex","ZwGdiDdDDIReleaseKeyedMutex"]}
+{"@id":"DdEntry1","symbol_ids":["DdEntry1","NtGdiD3dContextCreate","ZwGdiD3dContextCreate"]}
+{"@id":"GetWindowOrgEx","symbol_ids":["GetWindowOrgEx"]}
+{"@id":"InvertRgn","symbol_ids":["InvertRgn"]}
+{"@id":"bFileIsOnTheHardDrive","symbol_ids":["bFileIsOnTheHardDrive"]}

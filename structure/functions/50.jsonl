@@ -1,0 +1,14 @@
+{"@id":"?CombineMinorQueryErrors@@YAJJJ@Z","symbol_ids":["?CombineMinorQueryErrors@@YAJJJ@Z"]}
+{"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z","symbol_ids":["?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z","?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"]}
+{"@id":"?FillAlternatesList@@YAJAEAVotlResourceMgr@@JJJGPEAVotlList@@@Z","symbol_ids":["?FillAlternatesList@@YAJAEAVotlResourceMgr@@JJJGPEAVotlList@@@Z"]}
+{"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z","symbol_ids":["?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"]}
+{"@id":"?apply@otlSingleSubstLookup@@QEAAJPEAVotlList@@GGPEAGPEBE@Z","symbol_ids":["?apply@otlSingleSubstLookup@@QEAAJPEAVotlList@@GGPEAGPEBE@Z","otlSingleSubstLookup::apply"]}
+{"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"GetTextExtentPointWInternal","symbol_ids":["GetTextExtentPointWInternal"]}
+{"@id":"LpkCharsetDraw","symbol_ids":["LpkCharsetDraw"]}
+{"@id":"NtDCompositionCommitChannel","symbol_ids":["NtDCompositionCommitChannel","ZwDCompositionCommitChannel"]}
+{"@id":"NtQueryCompositionInputQueueAndTransform","symbol_ids":["NtQueryCompositionInputQueueAndTransform","ZwQueryCompositionInputQueueAndTransform"]}
+{"@id":"NtUserInternalGetWindowText","symbol_ids":["NtUserInternalGetWindowText","ZwUserInternalGetWindowText"]}
+{"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint","symbol_ids":["NtUserPerMonitorDPIPhysicalToLogicalPoint","ZwUserPerMonitorDPIPhysicalToLogicalPoint"]}
+{"@id":"StrokeAndFillPath","symbol_ids":["StrokeAndFillPath"]}
+{"@id":"WidenPath","symbol_ids":["WidenPath"]}

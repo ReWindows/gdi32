@@ -1,0 +1,13 @@
+{"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z","symbol_ids":["?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"]}
+{"@id":"?RotateGlyphClusterSideways@@YAX_NJJPEAJPEBJ22PEAUSHAPING_GLYPHOFFSET@@@Z","symbol_ids":["?RotateGlyphClusterSideways@@YAX_NJJPEAJPEBJ22PEAUSHAPING_GLYPHOFFSET@@@Z"]}
+{"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z","symbol_ids":["?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z","ScriptTokenize"]}
+{"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z","symbol_ids":["?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z","UpdateCache"]}
+{"@id":"AngleArc","symbol_ids":["AngleArc"]}
+{"@id":"D3DKMTQueryAllocationResidency","symbol_ids":["D3DKMTQueryAllocationResidency","NtGdiDdDDIQueryAllocationResidency","ZwGdiDdDDIQueryAllocationResidency"]}
+{"@id":"GdiCreateLocalMetaFilePict","symbol_ids":["GdiCreateLocalMetaFilePict"]}
+{"@id":"NtUserEndDeferWindowPosEx","symbol_ids":["NtUserEndDeferWindowPosEx","ZwUserEndDeferWindowPosEx"]}
+{"@id":"NtUserSetProcessUIAccessZorder","symbol_ids":["NtUserSetProcessUIAccessZorder","ZwUserSetProcessUIAccessZorder"]}
+{"@id":"NtUserShowWindow","symbol_ids":["NtUserShowWindow","ZwUserShowWindow"]}
+{"@id":"NtUserUnregisterClass","symbol_ids":["NtUserUnregisterClass","ZwUserUnregisterClass"]}
+{"@id":"NtUserWindowFromPhysicalPoint","symbol_ids":["NtUserWindowFromPhysicalPoint","ZwUserWindowFromPhysicalPoint"]}
+{"@id":"SetDeviceGammaRamp","symbol_ids":["SetDeviceGammaRamp"]}
