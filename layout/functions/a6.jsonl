@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31760,"/size":16,"@id":"D3DKMTSignalSynchronizationObjectFromGpu2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36032,"/size":12,"@id":"DdEntry7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40672,"/size":12,"@id":"GdiIsPlayMetafileDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41472,"/size":12,"@id":"GdiTrackHCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23440,"/size":12,"@id":"GetBkMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41728,"/size":12,"@id":"GetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47410,"/size":18,"@id":"__imp_load_ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14528,"/size":240,"@id":"GetBkMode"}

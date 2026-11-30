@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32128,"/size":16,"@id":"D3DKMTWaitForVerticalBlankEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23824,"/size":12,"@id":"SetDIBitsToDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39372,"/size":20,"@id":"__imp_load_GdiDeleteSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46780,"/size":18,"@id":"__imp_load_SetWorldTransformImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18512,"/size":384,"@id":"SetDIBitsToDevice"}

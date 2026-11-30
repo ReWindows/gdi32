@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31152,"/size":16,"@id":"D3DKMTReclaimAllocations"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36096,"/size":12,"@id":"DdEntry9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37888,"/size":12,"@id":"EngWideCharToMultiByte"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28680,"/size":84,"@id":"IsGetClipRgnPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32652,"/size":20,"@id":"__imp_load_AddFontResourceTracking"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33356,"/size":20,"@id":"__imp_load_CopyMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38444,"/size":20,"@id":"__imp_load_FlattenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39052,"/size":20,"@id":"__imp_load_GdiConvertRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24576,"/size":18,"@id":"__imp_load_Polyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57286,"/size":18,"@id":"__imp_load_Polyline"}

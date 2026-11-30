@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15488,"/size":112,"@id":"D3DKMTCreateSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42848,"/size":12,"@id":"GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54288,"/size":64,"@id":"GetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19648,"/size":64,"@id":"SelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33836,"/size":20,"@id":"__imp_load_CreateFontIndirectExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46366,"/size":18,"@id":"__imp_load_ExtTextOutAImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32876,"/size":20,"@id":"__imp_load_NtGdiBRUSHOBJ_ulGetBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11120,"/size":256,"@id":"SelectClipPath"}

@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30576,"/size":16,"@id":"D3DKMTOpenKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31296,"/size":16,"@id":"D3DKMTReserveGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25456,"/size":12,"@id":"GetKerningPairsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27334,"/size":18,"@id":"__imp_load_CloseMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38988,"/size":20,"@id":"__imp_load_GdiConvertMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46600,"/size":18,"@id":"__imp_load_RestoreDCImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33968,"/size":240,"@id":"GetKerningPairsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60343,"/size":21,"@id":"__imp_load_CloseMetaFile"}

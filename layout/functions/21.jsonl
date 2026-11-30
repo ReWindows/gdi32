@@ -1,5 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30592,"/size":16,"@id":"D3DKMTOpenKeyedMutexFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32048,"/size":16,"@id":"D3DKMTVailPromoteCompositionSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35008,"/size":12,"@id":"DdEntry29"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37600,"/size":12,"@id":"EngReleaseSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45164,"/size":20,"@id":"__imp_load_SetLayoutWidth"}

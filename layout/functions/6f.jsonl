@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33888,"/size":12,"@id":"CreateFontIndirectExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30176,"/size":16,"@id":"D3DKMTGetScanLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37984,"/size":12,"@id":"EnumICMProfilesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32192,"/size":16,"@id":"GdiDllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53360,"/size":96,"@id":"GetCharWidthA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23504,"/size":12,"@id":"GetDIBColorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45056,"/size":12,"@id":"SetDCPenColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46906,"/size":18,"@id":"__imp_load_AddFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22326,"/size":18,"@id":"__imp_load_GetStockObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43948,"/size":20,"@id":"__imp_load_NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28752,"/size":256,"@id":"GetCharWidthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26736,"/size":256,"@id":"GetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55816,"/size":18,"@id":"__imp_load_GetStockObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61592,"/size":140,"@id":"__imp_load_IntersectClipRect"}
