@@ -1,7 +1,2 @@
-{"@id":"D3DKMTQueryVidPnExclusiveOwnership","symbol_ids":["D3DKMTQueryVidPnExclusiveOwnership","NtGdiDdDDIQueryVidPnExclusiveOwnership"]}
-{"@id":"DdEntry26","symbol_ids":["DdEntry26","NtGdiDdFlip"]}
-{"@id":"DdQueryVisRgnUniqueness","symbol_ids":["DdQueryVisRgnUniqueness","NtGdiDdQueryVisRgnUniqueness"]}
-{"@id":"GetMetaFileBitsEx","symbol_ids":["GetMetaFileBitsEx","GetMetaFileBitsExStub"]}
-{"@id":"IsCreateDIBitmapPresent","symbol_ids":["IsCreateDIBitmapPresent","IsLPtoDPPresent","IsSetMapModePresent","IsSetPixelPresent","IsSetViewportExtExPresent","IsSetViewportOrgExPresent"]}
+{"@id":"GetMetaFileBitsEx","symbol_ids":["GetMetaFileBitsEx","GetMetaFileBitsEx_Forwarder"]}
 {"@id":"__imp_load_ExcludeClipRect","symbol_ids":["__imp_load_ExcludeClipRect"]}
-{"@id":"__imp_load_SetRelAbs","symbol_ids":["__imp_load_SetRelAbs"]}

@@ -1,4 +1,1 @@
-{"@id":"D3DKMTFlipOverlay","symbol_ids":["D3DKMTFlipOverlay","NtGdiDdDDIFlipOverlay"]}
-{"@id":"GdiGetCodePage","symbol_ids":["GdiGetCodePage","GetCodePage"]}
-{"@id":"NtGdiXLATEOBJ_iXlate","symbol_ids":["NtGdiXLATEOBJ_iXlate","XLATEOBJ_iXlate"]}
-{"@id":"__imp_load_NtGdiGetWidthTable","symbol_ids":["__imp_load_NtGdiGetWidthTable"]}
+{"@id":"RectVisible#1","symbol_ids":["RectVisible"]}

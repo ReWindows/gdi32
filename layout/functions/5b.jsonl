@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71568,"/size":128,"@id":"ExtEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57616,"/size":16,"@id":"NtGdiRemoveFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41504,"/size":32,"@id":"__imp_load_GdiArtificialDecrementDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41072,"/size":32,"@id":"__imp_load_NtGdiFONTOBJ_vGetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20160,"/size":112,"@id":"ExtEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33312,"/size":16,"@id":"SetEnhMetaFileBits#1"}

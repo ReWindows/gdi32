@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32704,"/size":16,"@id":"Chord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29024,"/size":16,"@id":"D3DKMTFreeGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58432,"/size":16,"@id":"NtGdiSelectFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42176,"/size":32,"@id":"__imp_load_GdiCreateLocalEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46832,"/size":32,"@id":"__imp_load_GetFontResourceInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47648,"/size":32,"@id":"__imp_load_NtGdiGetPhysicalMonitorDescription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61088,"/size":32,"@id":"__imp_load_PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31568,"/size":16,"@id":"ExtTextOutW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31328,"/size":16,"@id":"SetTextColor#1"}

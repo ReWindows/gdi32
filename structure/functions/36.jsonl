@@ -1,4 +1,1 @@
-{"@id":"ColorMatchToTarget","symbol_ids":["ColorMatchToTarget"]}
-{"@id":"FONTOBJ_cGetAllGlyphHandles","symbol_ids":["FONTOBJ_cGetAllGlyphHandles","NtGdiFONTOBJ_cGetAllGlyphHandles"]}
-{"@id":"__imp_load_AddFontResourceWImpl","symbol_ids":["__imp_load_AddFontResourceWImpl"]}
-{"@id":"__imp_load_NtGdiQueryFonts","symbol_ids":["__imp_load_NtGdiQueryFonts"]}
+{"@id":"EnumFontFamiliesExA#1","symbol_ids":["EnumFontFamiliesExA"]}

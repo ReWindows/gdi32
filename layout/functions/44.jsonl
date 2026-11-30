@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33472,"/size":16,"@id":"CreateDCExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30144,"/size":16,"@id":"D3DKMTReleaseProcessVidPnSourceOwners"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38608,"/size":16,"@id":"EngDeletePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43024,"/size":16,"@id":"GdiEntry4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50224,"/size":16,"@id":"NtGdiCreateColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54544,"/size":16,"@id":"NtGdiGetFontResourceInfoInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54976,"/size":16,"@id":"NtGdiGetNearestPaletteIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59440,"/size":16,"@id":"NtGdiSetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38912,"/size":32,"@id":"__imp_load_EngFreeModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31136,"/size":16,"@id":"GetTextExtentExPointI#1"}

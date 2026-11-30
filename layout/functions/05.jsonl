@@ -1,13 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29472,"/size":16,"@id":"D3DKMTNetDispStopMiracastDisplayDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":16,"@id":"EngCreateDeviceSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47104,"/size":16,"@id":"GetHFONT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51904,"/size":16,"@id":"NtGdiDvpGetVideoPortInputFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52528,"/size":16,"@id":"NtGdiEnumFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61936,"/size":16,"@id":"SelectBrushLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31552,"/size":16,"@id":"UnloadUserModePrinterDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33152,"/size":32,"@id":"__imp_load_CopyMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27456,"/size":32,"@id":"__imp_load_DwmHLSurfGetDirtyRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48992,"/size":32,"@id":"__imp_load_NtGdiAbortPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40832,"/size":32,"@id":"__imp_load_NtGdiFONTOBJ_pQueryGlyphAttrs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62960,"/size":32,"@id":"__imp_load_SetStretchBltModeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63952,"/size":16,"@id":"bMakePathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29808,"/size":16,"@id":"CreateFontIndirectA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4268,"/size":500,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25872,"/size":16,"@id":"SelectPalette#1"}

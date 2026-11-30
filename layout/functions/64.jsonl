@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51184,"/size":16,"@id":"NtGdiDescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52352,"/size":32,"@id":"__imp_load_NtGdiEndPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54752,"/size":32,"@id":"__imp_load_NtGdiGetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58304,"/size":32,"@id":"__imp_load_NtGdiSelectBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26688,"/size":32,"@id":"__imp_load_PlayMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32656,"/size":32,"@id":"__imp_load_PlayMetaFile"}
