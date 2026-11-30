@@ -3,7 +3,7 @@
 {"/rva":55936,"/size":272,"/vaddr":6442506880,"@id":"PlayEnhMetaFile_Forwarder"}
 {"/rva":95280,"/size":0,"/vaddr":6442546224,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_create_l1_1_0_dll"}
 {"/rva":95664,"/size":0,"/vaddr":6442546608,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_metafile_l1_1_2_dll"}
-{"/rva":74760,"/size":0,"/vaddr":6442525704,"@id":"__imp_DecodePointer"}
+{"/rva":74768,"/size":0,"/vaddr":6442525712,"@id":"__imp_DecodePointer"}
 {"/rva":118896,"/size":0,"/vaddr":6442569840,"@id":"__imp_GetObjectType"}
 {"/rva":120184,"/size":0,"/vaddr":6442571128,"@id":"__imp_StartDocW"}
 {"/rva":8172,"/size":139,"/vaddr":6442459116,"@id":"__imp_load_GetViewportOrgEx"}

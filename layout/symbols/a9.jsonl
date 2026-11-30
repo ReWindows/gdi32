@@ -2,6 +2,6 @@
 {"/rva":83376,"/size":0,"/vaddr":6442534320,"@id":"??_C@_1CE@HPFHOIII@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAB?$AAi?$AAt?$AAs@"}
 {"/rva":13364,"/size":0,"/vaddr":6442464308,"@id":"IsEqualRgnPresent"}
 {"/rva":11120,"/size":84,"/vaddr":6442462064,"@id":"IsGetWinMetaFileBitsPresent"}
-{"/rva":74648,"/size":0,"/vaddr":6442525592,"@id":"__imp_GetCurrentProcess"}
+{"/rva":74656,"/size":0,"/vaddr":6442525600,"@id":"__imp_GetCurrentProcess"}
 {"/rva":119200,"/size":0,"/vaddr":6442570144,"@id":"__imp_MoveToEx"}
 {"/rva":119432,"/size":0,"/vaddr":6442570376,"@id":"__imp_OffsetWindowOrgEx"}

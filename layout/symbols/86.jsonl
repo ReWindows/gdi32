@@ -2,7 +2,7 @@
 {"/rva":28544,"/size":0,"/vaddr":6442479488,"@id":"GetDIBits"}
 {"/rva":7744,"/size":0,"/vaddr":6442458688,"@id":"IsRectanglePresent"}
 {"/rva":112976,"/size":0,"/vaddr":6442563920,"@id":"__hmod__ext_ms_win_gdi_dc_create_l1_1_2_dll"}
-{"/rva":74584,"/size":0,"/vaddr":6442525528,"@id":"__imp_HeapFree"}
+{"/rva":74592,"/size":0,"/vaddr":6442525536,"@id":"__imp_HeapFree"}
 {"/rva":120320,"/size":0,"/vaddr":6442571264,"@id":"__imp_SelectClipRgn"}
 {"/rva":12533,"/size":19,"/vaddr":6442463477,"@id":"__imp_load_BeginGdiRendering"}
-{"/rva":74472,"/size":0,"/vaddr":6442525416,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":74480,"/size":0,"/vaddr":6442525424,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

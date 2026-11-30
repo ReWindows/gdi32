@@ -3,4 +3,4 @@
 {"/rva":45456,"/size":336,"/vaddr":6442496400,"@id":"GetGlyphOutlineW_Forwarder"}
 {"/rva":119024,"/size":0,"/vaddr":6442569968,"@id":"__imp_GetDCBrushColor"}
 {"/rva":119344,"/size":0,"/vaddr":6442570288,"@id":"__imp_OffsetViewportOrgEx"}
-{"/rva":74576,"/size":0,"/vaddr":6442525520,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":74584,"/size":0,"/vaddr":6442525528,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

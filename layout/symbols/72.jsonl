@@ -3,6 +3,6 @@
 {"/rva":39712,"/size":0,"/vaddr":6442490656,"@id":"CreateFontIndirectA"}
 {"/rva":7576,"/size":0,"/vaddr":6442458520,"@id":"IsGetBitmapBitsPresent"}
 {"/rva":50800,"/size":272,"/vaddr":6442501744,"@id":"SetTextCharacterExtra_Forwarder"}
-{"/rva":74752,"/size":0,"/vaddr":6442525696,"@id":"__imp_EncodePointer"}
+{"/rva":74760,"/size":0,"/vaddr":6442525704,"@id":"__imp_EncodePointer"}
 {"/rva":12841,"/size":139,"/vaddr":6442463785,"@id":"__imp_load_ExtEscape"}
 {"/rva":7906,"/size":0,"/vaddr":6442458850,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_0_dll"}

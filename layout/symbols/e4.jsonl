@@ -5,4 +5,4 @@
 {"/rva":8329,"/size":139,"/vaddr":6442459273,"@id":"__imp_load_DPtoLP"}
 {"/rva":7358,"/size":18,"/vaddr":6442458302,"@id":"__imp_load_GetSystemPaletteEntries"}
 {"/rva":75968,"/size":0,"/vaddr":6442526912,"@id":"__sz_ext_ms_win_gdi_clipping_l1_1_0_dll"}
-{"/rva":74544,"/size":0,"/vaddr":6442525488,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":74552,"/size":0,"/vaddr":6442525496,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

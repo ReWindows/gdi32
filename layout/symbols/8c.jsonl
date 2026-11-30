@@ -5,5 +5,5 @@
 {"/rva":51072,"/size":272,"/vaddr":6442502016,"@id":"SetTextColor_Forwarder"}
 {"/rva":113216,"/size":0,"/vaddr":6442564160,"@id":"__hmod__ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
 {"/rva":120096,"/size":0,"/vaddr":6442571040,"@id":"__imp_GetEnhMetaFileW"}
-{"/rva":74640,"/size":0,"/vaddr":6442525584,"@id":"__imp_TerminateProcess"}
+{"/rva":74648,"/size":0,"/vaddr":6442525592,"@id":"__imp_TerminateProcess"}
 {"/rva":10908,"/size":18,"/vaddr":6442461852,"@id":"__imp_load_GetTextExtentExPointW"}

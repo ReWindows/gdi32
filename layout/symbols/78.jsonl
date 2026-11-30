@@ -5,6 +5,6 @@
 {"/rva":14116,"/size":20,"/vaddr":6442465060,"@id":"__imp_load_StartDocW"}
 {"/rva":5016,"/size":223,"/vaddr":6442455960,"@id":"__security_init_cookie"}
 {"/rva":76752,"/size":0,"/vaddr":6442527696,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_0_dll"}
-{"/rva":74688,"/size":0,"/vaddr":6442525632,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":74696,"/size":0,"/vaddr":6442525640,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":96072,"/size":0,"/vaddr":6442547016,"@id":"ext-ms-win-gdi-clipping-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":97536,"/size":0,"/vaddr":6442548480,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-1_NULL_THUNK_DATA_DLN"}

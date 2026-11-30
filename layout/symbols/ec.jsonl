@@ -1,5 +1,5 @@
 {"/rva":66848,"/size":0,"/vaddr":6442517792,"@id":"ExtSelectClipRgn"}
 {"/rva":17856,"/size":0,"/vaddr":6442468800,"@id":"GetDCBrushColor"}
 {"/rva":119840,"/size":0,"/vaddr":6442570784,"@id":"__imp_EnumFontsW"}
-{"/rva":74504,"/size":0,"/vaddr":6442525448,"@id":"__imp__initterm"}
+{"/rva":74512,"/size":0,"/vaddr":6442525456,"@id":"__imp__initterm"}
 {"/rva":11939,"/size":18,"/vaddr":6442462883,"@id":"__imp_load_GetEnhMetaFileW"}

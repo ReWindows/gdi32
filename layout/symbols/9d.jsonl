@@ -5,4 +5,4 @@
 {"/rva":13364,"/size":0,"/vaddr":6442464308,"@id":"IsOffsetRgnPresent"}
 {"/rva":120136,"/size":0,"/vaddr":6442571080,"@id":"__imp_EndPath"}
 {"/rva":119888,"/size":0,"/vaddr":6442570832,"@id":"__imp_GetTextColor"}
-{"/rva":74704,"/size":0,"/vaddr":6442525648,"@id":"__imp_RtlLookupFunctionEntry"}
+{"/rva":74712,"/size":0,"/vaddr":6442525656,"@id":"__imp_RtlLookupFunctionEntry"}

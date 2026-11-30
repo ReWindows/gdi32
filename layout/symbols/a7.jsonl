@@ -1,7 +1,7 @@
 {"/rva":80128,"/size":0,"/vaddr":6442531072,"@id":"??_C@_1BO@DHKKPGOD@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAE?$AAx?$AAt?$AAE?$AAx@"}
 {"/rva":54304,"/size":272,"/vaddr":6442505248,"@id":"GetEnhMetaFileBits_Forwarder"}
 {"/rva":32576,"/size":0,"/vaddr":6442483520,"@id":"PolyBezierTo"}
-{"/rva":74896,"/size":0,"/vaddr":6442525840,"@id":"__guard_eh_cont_table"}
+{"/rva":74904,"/size":0,"/vaddr":6442525848,"@id":"__guard_eh_cont_table"}
 {"/rva":11777,"/size":18,"/vaddr":6442462721,"@id":"__imp_load_GetEnhMetaFileBits"}
 {"/rva":12237,"/size":18,"/vaddr":6442463181,"@id":"__imp_load_PathToRegion"}
-{"/rva":74600,"/size":0,"/vaddr":6442525544,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":74608,"/size":0,"/vaddr":6442525552,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
