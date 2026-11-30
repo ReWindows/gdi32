@@ -1,4 +1,4 @@
-{"@id":"EngCreateDeviceSurface","symbol_ids":["EngCreateDeviceSurface","NtGdiEngCreateDeviceSurface"]}
+{"@id":"EngCreateDeviceSurface","symbol_ids":["EngCreateDeviceSurface"]}
 {"@id":"GetHFONT","symbol_ids":["GetHFONT"]}
 {"@id":"SelectBrushLocal","symbol_ids":["SelectBrushLocal"]}
 {"@id":"__imp_load_CopyMetaFileW","symbol_ids":["__imp_load_CopyMetaFileW"]}

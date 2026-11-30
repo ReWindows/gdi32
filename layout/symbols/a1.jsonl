@@ -1,4 +1,4 @@
-{"/rva":115274,"/size":0,"/vaddr":6442566218,"@id":"D3DKMTGetDeviceState"}
-{"/rva":39680,"/size":12,"/vaddr":6442490624,"@id":"GdiGetLocalBrush"}
-{"/rva":29872,"/size":12,"/vaddr":6442480816,"@id":"GetFontFileData"}
-{"/rva":160904,"/size":0,"/vaddr":6442611848,"@id":"__imp_Arc"}
+{"/rva":119904,"/size":0,"/vaddr":6442570848,"@id":"D3DKMTGetDeviceState"}
+{"/rva":40000,"/size":12,"/vaddr":6442490944,"@id":"GdiGetLocalBrush"}
+{"/rva":30000,"/size":12,"/vaddr":6442480944,"@id":"GetFontFileData"}
+{"/rva":165000,"/size":0,"/vaddr":6442615944,"@id":"__imp_Arc"}
