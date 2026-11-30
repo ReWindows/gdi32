@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37068,"/size":20,"@id":"__imp_load_GdiAddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40396,"/size":20,"@id":"__imp_load_GetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34476,"/size":20,"@id":"__imp_load_NtGdiDdCreateMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38572,"/size":20,"@id":"__imp_load_GdiAddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41932,"/size":20,"@id":"__imp_load_GetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35788,"/size":20,"@id":"__imp_load_NtGdiDdCreateMoComp"}

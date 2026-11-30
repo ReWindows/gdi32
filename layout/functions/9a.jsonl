@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35744,"/size":12,"@id":"DdEntry53"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24880,"/size":16,"@id":"GetOPMRandomNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24960,"/size":16,"@id":"GetTextCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43264,"/size":12,"@id":"SetRelAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37056,"/size":12,"@id":"DdEntry53"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26192,"/size":16,"@id":"GetOPMRandomNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26272,"/size":16,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44800,"/size":12,"@id":"SetRelAbs"}

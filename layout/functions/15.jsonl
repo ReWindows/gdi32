@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35776,"/size":12,"@id":"DdEntry54"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4208,"/size":64,"@id":"EqualRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24928,"/size":16,"@id":"GetStringBitmapW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4720,"/size":96,"@id":"Polyline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33068,"/size":20,"@id":"__imp_load_CancelDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39276,"/size":20,"@id":"__imp_load_GdiIsScreenDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37088,"/size":12,"@id":"DdEntry54"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4240,"/size":64,"@id":"EqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26240,"/size":16,"@id":"GetStringBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4752,"/size":96,"@id":"Polyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34380,"/size":20,"@id":"__imp_load_CancelDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40812,"/size":20,"@id":"__imp_load_GdiIsScreenDC"}

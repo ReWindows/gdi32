@@ -1,9 +1,9 @@
-{"/rva":23824,"/size":0,"/vaddr":6442474768,"@id":"CreateOPMProtectedOutputs"}
-{"/rva":121853,"/size":0,"/vaddr":6442572797,"@id":"D3DKMTWaitForSynchronizationObject2"}
-{"/rva":23680,"/size":16,"/vaddr":6442474624,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
+{"/rva":25232,"/size":0,"/vaddr":6442476176,"@id":"CreateOPMProtectedOutputs"}
+{"/rva":122659,"/size":0,"/vaddr":6442573603,"@id":"D3DKMTWaitForSynchronizationObject2"}
+{"/rva":25088,"/size":16,"/vaddr":6442476032,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
 {"/rva":153072,"/size":0,"/vaddr":6442604016,"@id":"__imp_CreateFontIndirectExW"}
-{"/rva":155864,"/size":0,"/vaddr":6442606808,"@id":"__imp_DeleteEnhMetaFile"}
-{"/rva":154008,"/size":0,"/vaddr":6442604952,"@id":"__imp_GdiCreateLocalMetaFilePict"}
+{"/rva":155888,"/size":0,"/vaddr":6442606832,"@id":"__imp_DeleteEnhMetaFile"}
+{"/rva":154056,"/size":0,"/vaddr":6442605000,"@id":"__imp_GdiCreateLocalMetaFilePict"}
 {"/rva":153472,"/size":0,"/vaddr":6442604416,"@id":"__imp_NtGdiDdSetExclusiveMode"}
-{"/rva":29614,"/size":18,"/vaddr":6442480558,"@id":"__imp_load_CreateFontIndirectA"}
-{"/rva":41772,"/size":20,"/vaddr":6442492716,"@id":"__imp_load_GetStringBitmapA"}
+{"/rva":30926,"/size":18,"/vaddr":6442481870,"@id":"__imp_load_CreateFontIndirectA"}
+{"/rva":43308,"/size":20,"/vaddr":6442494252,"@id":"__imp_load_GetStringBitmapA"}

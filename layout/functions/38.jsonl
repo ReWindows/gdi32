@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39104,"/size":12,"@id":"GdiGetSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39308,"/size":20,"@id":"__imp_load_GdiIsTrackingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40608,"/size":12,"@id":"GdiGetSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40844,"/size":20,"@id":"__imp_load_GdiIsTrackingEnabled"}
