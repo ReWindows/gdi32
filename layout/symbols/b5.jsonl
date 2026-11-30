@@ -6,7 +6,7 @@
 {"/rva":366176,"/size":0,"/vaddr":6442817120,"@id":"NtUserGetWindowBand"}
 {"/rva":369888,"/size":0,"/vaddr":6442820832,"@id":"NtUserSetManipulationInputTarget"}
 {"/rva":371520,"/size":0,"/vaddr":6442822464,"@id":"NtUserUserHandleGrantAccess"}
-{"/rva":510576,"/size":240,"/vaddr":6442961520,"@id":"RemoveFontResourceEntry"}
+{"/rva":510544,"/size":240,"/vaddr":6442961488,"@id":"RemoveFontResourceEntry"}
 {"/rva":108656,"/size":208,"/vaddr":6442559600,"@id":"SetTextCharacterExtra"}
 {"/rva":345856,"/size":32,"/vaddr":6442796800,"@id":"ZwDCompositionGetFrameSurfaceUpdates"}
 {"/rva":349920,"/size":32,"/vaddr":6442800864,"@id":"ZwGdiDdDDIDestroyKeyedMutex"}

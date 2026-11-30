@@ -2,8 +2,8 @@
 {"/rva":353856,"/size":0,"/vaddr":6442804800,"@id":"DdEntry26"}
 {"/rva":354432,"/size":0,"/vaddr":6442805376,"@id":"DdQueryVisRgnUniqueness"}
 {"/rva":61216,"/size":132,"/vaddr":6442512160,"@id":"GetMetaFileBitsEx"}
-{"/rva":528228,"/size":124,"/vaddr":6442979172,"@id":"IcmGetProfileSignature"}
-{"/rva":614852,"/size":180,"/vaddr":6443065796,"@id":"MF_ModifyWorldTransform"}
+{"/rva":528196,"/size":124,"/vaddr":6442979140,"@id":"IcmGetProfileSignature"}
+{"/rva":614900,"/size":180,"/vaddr":6443065844,"@id":"MF_ModifyWorldTransform"}
 {"/rva":342752,"/size":0,"/vaddr":6442793696,"@id":"NtUserConsoleControl"}
 {"/rva":335648,"/size":0,"/vaddr":6442786592,"@id":"NtUserGetThreadState"}
 {"/rva":339040,"/size":0,"/vaddr":6442789984,"@id":"NtUserScrollDC"}

@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84076,"/size":104,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171568,"/size":64,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322168,"/size":104,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634576,"/size":240,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545664,"/size":404,"@id":"CheckAndGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634624,"/size":240,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545600,"/size":424,"@id":"CheckAndGetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361088,"/size":32,"@id":"NtGdiWidenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366560,"/size":32,"@id":"NtUserHungWindowFromGhostWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366976,"/size":32,"@id":"NtUserInjectMouseInput"}

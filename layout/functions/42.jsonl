@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114536,"/size":29,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603164,"/size":236,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603204,"/size":236,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354688,"/size":32,"@id":"DdEntry52"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742016,"/size":1072,"@id":"EditMoveSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559648,"/size":32,"@id":"GdiSetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742576,"/size":1072,"@id":"EditMoveSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559616,"/size":32,"@id":"GdiSetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357312,"/size":32,"@id":"GetCOPPCompatibleOPMInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345088,"/size":32,"@id":"NtDCompositionBeginFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345920,"/size":32,"@id":"NtDCompositionOpenSharedResourceHandle"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":340928,"/size":32,"@id":"NtUserCloseDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363168,"/size":32,"@id":"NtUserDeferWindowPosAndBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368640,"/size":32,"@id":"NtUserRegisterServicesProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654768,"/size":352,"@id":"ScriptStringGetLogicalWidths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491024,"/size":16,"@id":"SetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654816,"/size":352,"@id":"ScriptStringGetLogicalWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490992,"/size":16,"@id":"SetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298832,"/size":256,"@id":"StartPage"}

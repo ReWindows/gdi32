@@ -1,11 +1,11 @@
-{"/rva":722824,"/size":100,"/vaddr":6443173768,"@id":"?CopyStaticFSM@ShapingLibraryInternal@@YAHPEAU_FSMCELL_Structtag@1@K@Z"}
+{"/rva":808088,"/size":100,"/vaddr":6443259032,"@id":"?CopyStaticFSM@ShapingLibraryInternal@@YAHPEAU_FSMCELL_Structtag@1@K@Z"}
 {"/rva":91088,"/size":0,"/vaddr":6442542032,"@id":"?LoadHebrewShapingTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_HEBREW_SHAPE_Structtag@@@Z"}
 {"/rva":255984,"/size":0,"/vaddr":6442706928,"@id":"?MergeCharClass@@YAFFPEAF@Z"}
 {"/rva":187300,"/size":16,"/vaddr":6442638244,"@id":"?isValid@otlTable@@QEBA_NXZ"}
 {"/rva":282132,"/size":124,"/vaddr":6442733076,"@id":"ConvertOpenAllocationInfoToV2"}
 {"/rva":288928,"/size":64,"/vaddr":6442739872,"@id":"GdiConvertAndCheckDC"}
 {"/rva":265856,"/size":224,"/vaddr":6442716800,"@id":"GdiReleaseDC"}
-{"/rva":571104,"/size":48,"/vaddr":6443022048,"@id":"GetPath"}
+{"/rva":571072,"/size":48,"/vaddr":6443022016,"@id":"GetPath"}
 {"/rva":370944,"/size":0,"/vaddr":6442821888,"@id":"NtUserTestForInteractiveUser"}
 {"/rva":361152,"/size":0,"/vaddr":6442812096,"@id":"XFORMOBJ_iGetXform"}
 {"/rva":351552,"/size":32,"/vaddr":6442802496,"@id":"ZwGdiDdDDIOpenSwapChain"}

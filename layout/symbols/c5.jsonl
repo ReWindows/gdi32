@@ -7,9 +7,9 @@
 {"/rva":352480,"/size":0,"/vaddr":6442803424,"@id":"D3DKMTReleaseSwapChain"}
 {"/rva":353344,"/size":0,"/vaddr":6442804288,"@id":"D3DKMTUnlock"}
 {"/rva":356480,"/size":0,"/vaddr":6442807424,"@id":"EngPlgBlt"}
-{"/rva":565344,"/size":32,"/vaddr":6443016288,"@id":"GdiConsoleTextOut"}
-{"/rva":506176,"/size":244,"/vaddr":6442957120,"@id":"GdiEntry9"}
-{"/rva":622032,"/size":620,"/vaddr":6443072976,"@id":"InternalCreateLocalMetaFile"}
+{"/rva":565312,"/size":32,"/vaddr":6443016256,"@id":"GdiConsoleTextOut"}
+{"/rva":506144,"/size":244,"/vaddr":6442957088,"@id":"GdiEntry9"}
+{"/rva":622080,"/size":620,"/vaddr":6443073024,"@id":"InternalCreateLocalMetaFile"}
 {"/rva":340000,"/size":0,"/vaddr":6442790944,"@id":"NtUserFillWindow"}
 {"/rva":366208,"/size":0,"/vaddr":6442817152,"@id":"NtUserGetWindowCompositionAttribute"}
 {"/rva":366368,"/size":0,"/vaddr":6442817312,"@id":"NtUserGetWindowRgnEx"}

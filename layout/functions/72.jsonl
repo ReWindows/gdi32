@@ -2,14 +2,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":169112,"/size":40,"@id":"?FlipWords@@YAXPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167464,"/size":375,"@id":"?LoadGlyphMetricsWithGetCharABCWidthsI@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593052,"/size":320,"@id":"?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560880,"/size":432,"@id":"Arc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560848,"/size":432,"@id":"Arc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107984,"/size":108,"@id":"CreateFontIndirectA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348864,"/size":32,"@id":"D3DKMTAbandonSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350400,"/size":32,"@id":"D3DKMTGetDWMVerticalBlankEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351168,"/size":32,"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341920,"/size":32,"@id":"DdEntry40"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279056,"/size":64,"@id":"GdiFixUpHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580132,"/size":468,"@id":"MFP_StartPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580100,"/size":468,"@id":"MFP_StartPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344384,"/size":32,"@id":"NtGdiGetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339904,"/size":32,"@id":"NtUserGetUpdateRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260480,"/size":160,"@id":"PolyTextOutW"}

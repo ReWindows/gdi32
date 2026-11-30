@@ -1,19 +1,19 @@
-{"/rva":809140,"/size":380,"/vaddr":6443260084,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":809180,"/size":380,"/vaddr":6443260124,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/rva":93448,"/size":0,"/vaddr":6442544392,"@id":"?Release@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":187184,"/size":0,"/vaddr":6442638128,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
 {"/rva":595104,"/size":208,"/vaddr":6443046048,"@id":"CopyEnhMetaFileA"}
 {"/rva":262480,"/size":336,"/vaddr":6442713424,"@id":"CreateRectRgnIndirect"}
-{"/rva":562124,"/size":308,"/vaddr":6443013068,"@id":"DoReverseMap"}
-{"/rva":621552,"/size":128,"/vaddr":6443072496,"@id":"GdiConvertEnhMetaFile"}
+{"/rva":562092,"/size":308,"/vaddr":6443013036,"@id":"DoReverseMap"}
+{"/rva":621600,"/size":128,"/vaddr":6443072544,"@id":"GdiConvertEnhMetaFile"}
 {"/rva":295184,"/size":100,"/vaddr":6442746128,"@id":"GdiEndDocEMF"}
 {"/rva":325792,"/size":32,"/vaddr":6442776736,"@id":"GdiGetDC"}
-{"/rva":545264,"/size":0,"/vaddr":6442996208,"@id":"GdiGetLocalDC"}
+{"/rva":545200,"/size":0,"/vaddr":6442996144,"@id":"GdiGetLocalDC"}
 {"/procedure_size":99,"/rva":22152,"/size":99,"/vaddr":6442473096,"@id":"MemoryBuffer<unsigned long>::Release"}
 {"/rva":358816,"/size":0,"/vaddr":6442809760,"@id":"NtGdiGradientFill"}
 {"/rva":343520,"/size":0,"/vaddr":6442794464,"@id":"NtUserEnumDisplayDevices"}
 {"/rva":342880,"/size":0,"/vaddr":6442793824,"@id":"NtUserGetControlColor"}
 {"/rva":371840,"/size":0,"/vaddr":6442822784,"@id":"NtUserSetWindowLongPtr"}
-{"/rva":543428,"/size":104,"/vaddr":6442994372,"@id":"StringCchCatNW"}
+{"/rva":543396,"/size":104,"/vaddr":6442994340,"@id":"StringCchCatNW"}
 {"/procedure_size":230,"/rva":170228,"/size":230,"/vaddr":6442621172,"@id":"UniStorFindData"}
 {"/rva":344896,"/size":32,"/vaddr":6442795840,"@id":"ZwCreateCompositionInputSink"}
 {"/rva":347040,"/size":32,"/vaddr":6442797984,"@id":"ZwDuplicateCompositionInputSink"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":669720,"/size":64,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669768,"/size":64,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95352,"/size":429,"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22152,"/size":99,"@id":"?Release@?$MemoryBuffer@K@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321696,"/size":472,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":295284,"/size":156,"@id":"LoadUserModePrinterDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361920,"/size":32,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368768,"/size":32,"@id":"NtUserRegisterTouchHitTestingWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510560,"/size":16,"@id":"RemoveFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510528,"/size":16,"@id":"RemoveFontResourceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334352,"/size":36,"@id":"__security_check_cookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372112,"/size":35,"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0"}

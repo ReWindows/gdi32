@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280376,"/size":288,"@id":"?Layout@@YAHPEAUSCRIPT_LAYOUT@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171888,"/size":587,"@id":"?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627344,"/size":128,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640044,"/size":124,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627488,"/size":128,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640092,"/size":124,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350432,"/size":32,"@id":"D3DKMTGetDeviceState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502272,"/size":48,"@id":"DdGetScanLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510016,"/size":64,"@id":"GetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502240,"/size":48,"@id":"DdGetScanLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509984,"/size":64,"@id":"GetFontFileData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361696,"/size":32,"@id":"NtRIMAddInputObserver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366400,"/size":32,"@id":"NtUserGhostWindowFromHungWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342560,"/size":32,"@id":"NtUserSetThreadState"}

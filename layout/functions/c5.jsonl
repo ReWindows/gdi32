@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":352480,"/size":32,"@id":"D3DKMTReleaseSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353344,"/size":32,"@id":"D3DKMTUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356480,"/size":32,"@id":"EngPlgBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565344,"/size":32,"@id":"GdiConsoleTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506176,"/size":244,"@id":"GdiEntry9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622032,"/size":620,"@id":"InternalCreateLocalMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565312,"/size":32,"@id":"GdiConsoleTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506144,"/size":244,"@id":"GdiEntry9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622080,"/size":620,"@id":"InternalCreateLocalMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340000,"/size":32,"@id":"NtUserFillWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366208,"/size":32,"@id":"NtUserGetWindowCompositionAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366368,"/size":32,"@id":"NtUserGetWindowRgnEx"}

@@ -5,14 +5,14 @@
 {"/rva":488340,"/size":144,"/vaddr":6442939284,"@id":"?Detach@otlCacheManager@@QEAAXAEAVotlResourceMgr@@@Z"}
 {"/rva":186180,"/size":0,"/vaddr":6442637124,"@id":"?detach@otlResourceMgr@@QEAAXXZ"}
 {"/procedure_size":1501,"/rva":149152,"/size":1501,"/vaddr":6442600096,"@id":"CUspShapingDrawingSurface::GenericGlyphOut"}
-{"/rva":502736,"/size":32,"/vaddr":6442953680,"@id":"DdUnlockD3D"}
-{"/rva":493120,"/size":16,"/vaddr":6442944064,"@id":"GetGlyphIndicesW"}
-{"/rva":619076,"/size":180,"/vaddr":6443070020,"@id":"MF_SetLinkedUFIs"}
+{"/rva":502704,"/size":32,"/vaddr":6442953648,"@id":"DdUnlockD3D"}
+{"/rva":493088,"/size":16,"/vaddr":6442944032,"@id":"GetGlyphIndicesW"}
+{"/rva":619124,"/size":180,"/vaddr":6443070068,"@id":"MF_SetLinkedUFIs"}
 {"/rva":353344,"/size":0,"/vaddr":6442804288,"@id":"NtGdiDdDDIUnlock"}
 {"/rva":355296,"/size":0,"/vaddr":6442806240,"@id":"NtGdiDvpGetVideoPortFlipStatus"}
 {"/rva":344256,"/size":0,"/vaddr":6442795200,"@id":"NtUserModifyUserStartupInfoFlags"}
 {"/rva":359424,"/size":0,"/vaddr":6442810368,"@id":"PATHOBJ_vEnumStartClipLines"}
-{"/rva":511616,"/size":16,"/vaddr":6442962560,"@id":"SetFontEnumeration"}
+{"/rva":511584,"/size":16,"/vaddr":6442962528,"@id":"SetFontEnumeration"}
 {"/rva":95792,"/size":440,"/vaddr":6442546736,"@id":"TranslateCharsetInfo"}
 {"/procedure_size":194,"/rva":171288,"/size":194,"/vaddr":6442622232,"@id":"UspInitMemory"}
 {"/rva":345984,"/size":32,"/vaddr":6442796928,"@id":"ZwDCompositionRegisterThumbnailVisual"}
@@ -20,4 +20,4 @@
 {"/rva":361504,"/size":32,"/vaddr":6442812448,"@id":"ZwQueryCompositionInputSink"}
 {"/rva":366848,"/size":32,"/vaddr":6442817792,"@id":"ZwUserInitializeTouchInjection"}
 {"/rva":1338308,"/size":0,"/vaddr":6443789252,"@id":"__real@3f800000"}
-{"/procedure_size":233,"/rva":729376,"/size":233,"/vaddr":6443180320,"@id":"ag_action_4_er_proc"}
+{"/procedure_size":233,"/rva":729936,"/size":233,"/vaddr":6443180880,"@id":"ag_action_4_er_proc"}

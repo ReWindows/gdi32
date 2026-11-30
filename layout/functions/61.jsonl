@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":305436,"/size":129,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642172,"/size":48,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642220,"/size":48,"@id":"?IsBenignHyphen@@YA_NG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350048,"/size":32,"@id":"D3DKMTDestroySynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351520,"/size":32,"@id":"D3DKMTOpenResourceFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572048,"/size":16,"@id":"GdiDescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572016,"/size":16,"@id":"GdiDescribePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282768,"/size":496,"@id":"MaskBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341184,"/size":32,"@id":"NtUserBuildNameList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336320,"/size":32,"@id":"NtUserCallMsgFilter"}

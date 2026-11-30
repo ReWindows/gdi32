@@ -1,14 +1,14 @@
 {"/rva":1283128,"/size":0,"/vaddr":6443734072,"@id":"??_C@_06BIJPPMNA@Vrinda?$AA@"}
 {"/rva":99328,"/size":692,"/vaddr":6442550272,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/rva":40016,"/size":164,"/vaddr":6442490960,"@id":"?WriteClusterToFullBuffers@UniversalEngineShaper@@IEAAXPEAGPEAUotlGlyphInfo@@GG@Z"}
-{"/rva":507648,"/size":16,"/vaddr":6442958592,"@id":"AddFontResourceW"}
+{"/rva":507616,"/size":16,"/vaddr":6442958560,"@id":"AddFontResourceW"}
 {"/rva":268512,"/size":312,"/vaddr":6442719456,"@id":"CreateCompatibleBitmap"}
 {"/rva":275616,"/size":28,"/vaddr":6442726560,"@id":"CreateDCA"}
 {"/rva":349728,"/size":0,"/vaddr":6442800672,"@id":"D3DKMTCreateSynchronizationObject2"}
 {"/rva":351008,"/size":0,"/vaddr":6442801952,"@id":"D3DKMTMapGpuVirtualAddress"}
 {"/rva":354144,"/size":0,"/vaddr":6442805088,"@id":"DdEntry34"}
 {"/rva":356000,"/size":0,"/vaddr":6442806944,"@id":"EngCreateClip"}
-{"/rva":529636,"/size":364,"/vaddr":6442980580,"@id":"IcmRealizeColorProfile"}
+{"/rva":529604,"/size":364,"/vaddr":6442980548,"@id":"IcmRealizeColorProfile"}
 {"/rva":109568,"/size":704,"/vaddr":6442560512,"@id":"InternalDeleteDC"}
 {"/rva":344096,"/size":0,"/vaddr":6442795040,"@id":"NtGdiBeginPath"}
 {"/rva":352672,"/size":0,"/vaddr":6442803616,"@id":"NtGdiDdDDISetDisplayMode"}

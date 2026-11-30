@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":726368,"/size":44,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726764,"/size":44,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159728,"/size":80,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351488,"/size":32,"@id":"D3DKMTOpenResource2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562608,"/size":16,"@id":"EndFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562576,"/size":16,"@id":"EndFormPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356704,"/size":32,"@id":"EngUnlockSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170824,"/size":88,"@id":"LeftEdgeX"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359168,"/size":32,"@id":"NtGdiMakeObjectXferable"}

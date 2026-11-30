@@ -1,11 +1,11 @@
 {"/rva":874376,"/size":0,"/vaddr":6443325320,"@id":"??_C@_0BI@NLOFHKKJ@SplDriverUnloadComplete?$AA@"}
-{"/rva":807528,"/size":620,"/vaddr":6443258472,"@id":"?ConvertGlyphsToUnicode@ShapingLibraryInternal@@YAHQEAUARABIC_SHAPEStructtag@1@PEBGKPEA_WPEAGPEAKPEAHK@Z"}
+{"/rva":722872,"/size":620,"/vaddr":6443173816,"@id":"?ConvertGlyphsToUnicode@ShapingLibraryInternal@@YAHQEAUARABIC_SHAPEStructtag@1@PEBGKPEA_WPEAGPEAKPEAHK@Z"}
 {"/rva":43540,"/size":64,"/vaddr":6442494484,"@id":"?CopySyllableIntoCharBuffer@UniversalEngineShaper@@IEAAXAEAVCShapingString@@GGPEAK@Z"}
-{"/rva":815036,"/size":164,"/vaddr":6443265980,"@id":"?LookupRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKH@Z"}
+{"/rva":726808,"/size":164,"/vaddr":6443177752,"@id":"?LookupRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKH@Z"}
 {"/rva":42192,"/size":0,"/vaddr":6442493136,"@id":"?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z"}
 {"/rva":195440,"/size":5120,"/vaddr":6442646384,"@id":"?apply@otlChainingLookup@@QEAAJJPEAVotlList@@0AEAVotlResourceMgr@@GGJGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":323616,"/size":64,"/vaddr":6442774560,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":558224,"/size":48,"/vaddr":6443009168,"@id":"CreateDIBPatternBrushPt"}
+{"/rva":558192,"/size":48,"/vaddr":6443009136,"@id":"CreateDIBPatternBrushPt"}
 {"/procedure_size":148,"/rva":88148,"/size":148,"/vaddr":6442539092,"@id":"HandleArabicBitmapFont"}
 {"/rva":346080,"/size":0,"/vaddr":6442797024,"@id":"NtDCompositionReleaseResource"}
 {"/rva":346560,"/size":0,"/vaddr":6442797504,"@id":"NtDCompositionSetResourceReferenceArrayProperty"}

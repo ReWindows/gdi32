@@ -1,4 +1,4 @@
-{"/rva":669720,"/size":64,"/vaddr":6443120664,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
+{"/rva":669768,"/size":64,"/vaddr":6443120712,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":95352,"/size":0,"/vaddr":6442546296,"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z"}
 {"/rva":22152,"/size":0,"/vaddr":6442473096,"@id":"?Release@?$MemoryBuffer@K@@QEAAXXZ"}
 {"/rva":321696,"/size":472,"/vaddr":6442772640,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -14,7 +14,7 @@
 {"/rva":358496,"/size":0,"/vaddr":6442809440,"@id":"NtGdiGetPhysicalMonitors"}
 {"/rva":361920,"/size":0,"/vaddr":6442812864,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
 {"/rva":368768,"/size":0,"/vaddr":6442819712,"@id":"NtUserRegisterTouchHitTestingWindow"}
-{"/rva":510560,"/size":16,"/vaddr":6442961504,"@id":"RemoveFontResourceA"}
+{"/rva":510528,"/size":16,"/vaddr":6442961472,"@id":"RemoveFontResourceA"}
 {"/rva":356064,"/size":32,"/vaddr":6442807008,"@id":"ZwGdiEngCreateDeviceSurface"}
 {"/rva":356352,"/size":32,"/vaddr":6442807296,"@id":"ZwGdiEngLineTo"}
 {"/rva":362400,"/size":32,"/vaddr":6442813344,"@id":"ZwUserAssociateInputContext"}

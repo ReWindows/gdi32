@@ -1,10 +1,10 @@
 {"/rva":8552,"/size":0,"/vaddr":6442459496,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
 {"/rva":1360720,"/size":0,"/vaddr":6443811664,"@id":"??_C@_1BC@LKNMKDNM@?$AAS?$AAI?$AAA?$AAM?$AAM?$AAA?$AAI?$AAN?$AA?$AA@"}
-{"/rva":723120,"/size":300,"/vaddr":6443174064,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
+{"/rva":723688,"/size":300,"/vaddr":6443174632,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
 {"/rva":88148,"/size":0,"/vaddr":6442539092,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
-{"/rva":827076,"/size":36,"/vaddr":6443278020,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
-{"/rva":826328,"/size":168,"/vaddr":6443277272,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
-{"/rva":503184,"/size":32,"/vaddr":6442954128,"@id":"DvpGetVideoPortBandwidth"}
+{"/rva":827124,"/size":36,"/vaddr":6443278068,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/rva":826376,"/size":168,"/vaddr":6443277320,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
+{"/rva":503152,"/size":32,"/vaddr":6442954096,"@id":"DvpGetVideoPortBandwidth"}
 {"/rva":296832,"/size":276,"/vaddr":6442747776,"@id":"EndDoc"}
 {"/rva":348320,"/size":0,"/vaddr":6442799264,"@id":"NtGdiD3dValidateTextureStageState"}
 {"/rva":355360,"/size":0,"/vaddr":6442806304,"@id":"NtGdiDvpGetVideoPortLine"}
@@ -14,8 +14,8 @@
 {"/rva":365600,"/size":0,"/vaddr":6442816544,"@id":"NtUserGetPointerInputTransform"}
 {"/rva":365952,"/size":0,"/vaddr":6442816896,"@id":"NtUserGetRawPointerDeviceData"}
 {"/procedure_size":293,"/rva":91592,"/size":293,"/vaddr":6442542536,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<otlGlyphInfo>"}
-{"/rva":674456,"/size":32,"/vaddr":6443125400,"@id":"ULongToInt"}
-{"/rva":557812,"/size":332,"/vaddr":6443008756,"@id":"UnlistObjects"}
+{"/rva":674504,"/size":32,"/vaddr":6443125448,"@id":"ULongToInt"}
+{"/rva":557780,"/size":332,"/vaddr":6443008724,"@id":"UnlistObjects"}
 {"/rva":346560,"/size":32,"/vaddr":6442797504,"@id":"ZwDCompositionSetResourceReferenceArrayProperty"}
 {"/rva":363328,"/size":32,"/vaddr":6442814272,"@id":"ZwUserDisableImmersiveOwner"}
 {"/rva":338176,"/size":32,"/vaddr":6442789120,"@id":"ZwUserGetIconInfo"}

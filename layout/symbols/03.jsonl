@@ -5,9 +5,9 @@
 {"/rva":318112,"/size":0,"/vaddr":6442769056,"@id":"?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":4104,"/size":108,"/vaddr":6442455048,"@id":"?valueRecord@otlSinglePosArraySubTable@@QEAA?AVotlValueRecord@@GPEBE@Z"}
 {"/rva":340896,"/size":0,"/vaddr":6442791840,"@id":"DdEntry23"}
-{"/rva":562640,"/size":1728,"/vaddr":6443013584,"@id":"Escape"}
+{"/rva":562608,"/size":1728,"/vaddr":6443013552,"@id":"Escape"}
 {"/rva":356960,"/size":0,"/vaddr":6442807904,"@id":"FONTOBJ_pfdg"}
-{"/rva":553488,"/size":144,"/vaddr":6443004432,"@id":"MF16_RecordParms9"}
+{"/rva":553456,"/size":144,"/vaddr":6443004400,"@id":"MF16_RecordParms9"}
 {"/rva":355712,"/size":0,"/vaddr":6442806656,"@id":"NtGdiEndGdiRendering"}
 {"/rva":364000,"/size":0,"/vaddr":6442814944,"@id":"NtUserEnableMouseInPointer"}
 {"/rva":364384,"/size":0,"/vaddr":6442815328,"@id":"NtUserGetClipboardAccessToken"}

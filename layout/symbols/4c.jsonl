@@ -2,12 +2,12 @@
 {"/rva":1357504,"/size":0,"/vaddr":6443808448,"@id":"??_C@_1BG@GFAPDGEH@?$AAm?$AAf?$AA3?$AA2?$AA1?$AA6?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":186712,"/size":0,"/vaddr":6442637656,"@id":"?AppendElement@@YA_NGGGPEAG0PEAPEAUCacheEntry@@AEAVotlResourceMgr@@@Z"}
 {"/rva":200560,"/size":4272,"/vaddr":6442651504,"@id":"?ApplyLookup@@YAJJPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@JGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":727568,"/size":608,"/vaddr":6443178512,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
-{"/rva":498224,"/size":368,"/vaddr":6442949168,"@id":"DdCreateD3DBuffer"}
+{"/rva":728128,"/size":608,"/vaddr":6443179072,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/rva":498192,"/size":368,"/vaddr":6442949136,"@id":"DdCreateD3DBuffer"}
 {"/rva":356672,"/size":0,"/vaddr":6442807616,"@id":"EngTransparentBlt"}
 {"/rva":334256,"/size":0,"/vaddr":6442785200,"@id":"GdiPlayDCScript"}
-{"/rva":525876,"/size":544,"/vaddr":6442976820,"@id":"IcmGetColorSpaceByColorSpace"}
-{"/rva":528076,"/size":152,"/vaddr":6442979020,"@id":"IcmGetProfileColorFormat"}
+{"/rva":525844,"/size":544,"/vaddr":6442976788,"@id":"IcmGetColorSpaceByColorSpace"}
+{"/rva":528044,"/size":152,"/vaddr":6442978988,"@id":"IcmGetProfileColorFormat"}
 {"/rva":1454432,"/size":0,"/vaddr":6443905376,"@id":"LpkEditControl"}
 {"/rva":354816,"/size":0,"/vaddr":6442805760,"@id":"NtGdiDeleteColorTransform"}
 {"/rva":294016,"/size":16,"/vaddr":6442744960,"@id":"QueryFontAssocStatus"}
@@ -17,5 +17,5 @@
 {"/rva":350592,"/size":32,"/vaddr":6442801536,"@id":"ZwGdiDdDDIGetPresentQueueEvent"}
 {"/rva":338368,"/size":32,"/vaddr":6442789312,"@id":"ZwUserGetClipboardSequenceNumber"}
 {"/rva":334448,"/size":332,"/vaddr":6442785392,"@id":"__report_gsfailure"}
-{"/procedure_size":128,"/rva":730800,"/size":128,"/vaddr":6443181744,"@id":"ag_action_9_proc"}
-{"/procedure_size":115,"/rva":731584,"/size":115,"/vaddr":6443182528,"@id":"ag_track"}
+{"/procedure_size":128,"/rva":731360,"/size":128,"/vaddr":6443182304,"@id":"ag_action_9_proc"}
+{"/procedure_size":115,"/rva":732144,"/size":115,"/vaddr":6443183088,"@id":"ag_track"}

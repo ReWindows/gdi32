@@ -1,12 +1,12 @@
 {"/rva":877216,"/size":0,"/vaddr":6443328160,"@id":"??_C@_1JM@JCDKMKEL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
-{"/rva":668464,"/size":48,"/vaddr":6443119408,"@id":"?AllocMem@ClientData@@UEAAJHPEAPEAX@Z"}
-{"/rva":794904,"/size":144,"/vaddr":6443245848,"@id":"?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z"}
+{"/rva":668512,"/size":48,"/vaddr":6443119456,"@id":"?AllocMem@ClientData@@UEAAJHPEAPEAX@Z"}
+{"/rva":795464,"/size":144,"/vaddr":6443246408,"@id":"?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z"}
 {"/rva":138836,"/size":140,"/vaddr":6442589780,"@id":"?bSetTransform@MF@@QEAAHPEAX@Z"}
 {"/rva":1459772,"/size":0,"/vaddr":6443910716,"@id":"?gfArabicLocale@@3HA"}
 {"/procedure_size":491,"/rva":213328,"/size":491,"/vaddr":6442664272,"@id":"CUspShapingFont::GetGlyphDefaultAdvanceWidths"}
 {"/rva":354272,"/size":0,"/vaddr":6442805216,"@id":"DdEntry38"}
-{"/rva":743088,"/size":64,"/vaddr":6443194032,"@id":"EditNextWord"}
-{"/rva":523416,"/size":436,"/vaddr":6442974360,"@id":"IcmCreateTemporaryColorProfile"}
+{"/rva":743648,"/size":64,"/vaddr":6443194592,"@id":"EditNextWord"}
+{"/rva":523384,"/size":436,"/vaddr":6442974328,"@id":"IcmCreateTemporaryColorProfile"}
 {"/rva":346176,"/size":0,"/vaddr":6442797120,"@id":"NtDCompositionReplaceVisualChildren"}
 {"/rva":347232,"/size":0,"/vaddr":6442798176,"@id":"NtGdiAddRemoteMMInstanceToDC"}
 {"/rva":363328,"/size":0,"/vaddr":6442814272,"@id":"NtUserDisableImmersiveOwner"}
@@ -20,4 +20,4 @@
 {"/rva":341920,"/size":32,"/vaddr":6442792864,"@id":"ZwGdiDdLockD3D"}
 {"/rva":355200,"/size":32,"/vaddr":6442806144,"@id":"ZwGdiDvpGetVideoPortBandwidth"}
 {"/rva":831680,"/size":0,"/vaddr":6443282624,"@id":"__imp_GetActiveWindow"}
-{"/rva":1373568,"/size":0,"/vaddr":6443824512,"@id":"g_CaretShapes"}
+{"/rva":1373312,"/size":0,"/vaddr":6443824256,"@id":"g_CaretShapes"}

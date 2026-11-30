@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":171288,"/size":194,"@id":"?UspInitMemory@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626928,"/size":272,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627072,"/size":272,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356256,"/size":32,"@id":"EngEraseSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325548,"/size":148,"@id":"GetDefaultDestinationProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316524,"/size":244,"@id":"MemMapReadPrinter"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":362912,"/size":32,"@id":"NtUserClearForeground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366912,"/size":32,"@id":"NtUserInjectGesture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338624,"/size":32,"@id":"NtUserMoveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566480,"/size":432,"@id":"Pie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496940,"/size":404,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566448,"/size":432,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496908,"/size":404,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
