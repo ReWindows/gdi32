@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":315824,"/size":255,"@id":"?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466992,"/size":380,"@id":"CreateBitmapIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334976,"/size":16,"@id":"D3DKMTCheckVidPnExclusiveOwnership"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527600,"/size":96,"@id":"GdiIsMetaFileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527632,"/size":96,"@id":"GdiIsMetaFileDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330992,"/size":16,"@id":"NtGdiCreatePatternBrushInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340240,"/size":16,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344048,"/size":16,"@id":"NtUserLogicalToPhysicalPoint"}

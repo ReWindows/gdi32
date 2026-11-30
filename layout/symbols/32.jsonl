@@ -1,10 +1,10 @@
 {"/rva":75480,"/size":132,"/vaddr":6442526424,"@id":"?AnsiToUnicode@@YAJPEBDHIPEA_WPEAH@Z"}
 {"/rva":179664,"/size":0,"/vaddr":6442630608,"@id":"?AppendFeatureDefs@@YAJJAEAVotlResourceMgr@@AEBVotlScriptListTable@@JJAEBVotlFeatureListTable@@PEAVotlList@@PEBE@Z"}
 {"/rva":58144,"/size":96,"/vaddr":6442509088,"@id":"?HangulFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
-{"/rva":753552,"/size":420,"/vaddr":6443204496,"@id":"?ReorderMyanmarChars@MyanmarCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAK@Z"}
+{"/rva":753136,"/size":420,"/vaddr":6443204080,"@id":"?ReorderMyanmarChars@MyanmarCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAK@Z"}
 {"/rva":660392,"/size":120,"/vaddr":6443111336,"@id":"?SetSize@?$AutoBuffer@UotlFeatureDef@@$0BE@@@QEAAXH@Z"}
 {"/rva":614160,"/size":48,"/vaddr":6443065104,"@id":"?bPlay@MRFLATTENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":482896,"/size":48,"/vaddr":6442933840,"@id":"DvpGetVideoPortFlipStatus"}
+{"/rva":482928,"/size":48,"/vaddr":6442933872,"@id":"DvpGetVideoPortFlipStatus"}
 {"/rva":1329752,"/size":0,"/vaddr":6443780696,"@id":"GUID_VideoPortCallbacks"}
 {"/rva":286608,"/size":72,"/vaddr":6442737552,"@id":"GdiValidateHandle"}
 {"/rva":645120,"/size":48,"/vaddr":6443096064,"@id":"HRESULT_FROM_LAST_WIN32_ERROR"}

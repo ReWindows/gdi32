@@ -1,13 +1,13 @@
 {"/rva":862160,"/size":0,"/vaddr":6443313104,"@id":"??_C@_0N@FIEGCGEI@AbortPrinter?$AA@"}
 {"/rva":170572,"/size":0,"/vaddr":6442621516,"@id":"?CheckUpdateFontDescriptor@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/rva":714276,"/size":164,"/vaddr":6443165220,"@id":"?InitDclPage@@YAXPEAT_DCL_Structtag@@T1@_W@Z"}
-{"/rva":576544,"/size":392,"/vaddr":6443027488,"@id":"?InternalGetEnhMetaFileDescription@@YAIPEAXIPEADH@Z"}
-{"/rva":727256,"/size":872,"/vaddr":6443178200,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
+{"/rva":714028,"/size":164,"/vaddr":6443164972,"@id":"?InitDclPage@@YAXPEAT_DCL_Structtag@@T1@_W@Z"}
+{"/rva":576576,"/size":392,"/vaddr":6443027520,"@id":"?InternalGetEnhMetaFileDescription@@YAIPEAXIPEADH@Z"}
+{"/rva":726840,"/size":872,"/vaddr":6443177784,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
 {"/rva":43376,"/size":0,"/vaddr":6442494320,"@id":"?bInit@MTEXT@@QEAAHPEAXHHIPEBUtagRECT@@PEBDHPEBHPEAVMR@@KH@Z"}
 {"/rva":334384,"/size":0,"/vaddr":6442785328,"@id":"CreateOPMProtectedOutputs"}
 {"/rva":337088,"/size":0,"/vaddr":6442788032,"@id":"D3DKMTWaitForSynchronizationObject2"}
-{"/rva":571572,"/size":280,"/vaddr":6443022516,"@id":"LoadOpenGL"}
-{"/rva":536260,"/size":92,"/vaddr":6442987204,"@id":"MF16_RecordParmsWWD"}
+{"/rva":571604,"/size":280,"/vaddr":6443022548,"@id":"LoadOpenGL"}
+{"/rva":536292,"/size":92,"/vaddr":6442987236,"@id":"MF16_RecordParmsWWD"}
 {"/rva":593724,"/size":404,"/vaddr":6443044668,"@id":"MF_DoPlgBlt"}
 {"/rva":334080,"/size":0,"/vaddr":6442785024,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
 {"/rva":335200,"/size":0,"/vaddr":6442786144,"@id":"NtGdiDdDDICreateSynchronizationObject"}
@@ -16,7 +16,7 @@
 {"/rva":343152,"/size":0,"/vaddr":6442794096,"@id":"NtUserGetProcessDpiAwareness"}
 {"/rva":345424,"/size":0,"/vaddr":6442796368,"@id":"NtUserSetSystemCursor"}
 {"/rva":345600,"/size":0,"/vaddr":6442796544,"@id":"NtUserSetWindowShowState"}
-{"/rva":562744,"/size":788,"/vaddr":6443013688,"@id":"PutDCStateInMetafile"}
+{"/rva":562776,"/size":788,"/vaddr":6443013720,"@id":"PutDCStateInMetafile"}
 {"/rva":335936,"/size":16,"/vaddr":6442786880,"@id":"ZwGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/rva":331184,"/size":16,"/vaddr":6442782128,"@id":"ZwGdiRectInRegion"}
 {"/rva":340528,"/size":16,"/vaddr":6442791472,"@id":"ZwGdiSetOPMSigningKeyAndSequenceNumbers"}

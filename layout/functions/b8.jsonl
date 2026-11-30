@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":487648,"/size":128,"@id":"AddType1Font"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530928,"/size":208,"@id":"CopyMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556880,"/size":48,"@id":"GetEUDCTimeStampExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500384,"/size":288,"@id":"GetICMProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487680,"/size":128,"@id":"AddType1Font"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530960,"/size":208,"@id":"CopyMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556912,"/size":48,"@id":"GetEUDCTimeStampExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500416,"/size":288,"@id":"GetICMProfileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95472,"/size":128,"@id":"GetViewportExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339984,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332240,"/size":16,"@id":"NtUserGetGUIThreadInfo"}

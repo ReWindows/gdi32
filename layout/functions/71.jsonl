@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":617120,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335664,"/size":16,"@id":"D3DKMTGetRuntimeData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335728,"/size":16,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481728,"/size":48,"@id":"DdGetMoCompBuffInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481760,"/size":48,"@id":"DdGetMoCompBuffInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305036,"/size":100,"@id":"FindPrinterHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333840,"/size":16,"@id":"NtDesktopCaptureBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338720,"/size":16,"@id":"NtGdiEudcLoadUnloadLink"}

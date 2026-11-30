@@ -1,12 +1,12 @@
 {"/rva":26712,"/size":100,"/vaddr":6442477656,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
 {"/rva":178436,"/size":36,"/vaddr":6442629380,"@id":"?AddFeatureDetails@@YAXJAEBVotlFeatureRecord@@PEAUotlFeatureDef@@@Z"}
-{"/rva":753972,"/size":296,"/vaddr":6443204916,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":753556,"/size":296,"/vaddr":6443204500,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":181636,"/size":64,"/vaddr":6442632580,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
 {"/rva":336800,"/size":0,"/vaddr":6442787744,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
 {"/rva":337120,"/size":0,"/vaddr":6442788064,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}
 {"/rva":171984,"/size":532,"/vaddr":6442622928,"@id":"EditDrawText"}
-{"/rva":498032,"/size":2112,"/vaddr":6442948976,"@id":"GdiConvertBitmapV5"}
-{"/rva":549456,"/size":464,"/vaddr":6443000400,"@id":"PlgBlt"}
+{"/rva":498064,"/size":2112,"/vaddr":6442949008,"@id":"GdiConvertBitmapV5"}
+{"/rva":549488,"/size":464,"/vaddr":6443000432,"@id":"PlgBlt"}
 {"/procedure_size":234,"/rva":16456,"/size":234,"/vaddr":6442467400,"@id":"UniversalEngineShaper::RecordLogicalClusters"}
 {"/rva":334016,"/size":16,"/vaddr":6442784960,"@id":"ZwGdiBRUSHOBJ_DeleteRbrush"}
 {"/rva":334704,"/size":16,"/vaddr":6442785648,"@id":"ZwGdiDdCreateD3DBuffer"}

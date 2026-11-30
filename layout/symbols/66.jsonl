@@ -1,4 +1,4 @@
-{"/rva":573824,"/size":0,"/vaddr":6443024768,"@id":"#ordinal1001"}
+{"/rva":573856,"/size":0,"/vaddr":6443024800,"@id":"#ordinal1001"}
 {"/rva":1329104,"/size":0,"/vaddr":6443780048,"@id":"??_C@_0BC@GFMMJIBD@wglSetPixelFormat?$AA@"}
 {"/rva":290484,"/size":0,"/vaddr":6442741428,"@id":"?GetFontKashidaInfo@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGJPEAJ@Z"}
 {"/rva":99960,"/size":0,"/vaddr":6442550904,"@id":"?GetGlyphABCWidth@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GPEAU_ABC@@@Z"}
@@ -9,11 +9,11 @@
 {"/rva":605740,"/size":68,"/vaddr":6443056684,"@id":"?vNext@METALINK@@QEAAXXZ"}
 {"/rva":273344,"/size":136,"/vaddr":6442724288,"@id":"GdiDrawStream"}
 {"/rva":326784,"/size":0,"/vaddr":6442777728,"@id":"GdiEntry16"}
-{"/rva":469152,"/size":32,"/vaddr":6442920096,"@id":"GetCharABCWidthsA"}
+{"/rva":469184,"/size":32,"/vaddr":6442920128,"@id":"GetCharABCWidthsA"}
 {"/procedure_size":155,"/rva":63236,"/size":155,"/vaddr":6442514180,"@id":"GetDefaultGlyphs"}
 {"/rva":319732,"/size":60,"/vaddr":6442770676,"@id":"GetFileMappingAlignment"}
-{"/rva":490112,"/size":592,"/vaddr":6442941056,"@id":"GetFontFileInfo"}
-{"/rva":472368,"/size":12,"/vaddr":6442923312,"@id":"GetOutlineTextMetricsA"}
+{"/rva":490144,"/size":592,"/vaddr":6442941088,"@id":"GetFontFileInfo"}
+{"/rva":472400,"/size":12,"/vaddr":6442923344,"@id":"GetOutlineTextMetricsA"}
 {"/rva":108960,"/size":32,"/vaddr":6442559904,"@id":"GetTextFaceAliasW"}
 {"/procedure_size":81,"/rva":58240,"/size":81,"/vaddr":6442509184,"@id":"HebrewFreeTbl"}
 {"/rva":335408,"/size":0,"/vaddr":6442786352,"@id":"NtGdiDdDDIEscape"}
@@ -27,6 +27,6 @@
 {"/rva":344576,"/size":16,"/vaddr":6442795520,"@id":"ZwUserRegisterPointerInputTarget"}
 {"/rva":819856,"/size":0,"/vaddr":6443270800,"@id":"__imp_ConvertDefaultLocale"}
 {"/rva":819544,"/size":0,"/vaddr":6443270488,"@id":"__imp_ReadFile"}
-{"/rva":566904,"/size":768,"/vaddr":6443017848,"@id":"bDoFontSubset"}
+{"/rva":566936,"/size":768,"/vaddr":6443017880,"@id":"bDoFontSubset"}
 {"/rva":47356,"/size":100,"/vaddr":6442498300,"@id":"bValidExtent"}
 {"/rva":1442728,"/size":0,"/vaddr":6443893672,"@id":"fpEndDocPrinter"}

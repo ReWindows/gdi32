@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":157132,"/size":340,"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100728,"/size":1052,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192008,"/size":112,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486816,"/size":16,"@id":"AddFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486848,"/size":16,"@id":"AddFontResourceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622644,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594428,"/size":300,"@id":"MF_DoTransparentBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329584,"/size":16,"@id":"NtUserGetKeyboardLayoutList"}

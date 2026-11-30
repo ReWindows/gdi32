@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":657336,"/size":464,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102900,"/size":230,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336928,"/size":16,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482976,"/size":32,"@id":"DvpGetVideoPortLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540944,"/size":288,"@id":"EnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483008,"/size":32,"@id":"DvpGetVideoPortLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540976,"/size":288,"@id":"EnumObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154560,"/size":1200,"@id":"ExtTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95120,"/size":76,"@id":"GetCurrentObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265440,"/size":448,"@id":"GetTextMetricsW"}

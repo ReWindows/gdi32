@@ -14,7 +14,7 @@
 {"/rva":345184,"/size":0,"/vaddr":6442796128,"@id":"NtUserSetImmersiveBackgroundWindow"}
 {"/procedure_size":280,"/rva":66208,"/size":280,"/vaddr":6442517152,"@id":"ShapingLibraryInternal::GetHangulCharClass"}
 {"/procedure_size":564,"/rva":26932,"/size":564,"/vaddr":6442477876,"@id":"ShapingLibraryInternal::UniversalCluster::TryAddNextCharToCluster"}
-{"/rva":563532,"/size":132,"/vaddr":6443014476,"@id":"StringCbCopyW"}
+{"/rva":563564,"/size":132,"/vaddr":6443014508,"@id":"StringCbCopyW"}
 {"/rva":335680,"/size":16,"/vaddr":6442786624,"@id":"ZwGdiDdDDIGetScanLine"}
 {"/rva":338976,"/size":16,"/vaddr":6442789920,"@id":"ZwGdiGetCOPPCompatibleOPMInformation"}
 {"/rva":341280,"/size":16,"/vaddr":6442792224,"@id":"ZwSetCompositionSurfaceStatistics"}

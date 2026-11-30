@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343376,"/size":16,"@id":"NtUserGetWindowBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345232,"/size":16,"@id":"NtUserSetManipulationInputTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346032,"/size":16,"@id":"NtUserUserHandleGrantAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491200,"/size":240,"@id":"RemoveFontResourceEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491232,"/size":240,"@id":"RemoveFontResourceEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106432,"/size":208,"@id":"SetTextCharacterExtra"}

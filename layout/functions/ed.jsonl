@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":797912,"/size":380,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797692,"/size":380,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75128,"/size":57,"@id":"?Release@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187316,"/size":36,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577248,"/size":208,"@id":"CopyEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577280,"/size":208,"@id":"CopyEnhMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263136,"/size":336,"@id":"CreateRectRgnIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544668,"/size":308,"@id":"DoReverseMap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544700,"/size":308,"@id":"DoReverseMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603920,"/size":128,"@id":"GdiConvertEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296480,"/size":100,"@id":"GdiEndDocEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322256,"/size":32,"@id":"GdiGetDC"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":332112,"/size":16,"@id":"NtUserEnumDisplayDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331792,"/size":16,"@id":"NtUserGetControlColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346192,"/size":32,"@id":"NtUserSetWindowLongPtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525316,"/size":104,"@id":"StringCchCatNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525348,"/size":104,"@id":"StringCchCatNW"}

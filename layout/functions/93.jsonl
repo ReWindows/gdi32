@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":804264,"/size":396,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804292,"/size":396,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216384,"/size":504,"@id":"?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163200,"/size":96,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323648,"/size":32,"@id":"ClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527056,"/size":272,"@id":"LineDDA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527088,"/size":272,"@id":"LineDDA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331552,"/size":16,"@id":"NtGdiFillRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341232,"/size":16,"@id":"NtSetCompositionSurfaceBufferCompositionMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331408,"/size":16,"@id":"NtUserBitBltSysBmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342576,"/size":16,"@id":"NtUserGetDManipHookInitFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329760,"/size":16,"@id":"NtUserGetWindowDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492224,"/size":16,"@id":"RemoveFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492256,"/size":16,"@id":"RemoveFontResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642096,"/size":1232,"@id":"ScriptShapeOpenType"}

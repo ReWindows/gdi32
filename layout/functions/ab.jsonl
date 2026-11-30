@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":277072,"/size":224,"@id":"EditIchToXY"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338304,"/size":16,"@id":"EngCreateBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323872,"/size":184,"@id":"GdiAddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469296,"/size":32,"@id":"GetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469328,"/size":32,"@id":"GetCharABCWidthsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342592,"/size":16,"@id":"NtUserGetDesktopID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345520,"/size":16,"@id":"NtUserSetWindowCompositionAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638416,"/size":352,"@id":"ScriptGetFontAlternateGlyphs"}

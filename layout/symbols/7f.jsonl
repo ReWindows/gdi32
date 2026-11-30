@@ -1,6 +1,6 @@
 {"/rva":861912,"/size":0,"/vaddr":6443312856,"@id":"??_C@_0BA@CNGEEEAO@DrvEnableDriver?$AA@"}
 {"/rva":1269056,"/size":0,"/vaddr":6443720000,"@id":"?s_ThaiCharClass@ShapingLibraryInternal@@3QBEB"}
-{"/rva":469488,"/size":96,"/vaddr":6442920432,"@id":"GetCharWidthI"}
+{"/rva":469520,"/size":96,"/vaddr":6442920464,"@id":"GetCharWidthI"}
 {"/rva":169088,"/size":64,"/vaddr":6442620032,"@id":"GetTextExtentExPointWPri"}
 {"/procedure_size":202,"/rva":98696,"/size":202,"/vaddr":6442549640,"@id":"LoadGlyphMetrics"}
 {"/rva":601700,"/size":260,"/vaddr":6443052644,"@id":"MF_SetPaletteEntries"}

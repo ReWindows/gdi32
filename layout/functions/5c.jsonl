@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":341744,"/size":16,"@id":"NtUserClearForeground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343744,"/size":16,"@id":"NtUserInjectGesture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329664,"/size":16,"@id":"NtUserMoveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549024,"/size":432,"@id":"Pie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476764,"/size":404,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549056,"/size":432,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476796,"/size":404,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}

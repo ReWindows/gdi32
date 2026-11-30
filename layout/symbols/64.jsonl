@@ -3,7 +3,7 @@
 {"/rva":1442032,"/size":0,"/vaddr":6443892976,"@id":"?fStaticAnalysisBufferIsFree@@3JA"}
 {"/rva":186604,"/size":96,"/vaddr":6442637548,"@id":"?insertAt@otlList@@QEAAXGG@Z"}
 {"/rva":38264,"/size":0,"/vaddr":6442489208,"@id":"?value@otlDeviceTable@@QEBAJG@Z"}
-{"/rva":535784,"/size":116,"/vaddr":6442986728,"@id":"MF16_RecordParms7"}
+{"/rva":535816,"/size":116,"/vaddr":6442986760,"@id":"MF16_RecordParms7"}
 {"/rva":336352,"/size":0,"/vaddr":6442787296,"@id":"NtGdiDdDDIQueryAdapterInfo"}
 {"/rva":337744,"/size":0,"/vaddr":6442788688,"@id":"NtGdiDescribePixelFormat"}
 {"/rva":339520,"/size":0,"/vaddr":6442790464,"@id":"NtGdiGetPhysicalMonitorDescription"}
@@ -23,5 +23,5 @@
 {"/rva":345600,"/size":16,"/vaddr":6442796544,"@id":"ZwUserSetWindowShowState"}
 {"/rva":819312,"/size":0,"/vaddr":6443270256,"@id":"__imp_CheckMenuItem"}
 {"/rva":820944,"/size":0,"/vaddr":6443271888,"@id":"__imp_memcpy"}
-{"/rva":737984,"/size":240,"/vaddr":6443188928,"@id":"ftsWordBreak"}
-{"/rva":569240,"/size":188,"/vaddr":6443020184,"@id":"pufihAddUFIEntry"}
+{"/rva":737568,"/size":240,"/vaddr":6443188512,"@id":"ftsWordBreak"}
+{"/rva":569272,"/size":188,"/vaddr":6443020216,"@id":"pufihAddUFIEntry"}

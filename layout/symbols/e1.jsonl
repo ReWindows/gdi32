@@ -4,7 +4,7 @@
 {"/rva":218560,"/size":0,"/vaddr":6442669504,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
 {"/rva":336880,"/size":0,"/vaddr":6442787824,"@id":"D3DKMTSharedPrimaryLockNotification"}
 {"/rva":337504,"/size":0,"/vaddr":6442788448,"@id":"DdEntry41"}
-{"/rva":576236,"/size":64,"/vaddr":6443027180,"@id":"DeleteEMFSpoolData"}
+{"/rva":576268,"/size":64,"/vaddr":6443027212,"@id":"DeleteEMFSpoolData"}
 {"/rva":301400,"/size":168,"/vaddr":6442752344,"@id":"DocumentEventEx"}
 {"/rva":286400,"/size":16,"/vaddr":6442737344,"@id":"GetClipBox"}
 {"/rva":79376,"/size":288,"/vaddr":6442530320,"@id":"GetTextMetricsA"}
@@ -21,4 +21,4 @@
 {"/rva":343296,"/size":16,"/vaddr":6442794240,"@id":"ZwUserGetTopLevelWindow"}
 {"/rva":344176,"/size":16,"/vaddr":6442795120,"@id":"ZwUserModifyWindowTouchCapability"}
 {"/rva":1365312,"/size":0,"/vaddr":6443816256,"@id":"__xmm@00000001000000010000000400000007"}
-{"/rva":569528,"/size":156,"/vaddr":6443020472,"@id":"vRemoveUFIEntry"}
+{"/rva":569560,"/size":156,"/vaddr":6443020504,"@id":"vRemoveUFIEntry"}

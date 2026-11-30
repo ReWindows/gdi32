@@ -2,7 +2,7 @@
 {"/rva":337248,"/size":0,"/vaddr":6442788192,"@id":"DdEntry26"}
 {"/rva":337536,"/size":0,"/vaddr":6442788480,"@id":"DdQueryVisRgnUniqueness"}
 {"/rva":45888,"/size":132,"/vaddr":6442496832,"@id":"GetMetaFileBitsEx"}
-{"/rva":510084,"/size":124,"/vaddr":6442961028,"@id":"IcmGetProfileSignature"}
+{"/rva":510116,"/size":124,"/vaddr":6442961060,"@id":"IcmGetProfileSignature"}
 {"/rva":597184,"/size":180,"/vaddr":6443048128,"@id":"MF_ModifyWorldTransform"}
 {"/rva":331728,"/size":0,"/vaddr":6442782672,"@id":"NtUserConsoleControl"}
 {"/rva":328176,"/size":0,"/vaddr":6442779120,"@id":"NtUserGetThreadState"}

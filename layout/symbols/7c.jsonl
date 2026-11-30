@@ -6,7 +6,7 @@
 {"/rva":337312,"/size":0,"/vaddr":6442788256,"@id":"DdEntry30"}
 {"/rva":337584,"/size":0,"/vaddr":6442788528,"@id":"DdEntry45"}
 {"/rva":293488,"/size":100,"/vaddr":6442744432,"@id":"EditVerifyText"}
-{"/rva":578208,"/size":288,"/vaddr":6443029152,"@id":"GetEnhMetaFilePaletteEntries"}
+{"/rva":578240,"/size":288,"/vaddr":6443029184,"@id":"GetEnhMetaFilePaletteEntries"}
 {"/rva":307496,"/size":96,"/vaddr":6442758440,"@id":"IcmDeleteCachedColorTransforms"}
 {"/procedure_size":599,"/rva":145752,"/size":599,"/vaddr":6442596696,"@id":"InternalStringOut"}
 {"/rva":296580,"/size":152,"/vaddr":6442747524,"@id":"LoadUserModePrinterDriver"}
@@ -14,7 +14,7 @@
 {"/rva":339536,"/size":0,"/vaddr":6442790480,"@id":"NtGdiGetPhysicalMonitors"}
 {"/rva":341248,"/size":0,"/vaddr":6442792192,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
 {"/rva":344672,"/size":0,"/vaddr":6442795616,"@id":"NtUserRegisterTouchHitTestingWindow"}
-{"/rva":491184,"/size":16,"/vaddr":6442942128,"@id":"RemoveFontResourceA"}
+{"/rva":491216,"/size":16,"/vaddr":6442942160,"@id":"RemoveFontResourceA"}
 {"/rva":338352,"/size":16,"/vaddr":6442789296,"@id":"ZwGdiEngCreateDeviceSurface"}
 {"/rva":338496,"/size":16,"/vaddr":6442789440,"@id":"ZwGdiEngLineTo"}
 {"/rva":341488,"/size":16,"/vaddr":6442792432,"@id":"ZwUserAssociateInputContext"}

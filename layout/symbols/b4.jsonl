@@ -1,12 +1,12 @@
-{"/rva":726528,"/size":196,"/vaddr":6443177472,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/rva":726112,"/size":196,"/vaddr":6443177056,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
 {"/rva":31424,"/size":0,"/vaddr":6442482368,"@id":"?GetSyllable@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAVCShapingString@@GAEAUSylAttributes@1@@Z"}
-{"/rva":784440,"/size":132,"/vaddr":6443235384,"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
-{"/rva":581508,"/size":256,"/vaddr":6443032452,"@id":"?bCommit@MDC@@QEAAHAEAUtagENHMETARECORD@@IPEAUtagPALETTEENTRY@@@Z"}
+{"/rva":784024,"/size":132,"/vaddr":6443234968,"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
+{"/rva":581500,"/size":256,"/vaddr":6443032444,"@id":"?bCommit@MDC@@QEAAHAEAUtagENHMETARECORD@@IPEAUtagPALETTEENTRY@@@Z"}
 {"/rva":262768,"/size":144,"/vaddr":6442713712,"@id":"?bPlay@MRCREATEBRUSHINDIRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1276992,"/size":0,"/vaddr":6443727936,"@id":"?cdmTable@@3QBUCDMTABLETAG@@B"}
 {"/rva":336496,"/size":0,"/vaddr":6442787440,"@id":"D3DKMTReclaimAllocations"}
 {"/rva":334640,"/size":0,"/vaddr":6442785584,"@id":"DdEntry9"}
-{"/rva":573344,"/size":64,"/vaddr":6443024288,"@id":"EngWideCharToMultiByte"}
+{"/rva":573376,"/size":64,"/vaddr":6443024320,"@id":"EngWideCharToMultiByte"}
 {"/rva":592380,"/size":280,"/vaddr":6443043324,"@id":"MF_CreateColorSpaceW"}
 {"/rva":339664,"/size":0,"/vaddr":6442790608,"@id":"NtGdiGetUFI"}
 {"/rva":344480,"/size":0,"/vaddr":6442795424,"@id":"NtUserRegisterDManipHook"}
@@ -21,5 +21,5 @@
 {"/rva":329760,"/size":16,"/vaddr":6442780704,"@id":"ZwUserGetWindowDC"}
 {"/rva":344000,"/size":16,"/vaddr":6442794944,"@id":"ZwUserLockWindowStation"}
 {"/rva":1365328,"/size":0,"/vaddr":6443816272,"@id":"__xmm@00000005000000020000000300000000"}
-{"/rva":565196,"/size":432,"/vaddr":6443016140,"@id":"bAddGlyphIndices"}
+{"/rva":565228,"/size":432,"/vaddr":6443016172,"@id":"bAddGlyphIndices"}
 {"/rva":1445864,"/size":0,"/vaddr":6443896808,"@id":"fpCloseColorProfile"}

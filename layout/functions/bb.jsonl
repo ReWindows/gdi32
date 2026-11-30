@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":294272,"/size":197,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250160,"/size":577,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195808,"/size":185,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576072,"/size":164,"@id":"AllocEMFSpoolData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481984,"/size":64,"@id":"DdQueryMoCompStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482704,"/size":32,"@id":"DvpDestroyVideoPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559472,"/size":124,"@id":"GdiResetDCEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576104,"/size":164,"@id":"AllocEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482016,"/size":64,"@id":"DdQueryMoCompStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482736,"/size":32,"@id":"DvpDestroyVideoPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559504,"/size":124,"@id":"GdiResetDCEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280864,"/size":96,"@id":"GetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719784,"/size":129,"@id":"ag_prot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719368,"/size":129,"@id":"ag_prot"}

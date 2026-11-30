@@ -1,7 +1,7 @@
 {"/rva":862816,"/size":0,"/vaddr":6443313760,"@id":"??_C@_0BO@CCINHCGJ@GetStandardColorSpaceProfileW?$AA@"}
-{"/rva":707812,"/size":532,"/vaddr":6443158756,"@id":"?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/rva":711096,"/size":0,"/vaddr":6443162040,"@id":"?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z"}
-{"/rva":751756,"/size":1576,"/vaddr":6443202700,"@id":"?GetMyanmarSyllable@MyanmarCluster@ShapingLibraryInternal@@AEAAXAEBVCShapingString@@G@Z"}
+{"/rva":707844,"/size":532,"/vaddr":6443158788,"@id":"?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":796504,"/size":0,"/vaddr":6443247448,"@id":"?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z"}
+{"/rva":751340,"/size":1576,"/vaddr":6443202284,"@id":"?GetMyanmarSyllable@MyanmarCluster@ShapingLibraryInternal@@AEAAXAEBVCShapingString@@G@Z"}
 {"/rva":170424,"/size":148,"/vaddr":6442621368,"@id":"?ShapingLoadScriptEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":286816,"/size":144,"/vaddr":6442737760,"@id":"?ShlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":1456844,"/size":0,"/vaddr":6443907788,"@id":"?numIdx@@3HA"}
@@ -10,10 +10,10 @@
 {"/procedure_size":902,"/rva":7024,"/size":902,"/vaddr":6442457968,"@id":"KhmerEngineGetGlyphPositions"}
 {"/rva":338992,"/size":0,"/vaddr":6442789936,"@id":"NtGdiGetCertificate"}
 {"/rva":339648,"/size":0,"/vaddr":6442790592,"@id":"NtGdiGetTextExtentExW"}
-{"/rva":554768,"/size":224,"/vaddr":6443005712,"@id":"PolyDraw"}
-{"/rva":467664,"/size":32,"/vaddr":6442918608,"@id":"SetBrushAttributes"}
+{"/rva":554800,"/size":224,"/vaddr":6443005744,"@id":"PolyDraw"}
+{"/rva":467664,"/size":24,"/vaddr":6442918608,"@id":"SetBrushAttributes"}
 {"/procedure_size":163,"/rva":15668,"/size":163,"/vaddr":6442466612,"@id":"ShapingLibraryInternal::UniversalEngineGsubFontFeatures::AddDefaultFeatures"}
-{"/rva":492384,"/size":16,"/vaddr":6442943328,"@id":"UnloadNetworkFonts"}
+{"/rva":492416,"/size":16,"/vaddr":6442943360,"@id":"UnloadNetworkFonts"}
 {"/rva":335136,"/size":16,"/vaddr":6442786080,"@id":"ZwGdiDdDDICreateOutputDupl"}
 {"/rva":331024,"/size":16,"/vaddr":6442781968,"@id":"ZwGdiGetOutlineTextMetricsInternalW"}
 {"/rva":340400,"/size":16,"/vaddr":6442791344,"@id":"ZwGdiSetBrushAttributes"}

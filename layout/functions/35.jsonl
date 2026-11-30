@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50516,"/size":254,"@id":"?vFreeMHE@@YAXPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335184,"/size":16,"@id":"D3DKMTCreateSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335616,"/size":16,"@id":"D3DKMTGetPresentQueueEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578160,"/size":16,"@id":"GetEnhMetaFileDescriptionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515540,"/size":996,"@id":"IcmStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578192,"/size":16,"@id":"GetEnhMetaFileDescriptionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515572,"/size":996,"@id":"IcmStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333248,"/size":16,"@id":"NtDCompositionGetFrameSurfaceUpdates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341408,"/size":16,"@id":"NtTokenManagerThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342896,"/size":16,"@id":"NtUserGetMenuIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345360,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556096,"/size":16,"@id":"PtVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719920,"/size":88,"@id":"ag_ra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542448,"/size":32,"@id":"bDIBSectionSelected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556128,"/size":16,"@id":"PtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719504,"/size":88,"@id":"ag_ra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542480,"/size":32,"@id":"bDIBSectionSelected"}

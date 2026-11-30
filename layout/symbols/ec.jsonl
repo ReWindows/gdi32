@@ -2,11 +2,11 @@
 {"/rva":1364448,"/size":0,"/vaddr":6443815392,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
 {"/rva":126808,"/size":168,"/vaddr":6442577752,"@id":"CBImage"}
 {"/rva":335968,"/size":0,"/vaddr":6442786912,"@id":"D3DKMTOfferAllocations"}
-{"/rva":477744,"/size":48,"/vaddr":6442928688,"@id":"DdCanCreateSurface"}
-{"/rva":544656,"/size":12,"/vaddr":6442995600,"@id":"DeviceCapabilitiesExW"}
+{"/rva":477776,"/size":48,"/vaddr":6442928720,"@id":"DdCanCreateSurface"}
+{"/rva":544688,"/size":12,"/vaddr":6442995632,"@id":"DeviceCapabilitiesExW"}
 {"/rva":90536,"/size":152,"/vaddr":6442541480,"@id":"EnumFontsInternalA"}
 {"/rva":158512,"/size":880,"/vaddr":6442609456,"@id":"ExtSelectClipRgn"}
-{"/rva":525920,"/size":112,"/vaddr":6442976864,"@id":"GetDCBrushColor"}
+{"/rva":525952,"/size":112,"/vaddr":6442976896,"@id":"GetDCBrushColor"}
 {"/rva":341472,"/size":0,"/vaddr":6442792416,"@id":"NtUserAddClipboardFormatListener"}
 {"/rva":341728,"/size":0,"/vaddr":6442792672,"@id":"NtUserChildWindowFromPointEx"}
 {"/rva":328752,"/size":0,"/vaddr":6442779696,"@id":"NtUserSetWindowPos"}

@@ -1,14 +1,14 @@
 {"/rva":862664,"/size":0,"/vaddr":6443313608,"@id":"??_C@_0BF@DPHGHBDH@DeleteColorTransform?$AA@"}
 {"/rva":30772,"/size":0,"/vaddr":6442481716,"@id":"?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z"}
 {"/rva":40572,"/size":228,"/vaddr":6442491516,"@id":"?FindLigGlyph@@YA?AVotlLigGlyphTable@@AEBVotlGDefHeader@@PEBEG@Z"}
-{"/rva":346288,"/size":0,"/vaddr":6442797232,"@id":"?FreeGlyphPointCoords@ClientData@@UEAAJGPEAUotlPlacement@@@Z"}
-{"/rva":740848,"/size":288,"/vaddr":6443191792,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":346384,"/size":0,"/vaddr":6442797328,"@id":"?FreeGlyphPointCoords@ClientData@@UEAAJGPEAUotlPlacement@@@Z"}
+{"/rva":740432,"/size":288,"/vaddr":6443191376,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":171436,"/size":160,"/vaddr":6442622380,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/rva":56284,"/size":636,"/vaddr":6442507228,"@id":"?apply@otlSinglePosLookup@@QEAAJPEAVotlList@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":188240,"/size":0,"/vaddr":6442639184,"@id":"?coverageCount@otlGlyphSetTable@@QEBAGXZ"}
 {"/rva":336720,"/size":0,"/vaddr":6442787664,"@id":"D3DKMTSetGammaRamp"}
 {"/rva":336816,"/size":0,"/vaddr":6442787760,"@id":"D3DKMTSetVidPnSourceHwProtection"}
-{"/rva":555224,"/size":248,"/vaddr":6443006168,"@id":"DeleteRegion"}
+{"/rva":555256,"/size":248,"/vaddr":6443006200,"@id":"DeleteRegion"}
 {"/rva":335088,"/size":0,"/vaddr":6442786032,"@id":"NtGdiDdDDICreateDevice"}
 {"/rva":329920,"/size":0,"/vaddr":6442780864,"@id":"NtUserFindWindowEx"}
 {"/rva":342672,"/size":0,"/vaddr":6442793616,"@id":"NtUserGetDpiSystemMetrics"}

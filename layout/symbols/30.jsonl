@@ -1,13 +1,13 @@
 {"/rva":465884,"/size":60,"/vaddr":6442916828,"@id":"??1CTempMemory@@QEAA@XZ"}
 {"/rva":1261864,"/size":0,"/vaddr":6443712808,"@id":"??_C@_07MCHIGEBC@Kalinga?$AA@"}
 {"/rva":287552,"/size":0,"/vaddr":6442738496,"@id":"?ArabicEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
-{"/rva":724896,"/size":412,"/vaddr":6443175840,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
+{"/rva":724480,"/size":412,"/vaddr":6443175424,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
 {"/rva":176600,"/size":112,"/vaddr":6442627544,"@id":"?PositionStretchGlyphs@ShapingLibraryInternal@@YAXPEBUSHAPING_PROPERTIES@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJ3PEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":785036,"/size":72,"/vaddr":6443235980,"@id":"?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"}
+{"/rva":784620,"/size":72,"/vaddr":6443235564,"@id":"?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"}
 {"/rva":607904,"/size":64,"/vaddr":6443058848,"@id":"?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":721812,"/size":56,"/vaddr":6443172756,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
+{"/rva":721396,"/size":56,"/vaddr":6443172340,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
 {"/procedure_size":497,"/rva":36616,"/size":497,"/vaddr":6442487560,"@id":"AlignAnchors"}
-{"/rva":482464,"/size":48,"/vaddr":6442933408,"@id":"DdWaitForVerticalBlank"}
+{"/rva":482496,"/size":48,"/vaddr":6442933440,"@id":"DdWaitForVerticalBlank"}
 {"/procedure_size":649,"/rva":139524,"/size":649,"/vaddr":6442590468,"@id":"DisplayItem"}
 {"/rva":1329720,"/size":0,"/vaddr":6443780664,"@id":"GUID_MiscellaneousCallbacks"}
 {"/rva":288240,"/size":64,"/vaddr":6442739184,"@id":"GetCurrentDpiInfo"}

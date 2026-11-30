@@ -20,4 +20,4 @@
 {"/rva":336320,"/size":16,"/vaddr":6442787264,"@id":"ZwGdiDdDDIPresentMultiPlaneOverlay"}
 {"/rva":820984,"/size":0,"/vaddr":6443271928,"@id":"__guard_fids_table"}
 {"/rva":820128,"/size":0,"/vaddr":6443271072,"@id":"__imp_RegOpenKeyExW"}
-{"/rva":567988,"/size":144,"/vaddr":6443018932,"@id":"bInitSubsetterFunctionPointer"}
+{"/rva":568020,"/size":144,"/vaddr":6443018964,"@id":"bInitSubsetterFunctionPointer"}

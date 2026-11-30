@@ -4,7 +4,7 @@
 {"/rva":336192,"/size":0,"/vaddr":6442787136,"@id":"D3DKMTOutputDuplGetFrameInfo"}
 {"/rva":336592,"/size":0,"/vaddr":6442787536,"@id":"D3DKMTRender"}
 {"/rva":338544,"/size":0,"/vaddr":6442789488,"@id":"EngPaint"}
-{"/rva":547312,"/size":256,"/vaddr":6442998256,"@id":"FillRgn"}
+{"/rva":547344,"/size":256,"/vaddr":6442998288,"@id":"FillRgn"}
 {"/rva":336000,"/size":0,"/vaddr":6442786944,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
 {"/rva":330896,"/size":0,"/vaddr":6442781840,"@id":"NtGdiExtCreatePen"}
 {"/rva":338832,"/size":0,"/vaddr":6442789776,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
@@ -20,5 +20,5 @@
 {"/rva":345872,"/size":16,"/vaddr":6442796816,"@id":"ZwUserUnregisterHotKey"}
 {"/rva":819320,"/size":0,"/vaddr":6443270264,"@id":"__imp_GetSysColor"}
 {"/rva":820744,"/size":0,"/vaddr":6443271688,"@id":"__imp_NtUnmapViewOfSection"}
-{"/rva":568132,"/size":580,"/vaddr":6443019076,"@id":"bMergeSubsetFont"}
+{"/rva":568164,"/size":580,"/vaddr":6443019108,"@id":"bMergeSubsetFont"}
 {"/rva":1442256,"/size":0,"/vaddr":6443893200,"@id":"w3rgnEmpty"}

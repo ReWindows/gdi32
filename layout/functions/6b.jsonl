@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":179448,"/size":68,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574048,"/size":44,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574080,"/size":44,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654016,"/size":160,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334112,"/size":16,"@id":"CLIPOBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292176,"/size":32,"@id":"CreatePalette"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":345504,"/size":16,"@id":"NtUserSetWindowBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643328,"/size":476,"@id":"ScriptSubstituteSingleGlyph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325664,"/size":64,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716928,"/size":59,"@id":"ag_action_2_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716512,"/size":59,"@id":"ag_action_2_er_proc"}

@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":341488,"/size":16,"@id":"NtUserAssociateInputContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342000,"/size":16,"@id":"NtUserDiscardPointerFrameMessages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328368,"/size":16,"@id":"NtUserWaitMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550848,"/size":416,"@id":"StartDocA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550880,"/size":416,"@id":"StartDocA"}

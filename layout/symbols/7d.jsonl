@@ -1,4 +1,4 @@
-{"/rva":710376,"/size":0,"/vaddr":6443161320,"@id":"?ConvertGlyphsToUnicode@@YAHPEAUARABIC_SHAPEStructtag@@PEAGKPEA_W1PEAKPEAHK@Z"}
+{"/rva":710408,"/size":0,"/vaddr":6443161352,"@id":"?ConvertGlyphsToUnicode@@YAHPEAUARABIC_SHAPEStructtag@@PEAGKPEA_W1PEAKPEAHK@Z"}
 {"/rva":283548,"/size":180,"/vaddr":6442734492,"@id":"?FreeDynamicStore@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":174816,"/size":0,"/vaddr":6442625760,"@id":"?Init@?$CCacheSlot@UARABIC_FONT_CACHE_DATA@@$0BBG@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":135712,"/size":0,"/vaddr":6442586656,"@id":"?MultiPartStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z"}
@@ -7,12 +7,12 @@
 {"/rva":335040,"/size":0,"/vaddr":6442785984,"@id":"D3DKMTCreateContext"}
 {"/rva":335552,"/size":0,"/vaddr":6442786496,"@id":"D3DKMTGetDisplayModeList"}
 {"/rva":336624,"/size":0,"/vaddr":6442787568,"@id":"D3DKMTSetAllocationPriority"}
-{"/rva":468624,"/size":128,"/vaddr":6442919568,"@id":"D3dDrawPrimitives2"}
+{"/rva":468656,"/size":128,"/vaddr":6442919600,"@id":"D3dDrawPrimitives2"}
 {"/rva":326784,"/size":0,"/vaddr":6442777728,"@id":"GdiSetAttrs"}
 {"/procedure_size":236,"/rva":173736,"/size":236,"/vaddr":6442624680,"@id":"MemoryBuffer<ShapingLibraryInternal::tag_OtlShapeInfo>::Resize"}
 {"/rva":337808,"/size":0,"/vaddr":6442788752,"@id":"NtGdiDrawEscape"}
 {"/rva":340000,"/size":0,"/vaddr":6442790944,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
-{"/rva":553696,"/size":176,"/vaddr":6443004640,"@id":"StrokePath"}
+{"/rva":553728,"/size":176,"/vaddr":6443004672,"@id":"StrokePath"}
 {"/rva":328496,"/size":16,"/vaddr":6442779440,"@id":"ZwUserWindowFromPoint"}
 {"/rva":1442305,"/size":0,"/vaddr":6443893249,"@id":"cLowTrailByteSet2"}
 {"/rva":820240,"/size":0,"/vaddr":6443271184,"@id":"api-ms-win-core-string-l2-1-0_NULL_THUNK_DATA"}

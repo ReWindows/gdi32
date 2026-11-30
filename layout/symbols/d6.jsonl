@@ -13,12 +13,12 @@
 {"/rva":331568,"/size":0,"/vaddr":6442782512,"@id":"NtUserGetWindowPlacement"}
 {"/rva":141792,"/size":224,"/vaddr":6442592736,"@id":"SaveDC"}
 {"/rva":159392,"/size":96,"/vaddr":6442610336,"@id":"SetMetaRgn"}
-{"/rva":581436,"/size":32,"/vaddr":6443032380,"@id":"ULongLongAdd"}
+{"/rva":581468,"/size":32,"/vaddr":6443032412,"@id":"ULongLongAdd"}
 {"/rva":335392,"/size":16,"/vaddr":6442786336,"@id":"ZwGdiDdDDIEnumAdapters2"}
 {"/rva":330736,"/size":16,"/vaddr":6442781680,"@id":"ZwGdiDdDeleteSurfaceObject"}
 {"/rva":340688,"/size":16,"/vaddr":6442791632,"@id":"ZwGdiStrokeAndFillPath"}
 {"/rva":341648,"/size":16,"/vaddr":6442792592,"@id":"ZwUserChangeWindowMessageFilterEx"}
 {"/rva":343600,"/size":16,"/vaddr":6442794544,"@id":"ZwUserHwndSetRedirectionInfo"}
 {"/rva":343632,"/size":16,"/vaddr":6442794576,"@id":"ZwUserInitTask"}
-{"/rva":476696,"/size":68,"/vaddr":6442927640,"@id":"bSetUpUnicodeString"}
+{"/rva":476728,"/size":68,"/vaddr":6442927672,"@id":"bSetUpUnicodeString"}
 {"/rva":1442808,"/size":0,"/vaddr":6443893752,"@id":"fpSeekPrinter"}

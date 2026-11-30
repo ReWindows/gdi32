@@ -1,7 +1,7 @@
 {"/rva":1329028,"/size":0,"/vaddr":6443779972,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
 {"/rva":336304,"/size":0,"/vaddr":6442787248,"@id":"D3DKMTPresent"}
-{"/rva":471600,"/size":704,"/vaddr":6442922544,"@id":"GetKerningPairsA"}
-{"/rva":467712,"/size":16,"/vaddr":6442918656,"@id":"GetTransform"}
+{"/rva":471632,"/size":704,"/vaddr":6442922576,"@id":"GetKerningPairsA"}
+{"/rva":467744,"/size":16,"/vaddr":6442918688,"@id":"GetTransform"}
 {"/procedure_size":2539,"/rva":28224,"/size":2539,"/vaddr":6442479168,"@id":"IndicEngineGetGlyphs"}
 {"/procedure_size":168,"/rva":13764,"/size":168,"/vaddr":6442464708,"@id":"MemoryBuffer<INDIC_FONT_CACHE_DATA>::Resize"}
 {"/rva":340720,"/size":0,"/vaddr":6442791664,"@id":"NtGdiSwapBuffers"}
@@ -14,5 +14,5 @@
 {"/rva":330352,"/size":16,"/vaddr":6442781296,"@id":"ZwUserFillWindow"}
 {"/rva":1433676,"/size":0,"/vaddr":6443884620,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
 {"/rva":1434196,"/size":0,"/vaddr":6443885140,"@id":"__NULL_IMPORT_DESCRIPTOR"}
-{"/rva":565628,"/size":132,"/vaddr":6443016572,"@id":"bAddUFIandWriteSpool"}
+{"/rva":565660,"/size":132,"/vaddr":6443016604,"@id":"bAddUFIandWriteSpool"}
 {"/rva":1446344,"/size":0,"/vaddr":6443897288,"@id":"gbLpk"}

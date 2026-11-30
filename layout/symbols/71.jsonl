@@ -3,8 +3,8 @@
 {"/rva":1344080,"/size":0,"/vaddr":6443795024,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":335664,"/size":0,"/vaddr":6442786608,"@id":"D3DKMTGetRuntimeData"}
 {"/rva":335728,"/size":0,"/vaddr":6442786672,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
-{"/rva":481728,"/size":48,"/vaddr":6442932672,"@id":"DdGetMoCompBuffInfo"}
-{"/rva":573728,"/size":48,"/vaddr":6443024672,"@id":"DwmGenerateMoveData"}
+{"/rva":481760,"/size":48,"/vaddr":6442932704,"@id":"DdGetMoCompBuffInfo"}
+{"/rva":573760,"/size":48,"/vaddr":6443024704,"@id":"DwmGenerateMoveData"}
 {"/rva":305036,"/size":100,"/vaddr":6442755980,"@id":"FindPrinterHandle"}
 {"/rva":333840,"/size":0,"/vaddr":6442784784,"@id":"NtDesktopCaptureBits"}
 {"/rva":337600,"/size":0,"/vaddr":6442788544,"@id":"NtGdiDdSetColorKey"}

@@ -10,7 +10,7 @@
 {"/rva":342000,"/size":0,"/vaddr":6442792944,"@id":"NtUserDiscardPointerFrameMessages"}
 {"/rva":328368,"/size":0,"/vaddr":6442779312,"@id":"NtUserWaitMessage"}
 {"/procedure_size":1195,"/rva":236464,"/size":1195,"/vaddr":6442687408,"@id":"ShlShapeOT"}
-{"/rva":550848,"/size":416,"/vaddr":6443001792,"@id":"StartDocA"}
+{"/rva":550880,"/size":416,"/vaddr":6443001824,"@id":"StartDocA"}
 {"/rva":333760,"/size":16,"/vaddr":6442784704,"@id":"ZwDCompositionTelemetryTouchInteractionBegin"}
 {"/rva":337152,"/size":16,"/vaddr":6442788096,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent2"}
 {"/rva":332640,"/size":16,"/vaddr":6442783584,"@id":"ZwGdiSetFontEnumeration"}

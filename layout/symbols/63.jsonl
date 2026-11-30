@@ -5,14 +5,14 @@
 {"/rva":466424,"/size":144,"/vaddr":6442917368,"@id":"?Detach@otlCacheManager@@QEAAXAEAVotlResourceMgr@@@Z"}
 {"/rva":194444,"/size":0,"/vaddr":6442645388,"@id":"?detach@otlResourceMgr@@QEAAXXZ"}
 {"/procedure_size":1632,"/rva":152912,"/size":1632,"/vaddr":6442603856,"@id":"CUspShapingDrawingSurface::GenericGlyphOut"}
-{"/rva":482336,"/size":32,"/vaddr":6442933280,"@id":"DdUnlockD3D"}
-{"/rva":471168,"/size":16,"/vaddr":6442922112,"@id":"GetGlyphIndicesW"}
+{"/rva":482368,"/size":32,"/vaddr":6442933312,"@id":"DdUnlockD3D"}
+{"/rva":471200,"/size":16,"/vaddr":6442922144,"@id":"GetGlyphIndicesW"}
 {"/rva":601408,"/size":180,"/vaddr":6443052352,"@id":"MF_SetLinkedUFIs"}
 {"/rva":336992,"/size":0,"/vaddr":6442787936,"@id":"NtGdiDdDDIUnlock"}
 {"/rva":337968,"/size":0,"/vaddr":6442788912,"@id":"NtGdiDvpGetVideoPortFlipStatus"}
 {"/rva":332480,"/size":0,"/vaddr":6442783424,"@id":"NtUserModifyUserStartupInfoFlags"}
 {"/rva":340000,"/size":0,"/vaddr":6442790944,"@id":"PATHOBJ_vEnumStartClipLines"}
-{"/rva":492368,"/size":16,"/vaddr":6442943312,"@id":"SetFontEnumeration"}
+{"/rva":492400,"/size":16,"/vaddr":6442943344,"@id":"SetFontEnumeration"}
 {"/rva":78736,"/size":440,"/vaddr":6442529680,"@id":"TranslateCharsetInfo"}
 {"/procedure_size":194,"/rva":103376,"/size":194,"/vaddr":6442554320,"@id":"UspInitMemory"}
 {"/rva":333312,"/size":16,"/vaddr":6442784256,"@id":"ZwDCompositionRegisterThumbnailVisual"}
@@ -20,4 +20,4 @@
 {"/rva":341040,"/size":16,"/vaddr":6442791984,"@id":"ZwQueryCompositionInputSink"}
 {"/rva":343712,"/size":16,"/vaddr":6442794656,"@id":"ZwUserInitializeTouchInjection"}
 {"/rva":1317040,"/size":0,"/vaddr":6443767984,"@id":"__real@3f800000"}
-{"/procedure_size":233,"/rva":717808,"/size":233,"/vaddr":6443168752,"@id":"ag_action_4_er_proc"}
+{"/procedure_size":233,"/rva":717392,"/size":233,"/vaddr":6443168336,"@id":"ag_action_4_er_proc"}

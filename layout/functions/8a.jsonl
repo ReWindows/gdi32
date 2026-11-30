@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":712220,"/size":204,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712056,"/size":204,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85432,"/size":1098,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811184,"/size":272,"@id":"?IsGlyphInLookup@@YA_NGGGGAEBVotlGDefHeader@@PEBEAEBVotlClassDef@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811212,"/size":272,"@id":"?IsGlyphInLookup@@YA_NGGGGAEBVotlGDefHeader@@PEBEAEBVotlClassDef@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83176,"/size":168,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319008,"/size":80,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621264,"/size":48,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":338432,"/size":16,"@id":"EngDeleteSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40912,"/size":48,"@id":"EnumMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339760,"/size":16,"@id":"HT_Get8BPPMaskPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508276,"/size":180,"@id":"IcmGetColorSpaceByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734576,"/size":1664,"@id":"LpkGetCharacterPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508308,"/size":180,"@id":"IcmGetColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734160,"/size":1664,"@id":"LpkGetCharacterPlacement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597580,"/size":88,"@id":"MF_OffsetWindowOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328208,"/size":16,"@id":"NtUserCallOneParam"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332064,"/size":16,"@id":"NtUserGetCaretBlinkTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342608,"/size":16,"@id":"NtUserGetDisplayAutoRotationPreferences"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47456,"/size":1360,"@id":"PlayMetaFileRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493368,"/size":488,"@id":"iScaleEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493400,"/size":488,"@id":"iScaleEnum"}

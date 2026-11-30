@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":710376,"/size":620,"@id":"?ConvertGlyphsToUnicode@@YAHPEAUARABIC_SHAPEStructtag@@PEAGKPEA_W1PEAKPEAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710408,"/size":620,"@id":"?ConvertGlyphsToUnicode@@YAHPEAUARABIC_SHAPEStructtag@@PEAGKPEA_W1PEAKPEAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283548,"/size":180,"@id":"?FreeDynamicStore@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174816,"/size":209,"@id":"?Init@?$CCacheSlot@UARABIC_FONT_CACHE_DATA@@$0BBG@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135712,"/size":2518,"@id":"?MultiPartStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z"}
@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":335040,"/size":16,"@id":"D3DKMTCreateContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335552,"/size":16,"@id":"D3DKMTGetDisplayModeList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336624,"/size":16,"@id":"D3DKMTSetAllocationPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468624,"/size":128,"@id":"D3dDrawPrimitives2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468656,"/size":128,"@id":"D3dDrawPrimitives2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337808,"/size":16,"@id":"NtGdiDrawEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340000,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553696,"/size":176,"@id":"StrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553728,"/size":176,"@id":"StrokePath"}

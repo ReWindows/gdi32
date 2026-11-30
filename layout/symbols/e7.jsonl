@@ -2,8 +2,8 @@
 {"/rva":102900,"/size":0,"/vaddr":6442553844,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/procedure_size":196,"/rva":233856,"/size":196,"/vaddr":6442684800,"@id":"CUspShapingClient::AllocMem"}
 {"/rva":336928,"/size":0,"/vaddr":6442787872,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
-{"/rva":482976,"/size":32,"/vaddr":6442933920,"@id":"DvpGetVideoPortLine"}
-{"/rva":540944,"/size":288,"/vaddr":6442991888,"@id":"EnumObjects"}
+{"/rva":483008,"/size":32,"/vaddr":6442933952,"@id":"DvpGetVideoPortLine"}
+{"/rva":540976,"/size":288,"/vaddr":6442991920,"@id":"EnumObjects"}
 {"/rva":154560,"/size":1200,"/vaddr":6442605504,"@id":"ExtTextOutW"}
 {"/rva":95120,"/size":76,"/vaddr":6442546064,"@id":"GetCurrentObject"}
 {"/rva":265440,"/size":448,"/vaddr":6442716384,"@id":"GetTextMetricsW"}

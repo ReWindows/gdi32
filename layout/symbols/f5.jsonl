@@ -6,9 +6,9 @@
 {"/rva":610080,"/size":96,"/vaddr":6443061024,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":319320,"/size":172,"/vaddr":6442770264,"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"}
 {"/rva":335088,"/size":0,"/vaddr":6442786032,"@id":"D3DKMTCreateDevice"}
-{"/rva":479728,"/size":48,"/vaddr":6442930672,"@id":"DdFlipToGDISurface"}
+{"/rva":479760,"/size":48,"/vaddr":6442930704,"@id":"DdFlipToGDISurface"}
 {"/rva":338144,"/size":0,"/vaddr":6442789088,"@id":"EnableEUDC"}
-{"/rva":471240,"/size":296,"/vaddr":6442922184,"@id":"GetGlyphOutlineInternalA"}
+{"/rva":471272,"/size":296,"/vaddr":6442922216,"@id":"GetGlyphOutlineInternalA"}
 {"/rva":93104,"/size":40,"/vaddr":6442544048,"@id":"GetOutlineTextMetricsW"}
 {"/rva":594900,"/size":224,"/vaddr":6443045844,"@id":"MF_FillRgn"}
 {"/rva":597668,"/size":276,"/vaddr":6443048612,"@id":"MF_Poly"}
