@@ -1,5 +1,5 @@
 {"/rva":36064,"/size":0,"/vaddr":6442487008,"@id":"DdEntry38"}
-{"/rva":22572,"/size":0,"/vaddr":6442473516,"@id":"IsCreateCompatibleBitmapPresent"}
+{"/rva":22656,"/size":0,"/vaddr":6442473600,"@id":"IsCreateCompatibleBitmapPresent"}
 {"/rva":49264,"/size":16,"/vaddr":6442500208,"@id":"NtGdiAddRemoteMMInstanceToDC"}
 {"/rva":200920,"/size":0,"/vaddr":6442651864,"@id":"__imp_NtGdiCreateDIBBrush"}
 {"/rva":198304,"/size":0,"/vaddr":6442649248,"@id":"__imp_NtGdiDdCanCreateSurface"}

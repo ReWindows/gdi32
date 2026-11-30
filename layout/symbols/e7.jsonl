@@ -5,7 +5,7 @@
 {"/rva":11760,"/size":160,"/vaddr":6442462704,"@id":"ExtTextOutW"}
 {"/rva":15680,"/size":0,"/vaddr":6442466624,"@id":"GetCurrentObject"}
 {"/rva":24912,"/size":16,"/vaddr":6442475856,"@id":"GetTextMetricsW"}
-{"/rva":22572,"/size":0,"/vaddr":6442473516,"@id":"IsDPtoLPPresent"}
+{"/rva":22656,"/size":0,"/vaddr":6442473600,"@id":"IsDPtoLPPresent"}
 {"/rva":79816,"/size":0,"/vaddr":6442530760,"@id":"__imp_DocumentEventEx"}
 {"/rva":198680,"/size":0,"/vaddr":6442649624,"@id":"__imp_NtGdiDdUpdateOverlay"}
 {"/rva":64208,"/size":32,"/vaddr":6442515152,"@id":"__imp_load_AnimatePalette"}

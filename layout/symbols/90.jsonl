@@ -1,6 +1,6 @@
 {"/rva":18400,"/size":0,"/vaddr":6442469344,"@id":"CreatePatternBrush"}
 {"/rva":17536,"/size":0,"/vaddr":6442468480,"@id":"CreateRoundRectRgn"}
-{"/rva":22572,"/size":0,"/vaddr":6442473516,"@id":"IsCreateDIBSectionPresent"}
+{"/rva":22656,"/size":0,"/vaddr":6442473600,"@id":"IsCreateDIBSectionPresent"}
 {"/rva":64060,"/size":0,"/vaddr":6442515004,"@id":"IsCreateFontIndirectWImplPresent"}
 {"/rva":30528,"/size":16,"/vaddr":6442481472,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/rva":58960,"/size":16,"/vaddr":6442509904,"@id":"NtGdiSetDeviceGammaRamp"}

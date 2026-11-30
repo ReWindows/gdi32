@@ -1,5 +1,5 @@
 {"/rva":17648,"/size":64,"/vaddr":6442468592,"@id":"GetBkColorStub"}
-{"/rva":26156,"/size":0,"/vaddr":6442477100,"@id":"IsEnumMetaFilePresent"}
+{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"IsEnumMetaFilePresent"}
 {"/rva":64060,"/size":0,"/vaddr":6442515004,"@id":"IsExtTextOutAImplPresent"}
 {"/rva":30144,"/size":16,"/vaddr":6442481088,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
 {"/rva":73824,"/size":0,"/vaddr":6442524768,"@id":"PlayMetaFile"}

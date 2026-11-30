@@ -2,7 +2,7 @@
 {"/rva":38992,"/size":16,"/vaddr":6442489936,"@id":"EngGetCurrentCodePage"}
 {"/rva":43216,"/size":16,"/vaddr":6442494160,"@id":"GdiEntry8"}
 {"/rva":46720,"/size":16,"/vaddr":6442497664,"@id":"GetFontAssocStatus"}
-{"/rva":25152,"/size":96,"/vaddr":6442476096,"@id":"IsGetTextColorPresent"}
+{"/rva":25068,"/size":84,"/vaddr":6442476012,"@id":"IsGetTextColorPresent"}
 {"/rva":26892,"/size":84,"/vaddr":6442477836,"@id":"IsStartDocAPresent"}
 {"/rva":28800,"/size":16,"/vaddr":6442479744,"@id":"NtGdiDdDDIDestroyContext"}
 {"/rva":36496,"/size":16,"/vaddr":6442487440,"@id":"NtGdiDdResetVisrgn"}

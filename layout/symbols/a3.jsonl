@@ -1,7 +1,7 @@
 {"/rva":69504,"/size":64,"/vaddr":6442520448,"@id":"CreateBitmapIndirectStub"}
 {"/rva":21648,"/size":16,"/vaddr":6442472592,"@id":"GdiFlush"}
 {"/rva":72848,"/size":0,"/vaddr":6442523792,"@id":"GetROP2"}
-{"/rva":22656,"/size":0,"/vaddr":6442473600,"@id":"IsLPtoDPPresent"}
+{"/rva":22572,"/size":0,"/vaddr":6442473516,"@id":"IsLPtoDPPresent"}
 {"/rva":34432,"/size":16,"/vaddr":6442485376,"@id":"NtGdiDdCreateFullscreenSprite"}
 {"/rva":29088,"/size":16,"/vaddr":6442480032,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
 {"/rva":203424,"/size":0,"/vaddr":6442654368,"@id":"__imp_DwmHLSurfGetDirtyRgn"}

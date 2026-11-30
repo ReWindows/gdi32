@@ -1,6 +1,6 @@
 {"/rva":28512,"/size":0,"/vaddr":6442479456,"@id":"D3DKMTCheckSharedResourceAccess"}
 {"/rva":41152,"/size":16,"/vaddr":6442492096,"@id":"FillPathImpl"}
-{"/rva":25068,"/size":0,"/vaddr":6442476012,"@id":"IsGetTextFaceAPresent"}
+{"/rva":25152,"/size":0,"/vaddr":6442476096,"@id":"IsGetTextFaceAPresent"}
 {"/rva":29824,"/size":16,"/vaddr":6442480768,"@id":"NtGdiDdDDIPollDisplayChildren"}
 {"/rva":30304,"/size":16,"/vaddr":6442481248,"@id":"NtGdiDdDDISetFSEBlock"}
 {"/rva":175512,"/size":0,"/vaddr":6442626456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
