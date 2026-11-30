@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24720,"/size":96,"@id":"IsCreateCompatibleDCPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23840,"/size":16,"@id":"SetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36688,"/size":16,"@id":"StartDocA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24944,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30240,"/size":16,"@id":"D3DKMTSetDisplayMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40992,"/size":16,"@id":"FONTOBJ_pvTrueTypeFontFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20948,"/size":92,"@id":"IsCreateCompatibleDCPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50880,"/size":16,"@id":"NtGdiCreateServerMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54192,"/size":16,"@id":"NtGdiGetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54288,"/size":16,"@id":"NtGdiGetEmbedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59376,"/size":16,"@id":"NtGdiSetPUMPDOBJ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38368,"/size":32,"@id":"__imp_load_NtGdiEngCreateDeviceSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57040,"/size":32,"@id":"__imp_load_NtGdiPathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59632,"/size":32,"@id":"__imp_load_NtGdiSetUMPDSandboxState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20176,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}

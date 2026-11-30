@@ -1,2 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33280,"/size":32,"@id":"__imp_load_SetEnhMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68816,"/size":32,"@id":"AbortDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34848,"/size":16,"@id":"DdEntry15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45456,"/size":16,"@id":"GetAspectRatioFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30944,"/size":16,"@id":"GetCertificateByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40192,"/size":32,"@id":"__imp_load_EnumICMProfilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41776,"/size":32,"@id":"__imp_load_GdiConvertBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42736,"/size":32,"@id":"__imp_load_GdiEntry14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64672,"/size":32,"@id":"__imp_load_GetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56416,"/size":32,"@id":"__imp_load_NtGdiMakeObjectXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26096,"/size":32,"@id":"__imp_load_SetEnhMetaFileBits"}

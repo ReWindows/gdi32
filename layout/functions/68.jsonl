@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30320,"/size":16,"@id":"GetCharWidthW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33024,"/size":16,"@id":"GetEnhMetaFileW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13392,"/size":64,"@id":"SwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46800,"/size":16,"@id":"GetFontLanguageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61248,"/size":16,"@id":"PolylineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22544,"/size":12,"@id":"SwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52192,"/size":32,"@id":"__imp_load_NtGdiDwmCreatedBitmapRemotingOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52480,"/size":32,"@id":"__imp_load_NtGdiEnumFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54496,"/size":32,"@id":"__imp_load_NtGdiGetFontResourceInfoInternalW"}

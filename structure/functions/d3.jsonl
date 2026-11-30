@@ -1,3 +1,5 @@
-{"@id":"CreateMetaFileA","symbol_ids":["CreateMetaFileA","CreateMetaFileA_Forwarder"]}
-{"@id":"SetTextColor","symbol_ids":["SetTextColor","SetTextColor_Forwarder"]}
+{"@id":"CreateMetaFileA","symbol_ids":["CreateMetaFileA","CreateMetaFileAStub"]}
+{"@id":"SetTextColor","symbol_ids":["SetTextColor"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
+{"@id":"__imp_load_NtGdiCreateServerMetaFile","symbol_ids":["__imp_load_NtGdiCreateServerMetaFile"]}
+{"@id":"__imp_load_SetBitmapDimensionEx","symbol_ids":["__imp_load_SetBitmapDimensionEx"]}

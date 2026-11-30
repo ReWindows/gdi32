@@ -1,2 +1,4 @@
-{"@id":"CreateFontW#1","symbol_ids":["CreateFontW"]}
+{"@id":"NtGdiWidenPath","symbol_ids":["NtGdiWidenPath"]}
+{"@id":"StretchDIBitsImpl","symbol_ids":["StretchDIBitsImpl"]}
+{"@id":"__imp_load_NtGdiFrameRgn","symbol_ids":["__imp_load_NtGdiFrameRgn"]}
 {"@id":"__imp_load_SelectPalette","symbol_ids":["__imp_load_SelectPalette"]}

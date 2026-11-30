@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34512,"/size":16,"@id":"ExtEscape#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29456,"/size":96,"@id":"IsChoosePixelFormatPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33744,"/size":32,"@id":"__imp_load_EndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33552,"/size":16,"@id":"CreateDiscardableBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33936,"/size":16,"@id":"CreateScalableFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36144,"/size":16,"@id":"DdEntry4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36672,"/size":16,"@id":"DdEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41328,"/size":16,"@id":"FontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30976,"/size":16,"@id":"GetCertificateSizeByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59088,"/size":16,"@id":"NtGdiSetIcmMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46864,"/size":32,"@id":"__imp_load_NtGdiGetFontUnicodeRanges"}

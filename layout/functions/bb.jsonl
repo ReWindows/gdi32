@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9136,"/size":64,"@id":"GetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44976,"/size":16,"@id":"GdiResetDCEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17632,"/size":64,"@id":"GetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43168,"/size":32,"@id":"__imp_load_GdiEntry8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44944,"/size":32,"@id":"__imp_load_GdiResetDCEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56992,"/size":32,"@id":"__imp_load_NtGdiPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57616,"/size":32,"@id":"__imp_load_NtGdiRemoveMergeFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61168,"/size":32,"@id":"__imp_load_PolyTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63568,"/size":32,"@id":"__imp_load_StrokePathImpl"}
