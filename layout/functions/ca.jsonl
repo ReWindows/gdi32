@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":67380,"/size":18,"@id":"__DllMainCRTStartup$filt$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44912,"/size":12,"@id":"DdEntry21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49488,"/size":12,"@id":"GdiGetLocalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53820,"/size":20,"@id":"__imp_load_SetTextJustification"}
