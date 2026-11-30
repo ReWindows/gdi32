@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65488,"/size":240,"@id":"EndPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30496,"/size":272,"@id":"LPtoDP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34240,"/size":288,"@id":"SetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32704,"/size":128,"@id":"EndPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47600,"/size":12,"@id":"GdiAddGlsBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22368,"/size":96,"@id":"LPtoDP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37680,"/size":12,"@id":"SetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44060,"/size":20,"@id":"__imp_load_CreateDiscardableBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50236,"/size":20,"@id":"__imp_load_GdiReleaseLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50812,"/size":20,"@id":"__imp_load_GetBitmapAttributes"}

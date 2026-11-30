@@ -1,5 +1,7 @@
-{"/rva":29136,"/size":272,"/vaddr":6442480080,"@id":"GetPixel_Forwarder"}
-{"/rva":21584,"/size":272,"/vaddr":6442472528,"@id":"SelectObject_Forwarder"}
-{"/rva":34944,"/size":0,"/vaddr":6442485888,"@id":"SetDIBits"}
-{"/rva":113144,"/size":0,"/vaddr":6442564088,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_0_dll"}
-{"/rva":4104,"/size":184,"/vaddr":6442455048,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/rva":35136,"/size":16,"/vaddr":6442486080,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
+{"/rva":137621,"/size":0,"/vaddr":6442588565,"@id":"ScriptCacheGetHeight"}
+{"/rva":9616,"/size":0,"/vaddr":6442460560,"@id":"SetDIBits"}
+{"/rva":153136,"/size":0,"/vaddr":6442604080,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_0_dll"}
+{"/rva":43644,"/size":20,"/vaddr":6442494588,"@id":"__imp_load_CopyEnhMetaFileA"}
+{"/rva":52796,"/size":20,"/vaddr":6442503740,"@id":"__imp_load_PlayMetaFileRecord"}
+{"/rva":54044,"/size":20,"/vaddr":6442504988,"@id":"__imp_load_UpdateICMRegKeyW"}

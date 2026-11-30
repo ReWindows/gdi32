@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65984,"/size":256,"@id":"StartDocW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34544,"/size":16,"@id":"EngDeleteClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53648,"/size":12,"@id":"SetLayoutWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32448,"/size":80,"@id":"StartDocW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53904,"/size":12,"@id":"StartFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47292,"/size":20,"@id":"__imp_load_EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51996,"/size":20,"@id":"__imp_load_GetMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45724,"/size":20,"@id":"__imp_load_NtGdiDdReleaseDC"}
