@@ -3,7 +3,7 @@
 {"/rva":20336,"/size":112,"/vaddr":6442471280,"@id":"GetTextMetricsWStub"}
 {"/rva":45024,"/size":12,"/vaddr":6442495968,"@id":"NtGdiDdDestroySurface"}
 {"/rva":46080,"/size":12,"/vaddr":6442497024,"@id":"NtGdiDdUnlock"}
-{"/rva":137149,"/size":0,"/vaddr":6442588093,"@id":"ScriptGetFontFeatureTags"}
+{"/rva":137227,"/size":0,"/vaddr":6442588171,"@id":"ScriptGetFontFeatureTags"}
 {"/rva":153256,"/size":0,"/vaddr":6442604200,"@id":"__hmod__ext_ms_win_gdi_internal_desktop_l1_1_4_dll"}
 {"/rva":160632,"/size":0,"/vaddr":6442611576,"@id":"__imp_CreateFontW"}
 {"/rva":163984,"/size":0,"/vaddr":6442614928,"@id":"__imp_GditPopCallerInfo"}

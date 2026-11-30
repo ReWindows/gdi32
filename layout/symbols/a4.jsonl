@@ -1,6 +1,6 @@
 {"/rva":71680,"/size":0,"/vaddr":6442522624,"@id":"??_C@_1EA@GKKENJKN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":120215,"/size":0,"/vaddr":6442571159,"@id":"D3DKMTOpenNativeFenceFromNtHandle"}
-{"/rva":121380,"/size":0,"/vaddr":6442572324,"@id":"D3DKMTPinDirectFlipResources"}
+{"/rva":120225,"/size":0,"/vaddr":6442571169,"@id":"D3DKMTOpenNativeFenceFromNtHandle"}
+{"/rva":121390,"/size":0,"/vaddr":6442572334,"@id":"D3DKMTPinDirectFlipResources"}
 {"/rva":32752,"/size":128,"/vaddr":6442483696,"@id":"EndPage"}
 {"/rva":47648,"/size":12,"/vaddr":6442498592,"@id":"GdiAddGlsBounds"}
 {"/rva":22368,"/size":0,"/vaddr":6442473312,"@id":"LPtoDP"}

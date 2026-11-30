@@ -1,6 +1,6 @@
 {"/rva":19584,"/size":0,"/vaddr":6442470528,"@id":"CreateDIBSection"}
-{"/rva":121108,"/size":0,"/vaddr":6442572052,"@id":"D3DKMTOutputDuplGetPointerShapeData"}
-{"/rva":123934,"/size":0,"/vaddr":6442574878,"@id":"D3DKMTSetDisplayPrivateDriverFormat"}
+{"/rva":121118,"/size":0,"/vaddr":6442572062,"@id":"D3DKMTOutputDuplGetPointerShapeData"}
+{"/rva":124012,"/size":0,"/vaddr":6442574956,"@id":"D3DKMTSetDisplayPrivateDriverFormat"}
 {"/rva":44896,"/size":0,"/vaddr":6442495840,"@id":"DdEntry2"}
 {"/rva":46144,"/size":0,"/vaddr":6442497088,"@id":"DdEntry55"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsGetTextExtentPointIPresent"}

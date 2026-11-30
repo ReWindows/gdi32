@@ -1,4 +1,4 @@
-{"/rva":127622,"/size":0,"/vaddr":6442578566,"@id":"D3DKMTWaitForVerticalBlankEvent"}
+{"/rva":127700,"/size":0,"/vaddr":6442578644,"@id":"D3DKMTWaitForVerticalBlankEvent"}
 {"/rva":57712,"/size":192,"/vaddr":6442508656,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
 {"/rva":35440,"/size":16,"/vaddr":6442486384,"@id":"STROBJ_bEnum"}
 {"/rva":8896,"/size":0,"/vaddr":6442459840,"@id":"SetDIBitsToDevice"}

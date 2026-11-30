@@ -1165,6 +1165,7 @@ extern "C" {
 // Export: D3DKMTQueryAllocationResidency (ABI unverified)
 // Export: D3DKMTQueryClockCalibration (ABI unverified)
 // Export: D3DKMTQueryFSEBlock (ABI unverified)
+// Export: D3DKMTQueryFeatureInterface (ABI unverified)
 // Export: D3DKMTQueryProcessOfferInfo (ABI unverified)
 // Export: D3DKMTQueryProtectedSessionInfoFromNtHandle (ABI unverified)
 // Export: D3DKMTQueryProtectedSessionStatus (ABI unverified)

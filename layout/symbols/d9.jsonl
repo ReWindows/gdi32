@@ -1,7 +1,7 @@
-{"/rva":113530,"/size":0,"/vaddr":6442564474,"@id":"D3DKMTCreateKeyedMutex2"}
-{"/rva":117446,"/size":0,"/vaddr":6442568390,"@id":"D3DKMTGetPresentHistory"}
+{"/rva":113540,"/size":0,"/vaddr":6442564484,"@id":"D3DKMTCreateKeyedMutex2"}
+{"/rva":117456,"/size":0,"/vaddr":6442568400,"@id":"D3DKMTGetPresentHistory"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsRoundRectPresent"}
-{"/rva":141512,"/size":0,"/vaddr":6442592456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-gdi-internal-uap-l1-1-0"}
+{"/rva":141588,"/size":0,"/vaddr":6442592532,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-gdi-internal-uap-l1-1-0"}
 {"/rva":163488,"/size":0,"/vaddr":6442614432,"@id":"__imp_SetBitmapAttributes"}
 {"/rva":38266,"/size":18,"/vaddr":6442489210,"@id":"__imp_load_CreateCompatibleBitmap"}
 {"/rva":48972,"/size":20,"/vaddr":6442499916,"@id":"__imp_load_GdiEntry16"}

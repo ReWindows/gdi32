@@ -1,9 +1,9 @@
 {"/rva":34224,"/size":0,"/vaddr":6442485168,"@id":"CreateBitmapFromDxSurface2"}
 {"/rva":44480,"/size":12,"/vaddr":6442495424,"@id":"CreateSessionMappedDIBSection"}
-{"/rva":112658,"/size":0,"/vaddr":6442563602,"@id":"D3DKMTCloseAdapter"}
-{"/rva":123573,"/size":0,"/vaddr":6442574517,"@id":"D3DKMTResetTrackedWorkloadStatistics"}
-{"/rva":125105,"/size":0,"/vaddr":6442576049,"@id":"D3DKMTSetVidPnSourceOwner1"}
-{"/rva":127238,"/size":0,"/vaddr":6442578182,"@id":"D3DKMTWaitForIdle"}
+{"/rva":112668,"/size":0,"/vaddr":6442563612,"@id":"D3DKMTCloseAdapter"}
+{"/rva":123651,"/size":0,"/vaddr":6442574595,"@id":"D3DKMTResetTrackedWorkloadStatistics"}
+{"/rva":125183,"/size":0,"/vaddr":6442576127,"@id":"D3DKMTSetVidPnSourceOwner1"}
+{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"D3DKMTWaitForIdle"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsGetTextExtentExPointAPresent"}
 {"/rva":50092,"/size":20,"/vaddr":6442501036,"@id":"__imp_load_GdiPlayPrivatePageEMF"}
 {"/rva":54220,"/size":20,"/vaddr":6442505164,"@id":"__imp_load_bMakePathNameW"}

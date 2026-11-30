@@ -1,6 +1,6 @@
 {"/rva":42096,"/size":0,"/vaddr":6442493040,"@id":"#ordinal1007"}
-{"/rva":123300,"/size":0,"/vaddr":6442574244,"@id":"D3DKMTReleaseSwapChain"}
-{"/rva":126459,"/size":0,"/vaddr":6442577403,"@id":"D3DKMTUnlock"}
+{"/rva":123378,"/size":0,"/vaddr":6442574322,"@id":"D3DKMTReleaseSwapChain"}
+{"/rva":126537,"/size":0,"/vaddr":6442577481,"@id":"D3DKMTUnlock"}
 {"/rva":34736,"/size":0,"/vaddr":6442485680,"@id":"EngPlgBlt"}
 {"/rva":47808,"/size":12,"/vaddr":6442498752,"@id":"GdiConsoleTextOut"}
 {"/rva":49216,"/size":12,"/vaddr":6442500160,"@id":"GdiEntry9"}

@@ -1,8 +1,8 @@
-{"/rva":112727,"/size":0,"/vaddr":6442563671,"@id":"D3DKMTConfigureSharedResource"}
-{"/rva":117808,"/size":0,"/vaddr":6442568752,"@id":"D3DKMTGetProcessSchedulingPriorityClass"}
-{"/rva":118983,"/size":0,"/vaddr":6442569927,"@id":"D3DKMTMarkDeviceAsError"}
-{"/rva":120418,"/size":0,"/vaddr":6442571362,"@id":"D3DKMTOpenResource"}
-{"/rva":126266,"/size":0,"/vaddr":6442577210,"@id":"D3DKMTSubmitWaitForSyncObjectsToHwQueue"}
+{"/rva":112737,"/size":0,"/vaddr":6442563681,"@id":"D3DKMTConfigureSharedResource"}
+{"/rva":117818,"/size":0,"/vaddr":6442568762,"@id":"D3DKMTGetProcessSchedulingPriorityClass"}
+{"/rva":118993,"/size":0,"/vaddr":6442569937,"@id":"D3DKMTMarkDeviceAsError"}
+{"/rva":120428,"/size":0,"/vaddr":6442571372,"@id":"D3DKMTOpenResource"}
+{"/rva":126344,"/size":0,"/vaddr":6442577288,"@id":"D3DKMTSubmitWaitForSyncObjectsToHwQueue"}
 {"/rva":46528,"/size":12,"/vaddr":6442497472,"@id":"EngComputeGlyphSet"}
 {"/rva":46656,"/size":12,"/vaddr":6442497600,"@id":"EngCreatePalette"}
 {"/rva":48928,"/size":12,"/vaddr":6442499872,"@id":"GdiEntry15"}

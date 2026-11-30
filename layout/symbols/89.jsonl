@@ -1,4 +1,4 @@
-{"/rva":112436,"/size":0,"/vaddr":6442563380,"@id":"D3DKMTCheckSharedResourceAccess"}
+{"/rva":112446,"/size":0,"/vaddr":6442563390,"@id":"D3DKMTCheckSharedResourceAccess"}
 {"/rva":39616,"/size":0,"/vaddr":6442490560,"@id":"IsGetTextFaceAPresent"}
 {"/rva":35536,"/size":16,"/vaddr":6442486480,"@id":"ScaleValues"}
 {"/rva":162088,"/size":0,"/vaddr":6442613032,"@id":"__imp_FontIsLinked"}

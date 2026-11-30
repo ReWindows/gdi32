@@ -1,6 +1,6 @@
 {"/rva":43648,"/size":12,"/vaddr":6442494592,"@id":"CombineTransform"}
 {"/rva":44224,"/size":12,"/vaddr":6442495168,"@id":"CreateHatchBrush"}
-{"/rva":120749,"/size":0,"/vaddr":6442571693,"@id":"D3DKMTOpenSyncObjectFromNtHandle2"}
+{"/rva":120759,"/size":0,"/vaddr":6442571703,"@id":"D3DKMTOpenSyncObjectFromNtHandle2"}
 {"/rva":50272,"/size":12,"/vaddr":6442501216,"@id":"GdiReleaseLocalDC"}
 {"/rva":57280,"/size":32,"/vaddr":6442508224,"@id":"GetGlyphOutline"}
 {"/rva":34512,"/size":16,"/vaddr":6442485456,"@id":"NtGdiEngAssociateSurface"}

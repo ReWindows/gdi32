@@ -1,5 +1,5 @@
 {"/rva":43328,"/size":12,"/vaddr":6442494272,"@id":"AngleArc"}
-{"/rva":121969,"/size":0,"/vaddr":6442572913,"@id":"D3DKMTQueryAllocationResidency"}
+{"/rva":121979,"/size":0,"/vaddr":6442572923,"@id":"D3DKMTQueryAllocationResidency"}
 {"/rva":48224,"/size":12,"/vaddr":6442499168,"@id":"GdiCreateLocalMetaFilePict"}
 {"/rva":14352,"/size":64,"/vaddr":6442465296,"@id":"IS_INDEX_IN_USER_SHARED_ARRAY"}
 {"/rva":41068,"/size":0,"/vaddr":6442492012,"@id":"IsCreateMetaFileAPresent"}

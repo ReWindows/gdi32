@@ -1,5 +1,5 @@
-{"/rva":116705,"/size":0,"/vaddr":6442567649,"@id":"D3DKMTGetContextInProcessSchedulingPriority"}
-{"/rva":120008,"/size":0,"/vaddr":6442570952,"@id":"D3DKMTOpenKeyedMutex"}
+{"/rva":116715,"/size":0,"/vaddr":6442567659,"@id":"D3DKMTGetContextInProcessSchedulingPriority"}
+{"/rva":120018,"/size":0,"/vaddr":6442570962,"@id":"D3DKMTOpenKeyedMutex"}
 {"/rva":42992,"/size":16,"/vaddr":6442493936,"@id":"GdiSupportsFontChangeEvent"}
 {"/rva":52128,"/size":12,"/vaddr":6442503072,"@id":"GetNearestColor"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsPiePresent"}

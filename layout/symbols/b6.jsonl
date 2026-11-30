@@ -1,5 +1,5 @@
 {"/rva":9520,"/size":96,"/vaddr":6442460464,"@id":"D3DKMTOpenAdapterFromHdc"}
-{"/rva":122322,"/size":0,"/vaddr":6442573266,"@id":"D3DKMTQueryProtectedSessionStatus"}
+{"/rva":122400,"/size":0,"/vaddr":6442573344,"@id":"D3DKMTQueryProtectedSessionStatus"}
 {"/rva":35040,"/size":16,"/vaddr":6442485984,"@id":"NtGdiQueryFonts"}
 {"/rva":9392,"/size":128,"/vaddr":6442460336,"@id":"SetMapModeStub"}
 {"/rva":153112,"/size":0,"/vaddr":6442604056,"@id":"__hmod__ext_ms_win_gdi_font_l1_1_3_dll"}

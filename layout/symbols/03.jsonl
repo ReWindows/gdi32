@@ -1,5 +1,5 @@
 {"/rva":21856,"/size":112,"/vaddr":6442472800,"@id":"CreateCompatibleBitmapStub"}
-{"/rva":124418,"/size":0,"/vaddr":6442575362,"@id":"D3DKMTSetProcessDeviceRemovalSupport"}
+{"/rva":124496,"/size":0,"/vaddr":6442575440,"@id":"D3DKMTSetProcessDeviceRemovalSupport"}
 {"/rva":45024,"/size":0,"/vaddr":6442495968,"@id":"DdEntry23"}
 {"/rva":29136,"/size":128,"/vaddr":6442480080,"@id":"Escape"}
 {"/rva":34912,"/size":0,"/vaddr":6442485856,"@id":"FONTOBJ_pfdg"}

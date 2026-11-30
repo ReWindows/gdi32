@@ -1,8 +1,8 @@
 {"/rva":74216,"/size":0,"/vaddr":6442525160,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
-{"/rva":114432,"/size":0,"/vaddr":6442565376,"@id":"D3DKMTDestroyContext"}
+{"/rva":114442,"/size":0,"/vaddr":6442565386,"@id":"D3DKMTDestroyContext"}
 {"/rva":33056,"/size":112,"/vaddr":6442484000,"@id":"GetTextExtentPointIStub"}
 {"/rva":37632,"/size":12,"/vaddr":6442488576,"@id":"OffsetWindowOrgEx"}
-{"/rva":137653,"/size":0,"/vaddr":6442588597,"@id":"ScriptGetProperties"}
+{"/rva":137731,"/size":0,"/vaddr":6442588675,"@id":"ScriptGetProperties"}
 {"/rva":161184,"/size":0,"/vaddr":6442612128,"@id":"__imp_CopyMetaFileW"}
 {"/rva":162024,"/size":0,"/vaddr":6442612968,"@id":"__imp_EnumICMProfilesW"}
 {"/rva":162952,"/size":0,"/vaddr":6442613896,"@id":"__imp_GetCharWidthI"}

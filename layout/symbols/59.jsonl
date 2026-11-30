@@ -1,6 +1,6 @@
-{"/rva":125172,"/size":0,"/vaddr":6442576116,"@id":"D3DKMTSetVidPnSourceOwner2"}
-{"/rva":138499,"/size":0,"/vaddr":6442589443,"@id":"ScriptStringAnalyse"}
-{"/rva":141352,"/size":0,"/vaddr":6442592296,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":125250,"/size":0,"/vaddr":6442576194,"@id":"D3DKMTSetVidPnSourceOwner2"}
+{"/rva":138577,"/size":0,"/vaddr":6442589521,"@id":"ScriptStringAnalyse"}
+{"/rva":141428,"/size":0,"/vaddr":6442592372,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":66296,"/size":0,"/vaddr":6442517240,"@id":"__imp_ApiSetQueryApiSetPresence"}
 {"/rva":163848,"/size":0,"/vaddr":6442614792,"@id":"__imp_ExtTextOutAImpl"}
 {"/rva":67208,"/size":0,"/vaddr":6442518152,"@id":"__imp_NtGdiPATHOBJ_vEnumStartClipLines"}

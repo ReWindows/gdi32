@@ -1,4 +1,4 @@
-{"/rva":113656,"/size":0,"/vaddr":6442564600,"@id":"D3DKMTCreateOutputDupl"}
+{"/rva":113666,"/size":0,"/vaddr":6442564610,"@id":"D3DKMTCreateOutputDupl"}
 {"/rva":35856,"/size":133,"/vaddr":6442486800,"@id":"GetDCOrgEx"}
 {"/rva":39584,"/size":12,"/vaddr":6442490528,"@id":"TextOutW"}
 {"/rva":163232,"/size":0,"/vaddr":6442614176,"@id":"__imp_GetSystemPaletteUse"}

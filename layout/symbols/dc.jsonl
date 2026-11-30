@@ -1,9 +1,9 @@
 {"/rva":74232,"/size":0,"/vaddr":6442525176,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
-{"/rva":112788,"/size":0,"/vaddr":6442563732,"@id":"D3DKMTConnectDoorbell"}
-{"/rva":114124,"/size":0,"/vaddr":6442565068,"@id":"D3DKMTCreateTrackedWorkload"}
-{"/rva":114866,"/size":0,"/vaddr":6442565810,"@id":"D3DKMTDestroyOutputDupl"}
-{"/rva":121033,"/size":0,"/vaddr":6442571977,"@id":"D3DKMTOutputDuplGetMetaData"}
-{"/rva":122036,"/size":0,"/vaddr":6442572980,"@id":"D3DKMTQueryClockCalibration"}
+{"/rva":112798,"/size":0,"/vaddr":6442563742,"@id":"D3DKMTConnectDoorbell"}
+{"/rva":114134,"/size":0,"/vaddr":6442565078,"@id":"D3DKMTCreateTrackedWorkload"}
+{"/rva":114876,"/size":0,"/vaddr":6442565820,"@id":"D3DKMTDestroyOutputDupl"}
+{"/rva":121043,"/size":0,"/vaddr":6442571987,"@id":"D3DKMTOutputDuplGetMetaData"}
+{"/rva":122046,"/size":0,"/vaddr":6442572990,"@id":"D3DKMTQueryClockCalibration"}
 {"/rva":42096,"/size":12,"/vaddr":6442493040,"@id":"DwmHLSurfGetDirtyRgn"}
 {"/rva":48800,"/size":12,"/vaddr":6442499744,"@id":"GdiEntry10"}
 {"/rva":17904,"/size":32,"/vaddr":6442468848,"@id":"GdiEntry13"}

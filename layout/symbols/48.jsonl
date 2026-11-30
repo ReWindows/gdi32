@@ -1,6 +1,6 @@
-{"/rva":112851,"/size":0,"/vaddr":6442563795,"@id":"D3DKMTCreateAllocation"}
-{"/rva":113778,"/size":0,"/vaddr":6442564722,"@id":"D3DKMTCreatePagingQueue"}
-{"/rva":120677,"/size":0,"/vaddr":6442571621,"@id":"D3DKMTOpenSyncObjectFromNtHandle"}
+{"/rva":112861,"/size":0,"/vaddr":6442563805,"@id":"D3DKMTCreateAllocation"}
+{"/rva":113788,"/size":0,"/vaddr":6442564732,"@id":"D3DKMTCreatePagingQueue"}
+{"/rva":120687,"/size":0,"/vaddr":6442571631,"@id":"D3DKMTOpenSyncObjectFromNtHandle"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsPolygonPresent"}
 {"/rva":41152,"/size":84,"/vaddr":6442492096,"@id":"IsSetMetaFileBitsExPresent"}
 {"/rva":54304,"/size":84,"/vaddr":6442505248,"@id":"IsUpdateColorsPresent"}

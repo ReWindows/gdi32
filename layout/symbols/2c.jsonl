@@ -2,7 +2,7 @@
 {"/rva":52352,"/size":12,"/vaddr":6442503296,"@id":"GetSystemPaletteUse"}
 {"/rva":30752,"/size":0,"/vaddr":6442481696,"@id":"GetTextFaceA"}
 {"/rva":34544,"/size":16,"/vaddr":6442485488,"@id":"NtGdiEngCheckAbort"}
-{"/rva":139088,"/size":0,"/vaddr":6442590032,"@id":"ScriptString_pLogAttr"}
+{"/rva":139166,"/size":0,"/vaddr":6442590110,"@id":"ScriptString_pLogAttr"}
 {"/rva":20528,"/size":0,"/vaddr":6442471472,"@id":"SetViewportOrgEx"}
 {"/rva":54144,"/size":12,"/vaddr":6442505088,"@id":"XLATEOBJ_piVector"}
 {"/rva":160136,"/size":0,"/vaddr":6442611080,"@id":"__imp_CreatePatternBrush"}

@@ -1,5 +1,5 @@
-{"/rva":115464,"/size":0,"/vaddr":6442566408,"@id":"D3DKMTDispMgrTargetOperation"}
-{"/rva":127104,"/size":0,"/vaddr":6442578048,"@id":"D3DKMTVailDisconnect"}
+{"/rva":115474,"/size":0,"/vaddr":6442566418,"@id":"D3DKMTDispMgrTargetOperation"}
+{"/rva":127182,"/size":0,"/vaddr":6442578126,"@id":"D3DKMTVailDisconnect"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsCreateScalableFontResourceWImplPresent"}
 {"/rva":39784,"/size":84,"/vaddr":6442490728,"@id":"IsGetTextExtentPointWPresent"}
 {"/rva":34880,"/size":16,"/vaddr":6442485824,"@id":"NtGdiFONTOBJ_cGetGlyphs"}

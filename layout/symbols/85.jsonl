@@ -1,7 +1,7 @@
 {"/rva":34880,"/size":0,"/vaddr":6442485824,"@id":"FONTOBJ_cGetGlyphs"}
 {"/rva":52064,"/size":12,"/vaddr":6442503008,"@id":"GetMetaRgn"}
 {"/rva":52704,"/size":12,"/vaddr":6442503648,"@id":"NamedEscape"}
-{"/rva":138047,"/size":0,"/vaddr":6442588991,"@id":"ScriptPlace"}
+{"/rva":138125,"/size":0,"/vaddr":6442589069,"@id":"ScriptPlace"}
 {"/rva":160776,"/size":0,"/vaddr":6442611720,"@id":"__imp_GetTextExtentPointA"}
 {"/rva":43500,"/size":20,"/vaddr":6442494444,"@id":"__imp_load_Chord"}
 {"/rva":46284,"/size":20,"/vaddr":6442497228,"@id":"__imp_load_NtGdiDdAlphaBlt"}

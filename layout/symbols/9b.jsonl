@@ -1,5 +1,5 @@
 {"/rva":34256,"/size":0,"/vaddr":6442485200,"@id":"CreateOPMProtectedOutputs"}
-{"/rva":127387,"/size":0,"/vaddr":6442578331,"@id":"D3DKMTWaitForSynchronizationObject2"}
+{"/rva":127465,"/size":0,"/vaddr":6442578409,"@id":"D3DKMTWaitForSynchronizationObject2"}
 {"/rva":34112,"/size":16,"/vaddr":6442485056,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
 {"/rva":161264,"/size":0,"/vaddr":6442612208,"@id":"__imp_CreateFontIndirectExW"}
 {"/rva":164088,"/size":0,"/vaddr":6442615032,"@id":"__imp_DeleteEnhMetaFile"}

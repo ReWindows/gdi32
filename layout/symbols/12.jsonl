@@ -1,7 +1,7 @@
 {"/rva":42064,"/size":0,"/vaddr":6442493008,"@id":"#ordinal1010"}
 {"/rva":44320,"/size":133,"/vaddr":6442495264,"@id":"CreateScaledCompatibleBitmap"}
 {"/rva":37972,"/size":0,"/vaddr":6442488916,"@id":"IsCreatePenPresent"}
-{"/rva":134942,"/size":0,"/vaddr":6442585886,"@id":"LpkExtTextOut"}
+{"/rva":135020,"/size":0,"/vaddr":6442585964,"@id":"LpkExtTextOut"}
 {"/rva":163968,"/size":0,"/vaddr":6442614912,"@id":"__imp_GditGetCallerTLStorage"}
 {"/rva":161304,"/size":0,"/vaddr":6442612248,"@id":"__imp_SetTextAlignImpl"}
 {"/rva":163672,"/size":0,"/vaddr":6442614616,"@id":"__imp_WidenPath"}

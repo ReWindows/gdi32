@@ -1,11 +1,11 @@
 {"/rva":31520,"/size":64,"/vaddr":6442482464,"@id":"CreateMetaFileAStub"}
-{"/rva":115203,"/size":0,"/vaddr":6442566147,"@id":"D3DKMTDestroyTrackedWorkload"}
+{"/rva":115213,"/size":0,"/vaddr":6442566157,"@id":"D3DKMTDestroyTrackedWorkload"}
 {"/rva":44608,"/size":0,"/vaddr":6442495552,"@id":"DdEntry11"}
 {"/rva":48096,"/size":12,"/vaddr":6442499040,"@id":"GdiConvertPalette"}
 {"/rva":25008,"/size":0,"/vaddr":6442475952,"@id":"GetTextColor"}
 {"/rva":35488,"/size":16,"/vaddr":6442486432,"@id":"STROBJ_dwGetCodePage"}
-{"/rva":138561,"/size":0,"/vaddr":6442589505,"@id":"ScriptStringCPtoX"}
-{"/rva":139442,"/size":0,"/vaddr":6442590386,"@id":"ScriptXtoCP"}
+{"/rva":138639,"/size":0,"/vaddr":6442589583,"@id":"ScriptStringCPtoX"}
+{"/rva":139520,"/size":0,"/vaddr":6442590464,"@id":"ScriptXtoCP"}
 {"/rva":162872,"/size":0,"/vaddr":6442613816,"@id":"__imp_GetBoundsRect"}
 {"/rva":160656,"/size":0,"/vaddr":6442611600,"@id":"__imp_GetProcessSessionFonts"}
 {"/rva":49164,"/size":20,"/vaddr":6442500108,"@id":"__imp_load_GdiEntry7"}

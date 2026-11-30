@@ -1,6 +1,6 @@
-{"/rva":126717,"/size":0,"/vaddr":6442577661,"@id":"D3DKMTUnregisterTrimNotification"}
+{"/rva":126795,"/size":0,"/vaddr":6442577739,"@id":"D3DKMTUnregisterTrimNotification"}
 {"/rva":25808,"/size":0,"/vaddr":6442476752,"@id":"GetTextExtentExPointW"}
-{"/rva":139392,"/size":0,"/vaddr":6442590336,"@id":"ScriptTextOut"}
+{"/rva":139470,"/size":0,"/vaddr":6442590414,"@id":"ScriptTextOut"}
 {"/rva":162768,"/size":0,"/vaddr":6442613712,"@id":"__imp_GdiStartPageEMF"}
 {"/rva":160480,"/size":0,"/vaddr":6442611424,"@id":"__imp_GetKerningPairsW"}
 {"/rva":46828,"/size":20,"/vaddr":6442497772,"@id":"__imp_load_EngFindResource"}

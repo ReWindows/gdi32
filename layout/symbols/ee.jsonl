@@ -1,4 +1,4 @@
-{"/rva":117949,"/size":0,"/vaddr":6442568893,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
+{"/rva":117959,"/size":0,"/vaddr":6442568903,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
 {"/rva":34896,"/size":0,"/vaddr":6442485840,"@id":"FONTOBJ_pQueryGlyphAttrs"}
 {"/rva":50688,"/size":12,"/vaddr":6442501632,"@id":"GditGetCallerTLStorage"}
 {"/rva":51488,"/size":12,"/vaddr":6442502432,"@id":"GetETM"}

@@ -1,5 +1,5 @@
 {"/rva":29776,"/size":48,"/vaddr":6442480720,"@id":"CreateRoundRectRgnStub"}
-{"/rva":124577,"/size":0,"/vaddr":6442575521,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
+{"/rva":124655,"/size":0,"/vaddr":6442575599,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
 {"/rva":49568,"/size":12,"/vaddr":6442500512,"@id":"GdiGetPageCount"}
 {"/rva":43008,"/size":16,"/vaddr":6442493952,"@id":"GetRandomRgn"}
 {"/rva":57312,"/size":80,"/vaddr":6442508256,"@id":"GetRasterizerCapsStub"}

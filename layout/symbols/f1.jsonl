@@ -1,4 +1,4 @@
-{"/rva":114990,"/size":0,"/vaddr":6442565934,"@id":"D3DKMTDestroyPagingQueue"}
+{"/rva":115000,"/size":0,"/vaddr":6442565944,"@id":"D3DKMTDestroyPagingQueue"}
 {"/rva":41152,"/size":0,"/vaddr":6442492096,"@id":"IsGetEnhMetaFileBitsPresent"}
 {"/rva":45792,"/size":12,"/vaddr":6442496736,"@id":"NtGdiDdRenderMoComp"}
 {"/rva":34784,"/size":16,"/vaddr":6442485728,"@id":"NtGdiEngStrokeAndFillPath"}

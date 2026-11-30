@@ -1,9 +1,9 @@
-{"/rva":125237,"/size":0,"/vaddr":6442576181,"@id":"D3DKMTSetYieldPercentage"}
+{"/rva":125315,"/size":0,"/vaddr":6442576259,"@id":"D3DKMTSetYieldPercentage"}
 {"/rva":34592,"/size":0,"/vaddr":6442485536,"@id":"EngDeleteClip"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsStartPageImplPresent"}
 {"/rva":46048,"/size":12,"/vaddr":6442496992,"@id":"NtGdiDdUnattachSurface"}
-{"/rva":137782,"/size":0,"/vaddr":6442588726,"@id":"ScriptItemize"}
-{"/rva":137842,"/size":0,"/vaddr":6442588786,"@id":"ScriptItemizeOpenType"}
+{"/rva":137860,"/size":0,"/vaddr":6442588804,"@id":"ScriptItemize"}
+{"/rva":137920,"/size":0,"/vaddr":6442588864,"@id":"ScriptItemizeOpenType"}
 {"/rva":53696,"/size":12,"/vaddr":6442504640,"@id":"SetLayoutWidth"}
 {"/rva":35568,"/size":16,"/vaddr":6442486512,"@id":"SetOPMSigningKeyAndSequenceNumbers"}
 {"/rva":32496,"/size":80,"/vaddr":6442483440,"@id":"StartDocW"}

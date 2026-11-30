@@ -1,7 +1,7 @@
 {"/rva":74152,"/size":0,"/vaddr":6442525096,"@id":"??_C@_1DM@FMKHKNEP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":43360,"/size":12,"/vaddr":6442494304,"@id":"AnyLinkedFonts"}
 {"/rva":27376,"/size":0,"/vaddr":6442478320,"@id":"CreatePenIndirect"}
-{"/rva":137328,"/size":0,"/vaddr":6442588272,"@id":"ScriptGetFontProperties"}
+{"/rva":137406,"/size":0,"/vaddr":6442588350,"@id":"ScriptGetFontProperties"}
 {"/rva":164336,"/size":0,"/vaddr":6442615280,"@id":"__imp_DwmHLsurfSetPresentFlags"}
 {"/rva":162632,"/size":0,"/vaddr":6442613576,"@id":"__imp_GdiPlayDCScript"}
 {"/rva":162824,"/size":0,"/vaddr":6442613768,"@id":"__imp_LineToImpl"}

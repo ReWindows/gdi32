@@ -1,6 +1,6 @@
 {"/rva":73760,"/size":0,"/vaddr":6442524704,"@id":"??_C@_1EO@EFCDGFGC@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":27264,"/size":80,"/vaddr":6442478208,"@id":"CreateHalftonePalette"}
-{"/rva":114371,"/size":0,"/vaddr":6442565315,"@id":"D3DKMTDestroyAllocation2"}
+{"/rva":114381,"/size":0,"/vaddr":6442565325,"@id":"D3DKMTDestroyAllocation2"}
 {"/rva":46016,"/size":0,"/vaddr":6442496960,"@id":"DdEntry51"}
 {"/rva":46272,"/size":0,"/vaddr":6442497216,"@id":"DdEntry8"}
 {"/rva":42256,"/size":12,"/vaddr":6442493200,"@id":"DwmQueryCompositionId"}

@@ -1,4 +1,4 @@
-{"/rva":119542,"/size":0,"/vaddr":6442570486,"@id":"D3DKMTNetDispStopMiracastDisplayDevice"}
+{"/rva":119552,"/size":0,"/vaddr":6442570496,"@id":"D3DKMTNetDispStopMiracastDisplayDevice"}
 {"/rva":46624,"/size":12,"/vaddr":6442497568,"@id":"EngCreateDeviceSurface"}
 {"/rva":51840,"/size":12,"/vaddr":6442502784,"@id":"GetHFONT"}
 {"/rva":53248,"/size":12,"/vaddr":6442504192,"@id":"SelectBrushLocal"}

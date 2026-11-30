@@ -1,5 +1,5 @@
 {"/rva":22896,"/size":0,"/vaddr":6442473840,"@id":"CreateSolidBrush"}
-{"/rva":126107,"/size":0,"/vaddr":6442577051,"@id":"D3DKMTSubmitPresentToHwQueue"}
+{"/rva":126185,"/size":0,"/vaddr":6442577129,"@id":"D3DKMTSubmitPresentToHwQueue"}
 {"/rva":51360,"/size":12,"/vaddr":6442502304,"@id":"GetColorSpace"}
 {"/rva":22592,"/size":0,"/vaddr":6442473536,"@id":"GetObjectA"}
 {"/rva":41152,"/size":0,"/vaddr":6442492096,"@id":"IsDeleteEnhMetaFilePresent"}
