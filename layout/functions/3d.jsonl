@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":670064,"/size":448,"@id":"?GetCache@ClientData@@UEAAJKPEAPEBXPEAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215440,"/size":256,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":758768,"/size":544,"@id":"?HebrewEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758816,"/size":544,"@id":"?HebrewEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81244,"/size":272,"@id":"?Resize@?$MemoryBuffer@J@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634160,"/size":640,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509572,"/size":1388,"@id":"CreateScalableFontResourceInternalW"}

@@ -66,10 +66,10 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0x14C0A0, slot: 9, byte_offset: 72, target_rva: 0xA3970, target_id: Some("?GetCache@ClientData@@UEAAJKPEAPEBXPEAJPEAK@Z"), target_name: Some("public: virtual long __cdecl ClientData::GetCache(unsigned long, void const * *, long *, unsigned long *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x14C0A0, slot: 10, byte_offset: 80, target_rva: 0x52450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x14C0A0, slot: 11, byte_offset: 88, target_rva: 0x5B790, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x14C0A0, slot: 12, byte_offset: 96, target_rva: 0xB2320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x14C0A0, slot: 13, byte_offset: 104, target_rva: 0xB23F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x14C0A0, slot: 14, byte_offset: 112, target_rva: 0xB2690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x14C1A0, slot: 0, byte_offset: 0, target_rva: 0xB8320, target_id: Some("?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"), target_name: Some("private: virtual long __cdecl MyanmarEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x14C0A0, slot: 12, byte_offset: 96, target_rva: 0xB2350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x14C0A0, slot: 13, byte_offset: 104, target_rva: 0xB2420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x14C0A0, slot: 14, byte_offset: 112, target_rva: 0xB26C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x14C1A0, slot: 0, byte_offset: 0, target_rva: 0xB8350, target_id: Some("?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"), target_name: Some("private: virtual long __cdecl MyanmarEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)"), ambiguous: false, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.

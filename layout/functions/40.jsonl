@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":80148,"/size":163,"@id":"?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351616,"/size":32,"@id":"D3DKMTAcquireKeyedMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583040,"/size":28,"@id":"FreeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583072,"/size":28,"@id":"FreeCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537412,"/size":556,"@id":"IcmTranslateColorObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350048,"/size":32,"@id":"NtGdiArcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343872,"/size":32,"@id":"NtGdiSetBrushOrg"}

@@ -1,12 +1,12 @@
 {"/rva":186228,"/size":0,"/vaddr":6442637172,"@id":"??0otlContextClassRuleSetTable@@QEAA@PEBE0@Z"}
 {"/rva":489740,"/size":88,"/vaddr":6442940684,"@id":"?FindLookupList@otlTableCacheData@@QEAAPEAGG@Z"}
 {"/rva":14880,"/size":0,"/vaddr":6442465824,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
-{"/rva":739684,"/size":140,"/vaddr":6443190628,"@id":"?GetReorderClass@@YAE_W@Z"}
+{"/rva":739732,"/size":140,"/vaddr":6443190676,"@id":"?GetReorderClass@@YAE_W@Z"}
 {"/rva":74656,"/size":0,"/vaddr":6442525600,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
-{"/rva":626096,"/size":128,"/vaddr":6443077040,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":626000,"/size":128,"/vaddr":6443076944,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":139852,"/size":0,"/vaddr":6442590796,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
 {"/procedure_size":269,"/rva":15392,"/size":269,"/vaddr":6442466336,"@id":"CUspShapingClient::GetCharClassification#1"}
-{"/rva":559776,"/size":16,"/vaddr":6443010720,"@id":"CreateEllipticRgn"}
+{"/rva":559808,"/size":16,"/vaddr":6443010752,"@id":"CreateEllipticRgn"}
 {"/rva":356736,"/size":0,"/vaddr":6442807680,"@id":"DdEntry31"}
 {"/rva":359136,"/size":0,"/vaddr":6442810080,"@id":"EngMarkBandingSurface"}
 {"/rva":359328,"/size":0,"/vaddr":6442810272,"@id":"EngStrokePath"}
@@ -14,7 +14,7 @@
 {"/rva":267520,"/size":512,"/vaddr":6442718464,"@id":"GetDIBits"}
 {"/rva":528824,"/size":84,"/vaddr":6442979768,"@id":"IcmGetFirstNonUsedColorTransform"}
 {"/rva":141200,"/size":128,"/vaddr":6442592144,"@id":"LpkDrawTextEx"}
-{"/rva":578940,"/size":252,"/vaddr":6443029884,"@id":"MFP_EndDoc"}
+{"/rva":578972,"/size":252,"/vaddr":6443029916,"@id":"MFP_EndDoc"}
 {"/rva":360032,"/size":0,"/vaddr":6442810976,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
 {"/rva":361664,"/size":0,"/vaddr":6442812608,"@id":"NtGdiHT_Get8BPPMaskPalette"}
 {"/rva":341600,"/size":0,"/vaddr":6442792544,"@id":"NtGdiInvertRgn"}

@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":605412,"/size":188,"@id":"MF_AngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373376,"/size":32,"@id":"NtUserSetWindowStationUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345344,"/size":32,"@id":"NtUserTrackMouseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588872,"/size":156,"@id":"vRemoveUFIEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588904,"/size":156,"@id":"vRemoveUFIEntry"}

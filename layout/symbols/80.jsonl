@@ -6,8 +6,8 @@
 {"/rva":172512,"/size":64,"/vaddr":6442623456,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
 {"/rva":324888,"/size":104,"/vaddr":6442775832,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
 {"/rva":636096,"/size":240,"/vaddr":6443087040,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1365008,"/size":0,"/vaddr":6443815952,"@id":"?byArabicCharAttribute@@3QBEB"}
-{"/rva":547120,"/size":424,"/vaddr":6442998064,"@id":"CheckAndGetBitmapBits"}
+{"/rva":1378448,"/size":0,"/vaddr":6443829392,"@id":"?byArabicCharAttribute@@3QBEB"}
+{"/rva":547152,"/size":424,"/vaddr":6442998096,"@id":"CheckAndGetBitmapBits"}
 {"/procedure_size":137,"/rva":57288,"/size":137,"/vaddr":6442508232,"@id":"IndicEngineGsubFontFeatures::CollectIndicFontFeatures"}
 {"/rva":353728,"/size":0,"/vaddr":6442804672,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
 {"/rva":363808,"/size":0,"/vaddr":6442814752,"@id":"NtGdiWidenPath"}

@@ -8,7 +8,7 @@
 {"/rva":354528,"/size":0,"/vaddr":6442805472,"@id":"NtGdiDdDDIOutputDuplPresent"}
 {"/rva":354944,"/size":0,"/vaddr":6442805888,"@id":"NtGdiDdDDIQueryStatistics"}
 {"/rva":344064,"/size":0,"/vaddr":6442795008,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
-{"/rva":548236,"/size":104,"/vaddr":6442999180,"@id":"PlayIntoAMetafile"}
+{"/rva":548268,"/size":104,"/vaddr":6442999212,"@id":"PlayIntoAMetafile"}
 {"/rva":89280,"/size":208,"/vaddr":6442540224,"@id":"ScriptGetFontProperties"}
 {"/rva":348672,"/size":32,"/vaddr":6442799616,"@id":"ZwDCompositionReferenceSharedResourceOnDwmChannel"}
 {"/rva":344032,"/size":32,"/vaddr":6442794976,"@id":"ZwUserGetAncestor"}

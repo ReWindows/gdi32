@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":106908,"/size":352,"@id":"?CheckHeaderIntegrity@@YAHPEAU_UNISTOR_FILE_HEADER@@T_LARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762228,"/size":192,"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762276,"/size":192,"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672712,"/size":712,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797340,"/size":156,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797388,"/size":156,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361024,"/size":32,"@id":"GetOPMInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621680,"/size":268,"@id":"MF_WriteEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368352,"/size":32,"@id":"NtUserGetPointerType"}

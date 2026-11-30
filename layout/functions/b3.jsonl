@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":593072,"/size":48,"@id":"#ordinal1013"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593104,"/size":48,"@id":"#ordinal1013"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183004,"/size":232,"@id":"?Init@?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283056,"/size":288,"@id":"?ScriptStringExpandTabs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34172,"/size":1164,"@id":"?SubstituteNtoM@@YAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGAEBV1@@Z"}
@@ -7,11 +7,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":636768,"/size":320,"@id":"?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321248,"/size":80,"@id":"?bPlay@MRSETTEXTALIGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603776,"/size":240,"@id":"?vInit@MRSETDIBITSTODEVICE@@QEAAXPEAVMDC@@JJJJKKKKKPEBXKPEBUtagBITMAPINFO@@K1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735892,"/size":50,"@id":"CheckBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550768,"/size":476,"@id":"CreateMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735940,"/size":50,"@id":"CheckBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550800,"/size":476,"@id":"CreateMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498832,"/size":32,"@id":"D3DKMTNetDispStartMiracastDisplayDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272416,"/size":116,"@id":"GetWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589300,"/size":88,"@id":"GlmfCloseMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589332,"/size":88,"@id":"GlmfCloseMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608328,"/size":1708,"@id":"MF_AnyDIBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347040,"/size":32,"@id":"NtGdiAddFontMemResourceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363072,"/size":32,"@id":"NtGdiSetFontXform"}

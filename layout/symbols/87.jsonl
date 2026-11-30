@@ -8,7 +8,7 @@
 {"/rva":501344,"/size":48,"/vaddr":6442952288,"@id":"DdDestroyD3DBuffer"}
 {"/rva":357504,"/size":0,"/vaddr":6442808448,"@id":"DdEntry56"}
 {"/rva":505264,"/size":32,"/vaddr":6442956208,"@id":"DvpWaitForVideoPortSync"}
-{"/rva":573552,"/size":16,"/vaddr":6443024496,"@id":"GdiSetPixelFormat"}
+{"/rva":573584,"/size":16,"/vaddr":6443024528,"@id":"GdiSetPixelFormat"}
 {"/rva":313456,"/size":288,"/vaddr":6442764400,"@id":"IcmSaveDC"}
 {"/rva":610036,"/size":280,"/vaddr":6443060980,"@id":"MF_ArcChordPie"}
 {"/rva":360256,"/size":0,"/vaddr":6442811200,"@id":"NtGdiGetColorAdjustment"}

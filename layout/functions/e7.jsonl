@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":171172,"/size":230,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355936,"/size":32,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504864,"/size":32,"@id":"DvpGetVideoPortLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560000,"/size":288,"@id":"EnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560032,"/size":288,"@id":"EnumObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152640,"/size":1744,"@id":"ExtTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271936,"/size":76,"@id":"GetCurrentObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274000,"/size":448,"@id":"GetTextMetricsW"}

@@ -2,7 +2,7 @@
 {"/rva":879360,"/size":0,"/vaddr":6443330304,"@id":"??_C@_0BM@DLFHAFHL@CreateMultiProfileTransform?$AA@"}
 {"/rva":105688,"/size":0,"/vaddr":6442556632,"@id":"?InitUnistor@@YAXXZ"}
 {"/rva":31864,"/size":0,"/vaddr":6442482808,"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z"}
-{"/rva":561696,"/size":384,"/vaddr":6443012640,"@id":"AbortDoc"}
+{"/rva":561728,"/size":384,"/vaddr":6443012672,"@id":"AbortDoc"}
 {"/rva":351488,"/size":0,"/vaddr":6442802432,"@id":"DdEntry15"}
 {"/rva":299968,"/size":96,"/vaddr":6442750912,"@id":"EndDocPrinterEx"}
 {"/rva":492560,"/size":32,"/vaddr":6442943504,"@id":"GetAspectRatioFilterEx"}
@@ -19,5 +19,5 @@
 {"/rva":358464,"/size":32,"/vaddr":6442809408,"@id":"ZwGdiEndPage"}
 {"/rva":362560,"/size":32,"/vaddr":6442813504,"@id":"ZwGdiRoundRect"}
 {"/rva":338592,"/size":32,"/vaddr":6442789536,"@id":"ZwUserMessageCall"}
-{"/rva":588056,"/size":352,"/vaddr":6443039000,"@id":"bRecordEmbedFonts"}
+{"/rva":588088,"/size":352,"/vaddr":6443039032,"@id":"bRecordEmbedFonts"}
 {"/rva":1460976,"/size":0,"/vaddr":6443911920,"@id":"g_DigitSubstitute"}

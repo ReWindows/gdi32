@@ -1,5 +1,5 @@
 {"/rva":1287472,"/size":0,"/vaddr":6443738416,"@id":"??_C@_0BC@FDFENALG@Microsoft?5PhagsPa?$AA@"}
-{"/rva":797108,"/size":232,"/vaddr":6443248052,"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
+{"/rva":797156,"/size":232,"/vaddr":6443248100,"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
 {"/rva":637088,"/size":64,"/vaddr":6443088032,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1463848,"/size":0,"/vaddr":6443914792,"@id":"?ghUniStore@@3PEAXEA"}
 {"/rva":351712,"/size":0,"/vaddr":6442802656,"@id":"D3DKMTAdjustFullscreenGamma"}
@@ -20,6 +20,6 @@
 {"/rva":370880,"/size":32,"/vaddr":6442821824,"@id":"ZwUserQueryDisplayConfig"}
 {"/rva":835656,"/size":0,"/vaddr":6443286600,"@id":"__imp_CreateCaret"}
 {"/rva":836472,"/size":0,"/vaddr":6443287416,"@id":"__imp_ProcessIdToSessionId"}
-{"/procedure_size":66,"/rva":731296,"/size":66,"/vaddr":6443182240,"@id":"ag_action_4_r_proc"}
+{"/procedure_size":66,"/rva":731344,"/size":66,"/vaddr":6443182288,"@id":"ag_action_4_r_proc"}
 {"/rva":292180,"/size":188,"/vaddr":6442743124,"@id":"bDeleteLink"}
 {"/rva":1459264,"/size":0,"/vaddr":6443910208,"@id":"fpSplDriverUnloadComplete"}

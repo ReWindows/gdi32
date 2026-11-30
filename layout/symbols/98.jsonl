@@ -1,7 +1,7 @@
 {"/rva":1458232,"/size":0,"/vaddr":6443909176,"@id":"?gSurrogateFontTable@@3PEADEA"}
 {"/rva":343520,"/size":0,"/vaddr":6442794464,"@id":"DdEntry12"}
 {"/procedure_size":448,"/rva":162856,"/size":448,"/vaddr":6442613800,"@id":"DoubleWideCharMappedString::DoubleWideCharMappedString"}
-{"/rva":563920,"/size":176,"/vaddr":6443014864,"@id":"DrawEscape"}
+{"/rva":563952,"/size":176,"/vaddr":6443014896,"@id":"DrawEscape"}
 {"/rva":91584,"/size":104,"/vaddr":6442542528,"@id":"EditGetLineWidth"}
 {"/rva":536980,"/size":432,"/vaddr":6442987924,"@id":"IcmTranslateCOLORREF"}
 {"/rva":352640,"/size":0,"/vaddr":6442803584,"@id":"NtGdiDdDDIDestroyKeyedMutex"}
@@ -11,7 +11,7 @@
 {"/rva":338336,"/size":0,"/vaddr":6442789280,"@id":"NtUserSetSensorPresence"}
 {"/rva":373312,"/size":0,"/vaddr":6442824256,"@id":"NtUserSetWindowRgnEx"}
 {"/rva":275728,"/size":720,"/vaddr":6442726672,"@id":"PolyPatBlt"}
-{"/rva":575600,"/size":144,"/vaddr":6443026544,"@id":"PtInRegion"}
+{"/rva":575632,"/size":144,"/vaddr":6443026576,"@id":"PtInRegion"}
 {"/rva":350336,"/size":32,"/vaddr":6442801280,"@id":"ZwGdiCLIPOBJ_ppoGetPath"}
 {"/rva":342752,"/size":32,"/vaddr":6442793696,"@id":"ZwGdiExtCreateRegion"}
 {"/rva":369920,"/size":32,"/vaddr":6442820864,"@id":"ZwUserIsMouseInputEnabled"}

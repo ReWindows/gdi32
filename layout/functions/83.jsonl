@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215712,"/size":32,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727216,"/size":324,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727316,"/size":324,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488236,"/size":160,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26028,"/size":60,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358848,"/size":32,"@id":"EngDeleteClip"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293504,"/size":112,"@id":"ScriptItemize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336768,"/size":208,"@id":"ScriptItemizeOpenType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491840,"/size":144,"@id":"SetLayoutWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570544,"/size":1408,"@id":"StartDocW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571952,"/size":16,"@id":"StartFormPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588408,"/size":176,"@id":"bWriteUFItoDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570576,"/size":1408,"@id":"StartDocW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571984,"/size":16,"@id":"StartFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588440,"/size":176,"@id":"bWriteUFItoDC"}

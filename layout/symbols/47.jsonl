@@ -1,6 +1,6 @@
 {"/rva":879592,"/size":0,"/vaddr":6443330536,"@id":"??_C@_0BJ@HJCGNJFP@WcsGetUsePerUserProfiles?$AA@"}
 {"/rva":90904,"/size":0,"/vaddr":6442541848,"@id":"?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@JPEBE@Z"}
-{"/rva":817076,"/size":200,"/vaddr":6443268020,"@id":"?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z"}
+{"/rva":817112,"/size":200,"/vaddr":6443268056,"@id":"?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z"}
 {"/rva":70236,"/size":48,"/vaddr":6442521180,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
 {"/rva":357312,"/size":0,"/vaddr":6442808256,"@id":"DdEntry48"}
 {"/rva":320560,"/size":96,"/vaddr":6442771504,"@id":"GdiComment"}
@@ -9,7 +9,7 @@
 {"/rva":370752,"/size":0,"/vaddr":6442821696,"@id":"NtUserPrintWindow"}
 {"/rva":346560,"/size":0,"/vaddr":6442797504,"@id":"NtUserSetWindowsHookAW"}
 {"/rva":373568,"/size":0,"/vaddr":6442824512,"@id":"NtUserSlicerControl"}
-{"/rva":593120,"/size":32,"/vaddr":6443044064,"@id":"UpdateICMRegKeyW"}
+{"/rva":545392,"/size":32,"/vaddr":6442996336,"@id":"UpdateICMRegKeyW"}
 {"/rva":352096,"/size":32,"/vaddr":6442803040,"@id":"ZwGdiDdDDICreateAllocation"}
 {"/rva":372544,"/size":32,"/vaddr":6442823488,"@id":"ZwUserSetInternalWindowPos"}
 {"/rva":373728,"/size":32,"/vaddr":6442824672,"@id":"ZwUserTransformPoint"}

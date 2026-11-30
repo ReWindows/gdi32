@@ -1,7 +1,7 @@
 {"/rva":78700,"/size":132,"/vaddr":6442529644,"@id":"?AnsiToUnicode@@YAJPEBDHIPEA_WPEAH@Z"}
 {"/rva":26624,"/size":512,"/vaddr":6442477568,"@id":"?AppendFeatureDefs@@YAJJAEAVotlResourceMgr@@AEBVotlScriptListTable@@JJAEBVotlFeatureListTable@@PEAVotlList@@PEBE@Z"}
 {"/rva":78832,"/size":96,"/vaddr":6442529776,"@id":"?HangulFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
-{"/rva":765552,"/size":420,"/vaddr":6443216496,"@id":"?ReorderMyanmarChars@MyanmarCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAK@Z"}
+{"/rva":765600,"/size":420,"/vaddr":6443216544,"@id":"?ReorderMyanmarChars@MyanmarCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAK@Z"}
 {"/rva":674360,"/size":120,"/vaddr":6443125304,"@id":"?SetSize@?$AutoBuffer@UotlFeatureDef@@$0BE@@@QEAAXH@Z"}
 {"/rva":633376,"/size":48,"/vaddr":6443084320,"@id":"?bPlay@MRFLATTENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":504784,"/size":48,"/vaddr":6442955728,"@id":"DvpGetVideoPortFlipStatus"}

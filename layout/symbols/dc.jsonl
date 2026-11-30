@@ -1,4 +1,4 @@
-{"/rva":716620,"/size":5160,"/vaddr":6443167564,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/rva":716652,"/size":5160,"/vaddr":6443167596,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":230208,"/size":112,"/vaddr":6442681152,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
 {"/rva":41180,"/size":0,"/vaddr":6442492124,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
 {"/rva":667792,"/size":464,"/vaddr":6443118736,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
@@ -21,6 +21,6 @@
 {"/rva":357760,"/size":32,"/vaddr":6442808704,"@id":"ZwGdiDvpCanCreateVideoPort"}
 {"/rva":346656,"/size":32,"/vaddr":6442797600,"@id":"ZwUserSetWinEventHook"}
 {"/rva":344320,"/size":32,"/vaddr":6442795264,"@id":"ZwUserUnregisterClass"}
-{"/procedure_size":409,"/rva":732328,"/size":409,"/vaddr":6443183272,"@id":"ag_error_resynch"}
+{"/procedure_size":409,"/rva":732376,"/size":409,"/vaddr":6443183320,"@id":"ag_error_resynch"}
 {"/rva":1278368,"/size":0,"/vaddr":6443729312,"@id":"fs"}
 {"/rva":156688,"/size":96,"/vaddr":6442607632,"@id":"pldcGet"}

@@ -1,7 +1,7 @@
 {"/rva":1361624,"/size":0,"/vaddr":6443812568,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf?$AA@"}
 {"/rva":879536,"/size":0,"/vaddr":6443330480,"@id":"??_C@_0BE@PPPKJBKL@WcsCreateIccProfile?$AA@"}
-{"/rva":1365448,"/size":0,"/vaddr":6443816392,"@id":"??_C@_1BG@DMKOINIB@?$AAA?$AAr?$AAa?$AAb?$AAi?$AAc?$AA?5?$AAU?$AAD?$AAF?$AA?$AA@"}
-{"/rva":746216,"/size":920,"/vaddr":6443197160,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
+{"/rva":1365192,"/size":0,"/vaddr":6443816136,"@id":"??_C@_1BG@DMKOINIB@?$AAA?$AAr?$AAa?$AAb?$AAi?$AAc?$AA?5?$AAU?$AAD?$AAF?$AA?$AA@"}
+{"/rva":746264,"/size":920,"/vaddr":6443197208,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
 {"/rva":177856,"/size":0,"/vaddr":6442628800,"@id":"?GenericEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":651248,"/size":72,"/vaddr":6443102192,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/rva":632096,"/size":112,"/vaddr":6443083040,"@id":"?bPlay@MRCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -9,10 +9,10 @@
 {"/rva":185552,"/size":0,"/vaddr":6442636496,"@id":"?mark1Coverage@MkMkPosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":356512,"/size":0,"/vaddr":6442807456,"@id":"DdEntry22"}
 {"/rva":57680,"/size":1840,"/vaddr":6442508624,"@id":"ExtTextOutInternalA"}
-{"/rva":561008,"/size":128,"/vaddr":6443011952,"@id":"GdiIsScreenDC"}
+{"/rva":561040,"/size":128,"/vaddr":6443011984,"@id":"GdiIsScreenDC"}
 {"/rva":67712,"/size":84,"/vaddr":6442518656,"@id":"GetGraphicsMode"}
 {"/procedure_size":218,"/rva":330100,"/size":218,"/vaddr":6442781044,"@id":"IsWinPERemoteBootDrive"}
-{"/rva":575060,"/size":284,"/vaddr":6443026004,"@id":"MirrorRgnByWidth"}
+{"/rva":575092,"/size":284,"/vaddr":6443026036,"@id":"MirrorRgnByWidth"}
 {"/rva":348032,"/size":0,"/vaddr":6442798976,"@id":"NtDCompositionCreateConnection"}
 {"/rva":347264,"/size":0,"/vaddr":6442798208,"@id":"NtGdiSetBitmapDimension"}
 {"/rva":343360,"/size":0,"/vaddr":6442794304,"@id":"NtUserDestroyWindow"}

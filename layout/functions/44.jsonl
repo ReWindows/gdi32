@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":187092,"/size":88,"@id":"?AllocMem@otlResourceMgr@@QEAAPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116228,"/size":242,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752736,"/size":544,"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752784,"/size":544,"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650380,"/size":24,"@id":"?ServerToClientPtr@PROXYPORT@@QEAAPEAEPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297232,"/size":64,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185552,"/size":96,"@id":"?coverage@otlAlternateSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9272,"/size":386,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293104,"/size":16,"@id":"CreatePatternBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291552,"/size":16,"@id":"CreateRoundRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566940,"/size":244,"@id":"GetPairKernTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566972,"/size":244,"@id":"GetPairKernTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363040,"/size":32,"@id":"NtGdiSetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368800,"/size":32,"@id":"NtUserGetTouchValidationStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369408,"/size":32,"@id":"NtUserInitTask"}

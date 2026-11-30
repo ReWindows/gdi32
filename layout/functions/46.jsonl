@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":322544,"/size":1008,"@id":"IcmInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348672,"/size":32,"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344064,"/size":32,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548236,"/size":104,"@id":"PlayIntoAMetafile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548268,"/size":104,"@id":"PlayIntoAMetafile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89280,"/size":208,"@id":"ScriptGetFontProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278028,"/size":304,"@id":"bCreateDCA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269424,"/size":96,"@id":"bEnumFonts"}

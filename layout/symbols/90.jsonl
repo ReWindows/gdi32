@@ -5,7 +5,7 @@
 {"/rva":293104,"/size":16,"/vaddr":6442744048,"@id":"CreatePatternBrush"}
 {"/rva":291552,"/size":16,"/vaddr":6442742496,"@id":"CreateRoundRectRgn"}
 {"/procedure_size":177,"/rva":90904,"/size":177,"/vaddr":6442541848,"@id":"FindLangSys"}
-{"/rva":566940,"/size":244,"/vaddr":6443017884,"@id":"GetPairKernTable"}
+{"/rva":566972,"/size":244,"/vaddr":6443017916,"@id":"GetPairKernTable"}
 {"/procedure_size":206,"/rva":27424,"/size":206,"/vaddr":6442478368,"@id":"MemoryBuffer<unsigned short>::Resize"}
 {"/rva":355904,"/size":0,"/vaddr":6442806848,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/rva":363040,"/size":0,"/vaddr":6442813984,"@id":"NtGdiSetDeviceGammaRamp"}

@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":365984,"/size":32,"@id":"NtUserDestroyDCompositionHwndTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369792,"/size":32,"@id":"NtUserInternalClipCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326004,"/size":140,"@id":"RtlStringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729568,"/size":103,"@id":"ag_action_10_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729616,"/size":103,"@id":"ag_action_10_proc"}

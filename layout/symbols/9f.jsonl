@@ -8,7 +8,7 @@
 {"/rva":354272,"/size":0,"/vaddr":6442805216,"@id":"D3DKMTOpenSwapChain"}
 {"/rva":344864,"/size":0,"/vaddr":6442795808,"@id":"GetCharWidthInfo"}
 {"/procedure_size":813,"/rva":56248,"/size":813,"/vaddr":6442507192,"@id":"IndicEngineGsubFontFeatures::SetFontFeature"}
-{"/rva":589776,"/size":1140,"/vaddr":6443040720,"@id":"InitGlPrinting"}
+{"/rva":589808,"/size":1140,"/vaddr":6443040752,"@id":"InitGlPrinting"}
 {"/rva":302776,"/size":128,"/vaddr":6442753720,"@id":"NextBand"}
 {"/rva":351328,"/size":0,"/vaddr":6442802272,"@id":"NtGdiDdAttachSurface"}
 {"/rva":354368,"/size":0,"/vaddr":6442805312,"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName"}

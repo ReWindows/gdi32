@@ -2,7 +2,7 @@
 {"/rva":1287500,"/size":0,"/vaddr":6443738444,"@id":"??_C@_06NCAMLEMG@Lao?5UI?$AA@"}
 {"/rva":184684,"/size":300,"/vaddr":6442635628,"@id":"?BuildCache@@YAJAEAVotlResourceMgr@@JPEAXPEAJPEAK@Z"}
 {"/rva":595892,"/size":28,"/vaddr":6443046836,"@id":"?GetDWordCheckSum@@YAKIPEAK@Z"}
-{"/rva":753856,"/size":608,"/vaddr":6443204800,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":753904,"/size":608,"/vaddr":6443204848,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":673424,"/size":516,"/vaddr":6443124368,"@id":"?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z"}
 {"/rva":14608,"/size":0,"/vaddr":6442465552,"@id":"?Realloc@CStackAllocator@@QEAAPEAXPEAXK@Z"}
 {"/rva":595052,"/size":168,"/vaddr":6443045996,"@id":"?WriteData@EMFSpoolData@@QEAAHPEAXK@Z"}
@@ -13,7 +13,7 @@
 {"/rva":357120,"/size":0,"/vaddr":6442808064,"@id":"DdEntry42"}
 {"/procedure_size":340,"/rva":132592,"/size":340,"/vaddr":6442583536,"@id":"FontHasWesternScript"}
 {"/rva":614312,"/size":140,"/vaddr":6443065256,"@id":"MF_ForceUFIMapping"}
-{"/rva":556820,"/size":232,"/vaddr":6443007764,"@id":"MakeLogPalette"}
+{"/rva":556852,"/size":232,"/vaddr":6443007796,"@id":"MakeLogPalette"}
 {"/rva":349824,"/size":0,"/vaddr":6442800768,"@id":"NtGdiAbortPath"}
 {"/rva":351392,"/size":0,"/vaddr":6442802336,"@id":"NtGdiDdCanCreateD3DBuffer"}
 {"/rva":351552,"/size":0,"/vaddr":6442802496,"@id":"NtGdiDdCreateMoComp"}
@@ -22,10 +22,10 @@
 {"/rva":367968,"/size":0,"/vaddr":6442818912,"@id":"NtUserGetMenuItemRect"}
 {"/rva":373440,"/size":0,"/vaddr":6442824384,"@id":"NtUserShutdownBlockReasonCreate"}
 {"/rva":91300,"/size":284,"/vaddr":6442542244,"@id":"ScriptItemizeSymbolic"}
-{"/rva":572240,"/size":128,"/vaddr":6443023184,"@id":"SetPaletteEntries"}
+{"/rva":572272,"/size":128,"/vaddr":6443023216,"@id":"SetPaletteEntries"}
 {"/rva":111824,"/size":384,"/vaddr":6442562768,"@id":"SetWindowOrgEx"}
 {"/procedure_size":57,"/rva":94424,"/size":57,"/vaddr":6442545368,"@id":"ShapingLibraryInternal::CCacheSlot<HANGUL_FONT_CACHE_DATA,293,65536>::Release"}
-{"/rva":583528,"/size":920,"/vaddr":6443034472,"@id":"WriteFontToSpoolFile"}
+{"/rva":583560,"/size":920,"/vaddr":6443034504,"@id":"WriteFontToSpoolFile"}
 {"/rva":343520,"/size":32,"/vaddr":6442794464,"@id":"ZwGdiDdCanCreateSurface"}
 {"/rva":354240,"/size":32,"/vaddr":6442805184,"@id":"ZwGdiDdDDIOpenResourceFromNtHandle"}
 {"/rva":365536,"/size":32,"/vaddr":6442816480,"@id":"ZwUserCheckProcessSession"}

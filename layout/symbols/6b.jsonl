@@ -1,7 +1,7 @@
 {"/rva":189308,"/size":0,"/vaddr":6442640252,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
 {"/rva":1364840,"/size":0,"/vaddr":6443815784,"@id":"??_C@_1O@LONAIGHB@?$AAS?$AAI?$AAA?$AAM?$AAD?$AAB?$AA?$AA@"}
 {"/rva":593424,"/size":44,"/vaddr":6443044368,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
-{"/rva":724344,"/size":196,"/vaddr":6443175288,"@id":"?CreateDynamicDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@PEBG@Z"}
+{"/rva":724376,"/size":196,"/vaddr":6443175320,"@id":"?CreateDynamicDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@PEBG@Z"}
 {"/rva":94592,"/size":160,"/vaddr":6442545536,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
 {"/rva":350272,"/size":0,"/vaddr":6442801216,"@id":"CLIPOBJ_bEnum"}
 {"/rva":293856,"/size":32,"/vaddr":6442744800,"@id":"CreatePalette"}
@@ -25,6 +25,6 @@
 {"/rva":346240,"/size":32,"/vaddr":6442797184,"@id":"ZwUserEnumDisplayDevices"}
 {"/rva":1449452,"/size":0,"/vaddr":6443900396,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":836744,"/size":0,"/vaddr":6443287688,"@id":"__imp_GetLocalTime"}
-{"/procedure_size":59,"/rva":729888,"/size":59,"/vaddr":6443180832,"@id":"ag_action_2_er_proc"}
+{"/procedure_size":59,"/rva":729936,"/size":59,"/vaddr":6443180880,"@id":"ag_action_2_er_proc"}
 {"/rva":1462712,"/size":0,"/vaddr":6443913656,"@id":"pGdiSharedHandleTable"}
 {"/rva":836144,"/size":0,"/vaddr":6443287088,"@id":"api-ms-win-core-kernel32-legacy-l1-1-1_NULL_THUNK_DATA"}

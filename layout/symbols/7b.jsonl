@@ -18,4 +18,4 @@
 {"/rva":345952,"/size":32,"/vaddr":6442796896,"@id":"ZwUserPaintMenuBar"}
 {"/rva":374336,"/size":32,"/vaddr":6442825280,"@id":"ZwUserWaitForInputIdle"}
 {"/rva":835664,"/size":0,"/vaddr":6443286608,"@id":"__imp_GetSystemMetrics"}
-{"/rva":546988,"/size":132,"/vaddr":6442997932,"@id":"vDeleteLOCALFONT"}
+{"/rva":547020,"/size":132,"/vaddr":6442997964,"@id":"vDeleteLOCALFONT"}

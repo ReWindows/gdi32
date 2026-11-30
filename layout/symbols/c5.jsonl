@@ -7,7 +7,7 @@
 {"/rva":355200,"/size":0,"/vaddr":6442806144,"@id":"D3DKMTReleaseSwapChain"}
 {"/rva":356064,"/size":0,"/vaddr":6442807008,"@id":"D3DKMTUnlock"}
 {"/rva":359200,"/size":0,"/vaddr":6442810144,"@id":"EngPlgBlt"}
-{"/rva":566832,"/size":32,"/vaddr":6443017776,"@id":"GdiConsoleTextOut"}
+{"/rva":566864,"/size":32,"/vaddr":6443017808,"@id":"GdiConsoleTextOut"}
 {"/rva":507664,"/size":244,"/vaddr":6442958608,"@id":"GdiEntry9"}
 {"/rva":623552,"/size":620,"/vaddr":6443074496,"@id":"InternalCreateLocalMetaFile"}
 {"/rva":342720,"/size":0,"/vaddr":6442793664,"@id":"NtUserFillWindow"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":103832,"/size":352,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662288,"/size":2444,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575756,"/size":260,"@id":"ConvertDxArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575788,"/size":260,"@id":"ConvertDxArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359808,"/size":32,"@id":"FONTOBJ_vGetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533292,"/size":1880,"@id":"IcmSetTargetColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618600,"/size":116,"@id":"MF_SelectClipPath"}

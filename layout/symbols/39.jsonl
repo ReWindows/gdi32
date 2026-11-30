@@ -8,8 +8,8 @@
 {"/rva":138864,"/size":0,"/vaddr":6442589808,"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":351104,"/size":0,"/vaddr":6442802048,"@id":"DDCCIGetCapabilitiesStringLength"}
 {"/rva":293008,"/size":24,"/vaddr":6442743952,"@id":"DwmHLSurfCloseCompositorRef"}
-{"/rva":548096,"/size":96,"/vaddr":6442999040,"@id":"GetMetaFileW"}
-{"/rva":553924,"/size":152,"/vaddr":6443004868,"@id":"MF16_RealizePalette"}
+{"/rva":548128,"/size":96,"/vaddr":6442999072,"@id":"GetMetaFileW"}
+{"/rva":553956,"/size":152,"/vaddr":6443004900,"@id":"MF16_RealizePalette"}
 {"/rva":616180,"/size":192,"/vaddr":6443067124,"@id":"MF_InvertPaintRgn"}
 {"/rva":350432,"/size":0,"/vaddr":6442801376,"@id":"NtGdiCheckBitmapBits"}
 {"/rva":353280,"/size":0,"/vaddr":6442804224,"@id":"NtGdiDdDDIGetPresentHistory"}

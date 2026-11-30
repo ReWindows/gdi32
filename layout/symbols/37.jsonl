@@ -1,7 +1,7 @@
-{"/rva":752340,"/size":64,"/vaddr":6443203284,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":752388,"/size":64,"/vaddr":6443203332,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":884016,"/size":0,"/vaddr":6443334960,"@id":"?CommonEngine@@3QBUCOMMON_CALLOUT@@B"}
-{"/rva":811720,"/size":428,"/vaddr":6443262664,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
-{"/rva":726884,"/size":72,"/vaddr":6443177828,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
+{"/rva":811612,"/size":428,"/vaddr":6443262556,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
+{"/rva":727072,"/size":72,"/vaddr":6443178016,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
 {"/rva":45952,"/size":0,"/vaddr":6442496896,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
 {"/rva":253648,"/size":0,"/vaddr":6442704592,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":238160,"/size":0,"/vaddr":6442689104,"@id":"?ShapingGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WJPEAGPEAUSHAPING_CHARPROP@@J6PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
@@ -16,7 +16,7 @@
 {"/rva":367136,"/size":0,"/vaddr":6442818080,"@id":"NtUserGetClipboardViewer"}
 {"/rva":368640,"/size":0,"/vaddr":6442819584,"@id":"NtUserGetRawInputDeviceList"}
 {"/rva":371616,"/size":0,"/vaddr":6442822560,"@id":"NtUserRemoteConnect"}
-{"/rva":591196,"/size":256,"/vaddr":6443042140,"@id":"PrintMfWithGl"}
+{"/rva":591228,"/size":256,"/vaddr":6443042172,"@id":"PrintMfWithGl"}
 {"/procedure_size":209,"/rva":5548,"/size":209,"/vaddr":6442456492,"@id":"ShapingLibraryInternal::CCacheSlot<ARABIC_FONT_CACHE_DATA,278,65536>::Init"}
 {"/rva":348416,"/size":32,"/vaddr":6442799360,"@id":"ZwDCompositionGetChannels"}
 {"/rva":355360,"/size":32,"/vaddr":6442806304,"@id":"ZwGdiDdDDISetContextSchedulingPriority"}

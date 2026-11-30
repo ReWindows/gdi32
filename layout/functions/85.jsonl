@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":183548,"/size":100,"@id":"??0otlAlternateSubTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751760,"/size":468,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751808,"/size":468,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240388,"/size":2018,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56248,"/size":813,"@id":"?SetFontFeature@IndicEngineGsubFontFeatures@@AEAAXAEBUSylAttributes@ShapingLibraryInternal@@PEAGAEAHKPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630800,"/size":576,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636416,"/size":64,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359616,"/size":32,"@id":"FONTOBJ_cGetGlyphs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96240,"/size":32,"@id":"GetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567424,"/size":304,"@id":"NamedEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567456,"/size":304,"@id":"NamedEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369984,"/size":32,"@id":"NtUserIsTouchWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345984,"/size":32,"@id":"NtUserSetKeyboardState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295344,"/size":656,"@id":"ScriptPlace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583392,"/size":136,"@id":"WriteDesignVectorToSpoolFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583424,"/size":136,"@id":"WriteDesignVectorToSpoolFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507908,"/size":332,"@id":"bDdCreateSurfaceObject"}

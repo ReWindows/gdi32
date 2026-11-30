@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":501344,"/size":48,"@id":"DdDestroyD3DBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357504,"/size":32,"@id":"DdEntry56"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505264,"/size":32,"@id":"DvpWaitForVideoPortSync"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573552,"/size":16,"@id":"GdiSetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573584,"/size":16,"@id":"GdiSetPixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313456,"/size":288,"@id":"IcmSaveDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610036,"/size":280,"@id":"MF_ArcChordPie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360256,"/size":32,"@id":"NtGdiGetColorAdjustment"}

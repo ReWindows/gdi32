@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":501424,"/size":64,"@id":"DdDestroySurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351360,"/size":32,"@id":"DdEntry10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283968,"/size":288,"@id":"GdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545600,"/size":112,"@id":"GetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545632,"/size":112,"@id":"GetDCPenColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292688,"/size":188,"@id":"GetEnhMetaFileHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296304,"/size":256,"@id":"LpkUseGDIWidthCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611264,"/size":304,"@id":"MF_CreateColorSpaceA"}

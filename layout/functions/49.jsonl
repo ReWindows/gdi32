@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":365568,"/size":32,"@id":"NtUserCheckWindowThreadDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342272,"/size":32,"@id":"NtUserGetClassName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346592,"/size":32,"@id":"NtUserSetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587332,"/size":144,"@id":"bInitSubsetterFunctionPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587364,"/size":144,"@id":"bInitSubsetterFunctionPointer"}

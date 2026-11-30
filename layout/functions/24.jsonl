@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":328720,"/size":48,"@id":"#ordinal2000"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678124,"/size":1192,"@id":"?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626848,"/size":64,"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678148,"/size":1192,"@id":"?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626752,"/size":64,"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323760,"/size":112,"@id":"?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639920,"/size":512,"@id":"?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491136,"/size":16,"@id":"CombineTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559968,"/size":32,"@id":"CreateHatchBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560000,"/size":32,"@id":"CreateHatchBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354336,"/size":32,"@id":"D3DKMTOpenSyncObjectFromNtHandle2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595676,"/size":108,"@id":"FlushEMFSpoolData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494624,"/size":56,"@id":"GetGlyphOutline"}

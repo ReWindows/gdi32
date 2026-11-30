@@ -1,6 +1,6 @@
 {"/rva":177344,"/size":0,"/vaddr":6442628288,"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z"}
 {"/rva":46788,"/size":0,"/vaddr":6442497732,"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ"}
-{"/rva":739976,"/size":172,"/vaddr":6443190920,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
+{"/rva":740024,"/size":172,"/vaddr":6443190968,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
 {"/rva":351424,"/size":0,"/vaddr":6442802368,"@id":"DdEntry14"}
 {"/rva":292976,"/size":32,"/vaddr":6442743920,"@id":"DwmHLSurfOpenCompositorRef"}
 {"/procedure_size":577,"/rva":249184,"/size":577,"/vaddr":6442700128,"@id":"FindOrCreateSizeCacheUsingRealizationID"}
@@ -14,4 +14,4 @@
 {"/rva":356864,"/size":32,"/vaddr":6442807808,"@id":"ZwGdiDdGetInternalMoCompInfo"}
 {"/rva":357440,"/size":32,"/vaddr":6442808384,"@id":"ZwGdiDdUnlock"}
 {"/rva":340864,"/size":32,"/vaddr":6442791808,"@id":"ZwUserSBGetParms"}
-{"/rva":571996,"/size":100,"/vaddr":6443022940,"@id":"vSAPCallback"}
+{"/rva":572028,"/size":100,"/vaddr":6443022972,"@id":"vSAPCallback"}

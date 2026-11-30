@@ -2,8 +2,8 @@
 {"/rva":1362504,"/size":0,"/vaddr":6443813448,"@id":"??_C@_1CO@HJHPFHGH@?$AA?2?$AAR?$AAP?$AAC?$AA?5?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?2?$AAU?$AAm?$AAp?$AAd?$AAP?$AAr?$AAo?$AAx?$AAy?$AA?$AA@"}
 {"/rva":54456,"/size":0,"/vaddr":6442505400,"@id":"?GetTriggerClass@ShapingLibraryInternal@@YAGPEBUIndicTriggerClassification@1@K@Z"}
 {"/rva":124384,"/size":96,"/vaddr":6442575328,"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":628880,"/size":80,"/vaddr":6443079824,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":629392,"/size":96,"/vaddr":6443080336,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":628784,"/size":80,"/vaddr":6443079728,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":629296,"/size":96,"/vaddr":6443080240,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":323952,"/size":172,"/vaddr":6442774896,"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"}
 {"/rva":352224,"/size":0,"/vaddr":6442803168,"@id":"D3DKMTCreateDevice"}
 {"/rva":501616,"/size":48,"/vaddr":6442952560,"@id":"DdFlipToGDISurface"}

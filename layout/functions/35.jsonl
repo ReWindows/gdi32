@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":364960,"/size":32,"@id":"NtTokenManagerThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367936,"/size":32,"@id":"NtUserGetMenuIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372864,"/size":32,"@id":"NtUserSetProcessRestrictionExemption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575744,"/size":12,"@id":"PtVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732880,"/size":88,"@id":"ag_ra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561392,"/size":32,"@id":"bDIBSectionSelected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575776,"/size":12,"@id":"PtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732928,"/size":88,"@id":"ag_ra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561424,"/size":32,"@id":"bDIBSectionSelected"}

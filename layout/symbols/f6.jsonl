@@ -2,7 +2,7 @@
 {"/rva":292976,"/size":0,"/vaddr":6442743920,"@id":"#ordinal1009"}
 {"/rva":669584,"/size":48,"/vaddr":6443120528,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
 {"/rva":643740,"/size":60,"/vaddr":6443094684,"@id":"?IsBenignSpace@@YA_NG@Z"}
-{"/rva":559632,"/size":80,"/vaddr":6443010576,"@id":"CreateDIBPatternBrush"}
+{"/rva":559664,"/size":80,"/vaddr":6443010608,"@id":"CreateDIBPatternBrush"}
 {"/rva":268656,"/size":48,"/vaddr":6442719600,"@id":"EnumFontFamiliesW"}
 {"/rva":492896,"/size":32,"/vaddr":6442943840,"@id":"GetCharWidthFloatW"}
 {"/rva":349344,"/size":0,"/vaddr":6442800288,"@id":"NtDCompositionSetVisualInputSink"}

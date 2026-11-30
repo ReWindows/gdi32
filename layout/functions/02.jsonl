@@ -5,13 +5,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":185080,"/size":252,"@id":"?getCoverageTable@otlSinglePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264700,"/size":116,"@id":"CreateBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122544,"/size":1216,"@id":"CreateDIBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589028,"/size":192,"@id":"EndGlPrinting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561168,"/size":16,"@id":"GetBitmapDimensionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552668,"/size":204,"@id":"MF16_Escape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589060,"/size":192,"@id":"EndGlPrinting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561200,"/size":16,"@id":"GetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552700,"/size":204,"@id":"MF16_Escape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350848,"/size":32,"@id":"NtGdiCreateRoundRectRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366208,"/size":32,"@id":"NtUserDisplayConfigSetDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373984,"/size":32,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569984,"/size":144,"@id":"SetAbortProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570016,"/size":144,"@id":"SetAbortProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158576,"/size":352,"@id":"SetICMMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338052,"/size":156,"@id":"__GSHandlerCheck_SEH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374688,"/size":15,"@id":"ag_action_2_r_proc"}

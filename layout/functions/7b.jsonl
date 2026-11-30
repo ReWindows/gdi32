@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":348512,"/size":32,"@id":"NtDCompositionGetFrameLegacyTokens"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349760,"/size":32,"@id":"NtDuplicateCompositionInputSink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339808,"/size":32,"@id":"NtUserNotifyWinEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546988,"/size":132,"@id":"vDeleteLOCALFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547020,"/size":132,"@id":"vDeleteLOCALFONT"}

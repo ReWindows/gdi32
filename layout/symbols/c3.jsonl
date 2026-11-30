@@ -6,7 +6,7 @@
 {"/procedure_size":141,"/rva":172672,"/size":141,"/vaddr":6442623616,"@id":"CUspShapingCacheWriter::AllocateCacheSlot"}
 {"/rva":504752,"/size":32,"/vaddr":6442955696,"@id":"DvpGetVideoPortField"}
 {"/rva":593200,"/size":48,"/vaddr":6443044144,"@id":"DwmHLsurfSetPresentFlags"}
-{"/rva":592064,"/size":64,"/vaddr":6443043008,"@id":"EngDeleteSemaphore"}
+{"/rva":592096,"/size":64,"/vaddr":6443043040,"@id":"EngDeleteSemaphore"}
 {"/rva":268928,"/size":84,"/vaddr":6442719872,"@id":"EnumFontFamiliesExW"}
 {"/rva":520996,"/size":76,"/vaddr":6442971940,"@id":"GetFileNameFromPath"}
 {"/procedure_size":56,"/rva":92000,"/size":56,"/vaddr":6442542944,"@id":"HebrewSimpleLoadTbl"}

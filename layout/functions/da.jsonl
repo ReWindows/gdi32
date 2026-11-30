@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":491152,"/size":16,"@id":"GetTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363584,"/size":32,"@id":"NtGdiSwapBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364544,"/size":32,"@id":"NtRIMUpdateInputObserverRegistration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584972,"/size":132,"@id":"bAddUFIandWriteSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585004,"/size":132,"@id":"bAddUFIandWriteSpool"}
