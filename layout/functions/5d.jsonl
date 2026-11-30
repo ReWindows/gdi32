@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":287828,"/size":108,"@id":"?getCoverageTable@otlMultiSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288580,"/size":108,"@id":"?getCoverageTable@otlMultiSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67016,"/size":260,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68392,"/size":211,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341776,"/size":32,"@id":"NtDCompositionSetResourceDeletedNotificationTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342528,"/size":32,"@id":"NtDCompositionSetResourceDeletedNotificationTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133952,"/size":624,"@id":"ScriptStringOut"}
