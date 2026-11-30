@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54076,"/size":308,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25168,"/size":16,"@id":"EngCreateDeviceSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41920,"/size":12,"@id":"GetHFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43328,"/size":12,"@id":"SelectBrushLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34316,"/size":20,"@id":"__imp_load_CopyMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32716,"/size":20,"@id":"__imp_load_DwmHLSurfGetDirtyRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45144,"/size":18,"@id":"__imp_load_SetStretchBltModeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44288,"/size":12,"@id":"bMakePathNameW"}
