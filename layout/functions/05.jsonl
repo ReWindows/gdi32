@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":308520,"/size":164,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25640,"/size":330,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656256,"/size":224,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656272,"/size":224,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241344,"/size":387,"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336416,"/size":16,"@id":"D3DKMTNetDispStopMiracastDisplayDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338832,"/size":16,"@id":"EngCreateDeviceSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273584,"/size":88,"@id":"GetHFONT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134400,"/size":528,"@id":"LpkGetNextWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737312,"/size":352,"@id":"LpkInternalPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737328,"/size":352,"@id":"LpkInternalPSMTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338464,"/size":16,"@id":"NtGdiDvpGetVideoPortInputFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339168,"/size":16,"@id":"NtGdiEnumFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342048,"/size":16,"@id":"NtUserBuildPropList"}

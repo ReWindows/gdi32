@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12316,"/size":140,"@id":"?GetHebrewCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26932,"/size":564,"@id":"?TryAddNextCharToCluster@UniversalCluster@ShapingLibraryInternal@@IEAA_NGKKPEAW4UNIVERSALFSM_STATE@2@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49936,"/size":80,"@id":"?bPlay@MRELLIPSE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722964,"/size":232,"@id":"?searchaddA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722980,"/size":232,"@id":"?searchaddA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541312,"/size":144,"@id":"CreateFontIndirectExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604736,"/size":16,"@id":"GdiCreateLocalEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501104,"/size":416,"@id":"GetICMProfileW"}

@@ -1,7 +1,7 @@
 {"/rva":830008,"/size":0,"/vaddr":6443280952,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc?$AA?$AA@"}
 {"/rva":831760,"/size":0,"/vaddr":6443282704,"@id":"??_C@_1CC@IKDNJDLM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
 {"/rva":93224,"/size":0,"/vaddr":6442544168,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":751076,"/size":92,"/vaddr":6443202020,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":751092,"/size":92,"/vaddr":6443202036,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/rva":877680,"/size":0,"/vaddr":6443328624,"@id":"?byHebrewCharAttribute@ShapingLibraryInternal@@3QBEB"}
 {"/rva":336752,"/size":0,"/vaddr":6442787696,"@id":"D3DKMTPinDirectFlipResources"}
 {"/rva":545712,"/size":16,"/vaddr":6442996656,"@id":"EndPage"}

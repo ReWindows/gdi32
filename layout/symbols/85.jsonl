@@ -1,9 +1,9 @@
 {"/rva":181568,"/size":0,"/vaddr":6442632512,"@id":"??0otlAlternateSubTable@@QEAA@PEBE0@Z"}
-{"/rva":740144,"/size":468,"/vaddr":6443191088,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":740160,"/size":468,"/vaddr":6443191104,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":242564,"/size":0,"/vaddr":6442693508,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":23404,"/size":0,"/vaddr":6442474348,"@id":"?SetFontFeature@IndicEngineGsubFontFeatures@@AEAAXAEBUSylAttributes@ShapingLibraryInternal@@PEAGAEAHKPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
 {"/rva":612112,"/size":576,"/vaddr":6443063056,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":617728,"/size":64,"/vaddr":6443068672,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":617744,"/size":64,"/vaddr":6443068688,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":89,"/rva":291736,"/size":89,"/vaddr":6442742680,"@id":"AutoBuffer<unsigned char,160>::SetSize"}
 {"/rva":339248,"/size":0,"/vaddr":6442790192,"@id":"FONTOBJ_cGetGlyphs"}
 {"/procedure_size":227,"/rva":152016,"/size":227,"/vaddr":6442602960,"@id":"GenericEngineDrawGlyphs"}
@@ -12,7 +12,7 @@
 {"/rva":549024,"/size":304,"/vaddr":6442999968,"@id":"NamedEscape"}
 {"/rva":344400,"/size":0,"/vaddr":6442795344,"@id":"NtUserIsTouchWindow"}
 {"/rva":332464,"/size":0,"/vaddr":6442783408,"@id":"NtUserSetKeyboardState"}
-{"/rva":637600,"/size":640,"/vaddr":6443088544,"@id":"ScriptPlace"}
+{"/rva":637616,"/size":640,"/vaddr":6443088560,"@id":"ScriptPlace"}
 {"/rva":564592,"/size":136,"/vaddr":6443015536,"@id":"WriteDesignVectorToSpoolFile"}
 {"/rva":344624,"/size":16,"/vaddr":6442795568,"@id":"ZwUserMenuItemFromPoint"}
 {"/rva":345360,"/size":16,"/vaddr":6442796304,"@id":"ZwUserSetActiveProcessForMonitor"}

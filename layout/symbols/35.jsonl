@@ -1,7 +1,7 @@
 {"/rva":101988,"/size":0,"/vaddr":6442552932,"@id":"?GetOtlTables@@YAJPEAUHDC__@@PEAPEAUFontDescriptor@@@Z"}
 {"/rva":16696,"/size":0,"/vaddr":6442467640,"@id":"?RecordOutput@UniversalEngineShaper@@IEAAJAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":163856,"/size":48,"/vaddr":6442614800,"@id":"?bPlay@MRENDPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":615200,"/size":96,"/vaddr":6443066144,"@id":"?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":615216,"/size":96,"/vaddr":6443066160,"@id":"?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":320272,"/size":64,"/vaddr":6442771216,"@id":"?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":50516,"/size":0,"/vaddr":6442501460,"@id":"?vFreeMHE@@YAXPEAXK@Z"}
 {"/procedure_size":2798,"/rva":182624,"/size":2798,"/vaddr":6442633568,"@id":"ArabicEngineGetGlyphs"}
@@ -21,5 +21,5 @@
 {"/rva":340272,"/size":16,"/vaddr":6442791216,"@id":"ZwGdiInit"}
 {"/rva":331536,"/size":16,"/vaddr":6442782480,"@id":"ZwUserCloseWindowStation"}
 {"/rva":823560,"/size":0,"/vaddr":6443274504,"@id":"__imp_GetLastError"}
-{"/procedure_size":88,"/rva":720736,"/size":88,"/vaddr":6443171680,"@id":"ag_ra"}
+{"/procedure_size":88,"/rva":720752,"/size":88,"/vaddr":6443171696,"@id":"ag_ra"}
 {"/rva":542992,"/size":32,"/vaddr":6442993936,"@id":"bDIBSectionSelected"}
