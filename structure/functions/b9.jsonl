@@ -1,8 +1,2 @@
-{"@id":"CreateFontIndirectW","symbol_ids":["CreateFontIndirectW"]}
-{"@id":"DDCCISaveCurrentSettings","symbol_ids":["DDCCISaveCurrentSettings","NtGdiDDCCISaveCurrentSettings"]}
-{"@id":"GetPhysicalMonitors","symbol_ids":["GetPhysicalMonitors","NtGdiGetPhysicalMonitors"]}
-{"@id":"NtGdiAddEmbFontToDC","symbol_ids":["NtGdiAddEmbFontToDC"]}
-{"@id":"NtGdiSetColorAdjustment","symbol_ids":["NtGdiSetColorAdjustment"]}
-{"@id":"NtGdiSetUMPDSandboxState","symbol_ids":["NtGdiSetUMPDSandboxState"]}
-{"@id":"__imp_load_GetCurrentPositionEx","symbol_ids":["__imp_load_GetCurrentPositionEx"]}
-{"@id":"__imp_load_NtGdiEngDeletePalette","symbol_ids":["__imp_load_NtGdiEngDeletePalette"]}
+{"@id":"CreateFontIndirectW","symbol_ids":["CreateFontIndirectW","CreateFontIndirectW_Forwarder"]}
+{"@id":"DeleteEnhMetaFile#1","symbol_ids":["DeleteEnhMetaFile"]}

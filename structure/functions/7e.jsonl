@@ -1,12 +1,3 @@
-{"@id":"CopyMetaFileW","symbol_ids":["CopyMetaFileW"]}
-{"@id":"D3DKMTAcquireKeyedMutex2","symbol_ids":["D3DKMTAcquireKeyedMutex2","NtGdiDdDDIAcquireKeyedMutex2"]}
-{"@id":"D3DKMTNetDispStartMiracastDisplayDevice2","symbol_ids":["D3DKMTNetDispStartMiracastDisplayDevice2"]}
-{"@id":"GdiConvertToDevmodeW","symbol_ids":["GdiConvertToDevmodeW"]}
-{"@id":"GetMiterLimit","symbol_ids":["GetMiterLimit"]}
-{"@id":"NtGdiBitBlt","symbol_ids":["NtGdiBitBlt"]}
+{"@id":"GetMetaFileBitsEx#1","symbol_ids":["GetMetaFileBitsEx"]}
+{"@id":"GetTextAlign#1","symbol_ids":["GetTextAlign"]}
 {"@id":"__imp_load_GetPixel","symbol_ids":["__imp_load_GetPixel"]}
-{"@id":"__imp_load_NtGdiArcInternal","symbol_ids":["__imp_load_NtGdiArcInternal"]}
-{"@id":"__imp_load_NtGdiDDCCIGetCapabilitiesStringLength","symbol_ids":["__imp_load_NtGdiDDCCIGetCapabilitiesStringLength"]}
-{"@id":"__imp_load_NtGdiDvpGetVideoPortBandwidth","symbol_ids":["__imp_load_NtGdiDvpGetVideoPortBandwidth"]}
-{"@id":"__imp_load_NtGdiEngMarkBandingSurface","symbol_ids":["__imp_load_NtGdiEngMarkBandingSurface"]}
-{"@id":"__imp_load_NtGdiExtEscape","symbol_ids":["__imp_load_NtGdiExtEscape"]}

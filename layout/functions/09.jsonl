@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33232,"/size":16,"@id":"CreateBitmapFromDxSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75376,"/size":80,"@id":"StartDocA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27408,"/size":32,"@id":"__imp_load_DwmHLSurfCloseCompositorRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31376,"/size":16,"@id":"SetTextAlign#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22240,"/size":64,"@id":"StartDocA"}

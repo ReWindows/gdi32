@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28240,"/size":16,"@id":"AbortDocImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30512,"/size":16,"@id":"D3DKMTSharedPrimaryUnLockNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36640,"/size":16,"@id":"DdEntry49"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40384,"/size":16,"@id":"EudcLoadLinkW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56704,"/size":16,"@id":"NtGdiMoveTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24400,"/size":32,"@id":"__imp_load_GetGlyphOutlineW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25536,"/size":32,"@id":"__imp_load_GetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48224,"/size":32,"@id":"__imp_load_GetTextFaceAliasW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57104,"/size":32,"@id":"__imp_load_NtGdiPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30480,"/size":32,"@id":"__imp_load_GetGlyphOutlineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30672,"/size":32,"@id":"__imp_load_GetTextColor"}

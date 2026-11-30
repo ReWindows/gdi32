@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17184,"/size":48,"@id":"Gdi32DllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44896,"/size":16,"@id":"GdiRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49216,"/size":16,"@id":"NtGdiAddRemoteFontToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50704,"/size":16,"@id":"NtGdiCreatePaletteInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54112,"/size":16,"@id":"NtGdiGetDeviceWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28176,"/size":32,"@id":"__imp_load_GetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31088,"/size":16,"@id":"GetGlyphIndicesW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24032,"/size":32,"@id":"__imp_load_GetClipRgn"}
