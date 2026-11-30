@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":82252,"/size":44,"@id":"??0?$AutoBuffer@G$0BA@@@QEAA@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651484,"/size":1236,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651516,"/size":1236,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109904,"/size":240,"@id":"?FindDataInStaticFile@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746052,"/size":136,"@id":"?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746276,"/size":136,"@id":"?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":826,"@id":"?ShapeKhmerText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612464,"/size":48,"@id":"?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623936,"/size":132,"@id":"?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612496,"/size":48,"@id":"?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623968,"/size":132,"@id":"?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350496,"/size":16,"@id":"D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173832,"/size":72,"@id":"GetEditAnsiConversionCharset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528240,"/size":96,"@id":"GetStretchBltMode"}

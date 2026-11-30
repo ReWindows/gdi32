@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":201104,"/size":88,"@id":"?AllocMem@otlResourceMgr@@QEAAPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119124,"/size":242,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742240,"/size":544,"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742464,"/size":544,"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330896,"/size":64,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187760,"/size":96,"@id":"?coverage@otlAlternateSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195668,"/size":60,"@id":"?featureRecord@otlFeatureListTable@@QEBA?AVotlFeatureRecord@@GPEBE@Z"}

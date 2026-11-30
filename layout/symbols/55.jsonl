@@ -1,9 +1,9 @@
-{"/rva":627232,"/size":864,"/vaddr":6443078176,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/rva":627264,"/size":864,"/vaddr":6443078208,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
 {"/rva":59992,"/size":96,"/vaddr":6442510936,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/rva":1445928,"/size":0,"/vaddr":6443896872,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
-{"/rva":813292,"/size":368,"/vaddr":6443264236,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
+{"/rva":813324,"/size":368,"/vaddr":6443264268,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
 {"/rva":351200,"/size":0,"/vaddr":6442802144,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
-{"/rva":360448,"/size":16,"/vaddr":6442811392,"@id":"EditAdjustCaret"}
+{"/rva":360480,"/size":16,"/vaddr":6442811424,"@id":"EditAdjustCaret"}
 {"/rva":347792,"/size":0,"/vaddr":6442798736,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}
 {"/rva":344240,"/size":0,"/vaddr":6442795184,"@id":"NtGdiAlphaBlend"}
 {"/rva":350960,"/size":0,"/vaddr":6442801904,"@id":"NtGdiDdDDIShareObjects"}

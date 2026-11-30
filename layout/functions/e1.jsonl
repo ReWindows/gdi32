@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":226448,"/size":24,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350976,"/size":16,"@id":"D3DKMTSharedPrimaryLockNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351600,"/size":16,"@id":"DdEntry41"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578380,"/size":64,"@id":"DeleteEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578412,"/size":64,"@id":"DeleteEMFSpoolData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310696,"/size":168,"@id":"DocumentEventEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295488,"/size":16,"@id":"GetClipBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86192,"/size":288,"@id":"GetTextMetricsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588340,"/size":188,"@id":"MF_AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588372,"/size":188,"@id":"MF_AngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359712,"/size":16,"@id":"NtUserSetWindowStationUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345760,"/size":16,"@id":"NtUserTrackMouseEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571432,"/size":156,"@id":"vRemoveUFIEntry"}

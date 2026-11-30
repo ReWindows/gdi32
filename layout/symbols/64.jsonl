@@ -1,5 +1,5 @@
 {"/rva":121980,"/size":268,"/vaddr":6442572924,"@id":"?OutItem@@YAXPEAUITEMISE_STATE@@HW4SCRIPT@@@Z"}
-{"/rva":618688,"/size":64,"/vaddr":6443069632,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":618720,"/size":64,"/vaddr":6443069664,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1446128,"/size":0,"/vaddr":6443897072,"@id":"?fStaticAnalysisBufferIsFree@@3JA"}
 {"/rva":194092,"/size":96,"/vaddr":6442645036,"@id":"?insertAt@otlList@@QEAAXGG@Z"}
 {"/rva":38280,"/size":0,"/vaddr":6442489224,"@id":"?value@otlDeviceTable@@QEBAJG@Z"}
@@ -23,5 +23,5 @@
 {"/rva":359696,"/size":16,"/vaddr":6442810640,"@id":"ZwUserSetWindowShowState"}
 {"/rva":823408,"/size":0,"/vaddr":6443274352,"@id":"__imp_CheckMenuItem"}
 {"/rva":825040,"/size":0,"/vaddr":6443275984,"@id":"__imp_memcpy"}
-{"/rva":739920,"/size":240,"/vaddr":6443190864,"@id":"ftsWordBreak"}
+{"/rva":740144,"/size":240,"/vaddr":6443191088,"@id":"ftsWordBreak"}
 {"/rva":571144,"/size":188,"/vaddr":6443022088,"@id":"pufihAddUFIEntry"}

@@ -1,13 +1,13 @@
 {"/rva":99360,"/size":0,"/vaddr":6442550304,"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z"}
 {"/rva":26124,"/size":0,"/vaddr":6442477068,"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ"}
-{"/rva":728952,"/size":172,"/vaddr":6443179896,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
+{"/rva":729176,"/size":172,"/vaddr":6443180120,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
 {"/rva":348784,"/size":0,"/vaddr":6442799728,"@id":"DdEntry14"}
 {"/rva":297440,"/size":32,"/vaddr":6442748384,"@id":"DwmHLSurfOpenCompositorRef"}
 {"/procedure_size":577,"/rva":258032,"/size":577,"/vaddr":6442708976,"@id":"FindOrCreateSizeCacheUsingRealizationID"}
 {"/rva":142576,"/size":96,"/vaddr":6442593520,"@id":"GetTextAlign"}
 {"/rva":476672,"/size":32,"/vaddr":6442927616,"@id":"GetTextExtentPointI"}
 {"/rva":520096,"/size":2144,"/vaddr":6442971040,"@id":"IcmTranslateDIB"}
-{"/rva":600084,"/size":260,"/vaddr":6443051028,"@id":"MF_PolyDraw"}
+{"/rva":600116,"/size":260,"/vaddr":6443051060,"@id":"MF_PolyDraw"}
 {"/rva":355712,"/size":0,"/vaddr":6442806656,"@id":"NtUserCanBrokerForceForeground"}
 {"/rva":358784,"/size":0,"/vaddr":6442809728,"@id":"NtUserRegisterTouchPadCapable"}
 {"/rva":527056,"/size":20,"/vaddr":6442978000,"@id":"SetICMProfileW"}

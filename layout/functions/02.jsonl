@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":360016,"/size":16,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552608,"/size":144,"@id":"SetAbortProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114784,"/size":368,"@id":"SetICMMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575736,"/size":104,"@id":"UMPDStringPointerFromOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575768,"/size":104,"@id":"UMPDStringPointerFromOffset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342004,"/size":156,"@id":"__GSHandlerCheck_SEH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360400,"/size":15,"@id":"ag_action_2_r_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360432,"/size":15,"@id":"ag_action_2_r_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128204,"/size":148,"@id":"plfCreateLOCALFONT"}

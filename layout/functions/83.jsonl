@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":225904,"/size":32,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716080,"/size":324,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753532,"/size":160,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716280,"/size":324,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753756,"/size":160,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79592,"/size":72,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352480,"/size":16,"@id":"EngDeleteClip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504024,"/size":1048,"@id":"IcmCreateColorSpaceByColorSpace"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344208,"/size":16,"@id":"NtUserGetControlBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359504,"/size":16,"@id":"NtUserSetSysColors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300464,"/size":112,"@id":"ScriptItemize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642384,"/size":208,"@id":"ScriptItemizeOpenType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642416,"/size":208,"@id":"ScriptItemizeOpenType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470160,"/size":144,"@id":"SetLayoutWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553168,"/size":1408,"@id":"StartDocW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554576,"/size":16,"@id":"StartFormPage"}

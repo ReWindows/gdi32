@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":663888,"/size":112,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663920,"/size":112,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75476,"/size":240,"@id":"?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350432,"/size":16,"@id":"D3DKMTPresentMultiPlaneOverlay2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351664,"/size":16,"@id":"DdEntry44"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":471056,"/size":32,"@id":"GetCharABCWidthsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356688,"/size":16,"@id":"NtUserGetDesktopID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359616,"/size":16,"@id":"NtUserSetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640704,"/size":352,"@id":"ScriptGetFontAlternateGlyphs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640736,"/size":352,"@id":"ScriptGetFontAlternateGlyphs"}

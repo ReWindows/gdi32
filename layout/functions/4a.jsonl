@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":809976,"/size":152,"@id":"??0otlContextCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810008,"/size":152,"@id":"??0otlContextCoverageSubTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40220,"/size":144,"@id":"?DeleteGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809668,"/size":60,"@id":"?ligGlyphTable@otlLigCaretListTable@@QEBA?AVotlLigGlyphTable@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723804,"/size":280,"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809700,"/size":60,"@id":"?ligGlyphTable@otlLigCaretListTable@@QEBA?AVotlLigGlyphTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724028,"/size":280,"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349312,"/size":16,"@id":"D3DKMTDestroyAllocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352688,"/size":16,"@id":"EngStretchBltROP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529456,"/size":80,"@id":"GdiIsMetaPrintDC"}

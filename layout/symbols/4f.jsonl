@@ -7,8 +7,8 @@
 {"/rva":199496,"/size":112,"/vaddr":6442650440,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
 {"/rva":1460960,"/size":0,"/vaddr":6443911904,"@id":"?pSpecial@@3PEAEEA"}
 {"/rva":488576,"/size":16,"/vaddr":6442939520,"@id":"AddFontResourceA"}
-{"/rva":624628,"/size":48,"/vaddr":6443075572,"@id":"CreateCompatibleDCAdvanced"}
-{"/rva":596556,"/size":300,"/vaddr":6443047500,"@id":"MF_DoTransparentBlt"}
+{"/rva":624660,"/size":48,"/vaddr":6443075604,"@id":"CreateCompatibleDCAdvanced"}
+{"/rva":596588,"/size":300,"/vaddr":6443047532,"@id":"MF_DoTransparentBlt"}
 {"/rva":343680,"/size":0,"/vaddr":6442794624,"@id":"NtUserGetKeyboardLayoutList"}
 {"/rva":359264,"/size":0,"/vaddr":6442810208,"@id":"NtUserSetImeOwnerWindow"}
 {"/rva":352960,"/size":16,"/vaddr":6442803904,"@id":"ZwGdiFONTOBJ_vGetInfo"}

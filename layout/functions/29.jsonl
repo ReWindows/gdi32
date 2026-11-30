@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":747420,"/size":148,"@id":"?AddUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747644,"/size":148,"@id":"?AddUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169228,"/size":87,"@id":"?CharClassFromCh@@YAFH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288384,"/size":60,"@id":"?DesignToPP@@YAJGGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545760,"/size":368,"@id":"ArcTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532016,"/size":320,"@id":"AttemptWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350752,"/size":16,"@id":"D3DKMTSetContextSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575232,"/size":16,"@id":"EngUnicodeToMultiByteN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575264,"/size":16,"@id":"EngUnicodeToMultiByteN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472144,"/size":192,"@id":"GetCharacterPlacementW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528208,"/size":32,"@id":"GetRelAbs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530916,"/size":56,"@id":"IsDIBBlackAndWhite"}

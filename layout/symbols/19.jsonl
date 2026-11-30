@@ -1,6 +1,6 @@
-{"/rva":741732,"/size":112,"/vaddr":6443192676,"@id":"?OtlErrorToSherr@@YAJJ@Z"}
+{"/rva":741956,"/size":112,"/vaddr":6443192900,"@id":"?OtlErrorToSherr@@YAJJ@Z"}
 {"/rva":1145968,"/size":0,"/vaddr":6443596912,"@id":"?ScriptProperties@@3QBUSCRIPT_PROPERTIES@@B"}
-{"/rva":633332,"/size":28,"/vaddr":6443084276,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
+{"/rva":633364,"/size":28,"/vaddr":6443084308,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
 {"/rva":334528,"/size":80,"/vaddr":6442785472,"@id":"CloseFigure"}
 {"/rva":350800,"/size":0,"/vaddr":6442801744,"@id":"D3DKMTSetDodIndirectSwapchain"}
 {"/rva":574432,"/size":16,"/vaddr":6443025376,"@id":"EngAcquireSemaphore"}

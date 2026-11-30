@@ -1,10 +1,10 @@
 {"/rva":1265928,"/size":0,"/vaddr":6443716872,"@id":"??_C@_06KMDNKNPP@Shruti?$AA@"}
 {"/rva":203088,"/size":208,"/vaddr":6442654032,"@id":"?AssignGlyphTypes@@YAJPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/rva":756712,"/size":272,"/vaddr":6443207656,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":756936,"/size":272,"/vaddr":6443207880,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":26144,"/size":232,"/vaddr":6442477088,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/rva":658240,"/size":128,"/vaddr":6443109184,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
+{"/rva":658272,"/size":128,"/vaddr":6443109216,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/rva":334048,"/size":96,"/vaddr":6442784992,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1344432,"/size":0,"/vaddr":6443795376,"@id":"?s_ThaanaCharClass@@3QBEB"}
+{"/rva":1344944,"/size":0,"/vaddr":6443795888,"@id":"?s_ThaanaCharClass@@3QBEB"}
 {"/rva":350928,"/size":0,"/vaddr":6442801872,"@id":"D3DKMTSetVidPnSourceOwner"}
 {"/rva":529344,"/size":0,"/vaddr":6442980288,"@id":"GdiConvertDC"}
 {"/rva":154392,"/size":376,"/vaddr":6442605336,"@id":"InternalTextOut"}
@@ -15,7 +15,7 @@
 {"/rva":356544,"/size":0,"/vaddr":6442807488,"@id":"NtUserGetCaretPos"}
 {"/rva":357856,"/size":0,"/vaddr":6442808800,"@id":"NtUserInjectKeyboardInput"}
 {"/rva":558016,"/size":208,"/vaddr":6443008960,"@id":"RectInRegion"}
-{"/rva":640672,"/size":32,"/vaddr":6443091616,"@id":"ScriptString_pSize"}
+{"/rva":640704,"/size":32,"/vaddr":6443091648,"@id":"ScriptString_pSize"}
 {"/rva":354096,"/size":16,"/vaddr":6442805040,"@id":"ZwGdiPATHOBJ_vEnumStartClipLines"}
 {"/rva":825000,"/size":0,"/vaddr":6443275944,"@id":"__imp_RtlFreeHeap"}
 {"/rva":824568,"/size":0,"/vaddr":6443275512,"@id":"__imp_TpCallbackSetEventOnCompletion"}
