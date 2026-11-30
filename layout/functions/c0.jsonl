@@ -1,1 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27344,"/size":32,"@id":"__imp_load_GetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28560,"/size":16,"@id":"D3DKMTConfigureSharedResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29200,"/size":16,"@id":"D3DKMTGetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":16,"@id":"D3DKMTMarkDeviceAsError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15248,"/size":288,"@id":"D3DKMTOpenResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38176,"/size":16,"@id":"EngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38464,"/size":16,"@id":"EngCreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42832,"/size":16,"@id":"GdiEntry15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46960,"/size":16,"@id":"GetGlyphIndicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23072,"/size":32,"@id":"__imp_load_GetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33200,"/size":32,"@id":"__imp_load_NtGdiCreateBitmapFromDxSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65200,"/size":32,"@id":"__imp_load_TextOutA"}

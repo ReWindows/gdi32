@@ -1,3 +1,7 @@
-{"@id":"GetTextCharset","symbol_ids":["GetTextCharset","GetTextCharset_Forwarder"]}
-{"@id":"__imp_load_BeginPath","symbol_ids":["__imp_load_BeginPath"]}
+{"@id":"CreateScalableFontResourceWImpl","symbol_ids":["CreateScalableFontResourceWImpl"]}
+{"@id":"GetBrushAttributes","symbol_ids":["GetBrushAttributes"]}
+{"@id":"GetTextCharset","symbol_ids":["GetTextCharset"]}
+{"@id":"IsValidEnhMetaRecord","symbol_ids":["IsValidEnhMetaRecord"]}
+{"@id":"PolyPolyline","symbol_ids":["PolyPolyline"]}
+{"@id":"__imp_load_CreateColorSpaceA","symbol_ids":["__imp_load_CreateColorSpaceA"]}
 {"@id":"__imp_load_GetCharWidthA","symbol_ids":["__imp_load_GetCharWidthA"]}

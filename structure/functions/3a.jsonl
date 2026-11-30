@@ -1,2 +1,12 @@
+{"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceStatus","symbol_ids":["D3DKMTNetDispQueryMiracastDisplayDeviceStatus","NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"]}
+{"@id":"D3DKMTSignalSynchronizationObject2","symbol_ids":["D3DKMTSignalSynchronizationObject2","NtGdiDdDDISignalSynchronizationObject"]}
+{"@id":"DestroyOPMProtectedOutput","symbol_ids":["DestroyOPMProtectedOutput","NtGdiDestroyOPMProtectedOutput"]}
+{"@id":"DestroyPhysicalMonitorInternal","symbol_ids":["DestroyPhysicalMonitorInternal","NtGdiDestroyPhysicalMonitor"]}
+{"@id":"NtGdiSetBoundsRect","symbol_ids":["NtGdiSetBoundsRect"]}
+{"@id":"__imp_load_CreateScalableFontResourceA","symbol_ids":["__imp_load_CreateScalableFontResourceA"]}
+{"@id":"__imp_load_ExtTextOutWImpl","symbol_ids":["__imp_load_ExtTextOutWImpl"]}
 {"@id":"__imp_load_GdiGradientFill","symbol_ids":["__imp_load_GdiGradientFill"]}
+{"@id":"__imp_load_NtGdiDDCCIGetVCPFeature","symbol_ids":["__imp_load_NtGdiDDCCIGetVCPFeature"]}
+{"@id":"__imp_load_NtGdiDvpColorControl","symbol_ids":["__imp_load_NtGdiDvpColorControl"]}
+{"@id":"__imp_load_NtGdiDvpGetVideoPortField","symbol_ids":["__imp_load_NtGdiDvpGetVideoPortField"]}
 {"@id":"__imp_load_PlayEnhMetaFile","symbol_ids":["__imp_load_PlayEnhMetaFile"]}

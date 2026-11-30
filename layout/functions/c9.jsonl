@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26064,"/size":16,"@id":"SelectClipPath#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11216,"/size":80,"@id":"SetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7248,"/size":80,"@id":"SetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31872,"/size":32,"@id":"__imp_load_GetFontRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":16,"@id":"D3DKMTFlushHeapTransitions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12160,"/size":64,"@id":"SetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20464,"/size":12,"@id":"SetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24304,"/size":32,"@id":"__imp_load_GetFontRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62624,"/size":32,"@id":"__imp_load_SetICMProfileA"}

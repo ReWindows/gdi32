@@ -1,2 +1,7 @@
-{"@id":"GetTextMetricsW#1","symbol_ids":["GetTextMetricsW"]}
-{"@id":"SetLayout","symbol_ids":["SetLayout","SetLayout_Forwarder"]}
+{"@id":"GetArcDirection","symbol_ids":["GetArcDirection"]}
+{"@id":"GetMetaFileA","symbol_ids":["GetMetaFileA"]}
+{"@id":"IsValidEnhMetaRecordOffExt","symbol_ids":["IsValidEnhMetaRecordOffExt"]}
+{"@id":"MF_DeleteObject","symbol_ids":["MF_DeleteObject"]}
+{"@id":"PolyTextOutA","symbol_ids":["PolyTextOutA"]}
+{"@id":"SetLayout","symbol_ids":["SetLayout"]}
+{"@id":"__imp_load_NtGdiOffsetClipRgn","symbol_ids":["__imp_load_NtGdiOffsetClipRgn"]}
