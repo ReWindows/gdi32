@@ -1,6 +1,3 @@
-{"/rva":25136,"/size":0,"/vaddr":6442476080,"@id":"DdCreateFullscreenSprite"}
-{"/rva":38560,"/size":12,"/vaddr":6442489504,"@id":"GdiConvertBitmap"}
-{"/rva":28752,"/size":0,"/vaddr":6442479696,"@id":"IsGetBkColorPresent"}
-{"/rva":137434,"/size":0,"/vaddr":6442588378,"@id":"LpkTabbedTextOut"}
-{"/rva":26304,"/size":16,"/vaddr":6442477248,"@id":"SetMagicColors"}
-{"/rva":165024,"/size":0,"/vaddr":6442615968,"@id":"__imp_CreateFontIndirectWImpl"}
+{"/rva":57904,"/size":0,"/vaddr":6442508848,"@id":"IsGetBkColorPresent"}
+{"/rva":19008,"/size":400,"/vaddr":6442469952,"@id":"SetDIBitsToDevice_Forwarder"}
+{"/procedure_size":34,"/rva":64650,"/size":34,"/vaddr":6442515594,"@id":"__DllMainCRTStartup$filt$1"}
