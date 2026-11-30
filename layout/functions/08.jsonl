@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":816964,"/size":264,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816968,"/size":264,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":1982,"@id":"?KhmerEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281460,"/size":318,"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637288,"/size":184,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":279328,"/size":16,"@id":"GdiGetBitmapBitsSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341680,"/size":16,"@id":"NtGdiExtFloodFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342320,"/size":16,"@id":"NtGdiGetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529040,"/size":112,"@id":"ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529008,"/size":112,"@id":"ResizePalette"}

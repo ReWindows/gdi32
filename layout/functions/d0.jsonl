@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":827096,"/size":268,"@id":"??0otlChainClassRuleTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826444,"/size":268,"@id":"??0otlChainClassRuleTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609540,"/size":64,"@id":"??4BitmapInfoPtr@@QEAAAEAV0@AEAV0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656484,"/size":176,"@id":"?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636884,"/size":128,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":589380,"/size":156,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45220,"/size":1096,"@id":"CommonEnumMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339680,"/size":16,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545648,"/size":128,"@id":"GdiGetPageCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545616,"/size":128,"@id":"GdiGetPageCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46316,"/size":240,"@id":"GetEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290528,"/size":12,"@id":"GetRandomRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520120,"/size":228,"@id":"MF16_DrawRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520088,"/size":228,"@id":"MF16_DrawRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342848,"/size":16,"@id":"NtGdiMonoBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344368,"/size":16,"@id":"NtUnBindCompositionSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346896,"/size":16,"@id":"NtUserLayoutCompleted"}

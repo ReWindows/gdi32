@@ -7,7 +7,7 @@
 {"/rva":483580,"/size":660,"/vaddr":6442934524,"@id":"CreateColorSpaceInternalW"}
 {"/rva":339120,"/size":0,"/vaddr":6442790064,"@id":"D3DKMTOpenSynchronizationObject"}
 {"/rva":339376,"/size":0,"/vaddr":6442790320,"@id":"D3DKMTQueryResourceInfoFromNtHandle"}
-{"/rva":521432,"/size":172,"/vaddr":6442972376,"@id":"MF16_PolyTextOut"}
+{"/rva":521400,"/size":172,"/vaddr":6442972344,"@id":"MF16_PolyTextOut"}
 {"/rva":337056,"/size":0,"/vaddr":6442788000,"@id":"NtGdiCLIPOBJ_bEnum"}
 {"/rva":340512,"/size":0,"/vaddr":6442791456,"@id":"NtGdiDdReleaseDC"}
 {"/rva":341136,"/size":0,"/vaddr":6442792080,"@id":"NtGdiEndPage"}
@@ -20,6 +20,6 @@
 {"/rva":346880,"/size":16,"/vaddr":6442797824,"@id":"ZwUserIsWindowBroadcastingDpiToChildren"}
 {"/rva":347424,"/size":16,"/vaddr":6442798368,"@id":"ZwUserRegisterDManipHook"}
 {"/rva":832872,"/size":0,"/vaddr":6443283816,"@id":"__imp_LdrFindResourceEx_U"}
-{"/rva":554424,"/size":316,"/vaddr":6443005368,"@id":"bGetDistGlyphIndices"}
-{"/rva":1264336,"/size":0,"/vaddr":6443715280,"@id":"charsets"}
+{"/rva":554392,"/size":316,"/vaddr":6443005336,"@id":"bGetDistGlyphIndices"}
+{"/rva":1264240,"/size":0,"/vaddr":6443715184,"@id":"charsets"}
 {"/rva":1458192,"/size":0,"/vaddr":6443909136,"@id":"fpInstallColorProfileW"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":464288,"/size":48,"@id":"DdCanCreateSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94984,"/size":152,"@id":"EnumFontsInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163456,"/size":880,"@id":"ExtSelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512528,"/size":112,"@id":"GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512496,"/size":112,"@id":"GetDCBrushColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344416,"/size":16,"@id":"NtUserAddClipboardFormatListener"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344672,"/size":16,"@id":"NtUserChildWindowFromPointEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331696,"/size":16,"@id":"NtUserSetWindowPos"}

@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":146736,"/size":224,"@id":"SaveDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164336,"/size":96,"@id":"SetMetaRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512364,"/size":36,"@id":"ULongLongAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577232,"/size":64,"@id":"ValidateDevModeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577200,"/size":64,"@id":"ValidateDevModeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463240,"/size":68,"@id":"bSetUpUnicodeString"}

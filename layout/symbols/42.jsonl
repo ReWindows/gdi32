@@ -2,8 +2,8 @@
 {"/rva":115412,"/size":0,"/vaddr":6442566356,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
 {"/rva":589136,"/size":244,"/vaddr":6443040080,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
 {"/rva":340608,"/size":0,"/vaddr":6442791552,"@id":"DdEntry52"}
-{"/rva":735248,"/size":1072,"/vaddr":6443186192,"@id":"EditMoveSelection"}
-{"/rva":528832,"/size":32,"/vaddr":6442979776,"@id":"GdiSetLastError"}
+{"/rva":735424,"/size":1072,"/vaddr":6443186368,"@id":"EditMoveSelection"}
+{"/rva":528800,"/size":32,"/vaddr":6442979744,"@id":"GdiSetLastError"}
 {"/rva":341920,"/size":0,"/vaddr":6442792864,"@id":"GetCOPPCompatibleOPMInformation"}
 {"/rva":335808,"/size":0,"/vaddr":6442786752,"@id":"NtDCompositionBeginFrame"}
 {"/rva":336224,"/size":0,"/vaddr":6442787168,"@id":"NtDCompositionOpenSharedResourceHandle"}
@@ -22,6 +22,6 @@
 {"/rva":343664,"/size":16,"/vaddr":6442794608,"@id":"ZwGdiSwapBuffers"}
 {"/rva":331600,"/size":16,"/vaddr":6442782544,"@id":"ZwUserCallNextHookEx"}
 {"/rva":344944,"/size":16,"/vaddr":6442795888,"@id":"ZwUserDiscardPointerFrameMessages"}
-{"/rva":1446548,"/size":0,"/vaddr":6443897492,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
+{"/rva":1446420,"/size":0,"/vaddr":6443897364,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
 {"/rva":832968,"/size":0,"/vaddr":6443283912,"@id":"__imp_RtlAllocateHeap"}
 {"/rva":1458168,"/size":0,"/vaddr":6443909112,"@id":"fpTranslateBitmapBits"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":94032,"/size":776,"@id":"?AllocateCMAPtables@@YAJPEAUFACE_CACHE@@PEAE1PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324608,"/size":224,"@id":"?DisplaySelections@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718688,"/size":88,"@id":"?GetFSMPutOutRec@@YAKPEAUPUTOUTINFO_Structtag@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718968,"/size":88,"@id":"?GetFSMPutOutRec@@YAKPEAUPUTOUTINFO_Structtag@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671168,"/size":416,"@id":"?HebrewPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580504,"/size":84,"@id":"?IsEmbeddedMetaFile@@YAJQEAVMF@@QEAUtagENHMETAHEADER@@PEAPEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615024,"/size":112,"@id":"?bPlay@MRCHORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343152,"/size":16,"@id":"NtGdiRoundRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345056,"/size":16,"@id":"NtUserDrawAnimatedRects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332832,"/size":16,"@id":"NtUserGetObjectInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558860,"/size":293,"@id":"RenderGlBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558828,"/size":293,"@id":"RenderGlBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511360,"/size":304,"@id":"SetICMProfileInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160704,"/size":756,"@id":"bBatchTextOut"}

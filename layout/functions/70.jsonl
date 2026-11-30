@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":102720,"/size":59,"@id":"??_GCUspShapingCacheWriterBuffer@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823992,"/size":32,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824320,"/size":236,"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAJJPEBEPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823340,"/size":32,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823668,"/size":236,"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAJJPEBEPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58176,"/size":32,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337648,"/size":16,"@id":"DdEntry17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736384,"/size":688,"@id":"EditProcessMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736560,"/size":688,"@id":"EditProcessMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54872,"/size":216,"@id":"MF_EllipseRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343888,"/size":16,"@id":"NtNotifyPresentToCompositionSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347520,"/size":16,"@id":"NtUserRegisterPointerInputTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550576,"/size":40,"@id":"ReAllocCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550544,"/size":40,"@id":"ReAllocCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150400,"/size":296,"@id":"UspFreeMem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80556,"/size":176,"@id":"bComputeCharWidths"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84112,"/size":112,"@id":"vTextMetricWToTextMetricStrict"}

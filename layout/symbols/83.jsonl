@@ -1,7 +1,7 @@
 {"/rva":874720,"/size":0,"/vaddr":6443325664,"@id":"??_C@_1JG@FGNCOCGP@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
 {"/rva":223632,"/size":32,"/vaddr":6442674576,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
-{"/rva":718948,"/size":324,"/vaddr":6443169892,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
-{"/rva":756460,"/size":160,"/vaddr":6443207404,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
+{"/rva":719228,"/size":324,"/vaddr":6443170172,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
+{"/rva":756636,"/size":160,"/vaddr":6443207580,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
 {"/rva":1459824,"/size":0,"/vaddr":6443910768,"@id":"?grStaticBuffers@@3PAPEAXA"}
 {"/rva":77224,"/size":72,"/vaddr":6442528168,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/rva":341328,"/size":0,"/vaddr":6442792272,"@id":"EngDeleteClip"}
@@ -16,8 +16,8 @@
 {"/rva":645376,"/size":208,"/vaddr":6443096320,"@id":"ScriptItemizeOpenType"}
 {"/rva":454432,"/size":144,"/vaddr":6442905376,"@id":"SetLayoutWidth"}
 {"/rva":343472,"/size":0,"/vaddr":6442794416,"@id":"SetOPMSigningKeyAndSequenceNumbers"}
-{"/rva":538016,"/size":1408,"/vaddr":6442988960,"@id":"StartDocW"}
-{"/rva":539424,"/size":16,"/vaddr":6442990368,"@id":"StartFormPage"}
+{"/rva":537984,"/size":1408,"/vaddr":6442988928,"@id":"StartDocW"}
+{"/rva":539392,"/size":16,"/vaddr":6442990336,"@id":"StartFormPage"}
 {"/rva":337216,"/size":16,"/vaddr":6442788160,"@id":"ZwGdiConvertMetafileRect"}
 {"/rva":333808,"/size":16,"/vaddr":6442784752,"@id":"ZwUserGetAtomName"}
 {"/rva":345504,"/size":16,"/vaddr":6442796448,"@id":"ZwUserGetCursorInfo"}
@@ -25,4 +25,4 @@
 {"/rva":349120,"/size":16,"/vaddr":6442800064,"@id":"ZwUserSetClassLongPtr"}
 {"/rva":831800,"/size":0,"/vaddr":6443282744,"@id":"__imp_DeleteFileW"}
 {"/rva":832112,"/size":0,"/vaddr":6443283056,"@id":"__imp_GetProcAddress"}
-{"/rva":555816,"/size":176,"/vaddr":6443006760,"@id":"bWriteUFItoDC"}
+{"/rva":555784,"/size":176,"/vaddr":6443006728,"@id":"bWriteUFItoDC"}

@@ -7,13 +7,13 @@
 {"/rva":341296,"/size":0,"/vaddr":6442792240,"@id":"EngCreateDeviceSurface"}
 {"/rva":278176,"/size":88,"/vaddr":6442729120,"@id":"GetHFONT"}
 {"/rva":139232,"/size":528,"/vaddr":6442590176,"@id":"LpkGetNextWord"}
-{"/rva":741296,"/size":352,"/vaddr":6443192240,"@id":"LpkInternalPSMTextOut"}
+{"/rva":741472,"/size":352,"/vaddr":6443192416,"@id":"LpkInternalPSMTextOut"}
 {"/rva":337792,"/size":0,"/vaddr":6442788736,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/rva":340928,"/size":0,"/vaddr":6442791872,"@id":"NtGdiDvpGetVideoPortInputFormats"}
 {"/rva":341632,"/size":0,"/vaddr":6442792576,"@id":"NtGdiEnumFonts"}
 {"/rva":344512,"/size":0,"/vaddr":6442795456,"@id":"NtUserBuildPropList"}
 {"/rva":348800,"/size":0,"/vaddr":6442799744,"@id":"NtUserUnlockWindowStation"}
-{"/rva":514448,"/size":0,"/vaddr":6442965392,"@id":"SelectBrushLocal"}
+{"/rva":514416,"/size":0,"/vaddr":6442965360,"@id":"SelectBrushLocal"}
 {"/rva":303588,"/size":300,"/vaddr":6442754532,"@id":"UnloadUserModePrinterDriver"}
 {"/rva":338896,"/size":16,"/vaddr":6442789840,"@id":"ZwGdiDdDDINetDispStopSessions"}
 {"/rva":340208,"/size":16,"/vaddr":6442791152,"@id":"ZwGdiDdFlipToGDISurface"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":717952,"/size":432,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794380,"/size":28,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718304,"/size":432,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794556,"/size":28,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338944,"/size":16,"@id":"D3DKMTOpenAdapterFromHdc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548084,"/size":944,"@id":"MFP_StartDocW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548052,"/size":944,"@id":"MFP_StartDocW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335968,"/size":16,"@id":"NtDCompositionCurrentBatchId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334048,"/size":16,"@id":"NtGdiCreateSolidBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344320,"/size":16,"@id":"NtTokenManagerGetOutOfFrameDirectFlipSurfaceUpdates"}

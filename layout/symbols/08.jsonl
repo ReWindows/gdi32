@@ -1,4 +1,4 @@
-{"/rva":816964,"/size":264,"/vaddr":6443267908,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":816968,"/size":264,"/vaddr":6443267912,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"?KhmerEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":281460,"/size":0,"/vaddr":6442732404,"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
 {"/rva":637288,"/size":184,"/vaddr":6443088232,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
@@ -10,7 +10,7 @@
 {"/rva":339984,"/size":0,"/vaddr":6442790928,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
 {"/rva":341680,"/size":0,"/vaddr":6442792624,"@id":"NtGdiExtFloodFill"}
 {"/rva":342320,"/size":0,"/vaddr":6442793264,"@id":"NtGdiGetLinkedUFIs"}
-{"/rva":529040,"/size":112,"/vaddr":6442979984,"@id":"ResizePalette"}
+{"/rva":529008,"/size":112,"/vaddr":6442979952,"@id":"ResizePalette"}
 {"/procedure_size":360,"/rva":283416,"/size":360,"/vaddr":6442734360,"@id":"ScriptAnalyzeCluster"}
 {"/rva":336816,"/size":16,"/vaddr":6442787760,"@id":"ZwGdiAbortDoc"}
 {"/rva":333552,"/size":16,"/vaddr":6442784496,"@id":"ZwGdiExcludeClipRect"}

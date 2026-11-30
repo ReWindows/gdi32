@@ -1,9 +1,9 @@
 {"/rva":35480,"/size":64,"/vaddr":6442486424,"@id":"??0otlMarkArray@@QEAA@PEBE0@Z"}
-{"/rva":1329688,"/size":0,"/vaddr":6443780632,"@id":"??_7CUspShapingFont@@6B@"}
+{"/rva":1329592,"/size":0,"/vaddr":6443780536,"@id":"??_7CUspShapingFont@@6B@"}
 {"/rva":35824,"/size":0,"/vaddr":6442486768,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
-{"/rva":744832,"/size":272,"/vaddr":6443195776,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":745008,"/size":272,"/vaddr":6443195952,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":74740,"/size":108,"/vaddr":6442525684,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/rva":743748,"/size":380,"/vaddr":6443194692,"@id":"?RotateGlyphClustersSideways@@YAX_NJJPEBGPEAJPEBJ33PEAUSHAPING_GLYPHOFFSET@@J@Z"}
+{"/rva":743924,"/size":380,"/vaddr":6443194868,"@id":"?RotateGlyphClustersSideways@@YAX_NJJPEBGPEAJPEBJ33PEAUSHAPING_GLYPHOFFSET@@J@Z"}
 {"/rva":265328,"/size":432,"/vaddr":6442716272,"@id":"D3DKMTCreateAllocation"}
 {"/rva":338112,"/size":0,"/vaddr":6442789056,"@id":"D3DKMTCreatePagingQueue"}
 {"/rva":339072,"/size":0,"/vaddr":6442790016,"@id":"D3DKMTOpenSyncObjectFromNtHandle"}
@@ -12,7 +12,7 @@
 {"/rva":342416,"/size":0,"/vaddr":6442793360,"@id":"NtGdiGetObjectBitmapHandle"}
 {"/rva":331552,"/size":0,"/vaddr":6442782496,"@id":"NtUserKillTimer"}
 {"/rva":347936,"/size":0,"/vaddr":6442798880,"@id":"NtUserSetCoreWindow"}
-{"/rva":528896,"/size":128,"/vaddr":6442979840,"@id":"ResetDCA"}
+{"/rva":528864,"/size":128,"/vaddr":6442979808,"@id":"ResetDCA"}
 {"/rva":337024,"/size":16,"/vaddr":6442787968,"@id":"ZwGdiBRUSHOBJ_ulGetBrushColor"}
 {"/rva":341392,"/size":16,"/vaddr":6442792336,"@id":"ZwGdiEngEraseSurface"}
 {"/rva":342528,"/size":16,"/vaddr":6442793472,"@id":"ZwGdiGetSpoolMessage"}

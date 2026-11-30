@@ -1,9 +1,9 @@
-{"/rva":747568,"/size":864,"/vaddr":6443198512,"@id":"?ArabicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
-{"/rva":611824,"/size":96,"/vaddr":6443062768,"@id":"?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":747744,"/size":864,"/vaddr":6443198688,"@id":"?ArabicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":611728,"/size":96,"/vaddr":6443062672,"@id":"?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":621280,"/size":64,"/vaddr":6443072224,"@id":"?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":121776,"/size":80,"/vaddr":6442572720,"@id":"?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1454144,"/size":0,"/vaddr":6443905088,"@id":"?gSurrogateLocalizedNameXlateTable@@3PEA_WEA"}
-{"/rva":1288736,"/size":0,"/vaddr":6443739680,"@id":"?s_HebrewCharClass@ShapingLibraryInternal@@3QBEB"}
+{"/rva":1288640,"/size":0,"/vaddr":6443739584,"@id":"?s_HebrewCharClass@ShapingLibraryInternal@@3QBEB"}
 {"/rva":626260,"/size":108,"/vaddr":6443077204,"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
 {"/rva":338752,"/size":0,"/vaddr":6442789696,"@id":"D3DKMTMakeResident"}
 {"/rva":464112,"/size":80,"/vaddr":6442915056,"@id":"DdBeginMoCompFrame"}
@@ -12,10 +12,10 @@
 {"/rva":344064,"/size":0,"/vaddr":6442795008,"@id":"NtQueryCompositionSurfaceStatistics"}
 {"/rva":344992,"/size":0,"/vaddr":6442795936,"@id":"NtUserDoSoundConnect"}
 {"/rva":347200,"/size":0,"/vaddr":6442798144,"@id":"NtUserPaintMonitor"}
-{"/rva":576432,"/size":64,"/vaddr":6443027376,"@id":"PointerFromOffsetHelper"}
+{"/rva":576400,"/size":64,"/vaddr":6443027344,"@id":"PointerFromOffsetHelper"}
 {"/rva":334224,"/size":16,"/vaddr":6442785168,"@id":"ZwGdiDdCreateSurfaceObject"}
 {"/rva":338960,"/size":16,"/vaddr":6442789904,"@id":"ZwGdiDdDDIOpenAdapterFromLuid"}
 {"/rva":341216,"/size":16,"/vaddr":6442792160,"@id":"ZwGdiEngComputeGlyphSet"}
 {"/rva":333600,"/size":16,"/vaddr":6442784544,"@id":"ZwUserDestroyCursor"}
 {"/rva":348224,"/size":16,"/vaddr":6442799168,"@id":"ZwUserSetMenuFlagRtoL"}
-{"/rva":556180,"/size":100,"/vaddr":6443007124,"@id":"pufihFindUFIEntry"}
+{"/rva":556148,"/size":100,"/vaddr":6443007092,"@id":"pufihFindUFIEntry"}

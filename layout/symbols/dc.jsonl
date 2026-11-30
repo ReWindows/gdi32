@@ -21,6 +21,6 @@
 {"/rva":340784,"/size":16,"/vaddr":6442791728,"@id":"ZwGdiDvpCanCreateVideoPort"}
 {"/rva":335264,"/size":16,"/vaddr":6442786208,"@id":"ZwUserSetWinEventHook"}
 {"/rva":334096,"/size":16,"/vaddr":6442785040,"@id":"ZwUserUnregisterClass"}
-{"/procedure_size":409,"/rva":724168,"/size":409,"/vaddr":6443175112,"@id":"ag_error_resynch"}
-{"/rva":1264208,"/size":0,"/vaddr":6443715152,"@id":"fs"}
+{"/procedure_size":409,"/rva":724344,"/size":409,"/vaddr":6443175288,"@id":"ag_error_resynch"}
+{"/rva":1264112,"/size":0,"/vaddr":6443715056,"@id":"fs"}
 {"/rva":161460,"/size":84,"/vaddr":6442612404,"@id":"pldcGet"}

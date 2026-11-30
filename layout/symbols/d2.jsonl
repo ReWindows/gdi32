@@ -5,7 +5,7 @@
 {"/rva":1468960,"/size":0,"/vaddr":6443919904,"@id":"?gfMemoryInitFailed@@3HA"}
 {"/rva":473280,"/size":80,"/vaddr":6442924224,"@id":"AddFontMemResourceEx"}
 {"/rva":338048,"/size":0,"/vaddr":6442788992,"@id":"D3DKMTCreateKeyedMutex"}
-{"/rva":559776,"/size":64,"/vaddr":6443010720,"@id":"EngGetPrinterDataFileName"}
+{"/rva":559744,"/size":64,"/vaddr":6443010688,"@id":"EngGetPrinterDataFileName"}
 {"/rva":337776,"/size":0,"/vaddr":6442788720,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":338864,"/size":0,"/vaddr":6442789808,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDeviceEx"}
 {"/rva":339328,"/size":0,"/vaddr":6442790272,"@id":"NtGdiDdDDIQueryClockCalibration"}
@@ -21,6 +21,6 @@
 {"/rva":343968,"/size":16,"/vaddr":6442794912,"@id":"ZwQueryCompositionInputQueueAndTransform"}
 {"/rva":335440,"/size":16,"/vaddr":6442786384,"@id":"ZwUserCountClipboardFormats"}
 {"/rva":345360,"/size":16,"/vaddr":6442796304,"@id":"ZwUserGetAutoRotationState"}
-{"/rva":1446688,"/size":0,"/vaddr":6443897632,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
+{"/rva":1446560,"/size":0,"/vaddr":6443897504,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
 {"/rva":832160,"/size":0,"/vaddr":6443283104,"@id":"__imp_IsValidLocale"}
 {"/rva":832936,"/size":0,"/vaddr":6443283880,"@id":"__imp_NtSecureConnectPort"}

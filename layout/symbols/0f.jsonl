@@ -1,4 +1,4 @@
-{"/rva":1343240,"/size":0,"/vaddr":6443794184,"@id":"??_C@_1BO@OLGEDDBH@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA?$AA@"}
+{"/rva":1343144,"/size":0,"/vaddr":6443794088,"@id":"??_C@_1BO@OLGEDDBH@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA?$AA@"}
 {"/rva":658000,"/size":500,"/vaddr":6443108944,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":139876,"/size":0,"/vaddr":6442590820,"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z"}
 {"/rva":316752,"/size":60,"/vaddr":6442767696,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -11,12 +11,12 @@
 {"/rva":344864,"/size":0,"/vaddr":6442795808,"@id":"NtUserDestroyDCompositionHwndTarget"}
 {"/rva":346768,"/size":0,"/vaddr":6442797712,"@id":"NtUserInternalClipCursor"}
 {"/rva":478784,"/size":128,"/vaddr":6442929728,"@id":"RtlStringCchCopyW"}
-{"/rva":512400,"/size":0,"/vaddr":6442963344,"@id":"UpdateICMRegKeyA"}
+{"/rva":577312,"/size":0,"/vaddr":6443028256,"@id":"UpdateICMRegKeyA"}
 {"/rva":339872,"/size":16,"/vaddr":6442790816,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/rva":340416,"/size":16,"/vaddr":6442791360,"@id":"ZwGdiDdLock"}
 {"/rva":340720,"/size":16,"/vaddr":6442791664,"@id":"ZwGdiDestroyPhysicalMonitor"}
 {"/rva":344848,"/size":16,"/vaddr":6442795792,"@id":"ZwUserDelegateInput"}
 {"/rva":347712,"/size":16,"/vaddr":6442798656,"@id":"ZwUserRemoteRedrawScreen"}
-{"/procedure_size":103,"/rva":721408,"/size":103,"/vaddr":6443172352,"@id":"ag_action_10_proc"}
+{"/procedure_size":103,"/rva":721584,"/size":103,"/vaddr":6443172528,"@id":"ag_action_10_proc"}
 {"/rva":1458208,"/size":0,"/vaddr":6443909152,"@id":"fpEnumColorProfilesW"}
-{"/rva":1264176,"/size":0,"/vaddr":6443715120,"@id":"gCacheHandleOffsets"}
+{"/rva":1264080,"/size":0,"/vaddr":6443715024,"@id":"gCacheHandleOffsets"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":103192,"/size":202,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248304,"/size":988,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622784,"/size":64,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518288,"/size":144,"@id":"CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518256,"/size":144,"@id":"CreateMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345216,"/size":16,"@id":"NtUserEnableIAMAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346160,"/size":16,"@id":"NtUserGetRawInputData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331712,"/size":16,"@id":"NtUserShowCaret"}

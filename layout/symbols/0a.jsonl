@@ -1,7 +1,7 @@
 {"/rva":298248,"/size":88,"/vaddr":6442749192,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
 {"/rva":577464,"/size":152,"/vaddr":6443028408,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
-{"/rva":610672,"/size":144,"/vaddr":6443061616,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":823244,"/size":172,"/vaddr":6443274188,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/rva":610576,"/size":144,"/vaddr":6443061520,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":822592,"/size":172,"/vaddr":6443273536,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":338512,"/size":0,"/vaddr":6442789456,"@id":"D3DKMTGetMultisampleMethodList"}
 {"/rva":339456,"/size":0,"/vaddr":6442790400,"@id":"D3DKMTReclaimAllocations2"}
 {"/rva":605812,"/size":204,"/vaddr":6443056756,"@id":"MF_SetPixelV"}

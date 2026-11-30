@@ -1,8 +1,8 @@
-{"/rva":807916,"/size":232,"/vaddr":6443258860,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/rva":743392,"/size":356,"/vaddr":6443194336,"@id":"?RotateGlyphClusterSideways@@YAX_NJJPEAJPEBJ22PEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":807896,"/size":232,"/vaddr":6443258840,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":743568,"/size":356,"/vaddr":6443194512,"@id":"?RotateGlyphClusterSideways@@YAX_NJJPEAJPEBJ22PEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":260240,"/size":0,"/vaddr":6442711184,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/rva":176524,"/size":0,"/vaddr":6442627468,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/rva":529888,"/size":288,"/vaddr":6442980832,"@id":"AngleArc"}
+{"/rva":529856,"/size":288,"/vaddr":6442980800,"@id":"AngleArc"}
 {"/rva":339312,"/size":0,"/vaddr":6442790256,"@id":"D3DKMTQueryAllocationResidency"}
 {"/rva":607904,"/size":16,"/vaddr":6443058848,"@id":"GdiCreateLocalMetaFilePict"}
 {"/rva":341424,"/size":0,"/vaddr":6442792368,"@id":"NtGdiEngGradientFill"}
@@ -17,5 +17,5 @@
 {"/rva":346048,"/size":16,"/vaddr":6442796992,"@id":"ZwUserGetPointerType"}
 {"/rva":831840,"/size":0,"/vaddr":6443282784,"@id":"__imp_GetFullPathNameW"}
 {"/rva":832248,"/size":0,"/vaddr":6443283192,"@id":"__imp_MapViewOfFile"}
-{"/rva":1329552,"/size":0,"/vaddr":6443780496,"@id":"__xmm@3f0000003f0000003f0000003f000000"}
+{"/rva":1329456,"/size":0,"/vaddr":6443780400,"@id":"__xmm@3f0000003f0000003f0000003f000000"}
 {"/rva":832000,"/size":0,"/vaddr":6443282944,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

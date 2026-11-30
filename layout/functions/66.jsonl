@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":331648,"/size":16,"@id":"NtUserCallHwndLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346448,"/size":16,"@id":"NtUserHandleDelegatedInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264992,"/size":200,"@id":"SetRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553656,"/size":768,"@id":"bDoFontSubset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553624,"/size":768,"@id":"bDoFontSubset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46556,"/size":100,"@id":"bValidExtent"}

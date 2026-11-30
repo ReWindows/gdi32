@@ -6,7 +6,7 @@
 {"/rva":125104,"/size":176,"/vaddr":6442576048,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":338960,"/size":0,"/vaddr":6442789904,"@id":"D3DKMTOpenAdapterFromLuid"}
 {"/rva":313840,"/size":136,"/vaddr":6442764784,"@id":"GdiGetDevmodeForPage"}
-{"/rva":541052,"/size":84,"/vaddr":6442991996,"@id":"GetAPI"}
+{"/rva":541020,"/size":84,"/vaddr":6442991964,"@id":"GetAPI"}
 {"/rva":335712,"/size":0,"/vaddr":6442786656,"@id":"NtCompositionInputThread"}
 {"/rva":335904,"/size":0,"/vaddr":6442786848,"@id":"NtDCompositionCreateChannel"}
 {"/rva":335536,"/size":0,"/vaddr":6442786480,"@id":"NtUserPaintDesktop"}

@@ -1,12 +1,12 @@
 {"/rva":89236,"/size":0,"/vaddr":6442540180,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/rva":1376944,"/size":0,"/vaddr":6443827888,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
+{"/rva":1376848,"/size":0,"/vaddr":6443827792,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
 {"/rva":131104,"/size":160,"/vaddr":6442582048,"@id":"CBImage"}
 {"/rva":338912,"/size":0,"/vaddr":6442789856,"@id":"D3DKMTOfferAllocations"}
 {"/rva":464288,"/size":48,"/vaddr":6442915232,"@id":"DdCanCreateSurface"}
-{"/rva":531408,"/size":12,"/vaddr":6442982352,"@id":"DeviceCapabilitiesExW"}
+{"/rva":531376,"/size":12,"/vaddr":6442982320,"@id":"DeviceCapabilitiesExW"}
 {"/rva":94984,"/size":152,"/vaddr":6442545928,"@id":"EnumFontsInternalA"}
 {"/rva":163456,"/size":880,"/vaddr":6442614400,"@id":"ExtSelectClipRgn"}
-{"/rva":512528,"/size":112,"/vaddr":6442963472,"@id":"GetDCBrushColor"}
+{"/rva":512496,"/size":112,"/vaddr":6442963440,"@id":"GetDCBrushColor"}
 {"/rva":344416,"/size":0,"/vaddr":6442795360,"@id":"NtUserAddClipboardFormatListener"}
 {"/rva":344672,"/size":0,"/vaddr":6442795616,"@id":"NtUserChildWindowFromPointEx"}
 {"/rva":331696,"/size":0,"/vaddr":6442782640,"@id":"NtUserSetWindowPos"}

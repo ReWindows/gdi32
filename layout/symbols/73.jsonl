@@ -1,4 +1,4 @@
-{"/rva":1332664,"/size":0,"/vaddr":6443783608,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
+{"/rva":1332568,"/size":0,"/vaddr":6443783512,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
 {"/rva":187360,"/size":3852,"/vaddr":6442638304,"@id":"?ArabicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":609752,"/size":36,"/vaddr":6443060696,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
 {"/rva":294080,"/size":192,"/vaddr":6442745024,"@id":"CreateFontW"}
@@ -15,5 +15,5 @@
 {"/rva":348064,"/size":16,"/vaddr":6442799008,"@id":"ZwUserSetGestureConfig"}
 {"/rva":331104,"/size":16,"/vaddr":6442782048,"@id":"ZwUserSetSensorPresence"}
 {"/rva":348832,"/size":16,"/vaddr":6442799776,"@id":"ZwUserUnregisterSessionPort"}
-{"/rva":1446668,"/size":0,"/vaddr":6443897612,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
+{"/rva":1446540,"/size":0,"/vaddr":6443897484,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
 {"/rva":873656,"/size":0,"/vaddr":6443324600,"@id":"gszDisplayDevice"}

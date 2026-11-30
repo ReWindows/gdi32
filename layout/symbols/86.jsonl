@@ -1,12 +1,12 @@
 {"/rva":191688,"/size":0,"/vaddr":6442642632,"@id":"??0otlContextClassRuleSetTable@@QEAA@PEBE0@Z"}
 {"/rva":452216,"/size":88,"/vaddr":6442903160,"@id":"?FindLookupList@otlTableCacheData@@QEAAPEAGG@Z"}
 {"/rva":222976,"/size":0,"/vaddr":6442673920,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
-{"/rva":731524,"/size":140,"/vaddr":6443182468,"@id":"?GetReorderClass@@YAE_W@Z"}
+{"/rva":731700,"/size":140,"/vaddr":6443182644,"@id":"?GetReorderClass@@YAE_W@Z"}
 {"/rva":20432,"/size":0,"/vaddr":6442471376,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
-{"/rva":610544,"/size":128,"/vaddr":6443061488,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":610448,"/size":128,"/vaddr":6443061392,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":451432,"/size":40,"/vaddr":6442902376,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
-{"/procedure_size":269,"/rva":64544,"/size":269,"/vaddr":6442515488,"@id":"CUspShapingClient::GetCharClassification#1"}
-{"/rva":527472,"/size":16,"/vaddr":6442978416,"@id":"CreateEllipticRgn"}
+{"/procedure_size":456,"/rva":237584,"/size":456,"/vaddr":6442688528,"@id":"CUspShapingClient::GetCharClassification#1"}
+{"/rva":527440,"/size":16,"/vaddr":6442978384,"@id":"CreateEllipticRgn"}
 {"/rva":340272,"/size":0,"/vaddr":6442791216,"@id":"DdEntry31"}
 {"/rva":341472,"/size":0,"/vaddr":6442792416,"@id":"EngMarkBandingSurface"}
 {"/rva":341568,"/size":0,"/vaddr":6442792512,"@id":"EngStrokePath"}
@@ -14,7 +14,7 @@
 {"/rva":267536,"/size":848,"/vaddr":6442718480,"@id":"GetDIBits"}
 {"/rva":495752,"/size":84,"/vaddr":6442946696,"@id":"IcmGetFirstNonUsedColorTransform"}
 {"/rva":147920,"/size":128,"/vaddr":6442598864,"@id":"LpkDrawTextEx"}
-{"/rva":546348,"/size":252,"/vaddr":6442997292,"@id":"MFP_EndDoc"}
+{"/rva":546316,"/size":252,"/vaddr":6442997260,"@id":"MFP_EndDoc"}
 {"/rva":341920,"/size":0,"/vaddr":6442792864,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
 {"/rva":342704,"/size":0,"/vaddr":6442793648,"@id":"NtGdiHT_Get8BPPMaskPalette"}
 {"/rva":332736,"/size":0,"/vaddr":6442783680,"@id":"NtGdiInvertRgn"}

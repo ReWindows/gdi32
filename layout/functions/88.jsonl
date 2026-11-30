@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":624208,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339696,"/size":16,"@id":"D3DKMTSetQueuedLimit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340416,"/size":16,"@id":"DdEntry39"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514144,"/size":48,"@id":"GdiCleanCacheDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514112,"/size":48,"@id":"GdiCleanCacheDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272096,"/size":192,"@id":"GetObjectType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343296,"/size":16,"@id":"NtGdiSelectClipPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345888,"/size":16,"@id":"NtUserGetPhysicalDeviceRect"}
