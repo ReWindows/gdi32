@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25152,"/size":16,"@id":"CLIPOBJ_ppoGetPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38048,"/size":12,"@id":"EngQueryEMFInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31744,"/size":12,"@id":"GetEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20416,"/size":128,"@id":"GetFontData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34796,"/size":20,"@id":"__imp_load_CreateColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40204,"/size":20,"@id":"__imp_load_GdiFixUpHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42412,"/size":20,"@id":"__imp_load_GetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25408,"/size":16,"@id":"CLIPOBJ_ppoGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38304,"/size":12,"@id":"EngQueryEMFInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32000,"/size":12,"@id":"GetEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20672,"/size":128,"@id":"GetFontData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35052,"/size":20,"@id":"__imp_load_CreateColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40460,"/size":20,"@id":"__imp_load_GdiFixUpHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42668,"/size":20,"@id":"__imp_load_GetDCPenColor"}

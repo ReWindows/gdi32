@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33232,"/size":12,"@id":"#ordinal1005"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33104,"/size":12,"@id":"#ordinal1009"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34880,"/size":12,"@id":"CreateDIBPatternBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38208,"/size":12,"@id":"EnumFontFamiliesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42208,"/size":12,"@id":"GetCharWidthFloatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30508,"/size":20,"@id":"__imp_load_SetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33488,"/size":12,"@id":"#ordinal1005"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33360,"/size":12,"@id":"#ordinal1009"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35136,"/size":12,"@id":"CreateDIBPatternBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38464,"/size":12,"@id":"EnumFontFamiliesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42464,"/size":12,"@id":"GetCharWidthFloatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30764,"/size":20,"@id":"__imp_load_SetTextCharacterExtra"}

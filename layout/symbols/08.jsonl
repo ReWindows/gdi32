@@ -1,7 +1,7 @@
 {"/rva":4496,"/size":0,"/vaddr":6442455440,"@id":"CreateBrushIndirect"}
-{"/rva":49904,"/size":112,"/vaddr":6442500848,"@id":"EnumMetaFileStub"}
-{"/rva":40288,"/size":12,"/vaddr":6442491232,"@id":"GdiGetBitmapBitsSize"}
-{"/rva":60240,"/size":0,"/vaddr":6442511184,"@id":"ResizePalette"}
+{"/rva":50112,"/size":112,"/vaddr":6442501056,"@id":"EnumMetaFileStub"}
+{"/rva":40544,"/size":12,"/vaddr":6442491488,"@id":"GdiGetBitmapBitsSize"}
+{"/rva":60448,"/size":0,"/vaddr":6442511392,"@id":"ResizePalette"}
 {"/rva":153808,"/size":0,"/vaddr":6442604752,"@id":"__imp_EnumFontFamiliesW"}
 {"/rva":154624,"/size":0,"/vaddr":6442605568,"@id":"__imp_MoveToExImpl"}
 {"/rva":152640,"/size":0,"/vaddr":6442603584,"@id":"__imp_SetPaletteEntries"}

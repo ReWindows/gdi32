@@ -1,8 +1,8 @@
-{"/rva":113202,"/size":0,"/vaddr":6442564146,"@id":"D3DKMTGetProperties"}
-{"/rva":23392,"/size":80,"/vaddr":6442474336,"@id":"FillPath"}
-{"/rva":30824,"/size":84,"/vaddr":6442481768,"@id":"IsGetTextExtentExPointIPresent"}
-{"/rva":9248,"/size":80,"/vaddr":6442460192,"@id":"SelectClipRgn"}
+{"/rva":113298,"/size":0,"/vaddr":6442564242,"@id":"D3DKMTGetProperties"}
+{"/rva":23648,"/size":80,"/vaddr":6442474592,"@id":"FillPath"}
+{"/rva":31080,"/size":84,"/vaddr":6442482024,"@id":"IsGetTextExtentExPointIPresent"}
+{"/rva":9264,"/size":80,"/vaddr":6442460208,"@id":"SelectClipRgn"}
 {"/rva":154360,"/size":0,"/vaddr":6442605304,"@id":"__imp_GdiGetSpoolFileHandle"}
 {"/rva":151752,"/size":0,"/vaddr":6442602696,"@id":"__imp_GetBitmapBits"}
-{"/rva":29564,"/size":18,"/vaddr":6442480508,"@id":"__imp_load_SetViewportOrgEx"}
-{"/rva":27654,"/size":0,"/vaddr":6442478598,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_3_dll"}
+{"/rva":29820,"/size":18,"/vaddr":6442480764,"@id":"__imp_load_SetViewportOrgEx"}
+{"/rva":27910,"/size":0,"/vaddr":6442478854,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_3_dll"}

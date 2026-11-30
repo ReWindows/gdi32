@@ -1,9 +1,9 @@
-{"/rva":120444,"/size":0,"/vaddr":6442571388,"@id":"D3DKMTSetVidPnSourceOwner2"}
-{"/rva":133735,"/size":0,"/vaddr":6442584679,"@id":"ScriptStringAnalyse"}
-{"/rva":136588,"/size":0,"/vaddr":6442587532,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":120540,"/size":0,"/vaddr":6442571484,"@id":"D3DKMTSetVidPnSourceOwner2"}
+{"/rva":133831,"/size":0,"/vaddr":6442584775,"@id":"ScriptStringAnalyse"}
+{"/rva":136684,"/size":0,"/vaddr":6442587628,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":62160,"/size":0,"/vaddr":6442513104,"@id":"__imp_ApiSetQueryApiSetPresence"}
-{"/rva":155648,"/size":0,"/vaddr":6442606592,"@id":"__imp_ExtTextOutAImpl"}
+{"/rva":155656,"/size":0,"/vaddr":6442606600,"@id":"__imp_ExtTextOutAImpl"}
 {"/rva":63080,"/size":0,"/vaddr":6442514024,"@id":"__imp_NtGdiPATHOBJ_vEnumStartClipLines"}
-{"/rva":38572,"/size":20,"/vaddr":6442489516,"@id":"__imp_load_GdiAddFontResourceW"}
-{"/rva":41932,"/size":20,"/vaddr":6442492876,"@id":"__imp_load_GetBrushAttributes"}
-{"/rva":35788,"/size":20,"/vaddr":6442486732,"@id":"__imp_load_NtGdiDdCreateMoComp"}
+{"/rva":38828,"/size":20,"/vaddr":6442489772,"@id":"__imp_load_GdiAddFontResourceW"}
+{"/rva":42188,"/size":20,"/vaddr":6442493132,"@id":"__imp_load_GetBrushAttributes"}
+{"/rva":36044,"/size":20,"/vaddr":6442486988,"@id":"__imp_load_NtGdiDdCreateMoComp"}

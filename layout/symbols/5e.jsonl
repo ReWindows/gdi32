@@ -1,7 +1,7 @@
-{"/rva":37568,"/size":12,"/vaddr":6442488512,"@id":"EngCreateDeviceBitmap"}
-{"/rva":49776,"/size":0,"/vaddr":6442500720,"@id":"EnumEnhMetaFile"}
+{"/rva":37824,"/size":12,"/vaddr":6442488768,"@id":"EngCreateDeviceBitmap"}
+{"/rva":49984,"/size":0,"/vaddr":6442500928,"@id":"EnumEnhMetaFile"}
 {"/rva":152920,"/size":0,"/vaddr":6442603864,"@id":"__imp_Chord"}
 {"/rva":153816,"/size":0,"/vaddr":6442604760,"@id":"__imp_EnumFontsA"}
-{"/rva":34054,"/size":0,"/vaddr":6442484998,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
-{"/rva":33270,"/size":0,"/vaddr":6442484214,"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"}
-{"/rva":145520,"/size":0,"/vaddr":6442596464,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
+{"/rva":34310,"/size":0,"/vaddr":6442485254,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
+{"/rva":33526,"/size":0,"/vaddr":6442484470,"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"}
+{"/rva":145536,"/size":0,"/vaddr":6442596480,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
