@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17216,"/size":64,"@id":"CreateFontIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34320,"/size":16,"@id":"DDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47712,"/size":16,"@id":"GetPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49056,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58800,"/size":16,"@id":"NtGdiSetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59664,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64544,"/size":32,"@id":"__imp_load_GetCurrentPositionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38560,"/size":32,"@id":"__imp_load_NtGdiEngDeletePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13632,"/size":64,"@id":"CreateFontIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32976,"/size":16,"@id":"DeleteEnhMetaFile#1"}

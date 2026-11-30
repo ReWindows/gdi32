@@ -1,12 +1,3 @@
-{"/rva":21408,"/size":16,"/vaddr":6442472352,"@id":"CreateDIBPatternBrushPt"}
-{"/rva":29856,"/size":16,"/vaddr":6442480800,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2"}
-{"/rva":35856,"/size":16,"/vaddr":6442486800,"@id":"NtGdiDdGetInternalMoCompInfo"}
-{"/rva":92556,"/size":0,"/vaddr":6442543500,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_1_dll"}
-{"/rva":78848,"/size":0,"/vaddr":6442529792,"@id":"__imp_NtGdiDdDDIEnumAdapters"}
-{"/rva":201576,"/size":0,"/vaddr":6442652520,"@id":"__imp_NtGdiGetEudcTimeStampEx"}
-{"/rva":201752,"/size":0,"/vaddr":6442652696,"@id":"__imp_NtGdiGetServerMetaFileBits"}
-{"/rva":199856,"/size":0,"/vaddr":6442650800,"@id":"__imp_NtGdiInitSpool"}
-{"/rva":78456,"/size":0,"/vaddr":6442529400,"@id":"__imp_SetPolyFillModeImpl"}
-{"/rva":53632,"/size":32,"/vaddr":6442504576,"@id":"__imp_load_NtGdiGetCharacterPlacementW"}
-{"/rva":89520,"/size":0,"/vaddr":6442540464,"@id":"__sz_ext_ms_win_gdi_wcs_l1_1_0_dll"}
-{"/rva":65454,"/size":12,"/vaddr":6442516398,"@id":"memcpy"}
+{"/rva":26992,"/size":16,"/vaddr":6442477936,"@id":"CreateDIBPatternBrushPt"}
+{"/rva":16896,"/size":112,"/vaddr":6442467840,"@id":"GetTextExtentPoint32W_Forwarder"}
+{"/rva":48044,"/size":0,"/vaddr":6442498988,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_1_dll"}

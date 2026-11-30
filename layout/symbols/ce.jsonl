@@ -1,14 +1,3 @@
-{"/rva":17888,"/size":64,"/vaddr":6442468832,"@id":"CreateBrushIndirectStub"}
-{"/rva":70112,"/size":64,"/vaddr":6442521056,"@id":"CreatePenIndirectStub"}
-{"/rva":70384,"/size":0,"/vaddr":6442521328,"@id":"DPtoLP"}
-{"/rva":37536,"/size":16,"/vaddr":6442488480,"@id":"DwmCreatedBitmapRemotingOutput"}
-{"/rva":55536,"/size":16,"/vaddr":6442506480,"@id":"NtGdiGetTextExtent"}
-{"/rva":61872,"/size":16,"/vaddr":6442512816,"@id":"ScaleWindowExtEx"}
-{"/rva":79800,"/size":0,"/vaddr":6442530744,"@id":"__imp_DeleteEMFSpoolData"}
-{"/rva":202744,"/size":0,"/vaddr":6442653688,"@id":"__imp_QueryFontAssocStatus"}
-{"/rva":32944,"/size":32,"/vaddr":6442483888,"@id":"__imp_load_CombineTransform"}
-{"/rva":39376,"/size":32,"/vaddr":6442490320,"@id":"__imp_load_EngMultiByteToWideChar"}
-{"/rva":35392,"/size":32,"/vaddr":6442486336,"@id":"__imp_load_NtGdiDdFlip"}
-{"/rva":63952,"/size":32,"/vaddr":6442514896,"@id":"__imp_load_cGetTTFFromFOT"}
-{"/rva":80280,"/size":0,"/vaddr":6442531224,"@id":"__imp_memset"}
-{"/rva":196752,"/size":0,"/vaddr":6442647696,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLA"}
+{"/rva":28864,"/size":16,"/vaddr":6442479808,"@id":"DPtoLP"}
+{"/rva":12272,"/size":0,"/vaddr":6442463216,"@id":"SetPixel#1"}
+{"/rva":73944,"/size":0,"/vaddr":6442524888,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLA"}

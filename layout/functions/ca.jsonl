@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35184,"/size":16,"@id":"DdEntry21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43776,"/size":16,"@id":"GdiGetLocalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51216,"/size":16,"@id":"NtGdiDoBanding"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56016,"/size":16,"@id":"NtGdiHLSurfSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49312,"/size":32,"@id":"__imp_load_NtGdiAngleArc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58528,"/size":32,"@id":"__imp_load_NtGdiSetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63136,"/size":32,"@id":"__imp_load_SetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26208,"/size":16,"@id":"GetDCOrgEx#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37296,"/size":37,"@id":"__DllMainCRTStartup$filt$4"}

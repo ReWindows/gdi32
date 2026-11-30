@@ -1,10 +1,2 @@
-{"@id":"D3DKMTAdjustFullscreenGamma","symbol_ids":["D3DKMTAdjustFullscreenGamma","NtGdiDdDDIAdjustFullscreenGamma"]}
-{"@id":"D3DKMTQueryAdapterInfo","symbol_ids":["D3DKMTQueryAdapterInfo","NtGdiDdDDIQueryAdapterInfo"]}
-{"@id":"GetEnhMetaFileA","symbol_ids":["GetEnhMetaFileA","GetEnhMetaFileAStub"]}
-{"@id":"NtGdiDeleteColorSpace","symbol_ids":["NtGdiDeleteColorSpace"]}
-{"@id":"RectangleImpl","symbol_ids":["RectangleImpl"]}
-{"@id":"__imp_load_GdiSetBatchLimit","symbol_ids":["__imp_load_GdiSetBatchLimit"]}
-{"@id":"__imp_load_NtGdiDdGetFlipStatus","symbol_ids":["__imp_load_NtGdiDdGetFlipStatus"]}
-{"@id":"__imp_load_NtGdiDvpGetVideoPortConnectInfo","symbol_ids":["__imp_load_NtGdiDvpGetVideoPortConnectInfo"]}
-{"@id":"__imp_load_NtGdiEngPaint","symbol_ids":["__imp_load_NtGdiEngPaint"]}
-{"@id":"__imp_load_NtGdiUnrealizeObject","symbol_ids":["__imp_load_NtGdiUnrealizeObject"]}
+{"@id":"IntersectClipRect#1","symbol_ids":["IntersectClipRect"]}
+{"@id":"SetDCBrushColor#1","symbol_ids":["SetDCBrushColor"]}

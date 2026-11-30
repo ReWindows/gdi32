@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":16,"@id":"D3DKMTWaitForVerticalBlankEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31152,"/size":16,"@id":"NtGdiCombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51648,"/size":16,"@id":"NtGdiDvpFlipVideoPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52464,"/size":16,"@id":"NtGdiEngComputeGlyphSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22352,"/size":16,"@id":"SetDIBitsToDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42304,"/size":32,"@id":"__imp_load_GdiDeleteSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63280,"/size":32,"@id":"__imp_load_SetWorldTransformImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31904,"/size":16,"@id":"GetFontRealizationInfo#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11600,"/size":192,"@id":"SetDIBitsToDevice"}

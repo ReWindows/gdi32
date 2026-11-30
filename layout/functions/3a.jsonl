@@ -1,12 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29408,"/size":16,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30512,"/size":16,"@id":"D3DKMTSignalSynchronizationObject2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30832,"/size":16,"@id":"DestroyOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":16,"@id":"DestroyPhysicalMonitorInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58656,"/size":16,"@id":"NtGdiSetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33904,"/size":32,"@id":"__imp_load_CreateScalableFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40672,"/size":32,"@id":"__imp_load_ExtTextOutWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21648,"/size":32,"@id":"__imp_load_GdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34240,"/size":32,"@id":"__imp_load_NtGdiDDCCIGetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51472,"/size":32,"@id":"__imp_load_NtGdiDvpColorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51760,"/size":32,"@id":"__imp_load_NtGdiDvpGetVideoPortField"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26640,"/size":32,"@id":"__imp_load_PlayEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":32,"@id":"__imp_load_GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33232,"/size":32,"@id":"__imp_load_PlayEnhMetaFile"}
