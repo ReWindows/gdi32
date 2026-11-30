@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30336,"/size":16,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43824,"/size":16,"@id":"GdiGetPageCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31024,"/size":16,"@id":"GetRandomRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56640,"/size":16,"@id":"NtGdiMonoBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22768,"/size":32,"@id":"__imp_load_StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30352,"/size":16,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43840,"/size":16,"@id":"GdiGetPageCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31040,"/size":16,"@id":"GetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56656,"/size":16,"@id":"NtGdiMonoBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22784,"/size":32,"@id":"__imp_load_StretchBlt"}

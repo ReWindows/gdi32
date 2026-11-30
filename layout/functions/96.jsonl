@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5120,"/size":1072,"@id":"CombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30656,"/size":16,"@id":"D3DKMTUpdateAllocationProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38112,"/size":16,"@id":"EngCheckAbort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44656,"/size":32,"@id":"__imp_load_GdiPrinterThunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32176,"/size":32,"@id":"__imp_load_NtGdiBRUSHOBJ_pvAllocRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54592,"/size":32,"@id":"__imp_load_NtGdiGetGlyphIndicesWInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47680,"/size":32,"@id":"__imp_load_NtGdiGetPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60688,"/size":32,"@id":"__imp_load_NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30672,"/size":16,"@id":"D3DKMTUpdateAllocationProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38128,"/size":16,"@id":"EngCheckAbort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44672,"/size":32,"@id":"__imp_load_GdiPrinterThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32192,"/size":32,"@id":"__imp_load_NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54608,"/size":32,"@id":"__imp_load_NtGdiGetGlyphIndicesWInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47696,"/size":32,"@id":"__imp_load_NtGdiGetPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60704,"/size":32,"@id":"__imp_load_NtGdiXLATEOBJ_iXlate"}

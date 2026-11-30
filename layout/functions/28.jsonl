@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41088,"/size":16,"@id":"FONTOBJ_vGetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45168,"/size":16,"@id":"GdiSetServerAttr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48816,"/size":16,"@id":"ModifyWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54880,"/size":32,"@id":"__imp_load_NtGdiGetNearestColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41104,"/size":16,"@id":"FONTOBJ_vGetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45184,"/size":16,"@id":"GdiSetServerAttr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48832,"/size":16,"@id":"ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54896,"/size":32,"@id":"__imp_load_NtGdiGetNearestColor"}

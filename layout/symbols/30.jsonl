@@ -1,7 +1,7 @@
-{"/rva":17760,"/size":64,"/vaddr":6442468704,"@id":"GetCurrentDpiInfo"}
-{"/rva":34608,"/size":16,"/vaddr":6442485552,"@id":"NtGdiDdBeginMoCompFrame"}
-{"/rva":29056,"/size":16,"/vaddr":6442480000,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
-{"/rva":12880,"/size":80,"/vaddr":6442463824,"@id":"SetTextAlign"}
+{"/rva":17776,"/size":64,"/vaddr":6442468720,"@id":"GetCurrentDpiInfo"}
+{"/rva":34624,"/size":16,"/vaddr":6442485568,"@id":"NtGdiDdBeginMoCompFrame"}
+{"/rva":29072,"/size":16,"/vaddr":6442480016,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
+{"/rva":12896,"/size":80,"/vaddr":6442463840,"@id":"SetTextAlign"}
 {"/rva":198032,"/size":0,"/vaddr":6442648976,"@id":"__imp_CopyEnhMetaFileW"}
 {"/rva":199736,"/size":0,"/vaddr":6442650680,"@id":"__imp_GdiFixUpHandle"}
 {"/rva":200128,"/size":0,"/vaddr":6442651072,"@id":"__imp_GetBrushAttributes"}
@@ -10,6 +10,6 @@
 {"/rva":198920,"/size":0,"/vaddr":6442649864,"@id":"__imp_NtGdiEngCreateDeviceSurface"}
 {"/rva":199368,"/size":0,"/vaddr":6442650312,"@id":"__imp_NtGdiFONTOBJ_vGetInfo"}
 {"/rva":80200,"/size":0,"/vaddr":6442531144,"@id":"__imp__wcsicmp"}
-{"/rva":45184,"/size":32,"/vaddr":6442496128,"@id":"__imp_load_GdiStartDocEMF"}
-{"/rva":20704,"/size":32,"/vaddr":6442471648,"@id":"__imp_load_GetObjectA"}
+{"/rva":45200,"/size":32,"/vaddr":6442496144,"@id":"__imp_load_GdiStartDocEMF"}
+{"/rva":20720,"/size":32,"/vaddr":6442471664,"@id":"__imp_load_GetObjectA"}
 {"/rva":6192,"/size":128,"/vaddr":6442457136,"@id":"iRectRelation"}

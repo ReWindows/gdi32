@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23808,"/size":16,"@id":"CreateFontW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55440,"/size":16,"@id":"NtGdiGetStats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62592,"/size":16,"@id":"SetICMModeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33952,"/size":32,"@id":"__imp_load_CreateScalableFontResourceWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41584,"/size":32,"@id":"__imp_load_GdiConsoleTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23824,"/size":16,"@id":"CreateFontW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55456,"/size":16,"@id":"NtGdiGetStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62608,"/size":16,"@id":"SetICMModeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33968,"/size":32,"@id":"__imp_load_CreateScalableFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41600,"/size":32,"@id":"__imp_load_GdiConsoleTextOut"}

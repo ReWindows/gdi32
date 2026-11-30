@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36000,"/size":16,"@id":"DdEntry37"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38064,"/size":16,"@id":"EngBitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56544,"/size":16,"@id":"NtGdiMirrorWindowOrg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74560,"/size":80,"@id":"ResetDCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62976,"/size":16,"@id":"SetStretchBltModeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45568,"/size":32,"@id":"__imp_load_GetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55744,"/size":32,"@id":"__imp_load_NtGdiGetUFI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60160,"/size":32,"@id":"__imp_load_NtGdiUMPDEngFreeUserMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36016,"/size":16,"@id":"DdEntry37"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38080,"/size":16,"@id":"EngBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56560,"/size":16,"@id":"NtGdiMirrorWindowOrg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74544,"/size":80,"@id":"ResetDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62992,"/size":16,"@id":"SetStretchBltModeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45584,"/size":32,"@id":"__imp_load_GetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55760,"/size":32,"@id":"__imp_load_NtGdiGetUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60176,"/size":32,"@id":"__imp_load_NtGdiUMPDEngFreeUserMem"}
