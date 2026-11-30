@@ -1,7 +1,7 @@
 {"/rva":29840,"/size":0,"/vaddr":6442480784,"@id":"D3DKMTPresent"}
 {"/rva":72544,"/size":0,"/vaddr":6442523488,"@id":"GetKerningPairsA"}
 {"/rva":48352,"/size":16,"/vaddr":6442499296,"@id":"GetTransform"}
-{"/rva":26156,"/size":0,"/vaddr":6442477100,"@id":"IsCreateEnhMetaFileAPresent"}
+{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"IsCreateEnhMetaFileAPresent"}
 {"/rva":60064,"/size":16,"/vaddr":6442511008,"@id":"NtGdiSwapBuffers"}
 {"/rva":12160,"/size":64,"/vaddr":6442463104,"@id":"SetBkColorStub"}
 {"/rva":175432,"/size":0,"/vaddr":6442626376,"@id":"__IMPORT_DESCRIPTOR_ntdll"}

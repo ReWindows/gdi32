@@ -1,6 +1,6 @@
 {"/rva":30800,"/size":0,"/vaddr":6442481744,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
 {"/rva":43936,"/size":16,"/vaddr":6442494880,"@id":"GdiGetSpoolFileHandle"}
-{"/rva":25152,"/size":0,"/vaddr":6442476096,"@id":"IsGetOutlineTextMetricsAPresent"}
+{"/rva":25068,"/size":0,"/vaddr":6442476012,"@id":"IsGetOutlineTextMetricsAPresent"}
 {"/rva":49840,"/size":16,"/vaddr":6442500784,"@id":"NtGdiClearBrushAttributes"}
 {"/rva":29968,"/size":16,"/vaddr":6442480912,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
 {"/rva":198024,"/size":0,"/vaddr":6442648968,"@id":"__imp_CopyEnhMetaFileA"}

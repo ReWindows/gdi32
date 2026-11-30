@@ -5,7 +5,7 @@
 {"/rva":29456,"/size":0,"/vaddr":6442480400,"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx"}
 {"/rva":36208,"/size":0,"/vaddr":6442487152,"@id":"DdEntry40"}
 {"/rva":43312,"/size":16,"/vaddr":6442494256,"@id":"GdiFixUpHandle"}
-{"/rva":22656,"/size":0,"/vaddr":6442473600,"@id":"IsGetBitmapBitsPresent"}
+{"/rva":22572,"/size":0,"/vaddr":6442473516,"@id":"IsGetBitmapBitsPresent"}
 {"/rva":55504,"/size":16,"/vaddr":6442506448,"@id":"NtGdiGetSystemPaletteUse"}
 {"/rva":61216,"/size":16,"/vaddr":6442512160,"@id":"PolyTextOutW"}
 {"/rva":197568,"/size":0,"/vaddr":6442648512,"@id":"__imp_Pie"}

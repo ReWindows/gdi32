@@ -4,8 +4,8 @@
 {"/rva":70704,"/size":0,"/vaddr":6442521648,"@id":"Ellipse"}
 {"/rva":38512,"/size":16,"/vaddr":6442489456,"@id":"EngCreateSemaphore"}
 {"/rva":64060,"/size":0,"/vaddr":6442515004,"@id":"IsCreatePolyPolygonRgnPresent"}
-{"/rva":25152,"/size":0,"/vaddr":6442476096,"@id":"IsEnumFontFamiliesAPresent"}
-{"/rva":25152,"/size":0,"/vaddr":6442476096,"@id":"IsEnumFontFamiliesExAPresent"}
+{"/rva":25068,"/size":0,"/vaddr":6442476012,"@id":"IsEnumFontFamiliesAPresent"}
+{"/rva":25068,"/size":0,"/vaddr":6442476012,"@id":"IsEnumFontFamiliesExAPresent"}
 {"/rva":64060,"/size":0,"/vaddr":6442515004,"@id":"IsFrameRgnPresent"}
 {"/rva":52096,"/size":16,"/vaddr":6442503040,"@id":"NtGdiDvpReleaseNotification"}
 {"/rva":52192,"/size":16,"/vaddr":6442503136,"@id":"NtGdiDvpWaitForVideoPortSync"}

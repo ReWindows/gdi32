@@ -1,7 +1,7 @@
 {"/rva":16368,"/size":0,"/vaddr":6442467312,"@id":"CreateSolidBrush"}
 {"/rva":46336,"/size":16,"/vaddr":6442497280,"@id":"GetColorSpace"}
 {"/rva":17104,"/size":0,"/vaddr":6442468048,"@id":"GetObjectA"}
-{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"IsDeleteEnhMetaFilePresent"}
+{"/rva":26156,"/size":0,"/vaddr":6442477100,"@id":"IsDeleteEnhMetaFilePresent"}
 {"/rva":34336,"/size":16,"/vaddr":6442485280,"@id":"NtGdiDDCCISaveCurrentSettings"}
 {"/rva":29456,"/size":16,"/vaddr":6442480400,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
 {"/rva":52144,"/size":16,"/vaddr":6442503088,"@id":"NtGdiDvpUpdateVideoPort"}

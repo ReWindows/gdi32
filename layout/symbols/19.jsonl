@@ -2,7 +2,7 @@
 {"/rva":30288,"/size":0,"/vaddr":6442481232,"@id":"D3DKMTSetDodIndirectSwapchain"}
 {"/rva":37936,"/size":16,"/vaddr":6442488880,"@id":"EngAcquireSemaphore"}
 {"/rva":43888,"/size":16,"/vaddr":6442494832,"@id":"GdiGetPageHandle"}
-{"/rva":22656,"/size":0,"/vaddr":6442473600,"@id":"IsCreatePatternBrushPresent"}
+{"/rva":22572,"/size":0,"/vaddr":6442473516,"@id":"IsCreatePatternBrushPresent"}
 {"/rva":172046,"/size":0,"/vaddr":6442622990,"@id":"ScriptShape"}
 {"/rva":189920,"/size":0,"/vaddr":6442640864,"@id":"__hmod__ext_ms_win_gdi_dc_create_l1_1_1_dll"}
 {"/rva":199624,"/size":0,"/vaddr":6442650568,"@id":"__imp_GdiEntry10"}

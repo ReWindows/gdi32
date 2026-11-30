@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35440,"/size":16,"@id":"DdEntry26"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37312,"/size":16,"@id":"DdQueryVisRgnUniqueness"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72624,"/size":80,"@id":"GetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22572,"/size":84,"@id":"IsCreateDIBitmapPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22656,"/size":96,"@id":"IsCreateDIBitmapPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27920,"/size":32,"@id":"__imp_load_ExcludeClipRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62912,"/size":32,"@id":"__imp_load_SetRelAbs"}

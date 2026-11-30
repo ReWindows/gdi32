@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":46528,"/size":16,"@id":"GetEUDCTimeStamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72704,"/size":64,"@id":"GetNearestPaletteIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18304,"/size":96,"@id":"GetSystemPaletteEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26240,"/size":96,"@id":"IsCloseMetaFilePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26156,"/size":84,"@id":"IsCloseMetaFilePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56128,"/size":16,"@id":"NtGdiIcmBrushInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51872,"/size":32,"@id":"__imp_load_NtGdiDvpGetVideoPortInputFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23296,"/size":32,"@id":"__imp_load_SetPixel"}

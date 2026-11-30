@@ -2,7 +2,7 @@
 {"/rva":29920,"/size":0,"/vaddr":6442480864,"@id":"D3DKMTQueryAllocationResidency"}
 {"/rva":42256,"/size":16,"/vaddr":6442493200,"@id":"GdiCreateLocalMetaFilePict"}
 {"/rva":8256,"/size":64,"/vaddr":6442459200,"@id":"IS_INDEX_IN_USER_SHARED_ARRAY"}
-{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"IsCreateMetaFileAPresent"}
+{"/rva":26156,"/size":0,"/vaddr":6442477100,"@id":"IsCreateMetaFileAPresent"}
 {"/rva":39136,"/size":16,"/vaddr":6442490080,"@id":"NtGdiEngGradientFill"}
 {"/rva":27904,"/size":16,"/vaddr":6442478848,"@id":"SetDeviceGammaRamp"}
 {"/rva":78272,"/size":0,"/vaddr":6442529216,"@id":"__imp_DelayLoadFailureHook"}

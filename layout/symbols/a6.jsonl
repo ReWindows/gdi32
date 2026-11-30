@@ -3,7 +3,7 @@
 {"/rva":44224,"/size":16,"/vaddr":6442495168,"@id":"GdiIsPlayMetafileDC"}
 {"/rva":21792,"/size":16,"/vaddr":6442472736,"@id":"GetBkMode"}
 {"/rva":45616,"/size":16,"/vaddr":6442496560,"@id":"GetBoundsRect"}
-{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"IsGetMetaFileBitsExPresent"}
+{"/rva":26156,"/size":0,"/vaddr":6442477100,"@id":"IsGetMetaFileBitsExPresent"}
 {"/rva":29488,"/size":16,"/vaddr":6442480432,"@id":"NtGdiDdDDINetDispStopSessions"}
 {"/rva":53584,"/size":16,"/vaddr":6442504528,"@id":"NtGdiGetCharSet"}
 {"/rva":200912,"/size":0,"/vaddr":6442651856,"@id":"__imp_NtGdiCreateCompatibleDC"}

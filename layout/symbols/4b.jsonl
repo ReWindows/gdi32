@@ -3,7 +3,7 @@
 {"/rva":30176,"/size":0,"/vaddr":6442481120,"@id":"D3DKMTRender"}
 {"/rva":39472,"/size":0,"/vaddr":6442490416,"@id":"EngPaint"}
 {"/rva":71760,"/size":0,"/vaddr":6442522704,"@id":"FillRgn"}
-{"/rva":22656,"/size":0,"/vaddr":6442473600,"@id":"IsSetWindowExtExPresent"}
+{"/rva":22572,"/size":0,"/vaddr":6442473516,"@id":"IsSetWindowExtExPresent"}
 {"/rva":29536,"/size":16,"/vaddr":6442480480,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
 {"/rva":52720,"/size":16,"/vaddr":6442503664,"@id":"NtGdiExtCreatePen"}
 {"/rva":41008,"/size":16,"/vaddr":6442491952,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}

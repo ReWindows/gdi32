@@ -4,7 +4,7 @@
 {"/rva":4192,"/size":0,"/vaddr":6442455136,"@id":"GetBitmapBits"}
 {"/rva":73296,"/size":0,"/vaddr":6442524240,"@id":"GetTextExtentPointA"}
 {"/rva":64060,"/size":0,"/vaddr":6442515004,"@id":"IsGetTextMetricsAImplPresent"}
-{"/rva":22656,"/size":96,"/vaddr":6442473600,"@id":"IsStretchBltPresent"}
+{"/rva":22572,"/size":84,"/vaddr":6442473516,"@id":"IsStretchBltPresent"}
 {"/rva":49696,"/size":16,"/vaddr":6442500640,"@id":"NtGdiChangeGhostFont"}
 {"/rva":30576,"/size":16,"/vaddr":6442481520,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu2"}
 {"/rva":51616,"/size":16,"/vaddr":6442502560,"@id":"NtGdiDvpDestroyVideoPort"}

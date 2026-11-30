@@ -1,6 +1,6 @@
 {"/rva":41104,"/size":0,"/vaddr":6442492048,"@id":"FONTOBJ_vGetInfo"}
 {"/rva":45184,"/size":16,"/vaddr":6442496128,"@id":"GdiSetServerAttr"}
-{"/rva":22656,"/size":0,"/vaddr":6442473600,"@id":"IsGetPixelPresent"}
+{"/rva":22572,"/size":0,"/vaddr":6442473516,"@id":"IsGetPixelPresent"}
 {"/rva":64060,"/size":0,"/vaddr":6442515004,"@id":"IsGetRasterizerCapsPresent"}
 {"/rva":64060,"/size":0,"/vaddr":6442515004,"@id":"IsInvertRgnPresent"}
 {"/rva":48832,"/size":16,"/vaddr":6442499776,"@id":"ModifyWorldTransform"}

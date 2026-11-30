@@ -1,7 +1,7 @@
 {"/rva":27584,"/size":0,"/vaddr":6442478528,"@id":"#ordinal1000"}
 {"/rva":29552,"/size":0,"/vaddr":6442480496,"@id":"D3DKMTOpenAdapterFromLuid"}
 {"/rva":43648,"/size":16,"/vaddr":6442494592,"@id":"GdiGetDevmodeForPage"}
-{"/rva":22656,"/size":0,"/vaddr":6442473600,"@id":"IsCreateBitmapIndirectPresent"}
+{"/rva":22572,"/size":0,"/vaddr":6442473516,"@id":"IsCreateBitmapIndirectPresent"}
 {"/rva":22272,"/size":16,"/vaddr":6442473216,"@id":"SetBrushOrgEx"}
 {"/rva":200224,"/size":0,"/vaddr":6442651168,"@id":"__imp_GetClipBoxImpl"}
 {"/rva":200584,"/size":0,"/vaddr":6442651528,"@id":"__imp_GetViewportExtEx"}

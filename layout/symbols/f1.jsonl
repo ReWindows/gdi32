@@ -1,5 +1,5 @@
 {"/rva":28896,"/size":0,"/vaddr":6442479840,"@id":"D3DKMTDestroyPagingQueue"}
-{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"IsGetEnhMetaFileBitsPresent"}
+{"/rva":26156,"/size":0,"/vaddr":6442477100,"@id":"IsGetEnhMetaFileBitsPresent"}
 {"/rva":30208,"/size":16,"/vaddr":6442481152,"@id":"NtGdiDdDDISetAllocationPriority"}
 {"/rva":36448,"/size":16,"/vaddr":6442487392,"@id":"NtGdiDdRenderMoComp"}
 {"/rva":39808,"/size":16,"/vaddr":6442490752,"@id":"NtGdiEngStrokeAndFillPath"}
