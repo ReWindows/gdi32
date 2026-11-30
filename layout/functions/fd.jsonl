@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6848,"/size":64,"@id":"DeleteObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38448,"/size":6,"@id":"GdiEntry2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40912,"/size":6,"@id":"GetDCDpiScaleValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23160,"/size":78,"@id":"IsGetNearestPaletteIndexPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23080,"/size":80,"@id":"IsGetNearestPaletteIndexPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43280,"/size":6,"@id":"NtGdiScaleRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45262,"/size":12,"@id":"__imp_load_CreateBrushIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38422,"/size":26,"@id":"__imp_load_GdiEntry2"}

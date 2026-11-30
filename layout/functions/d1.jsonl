@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29504,"/size":16,"@id":"D3DKMTInvalidateActiveVidPn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30240,"/size":16,"@id":"D3DKMTQueryStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23080,"/size":80,"@id":"IsCreatePalettePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23160,"/size":78,"@id":"IsCreatePalettePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42544,"/size":6,"@id":"NtGdiPATHOBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43664,"/size":6,"@id":"SetColorAdjustment"}

@@ -1,5 +1,5 @@
 {"/rva":31056,"/size":0,"/vaddr":6442482000,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
-{"/rva":23080,"/size":0,"/vaddr":6442474024,"@id":"IsGetObjectAPresent"}
+{"/rva":23160,"/size":0,"/vaddr":6442474104,"@id":"IsGetObjectAPresent"}
 {"/rva":30736,"/size":16,"/vaddr":6442481680,"@id":"NtGdiDdDDIShareObjects"}
 {"/rva":35184,"/size":6,"/vaddr":6442486128,"@id":"NtGdiEnableEudc"}
 {"/rva":117102,"/size":0,"/vaddr":6442568046,"@id":"ScriptApplyDigitSubstitution"}
