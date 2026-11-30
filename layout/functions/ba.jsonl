@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18112,"/size":32,"@id":"DdQueryDisplaySettingsUniqueness"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54104,"/size":296,"@id":"DeleteRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30236,"/size":84,"@id":"IsCreateFontIndirectAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45910,"/size":18,"@id":"__imp_load_CreatePolyPolygonRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37884,"/size":20,"@id":"__imp_load_EnumFontsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26868,"/size":18,"@id":"__imp_load_GetObjectType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29048,"/size":18,"@id":"__imp_load_PatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17472,"/size":32,"@id":"DdQueryDisplaySettingsUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53912,"/size":296,"@id":"DeleteRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29260,"/size":84,"@id":"IsCreateFontIndirectAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44842,"/size":18,"@id":"__imp_load_CreatePolyPolygonRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36716,"/size":20,"@id":"__imp_load_EnumFontsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25892,"/size":18,"@id":"__imp_load_GetObjectType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28072,"/size":18,"@id":"__imp_load_PatBlt"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36400,"/size":12,"@id":"DdEntry44"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55696,"/size":80,"@id":"DeleteMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37200,"/size":12,"@id":"EngCreateBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38256,"/size":12,"@id":"GdiAddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29648,"/size":133,"@id":"GetCharABCWidthsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41820,"/size":20,"@id":"__imp_load_GetCharacterPlacementA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36252,"/size":20,"@id":"__imp_load_NtGdiDdLockD3D"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35424,"/size":12,"@id":"DdEntry44"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47920,"/size":80,"@id":"DeleteMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24144,"/size":16,"@id":"EngCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37088,"/size":12,"@id":"GdiAddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28672,"/size":133,"@id":"GetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40716,"/size":20,"@id":"__imp_load_GetCharacterPlacementA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35276,"/size":20,"@id":"__imp_load_NtGdiDdLockD3D"}

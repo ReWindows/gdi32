@@ -1,8 +1,9 @@
-{"/rva":120792,"/size":0,"/vaddr":6442571736,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
-{"/rva":40112,"/size":12,"/vaddr":6442491056,"@id":"GdiGetSpoolFileHandle"}
-{"/rva":30320,"/size":0,"/vaddr":6442481264,"@id":"IsGetOutlineTextMetricsAPresent"}
+{"/rva":122160,"/size":0,"/vaddr":6442573104,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
+{"/rva":39104,"/size":12,"/vaddr":6442490048,"@id":"GdiGetSpoolFileHandle"}
+{"/rva":29344,"/size":0,"/vaddr":6442480288,"@id":"IsGetOutlineTextMetricsAPresent"}
 {"/rva":152968,"/size":0,"/vaddr":6442603912,"@id":"__imp_CopyEnhMetaFileA"}
-{"/rva":153992,"/size":0,"/vaddr":6442604936,"@id":"__imp_GdiConvertDC"}
+{"/rva":153944,"/size":0,"/vaddr":6442604888,"@id":"__imp_GdiConvertDC"}
 {"/rva":152448,"/size":0,"/vaddr":6442603392,"@id":"__imp_GetTextCharset"}
-{"/rva":62712,"/size":0,"/vaddr":6442513656,"@id":"__imp_NtGdiEngLockSurface"}
+{"/rva":62768,"/size":0,"/vaddr":6442513712,"@id":"__imp_NtGdiEngLockSurface"}
+{"/rva":39308,"/size":20,"/vaddr":6442490252,"@id":"__imp_load_GdiIsTrackingEnabled"}
 {"/rva":145240,"/size":0,"/vaddr":6442596184,"@id":"pGdiSharedMemory"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32480,"/size":133,"@id":"#ordinal1013"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31184,"/size":12,"@id":"CreateMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28144,"/size":12,"@id":"GetWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57616,"/size":112,"@id":"PolyPolygon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39484,"/size":20,"@id":"__imp_load_GdiEntry3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35708,"/size":20,"@id":"__imp_load_NtGdiDdEndMoCompFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43324,"/size":20,"@id":"__imp_load_PaintRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44816,"/size":12,"@id":"cGetTTFFromFOT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31504,"/size":133,"@id":"#ordinal1013"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30208,"/size":12,"@id":"CreateMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27168,"/size":12,"@id":"GetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56720,"/size":112,"@id":"PolyPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38476,"/size":20,"@id":"__imp_load_GdiEntry3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34732,"/size":20,"@id":"__imp_load_NtGdiDdEndMoCompFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42220,"/size":20,"@id":"__imp_load_PaintRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43712,"/size":12,"@id":"cGetTTFFromFOT"}

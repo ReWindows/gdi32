@@ -3,4 +3,5 @@
 {"@id":"DdEntry4","symbol_ids":["DdEntry4","NtGdiD3dValidateTextureStageState"]}
 {"@id":"DdEntry5","symbol_ids":["DdEntry5","NtGdiD3dDrawPrimitives2"]}
 {"@id":"FontIsLinked","symbol_ids":["FontIsLinked"]}
+{"@id":"GdiWaitForTextReady","symbol_ids":["GdiWaitForTextReady"]}
 {"@id":"GetCertificateSizeByHandle","symbol_ids":["GetCertificateSizeByHandle","NtGdiGetCertificateSizeByHandle"]}

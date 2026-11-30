@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25792,"/size":16,"@id":"GetCharWidthInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20160,"/size":96,"@id":"SetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29030,"/size":18,"@id":"__imp_load_GetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24816,"/size":16,"@id":"GetCharWidthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4368,"/size":96,"@id":"SetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28054,"/size":18,"@id":"__imp_load_GetViewportOrgEx"}

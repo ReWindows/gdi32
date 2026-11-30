@@ -1,7 +1,7 @@
-{"/rva":4592,"/size":0,"/vaddr":6442455536,"@id":"CreateFontW"}
-{"/rva":18272,"/size":80,"/vaddr":6442469216,"@id":"GetViewportOrgExStub"}
-{"/rva":36880,"/size":12,"/vaddr":6442487824,"@id":"NtGdiDdAddAttachedSurface"}
-{"/rva":154264,"/size":0,"/vaddr":6442605208,"@id":"__imp_GdiGetBitmapBitsSize"}
-{"/rva":45118,"/size":18,"/vaddr":6442496062,"@id":"__imp_load_CreateScalableFontResourceWImpl"}
-{"/rva":38428,"/size":20,"/vaddr":6442489372,"@id":"__imp_load_GdiConsoleTextOut"}
-{"/rva":74576,"/size":0,"/vaddr":6442525520,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":5136,"/size":0,"/vaddr":6442456080,"@id":"CreateFontW"}
+{"/rva":19376,"/size":80,"/vaddr":6442470320,"@id":"GetViewportOrgExStub"}
+{"/rva":35904,"/size":12,"/vaddr":6442486848,"@id":"NtGdiDdAddAttachedSurface"}
+{"/rva":154232,"/size":0,"/vaddr":6442605176,"@id":"__imp_GdiGetBitmapBitsSize"}
+{"/rva":44050,"/size":18,"/vaddr":6442494994,"@id":"__imp_load_CreateScalableFontResourceWImpl"}
+{"/rva":37260,"/size":20,"/vaddr":6442488204,"@id":"__imp_load_GdiConsoleTextOut"}
+{"/rva":75512,"/size":0,"/vaddr":6442526456,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLN"}

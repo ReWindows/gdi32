@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23216,"/size":128,"@id":"EndPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38288,"/size":12,"@id":"GdiAddGlsBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17904,"/size":96,"@id":"LPtoDP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28368,"/size":12,"@id":"SetDIBColorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34709,"/size":27,"@id":"__imp_load_CreateDiscardableBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40732,"/size":20,"@id":"__imp_load_GdiReleaseLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41404,"/size":20,"@id":"__imp_load_GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22064,"/size":128,"@id":"EndPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37120,"/size":12,"@id":"GdiAddGlsBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19520,"/size":96,"@id":"LPtoDP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27392,"/size":12,"@id":"SetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33733,"/size":27,"@id":"__imp_load_CreateDiscardableBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39724,"/size":20,"@id":"__imp_load_GdiReleaseLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40300,"/size":20,"@id":"__imp_load_GetBitmapAttributes"}
