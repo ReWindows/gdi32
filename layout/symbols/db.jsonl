@@ -1,2 +1,11 @@
-{"/rva":6860,"/size":0,"/vaddr":6442457804,"@id":"IsChoosePixelFormatPresent"}
-{"/rva":11419,"/size":18,"/vaddr":6442462363,"@id":"__imp_load_EndPath"}
+{"/rva":44096,"/size":12,"/vaddr":6442495040,"@id":"CreateDiscardableBitmap"}
+{"/rva":28304,"/size":64,"/vaddr":6442479248,"@id":"CreatePatternBrushStub"}
+{"/rva":44288,"/size":12,"/vaddr":6442495232,"@id":"CreateScalableFontResourceA"}
+{"/rva":45600,"/size":0,"/vaddr":6442496544,"@id":"DdEntry4"}
+{"/rva":45952,"/size":0,"/vaddr":6442496896,"@id":"DdEntry5"}
+{"/rva":47584,"/size":12,"/vaddr":6442498528,"@id":"FontIsLinked"}
+{"/rva":50656,"/size":12,"/vaddr":6442501600,"@id":"GdiWaitForTextReady"}
+{"/rva":35136,"/size":0,"/vaddr":6442486080,"@id":"GetCertificateSizeByHandle"}
+{"/rva":35424,"/size":16,"/vaddr":6442486368,"@id":"PATHOBJ_vGetBounds"}
+{"/rva":78784,"/size":0,"/vaddr":6442529728,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_3_dll"}
+{"/rva":67328,"/size":0,"/vaddr":6442518272,"@id":"__imp_NtGdiXLATEOBJ_iXlate"}
