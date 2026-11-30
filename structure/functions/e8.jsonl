@@ -1,6 +1,6 @@
 {"@id":"?CopyStaticFSM@@YAHPEAU_FSMCELL_Structtag@@K@Z","symbol_ids":["?CopyStaticFSM@@YAHPEAU_FSMCELL_Structtag@@K@Z","?CopyStaticFSM@ShapingLibraryInternal@@YAHPEAU_FSMCELL_Structtag@1@K@Z"]}
 {"@id":"?GetOtlFeatureDefs@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z","symbol_ids":["?GetOtlFeatureDefs@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"]}
-{"@id":"?GetSubtableCoverage@@YA?AVotlCoverage@@JGVotlLookupFormat@@PEBE@Z","symbol_ids":["?GetSubtableCoverage@@YA?AVotlCoverage@@JGVotlLookupFormat@@PEBE@Z","GetSubtableCoverage"]}
+{"@id":"?GetSubtableCoverage@@YA?AVotlCoverage@@JGVotlLookupFormat@@PEBE@Z","symbol_ids":["?GetSubtableCoverage@@YA?AVotlCoverage@@JGVotlLookupFormat@@PEBE@Z"]}
 {"@id":"?ReleaseOtlTable@ClientData@@UEAAXJPEBXJ@Z","symbol_ids":["?ReleaseOtlTable@ClientData@@UEAAXJPEBXJ@Z","GdiSetServerAttr","_guard_check_icall_nop"]}
 {"@id":"?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z","symbol_ids":["?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z","RenderItemWithFallback"]}
 {"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"]}

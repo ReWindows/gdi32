@@ -2,7 +2,7 @@
 {"@id":"?GetOtlPlaceCharCount@ShapingLibraryInternal@@YAGGPEBUSHAPING_GLYPHPROP@@@Z","symbol_ids":["?GetOtlPlaceCharCount@ShapingLibraryInternal@@YAGGPEBUSHAPING_GLYPHPROP@@@Z"]}
 {"@id":"?Refresh@otlEnablesCache@@AEAAXAEBVotlFeatureTable@@GPEAG1@Z","symbol_ids":["?Refresh@otlEnablesCache@@AEAAXAEBVotlFeatureTable@@GPEAG1@Z","otlEnablesCache::Refresh"]}
 {"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z","symbol_ids":["?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z","SetInputBuffers"]}
-{"@id":"?getAnchor@otlAnchor@@QEBA_NGGGPEAUotlPlacement@@0PEBE@Z","symbol_ids":["?getAnchor@otlAnchor@@QEBA_NGGGPEAUotlPlacement@@0PEBE@Z","otlAnchor::getAnchor"]}
+{"@id":"?getAnchor@otlAnchor@@QEBA_NGGGPEAUotlPlacement@@0PEBE@Z","symbol_ids":["?getAnchor@otlAnchor@@QEBA_NGGGPEAUotlPlacement@@0PEBE@Z"]}
 {"@id":"DdColorControl","symbol_ids":["DdColorControl"]}
 {"@id":"GetFontResourceInfoW","symbol_ids":["GetFontResourceInfoW"]}
 {"@id":"NtDCompositionDuplicateHandleToProcess","symbol_ids":["NtDCompositionDuplicateHandleToProcess","ZwDCompositionDuplicateHandleToProcess"]}

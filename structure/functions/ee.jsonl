@@ -1,4 +1,4 @@
-{"@id":"?BuildTableCache@@YA_NJPEAXJAEAVotlResourceMgr@@PEAG@Z","symbol_ids":["?BuildTableCache@@YA_NJPEAXJAEAVotlResourceMgr@@PEAG@Z","BuildTableCache"]}
+{"@id":"?BuildTableCache@@YA_NJPEAXJAEAVotlResourceMgr@@PEAG@Z","symbol_ids":["?BuildTableCache@@YA_NJPEAXJAEAVotlResourceMgr@@PEAG@Z"]}
 {"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z","symbol_ids":["?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"]}
 {"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z","symbol_ids":["?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"]}
 {"@id":"D3DKMTGetResourcePresentPrivateDriverData","symbol_ids":["D3DKMTGetResourcePresentPrivateDriverData","NtGdiDdDDIGetResourcePresentPrivateDriverData","ZwGdiDdDDIGetResourcePresentPrivateDriverData"]}
