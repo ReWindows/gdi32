@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31280,"/size":16,"@id":"SetTextCharacterExtra#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40432,"/size":16,"@id":"EudcUnloadLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41296,"/size":16,"@id":"FloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53872,"/size":16,"@id":"NtGdiGetDCObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57968,"/size":32,"@id":"__imp_load_NtGdiSTROBJ_bGetAdvanceWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60992,"/size":32,"@id":"__imp_load_PolyDrawImpl"}

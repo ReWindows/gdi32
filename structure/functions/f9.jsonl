@@ -1,1 +1,5 @@
+{"@id":"D3DKMTSetStereoEnabled","symbol_ids":["D3DKMTSetStereoEnabled","NtGdiDdDDISetStereoEnabled"]}
+{"@id":"GetCertificateSize","symbol_ids":["GetCertificateSize","NtGdiGetCertificateSize"]}
+{"@id":"NtGdiSetMetaRgn","symbol_ids":["NtGdiSetMetaRgn"]}
+{"@id":"SetPixelV","symbol_ids":["SetPixelV"]}
 {"@id":"__imp_load_CreateBitmap","symbol_ids":["__imp_load_CreateBitmap"]}

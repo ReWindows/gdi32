@@ -1,4 +1,10 @@
-{"/rva":9664,"/size":96,"/vaddr":6442460608,"@id":"GetPixel_Forwarder"}
-{"/rva":7072,"/size":80,"/vaddr":6442458016,"@id":"SelectObject_Forwarder"}
-{"/rva":27952,"/size":16,"/vaddr":6442478896,"@id":"SetDIBits"}
-{"/rva":12464,"/size":0,"/vaddr":6442463408,"@id":"SetViewportExtEx#1"}
+{"/rva":29792,"/size":16,"/vaddr":6442480736,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
+{"/rva":47584,"/size":16,"/vaddr":6442498528,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
+{"/rva":170541,"/size":0,"/vaddr":6442621485,"@id":"ScriptCacheGetHeight"}
+{"/rva":14624,"/size":0,"/vaddr":6442465568,"@id":"SetDIBits"}
+{"/rva":201840,"/size":0,"/vaddr":6442652784,"@id":"__imp_NtGdiGradientFill"}
+{"/rva":80256,"/size":0,"/vaddr":6442531200,"@id":"__imp_RtlLeaveCriticalSection"}
+{"/rva":33008,"/size":32,"/vaddr":6442483952,"@id":"__imp_load_CopyEnhMetaFileA"}
+{"/rva":57872,"/size":32,"/vaddr":6442508816,"@id":"__imp_load_NtGdiSTROBJ_bEnum"}
+{"/rva":60896,"/size":32,"/vaddr":6442511840,"@id":"__imp_load_PlayMetaFileRecord"}
+{"/rva":63728,"/size":32,"/vaddr":6442514672,"@id":"__imp_load_UpdateICMRegKeyW"}
