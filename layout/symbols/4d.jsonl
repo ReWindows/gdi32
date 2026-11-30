@@ -1,6 +1,6 @@
 {"/rva":32352,"/size":64,"/vaddr":6442483296,"@id":"CloseMetaFileStub"}
 {"/rva":19808,"/size":0,"/vaddr":6442470752,"@id":"CreateCompatibleDC"}
-{"/rva":113102,"/size":0,"/vaddr":6442564046,"@id":"D3DKMTCreateContextVirtual"}
+{"/rva":113112,"/size":0,"/vaddr":6442564056,"@id":"D3DKMTCreateContextVirtual"}
 {"/rva":44672,"/size":0,"/vaddr":6442495616,"@id":"DdEntry13"}
 {"/rva":34784,"/size":0,"/vaddr":6442485728,"@id":"EngStrokeAndFillPath"}
 {"/rva":39296,"/size":12,"/vaddr":6442490240,"@id":"GetFontRealizationInfo"}

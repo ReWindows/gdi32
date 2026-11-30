@@ -1,5 +1,5 @@
 {"/rva":11952,"/size":2400,"/vaddr":6442462896,"@id":"CombineRgn"}
-{"/rva":126788,"/size":0,"/vaddr":6442577732,"@id":"D3DKMTUpdateAllocationProperty"}
+{"/rva":126866,"/size":0,"/vaddr":6442577810,"@id":"D3DKMTUpdateAllocationProperty"}
 {"/rva":34544,"/size":0,"/vaddr":6442485488,"@id":"EngCheckAbort"}
 {"/rva":34256,"/size":16,"/vaddr":6442485200,"@id":"NtGdiCreateOPMProtectedOutputs"}
 {"/rva":24480,"/size":80,"/vaddr":6442475424,"@id":"RectVisibleStub"}

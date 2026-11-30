@@ -1,4 +1,4 @@
-{"/rva":118136,"/size":0,"/vaddr":6442569080,"@id":"D3DKMTGetSetSwapChainMetadata"}
+{"/rva":118146,"/size":0,"/vaddr":6442569090,"@id":"D3DKMTGetSetSwapChainMetadata"}
 {"/rva":45728,"/size":12,"/vaddr":6442496672,"@id":"NtGdiDdReenableDirectDrawObject"}
 {"/rva":34624,"/size":16,"/vaddr":6442485568,"@id":"NtGdiEngEraseSurface"}
 {"/rva":53088,"/size":12,"/vaddr":6442504032,"@id":"RemoveFontResourceExW"}

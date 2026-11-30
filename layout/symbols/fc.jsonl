@@ -1,5 +1,5 @@
 {"/rva":7824,"/size":160,"/vaddr":6442458768,"@id":"CreatePolygonRgn"}
-{"/rva":112007,"/size":0,"/vaddr":6442562951,"@id":"D3DKMTCheckExclusiveOwnership"}
+{"/rva":112017,"/size":0,"/vaddr":6442562961,"@id":"D3DKMTCheckExclusiveOwnership"}
 {"/rva":47424,"/size":12,"/vaddr":6442498368,"@id":"ExtCreatePen"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsSetTextAlignImplPresent"}
 {"/rva":162352,"/size":0,"/vaddr":6442613296,"@id":"__imp_GdiEntry11"}

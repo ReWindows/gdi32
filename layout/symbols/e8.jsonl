@@ -1,4 +1,4 @@
-{"/rva":112913,"/size":0,"/vaddr":6442563857,"@id":"D3DKMTCreateAllocation2"}
+{"/rva":112923,"/size":0,"/vaddr":6442563867,"@id":"D3DKMTCreateAllocation2"}
 {"/rva":11888,"/size":64,"/vaddr":6442462832,"@id":"HANDLE_TO_INDEX"}
 {"/rva":34400,"/size":16,"/vaddr":6442485344,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
 {"/rva":160104,"/size":0,"/vaddr":6442611048,"@id":"__imp_GdiAlphaBlend"}

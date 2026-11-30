@@ -1,5 +1,5 @@
-{"/rva":116041,"/size":0,"/vaddr":6442566985,"@id":"D3DKMTEnumProcesses"}
-{"/rva":119224,"/size":0,"/vaddr":6442570168,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceSupport"}
+{"/rva":116051,"/size":0,"/vaddr":6442566995,"@id":"D3DKMTEnumProcesses"}
+{"/rva":119234,"/size":0,"/vaddr":6442570178,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceSupport"}
 {"/rva":47264,"/size":12,"/vaddr":6442498208,"@id":"EnumFontsA"}
 {"/rva":50080,"/size":12,"/vaddr":6442501024,"@id":"GdiPlayPrivatePageEMF"}
 {"/rva":31888,"/size":0,"/vaddr":6442482832,"@id":"GetEnhMetaFileBits"}

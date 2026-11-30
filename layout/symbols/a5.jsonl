@@ -1,6 +1,6 @@
 {"/rva":42000,"/size":0,"/vaddr":6442492944,"@id":"#ordinal1006"}
 {"/rva":43456,"/size":12,"/vaddr":6442494400,"@id":"CheckColorsInGamut"}
-{"/rva":113715,"/size":0,"/vaddr":6442564659,"@id":"D3DKMTCreateOverlay"}
+{"/rva":113725,"/size":0,"/vaddr":6442564669,"@id":"D3DKMTCreateOverlay"}
 {"/rva":48128,"/size":12,"/vaddr":6442499072,"@id":"GdiConvertRegion"}
 {"/rva":49984,"/size":12,"/vaddr":6442500928,"@id":"GdiPlayEMF"}
 {"/rva":39168,"/size":12,"/vaddr":6442490112,"@id":"GetCharWidth32A"}

@@ -1,6 +1,6 @@
 {"/rva":43776,"/size":12,"/vaddr":6442494720,"@id":"CopyMetaFileW"}
-{"/rva":111536,"/size":0,"/vaddr":6442562480,"@id":"D3DKMTAcquireKeyedMutex2"}
-{"/rva":119383,"/size":0,"/vaddr":6442570327,"@id":"D3DKMTNetDispStartMiracastDisplayDevice2"}
+{"/rva":111546,"/size":0,"/vaddr":6442562490,"@id":"D3DKMTAcquireKeyedMutex2"}
+{"/rva":119393,"/size":0,"/vaddr":6442570337,"@id":"D3DKMTNetDispStartMiracastDisplayDevice2"}
 {"/rva":48160,"/size":12,"/vaddr":6442499104,"@id":"GdiConvertToDevmodeW"}
 {"/rva":52096,"/size":12,"/vaddr":6442503040,"@id":"GetMiterLimit"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsSetStretchBltModeImplPresent"}

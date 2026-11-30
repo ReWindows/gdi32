@@ -2,7 +2,7 @@
 {"/rva":20160,"/size":0,"/vaddr":6442471104,"@id":"GetTextExtentPoint32W"}
 {"/rva":45216,"/size":12,"/vaddr":6442496160,"@id":"NtGdiDdGetBltStatus"}
 {"/rva":57648,"/size":64,"/vaddr":6442508592,"@id":"UpdateColorsStub"}
-{"/rva":141372,"/size":0,"/vaddr":6442592316,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":141448,"/size":0,"/vaddr":6442592392,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":162264,"/size":0,"/vaddr":6442613208,"@id":"__imp_SaveDCImpl"}
 {"/rva":163552,"/size":0,"/vaddr":6442614496,"@id":"__imp_SetICMProfileA"}
 {"/rva":163584,"/size":0,"/vaddr":6442614528,"@id":"__imp_SetPixelV"}

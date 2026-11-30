@@ -1,5 +1,5 @@
-{"/rva":117183,"/size":0,"/vaddr":6442568127,"@id":"D3DKMTGetMultisampleMethodList"}
-{"/rva":122896,"/size":0,"/vaddr":6442573840,"@id":"D3DKMTReclaimAllocations2"}
+{"/rva":117193,"/size":0,"/vaddr":6442568137,"@id":"D3DKMTGetMultisampleMethodList"}
+{"/rva":122974,"/size":0,"/vaddr":6442573918,"@id":"D3DKMTReclaimAllocations2"}
 {"/rva":42912,"/size":12,"/vaddr":6442493856,"@id":"ModerncoreDeleteDC"}
 {"/rva":44736,"/size":12,"/vaddr":6442495680,"@id":"NtGdiDdCreateDirectDrawObject"}
 {"/rva":35552,"/size":0,"/vaddr":6442486496,"@id":"NtGdiSetMagicColors"}

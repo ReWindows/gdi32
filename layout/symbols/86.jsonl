@@ -4,7 +4,7 @@
 {"/rva":34800,"/size":0,"/vaddr":6442485744,"@id":"EngStrokePath"}
 {"/rva":34992,"/size":0,"/vaddr":6442485936,"@id":"GdiFullscreenControl"}
 {"/rva":20016,"/size":0,"/vaddr":6442470960,"@id":"GetDIBits"}
-{"/rva":134860,"/size":0,"/vaddr":6442585804,"@id":"LpkDrawTextEx"}
+{"/rva":134938,"/size":0,"/vaddr":6442585882,"@id":"LpkDrawTextEx"}
 {"/rva":35072,"/size":16,"/vaddr":6442486016,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
 {"/rva":35344,"/size":16,"/vaddr":6442486288,"@id":"NtGdiHT_Get8BPPMaskPalette"}
 {"/rva":67000,"/size":0,"/vaddr":6442517944,"@id":"__imp_NtGdiFullscreenControl"}

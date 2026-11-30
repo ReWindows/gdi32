@@ -1,7 +1,7 @@
 {"/rva":72352,"/size":0,"/vaddr":6442523296,"@id":"??_C@_1DG@JEPAHMPA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":112525,"/size":0,"/vaddr":6442563469,"@id":"D3DKMTCheckSinglePlaneForMultiPlaneOverlaySupport"}
-{"/rva":114183,"/size":0,"/vaddr":6442565127,"@id":"D3DKMTDDisplayEnum"}
-{"/rva":116211,"/size":0,"/vaddr":6442567155,"@id":"D3DKMTExtractBundleObject"}
+{"/rva":112535,"/size":0,"/vaddr":6442563479,"@id":"D3DKMTCheckSinglePlaneForMultiPlaneOverlaySupport"}
+{"/rva":114193,"/size":0,"/vaddr":6442565137,"@id":"D3DKMTDDisplayEnum"}
+{"/rva":116221,"/size":0,"/vaddr":6442567165,"@id":"D3DKMTExtractBundleObject"}
 {"/rva":44832,"/size":0,"/vaddr":6442495776,"@id":"DdEntry18"}
 {"/rva":34512,"/size":0,"/vaddr":6442485456,"@id":"EngAssociateSurface"}
 {"/rva":31584,"/size":128,"/vaddr":6442482528,"@id":"FrameRgnStub"}

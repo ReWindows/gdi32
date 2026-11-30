@@ -1,5 +1,5 @@
-{"/rva":120966,"/size":0,"/vaddr":6442571910,"@id":"D3DKMTOutputDuplGetFrameInfo"}
-{"/rva":123426,"/size":0,"/vaddr":6442574370,"@id":"D3DKMTRender"}
+{"/rva":120976,"/size":0,"/vaddr":6442571920,"@id":"D3DKMTOutputDuplGetFrameInfo"}
+{"/rva":123504,"/size":0,"/vaddr":6442574448,"@id":"D3DKMTRender"}
 {"/rva":34720,"/size":0,"/vaddr":6442485664,"@id":"EngPaint"}
 {"/rva":31488,"/size":0,"/vaddr":6442482432,"@id":"FillRgn"}
 {"/rva":37972,"/size":0,"/vaddr":6442488916,"@id":"IsSetWindowExtExPresent"}

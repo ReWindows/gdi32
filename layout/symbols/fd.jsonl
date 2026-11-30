@@ -1,12 +1,12 @@
-{"/rva":114497,"/size":0,"/vaddr":6442565441,"@id":"D3DKMTDestroyDCFromMemory"}
+{"/rva":114507,"/size":0,"/vaddr":6442565451,"@id":"D3DKMTDestroyDCFromMemory"}
 {"/rva":4208,"/size":128,"/vaddr":6442455152,"@id":"DeleteObject"}
 {"/rva":48992,"/size":12,"/vaddr":6442499936,"@id":"GdiEntry2"}
 {"/rva":51392,"/size":12,"/vaddr":6442502336,"@id":"GetDCDpiScaleValue"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsExtSelectClipRgnImplPresent"}
 {"/rva":36164,"/size":84,"/vaddr":6442487108,"@id":"IsGetNearestPaletteIndexPresent"}
-{"/rva":135126,"/size":0,"/vaddr":6442586070,"@id":"LpkGetTextExtentExPoint"}
+{"/rva":135204,"/size":0,"/vaddr":6442586148,"@id":"LpkGetTextExtentExPoint"}
 {"/rva":35520,"/size":0,"/vaddr":6442486464,"@id":"NtGdiScaleRgn"}
-{"/rva":138283,"/size":0,"/vaddr":6442589227,"@id":"ScriptRecordDigitSubstitution"}
+{"/rva":138361,"/size":0,"/vaddr":6442589305,"@id":"ScriptRecordDigitSubstitution"}
 {"/rva":164064,"/size":0,"/vaddr":6442615008,"@id":"__imp_GdiDllInitialize"}
 {"/rva":164096,"/size":0,"/vaddr":6442615040,"@id":"__imp_GetEnhMetaFileBits"}
 {"/rva":55625,"/size":18,"/vaddr":6442506569,"@id":"__imp_load_CreateBrushIndirect"}

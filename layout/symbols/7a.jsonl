@@ -1,8 +1,8 @@
 {"/rva":43296,"/size":12,"/vaddr":6442494240,"@id":"AddFontResourceTracking"}
 {"/rva":43840,"/size":12,"/vaddr":6442494784,"@id":"CreateColorSpaceW"}
 {"/rva":31056,"/size":0,"/vaddr":6442482000,"@id":"CreateEnhMetaFileA"}
-{"/rva":115603,"/size":0,"/vaddr":6442566547,"@id":"D3DKMTDisplayMuxSwitchFinish"}
-{"/rva":119053,"/size":0,"/vaddr":6442569997,"@id":"D3DKMTNetDispGetNextChunkInfo"}
+{"/rva":115613,"/size":0,"/vaddr":6442566557,"@id":"D3DKMTDisplayMuxSwitchFinish"}
+{"/rva":119063,"/size":0,"/vaddr":6442570007,"@id":"D3DKMTNetDispGetNextChunkInfo"}
 {"/rva":35296,"/size":0,"/vaddr":6442486240,"@id":"GetSuggestedOPMProtectedOutputArraySize"}
 {"/rva":35632,"/size":0,"/vaddr":6442486576,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
 {"/rva":53184,"/size":12,"/vaddr":6442504128,"@id":"ScaleViewportExtEx"}

@@ -1,4 +1,4 @@
-{"/rva":119947,"/size":0,"/vaddr":6442570891,"@id":"D3DKMTOpenBundleObjectNtHandleFromName"}
+{"/rva":119957,"/size":0,"/vaddr":6442570901,"@id":"D3DKMTOpenBundleObjectNtHandleFromName"}
 {"/rva":44704,"/size":12,"/vaddr":6442495648,"@id":"NtGdiDdColorControl"}
 {"/rva":162200,"/size":0,"/vaddr":6442613144,"@id":"__imp_GdiConvertFont"}
 {"/rva":162224,"/size":0,"/vaddr":6442613168,"@id":"__imp_GdiConvertRegion"}

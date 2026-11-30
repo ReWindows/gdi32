@@ -1,5 +1,5 @@
-{"/rva":114307,"/size":0,"/vaddr":6442565251,"@id":"D3DKMTDestroyAllocation"}
-{"/rva":124497,"/size":0,"/vaddr":6442575441,"@id":"D3DKMTSetProcessSchedulingPriorityBand"}
+{"/rva":114317,"/size":0,"/vaddr":6442565261,"@id":"D3DKMTDestroyAllocation"}
+{"/rva":124575,"/size":0,"/vaddr":6442575519,"@id":"D3DKMTSetProcessSchedulingPriorityBand"}
 {"/rva":34768,"/size":0,"/vaddr":6442485712,"@id":"EngStretchBltROP"}
 {"/rva":49792,"/size":12,"/vaddr":6442500736,"@id":"GdiIsMetaPrintDC"}
 {"/rva":51008,"/size":12,"/vaddr":6442501952,"@id":"GetCharABCWidthsFloatA"}

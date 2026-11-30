@@ -1,7 +1,7 @@
 {"/rva":34160,"/size":0,"/vaddr":6442485104,"@id":"CLIPOBJ_cEnumStart"}
 {"/rva":40384,"/size":133,"/vaddr":6442491328,"@id":"CreateEnhMetaFileW"}
-{"/rva":111937,"/size":0,"/vaddr":6442562881,"@id":"D3DKMTChangeVideoMemoryReservation"}
-{"/rva":116779,"/size":0,"/vaddr":6442567723,"@id":"D3DKMTGetContextSchedulingPriority"}
+{"/rva":111947,"/size":0,"/vaddr":6442562891,"@id":"D3DKMTChangeVideoMemoryReservation"}
+{"/rva":116789,"/size":0,"/vaddr":6442567733,"@id":"D3DKMTGetContextSchedulingPriority"}
 {"/rva":44544,"/size":12,"/vaddr":6442495488,"@id":"NtGdiD3dContextCreate"}
 {"/rva":160912,"/size":0,"/vaddr":6442611856,"@id":"__imp_CreateBrushIndirect"}
 {"/rva":161688,"/size":0,"/vaddr":6442612632,"@id":"__imp_NtGdiDdCreateSurfaceEx"}

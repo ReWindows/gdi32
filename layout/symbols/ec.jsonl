@@ -1,6 +1,6 @@
-{"/rva":111666,"/size":0,"/vaddr":6442562610,"@id":"D3DKMTAddSurfaceToSwapChain"}
-{"/rva":119671,"/size":0,"/vaddr":6442570615,"@id":"D3DKMTOfferAllocations"}
-{"/rva":128744,"/size":0,"/vaddr":6442579688,"@id":"DeviceCapabilitiesExW"}
+{"/rva":111676,"/size":0,"/vaddr":6442562620,"@id":"D3DKMTAddSurfaceToSwapChain"}
+{"/rva":119681,"/size":0,"/vaddr":6442570625,"@id":"D3DKMTOfferAllocations"}
+{"/rva":128822,"/size":0,"/vaddr":6442579766,"@id":"DeviceCapabilitiesExW"}
 {"/rva":18480,"/size":96,"/vaddr":6442469424,"@id":"ExtSelectClipRgn"}
 {"/rva":48512,"/size":133,"/vaddr":6442499456,"@id":"GdiDisableUMPDSandboxing"}
 {"/rva":35824,"/size":12,"/vaddr":6442486768,"@id":"GetDCBrushColor"}

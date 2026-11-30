@@ -1,4 +1,4 @@
-{"/rva":113404,"/size":0,"/vaddr":6442564348,"@id":"D3DKMTCreateHwQueue"}
+{"/rva":113414,"/size":0,"/vaddr":6442564358,"@id":"D3DKMTCreateHwQueue"}
 {"/rva":44864,"/size":0,"/vaddr":6442495808,"@id":"DdEntry19"}
 {"/rva":47744,"/size":12,"/vaddr":6442498688,"@id":"GdiArtificialDecrementDriver"}
 {"/rva":48448,"/size":12,"/vaddr":6442499392,"@id":"GdiDeleteSpoolFileHandle"}

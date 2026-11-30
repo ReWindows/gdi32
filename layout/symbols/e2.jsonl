@@ -1,9 +1,9 @@
 {"/rva":8512,"/size":144,"/vaddr":6442459456,"@id":"D3DKMTOpenAdapterFromGdiDisplayName"}
-{"/rva":125755,"/size":0,"/vaddr":6442576699,"@id":"D3DKMTSignalSynchronizationObjectFromGpu"}
+{"/rva":125833,"/size":0,"/vaddr":6442576777,"@id":"D3DKMTSignalSynchronizationObjectFromGpu"}
 {"/rva":51168,"/size":12,"/vaddr":6442502112,"@id":"GetCharWidthFloatA"}
 {"/rva":52224,"/size":12,"/vaddr":6442503168,"@id":"GetPolyFillMode"}
 {"/rva":42880,"/size":12,"/vaddr":6442493824,"@id":"ModerncoreCreateICW"}
-{"/rva":136935,"/size":0,"/vaddr":6442587879,"@id":"ScriptFreeCache"}
+{"/rva":137013,"/size":0,"/vaddr":6442587957,"@id":"ScriptFreeCache"}
 {"/rva":161848,"/size":0,"/vaddr":6442612792,"@id":"__imp_EngCreateDeviceSurface"}
 {"/rva":160664,"/size":0,"/vaddr":6442611608,"@id":"__imp_GetTextExtentPoint32W"}
 {"/rva":67568,"/size":0,"/vaddr":6442518512,"@id":"__imp_NtGdiDDCCIGetCapabilitiesStringLength"}

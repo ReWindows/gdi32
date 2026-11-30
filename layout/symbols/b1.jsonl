@@ -1,4 +1,4 @@
-{"/rva":113983,"/size":0,"/vaddr":6442564927,"@id":"D3DKMTCreateSynchronizationObject"}
+{"/rva":113993,"/size":0,"/vaddr":6442564937,"@id":"D3DKMTCreateSynchronizationObject"}
 {"/rva":51968,"/size":12,"/vaddr":6442502912,"@id":"GetLogColorSpaceW"}
 {"/rva":29264,"/size":112,"/vaddr":6442480208,"@id":"GetMetaFileBitsExStub"}
 {"/rva":57312,"/size":0,"/vaddr":6442508256,"@id":"GetRasterizerCaps"}

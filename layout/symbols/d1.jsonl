@@ -1,6 +1,7 @@
-{"/rva":118567,"/size":0,"/vaddr":6442569511,"@id":"D3DKMTInvalidateActiveVidPn"}
-{"/rva":122625,"/size":0,"/vaddr":6442573569,"@id":"D3DKMTQueryStatistics"}
-{"/rva":123033,"/size":0,"/vaddr":6442573977,"@id":"D3DKMTRegisterVailProcess"}
+{"/rva":118577,"/size":0,"/vaddr":6442569521,"@id":"D3DKMTInvalidateActiveVidPn"}
+{"/rva":122174,"/size":0,"/vaddr":6442573118,"@id":"D3DKMTQueryFeatureInterface"}
+{"/rva":122703,"/size":0,"/vaddr":6442573647,"@id":"D3DKMTQueryStatistics"}
+{"/rva":123111,"/size":0,"/vaddr":6442574055,"@id":"D3DKMTRegisterVailProcess"}
 {"/rva":36080,"/size":0,"/vaddr":6442487024,"@id":"IsCreatePalettePresent"}
 {"/rva":39700,"/size":0,"/vaddr":6442490644,"@id":"IsGetCharWidthAPresent"}
 {"/rva":37888,"/size":0,"/vaddr":6442488832,"@id":"IsGetDIBitsPresent"}

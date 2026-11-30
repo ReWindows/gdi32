@@ -1,7 +1,7 @@
 {"/rva":42224,"/size":0,"/vaddr":6442493168,"@id":"#ordinal1002"}
 {"/rva":29600,"/size":64,"/vaddr":6442480544,"@id":"CreatePaletteStub"}
-{"/rva":120282,"/size":0,"/vaddr":6442571226,"@id":"D3DKMTOpenNtHandleFromName"}
-{"/rva":124762,"/size":0,"/vaddr":6442575706,"@id":"D3DKMTSetStablePowerState"}
+{"/rva":120292,"/size":0,"/vaddr":6442571236,"@id":"D3DKMTOpenNtHandleFromName"}
+{"/rva":124840,"/size":0,"/vaddr":6442575784,"@id":"D3DKMTSetStablePowerState"}
 {"/rva":39700,"/size":84,"/vaddr":6442490644,"@id":"IsGetTextExtentExPointWPresent"}
 {"/rva":35360,"/size":16,"/vaddr":6442486304,"@id":"PATHOBJ_bEnum"}
 {"/rva":29664,"/size":112,"/vaddr":6442480608,"@id":"PolylineTo"}

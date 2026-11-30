@@ -1,5 +1,5 @@
-{"/rva":113222,"/size":0,"/vaddr":6442564166,"@id":"D3DKMTCreateDevice"}
-{"/rva":124341,"/size":0,"/vaddr":6442575285,"@id":"D3DKMTSetMonitorColorSpaceTransform"}
+{"/rva":113232,"/size":0,"/vaddr":6442564176,"@id":"D3DKMTCreateDevice"}
+{"/rva":124419,"/size":0,"/vaddr":6442575363,"@id":"D3DKMTSetMonitorColorSpaceTransform"}
 {"/rva":34464,"/size":0,"/vaddr":6442485408,"@id":"EnableEUDC"}
 {"/rva":27168,"/size":96,"/vaddr":6442478112,"@id":"GdiCommentStub"}
 {"/rva":39392,"/size":12,"/vaddr":6442490336,"@id":"GetOutlineTextMetricsW"}

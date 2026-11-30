@@ -1,5 +1,5 @@
-{"/rva":119608,"/size":0,"/vaddr":6442570552,"@id":"D3DKMTNotifyWorkSubmission"}
-{"/rva":125370,"/size":0,"/vaddr":6442576314,"@id":"D3DKMTSharedPrimaryLockNotification"}
+{"/rva":119618,"/size":0,"/vaddr":6442570562,"@id":"D3DKMTNotifyWorkSubmission"}
+{"/rva":125448,"/size":0,"/vaddr":6442576392,"@id":"D3DKMTSharedPrimaryLockNotification"}
 {"/rva":45664,"/size":0,"/vaddr":6442496608,"@id":"DdEntry41"}
 {"/rva":22960,"/size":80,"/vaddr":6442473904,"@id":"GetClipBox"}
 {"/rva":18240,"/size":128,"/vaddr":6442469184,"@id":"GetObjectTypeStub"}

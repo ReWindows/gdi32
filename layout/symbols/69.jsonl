@@ -1,7 +1,7 @@
 {"/rva":57008,"/size":0,"/vaddr":6442507952,"@id":"#ordinal1008"}
-{"/rva":114803,"/size":0,"/vaddr":6442565747,"@id":"D3DKMTDestroyKeyedMutex"}
-{"/rva":118628,"/size":0,"/vaddr":6442569572,"@id":"D3DKMTInvalidateCache"}
-{"/rva":118793,"/size":0,"/vaddr":6442569737,"@id":"D3DKMTLock2"}
+{"/rva":114813,"/size":0,"/vaddr":6442565757,"@id":"D3DKMTDestroyKeyedMutex"}
+{"/rva":118638,"/size":0,"/vaddr":6442569582,"@id":"D3DKMTInvalidateCache"}
+{"/rva":118803,"/size":0,"/vaddr":6442569747,"@id":"D3DKMTLock2"}
 {"/rva":34816,"/size":0,"/vaddr":6442485760,"@id":"EngTextOut"}
 {"/rva":35008,"/size":0,"/vaddr":6442485952,"@id":"GdiGetSpoolMessage"}
 {"/rva":37408,"/size":12,"/vaddr":6442488352,"@id":"GetBrushOrgEx"}

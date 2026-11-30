@@ -1,8 +1,8 @@
 {"/rva":56656,"/size":64,"/vaddr":6442507600,"@id":"AddFontResourceW"}
 {"/rva":21856,"/size":0,"/vaddr":6442472800,"@id":"CreateCompatibleBitmap"}
 {"/rva":24160,"/size":112,"/vaddr":6442475104,"@id":"CreateDCA"}
-{"/rva":114057,"/size":0,"/vaddr":6442565001,"@id":"D3DKMTCreateSynchronizationObject2"}
-{"/rva":118919,"/size":0,"/vaddr":6442569863,"@id":"D3DKMTMapGpuVirtualAddress"}
+{"/rva":114067,"/size":0,"/vaddr":6442565011,"@id":"D3DKMTCreateSynchronizationObject2"}
+{"/rva":118929,"/size":0,"/vaddr":6442569873,"@id":"D3DKMTMapGpuVirtualAddress"}
 {"/rva":45408,"/size":0,"/vaddr":6442496352,"@id":"DdEntry34"}
 {"/rva":34576,"/size":0,"/vaddr":6442485520,"@id":"EngCreateClip"}
 {"/rva":43024,"/size":16,"/vaddr":6442493968,"@id":"InternalDeleteDC"}

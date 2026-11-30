@@ -1,4 +1,4 @@
-{"/rva":118359,"/size":0,"/vaddr":6442569303,"@id":"D3DKMTGetSwapChainSurfacePhysicalAddress"}
+{"/rva":118369,"/size":0,"/vaddr":6442569313,"@id":"D3DKMTGetSwapChainSurfacePhysicalAddress"}
 {"/rva":44992,"/size":0,"/vaddr":6442495936,"@id":"DdEntry22"}
 {"/rva":49856,"/size":12,"/vaddr":6442500800,"@id":"GdiIsScreenDC"}
 {"/rva":51808,"/size":12,"/vaddr":6442502752,"@id":"GetGraphicsMode"}

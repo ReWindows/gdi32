@@ -1,4 +1,4 @@
-{"/rva":124265,"/size":0,"/vaddr":6442575209,"@id":"D3DKMTSetMemoryBudgetTarget"}
+{"/rva":124343,"/size":0,"/vaddr":6442575287,"@id":"D3DKMTSetMemoryBudgetTarget"}
 {"/rva":34624,"/size":0,"/vaddr":6442485568,"@id":"EngEraseSurface"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsUnrealizeObjectPresent"}
 {"/rva":45248,"/size":12,"/vaddr":6442496192,"@id":"NtGdiD3dContextDestroyAll"}

@@ -1,8 +1,8 @@
 {"/rva":73520,"/size":0,"/vaddr":6442524464,"@id":"??_C@_1EO@HCPNJFFA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":113036,"/size":0,"/vaddr":6442563980,"@id":"D3DKMTCreateContext"}
-{"/rva":116974,"/size":0,"/vaddr":6442567918,"@id":"D3DKMTGetDisplayModeList"}
-{"/rva":121439,"/size":0,"/vaddr":6442572383,"@id":"D3DKMTPinResources"}
-{"/rva":123641,"/size":0,"/vaddr":6442574585,"@id":"D3DKMTSetAllocationPriority"}
+{"/rva":113046,"/size":0,"/vaddr":6442563990,"@id":"D3DKMTCreateContext"}
+{"/rva":116984,"/size":0,"/vaddr":6442567928,"@id":"D3DKMTGetDisplayModeList"}
+{"/rva":121449,"/size":0,"/vaddr":6442572393,"@id":"D3DKMTPinResources"}
+{"/rva":123719,"/size":0,"/vaddr":6442574663,"@id":"D3DKMTSetAllocationPriority"}
 {"/rva":50336,"/size":12,"/vaddr":6442501280,"@id":"GdiSetAttrs"}
 {"/rva":39700,"/size":0,"/vaddr":6442490644,"@id":"IsGetGlyphOutlineWPresent"}
 {"/rva":35408,"/size":0,"/vaddr":6442486352,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}

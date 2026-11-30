@@ -1,5 +1,5 @@
 {"/rva":42160,"/size":0,"/vaddr":6442493104,"@id":"#ordinal1000"}
-{"/rva":119868,"/size":0,"/vaddr":6442570812,"@id":"D3DKMTOpenAdapterFromLuid"}
+{"/rva":119878,"/size":0,"/vaddr":6442570822,"@id":"D3DKMTOpenAdapterFromLuid"}
 {"/rva":49440,"/size":12,"/vaddr":6442500384,"@id":"GdiGetDevmodeForPage"}
 {"/rva":37972,"/size":0,"/vaddr":6442488916,"@id":"IsCreateBitmapIndirectPresent"}
 {"/rva":37696,"/size":12,"/vaddr":6442488640,"@id":"SetBrushOrgEx"}

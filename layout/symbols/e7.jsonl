@@ -1,7 +1,7 @@
 {"/rva":72240,"/size":0,"/vaddr":6442523184,"@id":"??_C@_1DG@DOPJLEHL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":114678,"/size":0,"/vaddr":6442565622,"@id":"D3DKMTDestroyHwContext"}
-{"/rva":121772,"/size":0,"/vaddr":6442572716,"@id":"D3DKMTPresentMultiPlaneOverlay3"}
-{"/rva":125674,"/size":0,"/vaddr":6442576618,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
+{"/rva":114688,"/size":0,"/vaddr":6442565632,"@id":"D3DKMTDestroyHwContext"}
+{"/rva":121782,"/size":0,"/vaddr":6442572726,"@id":"D3DKMTPresentMultiPlaneOverlay3"}
+{"/rva":125752,"/size":0,"/vaddr":6442576696,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
 {"/rva":35664,"/size":133,"/vaddr":6442486608,"@id":"EnumObjects"}
 {"/rva":17552,"/size":208,"/vaddr":6442468496,"@id":"ExtTextOutW"}
 {"/rva":49696,"/size":12,"/vaddr":6442500640,"@id":"GdiHandleBeingTracked"}

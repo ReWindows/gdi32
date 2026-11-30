@@ -1,5 +1,5 @@
-{"/rva":114554,"/size":0,"/vaddr":6442565498,"@id":"D3DKMTDestroyDevice"}
-{"/rva":117588,"/size":0,"/vaddr":6442568532,"@id":"D3DKMTGetProcessDeviceRemovalSupport"}
+{"/rva":114564,"/size":0,"/vaddr":6442565508,"@id":"D3DKMTDestroyDevice"}
+{"/rva":117598,"/size":0,"/vaddr":6442568542,"@id":"D3DKMTGetProcessDeviceRemovalSupport"}
 {"/rva":34656,"/size":0,"/vaddr":6442485600,"@id":"EngGradientFill"}
 {"/rva":48768,"/size":12,"/vaddr":6442499712,"@id":"GdiEntry1"}
 {"/rva":48864,"/size":12,"/vaddr":6442499808,"@id":"GdiEntry12"}

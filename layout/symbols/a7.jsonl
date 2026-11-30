@@ -5,7 +5,7 @@
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsGetTextExtentPoint32APresent"}
 {"/rva":35376,"/size":0,"/vaddr":6442486320,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
 {"/rva":23120,"/size":96,"/vaddr":6442474064,"@id":"PolyBezierTo"}
-{"/rva":138103,"/size":0,"/vaddr":6442589047,"@id":"ScriptPlaceOpenType"}
+{"/rva":138181,"/size":0,"/vaddr":6442589125,"@id":"ScriptPlaceOpenType"}
 {"/rva":163832,"/size":0,"/vaddr":6442614776,"@id":"__imp_ExtEscapeImpl"}
 {"/rva":162168,"/size":0,"/vaddr":6442613112,"@id":"__imp_GdiConvertBitmapV5"}
 {"/rva":162424,"/size":0,"/vaddr":6442613368,"@id":"__imp_GdiEntry6"}

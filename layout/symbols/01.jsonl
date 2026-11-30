@@ -1,4 +1,4 @@
-{"/rva":113847,"/size":0,"/vaddr":6442564791,"@id":"D3DKMTCreateProtectedSession"}
+{"/rva":113857,"/size":0,"/vaddr":6442564801,"@id":"D3DKMTCreateProtectedSession"}
 {"/rva":45152,"/size":0,"/vaddr":6442496096,"@id":"DdEntry27"}
 {"/rva":28128,"/size":64,"/vaddr":6442479072,"@id":"RealizePaletteStub"}
 {"/rva":160528,"/size":0,"/vaddr":6442611472,"@id":"__imp_GetCharABCWidthsW"}

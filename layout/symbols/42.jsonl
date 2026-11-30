@@ -3,7 +3,7 @@
 {"/rva":25776,"/size":32,"/vaddr":6442476720,"@id":"GdiSetLastError"}
 {"/rva":35072,"/size":0,"/vaddr":6442486016,"@id":"GetCOPPCompatibleOPMInformation"}
 {"/rva":40984,"/size":0,"/vaddr":6442491928,"@id":"IsCloseEnhMetaFilePresent"}
-{"/rva":138705,"/size":0,"/vaddr":6442589649,"@id":"ScriptStringGetLogicalWidths"}
+{"/rva":138783,"/size":0,"/vaddr":6442589727,"@id":"ScriptStringGetLogicalWidths"}
 {"/rva":53824,"/size":12,"/vaddr":6442504768,"@id":"SetSystemPaletteUse"}
 {"/rva":33232,"/size":64,"/vaddr":6442484176,"@id":"StartPage"}
 {"/rva":163648,"/size":0,"/vaddr":6442614592,"@id":"__imp_UnloadNetworkFonts"}

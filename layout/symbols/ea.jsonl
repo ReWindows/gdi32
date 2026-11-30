@@ -1,5 +1,5 @@
 {"/rva":31984,"/size":0,"/vaddr":6442482928,"@id":"CreateBitmapIndirect"}
-{"/rva":112600,"/size":0,"/vaddr":6442563544,"@id":"D3DKMTCheckVidPnExclusiveOwnership"}
+{"/rva":112610,"/size":0,"/vaddr":6442563554,"@id":"D3DKMTCheckVidPnExclusiveOwnership"}
 {"/rva":49760,"/size":12,"/vaddr":6442500704,"@id":"GdiIsMetaFileDC"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsRemoveFontResourceWImplPresent"}
 {"/rva":34864,"/size":16,"/vaddr":6442485808,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}

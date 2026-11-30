@@ -1,4 +1,4 @@
-{"/rva":117382,"/size":0,"/vaddr":6442568326,"@id":"D3DKMTGetPostCompositionCaps"}
+{"/rva":117392,"/size":0,"/vaddr":6442568336,"@id":"D3DKMTGetPostCompositionCaps"}
 {"/rva":42192,"/size":12,"/vaddr":6442493136,"@id":"DwmHLsurfSetPresentFlags"}
 {"/rva":46752,"/size":12,"/vaddr":6442497696,"@id":"EngDeleteSemaphore"}
 {"/rva":38816,"/size":133,"/vaddr":6442489760,"@id":"EnumFontFamiliesExW"}

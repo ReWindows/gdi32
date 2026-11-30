@@ -1,4 +1,4 @@
-{"/rva":113282,"/size":0,"/vaddr":6442564226,"@id":"D3DKMTCreateDoorbell"}
+{"/rva":113292,"/size":0,"/vaddr":6442564236,"@id":"D3DKMTCreateDoorbell"}
 {"/rva":45088,"/size":0,"/vaddr":6442496032,"@id":"DdEntry25"}
 {"/rva":48832,"/size":12,"/vaddr":6442499776,"@id":"GdiEntry11"}
 {"/rva":15632,"/size":448,"/vaddr":6442466576,"@id":"GetRgnBox"}
@@ -8,7 +8,7 @@
 {"/rva":35472,"/size":0,"/vaddr":6442486416,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":35584,"/size":0,"/vaddr":6442486528,"@id":"NtGdiXFORMOBJ_bApplyXform"}
 {"/rva":28128,"/size":0,"/vaddr":6442479072,"@id":"RealizePalette"}
-{"/rva":141432,"/size":0,"/vaddr":6442592376,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":141508,"/size":0,"/vaddr":6442592452,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":162240,"/size":0,"/vaddr":6442613184,"@id":"__imp_GdiCreateLocalEnhMetaFile"}
 {"/rva":162288,"/size":0,"/vaddr":6442613232,"@id":"__imp_GdiDescribePixelFormat"}
 {"/rva":161568,"/size":0,"/vaddr":6442612512,"@id":"__imp_NtGdiDdGetMoCompFormats"}

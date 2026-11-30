@@ -1,7 +1,7 @@
 {"/rva":51712,"/size":12,"/vaddr":6442502656,"@id":"GetFontResourceInfoW"}
 {"/rva":52768,"/size":12,"/vaddr":6442503712,"@id":"PaintRgn"}
 {"/rva":8896,"/size":320,"/vaddr":6442459840,"@id":"SetDIBitsToDeviceStub"}
-{"/rva":141412,"/size":0,"/vaddr":6442592356,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":141488,"/size":0,"/vaddr":6442592432,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":160264,"/size":0,"/vaddr":6442611208,"@id":"__imp_CreateDIBPatternBrushPt"}
 {"/rva":161880,"/size":0,"/vaddr":6442612824,"@id":"__imp_EngDeleteSemaphore"}
 {"/rva":162672,"/size":0,"/vaddr":6442613616,"@id":"__imp_GdiPlayScript"}

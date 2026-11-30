@@ -1,5 +1,5 @@
 {"/rva":7984,"/size":176,"/vaddr":6442458928,"@id":"CreateICW"}
-{"/rva":122967,"/size":0,"/vaddr":6442573911,"@id":"D3DKMTRegisterTrimNotification"}
+{"/rva":123045,"/size":0,"/vaddr":6442573989,"@id":"D3DKMTRegisterTrimNotification"}
 {"/rva":52192,"/size":12,"/vaddr":6442503136,"@id":"GetPixelFormat"}
 {"/rva":54472,"/size":84,"/vaddr":6442505416,"@id":"IsGdiTrackHDeletePresent"}
 {"/rva":45152,"/size":12,"/vaddr":6442496096,"@id":"NtGdiDdFlipToGDISurface"}

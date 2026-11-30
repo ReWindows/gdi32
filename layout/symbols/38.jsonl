@@ -1,4 +1,4 @@
-{"/rva":127694,"/size":0,"/vaddr":6442578638,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
+{"/rva":127772,"/size":0,"/vaddr":6442578716,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
 {"/rva":49632,"/size":12,"/vaddr":6442500576,"@id":"GdiGetSpoolFileHandle"}
 {"/rva":39700,"/size":0,"/vaddr":6442490644,"@id":"IsGetOutlineTextMetricsAPresent"}
 {"/rva":161160,"/size":0,"/vaddr":6442612104,"@id":"__imp_CopyEnhMetaFileA"}

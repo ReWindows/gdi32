@@ -1,5 +1,5 @@
-{"/rva":120826,"/size":0,"/vaddr":6442571770,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}
-{"/rva":126858,"/size":0,"/vaddr":6442577802,"@id":"D3DKMTUpdateGpuVirtualAddress"}
+{"/rva":120836,"/size":0,"/vaddr":6442571780,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}
+{"/rva":126936,"/size":0,"/vaddr":6442577880,"@id":"D3DKMTUpdateGpuVirtualAddress"}
 {"/rva":29008,"/size":64,"/vaddr":6442479952,"@id":"DeleteEnhMetaFileStub"}
 {"/rva":47104,"/size":12,"/vaddr":6442498048,"@id":"EngQueryLocalTime"}
 {"/rva":37472,"/size":12,"/vaddr":6442488416,"@id":"GetMapMode"}

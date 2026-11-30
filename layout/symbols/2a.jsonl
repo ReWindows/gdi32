@@ -1,5 +1,5 @@
 {"/rva":73600,"/size":0,"/vaddr":6442524544,"@id":"??_C@_1EO@GAEIDKLO@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":120359,"/size":0,"/vaddr":6442571303,"@id":"D3DKMTOpenProtectedSessionFromNtHandle"}
+{"/rva":120369,"/size":0,"/vaddr":6442571313,"@id":"D3DKMTOpenProtectedSessionFromNtHandle"}
 {"/rva":34752,"/size":0,"/vaddr":6442485696,"@id":"EngStretchBlt"}
 {"/rva":31584,"/size":0,"/vaddr":6442482528,"@id":"FrameRgn"}
 {"/rva":35056,"/size":0,"/vaddr":6442486000,"@id":"GetBitmapDpiScaleValue"}

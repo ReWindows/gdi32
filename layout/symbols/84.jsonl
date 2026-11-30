@@ -1,6 +1,6 @@
 {"/rva":71920,"/size":0,"/vaddr":6442522864,"@id":"??_C@_1DG@CKOGEOLG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":44256,"/size":12,"/vaddr":6442495200,"@id":"CreateICA"}
-{"/rva":121243,"/size":0,"/vaddr":6442572187,"@id":"D3DKMTOutputDuplPresentToHwQueue"}
+{"/rva":121253,"/size":0,"/vaddr":6442572197,"@id":"D3DKMTOutputDuplPresentToHwQueue"}
 {"/rva":49920,"/size":12,"/vaddr":6442500864,"@id":"GdiLoadType1Fonts"}
 {"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsPolyPolygonPresent"}
 {"/rva":161056,"/size":0,"/vaddr":6442612000,"@id":"__imp_AddFontResourceExW"}

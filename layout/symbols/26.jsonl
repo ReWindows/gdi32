@@ -1,6 +1,6 @@
 {"/rva":34112,"/size":0,"/vaddr":6442485056,"@id":"BRUSHOBJ_ulGetBrushColor"}
-{"/rva":118499,"/size":0,"/vaddr":6442569443,"@id":"D3DKMTGetYieldPercentage"}
-{"/rva":125520,"/size":0,"/vaddr":6442576464,"@id":"D3DKMTSignalSynchronizationObject"}
+{"/rva":118509,"/size":0,"/vaddr":6442569453,"@id":"D3DKMTGetYieldPercentage"}
+{"/rva":125598,"/size":0,"/vaddr":6442576542,"@id":"D3DKMTSignalSynchronizationObject"}
 {"/rva":35024,"/size":0,"/vaddr":6442485968,"@id":"GdiInitSpool"}
 {"/rva":49888,"/size":12,"/vaddr":6442500832,"@id":"GdiIsUMPDSandboxingEnabled"}
 {"/rva":35152,"/size":16,"/vaddr":6442486096,"@id":"NtGdiGetCharWidthInfo"}

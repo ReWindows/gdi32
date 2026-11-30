@@ -1,6 +1,6 @@
 {"/rva":43264,"/size":12,"/vaddr":6442494208,"@id":"AddFontResourceExW"}
 {"/rva":36672,"/size":133,"/vaddr":6442487616,"@id":"ChoosePixelFormat"}
-{"/rva":126583,"/size":0,"/vaddr":6442577527,"@id":"D3DKMTUnpinDirectFlipResources"}
+{"/rva":126661,"/size":0,"/vaddr":6442577605,"@id":"D3DKMTUnpinDirectFlipResources"}
 {"/rva":28480,"/size":64,"/vaddr":6442479424,"@id":"GetTextCharacterExtraStub"}
 {"/rva":34496,"/size":16,"/vaddr":6442485440,"@id":"NtGdiEngAlphaBlend"}
 {"/rva":34704,"/size":16,"/vaddr":6442485648,"@id":"NtGdiEngMarkBandingSurface"}
