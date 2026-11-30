@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5568,"/size":64,"@id":"CreateHalftonePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33792,"/size":16,"@id":"CreateHalftonePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28768,"/size":16,"@id":"D3DKMTDestroyAllocation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36768,"/size":16,"@id":"DdEntry51"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37152,"/size":16,"@id":"DdEntry8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51504,"/size":16,"@id":"NtGdiDvpColorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53088,"/size":16,"@id":"NtGdiFlattenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57792,"/size":16,"@id":"NtGdiRestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64416,"/size":32,"@id":"__imp_load_Ellipse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48112,"/size":32,"@id":"__imp_load_GetTextExtentExPointWPri"}

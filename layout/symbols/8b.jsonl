@@ -1,4 +1,11 @@
-{"/rva":15328,"/size":112,"/vaddr":6442466272,"@id":"GetFontFileInfo_Forwarder"}
-{"/rva":26320,"/size":0,"/vaddr":6442477264,"@id":"IsRealizePalettePresent"}
-{"/rva":32736,"/size":16,"/vaddr":6442483680,"@id":"SetMetaFileBitsEx"}
-{"/rva":30720,"/size":32,"/vaddr":6442481664,"@id":"__imp_load_GetTextExtentPointW"}
+{"/rva":34896,"/size":0,"/vaddr":6442485840,"@id":"DdEntry16"}
+{"/rva":45312,"/size":16,"/vaddr":6442496256,"@id":"GdiSwapBuffers"}
+{"/rva":20544,"/size":0,"/vaddr":6442471488,"@id":"IsRealizePalettePresent"}
+{"/rva":39840,"/size":16,"/vaddr":6442490784,"@id":"NtGdiEngStrokePath"}
+{"/rva":41040,"/size":16,"/vaddr":6442491984,"@id":"NtGdiFONTOBJ_pxoGetXform"}
+{"/rva":74912,"/size":0,"/vaddr":6442525856,"@id":"SetMetaFileBitsEx"}
+{"/rva":199440,"/size":0,"/vaddr":6442650384,"@id":"__imp_GdiArtificialDecrementDriver"}
+{"/rva":199888,"/size":0,"/vaddr":6442650832,"@id":"__imp_GdiIsPlayMetafileDC"}
+{"/rva":79512,"/size":0,"/vaddr":6442530456,"@id":"__imp_NtGdiDdDDISetDisplayMode"}
+{"/rva":37792,"/size":32,"/vaddr":6442488736,"@id":"__imp_load_EndPageImpl"}
+{"/rva":24768,"/size":32,"/vaddr":6442475712,"@id":"__imp_load_GetTextExtentPointW"}

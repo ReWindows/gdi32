@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30864,"/size":32,"@id":"__imp_load_GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":16,"@id":"D3DKMTCheckSharedResourceAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41136,"/size":16,"@id":"FillPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24576,"/size":32,"@id":"__imp_load_GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34576,"/size":32,"@id":"__imp_load_NtGdiDdBeginMoCompFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60448,"/size":32,"@id":"__imp_load_NtGdiWidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65216,"/size":32,"@id":"__imp_load_UnrealizeObject"}

@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20624,"/size":64,"@id":"CreateRectRgnIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29248,"/size":16,"@id":"OffsetViewportOrgEx#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33024,"/size":16,"@id":"CopyEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9040,"/size":32,"@id":"CreateRectRgnIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40656,"/size":16,"@id":"ExtTextOutAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41904,"/size":16,"@id":"GdiConvertEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42480,"/size":16,"@id":"GdiEndDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43584,"/size":16,"@id":"GdiGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43728,"/size":16,"@id":"GdiGetLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55920,"/size":16,"@id":"NtGdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41296,"/size":32,"@id":"__imp_load_FontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37072,"/size":32,"@id":"__imp_load_NtGdiDdAddAttachedSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58144,"/size":32,"@id":"__imp_load_NtGdiScaleViewportExtEx"}

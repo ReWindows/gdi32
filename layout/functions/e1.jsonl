@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32832,"/size":16,"@id":"CloseEnhMetaFile#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30224,"/size":16,"@id":"EnumFontsW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5808,"/size":80,"@id":"GetClipBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25584,"/size":16,"@id":"GetStockObject#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30480,"/size":16,"@id":"D3DKMTSharedPrimaryLockNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36240,"/size":16,"@id":"DdEntry41"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30816,"/size":16,"@id":"DeleteEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30848,"/size":16,"@id":"DocumentEventEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15024,"/size":80,"@id":"GetClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18704,"/size":80,"@id":"GetTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59200,"/size":32,"@id":"__imp_load_NtGdiSetMagicColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63424,"/size":32,"@id":"__imp_load_StartPageImpl"}

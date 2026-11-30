@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34144,"/size":16,"@id":"BeginGdiRendering#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9040,"/size":96,"@id":"GetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28464,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39360,"/size":16,"@id":"EngMultiByteToUnicodeN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41952,"/size":16,"@id":"GdiConvertFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4192,"/size":80,"@id":"GetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73312,"/size":112,"@id":"GetTextExtentPointA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49680,"/size":16,"@id":"NtGdiChangeGhostFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51600,"/size":16,"@id":"NtGdiDvpDestroyVideoPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55200,"/size":16,"@id":"NtGdiGetPixel"}

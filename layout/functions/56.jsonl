@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8848,"/size":192,"@id":"GdiTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29024,"/size":32,"@id":"__imp_load_SetViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37152,"/size":8,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21728,"/size":16,"@id":"GdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48768,"/size":16,"@id":"MirrorRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53616,"/size":16,"@id":"NtGdiGetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53104,"/size":32,"@id":"__imp_load_NtGdiFontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57712,"/size":32,"@id":"__imp_load_NtGdiResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23536,"/size":32,"@id":"__imp_load_SetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65488,"/size":2128,"@id":"_guard_dispatch_icall_nop"}

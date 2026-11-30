@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15840,"/size":96,"@id":"GetKerningPairsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29824,"/size":16,"@id":"D3DKMTPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48336,"/size":16,"@id":"GetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60048,"/size":16,"@id":"NtGdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27296,"/size":32,"@id":"__imp_load_DwmGetRedirectionStyle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46720,"/size":32,"@id":"__imp_load_GetFontDataImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43984,"/size":32,"@id":"__imp_load_NtGdiInitSpool"}

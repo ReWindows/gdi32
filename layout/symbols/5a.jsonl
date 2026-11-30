@@ -1,0 +1,12 @@
+{"/rva":14384,"/size":112,"/vaddr":6442465328,"@id":"PatBltStub"}
+{"/rva":60864,"/size":16,"/vaddr":6442511808,"@id":"PlayEnhMetaFileRecord"}
+{"/rva":74704,"/size":0,"/vaddr":6442525648,"@id":"RoundRect"}
+{"/rva":198808,"/size":0,"/vaddr":6442649752,"@id":"__imp_EndFormPage"}
+{"/rva":199696,"/size":0,"/vaddr":6442650640,"@id":"__imp_GdiEntry5"}
+{"/rva":78664,"/size":0,"/vaddr":6442529608,"@id":"__imp_NtGdiDdDDIConfigureSharedResource"}
+{"/rva":201392,"/size":0,"/vaddr":6442652336,"@id":"__imp_NtGdiFrameRgn"}
+{"/rva":201848,"/size":0,"/vaddr":6442652792,"@id":"__imp_NtGdiHLSurfGetInformation"}
+{"/rva":201952,"/size":0,"/vaddr":6442652896,"@id":"__imp_NtGdiModifyWorldTransform"}
+{"/rva":202768,"/size":0,"/vaddr":6442653712,"@id":"__imp_RemoveFontResourceExW"}
+{"/rva":44416,"/size":32,"/vaddr":6442495360,"@id":"__imp_load_GdiPlayEMF"}
+{"/rva":54976,"/size":32,"/vaddr":6442505920,"@id":"__imp_load_NtGdiGetObjectBitmapHandle"}

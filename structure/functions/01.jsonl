@@ -1,3 +1,11 @@
-{"@id":"PatBlt#1","symbol_ids":["PatBlt"]}
+{"@id":"DdEntry27","symbol_ids":["DdEntry27","NtGdiDdFlipToGDISurface"]}
+{"@id":"NtGdiModifyWorldTransform","symbol_ids":["NtGdiModifyWorldTransform"]}
+{"@id":"SetTextAlignImpl","symbol_ids":["SetTextAlignImpl"]}
+{"@id":"__imp_load_NtGdiDdGetAvailDriverMemory","symbol_ids":["__imp_load_NtGdiDdGetAvailDriverMemory"]}
+{"@id":"__imp_load_NtGdiDdQueryVisRgnUniqueness","symbol_ids":["__imp_load_NtGdiDdQueryVisRgnUniqueness"]}
+{"@id":"__imp_load_NtGdiDxgGenericThunk","symbol_ids":["__imp_load_NtGdiDxgGenericThunk"]}
+{"@id":"__imp_load_NtGdiGetColorAdjustment","symbol_ids":["__imp_load_NtGdiGetColorAdjustment"]}
+{"@id":"__imp_load_NtGdiGetETM","symbol_ids":["__imp_load_NtGdiGetETM"]}
+{"@id":"__imp_load_PolyTextOutA","symbol_ids":["__imp_load_PolyTextOutA"]}
 {"@id":"__imp_load_SetDIBColorTable","symbol_ids":["__imp_load_SetDIBColorTable"]}
 {"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_1_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_dc_l1_2_1_dll"]}
