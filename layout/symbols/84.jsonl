@@ -1,17 +1,7 @@
-{"/rva":97408,"/size":0,"/vaddr":6442548352,"@id":"??_C@_1DG@CKOGEOLG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":33808,"/size":20,"/vaddr":6442484752,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/rva":79364,"/size":88,"/vaddr":6442530308,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/rva":46144,"/size":12,"/vaddr":6442497088,"@id":"CreateICA"}
-{"/rva":149450,"/size":0,"/vaddr":6442600394,"@id":"D3DKMTOutputDuplPresentToHwQueue"}
-{"/rva":51808,"/size":12,"/vaddr":6442502752,"@id":"GdiLoadType1Fonts"}
-{"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsPolyPolygonPresent"}
-{"/rva":193824,"/size":0,"/vaddr":6442644768,"@id":"__imp_AddFontResourceExW"}
-{"/rva":193944,"/size":0,"/vaddr":6442644888,"@id":"__imp_CopyMetaFileA"}
-{"/rva":92240,"/size":0,"/vaddr":6442543184,"@id":"__imp_NtGdiGetOPMRandomNumber"}
-{"/rva":195032,"/size":0,"/vaddr":6442645976,"@id":"__imp_SelectClipPathImpl"}
-{"/rva":39372,"/size":20,"/vaddr":6442490316,"@id":"__imp_load_GetMapMode"}
-{"/rva":41388,"/size":20,"/vaddr":6442492332,"@id":"__imp_load_GetTextFaceW"}
-{"/rva":46444,"/size":20,"/vaddr":6442497388,"@id":"__imp_load_NtGdiD3dContextCreate"}
-{"/rva":46860,"/size":20,"/vaddr":6442497804,"@id":"__imp_load_NtGdiDdDeleteSurfaceObject"}
-{"/rva":180792,"/size":0,"/vaddr":6442631736,"@id":"__scrt_native_startup_lock"}
-{"/procedure_size":58,"/rva":4400,"/size":58,"/vaddr":6442455344,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/rva":43616,"/size":0,"/vaddr":6442494560,"@id":"??_C@_1DG@CKOGEOLG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"IsGetProcessSessionFontsPresent"}
+{"/rva":29984,"/size":80,"/vaddr":6442480928,"@id":"PathToRegion_Forwarder"}
+{"/rva":12997,"/size":18,"/vaddr":6442463941,"@id":"__imp_load_CreateRectRgn"}
+{"/rva":7668,"/size":18,"/vaddr":6442458612,"@id":"__imp_load_GetMapMode"}
+{"/rva":10036,"/size":18,"/vaddr":6442460980,"@id":"__imp_load_GetTextFaceW"}
+{"/rva":54376,"/size":0,"/vaddr":6442505320,"@id":"ext-ms-win-gdi-render-l1-1-0_NULL_THUNK_DATA_DLB"}

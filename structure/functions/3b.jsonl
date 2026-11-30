@@ -1,12 +1,2 @@
-{"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"]}
-{"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ","symbol_ids":["??1UsageIndexes@details_abi@wil@@QEAA@XZ"]}
-{"@id":"BRUSHOBJ_pvAllocRbrush","symbol_ids":["BRUSHOBJ_pvAllocRbrush","NtGdiBRUSHOBJ_pvAllocRbrush"]}
-{"@id":"EngGetDriverName","symbol_ids":["EngGetDriverName"]}
-{"@id":"GetCertificate","symbol_ids":["GetCertificate","NtGdiGetCertificate"]}
-{"@id":"GetWorldTransform","symbol_ids":["GetWorldTransform"]}
-{"@id":"PolyBezier","symbol_ids":["PolyBezier","PolyBezierStub"]}
-{"@id":"SetMiterLimit","symbol_ids":["SetMiterLimit"]}
-{"@id":"__imp_load_GdiIsPlayMetafileDC","symbol_ids":["__imp_load_GdiIsPlayMetafileDC"]}
-{"@id":"__imp_load_ResetDCWImpl","symbol_ids":["__imp_load_ResetDCWImpl"]}
-{"@id":"__imp_load_SetTextColorImpl","symbol_ids":["__imp_load_SetTextColorImpl"]}
+{"@id":"GetWorldTransform","symbol_ids":["GetWorldTransform","GetWorldTransform_Forwarder"]}
 {"@id":"__imp_load_SetWindowOrgEx","symbol_ids":["__imp_load_SetWindowOrgEx"]}

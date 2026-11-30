@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":58592,"/size":64,"@id":"CreateEllipticRgnIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47072,"/size":12,"@id":"DdEntry28"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47360,"/size":12,"@id":"DdEntry36"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":16,"@id":"EngDeletePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41088,"/size":12,"@id":"GetCharWidthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41376,"/size":12,"@id":"GetTextFaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51596,"/size":20,"@id":"__imp_load_GdiHandleBeingTracked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52876,"/size":20,"@id":"__imp_load_GetCharABCWidthsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40406,"/size":18,"@id":"__imp_load_SetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24624,"/size":112,"@id":"GetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27104,"/size":96,"@id":"GetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8190,"/size":18,"@id":"__imp_load_SetWindowExtEx"}

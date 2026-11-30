@@ -1,5 +1,2 @@
-{"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z","symbol_ids":["?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"]}
-{"@id":"ModerncoreDeleteDC","symbol_ids":["ModerncoreDeleteDC"]}
-{"@id":"NtGdiSetMagicColors","symbol_ids":["NtGdiSetMagicColors","SetMagicColors"]}
-{"@id":"__imp_load_DwmGetSurfaceData","symbol_ids":["__imp_load_DwmGetSurfaceData"]}
-{"@id":"__scrt_dllmain_exception_filter","symbol_ids":["__scrt_dllmain_exception_filter"]}
+{"@id":"__DllMainCRTStartup$filt$0","symbol_ids":["__DllMainCRTStartup$filt$0"]}
+{"@id":"__imp_load_DeleteDC","symbol_ids":["__imp_load_DeleteDC"]}

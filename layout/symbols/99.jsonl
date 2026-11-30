@@ -1,9 +1,4 @@
-{"/rva":20512,"/size":0,"/vaddr":6442471456,"@id":"#ordinal1004"}
-{"/rva":59472,"/size":48,"/vaddr":6442510416,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
-{"/rva":96792,"/size":0,"/vaddr":6442547736,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
-{"/rva":106944,"/size":0,"/vaddr":6442557888,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_4_dll"}
-{"/rva":45260,"/size":20,"/vaddr":6442496204,"@id":"__imp_load_AnyLinkedFonts"}
-{"/rva":42231,"/size":18,"/vaddr":6442493175,"@id":"__imp_load_CreateFontW"}
-{"/rva":39244,"/size":20,"/vaddr":6442490188,"@id":"__imp_load_GdiTransparentBlt"}
-{"/rva":32692,"/size":60,"/vaddr":6442483636,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/rva":123536,"/size":0,"/vaddr":6442574480,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsGetClipBoxPresent"}
+{"/rva":9964,"/size":18,"/vaddr":6442460908,"@id":"__imp_load_CreateFontW"}
+{"/rva":8010,"/size":18,"/vaddr":6442458954,"@id":"__imp_load_GdiTransparentBlt"}
+{"/rva":54624,"/size":0,"/vaddr":6442505568,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLB"}

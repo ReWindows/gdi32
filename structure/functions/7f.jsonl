@@ -1,5 +1,2 @@
-{"@id":"GetCharWidthI","symbol_ids":["GetCharWidthI"]}
-{"@id":"GetTextExtentExPointWPri","symbol_ids":["GetTextExtentExPointWPri"]}
-{"@id":"NtGdiXLATEOBJ_cGetPalette","symbol_ids":["NtGdiXLATEOBJ_cGetPalette","XLATEOBJ_cGetPalette"]}
-{"@id":"_RTC_Initialize","symbol_ids":["_RTC_Initialize"]}
+{"@id":"__imp_load_ExtTextOutW","symbol_ids":["__imp_load_ExtTextOutW"]}
 {"@id":"__imp_load_SetLayout","symbol_ids":["__imp_load_SetLayout"]}

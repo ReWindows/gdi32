@@ -1,6 +1,1 @@
-{"@id":"GetArcDirection","symbol_ids":["GetArcDirection"]}
-{"@id":"GetMetaFileA","symbol_ids":["GetMetaFileA"]}
-{"@id":"InternalDeleteObject","symbol_ids":["InternalDeleteObject"]}
-{"@id":"IsValidEnhMetaRecordOffExt","symbol_ids":["IsValidEnhMetaRecordOffExt"]}
-{"@id":"PolyTextOutA","symbol_ids":["PolyTextOutA"]}
-{"@id":"SetLayout","symbol_ids":["SetLayout"]}
+{"@id":"SetLayout","symbol_ids":["SetLayout","SetLayout_Forwarder"]}
