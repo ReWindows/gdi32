@@ -1,6 +1,1 @@
-{"@id":"#ordinal1003","symbol_ids":["#ordinal1003","DwmGetSurfaceData"]}
-{"@id":"DdEntry39","symbol_ids":["DdEntry39","NtGdiDdLock"]}
-{"@id":"GdiCleanCacheDC","symbol_ids":["GdiCleanCacheDC"]}
-{"@id":"GetObjectType","symbol_ids":["GetObjectType","GetObjectTypeStub"]}
-{"@id":"__imp_load_GetCharWidthI","symbol_ids":["__imp_load_GetCharWidthI"]}
-{"@id":"__scrt_stub_for_is_c_termination_complete","symbol_ids":["__scrt_stub_for_is_c_termination_complete","_is_c_termination_complete"]}
+{"@id":"GetObjectType","symbol_ids":["GetObjectType","GetObjectType_Forwarder"]}

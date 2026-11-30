@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16512,"/size":224,"@id":"CreateDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46784,"/size":12,"@id":"DdEntry2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48032,"/size":12,"@id":"DdEntry55"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48300,"/size":20,"@id":"__imp_load_DrawEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54252,"/size":20,"@id":"__imp_load_GetSystemPaletteUse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41840,"/size":18,"@id":"__imp_load_GetTextExtentPoint32W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39756,"/size":20,"@id":"__imp_load_SwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16976,"/size":144,"@id":"CreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9802,"/size":18,"@id":"__imp_load_GetTextExtentPoint32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7740,"/size":18,"@id":"__imp_load_SwapBuffers"}

@@ -1,12 +1,1 @@
-{"@id":"??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z","symbol_ids":["??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z"]}
-{"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z","symbol_ids":["?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"]}
-{"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z","symbol_ids":["?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"]}
-{"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z","symbol_ids":["?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"]}
-{"@id":"CreateFontIndirectExA","symbol_ids":["CreateFontIndirectExA"]}
-{"@id":"GdiCreateLocalEnhMetaFile","symbol_ids":["GdiCreateLocalEnhMetaFile"]}
-{"@id":"GetCharABCWidthsFloatI","symbol_ids":["GetCharABCWidthsFloatI"]}
-{"@id":"GetICMProfileW","symbol_ids":["GetICMProfileW"]}
-{"@id":"GetTextExtentExPointA","symbol_ids":["GetTextExtentExPointA","GetTextExtentExPointAStub"]}
-{"@id":"__imp_load_GdiDrawStream","symbol_ids":["__imp_load_GdiDrawStream"]}
 {"@id":"__imp_load_GetTextExtentExPointW","symbol_ids":["__imp_load_GetTextExtentExPointW"]}
-{"@id":"__imp_load_NtGdiDdDestroySurface","symbol_ids":["__imp_load_NtGdiDdDestroySurface"]}

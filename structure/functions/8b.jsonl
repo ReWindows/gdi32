@@ -1,6 +1,2 @@
-{"@id":"DdEntry16","symbol_ids":["DdEntry16","NtGdiDdCreateSurface"]}
-{"@id":"GdiSwapBuffers","symbol_ids":["GdiSwapBuffers"]}
-{"@id":"SetMetaFileBitsEx","symbol_ids":["SetMetaFileBitsEx","SetMetaFileBitsExStub"]}
-{"@id":"__imp_load_EndPageImpl","symbol_ids":["__imp_load_EndPageImpl"]}
+{"@id":"SetMetaFileBitsEx","symbol_ids":["SetMetaFileBitsEx","SetMetaFileBitsEx_Forwarder"]}
 {"@id":"__imp_load_GetTextExtentPointW","symbol_ids":["__imp_load_GetTextExtentPointW"]}
-{"@id":"__stdio_common_vswprintf","symbol_ids":["__stdio_common_vswprintf","_o___stdio_common_vswprintf"]}

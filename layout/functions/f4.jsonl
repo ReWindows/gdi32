@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":79484,"/size":116,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36208,"/size":16,"@id":"DDCCIGetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53824,"/size":12,"@id":"GetLogColorSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55296,"/size":12,"@id":"SetBitmapDimensionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17568,"/size":192,"@id":"StretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51340,"/size":20,"@id":"__imp_load_GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22448,"/size":192,"@id":"StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9766,"/size":18,"@id":"__imp_load_GetFontData"}

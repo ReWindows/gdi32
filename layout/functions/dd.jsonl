@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44112,"/size":12,"@id":"#ordinal1002"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65388,"/size":68,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26112,"/size":112,"@id":"PolylineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38244,"/size":18,"@id":"__imp_load_CreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57716,"/size":18,"@id":"__imp_load_PolyBezier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11715,"/size":18,"@id":"__imp_load_CreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6504,"/size":18,"@id":"__imp_load_CreatePalette"}
