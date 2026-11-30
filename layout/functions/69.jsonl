@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":58304,"/size":96,"@id":"#ordinal1008"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36304,"/size":16,"@id":"EngTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":16,"@id":"GdiGetSpoolMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38896,"/size":12,"@id":"GetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53264,"/size":12,"@id":"GetGlyphOutlineWow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56182,"/size":18,"@id":"__imp_load_CloseFigureImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57226,"/size":18,"@id":"__imp_load_GetTextExtentPoint32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18208,"/size":96,"@id":"GetBrushOrgEx"}

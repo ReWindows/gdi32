@@ -1,11 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":66444,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74468,"/size":256,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15520,"/size":288,"@id":"BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44764,"/size":20,"@id":"__imp_load_AddFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39808,"/size":18,"@id":"__imp_load_CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48444,"/size":20,"@id":"__imp_load_EngGetPrinterDataFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37772,"/size":18,"@id":"__imp_load_GetCurrentObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53180,"/size":20,"@id":"__imp_load_GetFontLanguageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46844,"/size":20,"@id":"__imp_load_NtGdiDdGetDxHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47292,"/size":20,"@id":"__imp_load_NtGdiDdRenderMoComp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33280,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16160,"/size":160,"@id":"BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7758,"/size":18,"@id":"__imp_load_CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6293,"/size":139,"@id":"__imp_load_GetCurrentObject"}

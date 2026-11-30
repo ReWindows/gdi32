@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59480,"/size":120,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59900,"/size":92,"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36240,"/size":16,"@id":"EngStretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26688,"/size":96,"@id":"FrameRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36544,"/size":16,"@id":"GetBitmapDpiScaleValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36720,"/size":16,"@id":"GetPhysicalMonitorDescription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13008,"/size":48,"@id":"IsPseudoDesktopDcForFilteredProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37516,"/size":20,"@id":"__imp_load_GetLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56776,"/size":18,"@id":"__imp_load_StartDocWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6702,"/size":18,"@id":"__imp_load_GetLayout"}

@@ -1,8 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9920,"/size":160,"@id":"D3DKMTOpenAdapterFromGdiDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52656,"/size":12,"@id":"GetCharWidthFloatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53712,"/size":12,"@id":"GetPolyFillMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44368,"/size":12,"@id":"ModerncoreCreateICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49468,"/size":20,"@id":"__imp_load_GdiConvertDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50428,"/size":20,"@id":"__imp_load_GdiEntry15"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54524,"/size":20,"@id":"__imp_load_QueryFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55260,"/size":20,"@id":"__imp_load_SetPixelV"}

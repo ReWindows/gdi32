@@ -1,7 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":64660,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71508,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46992,"/size":12,"@id":"DdEntry37"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36016,"/size":16,"@id":"EngBitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55960,"/size":84,"@id":"IsGdiTrackHCreatePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27456,"/size":80,"@id":"ResetDCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52412,"/size":20,"@id":"__imp_load_GetBoundsRect"}

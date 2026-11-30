@@ -1,6 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71104,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44848,"/size":12,"@id":"AnyLinkedFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23248,"/size":64,"@id":"CreatePenIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42760,"/size":18,"@id":"__imp_load_CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42796,"/size":18,"@id":"__imp_load_DeleteMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39164,"/size":20,"@id":"__imp_load_PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11013,"/size":18,"@id":"__imp_load_CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10766,"/size":139,"@id":"__imp_load_DeleteMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8280,"/size":18,"@id":"__imp_load_PlgBlt"}

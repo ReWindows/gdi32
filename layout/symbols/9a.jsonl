@@ -1,8 +1,4 @@
-{"/rva":47568,"/size":0,"/vaddr":6442498512,"@id":"DdEntry53"}
-{"/rva":36704,"/size":0,"/vaddr":6442487648,"@id":"GetOPMRandomNumber"}
-{"/rva":36736,"/size":0,"/vaddr":6442487680,"@id":"GetPhysicalMonitorFromTargetInternal"}
-{"/rva":36800,"/size":0,"/vaddr":6442487744,"@id":"GetTextCharsetInfo"}
-{"/rva":46544,"/size":12,"/vaddr":6442497488,"@id":"NtGdiDdDestroyD3DBuffer"}
-{"/rva":55280,"/size":12,"/vaddr":6442506224,"@id":"SetRelAbs"}
-{"/rva":192856,"/size":0,"/vaddr":6442643800,"@id":"__imp_PlayEnhMetaFile"}
-{"/rva":38326,"/size":0,"/vaddr":6442489270,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_2_dll"}
+{"/rva":25216,"/size":0,"/vaddr":6442476160,"@id":"GetTextCharsetInfo"}
+{"/rva":31744,"/size":0,"/vaddr":6442482688,"@id":"TextOutA_Stub"}
+{"/rva":70936,"/size":0,"/vaddr":6442521880,"@id":"__imp_PlayEnhMetaFile"}
+{"/rva":7541,"/size":0,"/vaddr":6442458485,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_2_dll"}

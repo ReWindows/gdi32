@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61448,"/size":108,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61604,"/size":48,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52752,"/size":12,"@id":"GetCharacterPlacementA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6576,"/size":480,"@id":"OffsetRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54608,"/size":12,"@id":"RemoveFontResourceTracking"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79108,"/size":36,"@id":"__GSHandlerCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50812,"/size":20,"@id":"__imp_load_GdiGetBitmapBitsSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47644,"/size":20,"@id":"__imp_load_NtGdiDdUpdateOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30656,"/size":96,"@id":"OffsetRgn"}

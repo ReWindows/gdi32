@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12512,"/size":80,"@id":"HANDLE_TO_INDEX"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56956,"/size":18,"@id":"__imp_load_CreateEllipticRgnIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41476,"/size":18,"@id":"__imp_load_EnumFontFamiliesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48988,"/size":20,"@id":"__imp_load_FixBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46972,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompGuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57442,"/size":18,"@id":"__imp_load_SetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9928,"/size":18,"@id":"__imp_load_EnumFontFamiliesExA"}

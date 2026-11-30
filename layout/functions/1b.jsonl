@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":77404,"/size":468,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48464,"/size":12,"@id":"EngLoadModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51952,"/size":12,"@id":"GdiStartDocEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54864,"/size":12,"@id":"SetBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51068,"/size":20,"@id":"__imp_load_GdiGetPageCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41602,"/size":18,"@id":"__imp_load_GetKerningPairsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9946,"/size":18,"@id":"__imp_load_GetKerningPairsA"}

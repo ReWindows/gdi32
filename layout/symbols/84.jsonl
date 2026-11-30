@@ -1,16 +1,6 @@
-{"/rva":34236,"/size":20,"/vaddr":6442485180,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/rva":76772,"/size":88,"/vaddr":6442527716,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/rva":45744,"/size":12,"/vaddr":6442496688,"@id":"CreateICA"}
-{"/rva":144154,"/size":0,"/vaddr":6442595098,"@id":"D3DKMTOutputDuplPresentToHwQueue"}
-{"/rva":51408,"/size":12,"/vaddr":6442502352,"@id":"GdiLoadType1Fonts"}
-{"/rva":55792,"/size":0,"/vaddr":6442506736,"@id":"IsPolyPolygonPresent"}
-{"/rva":189728,"/size":0,"/vaddr":6442640672,"@id":"__imp_AddFontResourceExW"}
-{"/rva":189848,"/size":0,"/vaddr":6442640792,"@id":"__imp_CopyMetaFileA"}
-{"/rva":88064,"/size":0,"/vaddr":6442539008,"@id":"__imp_NtGdiGetOPMRandomNumber"}
-{"/rva":190936,"/size":0,"/vaddr":6442641880,"@id":"__imp_SelectClipPathImpl"}
-{"/rva":38972,"/size":20,"/vaddr":6442489916,"@id":"__imp_load_GetMapMode"}
-{"/rva":40988,"/size":20,"/vaddr":6442491932,"@id":"__imp_load_GetTextFaceW"}
-{"/rva":46044,"/size":20,"/vaddr":6442496988,"@id":"__imp_load_NtGdiD3dContextCreate"}
-{"/rva":46460,"/size":20,"/vaddr":6442497404,"@id":"__imp_load_NtGdiDdDeleteSurfaceObject"}
-{"/rva":176696,"/size":0,"/vaddr":6442627640,"@id":"__scrt_native_startup_lock"}
-{"/procedure_size":58,"/rva":4400,"/size":58,"/vaddr":6442455344,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"IsGetProcessSessionFontsPresent"}
+{"/rva":28800,"/size":80,"/vaddr":6442479744,"@id":"PathToRegion_Forwarder"}
+{"/rva":12997,"/size":18,"/vaddr":6442463941,"@id":"__imp_load_CreateRectRgn"}
+{"/rva":7668,"/size":18,"/vaddr":6442458612,"@id":"__imp_load_GetMapMode"}
+{"/rva":10036,"/size":18,"/vaddr":6442460980,"@id":"__imp_load_GetTextFaceW"}
+{"/rva":50136,"/size":0,"/vaddr":6442501080,"@id":"ext-ms-win-gdi-render-l1-1-0_NULL_THUNK_DATA_DLB"}

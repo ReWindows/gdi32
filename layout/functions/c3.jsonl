@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48240,"/size":12,"@id":"EngDeleteSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40304,"/size":133,"@id":"EnumFontFamiliesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14464,"/size":128,"@id":"SelectObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56866,"/size":18,"@id":"__imp_load_CreateFontIndirectWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35338,"/size":12,"@id":"_execute_onexit_table"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22992,"/size":112,"@id":"EnumFontFamiliesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15872,"/size":96,"@id":"SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13420,"/size":18,"@id":"__imp_load_EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4680,"/size":16,"@id":"_decode_pointer"}

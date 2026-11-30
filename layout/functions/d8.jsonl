@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44752,"/size":12,"@id":"AddFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38160,"/size":133,"@id":"ChoosePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11008,"/size":128,"@id":"SetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41584,"/size":18,"@id":"__imp_load_GetTextFaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16320,"/size":96,"@id":"ChoosePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21024,"/size":80,"@id":"SetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9838,"/size":18,"@id":"__imp_load_GetTextFaceA"}

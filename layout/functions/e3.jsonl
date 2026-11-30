@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47024,"/size":12,"@id":"DdEntry38"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45628,"/size":20,"@id":"__imp_load_CreateEllipticRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42778,"/size":18,"@id":"__imp_load_DeleteEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43756,"/size":20,"@id":"__imp_load_DwmQueryCompositionId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53660,"/size":20,"@id":"__imp_load_GetPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35278,"/size":12,"@id":"__std_type_info_destroy_list"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11031,"/size":18,"@id":"__imp_load_DeleteEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13159,"/size":139,"@id":"__imp_load_SetRectRgn"}

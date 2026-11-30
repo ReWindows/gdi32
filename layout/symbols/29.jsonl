@@ -1,9 +1,5 @@
-{"/rva":44880,"/size":12,"/vaddr":6442495824,"@id":"ArcTo"}
-{"/rva":146841,"/size":0,"/vaddr":6442597785,"@id":"D3DKMTSetContextSchedulingPriority"}
-{"/rva":48656,"/size":12,"/vaddr":6442499600,"@id":"EngUnicodeToMultiByteN"}
-{"/rva":52784,"/size":12,"/vaddr":6442503728,"@id":"GetCharacterPlacementW"}
-{"/rva":53744,"/size":12,"/vaddr":6442504688,"@id":"GetRelAbs"}
-{"/rva":39376,"/size":0,"/vaddr":6442490320,"@id":"IsBitBltPresent"}
-{"/rva":41188,"/size":0,"/vaddr":6442492132,"@id":"IsGetKerningPairsAPresent"}
-{"/rva":101336,"/size":0,"/vaddr":6442552280,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_path_l1_1_0_dll"}
-{"/rva":35314,"/size":0,"/vaddr":6442486258,"@id":"_configure_narrow_argv"}
+{"/rva":27216,"/size":80,"/vaddr":6442478160,"@id":"CreateMetaFileW_Forwarder"}
+{"/rva":31744,"/size":0,"/vaddr":6442482688,"@id":"GetCharacterPlacementW"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsBitBltPresent"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetKerningPairsAPresent"}
+{"/rva":43564,"/size":0,"/vaddr":6442494508,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_path_l1_1_0_dll"}

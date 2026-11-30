@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59800,"/size":100,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48816,"/size":12,"@id":"EnumICMProfilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52080,"/size":12,"@id":"GdiTrackHDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52336,"/size":12,"@id":"GetBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44732,"/size":20,"@id":"__imp_load_AddFontResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52796,"/size":20,"@id":"__imp_load_GetCharacterPlacementW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54012,"/size":20,"@id":"__imp_load_IsValidEnhMetaRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56470,"/size":18,"@id":"__imp_load_MoveToExImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54236,"/size":20,"@id":"__imp_load_OffsetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11196,"/size":205,"@id":"IsBeginPathPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12319,"/size":21,"@id":"__imp_load_DeleteObject"}

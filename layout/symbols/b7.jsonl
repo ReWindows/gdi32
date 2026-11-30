@@ -1,11 +1,4 @@
-{"/rva":94752,"/size":0,"/vaddr":6442545696,"@id":"??_C@_1EO@MKEBPCDF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAi@"}
-{"/rva":48304,"/size":12,"/vaddr":6442499248,"@id":"EngFindResource"}
-{"/rva":26480,"/size":0,"/vaddr":6442477424,"@id":"EnumFontFamiliesExA"}
-{"/rva":40464,"/size":12,"/vaddr":6442491408,"@id":"EnumFontsW"}
-{"/rva":52944,"/size":12,"/vaddr":6442503888,"@id":"GetDeviceGammaRamp"}
-{"/rva":55792,"/size":0,"/vaddr":6442506736,"@id":"IsGetFontDataImplPresent"}
-{"/rva":41272,"/size":0,"/vaddr":6442492216,"@id":"IsGetTextAlignPresent"}
-{"/rva":47024,"/size":12,"/vaddr":6442497968,"@id":"NtGdiDdGetScanLine"}
-{"/rva":36240,"/size":16,"/vaddr":6442487184,"@id":"NtGdiEngStretchBlt"}
-{"/rva":177056,"/size":0,"/vaddr":6442628000,"@id":"__hmod__ext_ms_win_gdi_internal_desktop_l1_1_3_dll"}
-{"/rva":51292,"/size":20,"/vaddr":6442502236,"@id":"__imp_load_GdiIsMetaPrintDC"}
+{"/rva":22880,"/size":0,"/vaddr":6442473824,"@id":"EnumFontFamiliesExA"}
+{"/rva":23104,"/size":0,"/vaddr":6442474048,"@id":"EnumFontsW"}
+{"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"IsGetTextAlignPresent"}
+{"/rva":61544,"/size":0,"/vaddr":6442512488,"@id":"__dllonexit_data"}

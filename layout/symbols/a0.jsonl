@@ -1,12 +1,4 @@
-{"/rva":63840,"/size":40,"/vaddr":6442514784,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
-{"/rva":177312,"/size":0,"/vaddr":6442628256,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
-{"/rva":45296,"/size":12,"/vaddr":6442496240,"@id":"CreateColorSpaceA"}
-{"/rva":46416,"/size":0,"/vaddr":6442497360,"@id":"DdEntry20"}
-{"/rva":36160,"/size":0,"/vaddr":6442487104,"@id":"EngLineTo"}
-{"/rva":51632,"/size":12,"/vaddr":6442502576,"@id":"GdiPrinterThunk"}
-{"/rva":55216,"/size":12,"/vaddr":6442506160,"@id":"SetMapperFlags"}
-{"/rva":188552,"/size":0,"/vaddr":6442639496,"@id":"__imp_GetPaletteEntries"}
-{"/rva":191952,"/size":0,"/vaddr":6442642896,"@id":"__imp_IsValidEnhMetaRecordOffExt"}
-{"/rva":88616,"/size":0,"/vaddr":6442539560,"@id":"__imp_NtGdiBRUSHOBJ_pvGetRbrush"}
-{"/rva":88352,"/size":0,"/vaddr":6442539296,"@id":"__imp_NtGdiDeleteObjectApp"}
-{"/rva":87240,"/size":0,"/vaddr":6442538184,"@id":"__imp_ReleaseSRWLockExclusive"}
+{"/rva":14176,"/size":80,"/vaddr":6442465120,"@id":"DeleteDC_Forwarder"}
+{"/rva":20736,"/size":128,"/vaddr":6442471680,"@id":"SetDIBits_Forwarder"}
+{"/rva":69768,"/size":0,"/vaddr":6442520712,"@id":"__imp_GetPaletteEntries"}
+{"/rva":5790,"/size":139,"/vaddr":6442456734,"@id":"__imp_load_CreateDCW"}
