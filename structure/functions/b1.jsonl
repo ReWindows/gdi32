@@ -1,8 +1,3 @@
-{"@id":"D3DKMTCreateSynchronizationObject","symbol_ids":["D3DKMTCreateSynchronizationObject"]}
-{"@id":"GetLogColorSpaceW","symbol_ids":["GetLogColorSpaceW"]}
-{"@id":"GetRasterizerCaps","symbol_ids":["GetRasterizerCaps","GetRasterizerCapsStub"]}
-{"@id":"SelectClipPath","symbol_ids":["SelectClipPath"]}
-{"@id":"__imp_load_CreateFontIndirectExA","symbol_ids":["__imp_load_CreateFontIndirectExA"]}
-{"@id":"__imp_load_ExtTextOutAImpl","symbol_ids":["__imp_load_ExtTextOutAImpl"]}
-{"@id":"__imp_load_NtGdiBRUSHOBJ_ulGetBrushColor","symbol_ids":["__imp_load_NtGdiBRUSHOBJ_ulGetBrushColor"]}
-{"@id":"__imp_load_NtGdiResetDC","symbol_ids":["__imp_load_NtGdiResetDC"]}
+{"@id":"BeginPath#1","symbol_ids":["BeginPath"]}
+{"@id":"GetTextCharset#1","symbol_ids":["GetTextCharset"]}
+{"@id":"SelectClipPath","symbol_ids":["SelectClipPath","SelectClipPath_Forwarder"]}

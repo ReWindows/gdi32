@@ -1,8 +1,4 @@
-{"@id":"PathToRegion","symbol_ids":["PathToRegion"]}
-{"@id":"RectVisible","symbol_ids":["RectVisible","RectVisibleStub"]}
-{"@id":"SetVirtualResolution","symbol_ids":["SetVirtualResolution"]}
-{"@id":"UpdateColors","symbol_ids":["UpdateColors","UpdateColorsStub"]}
-{"@id":"__imp_load_EudcLoadLinkW","symbol_ids":["__imp_load_EudcLoadLinkW"]}
+{"@id":"PathToRegion","symbol_ids":["PathToRegion","PathToRegion_Forwarder"]}
+{"@id":"RectVisible","symbol_ids":["RectVisible","RectVisible_Forwarder"]}
 {"@id":"__imp_load_GetDCOrgEx","symbol_ids":["__imp_load_GetDCOrgEx"]}
-{"@id":"__imp_load_NtGdiClearBitmapAttributes","symbol_ids":["__imp_load_NtGdiClearBitmapAttributes"]}
-{"@id":"__imp_load_SetBkModeImpl","symbol_ids":["__imp_load_SetBkModeImpl"]}
+{"@id":"__tailMerge_ext_ms_win_gdi_dc_create_l1_1_2_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_dc_create_l1_1_2_dll"]}

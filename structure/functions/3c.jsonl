@@ -1,4 +1,5 @@
-{"@id":"NtGdiExtEscape","symbol_ids":["NtGdiExtEscape"]}
-{"@id":"__imp_load_GetMiterLimit","symbol_ids":["__imp_load_GetMiterLimit"]}
-{"@id":"__imp_load_NtGdiDdQueryMoCompStatus","symbol_ids":["__imp_load_NtGdiDdQueryMoCompStatus"]}
-{"@id":"__imp_load_NtGdiSetBitmapAttributes","symbol_ids":["__imp_load_NtGdiSetBitmapAttributes"]}
+{"@id":"GetClipRgn#1","symbol_ids":["GetClipRgn"]}
+{"@id":"RestoreDC#1","symbol_ids":["RestoreDC"]}
+{"@id":"SetBkColor#1","symbol_ids":["SetBkColor"]}
+{"@id":"__tailMerge_ext_ms_win_gdi_render_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_render_l1_1_0_dll"]}
+{"@id":"__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"]}

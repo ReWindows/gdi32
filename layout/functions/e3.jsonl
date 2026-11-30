@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36064,"/size":16,"@id":"DdEntry38"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49264,"/size":16,"@id":"NtGdiAddRemoteMMInstanceToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33584,"/size":32,"@id":"__imp_load_CreateEllipticRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26432,"/size":32,"@id":"__imp_load_DeleteEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27696,"/size":32,"@id":"__imp_load_DwmQueryCompositionId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47600,"/size":32,"@id":"__imp_load_GetPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50144,"/size":32,"@id":"__imp_load_NtGdiCreateClientObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32944,"/size":32,"@id":"__imp_load_DeleteEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36240,"/size":32,"@id":"__imp_load_SetRectRgn"}

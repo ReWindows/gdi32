@@ -1,12 +1,5 @@
-{"/rva":28368,"/size":0,"/vaddr":6442479312,"@id":"D3DKMTAdjustFullscreenGamma"}
-{"/rva":29904,"/size":0,"/vaddr":6442480848,"@id":"D3DKMTQueryAdapterInfo"}
-{"/rva":72160,"/size":0,"/vaddr":6442523104,"@id":"GetEnhMetaFileA"}
-{"/rva":51088,"/size":16,"/vaddr":6442502032,"@id":"NtGdiDeleteColorSpace"}
-{"/rva":61408,"/size":16,"/vaddr":6442512352,"@id":"RectangleImpl"}
-{"/rva":172476,"/size":0,"/vaddr":6442623420,"@id":"ScriptStringGetOrder"}
-{"/rva":198448,"/size":0,"/vaddr":6442649392,"@id":"__imp_NtGdiDdGetBltStatus"}
-{"/rva":45056,"/size":32,"/vaddr":6442496000,"@id":"__imp_load_GdiSetBatchLimit"}
-{"/rva":35792,"/size":32,"/vaddr":6442486736,"@id":"__imp_load_NtGdiDdGetFlipStatus"}
-{"/rva":51728,"/size":32,"/vaddr":6442502672,"@id":"__imp_load_NtGdiDvpGetVideoPortConnectInfo"}
-{"/rva":39440,"/size":32,"/vaddr":6442490384,"@id":"__imp_load_NtGdiEngPaint"}
-{"/rva":60320,"/size":32,"/vaddr":6442511264,"@id":"__imp_load_NtGdiUnrealizeObject"}
+{"/rva":21248,"/size":96,"/vaddr":6442472192,"@id":"GetRegionData_Forwarder"}
+{"/rva":16752,"/size":144,"/vaddr":6442467696,"@id":"GetTextExtentExPointW_Forwarder"}
+{"/rva":21424,"/size":0,"/vaddr":6442472368,"@id":"IntersectClipRect#1"}
+{"/rva":7248,"/size":0,"/vaddr":6442458192,"@id":"SetDCBrushColor#1"}
+{"/rva":75192,"/size":0,"/vaddr":6442526136,"@id":"__imp_EqualRgn"}

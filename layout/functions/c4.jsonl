@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44752,"/size":16,"@id":"GdiProcessSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31456,"/size":16,"@id":"NtGdiSetRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40880,"/size":32,"@id":"__imp_load_NtGdiFONTOBJ_pfdg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55040,"/size":32,"@id":"__imp_load_NtGdiGetOutlineTextMetricsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30944,"/size":16,"@id":"GetTextCharsetInfo#1"}

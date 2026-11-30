@@ -1,8 +1,3 @@
-{"@id":"CreateEllipticRgn","symbol_ids":["CreateEllipticRgn"]}
-{"@id":"DdEntry31","symbol_ids":["DdEntry31","NtGdiDdGetDriverInfo"]}
-{"@id":"EngMarkBandingSurface","symbol_ids":["EngMarkBandingSurface","NtGdiEngMarkBandingSurface"]}
-{"@id":"EngStrokePath","symbol_ids":["EngStrokePath","NtGdiEngStrokePath"]}
-{"@id":"GdiFullscreenControl","symbol_ids":["GdiFullscreenControl","NtGdiFullscreenControl"]}
-{"@id":"GetDIBits","symbol_ids":["GetDIBits","GetDIBitsStub"]}
-{"@id":"NtGdiInvertRgn","symbol_ids":["NtGdiInvertRgn"]}
-{"@id":"__imp_load_GetPolyFillMode","symbol_ids":["__imp_load_GetPolyFillMode"]}
+{"@id":"GetDIBits","symbol_ids":["GetDIBits","GetDIBits_Forwarder"]}
+{"@id":"GetFontFileData#1","symbol_ids":["GetFontFileData"]}
+{"@id":"__imp_load_BeginGdiRendering","symbol_ids":["__imp_load_BeginGdiRendering"]}

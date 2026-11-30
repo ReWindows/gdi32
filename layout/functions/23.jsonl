@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29984,"/size":16,"@id":"D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47920,"/size":16,"@id":"GetStretchBltMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49504,"/size":16,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25344,"/size":16,"@id":"GetClipBox#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28976,"/size":32,"@id":"__imp_load_PolyBezierTo"}

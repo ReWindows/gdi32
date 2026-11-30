@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9088,"/size":768,"@id":"CreateRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34240,"/size":16,"@id":"DDCCIGetTimingReport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37360,"/size":16,"@id":"DescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40576,"/size":16,"@id":"ExtFloodFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58480,"/size":16,"@id":"NtGdiSelectPen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33872,"/size":32,"@id":"__imp_load_CreateICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21952,"/size":32,"@id":"__imp_load_GetWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23520,"/size":32,"@id":"__imp_load_LPtoDP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50384,"/size":32,"@id":"__imp_load_NtGdiCreateDIBBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21472,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20688,"/size":96,"@id":"CreateRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":96,"@id":"IsCreateRoundRectRgnPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27536,"/size":32,"@id":"__imp_load_GetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28880,"/size":32,"@id":"__imp_load_LPtoDP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26448,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_1_dll"}

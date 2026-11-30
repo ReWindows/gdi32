@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28864,"/size":16,"@id":"D3DKMTDestroyOutputDupl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29744,"/size":16,"@id":"D3DKMTOutputDuplGetMetaData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29936,"/size":16,"@id":"D3DKMTQueryClockCalibration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42640,"/size":16,"@id":"GdiEntry10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50560,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60112,"/size":16,"@id":"NtGdiTransformPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45296,"/size":32,"@id":"__imp_load_GdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47744,"/size":32,"@id":"__imp_load_GetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56384,"/size":32,"@id":"__imp_load_NtGdiMakeObjectUnXferable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68288,"/size":112,"@id":"pldcGet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35792,"/size":16,"@id":"GetRandomRgn#1"}
