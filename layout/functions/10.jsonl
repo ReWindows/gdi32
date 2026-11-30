@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36192,"/size":12,"@id":"DdEntry35"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41440,"/size":12,"@id":"GditPushCallerInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39276,"/size":20,"@id":"__imp_load_GdiEndDocEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35980,"/size":20,"@id":"__imp_load_NtGdiD3dContextDestroyAll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35724,"/size":20,"@id":"__imp_load_NtGdiDdDestroyMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36080,"/size":12,"@id":"DdEntry35"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41328,"/size":12,"@id":"GditPushCallerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39164,"/size":20,"@id":"__imp_load_GdiEndDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35868,"/size":20,"@id":"__imp_load_NtGdiD3dContextDestroyAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35612,"/size":20,"@id":"__imp_load_NtGdiDdDestroyMoComp"}

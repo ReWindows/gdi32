@@ -1,8 +1,7 @@
-{"/rva":27584,"/size":133,"/vaddr":6442478528,"@id":"CreateDIBPatternBrushPt"}
-{"/rva":36160,"/size":12,"/vaddr":6442487104,"@id":"NtGdiDdGetInternalMoCompInfo"}
-{"/rva":77560,"/size":0,"/vaddr":6442528504,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_1_dll"}
-{"/rva":66416,"/size":0,"/vaddr":6442517360,"@id":"__imp_GetProcessMitigationPolicy"}
-{"/rva":66984,"/size":0,"/vaddr":6442517928,"@id":"__imp_NtGdiInitSpool"}
-{"/rva":66568,"/size":0,"/vaddr":6442517512,"@id":"__imp_SetPolyFillModeImpl"}
-{"/rva":72976,"/size":0,"/vaddr":6442523920,"@id":"__sz_ext_ms_win_gdi_wcs_l1_1_0_dll"}
-{"/rva":47424,"/size":232,"/vaddr":6442498368,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/rva":27472,"/size":133,"/vaddr":6442478416,"@id":"CreateDIBPatternBrushPt"}
+{"/rva":36048,"/size":12,"/vaddr":6442486992,"@id":"NtGdiDdGetInternalMoCompInfo"}
+{"/rva":73136,"/size":0,"/vaddr":6442524080,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_1_dll"}
+{"/rva":62312,"/size":0,"/vaddr":6442513256,"@id":"__imp_GetProcessMitigationPolicy"}
+{"/rva":62880,"/size":0,"/vaddr":6442513824,"@id":"__imp_NtGdiInitSpool"}
+{"/rva":62464,"/size":0,"/vaddr":6442513408,"@id":"__imp_SetPolyFillModeImpl"}
+{"/rva":68864,"/size":0,"/vaddr":6442519808,"@id":"__sz_ext_ms_win_gdi_wcs_l1_1_0_dll"}

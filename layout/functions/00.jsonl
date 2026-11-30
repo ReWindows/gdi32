@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36000,"/size":12,"@id":"DdEntry3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17088,"/size":224,"@id":"StretchDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27557,"/size":27,"@id":"__imp_load_CreateDIBPatternBrushPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35888,"/size":12,"@id":"DdEntry3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16992,"/size":224,"@id":"StretchDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27445,"/size":27,"@id":"__imp_load_CreateDIBPatternBrushPt"}

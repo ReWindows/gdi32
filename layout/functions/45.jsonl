@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34240,"/size":12,"@id":"Chord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38924,"/size":20,"@id":"__imp_load_GdiCreateLocalEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42380,"/size":20,"@id":"__imp_load_GetFontResourceInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43564,"/size":20,"@id":"__imp_load_PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34128,"/size":12,"@id":"Chord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38812,"/size":20,"@id":"__imp_load_GdiCreateLocalEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42268,"/size":20,"@id":"__imp_load_GetFontResourceInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43452,"/size":20,"@id":"__imp_load_PolyPolyline"}

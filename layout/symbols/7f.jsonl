@@ -1,7 +1,7 @@
-{"/rva":41920,"/size":12,"/vaddr":6442492864,"@id":"GetCharWidthI"}
-{"/rva":43072,"/size":12,"/vaddr":6442494016,"@id":"GetTextExtentExPointWPri"}
-{"/rva":44972,"/size":0,"/vaddr":6442495916,"@id":"IsEllipsePresent"}
-{"/rva":26352,"/size":0,"/vaddr":6442477296,"@id":"NtGdiXLATEOBJ_cGetPalette"}
-{"/rva":138904,"/size":0,"/vaddr":6442589848,"@id":"__IMPORT_DESCRIPTOR_win32u"}
-{"/rva":157944,"/size":0,"/vaddr":6442608888,"@id":"__imp_CreateDIBPatternBrush"}
-{"/rva":28524,"/size":20,"/vaddr":6442479468,"@id":"__imp_load_SetLayout"}
+{"/rva":41808,"/size":12,"/vaddr":6442492752,"@id":"GetCharWidthI"}
+{"/rva":42960,"/size":12,"/vaddr":6442493904,"@id":"GetTextExtentExPointWPri"}
+{"/rva":44860,"/size":0,"/vaddr":6442495804,"@id":"IsEllipsePresent"}
+{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/rva":134488,"/size":0,"/vaddr":6442585432,"@id":"__IMPORT_DESCRIPTOR_win32u"}
+{"/rva":153848,"/size":0,"/vaddr":6442604792,"@id":"__imp_CreateDIBPatternBrush"}
+{"/rva":28412,"/size":20,"/vaddr":6442479356,"@id":"__imp_load_SetLayout"}
