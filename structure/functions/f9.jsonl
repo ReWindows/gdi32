@@ -1,1 +1,3 @@
+{"@id":"GetCertificateSize","symbol_ids":["GetCertificateSize","NtGdiGetCertificateSize"]}
+{"@id":"SetPixelV","symbol_ids":["SetPixelV"]}
 {"@id":"__imp_load_CreateBitmap","symbol_ids":["__imp_load_CreateBitmap"]}

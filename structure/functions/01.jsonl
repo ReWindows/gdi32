@@ -1,1 +1,5 @@
+{"@id":"DdEntry27","symbol_ids":["DdEntry27","NtGdiDdFlipToGDISurface"]}
+{"@id":"__imp_load_NtGdiDdGetAvailDriverMemory","symbol_ids":["__imp_load_NtGdiDdGetAvailDriverMemory"]}
+{"@id":"__imp_load_NtGdiDxgGenericThunk","symbol_ids":["__imp_load_NtGdiDxgGenericThunk"]}
+{"@id":"__imp_load_PolyTextOutA","symbol_ids":["__imp_load_PolyTextOutA"]}
 {"@id":"__imp_load_SetDIBColorTable","symbol_ids":["__imp_load_SetDIBColorTable"]}

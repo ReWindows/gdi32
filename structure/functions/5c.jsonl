@@ -1,1 +1,2 @@
-{"@id":"__imp_load_RectInRegion","symbol_ids":["__imp_load_RectInRegion"]}
+{"@id":"EngEraseSurface","symbol_ids":["EngEraseSurface","NtGdiEngEraseSurface"]}
+{"@id":"Pie","symbol_ids":["Pie","PieStub"]}
