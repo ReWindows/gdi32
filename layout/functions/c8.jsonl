@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":131852,"/size":253,"@id":"?bValidSize@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338896,"/size":16,"@id":"D3DKMTNetDispStopSessions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456128,"/size":800,"@id":"GetCharacterPlacementA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495016,"/size":192,"@id":"IcmGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338912,"/size":16,"@id":"D3DKMTNetDispStopSessions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456144,"/size":800,"@id":"GetCharacterPlacementA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495032,"/size":192,"@id":"IcmGetColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333120,"/size":16,"@id":"NtGdiOffsetRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332224,"/size":16,"@id":"NtUserGetCPD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277568,"/size":352,"@id":"OffsetRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478528,"/size":240,"@id":"RemoveFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478544,"/size":240,"@id":"RemoveFontResourceTracking"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330708,"/size":36,"@id":"__GSHandlerCheck"}

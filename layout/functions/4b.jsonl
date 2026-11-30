@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":609252,"/size":60,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339136,"/size":16,"@id":"D3DKMTOutputDuplGetFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339536,"/size":16,"@id":"D3DKMTRender"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341488,"/size":16,"@id":"EngPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534032,"/size":256,"@id":"FillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609268,"/size":60,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339152,"/size":16,"@id":"D3DKMTOutputDuplGetFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339552,"/size":16,"@id":"D3DKMTRender"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341504,"/size":16,"@id":"EngPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534048,"/size":256,"@id":"FillRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333840,"/size":16,"@id":"NtGdiExtCreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342784,"/size":16,"@id":"NtGdiMakeInfoDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342800,"/size":16,"@id":"NtGdiMakeInfoDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335072,"/size":16,"@id":"NtUserEmptyClipboard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305360,"/size":528,"@id":"PrintBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554852,"/size":580,"@id":"bMergeSubsetFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554868,"/size":580,"@id":"bMergeSubsetFont"}

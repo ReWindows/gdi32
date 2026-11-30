@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":324032,"/size":439,"@id":"?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297184,"/size":112,"@id":"?Term@EMFContainer@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33628,"/size":896,"@id":"?apply@otlMkMkPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337088,"/size":16,"@id":"CLIPOBJ_ppoGetPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582496,"/size":112,"@id":"GetEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337104,"/size":16,"@id":"CLIPOBJ_ppoGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582512,"/size":112,"@id":"GetEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107008,"/size":192,"@id":"GetFontData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310252,"/size":116,"@id":"IcmRestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336928,"/size":16,"@id":"NtGdiAnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336944,"/size":16,"@id":"NtGdiAnyLinkedFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331520,"/size":16,"@id":"NtUserEndPaint"}
