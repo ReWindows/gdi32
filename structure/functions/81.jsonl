@@ -1,3 +1,5 @@
-{"@id":"GetLayout","symbol_ids":["GetLayout","GetLayout_Forwarder"]}
-{"@id":"__imp_load_ExtCreateRegion","symbol_ids":["__imp_load_ExtCreateRegion"]}
-{"@id":"_initterm","symbol_ids":["_initterm"]}
+{"@id":"GetLayout","symbol_ids":["GetLayout"]}
+{"@id":"__imp_load_NtGdiCLIPOBJ_bEnum","symbol_ids":["__imp_load_NtGdiCLIPOBJ_bEnum"]}
+{"@id":"__imp_load_NtGdiCreatePatternBrushInternal","symbol_ids":["__imp_load_NtGdiCreatePatternBrushInternal"]}
+{"@id":"__imp_load_NtGdiStartPage","symbol_ids":["__imp_load_NtGdiStartPage"]}
+{"@id":"__imp_load_NtGdiStrokeAndFillPath","symbol_ids":["__imp_load_NtGdiStrokeAndFillPath"]}

@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18896,"/size":64,"@id":"GetEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15104,"/size":112,"@id":"GetFontData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30512,"/size":16,"@id":"GetGlyphOutlineW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32560,"/size":16,"@id":"CLIPOBJ_ppoGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39568,"/size":16,"@id":"EngQueryEMFInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26048,"/size":16,"@id":"GetEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17296,"/size":112,"@id":"GetFontData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49408,"/size":16,"@id":"NtGdiAnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33344,"/size":32,"@id":"__imp_load_CreateColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43280,"/size":32,"@id":"__imp_load_GdiFixUpHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46352,"/size":32,"@id":"__imp_load_GetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55568,"/size":32,"@id":"__imp_load_NtGdiGetTextExtentExW"}

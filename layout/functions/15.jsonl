@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20896,"/size":80,"@id":"EqualRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11008,"/size":96,"@id":"Polyline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35616,"/size":32,"@id":"__imp_load_EqualRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31296,"/size":32,"@id":"__imp_load_SetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30640,"/size":16,"@id":"D3DKMTUnlock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36928,"/size":16,"@id":"DdEntry54"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18912,"/size":32,"@id":"EqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48016,"/size":16,"@id":"GetStringBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54256,"/size":16,"@id":"NtGdiGetEmbUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55312,"/size":16,"@id":"NtGdiGetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4368,"/size":96,"@id":"Polyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32576,"/size":32,"@id":"__imp_load_CancelDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44240,"/size":32,"@id":"__imp_load_GdiIsScreenDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39872,"/size":32,"@id":"__imp_load_NtGdiEngTextOut"}

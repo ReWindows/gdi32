@@ -1,2 +1,10 @@
-{"@id":"CreateDCA#1","symbol_ids":["CreateDCA"]}
-{"@id":"GetBrushOrgEx","symbol_ids":["GetBrushOrgEx","GetBrushOrgEx_Forwarder"]}
+{"@id":"#ordinal1008","symbol_ids":["#ordinal1008","DwmGetDirtyRgn"]}
+{"@id":"D3DKMTDestroyKeyedMutex","symbol_ids":["D3DKMTDestroyKeyedMutex","NtGdiDdDDIDestroyKeyedMutex"]}
+{"@id":"D3DKMTInvalidateCache","symbol_ids":["D3DKMTInvalidateCache","NtGdiDdDDIInvalidateCache"]}
+{"@id":"D3DKMTLock2","symbol_ids":["D3DKMTLock2","NtGdiDdDDILock2"]}
+{"@id":"EngTextOut","symbol_ids":["EngTextOut","NtGdiEngTextOut"]}
+{"@id":"GdiGetSpoolMessage","symbol_ids":["GdiGetSpoolMessage","NtGdiGetSpoolMessage"]}
+{"@id":"GetBrushOrgEx","symbol_ids":["GetBrushOrgEx"]}
+{"@id":"GetGlyphOutlineWow","symbol_ids":["GetGlyphOutlineWow"]}
+{"@id":"__imp_load_CloseFigureImpl","symbol_ids":["__imp_load_CloseFigureImpl"]}
+{"@id":"__imp_load_GetTextExtentPoint32A","symbol_ids":["__imp_load_GetTextExtentPoint32A"]}

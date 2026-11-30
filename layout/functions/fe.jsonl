@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24112,"/size":16,"@id":"RectVisible#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28992,"/size":16,"@id":"D3DKMTFlipOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43552,"/size":16,"@id":"GdiGetCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60736,"/size":16,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55856,"/size":32,"@id":"__imp_load_NtGdiGetWidthTable"}
