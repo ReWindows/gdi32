@@ -1,5 +1,5 @@
 {"/rva":38608,"/size":133,"/vaddr":6442489552,"@id":"AddFontMemResourceEx"}
-{"/rva":114289,"/size":0,"/vaddr":6442565233,"@id":"D3DKMTCreateKeyedMutex"}
+{"/rva":114177,"/size":0,"/vaddr":6442565121,"@id":"D3DKMTCreateKeyedMutex"}
 {"/rva":46896,"/size":12,"/vaddr":6442497840,"@id":"EngGetPrinterDataFileName"}
 {"/rva":54256,"/size":0,"/vaddr":6442505200,"@id":"IsRemoveFontResourceAPresent"}
 {"/rva":42896,"/size":12,"/vaddr":6442493840,"@id":"ModerncoreGdiInit"}

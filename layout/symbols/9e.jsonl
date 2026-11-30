@@ -7,4 +7,4 @@
 {"/rva":41350,"/size":18,"/vaddr":6442492294,"@id":"__imp_load_CreateEnhMetaFileA"}
 {"/rva":50076,"/size":20,"/vaddr":6442501020,"@id":"__imp_load_GdiPlayScript"}
 {"/rva":55127,"/size":18,"/vaddr":6442506071,"@id":"__imp_load_PolyBezierToImpl"}
-{"/rva":96472,"/size":0,"/vaddr":6442547416,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":96360,"/size":0,"/vaddr":6442547304,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-0_NULL_THUNK_DATA_DLB"}

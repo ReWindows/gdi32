@@ -1,9 +1,9 @@
-{"/rva":72072,"/size":0,"/vaddr":6442523016,"@id":"??_C@_1DG@JCFKCJND@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":118076,"/size":0,"/vaddr":6442569020,"@id":"D3DKMTGetOverlayState"}
+{"/rva":72040,"/size":0,"/vaddr":6442522984,"@id":"??_C@_1DG@JCFKCJND@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":117964,"/size":0,"/vaddr":6442568908,"@id":"D3DKMTGetOverlayState"}
 {"/rva":48688,"/size":12,"/vaddr":6442499632,"@id":"GdiEndPageEMF"}
 {"/rva":50064,"/size":12,"/vaddr":6442501008,"@id":"GdiPlayScript"}
 {"/rva":29920,"/size":112,"/vaddr":6442480864,"@id":"GetTextExtentPointAStub"}
 {"/rva":21744,"/size":0,"/vaddr":6442472688,"@id":"GetTextExtentPointW"}
 {"/rva":35280,"/size":16,"/vaddr":6442486224,"@id":"NtGdiHT_Get8BPPFormatPalette"}
-{"/rva":139708,"/size":0,"/vaddr":6442590652,"@id":"ScriptStringValidate"}
+{"/rva":139596,"/size":0,"/vaddr":6442590540,"@id":"ScriptStringValidate"}
 {"/rva":37776,"/size":12,"/vaddr":6442488720,"@id":"SetPixelFormat"}

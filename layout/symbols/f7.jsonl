@@ -8,6 +8,6 @@
 {"/rva":162304,"/size":0,"/vaddr":6442613248,"@id":"__imp_RestoreDCImpl"}
 {"/rva":55775,"/size":18,"/vaddr":6442506719,"@id":"__imp_load_GetEnhMetaFileDescriptionA"}
 {"/rva":55307,"/size":18,"/vaddr":6442506251,"@id":"__imp_load_SetTextAlignImpl"}
-{"/rva":66776,"/size":0,"/vaddr":6442517720,"@id":"api-ms-win-gdi-internal-uap-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":80112,"/size":0,"/vaddr":6442531056,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":84352,"/size":0,"/vaddr":6442535296,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":66744,"/size":0,"/vaddr":6442517688,"@id":"api-ms-win-gdi-internal-uap-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":80000,"/size":0,"/vaddr":6442530944,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":84240,"/size":0,"/vaddr":6442535184,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLN"}

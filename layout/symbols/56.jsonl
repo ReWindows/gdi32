@@ -1,9 +1,9 @@
-{"/rva":117312,"/size":0,"/vaddr":6442568256,"@id":"D3DKMTGetAvailableTrackedWorkloadIndex"}
-{"/rva":119196,"/size":0,"/vaddr":6442570140,"@id":"D3DKMTGetTrackedWorkloadStatistics"}
+{"/rva":117200,"/size":0,"/vaddr":6442568144,"@id":"D3DKMTGetAvailableTrackedWorkloadIndex"}
+{"/rva":119084,"/size":0,"/vaddr":6442570028,"@id":"D3DKMTGetTrackedWorkloadStatistics"}
 {"/rva":37296,"/size":12,"/vaddr":6442488240,"@id":"GdiTransparentBlt"}
 {"/rva":54256,"/size":0,"/vaddr":6442505200,"@id":"IsEnumEnhMetaFilePresent"}
 {"/rva":52592,"/size":12,"/vaddr":6442503536,"@id":"MirrorRgn"}
-{"/rva":142212,"/size":0,"/vaddr":6442593156,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":142100,"/size":0,"/vaddr":6442593044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":161976,"/size":0,"/vaddr":6442612920,"@id":"__imp_EngReleaseSemaphore"}
 {"/rva":159816,"/size":0,"/vaddr":6442610760,"@id":"__imp_GetCurrentObject"}
 {"/rva":38542,"/size":18,"/vaddr":6442489486,"@id":"__imp_load_SetViewportExtEx"}

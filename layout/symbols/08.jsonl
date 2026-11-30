@@ -5,4 +5,4 @@
 {"/rva":162000,"/size":0,"/vaddr":6442612944,"@id":"__imp_EnumFontFamiliesW"}
 {"/rva":162816,"/size":0,"/vaddr":6442613760,"@id":"__imp_MoveToExImpl"}
 {"/rva":160832,"/size":0,"/vaddr":6442611776,"@id":"__imp_SetPaletteEntries"}
-{"/rva":72560,"/size":0,"/vaddr":6442523504,"@id":"__sz_ext_ms_win_gdi_font_l1_1_3_dll"}
+{"/rva":72528,"/size":0,"/vaddr":6442523472,"@id":"__sz_ext_ms_win_gdi_font_l1_1_3_dll"}

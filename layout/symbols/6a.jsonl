@@ -1,9 +1,9 @@
-{"/rva":128384,"/size":0,"/vaddr":6442579328,"@id":"D3DKMTWaitForVerticalBlankEvent"}
+{"/rva":128272,"/size":0,"/vaddr":6442579216,"@id":"D3DKMTWaitForVerticalBlankEvent"}
 {"/rva":60256,"/size":192,"/vaddr":6442511200,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
 {"/rva":35392,"/size":16,"/vaddr":6442486336,"@id":"STROBJ_bEnum"}
 {"/rva":8896,"/size":0,"/vaddr":6442459840,"@id":"SetDIBitsToDevice"}
 {"/rva":162360,"/size":0,"/vaddr":6442613304,"@id":"__imp_GdiEntry12"}
-{"/rva":67160,"/size":0,"/vaddr":6442518104,"@id":"__imp_NtGdiGetCertificateByHandle"}
+{"/rva":67128,"/size":0,"/vaddr":6442518072,"@id":"__imp_NtGdiGetCertificateByHandle"}
 {"/rva":161008,"/size":0,"/vaddr":6442611952,"@id":"__imp_StartPageImpl"}
 {"/rva":48412,"/size":20,"/vaddr":6442499356,"@id":"__imp_load_GdiDeleteSpoolFileHandle"}
 {"/rva":54592,"/size":18,"/vaddr":6442505536,"@id":"__imp_load_MF_DeleteObjectHelper"}

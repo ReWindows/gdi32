@@ -6,7 +6,7 @@
 {"/rva":52688,"/size":12,"/vaddr":6442503632,"@id":"OffsetClipRgn"}
 {"/rva":161032,"/size":0,"/vaddr":6442611976,"@id":"__imp_AbortPath"}
 {"/rva":163200,"/size":0,"/vaddr":6442614144,"@id":"__imp_GetPolyFillMode"}
-{"/rva":67000,"/size":0,"/vaddr":6442517944,"@id":"__imp_NtGdiEngStrokeAndFillPath"}
+{"/rva":66968,"/size":0,"/vaddr":6442517912,"@id":"__imp_NtGdiEngStrokeAndFillPath"}
 {"/rva":56292,"/size":18,"/vaddr":6442507236,"@id":"__imp_load_EdgeGdiInitialize"}
 {"/rva":51068,"/size":20,"/vaddr":6442502012,"@id":"__imp_load_GetCharABCWidthsI"}
-{"/rva":73024,"/size":0,"/vaddr":6442523968,"@id":"__sz_ext_ms_win_gdi_print_l1_1_0_dll"}
+{"/rva":72992,"/size":0,"/vaddr":6442523936,"@id":"__sz_ext_ms_win_gdi_print_l1_1_0_dll"}

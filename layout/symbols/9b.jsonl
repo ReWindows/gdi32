@@ -1,6 +1,6 @@
 {"/rva":34208,"/size":0,"/vaddr":6442485152,"@id":"CreateOPMProtectedOutputs"}
-{"/rva":128149,"/size":0,"/vaddr":6442579093,"@id":"D3DKMTWaitForSynchronizationObject2"}
-{"/rva":74188,"/size":0,"/vaddr":6442525132,"@id":"Feature_Standalone_25_05_NonSec_logged_traits"}
+{"/rva":128037,"/size":0,"/vaddr":6442578981,"@id":"D3DKMTWaitForSynchronizationObject2"}
+{"/rva":74156,"/size":0,"/vaddr":6442525100,"@id":"Feature_Standalone_25_05_NonSec_logged_traits"}
 {"/rva":34064,"/size":16,"/vaddr":6442485008,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
 {"/rva":161264,"/size":0,"/vaddr":6442612208,"@id":"__imp_CreateFontIndirectExW"}
 {"/rva":164088,"/size":0,"/vaddr":6442615032,"@id":"__imp_DeleteEnhMetaFile"}

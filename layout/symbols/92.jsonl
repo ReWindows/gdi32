@@ -1,4 +1,4 @@
-{"/rva":123859,"/size":0,"/vaddr":6442574803,"@id":"D3DKMTReleaseKeyedMutex"}
+{"/rva":123747,"/size":0,"/vaddr":6442574691,"@id":"D3DKMTReleaseKeyedMutex"}
 {"/rva":44496,"/size":0,"/vaddr":6442495440,"@id":"DdEntry1"}
 {"/rva":37488,"/size":12,"/vaddr":6442488432,"@id":"GetWindowOrgEx"}
 {"/rva":32608,"/size":0,"/vaddr":6442483552,"@id":"InvertRgn"}

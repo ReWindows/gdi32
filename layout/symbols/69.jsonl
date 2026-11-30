@@ -1,9 +1,9 @@
 {"/rva":59552,"/size":0,"/vaddr":6442510496,"@id":"#ordinal1008"}
-{"/rva":115565,"/size":0,"/vaddr":6442566509,"@id":"D3DKMTDestroyKeyedMutex"}
-{"/rva":119390,"/size":0,"/vaddr":6442570334,"@id":"D3DKMTInvalidateCache"}
-{"/rva":119555,"/size":0,"/vaddr":6442570499,"@id":"D3DKMTLock2"}
+{"/rva":115453,"/size":0,"/vaddr":6442566397,"@id":"D3DKMTDestroyKeyedMutex"}
+{"/rva":119278,"/size":0,"/vaddr":6442570222,"@id":"D3DKMTInvalidateCache"}
+{"/rva":119443,"/size":0,"/vaddr":6442570387,"@id":"D3DKMTLock2"}
 {"/rva":34768,"/size":0,"/vaddr":6442485712,"@id":"EngTextOut"}
-{"/rva":78640,"/size":0,"/vaddr":6442529584,"@id":"Feature_TestGateImp__private_descriptor"}
+{"/rva":78584,"/size":0,"/vaddr":6442529528,"@id":"Feature_TestGateImp__private_descriptor"}
 {"/rva":34960,"/size":0,"/vaddr":6442485904,"@id":"GdiGetSpoolMessage"}
 {"/rva":37360,"/size":12,"/vaddr":6442488304,"@id":"GetBrushOrgEx"}
 {"/rva":51728,"/size":12,"/vaddr":6442502672,"@id":"GetGlyphOutlineWow"}
@@ -12,4 +12,4 @@
 {"/rva":159976,"/size":0,"/vaddr":6442610920,"@id":"__imp_StretchBlt"}
 {"/rva":54821,"/size":18,"/vaddr":6442505765,"@id":"__imp_load_CloseFigureImpl"}
 {"/rva":55865,"/size":18,"/vaddr":6442506809,"@id":"__imp_load_GetTextExtentPoint32A"}
-{"/rva":97736,"/size":0,"/vaddr":6442548680,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-4_NULL_THUNK_DATA_DLB"}
+{"/rva":97624,"/size":0,"/vaddr":6442548568,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-4_NULL_THUNK_DATA_DLB"}

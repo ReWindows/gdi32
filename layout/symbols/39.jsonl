@@ -4,5 +4,5 @@
 {"/rva":59728,"/size":96,"/vaddr":6442510672,"@id":"GetEnhMetaFileDescriptionAStub"}
 {"/rva":51984,"/size":12,"/vaddr":6442502928,"@id":"GetMetaFileW"}
 {"/rva":162840,"/size":0,"/vaddr":6442613784,"@id":"__imp_GetArcDirection"}
-{"/rva":66728,"/size":0,"/vaddr":6442517672,"@id":"__imp_SelectObjectImpl"}
+{"/rva":66696,"/size":0,"/vaddr":6442517640,"@id":"__imp_SelectObjectImpl"}
 {"/rva":47068,"/size":20,"/vaddr":6442498012,"@id":"__imp_load_EngQueryLocalTime"}

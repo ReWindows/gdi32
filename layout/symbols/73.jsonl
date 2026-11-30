@@ -4,4 +4,4 @@
 {"/rva":162472,"/size":0,"/vaddr":6442613416,"@id":"__imp_GdiGetBitmapBitsSize"}
 {"/rva":54857,"/size":18,"/vaddr":6442505801,"@id":"__imp_load_CreateScalableFontResourceWImpl"}
 {"/rva":47772,"/size":20,"/vaddr":6442498716,"@id":"__imp_load_GdiConsoleTextOut"}
-{"/rva":80392,"/size":0,"/vaddr":6442531336,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":80280,"/size":0,"/vaddr":6442531224,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLN"}

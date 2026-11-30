@@ -7,12 +7,12 @@
 {"/rva":20640,"/size":192,"/vaddr":6442471584,"@id":"StretchBltStub"}
 {"/rva":159744,"/size":0,"/vaddr":6442610688,"@id":"__imp_ExcludeClipRect"}
 {"/rva":162536,"/size":0,"/vaddr":6442613480,"@id":"__imp_GdiGetPageCount"}
-{"/rva":67600,"/size":0,"/vaddr":6442518544,"@id":"__imp_NtGdiDestroyOPMProtectedOutput"}
+{"/rva":67568,"/size":0,"/vaddr":6442518512,"@id":"__imp_NtGdiDestroyOPMProtectedOutput"}
 {"/rva":163352,"/size":0,"/vaddr":6442614296,"@id":"__imp_PlayMetaFileRecord"}
 {"/rva":163424,"/size":0,"/vaddr":6442614368,"@id":"__imp_RemoveFontResourceTracking"}
 {"/rva":38200,"/size":18,"/vaddr":6442489144,"@id":"__imp_load_CreateBitmapIndirect"}
 {"/rva":38434,"/size":18,"/vaddr":6442489378,"@id":"__imp_load_DPtoLP"}
 {"/rva":36290,"/size":18,"/vaddr":6442487234,"@id":"__imp_load_GetSystemPaletteEntries"}
-{"/rva":73136,"/size":0,"/vaddr":6442524080,"@id":"__sz_ext_ms_win_gdi_clipping_l1_1_0_dll"}
+{"/rva":73104,"/size":0,"/vaddr":6442524048,"@id":"__sz_ext_ms_win_gdi_clipping_l1_1_0_dll"}
 {"/rva":58716,"/size":76,"/vaddr":6442509660,"@id":"wil_details_GetNtDllProcedureAddress"}
-{"/rva":66432,"/size":0,"/vaddr":6442517376,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":66400,"/size":0,"/vaddr":6442517344,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

@@ -1,10 +1,10 @@
 {"/rva":27472,"/size":0,"/vaddr":6442478416,"@id":"#ordinal1016"}
-{"/rva":127747,"/size":0,"/vaddr":6442578691,"@id":"D3DKMTUpdateTrackedWorkload"}
-{"/rva":153384,"/size":0,"/vaddr":6442604328,"@id":"Feature_TestGateImp__private_reporting"}
+{"/rva":127635,"/size":0,"/vaddr":6442578579,"@id":"D3DKMTUpdateTrackedWorkload"}
+{"/rva":153368,"/size":0,"/vaddr":6442604312,"@id":"Feature_TestGateImp__private_reporting"}
 {"/rva":47632,"/size":12,"/vaddr":6442498576,"@id":"GdiAddGlsRecord"}
 {"/rva":54256,"/size":0,"/vaddr":6442505200,"@id":"IsMoveToExImplPresent"}
 {"/rva":25664,"/size":0,"/vaddr":6442476608,"@id":"SetWindowExtEx"}
-{"/rva":79656,"/size":0,"/vaddr":6442530600,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_2_dll"}
+{"/rva":79544,"/size":0,"/vaddr":6442530488,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_2_dll"}
 {"/rva":153176,"/size":0,"/vaddr":6442604120,"@id":"__hmod__ext_ms_win_gdi_print_l1_1_0_dll"}
 {"/rva":159920,"/size":0,"/vaddr":6442610864,"@id":"__imp_EnumObjects"}
 {"/rva":162376,"/size":0,"/vaddr":6442613320,"@id":"__imp_GdiEntry15"}

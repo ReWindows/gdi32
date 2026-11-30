@@ -4,4 +4,4 @@
 {"/rva":162008,"/size":0,"/vaddr":6442612952,"@id":"__imp_EnumFontsA"}
 {"/rva":43030,"/size":0,"/vaddr":6442493974,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
 {"/rva":42246,"/size":0,"/vaddr":6442493190,"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"}
-{"/rva":153376,"/size":0,"/vaddr":6442604320,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
+{"/rva":153360,"/size":0,"/vaddr":6442604304,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}

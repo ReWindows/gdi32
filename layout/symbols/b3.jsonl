@@ -1,6 +1,6 @@
 {"/rva":41792,"/size":0,"/vaddr":6442492736,"@id":"#ordinal1013"}
 {"/rva":40496,"/size":12,"/vaddr":6442491440,"@id":"CreateMetaFileW"}
-{"/rva":120065,"/size":0,"/vaddr":6442571009,"@id":"D3DKMTNetDispStartMiracastDisplayDevice"}
+{"/rva":119953,"/size":0,"/vaddr":6442570897,"@id":"D3DKMTNetDispStartMiracastDisplayDevice"}
 {"/rva":37456,"/size":12,"/vaddr":6442488400,"@id":"GetWindowExtEx"}
 {"/rva":54256,"/size":0,"/vaddr":6442505200,"@id":"IsCreateDCAImplPresent"}
 {"/rva":45872,"/size":12,"/vaddr":6442496816,"@id":"NtGdiDdSetGammaRamp"}
@@ -12,4 +12,4 @@
 {"/rva":45052,"/size":20,"/vaddr":6442495996,"@id":"__imp_load_NtGdiDdEndMoCompFrame"}
 {"/rva":52732,"/size":20,"/vaddr":6442503676,"@id":"__imp_load_PaintRgn"}
 {"/rva":54192,"/size":12,"/vaddr":6442505136,"@id":"cGetTTFFromFOT"}
-{"/rva":66520,"/size":0,"/vaddr":6442517464,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":66488,"/size":0,"/vaddr":6442517432,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

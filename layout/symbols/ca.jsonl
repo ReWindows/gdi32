@@ -5,4 +5,4 @@
 {"/rva":162616,"/size":0,"/vaddr":6442613560,"@id":"__imp_GdiIsUMPDSandboxingEnabled"}
 {"/rva":163304,"/size":0,"/vaddr":6442614248,"@id":"__imp_MirrorRgn"}
 {"/rva":53820,"/size":20,"/vaddr":6442504764,"@id":"__imp_load_SetTextJustification"}
-{"/rva":67800,"/size":0,"/vaddr":6442518744,"@id":"win32u_NULL_THUNK_DATA"}
+{"/rva":67768,"/size":0,"/vaddr":6442518712,"@id":"win32u_NULL_THUNK_DATA"}

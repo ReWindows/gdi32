@@ -1,5 +1,5 @@
-{"/rva":121588,"/size":0,"/vaddr":6442572532,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}
-{"/rva":127620,"/size":0,"/vaddr":6442578564,"@id":"D3DKMTUpdateGpuVirtualAddress"}
+{"/rva":121476,"/size":0,"/vaddr":6442572420,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}
+{"/rva":127508,"/size":0,"/vaddr":6442578452,"@id":"D3DKMTUpdateGpuVirtualAddress"}
 {"/rva":28960,"/size":64,"/vaddr":6442479904,"@id":"DeleteEnhMetaFileStub"}
 {"/rva":47056,"/size":12,"/vaddr":6442498000,"@id":"EngQueryLocalTime"}
 {"/rva":37424,"/size":12,"/vaddr":6442488368,"@id":"GetMapMode"}
@@ -9,4 +9,4 @@
 {"/rva":55019,"/size":18,"/vaddr":6442505963,"@id":"__imp_load_FillPathImpl"}
 {"/rva":49052,"/size":20,"/vaddr":6442499996,"@id":"__imp_load_GdiEntry5"}
 {"/rva":42678,"/size":0,"/vaddr":6442493622,"@id":"__tailMerge_ext_ms_win_gdi_internal_uap_init_l1_1_0_dll"}
-{"/rva":96048,"/size":0,"/vaddr":6442546992,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLB"}
+{"/rva":95936,"/size":0,"/vaddr":6442546880,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLB"}

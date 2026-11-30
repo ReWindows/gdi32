@@ -1,5 +1,5 @@
 {"/rva":23808,"/size":0,"/vaddr":6442474752,"@id":"CreatePen"}
-{"/rva":116623,"/size":0,"/vaddr":6442567567,"@id":"D3DKMTEnumAdapters"}
+{"/rva":116511,"/size":0,"/vaddr":6442567455,"@id":"D3DKMTEnumAdapters"}
 {"/rva":51280,"/size":12,"/vaddr":6442502224,"@id":"GetColorAdjustment"}
 {"/rva":22288,"/size":0,"/vaddr":6442473232,"@id":"GetViewportOrgEx"}
 {"/rva":44752,"/size":12,"/vaddr":6442495696,"@id":"NtGdiDdCreateD3DBuffer"}

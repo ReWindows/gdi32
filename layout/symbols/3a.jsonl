@@ -1,8 +1,8 @@
-{"/rva":119900,"/size":0,"/vaddr":6442570844,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceStatus"}
-{"/rva":126356,"/size":0,"/vaddr":6442577300,"@id":"D3DKMTSignalSynchronizationObject2"}
+{"/rva":119788,"/size":0,"/vaddr":6442570732,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":126244,"/size":0,"/vaddr":6442577188,"@id":"D3DKMTSignalSynchronizationObject2"}
 {"/rva":34384,"/size":0,"/vaddr":6442485328,"@id":"DestroyOPMProtectedOutput"}
 {"/rva":34400,"/size":0,"/vaddr":6442485344,"@id":"DestroyPhysicalMonitorInternal"}
-{"/rva":136032,"/size":0,"/vaddr":6442586976,"@id":"LpkPSMTextOut"}
+{"/rva":135920,"/size":0,"/vaddr":6442586864,"@id":"LpkPSMTextOut"}
 {"/rva":161760,"/size":0,"/vaddr":6442612704,"@id":"__imp_NtGdiDdAlphaBlt"}
 {"/rva":163496,"/size":0,"/vaddr":6442614440,"@id":"__imp_SetBitmapDimensionEx"}
 {"/rva":44252,"/size":20,"/vaddr":6442495196,"@id":"__imp_load_CreateScalableFontResourceA"}

@@ -8,4 +8,4 @@
 {"/rva":160520,"/size":0,"/vaddr":6442611464,"@id":"__imp_GetCharWidthW"}
 {"/rva":163576,"/size":0,"/vaddr":6442614520,"@id":"__imp_SetMapperFlags"}
 {"/rva":50876,"/size":20,"/vaddr":6442501820,"@id":"__imp_load_GetBoundsRect"}
-{"/rva":96432,"/size":0,"/vaddr":6442547376,"@id":"ext-ms-win-gdi-internal-uap-init-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":96320,"/size":0,"/vaddr":6442547264,"@id":"ext-ms-win-gdi-internal-uap-init-l1-1-0_NULL_THUNK_DATA_DLB"}

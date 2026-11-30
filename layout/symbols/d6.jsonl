@@ -1,7 +1,6 @@
 {"/rva":26160,"/size":64,"/vaddr":6442477104,"@id":"BeginPath"}
-{"/rva":122390,"/size":0,"/vaddr":6442573334,"@id":"D3DKMTPresentMultiPlaneOverlay"}
-{"/rva":126659,"/size":0,"/vaddr":6442577603,"@id":"D3DKMTSubmitCommand"}
-{"/rva":78696,"/size":0,"/vaddr":6442529640,"@id":"Feature_PerfImpTest__private_descriptor"}
+{"/rva":122278,"/size":0,"/vaddr":6442573222,"@id":"D3DKMTPresentMultiPlaneOverlay"}
+{"/rva":126547,"/size":0,"/vaddr":6442577491,"@id":"D3DKMTSubmitCommand"}
 {"/rva":54256,"/size":0,"/vaddr":6442505200,"@id":"IsGetEnhMetaFileDescriptionAPresent"}
 {"/rva":34272,"/size":16,"/vaddr":6442485216,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/rva":35088,"/size":16,"/vaddr":6442486032,"@id":"NtGdiGetCertificateSizeByHandle"}

@@ -1,9 +1,9 @@
-{"/rva":117097,"/size":0,"/vaddr":6442568041,"@id":"D3DKMTFlushHeapTransitions"}
+{"/rva":116985,"/size":0,"/vaddr":6442567929,"@id":"D3DKMTFlushHeapTransitions"}
 {"/rva":34016,"/size":16,"/vaddr":6442484960,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
 {"/rva":35344,"/size":16,"/vaddr":6442486288,"@id":"PATHOBJ_vEnumStart"}
 {"/rva":32832,"/size":112,"/vaddr":6442483776,"@id":"PlayEnhMetaFileStub"}
-{"/rva":137501,"/size":0,"/vaddr":6442588445,"@id":"ScriptBreak"}
-{"/rva":138177,"/size":0,"/vaddr":6442589121,"@id":"ScriptGetFontScriptTags"}
+{"/rva":137389,"/size":0,"/vaddr":6442588333,"@id":"ScriptBreak"}
+{"/rva":138065,"/size":0,"/vaddr":6442589009,"@id":"ScriptGetFontScriptTags"}
 {"/rva":18656,"/size":0,"/vaddr":6442469600,"@id":"SetBkColor"}
 {"/rva":36000,"/size":12,"/vaddr":6442486944,"@id":"SetDCBrushColor"}
 {"/rva":163776,"/size":0,"/vaddr":6442614720,"@id":"__imp_CloseFigureImpl"}

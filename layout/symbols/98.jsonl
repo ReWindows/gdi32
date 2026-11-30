@@ -4,7 +4,7 @@
 {"/rva":52816,"/size":12,"/vaddr":6442503760,"@id":"PolyPatBlt"}
 {"/rva":42992,"/size":16,"/vaddr":6442493936,"@id":"PtInRegion"}
 {"/rva":30400,"/size":80,"/vaddr":6442481344,"@id":"SetMetaFileBitsExStub"}
-{"/rva":142292,"/size":0,"/vaddr":6442593236,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":142180,"/size":0,"/vaddr":6442593124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":161592,"/size":0,"/vaddr":6442612536,"@id":"__imp_NtGdiD3dValidateTextureStageState"}
 {"/rva":49244,"/size":20,"/vaddr":6442500188,"@id":"__imp_load_GdiGetBatchLimit"}
 {"/rva":40259,"/size":18,"/vaddr":6442491203,"@id":"__imp_load_GetTextExtentExPointI"}

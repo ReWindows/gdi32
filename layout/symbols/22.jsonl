@@ -1,6 +1,6 @@
-{"/rva":123010,"/size":0,"/vaddr":6442573954,"@id":"D3DKMTQueryProtectedSessionInfoFromNtHandle"}
-{"/rva":123461,"/size":0,"/vaddr":6442574405,"@id":"D3DKMTQueryVidPnExclusiveOwnership"}
-{"/rva":127168,"/size":0,"/vaddr":6442578112,"@id":"D3DKMTUnOrderedPresentSwapChain"}
+{"/rva":122898,"/size":0,"/vaddr":6442573842,"@id":"D3DKMTQueryProtectedSessionInfoFromNtHandle"}
+{"/rva":123349,"/size":0,"/vaddr":6442574293,"@id":"D3DKMTQueryVidPnExclusiveOwnership"}
+{"/rva":127056,"/size":0,"/vaddr":6442578000,"@id":"D3DKMTUnOrderedPresentSwapChain"}
 {"/rva":45072,"/size":0,"/vaddr":6442496016,"@id":"DdEntry26"}
 {"/rva":34368,"/size":0,"/vaddr":6442485312,"@id":"DdQueryVisRgnUniqueness"}
 {"/rva":29216,"/size":0,"/vaddr":6442480160,"@id":"GetMetaFileBitsEx"}

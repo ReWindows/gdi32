@@ -1,5 +1,5 @@
-{"/rva":153808,"/size":0,"/vaddr":6442604752,"@id":"Feature_TestLabVal__private_featureState"}
-{"/rva":153368,"/size":0,"/vaddr":6442604312,"@id":"Feature_TestLabVal__private_reporting"}
+{"/rva":153768,"/size":0,"/vaddr":6442604712,"@id":"Feature_TestLabVal__private_featureState"}
+{"/rva":153352,"/size":0,"/vaddr":6442604296,"@id":"Feature_TestLabVal__private_reporting"}
 {"/rva":51216,"/size":12,"/vaddr":6442502160,"@id":"GetCharacterPlacementA"}
 {"/rva":16848,"/size":704,"/vaddr":6442467792,"@id":"OffsetRgn"}
 {"/rva":53072,"/size":12,"/vaddr":6442504016,"@id":"RemoveFontResourceTracking"}

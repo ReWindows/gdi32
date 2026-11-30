@@ -1,7 +1,7 @@
 {"/rva":31840,"/size":96,"/vaddr":6442482784,"@id":"GetEnhMetaFileBitsStub"}
-{"/rva":139632,"/size":0,"/vaddr":6442590576,"@id":"ScriptStringOut"}
-{"/rva":67720,"/size":0,"/vaddr":6442518664,"@id":"__imp_NtGdiConfigureOPMProtectedOutput"}
-{"/rva":67440,"/size":0,"/vaddr":6442518384,"@id":"__imp_NtGdiGetDeviceCapsAll"}
+{"/rva":139520,"/size":0,"/vaddr":6442590464,"@id":"ScriptStringOut"}
+{"/rva":67688,"/size":0,"/vaddr":6442518632,"@id":"__imp_NtGdiConfigureOPMProtectedOutput"}
+{"/rva":67408,"/size":0,"/vaddr":6442518352,"@id":"__imp_NtGdiGetDeviceCapsAll"}
 {"/rva":53116,"/size":20,"/vaddr":6442504060,"@id":"__imp_load_ResetDCA"}
-{"/rva":72304,"/size":0,"/vaddr":6442523248,"@id":"__sz_ext_ms_win_gdi_font_l1_1_1_dll"}
+{"/rva":72272,"/size":0,"/vaddr":6442523216,"@id":"__sz_ext_ms_win_gdi_font_l1_1_1_dll"}
 {"/rva":61456,"/size":4080,"/vaddr":6442512400,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}

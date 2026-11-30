@@ -1,6 +1,5 @@
 {"/rva":45392,"/size":0,"/vaddr":6442496336,"@id":"DdEntry35"}
 {"/rva":30256,"/size":64,"/vaddr":6442481200,"@id":"DeleteMetaFileStub"}
-{"/rva":153800,"/size":0,"/vaddr":6442604744,"@id":"Feature_Standalone_25_03_NonSec__private_featureState"}
 {"/rva":50704,"/size":12,"/vaddr":6442501648,"@id":"GditPushCallerInfo"}
 {"/rva":34112,"/size":16,"/vaddr":6442485056,"@id":"NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":45936,"/size":12,"/vaddr":6442496880,"@id":"NtGdiDdCreateSurfaceEx"}
@@ -9,4 +8,4 @@
 {"/rva":48668,"/size":20,"/vaddr":6442499612,"@id":"__imp_load_GdiEndDocEMF"}
 {"/rva":45212,"/size":20,"/vaddr":6442496156,"@id":"__imp_load_NtGdiD3dContextDestroyAll"}
 {"/rva":44956,"/size":20,"/vaddr":6442495900,"@id":"__imp_load_NtGdiDdDestroyMoComp"}
-{"/rva":74464,"/size":0,"/vaddr":6442525408,"@id":"__pfnDliFailureHook2"}
+{"/rva":74432,"/size":0,"/vaddr":6442525376,"@id":"__pfnDliFailureHook2"}

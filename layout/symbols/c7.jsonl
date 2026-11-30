@@ -9,5 +9,5 @@
 {"/rva":41020,"/size":0,"/vaddr":6442491964,"@id":"IsCloseMetaFilePresent"}
 {"/rva":162312,"/size":0,"/vaddr":6442613256,"@id":"__imp_GdiDrawStream"}
 {"/rva":160184,"/size":0,"/vaddr":6442611128,"@id":"__imp_GetBrushOrgEx"}
-{"/rva":67592,"/size":0,"/vaddr":6442518536,"@id":"__imp_NtGdiDestroyPhysicalMonitor"}
+{"/rva":67560,"/size":0,"/vaddr":6442518504,"@id":"__imp_NtGdiDestroyPhysicalMonitor"}
 {"/rva":38416,"/size":18,"/vaddr":6442489360,"@id":"__imp_load_SetPixel"}

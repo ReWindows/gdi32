@@ -3,7 +3,7 @@
 {"/rva":50000,"/size":12,"/vaddr":6442500944,"@id":"GdiPlayPageEMF"}
 {"/rva":50160,"/size":12,"/vaddr":6442501104,"@id":"GdiQueryTable"}
 {"/rva":34848,"/size":16,"/vaddr":6442485792,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
-{"/rva":139771,"/size":0,"/vaddr":6442590715,"@id":"ScriptStringXtoCP"}
+{"/rva":139659,"/size":0,"/vaddr":6442590603,"@id":"ScriptStringXtoCP"}
 {"/rva":153024,"/size":0,"/vaddr":6442603968,"@id":"__hmod__ext_ms_win_gdi_draw_l1_1_3_dll"}
 {"/rva":162960,"/size":0,"/vaddr":6442613904,"@id":"__imp_GetCharacterPlacementA"}
 {"/rva":163440,"/size":0,"/vaddr":6442614384,"@id":"__imp_ScaleViewportExtEx"}

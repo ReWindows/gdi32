@@ -1,7 +1,7 @@
-{"/rva":113049,"/size":0,"/vaddr":6442563993,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
-{"/rva":113989,"/size":0,"/vaddr":6442564933,"@id":"D3DKMTCreateDCFromMemory"}
-{"/rva":115377,"/size":0,"/vaddr":6442566321,"@id":"D3DKMTDestroyDoorbell"}
-{"/rva":116502,"/size":0,"/vaddr":6442567446,"@id":"D3DKMTDisplayPortOperation"}
+{"/rva":112937,"/size":0,"/vaddr":6442563881,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
+{"/rva":113877,"/size":0,"/vaddr":6442564821,"@id":"D3DKMTCreateDCFromMemory"}
+{"/rva":115265,"/size":0,"/vaddr":6442566209,"@id":"D3DKMTDestroyDoorbell"}
+{"/rva":116390,"/size":0,"/vaddr":6442567334,"@id":"D3DKMTDisplayPortOperation"}
 {"/rva":28832,"/size":128,"/vaddr":6442479776,"@id":"EnumEnhMetaFileStub"}
 {"/rva":31360,"/size":80,"/vaddr":6442482304,"@id":"GetNearestPaletteIndexStub"}
 {"/rva":54256,"/size":0,"/vaddr":6442505200,"@id":"IsPolyBezierPresent"}
@@ -11,8 +11,8 @@
 {"/rva":53424,"/size":12,"/vaddr":6442504368,"@id":"SetBrushAttributes"}
 {"/rva":53968,"/size":12,"/vaddr":6442504912,"@id":"UnloadNetworkFonts"}
 {"/rva":161312,"/size":0,"/vaddr":6442612256,"@id":"__imp_CreateSessionMappedDIBSection"}
-{"/rva":66496,"/size":0,"/vaddr":6442517440,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":66464,"/size":0,"/vaddr":6442517408,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":160240,"/size":0,"/vaddr":6442611184,"@id":"__imp_GetWindowExtEx"}
-{"/rva":67248,"/size":0,"/vaddr":6442518192,"@id":"__imp_NtGdiGetStringBitmapW"}
+{"/rva":67216,"/size":0,"/vaddr":6442518160,"@id":"__imp_NtGdiGetStringBitmapW"}
 {"/rva":160352,"/size":0,"/vaddr":6442611296,"@id":"__imp_SwapBuffers"}
 {"/rva":53180,"/size":20,"/vaddr":6442504124,"@id":"__imp_load_ScaleWindowExtEx"}

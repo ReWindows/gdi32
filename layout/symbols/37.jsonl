@@ -2,6 +2,6 @@
 {"/rva":59440,"/size":112,"/vaddr":6442510384,"@id":"CreateScalableFontResourceW"}
 {"/rva":54256,"/size":0,"/vaddr":6442505200,"@id":"IsGetTextExtentPointAPresent"}
 {"/rva":159808,"/size":0,"/vaddr":6442610752,"@id":"__imp_GetStockObject"}
-{"/rva":66624,"/size":0,"/vaddr":6442517568,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":66592,"/size":0,"/vaddr":6442517536,"@id":"__imp_GetSystemTimeAsFileTime"}
 {"/rva":45276,"/size":20,"/vaddr":6442496220,"@id":"__imp_load_NtGdiDdGetDriverInfo"}
-{"/rva":73056,"/size":0,"/vaddr":6442524000,"@id":"__sz_ext_ms_win_gdi_private_l1_1_0_dll"}
+{"/rva":73024,"/size":0,"/vaddr":6442523968,"@id":"__sz_ext_ms_win_gdi_private_l1_1_0_dll"}

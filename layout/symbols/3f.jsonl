@@ -1,6 +1,6 @@
 {"/rva":35152,"/size":0,"/vaddr":6442486096,"@id":"GetOPMInformation"}
 {"/rva":39736,"/size":0,"/vaddr":6442490680,"@id":"IsGetTextExtentPoint32WPresent"}
-{"/rva":137426,"/size":0,"/vaddr":6442588370,"@id":"ScriptApplyLogicalWidth"}
+{"/rva":137314,"/size":0,"/vaddr":6442588258,"@id":"ScriptApplyLogicalWidth"}
 {"/rva":24640,"/size":96,"/vaddr":6442475584,"@id":"TranslateCharsetInfoStub"}
 {"/rva":35536,"/size":16,"/vaddr":6442486480,"@id":"XFORMOBJ_bApplyXform"}
 {"/rva":162928,"/size":0,"/vaddr":6442613872,"@id":"__imp_GetCharWidth32W"}

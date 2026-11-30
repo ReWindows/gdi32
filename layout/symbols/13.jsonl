@@ -1,9 +1,9 @@
-{"/rva":119121,"/size":0,"/vaddr":6442570065,"@id":"D3DKMTGetSwapChainSurfacePhysicalAddress"}
+{"/rva":119009,"/size":0,"/vaddr":6442569953,"@id":"D3DKMTGetSwapChainSurfacePhysicalAddress"}
 {"/rva":44944,"/size":0,"/vaddr":6442495888,"@id":"DdEntry22"}
 {"/rva":49808,"/size":12,"/vaddr":6442500752,"@id":"GdiIsScreenDC"}
 {"/rva":51760,"/size":12,"/vaddr":6442502704,"@id":"GetGraphicsMode"}
 {"/rva":39472,"/size":12,"/vaddr":6442490416,"@id":"RemoveFontMemResourceEx"}
-{"/rva":79784,"/size":0,"/vaddr":6442530728,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":79672,"/size":0,"/vaddr":6442530616,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":162432,"/size":0,"/vaddr":6442613376,"@id":"__imp_GdiEntry7"}
 {"/rva":162728,"/size":0,"/vaddr":6442613672,"@id":"__imp_GdiSetAttrs"}
 {"/rva":162120,"/size":0,"/vaddr":6442613064,"@id":"__imp_SetBkModeImpl"}

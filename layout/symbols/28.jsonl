@@ -6,7 +6,7 @@
 {"/rva":52624,"/size":12,"/vaddr":6442503568,"@id":"ModifyWorldTransform"}
 {"/rva":45296,"/size":12,"/vaddr":6442496240,"@id":"NtGdiDdGetDxHandle"}
 {"/rva":160864,"/size":0,"/vaddr":6442611808,"@id":"__imp_EnumEnhMetaFile"}
-{"/rva":67624,"/size":0,"/vaddr":6442518568,"@id":"__imp_NtGdiDdDestroyFullscreenSprite"}
-{"/rva":67224,"/size":0,"/vaddr":6442518168,"@id":"__imp_NtGdiGetPhysicalMonitorDescription"}
+{"/rva":67592,"/size":0,"/vaddr":6442518536,"@id":"__imp_NtGdiDdDestroyFullscreenSprite"}
+{"/rva":67192,"/size":0,"/vaddr":6442518136,"@id":"__imp_NtGdiGetPhysicalMonitorDescription"}
 {"/rva":163408,"/size":0,"/vaddr":6442614352,"@id":"__imp_RemoveFontResourceExA"}
-{"/rva":80536,"/size":0,"/vaddr":6442531480,"@id":"ext-ms-win-gdi-font-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":80424,"/size":0,"/vaddr":6442531368,"@id":"ext-ms-win-gdi-font-l1-1-0_NULL_THUNK_DATA_DLN"}

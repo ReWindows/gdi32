@@ -1,6 +1,6 @@
-{"/rva":112488,"/size":0,"/vaddr":6442563432,"@id":"D3DKMTAddSurfaceToSwapChain"}
-{"/rva":120433,"/size":0,"/vaddr":6442571377,"@id":"D3DKMTOfferAllocations"}
-{"/rva":129506,"/size":0,"/vaddr":6442580450,"@id":"DeviceCapabilitiesExW"}
+{"/rva":112376,"/size":0,"/vaddr":6442563320,"@id":"D3DKMTAddSurfaceToSwapChain"}
+{"/rva":120321,"/size":0,"/vaddr":6442571265,"@id":"D3DKMTOfferAllocations"}
+{"/rva":129394,"/size":0,"/vaddr":6442580338,"@id":"DeviceCapabilitiesExW"}
 {"/rva":18480,"/size":96,"/vaddr":6442469424,"@id":"ExtSelectClipRgn"}
 {"/rva":48464,"/size":133,"/vaddr":6442499408,"@id":"GdiDisableUMPDSandboxing"}
 {"/rva":35776,"/size":12,"/vaddr":6442486720,"@id":"GetDCBrushColor"}
@@ -9,7 +9,7 @@
 {"/rva":32208,"/size":96,"/vaddr":6442483152,"@id":"PolyBezierStub"}
 {"/rva":160608,"/size":0,"/vaddr":6442611552,"@id":"__imp_EnumFontsW"}
 {"/rva":163272,"/size":0,"/vaddr":6442614216,"@id":"__imp_IsValidEnhMetaRecord"}
-{"/rva":66856,"/size":0,"/vaddr":6442517800,"@id":"__imp_NtGdiEngAlphaBlend"}
+{"/rva":66824,"/size":0,"/vaddr":6442517768,"@id":"__imp_NtGdiEngAlphaBlend"}
 {"/rva":161232,"/size":0,"/vaddr":6442612176,"@id":"__imp_SetICMModeImpl"}
 {"/rva":40732,"/size":20,"/vaddr":6442491676,"@id":"__imp_load_GetEnhMetaFileW"}
 {"/rva":164072,"/size":0,"/vaddr":6442615016,"@id":"ext-ms-win-gdi-internal-uap-init-l1-1-0_NULL_THUNK_DATA_DLA"}

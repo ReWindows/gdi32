@@ -1,11 +1,10 @@
 {"/rva":59200,"/size":64,"/vaddr":6442510144,"@id":"AddFontResourceW"}
 {"/rva":21856,"/size":0,"/vaddr":6442472800,"@id":"CreateCompatibleBitmap"}
 {"/rva":24160,"/size":112,"/vaddr":6442475104,"@id":"CreateDCA"}
-{"/rva":114879,"/size":0,"/vaddr":6442565823,"@id":"D3DKMTCreateSynchronizationObject2"}
-{"/rva":119681,"/size":0,"/vaddr":6442570625,"@id":"D3DKMTMapGpuVirtualAddress"}
+{"/rva":114767,"/size":0,"/vaddr":6442565711,"@id":"D3DKMTCreateSynchronizationObject2"}
+{"/rva":119569,"/size":0,"/vaddr":6442570513,"@id":"D3DKMTMapGpuVirtualAddress"}
 {"/rva":45360,"/size":0,"/vaddr":6442496304,"@id":"DdEntry34"}
 {"/rva":34528,"/size":0,"/vaddr":6442485472,"@id":"EngCreateClip"}
-{"/rva":153352,"/size":0,"/vaddr":6442604296,"@id":"Feature_Standalone_25_03_NonSec__private_reporting"}
 {"/rva":42976,"/size":16,"/vaddr":6442493920,"@id":"InternalDeleteDC"}
 {"/rva":54256,"/size":0,"/vaddr":6442505200,"@id":"IsEndPageImplPresent"}
 {"/rva":162496,"/size":0,"/vaddr":6442613440,"@id":"__imp_GdiGetDC"}

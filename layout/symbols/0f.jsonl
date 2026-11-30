@@ -7,4 +7,4 @@
 {"/rva":48341,"/size":27,"/vaddr":6442499285,"@id":"__imp_load_GdiCurrentProcessSplWow64"}
 {"/rva":50972,"/size":20,"/vaddr":6442501916,"@id":"__imp_load_GetCharABCWidthsFloatA"}
 {"/rva":55181,"/size":18,"/vaddr":6442506125,"@id":"__imp_load_RectangleImpl"}
-{"/rva":74232,"/size":0,"/vaddr":6442525176,"@id":"gCacheHandleOffsets"}
+{"/rva":74200,"/size":0,"/vaddr":6442525144,"@id":"gCacheHandleOffsets"}

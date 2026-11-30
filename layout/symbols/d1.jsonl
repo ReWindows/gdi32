@@ -1,8 +1,7 @@
-{"/rva":119329,"/size":0,"/vaddr":6442570273,"@id":"D3DKMTInvalidateActiveVidPn"}
-{"/rva":123387,"/size":0,"/vaddr":6442574331,"@id":"D3DKMTQueryStatistics"}
-{"/rva":123795,"/size":0,"/vaddr":6442574739,"@id":"D3DKMTRegisterVailProcess"}
-{"/rva":153840,"/size":0,"/vaddr":6442604784,"@id":"Feature_PerfImpTest__private_featureState"}
-{"/rva":74180,"/size":0,"/vaddr":6442525124,"@id":"Feature_Servicing_LockHandleCache_TVS_logged_traits"}
+{"/rva":119217,"/size":0,"/vaddr":6442570161,"@id":"D3DKMTInvalidateActiveVidPn"}
+{"/rva":123275,"/size":0,"/vaddr":6442574219,"@id":"D3DKMTQueryStatistics"}
+{"/rva":123683,"/size":0,"/vaddr":6442574627,"@id":"D3DKMTRegisterVailProcess"}
+{"/rva":74148,"/size":0,"/vaddr":6442525092,"@id":"Feature_Servicing_LockHandleCache_TVS_logged_traits"}
 {"/rva":36032,"/size":0,"/vaddr":6442486976,"@id":"IsCreatePalettePresent"}
 {"/rva":39652,"/size":0,"/vaddr":6442490596,"@id":"IsGetCharWidthAPresent"}
 {"/rva":37840,"/size":0,"/vaddr":6442488784,"@id":"IsGetDIBitsPresent"}

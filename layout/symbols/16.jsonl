@@ -1,4 +1,4 @@
-{"/rva":114166,"/size":0,"/vaddr":6442565110,"@id":"D3DKMTCreateHwContext"}
+{"/rva":114054,"/size":0,"/vaddr":6442564998,"@id":"D3DKMTCreateHwContext"}
 {"/rva":34512,"/size":0,"/vaddr":6442485456,"@id":"EngCopyBits"}
 {"/rva":47888,"/size":12,"/vaddr":6442498832,"@id":"GdiConvertBrush"}
 {"/rva":32608,"/size":96,"/vaddr":6442483552,"@id":"InvertRgnStub"}

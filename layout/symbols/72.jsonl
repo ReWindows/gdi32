@@ -1,9 +1,9 @@
-{"/rva":71448,"/size":0,"/vaddr":6442522392,"@id":"??_C@_0BI@PPNNEHE@GdiDllInitializeWrapper@"}
+{"/rva":71416,"/size":0,"/vaddr":6442522360,"@id":"??_C@_0BI@PPNNEHE@GdiDllInitializeWrapper@"}
 {"/rva":31664,"/size":0,"/vaddr":6442482608,"@id":"Arc"}
 {"/rva":25952,"/size":0,"/vaddr":6442476896,"@id":"CreateFontIndirectA"}
-{"/rva":112230,"/size":0,"/vaddr":6442563174,"@id":"D3DKMTAbandonSwapChain"}
-{"/rva":117611,"/size":0,"/vaddr":6442568555,"@id":"D3DKMTGetDWMVerticalBlankEvent"}
-{"/rva":120226,"/size":0,"/vaddr":6442571170,"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx"}
+{"/rva":112118,"/size":0,"/vaddr":6442563062,"@id":"D3DKMTAbandonSwapChain"}
+{"/rva":117499,"/size":0,"/vaddr":6442568443,"@id":"D3DKMTGetDWMVerticalBlankEvent"}
+{"/rva":120114,"/size":0,"/vaddr":6442571058,"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx"}
 {"/rva":45584,"/size":0,"/vaddr":6442496528,"@id":"DdEntry40"}
 {"/rva":49200,"/size":12,"/vaddr":6442500144,"@id":"GdiFixUpHandle"}
 {"/rva":37840,"/size":0,"/vaddr":6442488784,"@id":"IsGetBitmapBitsPresent"}

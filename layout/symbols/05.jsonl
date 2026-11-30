@@ -1,11 +1,11 @@
-{"/rva":120304,"/size":0,"/vaddr":6442571248,"@id":"D3DKMTNetDispStopMiracastDisplayDevice"}
+{"/rva":120192,"/size":0,"/vaddr":6442571136,"@id":"D3DKMTNetDispStopMiracastDisplayDevice"}
 {"/rva":46576,"/size":12,"/vaddr":6442497520,"@id":"EngCreateDeviceSurface"}
 {"/rva":51792,"/size":12,"/vaddr":6442502736,"@id":"GetHFONT"}
 {"/rva":53200,"/size":12,"/vaddr":6442504144,"@id":"SelectBrushLocal"}
-{"/rva":67512,"/size":0,"/vaddr":6442518456,"@id":"__imp_NtGdiCreateHalftonePalette"}
+{"/rva":67480,"/size":0,"/vaddr":6442518424,"@id":"__imp_NtGdiCreateHalftonePalette"}
 {"/rva":43740,"/size":20,"/vaddr":6442494684,"@id":"__imp_load_CopyMetaFileW"}
 {"/rva":42060,"/size":20,"/vaddr":6442493004,"@id":"__imp_load_DwmHLSurfGetDirtyRgn"}
 {"/rva":55379,"/size":18,"/vaddr":6442506323,"@id":"__imp_load_SetStretchBltModeImpl"}
 {"/rva":54160,"/size":12,"/vaddr":6442505104,"@id":"bMakePathNameW"}
 {"/rva":160168,"/size":0,"/vaddr":6442611112,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLA"}
-{"/rva":84032,"/size":0,"/vaddr":6442534976,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-3_NULL_THUNK_DATA_DLN"}
+{"/rva":83920,"/size":0,"/vaddr":6442534864,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-3_NULL_THUNK_DATA_DLN"}

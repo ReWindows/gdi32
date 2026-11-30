@@ -10,5 +10,5 @@
 {"/rva":15072,"/size":560,"/vaddr":6442466016,"@id":"SetRectRgn"}
 {"/rva":164328,"/size":0,"/vaddr":6442615272,"@id":"__imp_DwmHLSurfSetSignalOnDirty"}
 {"/rva":161864,"/size":0,"/vaddr":6442612808,"@id":"__imp_EngCreateSemaphore"}
-{"/rva":66656,"/size":0,"/vaddr":6442517600,"@id":"__imp_PtInRegion"}
+{"/rva":66624,"/size":0,"/vaddr":6442517568,"@id":"__imp_PtInRegion"}
 {"/rva":48188,"/size":20,"/vaddr":6442499132,"@id":"__imp_load_GdiCreateLocalMetaFilePict"}

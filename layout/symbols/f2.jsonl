@@ -8,4 +8,4 @@
 {"/rva":161920,"/size":0,"/vaddr":6442612864,"@id":"__imp_EngGetDriverName"}
 {"/rva":163976,"/size":0,"/vaddr":6442614920,"@id":"__imp_GditPushCallerInfo"}
 {"/rva":162856,"/size":0,"/vaddr":6442613800,"@id":"__imp_GetBitmapAttributes"}
-{"/rva":66848,"/size":0,"/vaddr":6442517792,"@id":"ntdll_NULL_THUNK_DATA"}
+{"/rva":66816,"/size":0,"/vaddr":6442517760,"@id":"ntdll_NULL_THUNK_DATA"}

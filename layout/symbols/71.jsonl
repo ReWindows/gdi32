@@ -1,6 +1,6 @@
-{"/rva":71712,"/size":0,"/vaddr":6442522656,"@id":"??_C@_1EA@HIBBHGED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":118772,"/size":0,"/vaddr":6442569716,"@id":"D3DKMTGetRuntimeData"}
-{"/rva":119041,"/size":0,"/vaddr":6442569985,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
+{"/rva":71680,"/size":0,"/vaddr":6442522624,"@id":"??_C@_1EA@HIBBHGED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":118660,"/size":0,"/vaddr":6442569604,"@id":"D3DKMTGetRuntimeData"}
+{"/rva":118929,"/size":0,"/vaddr":6442569873,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
 {"/rva":41792,"/size":133,"/vaddr":6442492736,"@id":"DwmGenerateMoveData"}
 {"/rva":31232,"/size":128,"/vaddr":6442482176,"@id":"EnumFontFamiliesExAStub"}
 {"/rva":45808,"/size":12,"/vaddr":6442496752,"@id":"NtGdiDdSetColorKey"}

@@ -1,7 +1,7 @@
 {"/rva":32096,"/size":112,"/vaddr":6442483040,"@id":"CreatePolyPolygonRgnStub"}
-{"/rva":114731,"/size":0,"/vaddr":6442565675,"@id":"D3DKMTCreateSwapChain"}
-{"/rva":118274,"/size":0,"/vaddr":6442569218,"@id":"D3DKMTGetPresentQueueEvent"}
-{"/rva":153832,"/size":0,"/vaddr":6442604776,"@id":"Feature_Standalone_25_04_NonSec__private_featureState"}
+{"/rva":114619,"/size":0,"/vaddr":6442565563,"@id":"D3DKMTCreateSwapChain"}
+{"/rva":118162,"/size":0,"/vaddr":6442569106,"@id":"D3DKMTGetPresentQueueEvent"}
+{"/rva":153792,"/size":0,"/vaddr":6442604736,"@id":"Feature_Standalone_25_04_NonSec__private_featureState"}
 {"/rva":49968,"/size":12,"/vaddr":6442500912,"@id":"GdiPlayJournal"}
 {"/rva":59728,"/size":0,"/vaddr":6442510672,"@id":"GetEnhMetaFileDescriptionA"}
 {"/rva":54256,"/size":0,"/vaddr":6442505200,"@id":"IsCreatePenIndirectPresent"}

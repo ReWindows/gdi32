@@ -1,10 +1,10 @@
 {"/rva":31008,"/size":112,"/vaddr":6442481952,"@id":"CreateEnhMetaFileAStub"}
-{"/rva":116025,"/size":0,"/vaddr":6442566969,"@id":"D3DKMTDispMgrCreate"}
-{"/rva":126948,"/size":0,"/vaddr":6442577892,"@id":"D3DKMTSubmitSignalSyncObjectsToHwQueue"}
+{"/rva":115913,"/size":0,"/vaddr":6442566857,"@id":"D3DKMTDispMgrCreate"}
+{"/rva":126836,"/size":0,"/vaddr":6442577780,"@id":"D3DKMTSubmitSignalSyncObjectsToHwQueue"}
 {"/rva":42112,"/size":12,"/vaddr":6442493056,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":50128,"/size":12,"/vaddr":6442501072,"@id":"GdiProcessSetup"}
 {"/rva":29808,"/size":112,"/vaddr":6442480752,"@id":"GetCharWidthAStub"}
 {"/rva":45136,"/size":12,"/vaddr":6442496080,"@id":"NtGdiDdGetAvailDriverMemory"}
 {"/rva":34544,"/size":16,"/vaddr":6442485488,"@id":"NtGdiEngDeleteClip"}
 {"/rva":163144,"/size":0,"/vaddr":6442614088,"@id":"__imp_GetMetaFileA"}
-{"/rva":153616,"/size":0,"/vaddr":6442604560,"@id":"fpClosePrinter"}
+{"/rva":153584,"/size":0,"/vaddr":6442604528,"@id":"fpClosePrinter"}

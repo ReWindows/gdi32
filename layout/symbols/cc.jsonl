@@ -1,4 +1,4 @@
-{"/rva":118629,"/size":0,"/vaddr":6442569573,"@id":"D3DKMTGetProperties"}
+{"/rva":118517,"/size":0,"/vaddr":6442569461,"@id":"D3DKMTGetProperties"}
 {"/rva":26576,"/size":64,"/vaddr":6442477520,"@id":"FillPath"}
 {"/rva":39820,"/size":84,"/vaddr":6442490764,"@id":"IsGetTextExtentExPointIPresent"}
 {"/rva":19456,"/size":128,"/vaddr":6442470400,"@id":"SelectClipRgn"}

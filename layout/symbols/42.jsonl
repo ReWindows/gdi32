@@ -3,9 +3,9 @@
 {"/rva":25776,"/size":32,"/vaddr":6442476720,"@id":"GdiSetLastError"}
 {"/rva":35024,"/size":0,"/vaddr":6442485968,"@id":"GetCOPPCompatibleOPMInformation"}
 {"/rva":40936,"/size":0,"/vaddr":6442491880,"@id":"IsCloseEnhMetaFilePresent"}
-{"/rva":139467,"/size":0,"/vaddr":6442590411,"@id":"ScriptStringGetLogicalWidths"}
+{"/rva":139355,"/size":0,"/vaddr":6442590299,"@id":"ScriptStringGetLogicalWidths"}
 {"/rva":53776,"/size":12,"/vaddr":6442504720,"@id":"SetSystemPaletteUse"}
 {"/rva":33184,"/size":64,"/vaddr":6442484128,"@id":"StartPage"}
 {"/rva":163648,"/size":0,"/vaddr":6442614592,"@id":"__imp_UnloadNetworkFonts"}
-{"/rva":99176,"/size":0,"/vaddr":6442550120,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-6_NULL_THUNK_DATA_DLB"}
+{"/rva":99064,"/size":0,"/vaddr":6442550008,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-6_NULL_THUNK_DATA_DLB"}
 {"/rva":164384,"/size":0,"/vaddr":6442615328,"@id":"ext-ms-win-gdi-wcs-l1-1-0_NULL_THUNK_DATA_DLA"}

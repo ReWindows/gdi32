@@ -1,5 +1,5 @@
 {"/rva":31472,"/size":0,"/vaddr":6442482416,"@id":"CreateMetaFileA"}
-{"/rva":115822,"/size":0,"/vaddr":6442566766,"@id":"D3DKMTDestroyProtectedSession"}
+{"/rva":115710,"/size":0,"/vaddr":6442566654,"@id":"D3DKMTDestroyProtectedSession"}
 {"/rva":35424,"/size":16,"/vaddr":6442486368,"@id":"STROBJ_bGetAdvanceWidths"}
 {"/rva":18576,"/size":80,"/vaddr":6442469520,"@id":"SetTextColor"}
 {"/rva":60508,"/size":97,"/vaddr":6442511452,"@id":"__GSHandlerCheckCommon"}
@@ -9,4 +9,4 @@
 {"/rva":161520,"/size":0,"/vaddr":6442612464,"@id":"__imp_NtGdiDdGetDriverInfo"}
 {"/rva":163560,"/size":0,"/vaddr":6442614504,"@id":"__imp_SetICMProfileW"}
 {"/rva":53372,"/size":20,"/vaddr":6442504316,"@id":"__imp_load_SetBitmapDimensionEx"}
-{"/rva":95392,"/size":0,"/vaddr":6442546336,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":95280,"/size":0,"/vaddr":6442546224,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLB"}

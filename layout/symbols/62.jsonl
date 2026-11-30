@@ -2,11 +2,10 @@
 {"/rva":45136,"/size":0,"/vaddr":6442496080,"@id":"DdEntry28"}
 {"/rva":45424,"/size":0,"/vaddr":6442496368,"@id":"DdEntry36"}
 {"/rva":34560,"/size":0,"/vaddr":6442485504,"@id":"EngDeletePath"}
-{"/rva":78472,"/size":0,"/vaddr":6442529416,"@id":"Feature_Standalone_25_03_NonSec__private_descriptor"}
 {"/rva":39152,"/size":12,"/vaddr":6442490096,"@id":"GetCharWidthW"}
 {"/rva":39440,"/size":12,"/vaddr":6442490384,"@id":"GetTextFaceW"}
 {"/rva":34880,"/size":16,"/vaddr":6442485824,"@id":"NtGdiFONTOBJ_pifi"}
-{"/rva":142312,"/size":0,"/vaddr":6442593256,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":142200,"/size":0,"/vaddr":6442593144,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":161768,"/size":0,"/vaddr":6442612712,"@id":"__imp_NtGdiDdAttachSurface"}
 {"/rva":49660,"/size":20,"/vaddr":6442500604,"@id":"__imp_load_GdiHandleBeingTracked"}
 {"/rva":50940,"/size":20,"/vaddr":6442501884,"@id":"__imp_load_GetCharABCWidthsA"}

@@ -8,4 +8,4 @@
 {"/rva":160712,"/size":0,"/vaddr":6442611656,"@id":"__imp_ResizePalette"}
 {"/rva":50588,"/size":20,"/vaddr":6442501532,"@id":"__imp_load_GdiValidateHandle"}
 {"/rva":55829,"/size":18,"/vaddr":6442506773,"@id":"__imp_load_GetTextCharacterExtra"}
-{"/rva":72592,"/size":0,"/vaddr":6442523536,"@id":"__sz_ext_ms_win_gdi_metafile_l1_1_2_dll"}
+{"/rva":72560,"/size":0,"/vaddr":6442523504,"@id":"__sz_ext_ms_win_gdi_metafile_l1_1_2_dll"}

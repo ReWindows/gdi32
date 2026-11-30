@@ -1,6 +1,6 @@
 {"/rva":34032,"/size":0,"/vaddr":6442484976,"@id":"BRUSHOBJ_pvAllocRbrush"}
 {"/rva":46864,"/size":12,"/vaddr":6442497808,"@id":"EngGetDriverName"}
-{"/rva":66024,"/size":0,"/vaddr":6442516968,"@id":"Feature_Servicing_LockHandleCache_TVS__private_requiresFeatures"}
+{"/rva":66000,"/size":0,"/vaddr":6442516944,"@id":"Feature_Servicing_LockHandleCache_TVS__private_requiresFeatures"}
 {"/rva":35040,"/size":0,"/vaddr":6442485984,"@id":"GetCertificate"}
 {"/rva":37520,"/size":12,"/vaddr":6442488464,"@id":"GetWorldTransform"}
 {"/rva":32208,"/size":0,"/vaddr":6442483152,"@id":"PolyBezier"}

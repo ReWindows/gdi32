@@ -1,6 +1,6 @@
 {"/rva":59104,"/size":32,"/vaddr":6442510048,"@id":"AbortDoc"}
 {"/rva":44688,"/size":0,"/vaddr":6442495632,"@id":"DdEntry15"}
-{"/rva":74180,"/size":0,"/vaddr":6442525124,"@id":"Feature_TestGateImp_logged_traits"}
+{"/rva":74148,"/size":0,"/vaddr":6442525092,"@id":"Feature_TestGateImp_logged_traits"}
 {"/rva":50768,"/size":12,"/vaddr":6442501712,"@id":"GetAspectRatioFilterEx"}
 {"/rva":26640,"/size":96,"/vaddr":6442477584,"@id":"GetBitmapBitsStub"}
 {"/rva":35056,"/size":0,"/vaddr":6442486000,"@id":"GetCertificateByHandle"}
@@ -10,4 +10,4 @@
 {"/rva":48860,"/size":20,"/vaddr":6442499804,"@id":"__imp_load_GdiEntry14"}
 {"/rva":55811,"/size":18,"/vaddr":6442506755,"@id":"__imp_load_GetRasterizerCaps"}
 {"/rva":40917,"/size":19,"/vaddr":6442491861,"@id":"__imp_load_SetEnhMetaFileBits"}
-{"/rva":153624,"/size":0,"/vaddr":6442604568,"@id":"gMaxGdiHandleCount"}
+{"/rva":153592,"/size":0,"/vaddr":6442604536,"@id":"gMaxGdiHandleCount"}

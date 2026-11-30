@@ -1,7 +1,7 @@
-{"/rva":115069,"/size":0,"/vaddr":6442566013,"@id":"D3DKMTDestroyAllocation"}
-{"/rva":125259,"/size":0,"/vaddr":6442576203,"@id":"D3DKMTSetProcessSchedulingPriorityBand"}
+{"/rva":114957,"/size":0,"/vaddr":6442565901,"@id":"D3DKMTDestroyAllocation"}
+{"/rva":125147,"/size":0,"/vaddr":6442576091,"@id":"D3DKMTSetProcessSchedulingPriorityBand"}
 {"/rva":34720,"/size":0,"/vaddr":6442485664,"@id":"EngStretchBltROP"}
-{"/rva":153848,"/size":0,"/vaddr":6442604792,"@id":"Feature_Servicing_LockHandleCache_TVS__private_featureState"}
+{"/rva":153800,"/size":0,"/vaddr":6442604744,"@id":"Feature_Servicing_LockHandleCache_TVS__private_featureState"}
 {"/rva":49744,"/size":12,"/vaddr":6442500688,"@id":"GdiIsMetaPrintDC"}
 {"/rva":50960,"/size":12,"/vaddr":6442501904,"@id":"GetCharABCWidthsFloatA"}
 {"/rva":19936,"/size":80,"/vaddr":6442470880,"@id":"SetStretchBltMode"}
