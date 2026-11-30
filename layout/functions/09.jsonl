@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":626080,"/size":2208,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345568,"/size":16,"@id":"CreateBitmapFromDxSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626336,"/size":2208,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345824,"/size":16,"@id":"CreateBitmapFromDxSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45172,"/size":152,"@id":"GetDeviceCapsP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344192,"/size":16,"@id":"NtDCompositionConfirmFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352464,"/size":16,"@id":"NtRIMRemoveInputObserver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352768,"/size":16,"@id":"NtUserAssociateInputContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353280,"/size":16,"@id":"NtUserDiscardPointerFrameMessages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339648,"/size":16,"@id":"NtUserWaitMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550656,"/size":416,"@id":"StartDocA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344448,"/size":16,"@id":"NtDCompositionConfirmFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352720,"/size":16,"@id":"NtRIMRemoveInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353024,"/size":16,"@id":"NtUserAssociateInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353536,"/size":16,"@id":"NtUserDiscardPointerFrameMessages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339904,"/size":16,"@id":"NtUserWaitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550912,"/size":416,"@id":"StartDocA"}
