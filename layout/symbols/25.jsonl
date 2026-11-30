@@ -1,8 +1,8 @@
-{"/rva":124546,"/size":0,"/vaddr":6442575490,"@id":"D3DKMTVailConnect"}
-{"/rva":24784,"/size":16,"/vaddr":6442475728,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
-{"/rva":162008,"/size":0,"/vaddr":6442612952,"@id":"__imp_FlattenPath"}
-{"/rva":162032,"/size":0,"/vaddr":6442612976,"@id":"__imp_GdiAddFontResourceW"}
-{"/rva":160768,"/size":0,"/vaddr":6442611712,"@id":"__imp_GetTextExtentPoint32A"}
-{"/rva":67992,"/size":0,"/vaddr":6442518936,"@id":"__imp_NtGdiBRUSHOBJ_hGetColorTransform"}
-{"/rva":67440,"/size":0,"/vaddr":6442518384,"@id":"__imp_NtGdiDdDDIOpenAdapterFromHdc"}
-{"/rva":40908,"/size":20,"/vaddr":6442491852,"@id":"__imp_load_GetArcDirection"}
+{"/rva":129162,"/size":0,"/vaddr":6442580106,"@id":"D3DKMTVailConnect"}
+{"/rva":24944,"/size":16,"/vaddr":6442475888,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":166152,"/size":0,"/vaddr":6442617096,"@id":"__imp_FlattenPath"}
+{"/rva":166176,"/size":0,"/vaddr":6442617120,"@id":"__imp_GdiAddFontResourceW"}
+{"/rva":164864,"/size":0,"/vaddr":6442615808,"@id":"__imp_GetTextExtentPoint32A"}
+{"/rva":72048,"/size":0,"/vaddr":6442522992,"@id":"__imp_NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":71496,"/size":0,"/vaddr":6442522440,"@id":"__imp_NtGdiDdDDIOpenAdapterFromHdc"}
+{"/rva":41420,"/size":20,"/vaddr":6442492364,"@id":"__imp_load_GetArcDirection"}

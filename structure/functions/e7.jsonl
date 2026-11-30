@@ -1,5 +1,6 @@
 {"@id":"EnumObjects","symbol_ids":["EnumObjects"]}
 {"@id":"ExtTextOutW","symbol_ids":["ExtTextOutW"]}
+{"@id":"GdiHandleBeingTracked","symbol_ids":["GdiHandleBeingTracked"]}
 {"@id":"GetCurrentObject","symbol_ids":["GetCurrentObject","GetCurrentObjectStub"]}
 {"@id":"GetTextMetricsW","symbol_ids":["GetTextMetricsW","GetTextMetricsWStub"]}
 {"@id":"__imp_load_AnimatePalette","symbol_ids":["__imp_load_AnimatePalette"]}

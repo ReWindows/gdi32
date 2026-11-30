@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37088,"/size":12,"@id":"EndFormPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25552,"/size":16,"@id":"EngUnlockSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63592,"/size":177,"@id":"GetImageTuple"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37152,"/size":12,"@id":"EndFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25616,"/size":16,"@id":"EngUnlockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63912,"/size":177,"@id":"GetImageTuple"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37260,"/size":20,"@id":"__imp_load_EngCreateDeviceBitmap"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14720,"/size":224,"@id":"BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33868,"/size":20,"@id":"__imp_load_AddFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29018,"/size":18,"@id":"__imp_load_CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37356,"/size":20,"@id":"__imp_load_EngGetPrinterDataFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26968,"/size":18,"@id":"__imp_load_GetCurrentObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41804,"/size":20,"@id":"__imp_load_GetFontLanguageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35948,"/size":20,"@id":"__imp_load_NtGdiDdGetDxHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36396,"/size":20,"@id":"__imp_load_NtGdiDdRenderMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14928,"/size":224,"@id":"BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33932,"/size":20,"@id":"__imp_load_AddFontResourceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29082,"/size":18,"@id":"__imp_load_CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37612,"/size":20,"@id":"__imp_load_EngGetPrinterDataFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27032,"/size":18,"@id":"__imp_load_GetCurrentObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42316,"/size":20,"@id":"__imp_load_GetFontLanguageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36012,"/size":20,"@id":"__imp_load_NtGdiDdGetDxHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36460,"/size":20,"@id":"__imp_load_NtGdiDdRenderMoComp"}

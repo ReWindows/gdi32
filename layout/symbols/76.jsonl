@@ -1,8 +1,8 @@
-{"/procedure_size":118,"/rva":19872,"/size":118,"/vaddr":6442470816,"@id":"CheckIsEdgeGdiProcessOnce"}
-{"/rva":18640,"/size":192,"/vaddr":6442469584,"@id":"Gdi32DllInitialize"}
-{"/rva":40512,"/size":12,"/vaddr":6442491456,"@id":"GdiRealizationInfo"}
-{"/rva":35936,"/size":12,"/vaddr":6442486880,"@id":"NtGdiDdGetDriverInfo"}
-{"/rva":162208,"/size":0,"/vaddr":6442613152,"@id":"__imp_GdiDeleteLocalDC"}
-{"/rva":162776,"/size":0,"/vaddr":6442613720,"@id":"__imp_GetCharABCWidthsA"}
-{"/rva":164024,"/size":0,"/vaddr":6442614968,"@id":"__imp_GetEnhMetaFilePaletteEntries"}
-{"/rva":33372,"/size":18,"/vaddr":6442484316,"@id":"__imp_load_GetClipRgn"}
+{"/procedure_size":15,"/rva":22160,"/size":15,"/vaddr":6442473104,"@id":"CheckIsEdgeGdiProcessOnce"}
+{"/rva":18848,"/size":192,"/vaddr":6442469792,"@id":"Gdi32DllInitialize"}
+{"/rva":40800,"/size":12,"/vaddr":6442491744,"@id":"GdiRealizationInfo"}
+{"/rva":36000,"/size":12,"/vaddr":6442486944,"@id":"NtGdiDdGetDriverInfo"}
+{"/rva":166352,"/size":0,"/vaddr":6442617296,"@id":"__imp_GdiDeleteLocalDC"}
+{"/rva":166960,"/size":0,"/vaddr":6442617904,"@id":"__imp_GetCharABCWidthsA"}
+{"/rva":168224,"/size":0,"/vaddr":6442619168,"@id":"__imp_GetEnhMetaFilePaletteEntries"}
+{"/rva":33436,"/size":18,"/vaddr":6442484380,"@id":"__imp_load_GetClipRgn"}

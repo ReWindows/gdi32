@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17904,"/size":256,"@id":"D3DKMTOpenResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37152,"/size":12,"@id":"EngComputeGlyphSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25248,"/size":16,"@id":"EngCreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39200,"/size":12,"@id":"GdiEntry15"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41888,"/size":12,"@id":"GetGlyphIndicesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29072,"/size":18,"@id":"__imp_load_GetDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45946,"/size":18,"@id":"__imp_load_TextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18112,"/size":256,"@id":"D3DKMTOpenResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37216,"/size":12,"@id":"EngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37344,"/size":12,"@id":"EngCreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39456,"/size":12,"@id":"GdiEntry15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42400,"/size":12,"@id":"GetGlyphIndicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29136,"/size":18,"@id":"__imp_load_GetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46458,"/size":18,"@id":"__imp_load_TextOutA"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57168,"/size":64,"@id":"CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15424,"/size":80,"@id":"SetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50124,"/size":97,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43532,"/size":20,"@id":"__imp_load_SetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57440,"/size":64,"@id":"CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15632,"/size":80,"@id":"SetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50620,"/size":97,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44044,"/size":20,"@id":"__imp_load_SetBitmapDimensionEx"}

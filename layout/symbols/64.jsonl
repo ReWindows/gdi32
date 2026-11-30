@@ -1,7 +1,7 @@
-{"/rva":149792,"/size":0,"/vaddr":6442600736,"@id":"?g_MicrosoftTelemetryAssertLock@@3U_RTL_SRWLOCK@@A"}
-{"/rva":25936,"/size":16,"/vaddr":6442476880,"@id":"NtGdiGetPhysicalMonitorDescription"}
-{"/rva":162128,"/size":0,"/vaddr":6442613072,"@id":"__imp_GdiConvertEnhMetaFile"}
-{"/rva":163016,"/size":0,"/vaddr":6442613960,"@id":"__imp_GetLogColorSpaceA"}
-{"/rva":32122,"/size":18,"/vaddr":6442483066,"@id":"__imp_load_PlayMetaFile"}
-{"/rva":66808,"/size":0,"/vaddr":6442517752,"@id":"__imp_memcpy"}
-{"/rva":138430,"/size":0,"/vaddr":6442589374,"@id":"ftsWordBreak"}
+{"/rva":153928,"/size":0,"/vaddr":6442604872,"@id":"?g_MicrosoftTelemetryAssertLock@@3U_RTL_SRWLOCK@@A"}
+{"/rva":26000,"/size":16,"/vaddr":6442476944,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/rva":166272,"/size":0,"/vaddr":6442617216,"@id":"__imp_GdiConvertEnhMetaFile"}
+{"/rva":167200,"/size":0,"/vaddr":6442618144,"@id":"__imp_GetLogColorSpaceA"}
+{"/rva":32186,"/size":18,"/vaddr":6442483130,"@id":"__imp_load_PlayMetaFile"}
+{"/rva":70912,"/size":0,"/vaddr":6442521856,"@id":"__imp_memcpy"}
+{"/rva":143128,"/size":0,"/vaddr":6442594072,"@id":"ftsWordBreak"}

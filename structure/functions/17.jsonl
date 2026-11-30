@@ -1,3 +1,4 @@
 {"@id":"EndFormPage","symbol_ids":["EndFormPage"]}
 {"@id":"EngUnlockSurface","symbol_ids":["EngUnlockSurface","NtGdiEngUnlockSurface"]}
 {"@id":"GetImageTuple","symbol_ids":["GetImageTuple"]}
+{"@id":"__imp_load_EngCreateDeviceBitmap","symbol_ids":["__imp_load_EngCreateDeviceBitmap"]}

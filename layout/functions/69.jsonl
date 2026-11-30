@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57744,"/size":112,"@id":"#ordinal1008"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25520,"/size":16,"@id":"EngTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25712,"/size":16,"@id":"GdiGetSpoolMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28112,"/size":12,"@id":"GetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41920,"/size":12,"@id":"GetGlyphOutlineWow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44650,"/size":18,"@id":"__imp_load_CloseFigureImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45694,"/size":18,"@id":"__imp_load_GetTextExtentPoint32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58016,"/size":112,"@id":"#ordinal1008"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25584,"/size":16,"@id":"EngTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25776,"/size":16,"@id":"GdiGetSpoolMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28176,"/size":12,"@id":"GetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42432,"/size":12,"@id":"GetGlyphOutlineWow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45162,"/size":18,"@id":"__imp_load_CloseFigureImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46206,"/size":18,"@id":"__imp_load_GetTextExtentPoint32A"}

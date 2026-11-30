@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39168,"/size":12,"@id":"GdiEntry14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39020,"/size":20,"@id":"__imp_load_GdiEntry1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47600,"/size":264,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48512,"/size":160,"@id":"wil_details_MapReportingKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39424,"/size":12,"@id":"GdiEntry14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39276,"/size":20,"@id":"__imp_load_GdiEntry1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48152,"/size":200,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49000,"/size":160,"@id":"wil_details_MapReportingKind"}
