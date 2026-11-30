@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":83536,"/size":160,"@id":"??0otlDeviceTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712008,"/size":504,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312464,"/size":48,"@id":"?bPlay@MRBEGINPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337568,"/size":32,"@id":"NtUserGetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131984,"/size":128,"@id":"UspAllocTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84344,"/size":156,"@id":"??0otlDeviceTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713480,"/size":504,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296976,"/size":48,"@id":"?bPlay@MRBEGINPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340288,"/size":32,"@id":"NtUserGetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133504,"/size":128,"@id":"UspAllocTemp"}

@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32.dll by Windissect. 4 member(s).
+// Reconstructed from gdi32.dll by Windissect. 3 member(s).
 class MkBasePosSubTable {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0MkBasePosSubTable@@QEAA@PEBE0@Z
-    MkBasePosSubTable(unsigned char const *, unsigned char const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?baseArray@MkBasePosSubTable@@QEAA?AVotlBaseArray@@PEBE@Z
     otlBaseArray baseArray(unsigned char const *);

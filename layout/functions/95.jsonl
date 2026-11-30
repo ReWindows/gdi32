@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39436,"/size":296,"@id":"?NextGlyphInLookup@@YAFPEBVotlList@@GGAEBVotlGDefHeader@@PEBEFW4otlDirection@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637984,"/size":112,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32972,"/size":96,"@id":"?deleteAt@otlList@@QEAAXGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352160,"/size":32,"@id":"D3DKMTQueryResourceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346688,"/size":32,"@id":"NtDCompositionSynchronize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339808,"/size":32,"@id":"NtUserGetThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343488,"/size":32,"@id":"NtUserProcessConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40036,"/size":296,"@id":"?NextGlyphInLookup@@YAFPEBVotlList@@GGAEBVotlGDefHeader@@PEBEFW4otlDirection@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639456,"/size":112,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33160,"/size":96,"@id":"?deleteAt@otlList@@QEAAXGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354880,"/size":32,"@id":"D3DKMTQueryResourceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349408,"/size":32,"@id":"NtDCompositionSynchronize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342528,"/size":32,"@id":"NtUserGetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346208,"/size":32,"@id":"NtUserProcessConnect"}

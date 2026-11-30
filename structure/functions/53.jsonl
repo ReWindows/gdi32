@@ -1,5 +1,5 @@
 {"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z","symbol_ids":["?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"]}
-{"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z","MRD::bCheckRecord"]}
 {"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"D3DKMTUnregisterTrimNotification","symbol_ids":["D3DKMTUnregisterTrimNotification"]}
 {"@id":"GetTextExtentExPointW","symbol_ids":["GetTextExtentExPointW"]}

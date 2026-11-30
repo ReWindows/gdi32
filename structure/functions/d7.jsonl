@@ -3,7 +3,7 @@
 {"@id":"?CreateHebrewDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAE@Z","symbol_ids":["?CreateHebrewDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAE@Z"]}
 {"@id":"?FlushPage@EMFSpoolData@@QEAAHK@Z","symbol_ids":["?FlushPage@EMFSpoolData@@QEAAHK@Z"]}
 {"@id":"?IsValidVowelMatra@ShapingLibraryInternal@@YAHKK@Z","symbol_ids":["?IsValidVowelMatra@ShapingLibraryInternal@@YAHKK@Z"]}
-{"@id":"?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z","symbol_ids":["?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"]}
+{"@id":"?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z","symbol_ids":["?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z","MR::bValidOff"]}
 {"@id":"?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z","symbol_ids":["?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z"]}
 {"@id":"CreateFontA","symbol_ids":["CreateFontA"]}
 {"@id":"DdEntry47","symbol_ids":["DdEntry47","NtGdiDdSetColorKey","ZwGdiDdSetColorKey"]}
