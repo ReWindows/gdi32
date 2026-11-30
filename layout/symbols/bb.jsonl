@@ -12,4 +12,4 @@
 {"/rva":340720,"/size":16,"/vaddr":6442791664,"@id":"ZwDCompositionTelemetryAnimationScenarioBegin"}
 {"/rva":336512,"/size":16,"/vaddr":6442787456,"@id":"ZwGdiExtGetObjectW"}
 {"/rva":339200,"/size":16,"/vaddr":6442790144,"@id":"ZwGdiSetBoundsRect"}
-{"/procedure_size":129,"/rva":730520,"/size":129,"/vaddr":6443181464,"@id":"ag_prot"}
+{"/procedure_size":129,"/rva":731464,"/size":129,"/vaddr":6443182408,"@id":"ag_prot"}

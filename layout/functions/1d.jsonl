@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":500328,"/size":420,"@id":"IcmEnableForCompatibleDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336752,"/size":16,"@id":"NtGdiDrawStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349280,"/size":16,"@id":"NtUserEnableChildWindowDpiMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649264,"/size":288,"@id":"ScriptStringValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649376,"/size":288,"@id":"ScriptStringValidate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549040,"/size":224,"@id":"SetPixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334774,"/size":14,"@id":"__C_specific_handler"}

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":811296,"/size":192,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631680,"/size":48,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811376,"/size":192,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631792,"/size":48,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343184,"/size":16,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344064,"/size":16,"@id":"D3DKMTUpdateGpuVirtualAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567856,"/size":144,"@id":"EngQueryLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293088,"/size":116,"@id":"GetMapMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558380,"/size":100,"@id":"GetRecdEmbedFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276928,"/size":28,"@id":"GetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608392,"/size":356,"@id":"MF_PolyPoly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608504,"/size":356,"@id":"MF_PolyPoly"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347200,"/size":16,"@id":"NtGdiResetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352336,"/size":16,"@id":"NtUserSetObjectInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335408,"/size":16,"@id":"NtUserTranslateMessage"}

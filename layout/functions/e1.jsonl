@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":311432,"/size":168,"@id":"DocumentEventEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295760,"/size":16,"@id":"GetClipBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86720,"/size":288,"@id":"GetTextMetricsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596388,"/size":188,"@id":"MF_AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596500,"/size":188,"@id":"MF_AngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352640,"/size":16,"@id":"NtUserSetWindowStationUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338688,"/size":16,"@id":"NtUserTrackMouseEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564184,"/size":156,"@id":"vRemoveUFIEntry"}

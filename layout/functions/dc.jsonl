@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":714492,"/size":5132,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714604,"/size":5132,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242336,"/size":112,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16456,"/size":234,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663456,"/size":464,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663568,"/size":464,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60880,"/size":160,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62176,"/size":56,"@id":"?featureTable@otlFeatureRecord@@QEBA?AVotlFeatureTable@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342336,"/size":16,"@id":"D3DKMTDestroyOutputDupl"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":341360,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337008,"/size":16,"@id":"NtGdiTransformPoints"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349680,"/size":16,"@id":"NtUserGetDpiForMonitor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730104,"/size":409,"@id":"ag_error_resynch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731048,"/size":409,"@id":"ag_error_resynch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164356,"/size":84,"@id":"pldcGet"}

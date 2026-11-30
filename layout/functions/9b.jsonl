@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":178332,"/size":354,"@id":"?CheckUpdateFontDescriptor@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725204,"/size":164,"@id":"?InitDclPage@@YAXPEAT_DCL_Structtag@@T1@_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726180,"/size":164,"@id":"?InitDclPage@@YAXPEAT_DCL_Structtag@@T1@_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586736,"/size":392,"@id":"?InternalGetEnhMetaFileDescription@@YAIPEAXIPEADH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737992,"/size":872,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738936,"/size":872,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43392,"/size":336,"@id":"?bInit@MTEXT@@QEAAHPEAXHHIPEBUtagRECT@@PEBDHPEBHPEAVMR@@KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341408,"/size":16,"@id":"CreateOPMProtectedOutputs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344112,"/size":16,"@id":"D3DKMTWaitForSynchronizationObject2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566228,"/size":280,"@id":"LoadOpenGL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530916,"/size":92,"@id":"MF16_RecordParmsWWD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603900,"/size":404,"@id":"MF_DoPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604012,"/size":404,"@id":"MF_DoPlgBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336848,"/size":16,"@id":"NtGdiGetAndSetDCDword"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336272,"/size":16,"@id":"NtGdiGetAppClipBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350176,"/size":16,"@id":"NtUserGetProcessDpiAwareness"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":352624,"/size":16,"@id":"NtUserSetWindowShowState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557400,"/size":788,"@id":"PutDCStateInMetafile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168652,"/size":420,"@id":"bCvtPts1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636008,"/size":136,"@id":"bReverseMap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636120,"/size":136,"@id":"bReverseMap"}

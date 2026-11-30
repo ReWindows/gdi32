@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":711840,"/size":276,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711952,"/size":276,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17764,"/size":260,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665816,"/size":56,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665928,"/size":56,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183448,"/size":388,"@id":"?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203948,"/size":294,"@id":"?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAJPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524264,"/size":156,"@id":"AddDCToObjectMetaList16"}

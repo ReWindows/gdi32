@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":621200,"/size":112,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621312,"/size":112,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135008,"/size":217,"@id":"?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":52,"@id":"?markArray@MkLigaPosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488872,"/size":408,"@id":"BuildIcmProfilePath"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":351648,"/size":16,"@id":"NtUserRegisterSessionPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301792,"/size":16,"@id":"SetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583308,"/size":44,"@id":"UMPDCopyMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615212,"/size":64,"@id":"bIsPoly16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615324,"/size":64,"@id":"bIsPoly16"}

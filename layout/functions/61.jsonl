@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":312888,"/size":129,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635648,"/size":48,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635760,"/size":48,"@id":"?IsBenignHyphen@@YA_NG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342384,"/size":16,"@id":"D3DKMTDestroySynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343120,"/size":16,"@id":"D3DKMTOpenResourceFromNtHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548912,"/size":16,"@id":"GdiDescribePixelFormat"}

@@ -9,9 +9,9 @@
 {"/rva":290320,"/size":288,"/vaddr":6442741264,"@id":"GdiGradientFill"}
 {"/rva":520544,"/size":112,"/vaddr":6442971488,"@id":"GetDCPenColor"}
 {"/rva":297456,"/size":192,"/vaddr":6442748400,"@id":"GetEnhMetaFileHeader"}
-{"/rva":746976,"/size":256,"/vaddr":6443197920,"@id":"LpkUseGDIWidthCache"}
-{"/rva":602252,"/size":304,"/vaddr":6443053196,"@id":"MF_CreateColorSpaceA"}
-{"/rva":606348,"/size":184,"/vaddr":6443057292,"@id":"MF_GdiCommentBeginGroupEMF"}
+{"/rva":747920,"/size":256,"/vaddr":6443198864,"@id":"LpkUseGDIWidthCache"}
+{"/rva":602364,"/size":304,"/vaddr":6443053308,"@id":"MF_CreateColorSpaceA"}
+{"/rva":606460,"/size":184,"/vaddr":6443057404,"@id":"MF_GdiCommentBeginGroupEMF"}
 {"/rva":342816,"/size":0,"/vaddr":6442793760,"@id":"NtGdiDdDDILock2"}
 {"/rva":352496,"/size":0,"/vaddr":6442803440,"@id":"NtUserSetThreadLayoutHandles"}
 {"/rva":339344,"/size":0,"/vaddr":6442790288,"@id":"NtUserSetWinEventHook"}

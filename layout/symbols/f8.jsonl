@@ -1,6 +1,6 @@
-{"/rva":640272,"/size":60,"/vaddr":6443091216,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/rva":640384,"/size":60,"/vaddr":6443091328,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/rva":40460,"/size":128,"/vaddr":6442491404,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/rva":619344,"/size":96,"/vaddr":6443070288,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":619456,"/size":96,"/vaddr":6443070400,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1464816,"/size":0,"/vaddr":6443915760,"@id":"?otlVersion@@3JA"}
 {"/rva":329184,"/size":96,"/vaddr":6442780128,"@id":"CancelDC"}
 {"/rva":303684,"/size":156,"/vaddr":6442754628,"@id":"DeletePrinterHandle"}

@@ -1,10 +1,10 @@
-{"/rva":819048,"/size":240,"/vaddr":6443269992,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/rva":819160,"/size":240,"/vaddr":6443270104,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
 {"/rva":459616,"/size":60,"/vaddr":6442910560,"@id":"?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":341152,"/size":0,"/vaddr":6442792096,"@id":"CLIPOBJ_cEnumStart"}
 {"/rva":44000,"/size":192,"/vaddr":6442494944,"@id":"CreateEnhMetaFileW"}
 {"/rva":341888,"/size":0,"/vaddr":6442792832,"@id":"D3DKMTChangeVideoMemoryReservation"}
 {"/rva":342528,"/size":0,"/vaddr":6442793472,"@id":"D3DKMTGetContextSchedulingPriority"}
-{"/rva":605688,"/size":660,"/vaddr":6443056632,"@id":"MF_GdiComment"}
+{"/rva":605800,"/size":660,"/vaddr":6443056744,"@id":"MF_GdiComment"}
 {"/rva":341472,"/size":0,"/vaddr":6442792416,"@id":"NtGdiD3dContextCreate"}
 {"/rva":338032,"/size":0,"/vaddr":6442788976,"@id":"NtUserGetAncestor"}
 {"/rva":337856,"/size":0,"/vaddr":6442788800,"@id":"NtUserOpenDesktop"}

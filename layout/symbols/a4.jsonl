@@ -1,11 +1,11 @@
 {"/rva":838200,"/size":0,"/vaddr":6443289144,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc?$AA?$AA@"}
 {"/rva":874872,"/size":0,"/vaddr":6443325816,"@id":"??_C@_1CC@IKDNJDLM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
 {"/rva":100488,"/size":924,"/vaddr":6442551432,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":760996,"/size":92,"/vaddr":6443211940,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":761940,"/size":92,"/vaddr":6443212884,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/rva":884784,"/size":0,"/vaddr":6443335728,"@id":"?byHebrewCharAttribute@ShapingLibraryInternal@@3QBEB"}
 {"/rva":343296,"/size":0,"/vaddr":6442794240,"@id":"D3DKMTPinDirectFlipResources"}
 {"/rva":539824,"/size":16,"/vaddr":6442990768,"@id":"EndPage"}
-{"/rva":596048,"/size":48,"/vaddr":6443046992,"@id":"GdiAddGlsBounds"}
+{"/rva":596160,"/size":48,"/vaddr":6443047104,"@id":"GdiAddGlsBounds"}
 {"/rva":333592,"/size":88,"/vaddr":6442784536,"@id":"GetGlyphOutlineInternalW"}
 {"/procedure_size":197,"/rva":107148,"/size":197,"/vaddr":6442558092,"@id":"GetRunSideBearings"}
 {"/rva":174176,"/size":196,"/vaddr":6442625120,"@id":"LPtoDP"}

@@ -1,8 +1,8 @@
 {"/rva":874256,"/size":0,"/vaddr":6443325200,"@id":"??_C@_0BA@BBGGBFEE@IsValidDevmodeW?$AA@"}
-{"/rva":822580,"/size":448,"/vaddr":6443273524,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAJAEAVotlEnablesCache@@@Z"}
-{"/rva":655532,"/size":788,"/vaddr":6443106476,"@id":"?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
-{"/rva":757136,"/size":208,"/vaddr":6443208080,"@id":"?StoreUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
-{"/rva":726132,"/size":428,"/vaddr":6443177076,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
+{"/rva":822692,"/size":448,"/vaddr":6443273636,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAJAEAVotlEnablesCache@@@Z"}
+{"/rva":655644,"/size":788,"/vaddr":6443106588,"@id":"?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
+{"/rva":758080,"/size":208,"/vaddr":6443209024,"@id":"?StoreUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
+{"/rva":727076,"/size":428,"/vaddr":6443178020,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
 {"/rva":322704,"/size":144,"/vaddr":6442773648,"@id":"?bCheckRecord@MRBPP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1459800,"/size":0,"/vaddr":6443910744,"@id":"?grStaticBufferFreeFlags@@3PAJA"}
 {"/rva":56588,"/size":116,"/vaddr":6442507532,"@id":"?iInit@MRE@@QEAAJKPEAXJJJJ@Z"}
@@ -10,7 +10,7 @@
 {"/rva":523280,"/size":192,"/vaddr":6442974224,"@id":"GetMetaFileA"}
 {"/rva":564972,"/size":116,"/vaddr":6443015916,"@id":"GlmfPlayGlsRecord"}
 {"/rva":311128,"/size":128,"/vaddr":6442762072,"@id":"InternalProcessEMFRecord"}
-{"/rva":589712,"/size":48,"/vaddr":6443040656,"@id":"IsValidEnhMetaRecordOffExt"}
+{"/rva":589824,"/size":48,"/vaddr":6443040768,"@id":"IsValidEnhMetaRecordOffExt"}
 {"/rva":59736,"/size":112,"/vaddr":6442510680,"@id":"MF_DeleteObject"}
 {"/rva":335952,"/size":0,"/vaddr":6442786896,"@id":"NtUserIsClipboardFormatAvailable"}
 {"/rva":544576,"/size":784,"/vaddr":6442995520,"@id":"PolyTextOutA"}

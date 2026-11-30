@@ -1,12 +1,12 @@
-{"/rva":750644,"/size":64,"/vaddr":6443201588,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":751588,"/size":64,"/vaddr":6443202532,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":878816,"/size":0,"/vaddr":6443329760,"@id":"?CommonEngine@@3QBUCOMMON_CALLOUT@@B"}
-{"/rva":810544,"/size":432,"/vaddr":6443261488,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
-{"/rva":724636,"/size":72,"/vaddr":6443175580,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
+{"/rva":810712,"/size":432,"/vaddr":6443261656,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
+{"/rva":725524,"/size":72,"/vaddr":6443176468,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
 {"/rva":25288,"/size":0,"/vaddr":6442476232,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
 {"/rva":263264,"/size":0,"/vaddr":6442714208,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":247872,"/size":0,"/vaddr":6442698816,"@id":"?ShapingGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WJPEAGPEAUSHAPING_CHARPROP@@J6PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/procedure_size":24,"/rva":226720,"/size":24,"/vaddr":6442677664,"@id":"CUspShapingFont::ReleaseFontTable"}
-{"/rva":587648,"/size":352,"/vaddr":6443038592,"@id":"CopyEnhMetaFileW"}
+{"/rva":587824,"/size":352,"/vaddr":6443038768,"@id":"CopyEnhMetaFileW"}
 {"/rva":483904,"/size":432,"/vaddr":6442934848,"@id":"CreateScalableFontResourceW"}
 {"/rva":313904,"/size":180,"/vaddr":6442764848,"@id":"IcmDeleteLocalDC"}
 {"/rva":339856,"/size":0,"/vaddr":6442790800,"@id":"NtDCompositionAddCrossDeviceVisualChild"}

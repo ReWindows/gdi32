@@ -6,7 +6,7 @@
 {"/rva":567792,"/size":64,"/vaddr":6443018736,"@id":"EngMultiByteToWideChar"}
 {"/rva":1342056,"/size":0,"/vaddr":6443793000,"@id":"GUID_D3DCallbacks2"}
 {"/procedure_size":104,"/rva":69552,"/size":104,"/vaddr":6442520496,"@id":"GetCharClassification"}
-{"/rva":588688,"/size":256,"/vaddr":6443039632,"@id":"GetEnhMetaFilePixelFormat"}
+{"/rva":588864,"/size":256,"/vaddr":6443039808,"@id":"GetEnhMetaFilePixelFormat"}
 {"/rva":339440,"/size":0,"/vaddr":6442790384,"@id":"NtGdiEndPath"}
 {"/rva":339456,"/size":0,"/vaddr":6442790400,"@id":"NtGdiFillPath"}
 {"/rva":339760,"/size":0,"/vaddr":6442790704,"@id":"NtUserActivateKeyboardLayout"}
