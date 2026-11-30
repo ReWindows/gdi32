@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34336,"/size":12,"@id":"CreateColorSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35456,"/size":12,"@id":"DdEntry20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25280,"/size":16,"@id":"EngLineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40320,"/size":12,"@id":"GdiPrinterThunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43776,"/size":12,"@id":"SetMapperFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34368,"/size":12,"@id":"CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35488,"/size":12,"@id":"DdEntry20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25312,"/size":16,"@id":"EngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40352,"/size":12,"@id":"GdiPrinterThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44032,"/size":12,"@id":"SetMapperFlags"}

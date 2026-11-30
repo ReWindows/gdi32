@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25216,"/size":16,"@id":"EngDeleteSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54192,"/size":112,"@id":"EnumMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55328,"/size":144,"@id":"GetGlyphOutlineA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25936,"/size":16,"@id":"HT_Get8BPPMaskPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42880,"/size":12,"@id":"PlayMetaFileRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29557,"/size":27,"@id":"__imp_load_EnumFontsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25248,"/size":16,"@id":"EngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55904,"/size":112,"@id":"EnumMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57056,"/size":144,"@id":"GetGlyphOutlineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25968,"/size":16,"@id":"HT_Get8BPPMaskPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43136,"/size":12,"@id":"PlayMetaFileRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29589,"/size":27,"@id":"__imp_load_EnumFontsW"}

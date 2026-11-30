@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33920,"/size":12,"@id":"ArcTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37504,"/size":12,"@id":"EngUnicodeToMultiByteN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41344,"/size":12,"@id":"GetCharacterPlacementW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42304,"/size":12,"@id":"GetRelAbs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28508,"/size":84,"@id":"IsBitBltPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33952,"/size":12,"@id":"ArcTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37536,"/size":12,"@id":"EngUnicodeToMultiByteN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41600,"/size":12,"@id":"GetCharacterPlacementW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42560,"/size":12,"@id":"GetRelAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28540,"/size":84,"@id":"IsBitBltPresent"}

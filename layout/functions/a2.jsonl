@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39072,"/size":12,"@id":"GdiEntry14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38924,"/size":20,"@id":"__imp_load_GdiEntry1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39104,"/size":12,"@id":"GdiEntry14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38956,"/size":20,"@id":"__imp_load_GdiEntry1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47212,"/size":200,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47468,"/size":164,"@id":"wil_details_MapReportingKind"}
