@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35280,"/size":12,"@id":"ClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44336,"/size":12,"@id":"LineDDA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60592,"/size":80,"@id":"RemoveFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35132,"/size":20,"@id":"__imp_load_ArcTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33440,"/size":12,"@id":"ClearBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42496,"/size":12,"@id":"LineDDA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57152,"/size":80,"@id":"RemoveFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33292,"/size":20,"@id":"__imp_load_ArcTo"}

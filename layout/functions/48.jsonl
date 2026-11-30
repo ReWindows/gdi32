@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44912,"/size":12,"@id":"ResetDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42332,"/size":20,"@id":"__imp_load_GdiTrackHDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36476,"/size":20,"@id":"__imp_load_NtGdiDdCreateDirectDrawObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37180,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44828,"/size":20,"@id":"__imp_load_RemoveFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45724,"/size":20,"@id":"__imp_load_StrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43072,"/size":12,"@id":"ResetDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40492,"/size":20,"@id":"__imp_load_GdiTrackHDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34636,"/size":20,"@id":"__imp_load_NtGdiDdCreateDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35340,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42988,"/size":20,"@id":"__imp_load_RemoveFontResourceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43884,"/size":20,"@id":"__imp_load_StrokeAndFillPath"}

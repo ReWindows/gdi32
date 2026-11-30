@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39280,"/size":12,"@id":"FlattenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42832,"/size":12,"@id":"GetCharABCWidthsFloatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45680,"/size":12,"@id":"SetWinMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30549,"/size":27,"@id":"__imp_load_EnumFontFamiliesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47682,"/size":18,"@id":"__imp_load_SetROP2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37440,"/size":12,"@id":"FlattenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40992,"/size":12,"@id":"GetCharABCWidthsFloatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43840,"/size":12,"@id":"SetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28709,"/size":27,"@id":"__imp_load_EnumFontFamiliesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45842,"/size":18,"@id":"__imp_load_SetROP2"}

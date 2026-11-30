@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":12,"@id":"DdEntry10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29072,"/size":12,"@id":"GdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43184,"/size":12,"@id":"GetDCPenColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32336,"/size":133,"@id":"GetEnhMetaFileHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46044,"/size":84,"@id":"IsAddFontResourceAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38524,"/size":20,"@id":"__imp_load_EngDeleteSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34028,"/size":20,"@id":"__imp_load_SetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47968,"/size":68,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34496,"/size":12,"@id":"DdEntry10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27232,"/size":12,"@id":"GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41344,"/size":12,"@id":"GetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30496,"/size":133,"@id":"GetEnhMetaFileHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44204,"/size":84,"@id":"IsAddFontResourceAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36684,"/size":20,"@id":"__imp_load_EngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32188,"/size":20,"@id":"__imp_load_SetDeviceGammaRamp"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38384,"/size":12,"@id":"EngCreateDeviceSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43600,"/size":12,"@id":"GetHFONT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45008,"/size":12,"@id":"SelectBrushLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35516,"/size":20,"@id":"__imp_load_CopyMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33836,"/size":20,"@id":"__imp_load_DwmHLSurfGetDirtyRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46962,"/size":18,"@id":"__imp_load_SetStretchBltModeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45968,"/size":12,"@id":"bMakePathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36544,"/size":12,"@id":"EngCreateDeviceSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41760,"/size":12,"@id":"GetHFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43168,"/size":12,"@id":"SelectBrushLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33676,"/size":20,"@id":"__imp_load_CopyMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31996,"/size":20,"@id":"__imp_load_DwmHLSurfGetDirtyRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45122,"/size":18,"@id":"__imp_load_SetStretchBltModeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44128,"/size":12,"@id":"bMakePathNameW"}

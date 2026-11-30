@@ -1,8 +1,8 @@
-{"/rva":115710,"/size":0,"/vaddr":6442566654,"@id":"D3DKMTOpenResource2"}
-{"/rva":38224,"/size":12,"/vaddr":6442489168,"@id":"EndFormPage"}
-{"/rva":26608,"/size":0,"/vaddr":6442477552,"@id":"EngUnlockSurface"}
-{"/rva":62464,"/size":0,"/vaddr":6442513408,"@id":"__imp_FillRgn"}
+{"/rva":115230,"/size":0,"/vaddr":6442566174,"@id":"D3DKMTOpenResource2"}
+{"/rva":36384,"/size":12,"/vaddr":6442487328,"@id":"EndFormPage"}
+{"/rva":24768,"/size":0,"/vaddr":6442475712,"@id":"EngUnlockSurface"}
+{"/rva":62456,"/size":0,"/vaddr":6442513400,"@id":"__imp_FillRgn"}
 {"/rva":154864,"/size":0,"/vaddr":6442605808,"@id":"__imp_GetFontAssocStatus"}
 {"/rva":154928,"/size":0,"/vaddr":6442605872,"@id":"__imp_GetICMProfileW"}
-{"/rva":38332,"/size":20,"/vaddr":6442489276,"@id":"__imp_load_EngCreateDeviceBitmap"}
+{"/rva":36492,"/size":20,"/vaddr":6442487436,"@id":"__imp_load_EngCreateDeviceBitmap"}
 {"/rva":152384,"/size":0,"/vaddr":6442603328,"@id":"ext-ms-win-gdi-font-l1-1-1_NULL_THUNK_DATA_DLA"}

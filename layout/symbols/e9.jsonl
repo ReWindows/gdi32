@@ -1,5 +1,5 @@
-{"/rva":17856,"/size":0,"/vaddr":6442468800,"@id":"CreateBitmap"}
-{"/rva":75072,"/size":0,"/vaddr":6442526016,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_print_l1_1_0_dll"}
-{"/rva":32469,"/size":27,"/vaddr":6442483413,"@id":"__imp_load_GetEnhMetaFilePaletteEntries"}
-{"/rva":34629,"/size":27,"/vaddr":6442485573,"@id":"__imp_load_ModerncoreCreateICW"}
-{"/rva":47556,"/size":18,"/vaddr":6442498500,"@id":"__imp_load_PolyPolygon"}
+{"/rva":17696,"/size":0,"/vaddr":6442468640,"@id":"CreateBitmap"}
+{"/rva":74592,"/size":0,"/vaddr":6442525536,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_print_l1_1_0_dll"}
+{"/rva":30629,"/size":27,"/vaddr":6442481573,"@id":"__imp_load_GetEnhMetaFilePaletteEntries"}
+{"/rva":32789,"/size":27,"/vaddr":6442483733,"@id":"__imp_load_ModerncoreCreateICW"}
+{"/rva":45716,"/size":18,"/vaddr":6442496660,"@id":"__imp_load_PolyPolygon"}
