@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":223840,"/size":128,"@id":"??0COtlsClient@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@HHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743620,"/size":304,"@id":"?FixLtrInvalidBaseOrder@@YAXPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660320,"/size":664,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743940,"/size":304,"@id":"?FixLtrInvalidBaseOrder@@YAXPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660464,"/size":664,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22852,"/size":325,"@id":"?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606944,"/size":64,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607040,"/size":64,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479328,"/size":32,"@id":"DdDestroyMoComp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572992,"/size":16,"@id":"EngMultiByteToUnicodeN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79392,"/size":16,"@id":"GetBitmapBits"}

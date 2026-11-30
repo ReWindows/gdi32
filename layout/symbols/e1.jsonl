@@ -8,7 +8,7 @@
 {"/rva":309720,"/size":168,"/vaddr":6442760664,"@id":"DocumentEventEx"}
 {"/rva":294544,"/size":16,"/vaddr":6442745488,"@id":"GetClipBox"}
 {"/rva":85920,"/size":288,"/vaddr":6442536864,"@id":"GetTextMetricsA"}
-{"/rva":586004,"/size":188,"/vaddr":6443036948,"@id":"MF_AngleArc"}
+{"/rva":586100,"/size":188,"/vaddr":6443037044,"@id":"MF_AngleArc"}
 {"/rva":345344,"/size":0,"/vaddr":6442796288,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
 {"/rva":345808,"/size":0,"/vaddr":6442796752,"@id":"NtGdiDDCCIGetCapabilitiesString"}
 {"/rva":347984,"/size":0,"/vaddr":6442798928,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}

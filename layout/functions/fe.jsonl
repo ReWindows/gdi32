@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":661376,"/size":48,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661520,"/size":48,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12628,"/size":70,"@id":"?GetReorderClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750328,"/size":276,"@id":"?PositionFixedRepeatingPair@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXPEAH000H0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750648,"/size":276,"@id":"?PositionFixedRepeatingPair@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXPEAH000H0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252464,"/size":114,"@id":"?RenderItem@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608432,"/size":176,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608576,"/size":176,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346736,"/size":16,"@id":"D3DKMTFlipOverlay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287104,"/size":144,"@id":"GdiGetCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352208,"/size":16,"@id":"NtGdiXLATEOBJ_iXlate"}

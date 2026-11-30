@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":726336,"/size":196,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726656,"/size":196,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31424,"/size":1188,"@id":"?GetSyllable@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAVCShapingString@@GAEAUSylAttributes@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784248,"/size":132,"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581356,"/size":256,"@id":"?bCommit@MDC@@QEAAHAEAUtagENHMETARECORD@@IPEAUtagPALETTEENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784568,"/size":132,"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581456,"/size":256,"@id":"?bCommit@MDC@@QEAAHAEAUtagENHMETARECORD@@IPEAUtagPALETTEENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269648,"/size":144,"@id":"?bPlay@MRCREATEBRUSHINDIRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347792,"/size":16,"@id":"D3DKMTReclaimAllocations"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345936,"/size":16,"@id":"DdEntry9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573248,"/size":64,"@id":"EngWideCharToMultiByte"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592172,"/size":280,"@id":"MF_CreateColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592268,"/size":280,"@id":"MF_CreateColorSpaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350960,"/size":16,"@id":"NtGdiGetUFI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355776,"/size":16,"@id":"NtUserRegisterDManipHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565100,"/size":432,"@id":"bAddGlyphIndices"}

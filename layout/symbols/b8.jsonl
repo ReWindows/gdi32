@@ -10,7 +10,7 @@
 {"/rva":343536,"/size":0,"/vaddr":6442794480,"@id":"NtUserGetGUIThreadInfo"}
 {"/rva":355760,"/size":0,"/vaddr":6442806704,"@id":"NtUserRegisterBSDRWindow"}
 {"/rva":356624,"/size":0,"/vaddr":6442807568,"@id":"NtUserSetPrecisionTouchPadConfiguration"}
-{"/rva":633824,"/size":360,"/vaddr":6443084768,"@id":"ScriptGetLogicalWidths"}
+{"/rva":633968,"/size":360,"/vaddr":6443084912,"@id":"ScriptGetLogicalWidths"}
 {"/rva":113520,"/size":192,"/vaddr":6442564464,"@id":"SetTextJustification"}
 {"/rva":352848,"/size":16,"/vaddr":6442803792,"@id":"ZwUserBuildHimcList"}
 {"/rva":339552,"/size":16,"/vaddr":6442790496,"@id":"ZwUserCallNoParam"}

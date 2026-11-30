@@ -3,10 +3,10 @@
 {"/rva":298644,"/size":0,"/vaddr":6442749588,"@id":"?GetFontKashidaInfo@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGJPEAJ@Z"}
 {"/rva":106504,"/size":0,"/vaddr":6442557448,"@id":"?GetGlyphABCWidth@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GPEAU_ABC@@@Z"}
 {"/rva":28224,"/size":0,"/vaddr":6442479168,"@id":"?IndicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/rva":624440,"/size":108,"/vaddr":6443075384,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
+{"/rva":624584,"/size":108,"/vaddr":6443075528,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
 {"/rva":291988,"/size":0,"/vaddr":6442742932,"@id":"?ResolveFallbackFont@@YAXPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":327584,"/size":0,"/vaddr":6442778528,"@id":"?bCheckRecord@MRSMALLTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":605548,"/size":68,"/vaddr":6443056492,"@id":"?vNext@METALINK@@QEAAXXZ"}
+{"/rva":605644,"/size":68,"/vaddr":6443056588,"@id":"?vNext@METALINK@@QEAAXXZ"}
 {"/rva":281488,"/size":136,"/vaddr":6442732432,"@id":"GdiDrawStream"}
 {"/rva":338080,"/size":0,"/vaddr":6442789024,"@id":"GdiEntry16"}
 {"/rva":468976,"/size":32,"/vaddr":6442919920,"@id":"GetCharABCWidthsA"}

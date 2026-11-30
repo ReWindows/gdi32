@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":606256,"/size":96,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606352,"/size":96,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166576,"/size":80,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720680,"/size":940,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721000,"/size":940,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346560,"/size":16,"@id":"D3DKMTDestroyDCFromMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125984,"/size":1184,"@id":"DeleteObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484080,"/size":1712,"@id":"GdiEntry2"}

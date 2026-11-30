@@ -1,9 +1,9 @@
-{"/rva":712104,"/size":204,"/vaddr":6443163048,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":712248,"/size":204,"/vaddr":6443163192,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":91976,"/size":0,"/vaddr":6442542920,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
-{"/rva":811384,"/size":272,"/vaddr":6443262328,"@id":"?IsGlyphInLookup@@YA_NGGGGAEBVotlGDefHeader@@PEBEAEBVotlClassDef@@@Z"}
+{"/rva":811532,"/size":272,"/vaddr":6443262476,"@id":"?IsGlyphInLookup@@YA_NGGGGAEBVotlGDefHeader@@PEBEAEBVotlClassDef@@@Z"}
 {"/rva":89720,"/size":168,"/vaddr":6442540664,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
 {"/rva":330304,"/size":80,"/vaddr":6442781248,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":620784,"/size":48,"/vaddr":6443071728,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":620928,"/size":48,"/vaddr":6443071872,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":347552,"/size":0,"/vaddr":6442798496,"@id":"D3DKMTOutputDuplReleaseFrame"}
 {"/rva":349728,"/size":0,"/vaddr":6442800672,"@id":"EngDeleteSurface"}
 {"/rva":40912,"/size":48,"/vaddr":6442491856,"@id":"EnumMetaFile"}
@@ -12,8 +12,8 @@
 {"/rva":351056,"/size":0,"/vaddr":6442802000,"@id":"HT_Get8BPPMaskPalette"}
 {"/rva":508100,"/size":180,"/vaddr":6442959044,"@id":"IcmGetColorSpaceByName"}
 {"/procedure_size":446,"/rva":87508,"/size":446,"/vaddr":6442538452,"@id":"InitUnistor"}
-{"/rva":734384,"/size":1664,"/vaddr":6443185328,"@id":"LpkGetCharacterPlacement"}
-{"/rva":597384,"/size":88,"/vaddr":6443048328,"@id":"MF_OffsetWindowOrgEx"}
+{"/rva":734704,"/size":1664,"/vaddr":6443185648,"@id":"LpkGetCharacterPlacement"}
+{"/rva":597480,"/size":88,"/vaddr":6443048424,"@id":"MF_OffsetWindowOrgEx"}
 {"/rva":339504,"/size":0,"/vaddr":6442790448,"@id":"NtUserCallOneParam"}
 {"/rva":343360,"/size":0,"/vaddr":6442794304,"@id":"NtUserGetCaretBlinkTime"}
 {"/rva":353904,"/size":0,"/vaddr":6442804848,"@id":"NtUserGetDisplayAutoRotationPreferences"}

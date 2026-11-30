@@ -1,6 +1,6 @@
 {"/rva":26712,"/size":100,"/vaddr":6442477656,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
 {"/rva":184980,"/size":36,"/vaddr":6442635924,"@id":"?AddFeatureDetails@@YAXJAEBVotlFeatureRecord@@PEAUotlFeatureDef@@@Z"}
-{"/rva":753780,"/size":296,"/vaddr":6443204724,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":754100,"/size":296,"/vaddr":6443205044,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":188180,"/size":64,"/vaddr":6442639124,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
 {"/rva":348096,"/size":0,"/vaddr":6442799040,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
 {"/rva":348416,"/size":0,"/vaddr":6442799360,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}

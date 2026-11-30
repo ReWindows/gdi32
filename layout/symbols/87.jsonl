@@ -1,8 +1,8 @@
 {"/rva":79600,"/size":0,"/vaddr":6442530544,"@id":"?HebrewSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/rva":135204,"/size":0,"/vaddr":6442586148,"@id":"?SetSize@?$AutoBuffer@_W$0BA@@@QEAAXH@Z"}
-{"/rva":631180,"/size":212,"/vaddr":6443082124,"@id":"?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/rva":615728,"/size":544,"/vaddr":6443066672,"@id":"?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":617712,"/size":176,"/vaddr":6443068656,"@id":"?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":631324,"/size":212,"/vaddr":6443082268,"@id":"?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":615872,"/size":544,"/vaddr":6443066816,"@id":"?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":617856,"/size":176,"/vaddr":6443068800,"@id":"?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":466312,"/size":68,"/vaddr":6442917256,"@id":"CJSCAN"}
 {"/procedure_size":170,"/rva":240160,"/size":170,"/vaddr":6442691104,"@id":"CUspShapingClient::FreeMem"}
 {"/rva":479280,"/size":48,"/vaddr":6442930224,"@id":"DdDestroyD3DBuffer"}
@@ -10,7 +10,7 @@
 {"/rva":483200,"/size":32,"/vaddr":6442934144,"@id":"DvpWaitForVideoPortSync"}
 {"/rva":554176,"/size":16,"/vaddr":6443005120,"@id":"GdiSetPixelFormat"}
 {"/rva":321456,"/size":288,"/vaddr":6442772400,"@id":"IcmSaveDC"}
-{"/rva":590640,"/size":280,"/vaddr":6443041584,"@id":"MF_ArcChordPie"}
+{"/rva":590736,"/size":280,"/vaddr":6443041680,"@id":"MF_ArcChordPie"}
 {"/rva":350352,"/size":0,"/vaddr":6442801296,"@id":"NtGdiGetColorAdjustment"}
 {"/rva":168016,"/size":268,"/vaddr":6442618960,"@id":"ScriptIsComplex"}
 {"/rva":352192,"/size":0,"/vaddr":6442803136,"@id":"XLATEOBJ_hGetColorTransform"}

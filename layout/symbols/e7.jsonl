@@ -1,4 +1,4 @@
-{"/rva":657064,"/size":464,"/vaddr":6443108008,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/rva":657208,"/size":464,"/vaddr":6443108152,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
 {"/rva":109444,"/size":0,"/vaddr":6442560388,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/procedure_size":196,"/rva":240800,"/size":196,"/vaddr":6442691744,"@id":"CUspShapingClient::AllocMem"}
 {"/rva":348224,"/size":0,"/vaddr":6442799168,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
@@ -7,7 +7,7 @@
 {"/rva":161104,"/size":1200,"/vaddr":6442612048,"@id":"ExtTextOutW"}
 {"/rva":101664,"/size":76,"/vaddr":6442552608,"@id":"GetCurrentObject"}
 {"/rva":272608,"/size":448,"/vaddr":6442723552,"@id":"GetTextMetricsW"}
-{"/rva":590920,"/size":124,"/vaddr":6443041864,"@id":"MF_BoundRecord"}
+{"/rva":591016,"/size":124,"/vaddr":6443041960,"@id":"MF_BoundRecord"}
 {"/procedure_size":163,"/rva":95528,"/size":163,"/vaddr":6442546472,"@id":"MemoryBuffer<unsigned char>::Resize"}
 {"/rva":355088,"/size":0,"/vaddr":6442806032,"@id":"NtUserInjectPointerInput"}
 {"/rva":356432,"/size":0,"/vaddr":6442807376,"@id":"NtUserSetImeHotKey"}

@@ -1,4 +1,4 @@
-{"/rva":626016,"/size":2208,"/vaddr":6443076960,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
+{"/rva":626160,"/size":2208,"/vaddr":6443077104,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
 {"/procedure_size":587,"/rva":104016,"/size":587,"/vaddr":6442554960,"@id":"CUspShapingCacheWriter::SubmitCacheSlot"}
 {"/procedure_size":256,"/rva":224688,"/size":256,"/vaddr":6442675632,"@id":"CUspShapingFont::GetDefaultGlyphs#1"}
 {"/rva":345584,"/size":0,"/vaddr":6442796528,"@id":"CreateBitmapFromDxSurface"}
