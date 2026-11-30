@@ -4,7 +4,7 @@
 {"/rva":585024,"/size":40,"/vaddr":6443035968,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
 {"/rva":86608,"/size":28,"/vaddr":6442537552,"@id":"?UspAllocForUniStore@@YAJ_KPEAPEAX@Z"}
 {"/rva":451472,"/size":128,"/vaddr":6442902416,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1352848,"/size":0,"/vaddr":6443803792,"@id":"?s_HebrewCharClass@@3QBEB"}
+{"/rva":1352816,"/size":0,"/vaddr":6443803760,"@id":"?s_HebrewCharClass@@3QBEB"}
 {"/rva":338352,"/size":0,"/vaddr":6442789296,"@id":"D3DKMTEscape"}
 {"/rva":340320,"/size":0,"/vaddr":6442791264,"@id":"DdEntry33"}
 {"/rva":341120,"/size":0,"/vaddr":6442792064,"@id":"EndGdiRendering"}
