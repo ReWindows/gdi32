@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15600,"/size":112,"@id":"GetGlyphIndicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17808,"/size":96,"@id":"TranslateCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24384,"/size":16,"@id":"GetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51856,"/size":16,"@id":"NtGdiDvpGetVideoPortFlipStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62560,"/size":16,"@id":"SetFontEnumeration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10240,"/size":96,"@id":"TranslateCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45344,"/size":32,"@id":"__imp_load_GdiValidateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64720,"/size":32,"@id":"__imp_load_GetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38192,"/size":32,"@id":"__imp_load_NtGdiEngCopyBits"}

@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17968,"/size":64,"@id":"CloseMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28336,"/size":16,"@id":"StretchDIBits#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69440,"/size":64,"@id":"CloseMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45856,"/size":16,"@id":"GetCharABCWidthsI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45904,"/size":16,"@id":"GetCharWidth32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60784,"/size":16,"@id":"OffsetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45824,"/size":32,"@id":"__imp_load_GetCharABCWidthsI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48944,"/size":32,"@id":"__imp_load_NtGdiAbortDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56000,"/size":32,"@id":"__imp_load_NtGdiHLSurfSetInformation"}

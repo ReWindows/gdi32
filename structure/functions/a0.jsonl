@@ -1,1 +1,6 @@
-{"@id":"__imp_load_CreateDCW","symbol_ids":["__imp_load_CreateDCW"]}
+{"@id":"CreateColorSpaceA","symbol_ids":["CreateColorSpaceA"]}
+{"@id":"DdEntry20","symbol_ids":["DdEntry20","NtGdiDdDeleteDirectDrawObject"]}
+{"@id":"EngLineTo","symbol_ids":["EngLineTo","NtGdiEngLineTo"]}
+{"@id":"GdiPrinterThunk","symbol_ids":["GdiPrinterThunk"]}
+{"@id":"NtGdiGetFontData","symbol_ids":["NtGdiGetFontData"]}
+{"@id":"SetMapperFlags","symbol_ids":["SetMapperFlags"]}

@@ -1,3 +1,5 @@
-{"@id":"GetRandomRgn","symbol_ids":["GetRandomRgn","GetRandomRgn_Forwarder"]}
-{"@id":"__imp_load_CreatePolygonRgn","symbol_ids":["__imp_load_CreatePolygonRgn"]}
+{"@id":"D3DKMTSetProcessSchedulingPriorityClass","symbol_ids":["D3DKMTSetProcessSchedulingPriorityClass","NtGdiDdDDISetProcessSchedulingPriorityClass"]}
+{"@id":"GdiGetPageCount","symbol_ids":["GdiGetPageCount"]}
+{"@id":"GetRandomRgn","symbol_ids":["GetRandomRgn"]}
+{"@id":"NtGdiMonoBitmap","symbol_ids":["NtGdiMonoBitmap"]}
 {"@id":"__imp_load_StretchBlt","symbol_ids":["__imp_load_StretchBlt"]}
