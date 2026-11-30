@@ -2,6 +2,7 @@
 {"@id":"?GetHebrewCharClass@@YAE_W@Z","symbol_ids":["?GetHebrewCharClass@@YAE_W@Z"]}
 {"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z","symbol_ids":["?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z","ShapingCreateFontCacheData"]}
 {"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?size@otlValueRecord@@SAGG@Z","symbol_ids":["?size@otlValueRecord@@SAGG@Z"]}
 {"@id":"CreateDCW","symbol_ids":["CreateDCW"]}
 {"@id":"D3DKMTGetCachedHybridQueryValue","symbol_ids":["D3DKMTGetCachedHybridQueryValue","NtGdiDdDDIGetCachedHybridQueryValue","ZwGdiDdDDIGetCachedHybridQueryValue"]}
 {"@id":"GdiQueryFonts","symbol_ids":["GdiQueryFonts","NtGdiQueryFonts","ZwGdiQueryFonts"]}
