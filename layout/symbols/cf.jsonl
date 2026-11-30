@@ -1,10 +1,10 @@
-{"/rva":795644,"/size":296,"/vaddr":6443246588,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
+{"/rva":795628,"/size":296,"/vaddr":6443246572,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
 {"/rva":1360788,"/size":0,"/vaddr":6443811732,"@id":"??_C@_03KBOLLDIA@emf?$AA@"}
 {"/rva":878576,"/size":0,"/vaddr":6443329520,"@id":"??_C@_0O@EMCFGPDD@DocumentEvent?$AA@"}
 {"/rva":38400,"/size":180,"/vaddr":6442489344,"@id":"?FreeOtlResources@@YAJPEBUotlRunProp@@PEAVotlList@@@Z"}
 {"/rva":79532,"/size":0,"/vaddr":6442530476,"@id":"?GetNextChar@@YAXPEB_WJPEAK1PEAJ@Z"}
 {"/rva":147768,"/size":392,"/vaddr":6442598712,"@id":"?IsCombinableGenericTextOut@@YAHPEAUHDC__@@PEAPEAXH@Z"}
-{"/rva":763004,"/size":496,"/vaddr":6443213948,"@id":"?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ"}
+{"/rva":762988,"/size":496,"/vaddr":6443213932,"@id":"?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":374656,"/size":16,"/vaddr":6442825600,"@id":"?ReallocOtlList@ClientData@@UEAAJPEAVotlList@@GGW4otlReallocOptions@@@Z"}
 {"/rva":54720,"/size":0,"/vaddr":6442505664,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@JK@Z"}
 {"/rva":1375824,"/size":0,"/vaddr":6443826768,"@id":"?gidOldTTFSimpArabicShapes@@3QAY0EA@$$CBGA"}
@@ -12,7 +12,7 @@
 {"/rva":354144,"/size":0,"/vaddr":6442805088,"@id":"D3DKMTOpenKeyedMutex2"}
 {"/rva":355264,"/size":0,"/vaddr":6442806208,"@id":"D3DKMTReserveGpuVirtualAddress"}
 {"/rva":499584,"/size":48,"/vaddr":6442950528,"@id":"DdCanCreateD3DBuffer"}
-{"/rva":745280,"/size":516,"/vaddr":6443196224,"@id":"EditSetMenu"}
+{"/rva":745264,"/size":516,"/vaddr":6443196208,"@id":"EditSetMenu"}
 {"/rva":495744,"/size":48,"/vaddr":6442946688,"@id":"GetKerningPairsW"}
 {"/procedure_size":41,"/rva":69556,"/size":41,"/vaddr":6442520500,"@id":"MDC::perclMetaBoundsGet"}
 {"/rva":359904,"/size":0,"/vaddr":6442810848,"@id":"NtGdiForceUFIMapping"}
@@ -24,5 +24,5 @@
 {"/rva":340736,"/size":32,"/vaddr":6442791680,"@id":"ZwUserEnumDisplayMonitors"}
 {"/rva":374048,"/size":32,"/vaddr":6442824992,"@id":"ZwUserUpdateInstance"}
 {"/rva":836944,"/size":0,"/vaddr":6443287888,"@id":"__imp_swprintf_s"}
-{"/procedure_size":29,"/rva":729888,"/size":29,"/vaddr":6443180832,"@id":"ag_action_1_proc"}
+{"/procedure_size":29,"/rva":729872,"/size":29,"/vaddr":6443180816,"@id":"ag_action_1_proc"}
 {"/rva":836128,"/size":0,"/vaddr":6443287072,"@id":"api-ms-win-core-heap-obsolete-l1-1-0_NULL_THUNK_DATA"}

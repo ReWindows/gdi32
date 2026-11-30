@@ -21,6 +21,6 @@
 {"/rva":370176,"/size":32,"/vaddr":6442821120,"@id":"ZwUserLockWorkStation"}
 {"/rva":370368,"/size":32,"/vaddr":6442821312,"@id":"ZwUserMagGetContextInformation"}
 {"/rva":836216,"/size":0,"/vaddr":6443287160,"@id":"__imp_LockResource"}
-{"/procedure_size":116,"/rva":730016,"/size":116,"/vaddr":6443180960,"@id":"ag_action_2_proc"}
-{"/procedure_size":105,"/rva":730704,"/size":105,"/vaddr":6443181648,"@id":"ag_action_3_s_proc"}
+{"/procedure_size":116,"/rva":730000,"/size":116,"/vaddr":6443180944,"@id":"ag_action_2_proc"}
+{"/procedure_size":105,"/rva":730688,"/size":105,"/vaddr":6443181632,"@id":"ag_action_3_s_proc"}
 {"/rva":309348,"/size":160,"/vaddr":6442760292,"@id":"bAddPrinterHandle"}

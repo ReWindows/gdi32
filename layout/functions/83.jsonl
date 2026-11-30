@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215712,"/size":32,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727316,"/size":324,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727300,"/size":324,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488236,"/size":160,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26028,"/size":60,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358848,"/size":32,"@id":"EngDeleteClip"}

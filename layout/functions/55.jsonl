@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":644188,"/size":864,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644172,"/size":864,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70540,"/size":96,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823416,"/size":368,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648328,"/size":528,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAU_DRIVER_INFO_5W@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823400,"/size":368,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648312,"/size":528,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAU_DRIVER_INFO_5W@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356288,"/size":32,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374736,"/size":16,"@id":"EditAdjustCaret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349440,"/size":32,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}

@@ -1,7 +1,7 @@
 {"/rva":41924,"/size":0,"/vaddr":6442492868,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
 {"/rva":166968,"/size":0,"/vaddr":6442617912,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
 {"/rva":242896,"/size":0,"/vaddr":6442693840,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":638000,"/size":64,"/vaddr":6443088944,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":637984,"/size":64,"/vaddr":6443088928,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1374800,"/size":0,"/vaddr":6443825744,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
 {"/rva":550656,"/size":144,"/vaddr":6443001600,"@id":"CreateMetaFileA"}
 {"/rva":352480,"/size":0,"/vaddr":6442803424,"@id":"NtGdiDdDDIDestroyAllocation"}

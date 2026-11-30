@@ -1,9 +1,9 @@
 {"/rva":8216,"/size":0,"/vaddr":6442459160,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
 {"/rva":1364816,"/size":0,"/vaddr":6443815760,"@id":"??_C@_1BC@LKNMKDNM@?$AAS?$AAI?$AAA?$AAM?$AAM?$AAA?$AAI?$AAN?$AA?$AA@"}
-{"/rva":724572,"/size":300,"/vaddr":6443175516,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
+{"/rva":724556,"/size":300,"/vaddr":6443175500,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
 {"/rva":89124,"/size":0,"/vaddr":6442540068,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
-{"/rva":829160,"/size":36,"/vaddr":6443280104,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
-{"/rva":828424,"/size":156,"/vaddr":6443279368,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
+{"/rva":829144,"/size":36,"/vaddr":6443280088,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/rva":828408,"/size":156,"/vaddr":6443279352,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
 {"/rva":504672,"/size":32,"/vaddr":6442955616,"@id":"DvpGetVideoPortBandwidth"}
 {"/rva":300064,"/size":276,"/vaddr":6442751008,"@id":"EndDoc"}
 {"/rva":351040,"/size":0,"/vaddr":6442801984,"@id":"NtGdiD3dValidateTextureStageState"}
@@ -14,7 +14,7 @@
 {"/rva":368320,"/size":0,"/vaddr":6442819264,"@id":"NtUserGetPointerInputTransform"}
 {"/rva":368672,"/size":0,"/vaddr":6442819616,"@id":"NtUserGetRawPointerDeviceData"}
 {"/procedure_size":293,"/rva":92568,"/size":293,"/vaddr":6442543512,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<otlGlyphInfo>"}
-{"/rva":675976,"/size":32,"/vaddr":6443126920,"@id":"ULongToInt"}
+{"/rva":675960,"/size":32,"/vaddr":6443126904,"@id":"ULongToInt"}
 {"/rva":559332,"/size":332,"/vaddr":6443010276,"@id":"UnlistObjects"}
 {"/rva":349280,"/size":32,"/vaddr":6442800224,"@id":"ZwDCompositionSetResourceReferenceArrayProperty"}
 {"/rva":366048,"/size":32,"/vaddr":6442816992,"@id":"ZwUserDisableImmersiveOwner"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215376,"/size":64,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793892,"/size":60,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793876,"/size":60,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351552,"/size":32,"@id":"DdEntry18"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358528,"/size":32,"@id":"EngAssociateSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276448,"/size":272,"@id":"GdiAlphaBlend"}

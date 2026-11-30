@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":342496,"/size":32,"@id":"NtUserSendInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340960,"/size":32,"@id":"NtUserSetFocus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592976,"/size":128,"@id":"UMPDFreeMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730016,"/size":116,"@id":"ag_action_2_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730000,"/size":116,"@id":"ag_action_2_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309348,"/size":160,"@id":"bAddPrinterHandle"}

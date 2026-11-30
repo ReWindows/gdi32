@@ -17,6 +17,6 @@
 {"/rva":357632,"/size":32,"/vaddr":6442808576,"@id":"ZwGdiDestroyPhysicalMonitor"}
 {"/rva":365952,"/size":32,"/vaddr":6442816896,"@id":"ZwUserDelegateInput"}
 {"/rva":371680,"/size":32,"/vaddr":6442822624,"@id":"ZwUserRemoteRedrawScreen"}
-{"/procedure_size":103,"/rva":729616,"/size":103,"/vaddr":6443180560,"@id":"ag_action_10_proc"}
+{"/procedure_size":103,"/rva":729600,"/size":103,"/vaddr":6443180544,"@id":"ag_action_10_proc"}
 {"/rva":1462304,"/size":0,"/vaddr":6443913248,"@id":"fpEnumColorProfilesW"}
 {"/rva":1278328,"/size":0,"/vaddr":6443729272,"@id":"gCacheHandleOffsets"}

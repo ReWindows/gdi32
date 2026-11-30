@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":107936,"/size":416,"@id":"?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79204,"/size":328,"@id":"?GlyphsSubstituted@otlCacheManager@@QEAAXPEAVotlList@@GGGAEAVotlResourceMgr@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627472,"/size":144,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627456,"/size":144,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351168,"/size":32,"@id":"DDCCIGetVCPFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504928,"/size":32,"@id":"DvpGetVideoSignalStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521776,"/size":368,"@id":"GetLogColorSpaceA"}

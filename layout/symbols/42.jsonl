@@ -2,7 +2,7 @@
 {"/rva":114856,"/size":0,"/vaddr":6442565800,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
 {"/rva":604684,"/size":236,"/vaddr":6443055628,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
 {"/rva":357408,"/size":0,"/vaddr":6442808352,"@id":"DdEntry52"}
-{"/rva":743456,"/size":1072,"/vaddr":6443194400,"@id":"EditMoveSelection"}
+{"/rva":743440,"/size":1072,"/vaddr":6443194384,"@id":"EditMoveSelection"}
 {"/rva":561168,"/size":32,"/vaddr":6443012112,"@id":"GdiSetLastError"}
 {"/rva":360032,"/size":0,"/vaddr":6442810976,"@id":"GetCOPPCompatibleOPMInformation"}
 {"/rva":347808,"/size":0,"/vaddr":6442798752,"@id":"NtDCompositionBeginFrame"}
@@ -12,7 +12,7 @@
 {"/rva":343648,"/size":0,"/vaddr":6442794592,"@id":"NtUserCloseDesktop"}
 {"/rva":365888,"/size":0,"/vaddr":6442816832,"@id":"NtUserDeferWindowPosAndBand"}
 {"/rva":371360,"/size":0,"/vaddr":6442822304,"@id":"NtUserRegisterServicesProcess"}
-{"/rva":656288,"/size":352,"/vaddr":6443107232,"@id":"ScriptStringGetLogicalWidths"}
+{"/rva":656272,"/size":352,"/vaddr":6443107216,"@id":"ScriptStringGetLogicalWidths"}
 {"/rva":492512,"/size":16,"/vaddr":6442943456,"@id":"SetSystemPaletteUse"}
 {"/rva":302064,"/size":256,"/vaddr":6442753008,"@id":"StartPage"}
 {"/rva":353888,"/size":32,"/vaddr":6442804832,"@id":"ZwGdiDdDDINetDispStartMiracastDisplayDevice"}

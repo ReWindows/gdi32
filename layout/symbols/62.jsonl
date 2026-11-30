@@ -1,10 +1,10 @@
 {"/rva":45736,"/size":216,"/vaddr":6442496680,"@id":"??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z"}
 {"/rva":1287232,"/size":0,"/vaddr":6443738176,"@id":"??_C@_07PHBJJFBH@Kartika?$AA@"}
-{"/rva":725860,"/size":552,"/vaddr":6443176804,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
+{"/rva":725844,"/size":552,"/vaddr":6443176788,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/rva":159432,"/size":0,"/vaddr":6442610376,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
 {"/rva":288300,"/size":164,"/vaddr":6442739244,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":139104,"/size":0,"/vaddr":6442590048,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":828288,"/size":136,"/vaddr":6443279232,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
+{"/rva":828272,"/size":136,"/vaddr":6443279216,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
 {"/procedure_size":214,"/rva":213120,"/size":214,"/vaddr":6442664064,"@id":"COtlsClient::Release"}
 {"/procedure_size":371,"/rva":14880,"/size":371,"/vaddr":6442465824,"@id":"CUspShapingFont::GetDefaultGlyphs"}
 {"/rva":559824,"/size":32,"/vaddr":6443010768,"@id":"CreateEllipticRgnIndirect"}
