@@ -1,8 +1,8 @@
 {"/rva":82268,"/size":352,"/vaddr":6442533212,"@id":"?CheckHeaderIntegrity@@YAHPEAU_UNISTOR_FILE_HEADER@@T_LARGE_INTEGER@@@Z"}
-{"/rva":750196,"/size":192,"/vaddr":6443201140,"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"}
-{"/rva":659272,"/size":712,"/vaddr":6443110216,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
-{"/rva":785468,"/size":156,"/vaddr":6443236412,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
-{"/rva":606912,"/size":96,"/vaddr":6443057856,"@id":"?bCheckRecord@MRTRANSPARENTBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":750212,"/size":192,"/vaddr":6443201156,"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"}
+{"/rva":659288,"/size":712,"/vaddr":6443110232,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
+{"/rva":785484,"/size":156,"/vaddr":6443236428,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":606928,"/size":96,"/vaddr":6443057872,"@id":"?bCheckRecord@MRTRANSPARENTBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1348288,"/size":0,"/vaddr":6443799232,"@id":"?gidSimplifiedLigature@@3QBGB"}
 {"/rva":339920,"/size":0,"/vaddr":6442790864,"@id":"GetOPMInformation"}
 {"/rva":603004,"/size":268,"/vaddr":6443053948,"@id":"MF_WriteEscape"}
@@ -11,7 +11,7 @@
 {"/rva":336016,"/size":0,"/vaddr":6442786960,"@id":"NtGdiDdDDIGetDeviceState"}
 {"/rva":336096,"/size":0,"/vaddr":6442787040,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
 {"/rva":343584,"/size":0,"/vaddr":6442794528,"@id":"NtUserGetPointerType"}
-{"/rva":633600,"/size":688,"/vaddr":6443084544,"@id":"ScriptApplyLogicalWidth"}
+{"/rva":633616,"/size":688,"/vaddr":6443084560,"@id":"ScriptApplyLogicalWidth"}
 {"/rva":341328,"/size":0,"/vaddr":6442792272,"@id":"XFORMOBJ_bApplyXform"}
 {"/rva":333552,"/size":16,"/vaddr":6442784496,"@id":"ZwDCompositionDiscardFrame"}
 {"/rva":340352,"/size":16,"/vaddr":6442791296,"@id":"ZwGdiMakeObjectXferable"}

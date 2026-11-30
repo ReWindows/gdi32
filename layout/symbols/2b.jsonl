@@ -1,5 +1,5 @@
-{"/rva":800624,"/size":192,"/vaddr":6443251568,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
-{"/rva":621680,"/size":48,"/vaddr":6443072624,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":800640,"/size":192,"/vaddr":6443251584,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
+{"/rva":621696,"/size":48,"/vaddr":6443072640,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":90,"/rva":128772,"/size":90,"/vaddr":6442579716,"@id":"AutoBuffer<wchar_t,16>::SetSize"}
 {"/rva":336640,"/size":0,"/vaddr":6442787584,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}
 {"/rva":337520,"/size":0,"/vaddr":6442788464,"@id":"D3DKMTUpdateGpuVirtualAddress"}
