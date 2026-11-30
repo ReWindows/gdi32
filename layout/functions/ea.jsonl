@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":68400,"/size":80,"@id":"?GetNext@DoubleWideCharMappedString@@QEAAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660060,"/size":668,"@id":"?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168512,"/size":771,"@id":"?ShapeArabicText@ShapingLibraryInternal@@YAXPEAKGPEBUSHAPING_PROPERTIES@@PEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305200,"/size":255,"@id":"?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473184,"/size":384,"@id":"CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323568,"/size":16,"@id":"D3DKMTCheckVidPnExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533408,"/size":96,"@id":"GdiIsMetaFileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319584,"/size":16,"@id":"NtGdiCreatePatternBrushInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328832,"/size":16,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332640,"/size":16,"@id":"NtUserLogicalToPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317984,"/size":16,"@id":"NtUserSetProp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306480,"/size":96,"@id":"SetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159096,"/size":244,"@id":"bGetRealizationInfoInternal"}

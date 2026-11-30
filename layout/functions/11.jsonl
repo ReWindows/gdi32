@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":808232,"/size":168,"@id":"?InitDclPage@ShapingLibraryInternal@@YAXPEAT_DCL_Structtag@1@T21@_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93832,"/size":216,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157748,"/size":246,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270960,"/size":278,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187952,"/size":120,"@id":"?reallocOtlList@otlResourceMgr@@QEAAJPEAVotlList@@GKW4otlReallocOptions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483456,"/size":48,"@id":"DdAlphaBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562880,"/size":80,"@id":"EudcUnloadLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553776,"/size":32,"@id":"FloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296572,"/size":336,"@id":"IcmInitLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317616,"/size":16,"@id":"NtGdiGetDCObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333008,"/size":16,"@id":"NtUserQuerySendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333680,"/size":16,"@id":"NtUserSetFallbackForeground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320368,"/size":16,"@id":"NtUserSetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564796,"/size":164,"@id":"bToUnicodeNx"}

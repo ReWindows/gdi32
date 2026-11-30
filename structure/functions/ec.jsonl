@@ -1,0 +1,10 @@
+{"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z","symbol_ids":["?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z","GetFontDetails"]}
+{"@id":"CBImage","symbol_ids":["CBImage"]}
+{"@id":"D3DKMTOfferAllocations","symbol_ids":["D3DKMTOfferAllocations","NtGdiDdDDIOfferAllocations","ZwGdiDdDDIOfferAllocations"]}
+{"@id":"DdCanCreateSurface","symbol_ids":["DdCanCreateSurface"]}
+{"@id":"EnumFontsInternalA","symbol_ids":["EnumFontsInternalA"]}
+{"@id":"ExtSelectClipRgn","symbol_ids":["ExtSelectClipRgn"]}
+{"@id":"GetDCBrushColor","symbol_ids":["GetDCBrushColor"]}
+{"@id":"NtUserAddClipboardFormatListener","symbol_ids":["NtUserAddClipboardFormatListener","ZwUserAddClipboardFormatListener"]}
+{"@id":"NtUserChildWindowFromPointEx","symbol_ids":["NtUserChildWindowFromPointEx","ZwUserChildWindowFromPointEx"]}
+{"@id":"NtUserSetWindowPos","symbol_ids":["NtUserSetWindowPos","ZwUserSetWindowPos"]}

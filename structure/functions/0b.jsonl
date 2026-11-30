@@ -1,0 +1,11 @@
+{"@id":"?AllocMem@COtlsClient@@UEAAJHPEAPEAX@Z","symbol_ids":["?AllocMem@COtlsClient@@UEAAJHPEAPEAX@Z","COtlsClient::AllocMem"]}
+{"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z","symbol_ids":["?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z","ReleaseFaceCache"]}
+{"@id":"D3DKMTGetContextInProcessSchedulingPriority","symbol_ids":["D3DKMTGetContextInProcessSchedulingPriority","NtGdiDdDDIGetContextInProcessSchedulingPriority","ZwGdiDdDDIGetContextInProcessSchedulingPriority"]}
+{"@id":"D3DKMTOpenKeyedMutex","symbol_ids":["D3DKMTOpenKeyedMutex","NtGdiDdDDIOpenKeyedMutex","ZwGdiDdDDIOpenKeyedMutex"]}
+{"@id":"GetNearestColor","symbol_ids":["GetNearestColor"]}
+{"@id":"MF_DoBitBlt","symbol_ids":["MF_DoBitBlt"]}
+{"@id":"MF_SetD","symbol_ids":["MF_SetD"]}
+{"@id":"NtGdiCreateDIBitmapInternal","symbol_ids":["NtGdiCreateDIBitmapInternal","ZwGdiCreateDIBitmapInternal"]}
+{"@id":"NtUserLoadKeyboardLayoutEx","symbol_ids":["NtUserLoadKeyboardLayoutEx","ZwUserLoadKeyboardLayoutEx"]}
+{"@id":"NtUserSetTimer","symbol_ids":["NtUserSetTimer","ZwUserSetTimer"]}
+{"@id":"memset","symbol_ids":["memset"]}

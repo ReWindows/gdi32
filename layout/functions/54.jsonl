@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":666712,"/size":280,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136208,"/size":226,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28624,"/size":56,"@id":"?ligatureArray@MkLigaPosSubTable@@QEAA?AVotlLigatureArrayTable@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539500,"/size":60,"@id":"MF16_DeleteRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327936,"/size":16,"@id":"NtGdiGetGlyphOutline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330768,"/size":16,"@id":"NtUserDwmGetRemoteSessionOcclusionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331312,"/size":16,"@id":"NtUserGetGestureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332768,"/size":16,"@id":"NtUserModifyWindowTouchCapability"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333360,"/size":16,"@id":"NtUserRemoteRedrawScreen"}

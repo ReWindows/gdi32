@@ -1,0 +1,9 @@
+{"@id":"?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@JPEBE@Z","symbol_ids":["?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@JPEBE@Z","FindLangSys"]}
+{"@id":"?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z","symbol_ids":["?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z"]}
+{"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z","symbol_ids":["?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"]}
+{"@id":"DdEntry48","symbol_ids":["DdEntry48","NtGdiDdSetExclusiveMode","ZwGdiDdSetExclusiveMode"]}
+{"@id":"GdiComment","symbol_ids":["GdiComment"]}
+{"@id":"MF_RestoreDC","symbol_ids":["MF_RestoreDC"]}
+{"@id":"NtUserPrintWindow","symbol_ids":["NtUserPrintWindow","ZwUserPrintWindow"]}
+{"@id":"NtUserSetWindowsHookAW","symbol_ids":["NtUserSetWindowsHookAW","ZwUserSetWindowsHookAW"]}
+{"@id":"NtUserSlicerControl","symbol_ids":["NtUserSlicerControl","ZwUserSlicerControl"]}

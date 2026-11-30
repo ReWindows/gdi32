@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":165204,"/size":60,"@id":"?GetEscapementID@@YAIJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492672,"/size":80,"@id":"AddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323696,"/size":16,"@id":"D3DKMTCreateKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579216,"/size":48,"@id":"EngGetPrinterDataFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318640,"/size":16,"@id":"NtUserCreateWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316720,"/size":16,"@id":"NtUserGetOwnerTransformedMonitorRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332400,"/size":16,"@id":"NtUserInjectTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332656,"/size":16,"@id":"NtUserMNDragLeave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334400,"/size":16,"@id":"NtUserTransformRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274608,"/size":264,"@id":"OffsetViewportOrgEx"}

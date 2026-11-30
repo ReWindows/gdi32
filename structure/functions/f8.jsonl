@@ -1,0 +1,9 @@
+{"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z","symbol_ids":["?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"]}
+{"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z","symbol_ids":["?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"]}
+{"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"CancelDC","symbol_ids":["CancelDC"]}
+{"@id":"DeletePrinterHandle","symbol_ids":["DeletePrinterHandle"]}
+{"@id":"NtGdiPATHOBJ_vGetBounds","symbol_ids":["NtGdiPATHOBJ_vGetBounds","PATHOBJ_vGetBounds","ZwGdiPATHOBJ_vGetBounds"]}
+{"@id":"NtHWCursorUpdatePointer","symbol_ids":["NtHWCursorUpdatePointer","ZwHWCursorUpdatePointer"]}
+{"@id":"NtUserShowScrollBar","symbol_ids":["NtUserShowScrollBar","ZwUserShowScrollBar"]}
+{"@id":"ScriptString_pcOutChars","symbol_ids":["ScriptString_pcOutChars"]}

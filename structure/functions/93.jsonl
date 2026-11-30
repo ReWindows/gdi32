@@ -1,0 +1,12 @@
+{"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z","symbol_ids":["?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"]}
+{"@id":"?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z","symbol_ids":["?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z","COtlsClient::GetOtlTable"]}
+{"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"ClearBitmapAttributes","symbol_ids":["ClearBitmapAttributes"]}
+{"@id":"LineDDA","symbol_ids":["LineDDA"]}
+{"@id":"NtGdiFillRgn","symbol_ids":["NtGdiFillRgn","ZwGdiFillRgn"]}
+{"@id":"NtSetCompositionSurfaceBufferCompositionMode","symbol_ids":["NtSetCompositionSurfaceBufferCompositionMode","ZwSetCompositionSurfaceBufferCompositionMode"]}
+{"@id":"NtUserBitBltSysBmp","symbol_ids":["NtUserBitBltSysBmp","ZwUserBitBltSysBmp"]}
+{"@id":"NtUserGetDManipHookInitFunction","symbol_ids":["NtUserGetDManipHookInitFunction","ZwUserGetDManipHookInitFunction"]}
+{"@id":"NtUserGetWindowDC","symbol_ids":["NtUserGetWindowDC","ZwUserGetWindowDC"]}
+{"@id":"RemoveFontResourceW","symbol_ids":["RemoveFontResourceW"]}
+{"@id":"ScriptShapeOpenType","symbol_ids":["ScriptShapeOpenType"]}

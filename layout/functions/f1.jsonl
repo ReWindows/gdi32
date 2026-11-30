@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":658876,"/size":596,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58564,"/size":65,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615536,"/size":96,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618304,"/size":112,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323936,"/size":16,"@id":"D3DKMTDestroyPagingQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322368,"/size":16,"@id":"NtDCompositionTelemetryTouchInteractionEnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328704,"/size":16,"@id":"NtGdiPtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319152,"/size":16,"@id":"NtGdiSetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329152,"/size":16,"@id":"NtGdiSetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333776,"/size":16,"@id":"NtUserSetImmersiveBackgroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569740,"/size":132,"@id":"StringCbCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312648,"/size":868,"@id":"pwszAllocNtMultiplePath"}

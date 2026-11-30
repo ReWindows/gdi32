@@ -1,0 +1,9 @@
+{"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z","symbol_ids":["?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z","BuildExtenderGlyphTable"]}
+{"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z","symbol_ids":["?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"]}
+{"@id":"ConvertDxArray","symbol_ids":["ConvertDxArray"]}
+{"@id":"FONTOBJ_vGetInfo","symbol_ids":["FONTOBJ_vGetInfo","NtGdiFONTOBJ_vGetInfo","ZwGdiFONTOBJ_vGetInfo"]}
+{"@id":"IcmSetTargetColorSpace","symbol_ids":["IcmSetTargetColorSpace"]}
+{"@id":"MF_SelectClipPath","symbol_ids":["MF_SelectClipPath"]}
+{"@id":"ModifyWorldTransform","symbol_ids":["ModifyWorldTransform"]}
+{"@id":"NtUserDestroyMenu","symbol_ids":["NtUserDestroyMenu","ZwUserDestroyMenu"]}
+{"@id":"NtUserGetProcessWindowStation","symbol_ids":["NtUserGetProcessWindowStation","ZwUserGetProcessWindowStation"]}

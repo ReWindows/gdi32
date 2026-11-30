@@ -1,0 +1,9 @@
+{"@id":"D3DKMTQueryVidPnExclusiveOwnership","symbol_ids":["D3DKMTQueryVidPnExclusiveOwnership","NtGdiDdDDIQueryVidPnExclusiveOwnership","ZwGdiDdDDIQueryVidPnExclusiveOwnership"]}
+{"@id":"DdEntry26","symbol_ids":["DdEntry26","NtGdiDdFlip","ZwGdiDdFlip"]}
+{"@id":"DdQueryVisRgnUniqueness","symbol_ids":["DdQueryVisRgnUniqueness","NtGdiDdQueryVisRgnUniqueness","ZwGdiDdQueryVisRgnUniqueness"]}
+{"@id":"GetMetaFileBitsEx","symbol_ids":["GetMetaFileBitsEx"]}
+{"@id":"IcmGetProfileSignature","symbol_ids":["IcmGetProfileSignature"]}
+{"@id":"MF_ModifyWorldTransform","symbol_ids":["MF_ModifyWorldTransform"]}
+{"@id":"NtUserConsoleControl","symbol_ids":["NtUserConsoleControl","ZwUserConsoleControl"]}
+{"@id":"NtUserGetThreadState","symbol_ids":["NtUserGetThreadState","ZwUserGetThreadState"]}
+{"@id":"NtUserScrollDC","symbol_ids":["NtUserScrollDC","ZwUserScrollDC"]}

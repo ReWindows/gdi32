@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":612320,"/size":96,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111008,"/size":80,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725368,"/size":940,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323856,"/size":16,"@id":"D3DKMTDestroyDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114192,"/size":1184,"@id":"DeleteObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490192,"/size":1712,"@id":"GdiEntry2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245600,"/size":532,"@id":"LpkGetTextExtentExPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161824,"/size":464,"@id":"ScriptRecordDigitSubstitution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270492,"/size":116,"@id":"bFToL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73272,"/size":72,"@id":"vFreeMF16"}

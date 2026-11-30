@@ -1,0 +1,12 @@
+{
+  "binaries": [
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.0",
+      "key": "1436498209-97823C0E074B4BFDBC75B2B728094050-1",
+      "sha256": "fe538998d6936b280e434626e1c7968d57b334ce9231cf28041f1b6354c6f5cd"
+    }
+  ],
+  "format": 2,
+  "module": "gdi32"
+}

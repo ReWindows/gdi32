@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":21032,"/size":100,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173428,"/size":36,"@id":"?AddFeatureDetails@@YAXJAEBVotlFeatureRecord@@PEAUotlFeatureDef@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758404,"/size":296,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175836,"/size":64,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325392,"/size":16,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325712,"/size":16,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247152,"/size":532,"@id":"EditDrawText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503872,"/size":2112,"@id":"GdiConvertBitmapV5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555664,"/size":464,"@id":"PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135924,"/size":284,"@id":"pcfCreateCFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298012,"/size":88,"@id":"vSetPldc"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":72900,"/size":290,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94048,"/size":252,"@id":"?CtrlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55744,"/size":1747,"@id":"?HebrewEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209200,"/size":24,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325472,"/size":16,"@id":"D3DKMTSharedPrimaryLockNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326096,"/size":16,"@id":"DdEntry41"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582476,"/size":64,"@id":"DeleteEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291608,"/size":168,"@id":"DocumentEventEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278400,"/size":16,"@id":"GetClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267904,"/size":288,"@id":"GetTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592356,"/size":188,"@id":"MF_AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334208,"/size":16,"@id":"NtUserSetWindowStationUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320256,"/size":16,"@id":"NtUserTrackMouseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575736,"/size":156,"@id":"vRemoveUFIEntry"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":164328,"/size":867,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754692,"/size":92,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324864,"/size":16,"@id":"D3DKMTPinDirectFlipResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551376,"/size":16,"@id":"EndPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592016,"/size":48,"@id":"GdiAddGlsBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315160,"/size":88,"@id":"GetGlyphOutlineInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266112,"/size":196,"@id":"LPtoDP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323024,"/size":16,"@id":"NtGdiCreateSessionMappedDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327632,"/size":16,"@id":"NtGdiGetCharacterPlacementW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320240,"/size":16,"@id":"NtGdiOpenDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329280,"/size":16,"@id":"NtGdiStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320608,"/size":16,"@id":"NtUserCreateAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320064,"/size":16,"@id":"NtUserOpenClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310960,"/size":48,"@id":"SetDIBColorTable"}

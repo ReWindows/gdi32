@@ -1,0 +1,10 @@
+{"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlLangSysTable@@QEAA@PEBE0@Z"]}
+{"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z","symbol_ids":["?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"]}
+{"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"D3DKMTGetMultisampleMethodList","symbol_ids":["D3DKMTGetMultisampleMethodList","NtGdiDdDDIGetMultisampleMethodList","ZwGdiDdDDIGetMultisampleMethodList"]}
+{"@id":"D3DKMTReclaimAllocations2","symbol_ids":["D3DKMTReclaimAllocations2","NtGdiDdDDIReclaimAllocations2","ZwGdiDdDDIReclaimAllocations2"]}
+{"@id":"MF_SetPixelV","symbol_ids":["MF_SetPixelV"]}
+{"@id":"NtGdiSetMagicColors","symbol_ids":["NtGdiSetMagicColors","SetMagicColors","ZwGdiSetMagicColors"]}
+{"@id":"NtQueryCompositionSurfaceBinding","symbol_ids":["NtQueryCompositionSurfaceBinding","ZwQueryCompositionSurfaceBinding"]}
+{"@id":"NtUserChangeClipboardChain","symbol_ids":["NtUserChangeClipboardChain","ZwUserChangeClipboardChain"]}
+{"@id":"NtUserSetClipboardViewer","symbol_ids":["NtUserSetClipboardViewer","ZwUserSetClipboardViewer"]}

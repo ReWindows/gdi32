@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":74808,"/size":132,"@id":"?AnsiToUnicode@@YAJPEBDHIPEA_WPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174548,"/size":489,"@id":"?AppendFeatureDefs@@YAJJAEAVotlResourceMgr@@AEBVotlScriptListTable@@JJAEBVotlFeatureListTable@@PEAVotlList@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60608,"/size":96,"@id":"?HangulFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757984,"/size":420,"@id":"?ReorderMyanmarChars@MyanmarCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665848,"/size":120,"@id":"?SetSize@?$AutoBuffer@UotlFeatureDef@@$0BE@@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619680,"/size":48,"@id":"?bPlay@MRFLATTENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488832,"/size":48,"@id":"DvpGetVideoPortFlipStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278864,"/size":72,"@id":"GdiValidateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650576,"/size":48,"@id":"HRESULT_FROM_LAST_WIN32_ERROR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326512,"/size":16,"@id":"NtGdiDvpGetVideoPortBandwidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326528,"/size":16,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316864,"/size":16,"@id":"NtUserGetMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640384,"/size":1952,"@id":"ScriptJustify"}

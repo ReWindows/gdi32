@@ -1,0 +1,15 @@
+{"/rva":580112,"/size":0,"/vaddr":6443031056,"@id":"#ordinal1002"}
+{"/rva":238704,"/size":0,"/vaddr":6442689648,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":624128,"/size":160,"/vaddr":6443075072,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":324656,"/size":0,"/vaddr":6442775600,"@id":"D3DKMTOpenNtHandleFromName"}
+{"/rva":325360,"/size":0,"/vaddr":6442776304,"@id":"D3DKMTSetStablePowerState"}
+{"/rva":322064,"/size":0,"/vaddr":6442773008,"@id":"NtDCompositionSetDebugCounter"}
+{"/rva":317392,"/size":0,"/vaddr":6442768336,"@id":"NtUserCallHwndParamLock"}
+{"/rva":328544,"/size":0,"/vaddr":6442779488,"@id":"PATHOBJ_bEnum"}
+{"/rva":309856,"/size":176,"/vaddr":6442760800,"@id":"PolylineTo"}
+{"/rva":322160,"/size":16,"/vaddr":6442773104,"@id":"ZwDCompositionSetResourceHandleProperty"}
+{"/rva":322720,"/size":16,"/vaddr":6442773664,"@id":"ZwGdiCLIPOBJ_cEnumStart"}
+{"/rva":318864,"/size":16,"/vaddr":6442769808,"@id":"ZwGdiCreateRectRgn"}
+{"/rva":328096,"/size":16,"/vaddr":6442779040,"@id":"ZwGdiGetPerBandInfo"}
+{"/rva":329552,"/size":16,"/vaddr":6442780496,"@id":"ZwOpenCompositionSurfaceDirtyRegion"}
+{"/rva":334796,"/size":0,"/vaddr":6442785740,"@id":"gDispatchTableValues"}

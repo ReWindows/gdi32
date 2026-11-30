@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":808612,"/size":448,"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660728,"/size":344,"@id":"?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588996,"/size":412,"@id":"?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502608,"/size":348,"@id":"CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325760,"/size":16,"@id":"DdEntry20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327088,"/size":16,"@id":"EngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292800,"/size":2444,"@id":"GdiPrinterThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320192,"/size":16,"@id":"NtGdiGetFontData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320208,"/size":16,"@id":"NtUserGetOpenClipboardWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334768,"/size":16,"@id":"NtUserSetClassLongPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142088,"/size":216,"@id":"SetFontXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474816,"/size":192,"@id":"SetMapperFlags"}

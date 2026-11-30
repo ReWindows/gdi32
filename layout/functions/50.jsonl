@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":173400,"/size":28,"@id":"?CombineMinorQueryErrors@@YAJJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803444,"/size":156,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814100,"/size":1456,"@id":"?FillAlternatesList@@YAJAEAVotlResourceMgr@@JJJGPEAVotlList@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650624,"/size":832,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181204,"/size":237,"@id":"?apply@otlSingleSubstLookup@@QEAAJPEAVotlList@@GGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613712,"/size":80,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158000,"/size":532,"@id":"GetTextExtentPointWInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138832,"/size":1728,"@id":"LpkCharsetDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321488,"/size":16,"@id":"NtDCompositionCommitChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329616,"/size":16,"@id":"NtQueryCompositionInputQueueAndTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318336,"/size":16,"@id":"NtUserInternalGetWindowText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332864,"/size":16,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559728,"/size":176,"@id":"StrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560080,"/size":112,"@id":"WidenPath"}

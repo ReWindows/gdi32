@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":77716,"/size":112,"@id":"??1CFontTable@ShapingLibraryInternal@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51888,"/size":152,"@id":"?GetThaiCharClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305840,"/size":323,"@id":"?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4544,"/size":108,"@id":"?valueRecord@otlSinglePosArraySubTable@@QEAA?AVotlValueRecord@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319392,"/size":16,"@id":"DdEntry23"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551392,"/size":1728,"@id":"Escape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327392,"/size":16,"@id":"FONTOBJ_pfdg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542108,"/size":144,"@id":"MF16_RecordParms9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330880,"/size":16,"@id":"NtUserEnableMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331072,"/size":16,"@id":"NtUserGetClipboardAccessToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331296,"/size":16,"@id":"NtUserGetGestureExtArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331456,"/size":16,"@id":"NtUserGetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282624,"/size":240,"@id":"Rectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315916,"/size":24,"@id":"__report_rangecheckfailure"}

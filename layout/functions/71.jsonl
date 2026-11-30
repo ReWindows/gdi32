@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":61872,"/size":119,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622704,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324256,"/size":16,"@id":"D3DKMTGetRuntimeData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324320,"/size":16,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487664,"/size":48,"@id":"DdGetMoCompBuffInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295244,"/size":100,"@id":"FindPrinterHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322432,"/size":16,"@id":"NtDesktopCaptureBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327312,"/size":16,"@id":"NtGdiEudcLoadUnloadLink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327664,"/size":16,"@id":"NtGdiGetColorSpaceforBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329904,"/size":16,"@id":"NtTokenManagerCreateCompositionTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330832,"/size":16,"@id":"NtUserDwmValidateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291040,"/size":64,"@id":"PlayEnhMetaFile"}

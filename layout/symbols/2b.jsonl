@@ -1,0 +1,16 @@
+{"/rva":804884,"/size":192,"/vaddr":6443255828,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
+{"/rva":626736,"/size":48,"/vaddr":6443077680,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/procedure_size":90,"/rva":124324,"/size":90,"/vaddr":6442575268,"@id":"AutoBuffer<wchar_t,16>::SetSize"}
+{"/rva":324752,"/size":0,"/vaddr":6442775696,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}
+{"/rva":325632,"/size":0,"/vaddr":6442776576,"@id":"D3DKMTUpdateGpuVirtualAddress"}
+{"/rva":579376,"/size":144,"/vaddr":6443030320,"@id":"EngQueryLocalTime"}
+{"/rva":275552,"/size":116,"/vaddr":6442726496,"@id":"GetMapMode"}
+{"/rva":569932,"/size":100,"/vaddr":6443020876,"@id":"GetRecdEmbedFonts"}
+{"/rva":260832,"/size":28,"/vaddr":6442711776,"@id":"GetRegionData"}
+{"/rva":604328,"/size":356,"/vaddr":6443055272,"@id":"MF_PolyPoly"}
+{"/rva":328768,"/size":0,"/vaddr":6442779712,"@id":"NtGdiResetDC"}
+{"/rva":333904,"/size":0,"/vaddr":6442784848,"@id":"NtUserSetObjectInformation"}
+{"/rva":316976,"/size":0,"/vaddr":6442767920,"@id":"NtUserTranslateMessage"}
+{"/rva":562188,"/size":116,"/vaddr":6443013132,"@id":"OrderRects"}
+{"/rva":322128,"/size":16,"/vaddr":6442773072,"@id":"ZwDCompositionSetResourceDeletedNotificationTag"}
+{"/rva":322816,"/size":16,"/vaddr":6442773760,"@id":"ZwGdiClearBrushAttributes"}

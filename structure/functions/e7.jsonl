@@ -1,0 +1,11 @@
+{"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z","symbol_ids":["?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"]}
+{"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z","symbol_ids":["?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z","UniStorFindData"]}
+{"@id":"D3DKMTSignalSynchronizationObjectFromCpu","symbol_ids":["D3DKMTSignalSynchronizationObjectFromCpu","NtGdiDdDDISignalSynchronizationObjectFromCpu","ZwGdiDdDDISignalSynchronizationObjectFromCpu"]}
+{"@id":"DvpGetVideoPortLine","symbol_ids":["DvpGetVideoPortLine"]}
+{"@id":"EnumObjects","symbol_ids":["EnumObjects"]}
+{"@id":"ExtTextOutW","symbol_ids":["ExtTextOutW"]}
+{"@id":"GetCurrentObject","symbol_ids":["GetCurrentObject"]}
+{"@id":"GetTextMetricsW","symbol_ids":["GetTextMetricsW"]}
+{"@id":"MF_BoundRecord","symbol_ids":["MF_BoundRecord"]}
+{"@id":"NtUserInjectPointerInput","symbol_ids":["NtUserInjectPointerInput","ZwUserInjectPointerInput"]}
+{"@id":"NtUserSetImeHotKey","symbol_ids":["NtUserSetImeHotKey","ZwUserSetImeHotKey"]}

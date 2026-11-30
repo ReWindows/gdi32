@@ -1,0 +1,24 @@
+{"/rva":803064,"/size":380,"/vaddr":6443254008,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":74456,"/size":0,"/vaddr":6442525400,"@id":"?Release@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
+{"/rva":181448,"/size":0,"/vaddr":6442632392,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
+{"/rva":583488,"/size":208,"/vaddr":6443034432,"@id":"CopyEnhMetaFileA"}
+{"/rva":255232,"/size":336,"/vaddr":6442706176,"@id":"CreateRectRgnIndirect"}
+{"/rva":550876,"/size":308,"/vaddr":6443001820,"@id":"DoReverseMap"}
+{"/rva":610048,"/size":128,"/vaddr":6443060992,"@id":"GdiConvertEnhMetaFile"}
+{"/rva":286688,"/size":100,"/vaddr":6442737632,"@id":"GdiEndDocEMF"}
+{"/rva":311600,"/size":32,"/vaddr":6442762544,"@id":"GdiGetDC"}
+{"/rva":533392,"/size":0,"/vaddr":6442984336,"@id":"GdiGetLocalDC"}
+{"/procedure_size":99,"/rva":167740,"/size":99,"/vaddr":6442618684,"@id":"MemoryBuffer<unsigned long>::Release"}
+{"/rva":328288,"/size":0,"/vaddr":6442779232,"@id":"NtGdiGradientFill"}
+{"/rva":320704,"/size":0,"/vaddr":6442771648,"@id":"NtUserEnumDisplayDevices"}
+{"/rva":320384,"/size":0,"/vaddr":6442771328,"@id":"NtUserGetControlColor"}
+{"/rva":334784,"/size":0,"/vaddr":6442785728,"@id":"NtUserSetWindowLongPtr"}
+{"/rva":531156,"/size":104,"/vaddr":6442982100,"@id":"StringCchCatNW"}
+{"/procedure_size":230,"/rva":97332,"/size":230,"/vaddr":6442548276,"@id":"UniStorFindData"}
+{"/rva":321376,"/size":16,"/vaddr":6442772320,"@id":"ZwCreateCompositionInputSink"}
+{"/rva":322448,"/size":16,"/vaddr":6442773392,"@id":"ZwDuplicateCompositionInputSink"}
+{"/rva":325504,"/size":16,"/vaddr":6442776448,"@id":"ZwGdiDdDDISignalSynchronizationObject"}
+{"/rva":330384,"/size":16,"/vaddr":6442781328,"@id":"ZwUserCreateDCompositionHwndTarget"}
+{"/rva":330688,"/size":16,"/vaddr":6442781632,"@id":"ZwUserDragObject"}
+{"/rva":316992,"/size":16,"/vaddr":6442767936,"@id":"ZwUserGetProp"}
+{"/rva":1442556,"/size":0,"/vaddr":6443893500,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-1"}

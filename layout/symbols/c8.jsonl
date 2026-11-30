@@ -1,0 +1,16 @@
+{"/rva":1335664,"/size":0,"/vaddr":6443786608,"@id":"??_7MyanmarEngineShaper@@6B@"}
+{"/rva":123228,"/size":0,"/vaddr":6442574172,"@id":"?bValidSize@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"}
+{"/rva":324544,"/size":0,"/vaddr":6442775488,"@id":"D3DKMTNetDispStopSessions"}
+{"/rva":475520,"/size":800,"/vaddr":6442926464,"@id":"GetCharacterPlacementA"}
+{"/rva":514296,"/size":192,"/vaddr":6442965240,"@id":"IcmGetColorTransform"}
+{"/rva":318768,"/size":0,"/vaddr":6442769712,"@id":"NtGdiOffsetRgn"}
+{"/rva":317872,"/size":0,"/vaddr":6442768816,"@id":"NtUserGetCPD"}
+{"/rva":264800,"/size":352,"/vaddr":6442715744,"@id":"OffsetRgn"}
+{"/rva":497920,"/size":240,"/vaddr":6442948864,"@id":"RemoveFontResourceTracking"}
+{"/rva":331376,"/size":16,"/vaddr":6442782320,"@id":"ZwUserGetImeInfoEx"}
+{"/rva":331648,"/size":16,"/vaddr":6442782592,"@id":"ZwUserGetPointerFrameArrivalTimes"}
+{"/rva":332288,"/size":16,"/vaddr":6442783232,"@id":"ZwUserInitializePointerDeviceInjection"}
+{"/rva":316356,"/size":36,"/vaddr":6442767300,"@id":"__GSHandlerCheck"}
+{"/rva":828800,"/size":0,"/vaddr":6443279744,"@id":"__imp_NtOpenThreadToken"}
+{"/rva":828776,"/size":0,"/vaddr":6443279720,"@id":"__imp_RtlQueryActivationContextApplicationSettings"}
+{"/rva":828448,"/size":0,"/vaddr":6443279392,"@id":"__imp_lstrlenW"}

@@ -1,0 +1,7 @@
+{"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z","symbol_ids":["?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"]}
+{"@id":"BitBlt","symbol_ids":["BitBlt"]}
+{"@id":"IcmTranslatePaletteEntry","symbol_ids":["IcmTranslatePaletteEntry"]}
+{"@id":"NtGdiGetTransform","symbol_ids":["NtGdiGetTransform","ZwGdiGetTransform"]}
+{"@id":"NtGdiSetBitmapBits","symbol_ids":["NtGdiSetBitmapBits","ZwGdiSetBitmapBits"]}
+{"@id":"NtUserGetKeyboardState","symbol_ids":["NtUserGetKeyboardState","ZwUserGetKeyboardState"]}
+{"@id":"NtUserUpdateLayeredWindow","symbol_ids":["NtUserUpdateLayeredWindow","ZwUserUpdateLayeredWindow"]}

@@ -1,0 +1,17 @@
+{"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z","symbol_ids":["?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"]}
+{"@id":"?IndicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z","symbol_ids":["?IndicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z","IndicEngineLoadEngine"]}
+{"@id":"?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ","symbol_ids":["?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"]}
+{"@id":"?ReallocMem@MDC@@QEAAHK@Z","symbol_ids":["?ReallocMem@MDC@@QEAAHK@Z","MDC::ReallocMem"]}
+{"@id":"?Resize@?$MemoryBuffer@UotlFeatureDesc@@@@QEAAHJ@Z","symbol_ids":["?Resize@?$MemoryBuffer@UotlFeatureDesc@@@@QEAAHJ@Z","MemoryBuffer<otlFeatureDesc>::Resize"]}
+{"@id":"AddFontResourceTracking","symbol_ids":["AddFontResourceTracking"]}
+{"@id":"CreateColorSpaceW","symbol_ids":["CreateColorSpaceW"]}
+{"@id":"CreateDIBSectionInternal","symbol_ids":["CreateDIBSectionInternal"]}
+{"@id":"CreateEnhMetaFileA","symbol_ids":["CreateEnhMetaFileA"]}
+{"@id":"D3DKMTNetDispGetNextChunkInfo","symbol_ids":["D3DKMTNetDispGetNextChunkInfo","NtGdiDdDDINetDispGetNextChunkInfo","ZwGdiDdDDINetDispGetNextChunkInfo"]}
+{"@id":"GetSuggestedOPMProtectedOutputArraySize","symbol_ids":["GetSuggestedOPMProtectedOutputArraySize","NtGdiGetSuggestedOPMProtectedOutputArraySize","ZwGdiGetSuggestedOPMProtectedOutputArraySize"]}
+{"@id":"NtDCompositionSetChannelCallbackId","symbol_ids":["NtDCompositionSetChannelCallbackId","ZwDCompositionSetChannelCallbackId"]}
+{"@id":"NtGdiMakeObjectUnXferable","symbol_ids":["NtGdiMakeObjectUnXferable","ZwGdiMakeObjectUnXferable"]}
+{"@id":"NtGdiXLATEOBJ_hGetColorTransform","symbol_ids":["NtGdiXLATEOBJ_hGetColorTransform","XLATEOBJ_hGetColorTransform","ZwGdiXLATEOBJ_hGetColorTransform"]}
+{"@id":"NtUserGetInputLocaleInfo","symbol_ids":["NtUserGetInputLocaleInfo","ZwUserGetInputLocaleInfo"]}
+{"@id":"NtUserShowSystemCursor","symbol_ids":["NtUserShowSystemCursor","ZwUserShowSystemCursor"]}
+{"@id":"ScaleViewportExtEx","symbol_ids":["ScaleViewportExtEx"]}

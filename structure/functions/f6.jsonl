@@ -1,0 +1,10 @@
+{"@id":"#ordinal1005","symbol_ids":["#ordinal1005","DwmQueryCompositionId"]}
+{"@id":"#ordinal1009","symbol_ids":["#ordinal1009","DwmHLSurfOpenCompositorRef"]}
+{"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z","symbol_ids":["?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"]}
+{"@id":"?IsBenignSpace@@YA_NG@Z","symbol_ids":["?IsBenignSpace@@YA_NG@Z"]}
+{"@id":"CreateDIBPatternBrush","symbol_ids":["CreateDIBPatternBrush"]}
+{"@id":"EnumFontFamiliesW","symbol_ids":["EnumFontFamiliesW"]}
+{"@id":"GetCharWidthFloatW","symbol_ids":["GetCharWidthFloatW"]}
+{"@id":"NtDCompositionSetVisualInputSink","symbol_ids":["NtDCompositionSetVisualInputSink","ZwDCompositionSetVisualInputSink"]}
+{"@id":"NtGdiComputeXformCoefficients","symbol_ids":["NtGdiComputeXformCoefficients","ZwGdiComputeXformCoefficients"]}
+{"@id":"ScriptGetGlyphABCWidth","symbol_ids":["ScriptGetGlyphABCWidth"]}

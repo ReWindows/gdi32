@@ -1,0 +1,16 @@
+{"/rva":869368,"/size":0,"/vaddr":6443320312,"@id":"??_C@_0BA@CNGEEEAO@DrvEnableDriver?$AA@"}
+{"/rva":1276224,"/size":0,"/vaddr":6443727168,"@id":"?s_ThaiCharClass@ShapingLibraryInternal@@3QBEB"}
+{"/rva":475424,"/size":96,"/vaddr":6442926368,"@id":"GetCharWidthI"}
+{"/rva":247088,"/size":64,"/vaddr":6442698032,"@id":"GetTextExtentExPointWPri"}
+{"/procedure_size":202,"/rva":93240,"/size":202,"/vaddr":6442544184,"@id":"LoadGlyphMetrics"}
+{"/rva":607824,"/size":260,"/vaddr":6443058768,"@id":"MF_SetPaletteEntries"}
+{"/rva":327760,"/size":0,"/vaddr":6442778704,"@id":"NtGdiGetDhpdev"}
+{"/rva":329472,"/size":0,"/vaddr":6442780416,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/rva":317248,"/size":0,"/vaddr":6442768192,"@id":"NtUserCallNextHookEx"}
+{"/rva":331712,"/size":0,"/vaddr":6442782656,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
+{"/procedure_size":567,"/rva":59880,"/size":567,"/vaddr":6442510824,"@id":"ReleaseFaceCache"}
+{"/rva":609236,"/size":244,"/vaddr":6443060180,"@id":"WriteFontDataAsEMFComment"}
+{"/rva":318416,"/size":16,"/vaddr":6442769360,"@id":"ZwGdiGetAndSetDCDword"}
+{"/rva":1454192,"/size":0,"/vaddr":6443905136,"@id":"fpWcsGetDefaultColorProfile"}
+{"/rva":1335832,"/size":0,"/vaddr":6443786776,"@id":"giEnumPointList"}
+{"/procedure_size":2651,"/rva":192512,"/size":2651,"/vaddr":6442643456,"@id":"otlChainingLookup::apply"}

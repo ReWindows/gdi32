@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":11520,"/size":555,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93240,"/size":202,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228848,"/size":988,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624368,"/size":64,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537728,"/size":144,"@id":"CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330864,"/size":16,"@id":"NtUserEnableIAMAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331808,"/size":16,"@id":"NtUserGetRawInputData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317360,"/size":16,"@id":"NtUserShowCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112512,"/size":272,"@id":"SetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295344,"/size":236,"@id":"UMPDDrvEnableDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316392,"/size":108,"@id":"__GSHandlerCheckCommon"}

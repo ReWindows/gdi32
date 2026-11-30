@@ -1,0 +1,12 @@
+{"@id":"#ordinal1000","symbol_ids":["#ordinal1000","DwmHLSurfSetSignalOnDirty"]}
+{"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z","symbol_ids":["?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z","UniversalEngineShaper::RecordShapingInfo"]}
+{"@id":"?Release@COtlsClient@@QEAAXXZ","symbol_ids":["?Release@COtlsClient@@QEAAXXZ","COtlsClient::Release"]}
+{"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z","symbol_ids":["?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z","ShlTextOut"]}
+{"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"D3DKMTOpenAdapterFromLuid","symbol_ids":["D3DKMTOpenAdapterFromLuid","NtGdiDdDDIOpenAdapterFromLuid","ZwGdiDdDDIOpenAdapterFromLuid"]}
+{"@id":"GdiGetDevmodeForPage","symbol_ids":["GdiGetDevmodeForPage"]}
+{"@id":"GetAPI","symbol_ids":["GetAPI"]}
+{"@id":"NtCompositionInputThread","symbol_ids":["NtCompositionInputThread","ZwCompositionInputThread"]}
+{"@id":"NtDCompositionCreateChannel","symbol_ids":["NtDCompositionCreateChannel","ZwDCompositionCreateChannel"]}
+{"@id":"NtUserPaintDesktop","symbol_ids":["NtUserPaintDesktop","ZwUserPaintDesktop"]}
+{"@id":"SetBrushOrgEx","symbol_ids":["SetBrushOrgEx"]}

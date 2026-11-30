@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":76744,"/size":152,"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581072,"/size":128,"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27852,"/size":772,"@id":"?apply@otlMkLigaPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323920,"/size":16,"@id":"D3DKMTDestroyOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485472,"/size":64,"@id":"DdDestroySurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323248,"/size":16,"@id":"DdEntry10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272496,"/size":288,"@id":"GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531840,"/size":112,"@id":"GetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280080,"/size":192,"@id":"GetEnhMetaFileHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740672,"/size":256,"@id":"LpkUseGDIWidthCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598220,"/size":304,"@id":"MF_CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602296,"/size":172,"@id":"MF_GdiCommentBeginGroupEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334064,"/size":16,"@id":"NtUserSetThreadLayoutHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320912,"/size":16,"@id":"NtUserSetWinEventHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334128,"/size":16,"@id":"NtUserSetWindowCompositionTransition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334592,"/size":16,"@id":"NtUserUpdateWindowInputSinkHints"}

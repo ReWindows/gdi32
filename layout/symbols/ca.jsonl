@@ -1,0 +1,26 @@
+{"/rva":312320,"/size":0,"/vaddr":6442763264,"@id":"#ordinal1014"}
+{"/rva":179912,"/size":0,"/vaddr":6442630856,"@id":"??0otlChainClassRuleSetTable@@QEAA@PEBE0@Z"}
+{"/rva":1269284,"/size":0,"/vaddr":6443720228,"@id":"??_C@_06IAEPOIJG@Tahoma?$AA@"}
+{"/rva":869656,"/size":0,"/vaddr":6443320600,"@id":"??_C@_0BB@HGAIHODG@StartDocPrinterW?$AA@"}
+{"/rva":1269424,"/size":0,"/vaddr":6443720368,"@id":"??_C@_0O@JHKBEODC@Leelawadee?5UI?$AA@"}
+{"/rva":812728,"/size":760,"/vaddr":6443263672,"@id":"?ApplyFeatureToSingleGlyph@@YAJJAEAVotlResourceMgr@@JJJJAEBUotlMetrics@@PEAGPEAJPEAUotlPlacement@@@Z"}
+{"/rva":61760,"/size":0,"/vaddr":6442512704,"@id":"?GetCharClassification@@YAJPEAVIShapingClient@@AEAVCShapingString@@PEAUSHAPING_CHAR_FLAGS@@@Z"}
+{"/rva":871024,"/size":0,"/vaddr":6443321968,"@id":"?ScriptDoubleTags@@3QBUDoubleTag@@B"}
+{"/rva":44400,"/size":0,"/vaddr":6442495344,"@id":"?bCheckRecord@MRDDDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":618656,"/size":96,"/vaddr":6443069600,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":590532,"/size":112,"/vaddr":6443041476,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
+{"/procedure_size":59,"/rva":92768,"/size":59,"/vaddr":6442543712,"@id":"CUspShapingCacheWriterBuffer::`scalar deleting destructor'"}
+{"/rva":319328,"/size":0,"/vaddr":6442770272,"@id":"DdEntry21"}
+{"/rva":533392,"/size":16,"/vaddr":6442984336,"@id":"GdiGetLocalFont"}
+{"/rva":321600,"/size":0,"/vaddr":6442772544,"@id":"NtDCompositionCreateResource"}
+{"/rva":326384,"/size":0,"/vaddr":6442777328,"@id":"NtGdiDoBanding"}
+{"/rva":328320,"/size":0,"/vaddr":6442779264,"@id":"NtGdiHLSurfSetInformation"}
+{"/procedure_size":170,"/rva":87088,"/size":170,"/vaddr":6442538032,"@id":"ShlLoadFont"}
+{"/rva":324864,"/size":16,"/vaddr":6442775808,"@id":"ZwGdiDdDDIPinDirectFlipResources"}
+{"/rva":326592,"/size":16,"/vaddr":6442777536,"@id":"ZwGdiDvpGetVideoPortLine"}
+{"/rva":327472,"/size":16,"/vaddr":6442778416,"@id":"ZwGdiFlattenPath"}
+{"/rva":329024,"/size":16,"/vaddr":6442779968,"@id":"ZwGdiSetColorSpace"}
+{"/rva":329744,"/size":16,"/vaddr":6442780688,"@id":"ZwRIMGetDevicePreparsedDataLockfree"}
+{"/rva":318464,"/size":16,"/vaddr":6442769408,"@id":"ZwUserScrollDC"}
+{"/rva":827984,"/size":0,"/vaddr":6443278928,"@id":"__imp_LoadLibraryExW"}
+{"/rva":828160,"/size":0,"/vaddr":6443279104,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}

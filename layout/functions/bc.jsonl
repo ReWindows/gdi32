@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":189092,"/size":204,"@id":"?AssignGlyphTypes@@YAJPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759208,"/size":272,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20464,"/size":232,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661344,"/size":128,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309296,"/size":96,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325424,"/size":16,"@id":"D3DKMTSetVidPnSourceOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142632,"/size":376,"@id":"InternalTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322096,"/size":16,"@id":"NtDCompositionSetResourceBufferProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331040,"/size":16,"@id":"NtUserGetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332352,"/size":16,"@id":"NtUserInjectKeyboardInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562320,"/size":208,"@id":"RectInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643840,"/size":32,"@id":"ScriptString_pSize"}

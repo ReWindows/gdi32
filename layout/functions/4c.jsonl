@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":26940,"/size":40,"@id":"??ACShapingString@@QEBAKJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179744,"/size":129,"@id":"?AppendElement@@YA_NGGGPEAG0PEAPEAUCacheEntry@@AEAVotlResourceMgr@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195184,"/size":3624,"@id":"?ApplyLookup@@YAJJPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@JGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720496,"/size":608,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483760,"/size":368,"@id":"DdCreateD3DBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327248,"/size":16,"@id":"EngTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513572,"/size":544,"@id":"IcmGetColorSpaceByColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515772,"/size":152,"@id":"IcmGetProfileColorFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326320,"/size":16,"@id":"NtGdiDeleteColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285264,"/size":16,"@id":"QueryFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315584,"/size":332,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723728,"/size":128,"@id":"ag_action_9_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724512,"/size":115,"@id":"ag_track"}

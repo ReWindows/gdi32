@@ -1,0 +1,12 @@
+{"@id":"?EngBreakEnter@@YAXPEAXH@Z","symbol_ids":["?EngBreakEnter@@YAXPEAXH@Z"]}
+{"@id":"?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z","symbol_ids":["?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z"]}
+{"@id":"D3DKMTPresentMultiPlaneOverlay2","symbol_ids":["D3DKMTPresentMultiPlaneOverlay2","NtGdiDdDDIPresentMultiPlaneOverlay2","ZwGdiDdDDIPresentMultiPlaneOverlay2"]}
+{"@id":"DdEntry44","symbol_ids":["DdEntry44","NtGdiDdReleaseDC","ZwGdiDdReleaseDC"]}
+{"@id":"DeleteMetaFile","symbol_ids":["DeleteMetaFile"]}
+{"@id":"EditIchToXY","symbol_ids":["EditIchToXY"]}
+{"@id":"EngCreateBitmap","symbol_ids":["EngCreateBitmap","NtGdiEngCreateBitmap","ZwGdiEngCreateBitmap"]}
+{"@id":"GdiAddFontResourceW","symbol_ids":["GdiAddFontResourceW"]}
+{"@id":"GetCharABCWidthsW","symbol_ids":["GetCharABCWidthsW"]}
+{"@id":"NtUserGetDesktopID","symbol_ids":["NtUserGetDesktopID","ZwUserGetDesktopID"]}
+{"@id":"NtUserSetWindowCompositionAttribute","symbol_ids":["NtUserSetWindowCompositionAttribute","ZwUserSetWindowCompositionAttribute"]}
+{"@id":"ScriptGetFontAlternateGlyphs","symbol_ids":["ScriptGetFontAlternateGlyphs"]}

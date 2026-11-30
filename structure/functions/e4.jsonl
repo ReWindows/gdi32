@@ -1,0 +1,12 @@
+{"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z","symbol_ids":["?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z","ShapingLibraryInternal::EnumScripts"]}
+{"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ","symbol_ids":["?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ","ShapingLibraryInternal::UniversalCluster::HasValidVModPre"]}
+{"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z","symbol_ids":["?NeedsReorder@@YAHPEA_WHPEAH1@Z"]}
+{"@id":"DdEntry14","symbol_ids":["DdEntry14","NtGdiDdColorControl","ZwGdiDdColorControl"]}
+{"@id":"GetTextAlign","symbol_ids":["GetTextAlign"]}
+{"@id":"GetTextExtentPointI","symbol_ids":["GetTextExtentPointI"]}
+{"@id":"IcmTranslateDIB","symbol_ids":["IcmTranslateDIB"]}
+{"@id":"MF_PolyDraw","symbol_ids":["MF_PolyDraw"]}
+{"@id":"NtUserCanBrokerForceForeground","symbol_ids":["NtUserCanBrokerForceForeground","ZwUserCanBrokerForceForeground"]}
+{"@id":"NtUserRegisterTouchPadCapable","symbol_ids":["NtUserRegisterTouchPadCapable","ZwUserRegisterTouchPadCapable"]}
+{"@id":"SetICMProfileW","symbol_ids":["SetICMProfileW"]}
+{"@id":"vSAPCallback","symbol_ids":["vSAPCallback"]}

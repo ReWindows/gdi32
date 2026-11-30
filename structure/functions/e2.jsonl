@@ -1,0 +1,7 @@
+{"@id":"?MapFile@EMFSpoolData@@QEAAHXZ","symbol_ids":["?MapFile@EMFSpoolData@@QEAAHXZ"]}
+{"@id":"D3DKMTOpenAdapterFromGdiDisplayName","symbol_ids":["D3DKMTOpenAdapterFromGdiDisplayName"]}
+{"@id":"D3DKMTSignalSynchronizationObjectFromGpu","symbol_ids":["D3DKMTSignalSynchronizationObjectFromGpu","NtGdiDdDDISignalSynchronizationObjectFromGpu","ZwGdiDdDDISignalSynchronizationObjectFromGpu"]}
+{"@id":"GetCharWidthFloatA","symbol_ids":["GetCharWidthFloatA"]}
+{"@id":"GetPolyFillMode","symbol_ids":["GetPolyFillMode"]}
+{"@id":"NtGdiRemoveFontMemResourceEx","symbol_ids":["NtGdiRemoveFontMemResourceEx","ZwGdiRemoveFontMemResourceEx"]}
+{"@id":"ScriptFreeCache","symbol_ids":["ScriptFreeCache"]}
