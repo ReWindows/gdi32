@@ -1,10 +1,3 @@
-{"/rva":34672,"/size":0,"/vaddr":6442485616,"@id":"DdEntry17"}
-{"/rva":8208,"/size":96,"/vaddr":6442459152,"@id":"GdiGetEntry"}
-{"/rva":30912,"/size":16,"/vaddr":6442481856,"@id":"NtGdiDdDDIPinDirectFlipResources"}
-{"/rva":30944,"/size":16,"/vaddr":6442481888,"@id":"NtGdiDdDDIPresent"}
-{"/rva":129021,"/size":0,"/vaddr":6442579965,"@id":"UspFreeMem"}
-{"/rva":154912,"/size":0,"/vaddr":6442605856,"@id":"__imp_GdiReleaseLocalDC"}
-{"/rva":62792,"/size":0,"/vaddr":6442513736,"@id":"__imp_NtDxgkEndTrackedWorkload"}
-{"/rva":62992,"/size":0,"/vaddr":6442513936,"@id":"__imp_NtDxgkGetProcessList"}
-{"/rva":62440,"/size":0,"/vaddr":6442513384,"@id":"__imp_NtGdiDdDDICheckMonitorPowerState"}
-{"/rva":62120,"/size":0,"/vaddr":6442513064,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":110632,"/size":0,"/vaddr":6442561576,"@id":"__imp_DeleteDC"}
+{"/rva":66536,"/size":0,"/vaddr":6442517480,"@id":"__imp_EventRegister"}
+{"/rva":66304,"/size":0,"/vaddr":6442517248,"@id":"__imp_UnhandledExceptionFilter"}

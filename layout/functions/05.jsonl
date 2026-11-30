@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30528,"/size":16,"@id":"D3DKMTNetDispStopMiracastDisplayDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36848,"/size":12,"@id":"EngCreateDeviceSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43024,"/size":12,"@id":"GetHFONT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45040,"/size":12,"@id":"SelectBrushLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33468,"/size":20,"@id":"__imp_load_CopyMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28252,"/size":20,"@id":"__imp_load_DwmHLSurfGetDirtyRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38300,"/size":20,"@id":"__imp_load_NtGdiFONTOBJ_pQueryGlyphAttrs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47066,"/size":18,"@id":"__imp_load_SetStretchBltModeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46192,"/size":12,"@id":"bMakePathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52372,"/size":268,"@id":"DllMain"}

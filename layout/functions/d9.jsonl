@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29360,"/size":16,"@id":"D3DKMTCreateKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30128,"/size":16,"@id":"D3DKMTGetPresentHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24368,"/size":18,"@id":"__imp_load_CreateCompatibleBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39804,"/size":20,"@id":"__imp_load_GdiEntry16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35420,"/size":20,"@id":"__imp_load_NtGdiDdLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44604,"/size":20,"@id":"__imp_load_RemoveFontResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45308,"/size":20,"@id":"__imp_load_SetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46256,"/size":12,"@id":"gdiPlaySpoolStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62926,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57736,"/size":18,"@id":"__imp_load_CreateCompatibleBitmap"}

@@ -1,7 +1,5 @@
-{"/rva":69232,"/size":0,"/vaddr":6442520176,"@id":"??_C@_1DC@IJIHOACG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAl?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
-{"/rva":34320,"/size":0,"/vaddr":6442485264,"@id":"DdCreateFullscreenSprite"}
-{"/rva":38896,"/size":12,"/vaddr":6442489840,"@id":"GdiConvertBitmap"}
-{"/rva":24128,"/size":0,"/vaddr":6442475072,"@id":"IsGetBkColorPresent"}
-{"/rva":123661,"/size":0,"/vaddr":6442574605,"@id":"LpkTabbedTextOut"}
-{"/rva":45520,"/size":12,"/vaddr":6442496464,"@id":"SetMagicColors"}
-{"/rva":152736,"/size":0,"/vaddr":6442603680,"@id":"__imp_CreateFontIndirectWImpl"}
+{"/rva":72568,"/size":0,"/vaddr":6442523512,"@id":"??_C@_1BO@LJOEAIKB@?$AAS?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAO?$AAr?$AAg?$AAE?$AAx?$AA?$AA@"}
+{"/rva":68040,"/size":0,"/vaddr":6442518984,"@id":"??_C@_1DC@IJIHOACG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAl?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":56112,"/size":0,"/vaddr":6442507056,"@id":"IsGetBkColorPresent"}
+{"/rva":18512,"/size":384,"/vaddr":6442469456,"@id":"SetDIBitsToDevice_Forwarder"}
+{"/procedure_size":34,"/rva":62858,"/size":34,"/vaddr":6442513802,"@id":"__DllMainCRTStartup$filt$1"}

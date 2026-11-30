@@ -1,11 +1,6 @@
-{"/rva":4464,"/size":0,"/vaddr":6442455408,"@id":"CreateBrushIndirect"}
-{"/rva":52976,"/size":112,"/vaddr":6442503920,"@id":"EnumMetaFileStub"}
-{"/rva":40208,"/size":12,"/vaddr":6442491152,"@id":"GdiGetBitmapBitsSize"}
-{"/rva":29808,"/size":16,"/vaddr":6442480752,"@id":"NtGdiDdDDIEnumAdapters2"}
-{"/rva":32048,"/size":16,"/vaddr":6442482992,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
-{"/rva":56720,"/size":0,"/vaddr":6442507664,"@id":"ResizePalette"}
-{"/rva":154120,"/size":0,"/vaddr":6442605064,"@id":"__imp_EnumFontFamiliesW"}
-{"/rva":156304,"/size":0,"/vaddr":6442607248,"@id":"__imp_MoveToExImpl"}
-{"/rva":62600,"/size":0,"/vaddr":6442513544,"@id":"__imp_NtGdiDdDDICreateOverlay"}
-{"/rva":152576,"/size":0,"/vaddr":6442603520,"@id":"__imp_SetPaletteEntries"}
-{"/rva":70256,"/size":0,"/vaddr":6442521200,"@id":"__sz_ext_ms_win_gdi_font_l1_1_3_dll"}
+{"/rva":72992,"/size":0,"/vaddr":6442523936,"@id":"??_C@_1CC@IFOECPJL@?$AAG?$AAe?$AAt?$AAD?$AAI?$AAB?$AAC?$AAo?$AAl?$AAo?$AAr?$AAT?$AAa?$AAb?$AAl?$AAe?$AA?$AA@"}
+{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"CreateBrushIndirect"}
+{"/rva":61508,"/size":84,"/vaddr":6442512452,"@id":"IsDeleteObjectPresent"}
+{"/rva":55944,"/size":0,"/vaddr":6442506888,"@id":"IsGdiFlushPresent"}
+{"/rva":60744,"/size":139,"/vaddr":6442511688,"@id":"__imp_load_EndGdiRendering"}
+{"/rva":68896,"/size":0,"/vaddr":6442519840,"@id":"__sz_ext_ms_win_gdi_font_l1_1_3_dll"}

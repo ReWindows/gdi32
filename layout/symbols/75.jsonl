@@ -1,9 +1,4 @@
-{"/rva":37744,"/size":12,"/vaddr":6442488688,"@id":"NtGdiEngStretchBltROP"}
-{"/rva":45232,"/size":12,"/vaddr":6442496176,"@id":"SetBoundsRect"}
-{"/rva":155232,"/size":0,"/vaddr":6442606176,"@id":"__imp_GetETM"}
-{"/rva":152872,"/size":0,"/vaddr":6442603816,"@id":"__imp_NtGdiBRUSHOBJ_pvAllocRbrush"}
-{"/rva":155760,"/size":0,"/vaddr":6442606704,"@id":"__imp_NtGdiSTROBJ_bEnum"}
-{"/rva":37212,"/size":20,"/vaddr":6442488156,"@id":"__imp_load_EngGetCurrentCodePage"}
-{"/rva":27540,"/size":18,"/vaddr":6442478484,"@id":"__imp_load_SetMetaFileBitsEx"}
-{"/rva":69968,"/size":0,"/vaddr":6442520912,"@id":"__sz_ext_ms_win_gdi_font_l1_1_0_dll"}
-{"/rva":25190,"/size":0,"/vaddr":6442476134,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_1_dll"}
+{"/rva":76032,"/size":0,"/vaddr":6442526976,"@id":"??_C@_1BK@ELKGLJJH@?$AAD?$AAe?$AAl?$AAe?$AAt?$AAe?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AA?$AA@"}
+{"/rva":60127,"/size":18,"/vaddr":6442511071,"@id":"__imp_load_SetMetaFileBitsEx"}
+{"/rva":68800,"/size":0,"/vaddr":6442519744,"@id":"__sz_ext_ms_win_gdi_font_l1_1_0_dll"}
+{"/rva":58295,"/size":0,"/vaddr":6442509239,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_1_dll"}
