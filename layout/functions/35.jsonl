@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347808,"/size":16,"@id":"NtUserGetMenuIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350272,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545360,"/size":16,"@id":"PtVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725408,"/size":88,"@id":"ag_ra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725472,"/size":88,"@id":"ag_ra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531712,"/size":32,"@id":"bDIBSectionSelected"}

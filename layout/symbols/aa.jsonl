@@ -1,7 +1,7 @@
 {"/rva":874296,"/size":0,"/vaddr":6443325240,"@id":"??_C@_0BI@NLOFHKKJ@SplDriverUnloadComplete?$AA@"}
-{"/rva":807372,"/size":620,"/vaddr":6443258316,"@id":"?ConvertGlyphsToUnicode@ShapingLibraryInternal@@YAHQEAUARABIC_SHAPEStructtag@1@PEBGKPEA_WPEAGPEAKPEAHK@Z"}
+{"/rva":807436,"/size":620,"/vaddr":6443258380,"@id":"?ConvertGlyphsToUnicode@ShapingLibraryInternal@@YAHQEAUARABIC_SHAPEStructtag@1@PEBGKPEA_WPEAGPEAKPEAHK@Z"}
 {"/rva":17608,"/size":64,"/vaddr":6442468552,"@id":"?CopySyllableIntoCharBuffer@UniversalEngineShaper@@IEAAXAEAVCShapingString@@GGPEAK@Z"}
-{"/rva":815024,"/size":164,"/vaddr":6443265968,"@id":"?LookupRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKH@Z"}
+{"/rva":815088,"/size":164,"/vaddr":6443266032,"@id":"?LookupRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKH@Z"}
 {"/rva":16260,"/size":0,"/vaddr":6442467204,"@id":"?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z"}
 {"/rva":205360,"/size":5344,"/vaddr":6442656304,"@id":"?apply@otlChainingLookup@@QEAAJJPEAVotlList@@0AEAVotlResourceMgr@@GGJGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":325600,"/size":64,"/vaddr":6442776544,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

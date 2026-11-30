@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":810848,"/size":192,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626368,"/size":48,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810912,"/size":192,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626432,"/size":48,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341072,"/size":16,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341952,"/size":16,"@id":"D3DKMTUpdateGpuVirtualAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562464,"/size":144,"@id":"EngQueryLocalTime"}

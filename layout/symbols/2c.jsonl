@@ -1,5 +1,5 @@
 {"/rva":18112,"/size":0,"/vaddr":6442469056,"@id":"?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
-{"/rva":756844,"/size":304,"/vaddr":6443207788,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":756908,"/size":304,"/vaddr":6443207852,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/rva":614960,"/size":64,"/vaddr":6443065904,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":615116,"/size":164,"/vaddr":6443066060,"@id":"?bInit@MRCREATEPALETTE@@QEAAHPEAXKG@Z"}
 {"/rva":471104,"/size":144,"/vaddr":6442922048,"@id":"DdRenderMoComp"}
@@ -15,7 +15,7 @@
 {"/rva":347440,"/size":0,"/vaddr":6442798384,"@id":"NtUserGetCurrentInputMessageSource"}
 {"/rva":337248,"/size":0,"/vaddr":6442788192,"@id":"NtUserUnhookWinEvent"}
 {"/rva":527248,"/size":588,"/vaddr":6442978192,"@id":"RecordCommonBitBlt"}
-{"/rva":644240,"/size":32,"/vaddr":6443095184,"@id":"ScriptString_pLogAttr"}
+{"/rva":644304,"/size":32,"/vaddr":6443095248,"@id":"ScriptString_pLogAttr"}
 {"/rva":114160,"/size":304,"/vaddr":6442565104,"@id":"SetViewportOrgEx"}
 {"/rva":562704,"/size":12,"/vaddr":6443013648,"@id":"XLATEOBJ_piVector"}
 {"/rva":338032,"/size":16,"/vaddr":6442788976,"@id":"ZwDCompositionEnableDDASupport"}

@@ -12,7 +12,7 @@
 {"/rva":346144,"/size":16,"/vaddr":6442797088,"@id":"ZwSetCompositionSurfaceBufferCompositionMode"}
 {"/rva":333712,"/size":16,"/vaddr":6442784656,"@id":"ZwUserCallHwndParamLock"}
 {"/rva":335264,"/size":16,"/vaddr":6442786208,"@id":"ZwUserFillWindow"}
-{"/rva":1446028,"/size":0,"/vaddr":6443896972,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":1446548,"/size":0,"/vaddr":6443897492,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":1446044,"/size":0,"/vaddr":6443896988,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":1446564,"/size":0,"/vaddr":6443897508,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":554892,"/size":132,"/vaddr":6443005836,"@id":"bAddUFIandWriteSpool"}
 {"/rva":1458632,"/size":0,"/vaddr":6443909576,"@id":"gbLpk"}

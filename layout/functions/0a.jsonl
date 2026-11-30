@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":300728,"/size":88,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578696,"/size":152,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611696,"/size":144,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823172,"/size":172,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823236,"/size":172,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340480,"/size":16,"@id":"D3DKMTGetMultisampleMethodList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341424,"/size":16,"@id":"D3DKMTReclaimAllocations2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607044,"/size":204,"@id":"MF_SetPixelV"}

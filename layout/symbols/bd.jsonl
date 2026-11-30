@@ -1,4 +1,4 @@
-{"/rva":829088,"/size":144,"/vaddr":6443280032,"@id":"?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z"}
+{"/rva":829152,"/size":144,"/vaddr":6443280096,"@id":"?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z"}
 {"/rva":179956,"/size":44,"/vaddr":6442630900,"@id":"?GetOtlPlaceCharCount@ShapingLibraryInternal@@YAGGPEBUSHAPING_GLYPHPROP@@@Z"}
 {"/rva":60424,"/size":0,"/vaddr":6442511368,"@id":"?Refresh@otlEnablesCache@@AEAAXAEBVotlFeatureTable@@GPEAG1@Z"}
 {"/rva":260256,"/size":0,"/vaddr":6442711200,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
@@ -23,5 +23,5 @@
 {"/rva":346784,"/size":16,"/vaddr":6442797728,"@id":"ZwUserDeferWindowPosAndBand"}
 {"/rva":346928,"/size":16,"/vaddr":6442797872,"@id":"ZwUserDisplayConfigGetDeviceInfo"}
 {"/rva":349152,"/size":16,"/vaddr":6442800096,"@id":"ZwUserOpenThreadDesktop"}
-{"/rva":1446288,"/size":0,"/vaddr":6443897232,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":1446304,"/size":0,"/vaddr":6443897248,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":292552,"/size":40,"/vaddr":6442743496,"@id":"cchCutOffStrLen"}

@@ -21,6 +21,6 @@
 {"/rva":345936,"/size":16,"/vaddr":6442796880,"@id":"ZwQueryCompositionInputQueueAndTransform"}
 {"/rva":337408,"/size":16,"/vaddr":6442788352,"@id":"ZwUserCountClipboardFormats"}
 {"/rva":347328,"/size":16,"/vaddr":6442798272,"@id":"ZwUserGetAutoRotationState"}
-{"/rva":1446448,"/size":0,"/vaddr":6443897392,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
+{"/rva":1446464,"/size":0,"/vaddr":6443897408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
 {"/rva":832160,"/size":0,"/vaddr":6443283104,"@id":"__imp_IsValidLocale"}
 {"/rva":832808,"/size":0,"/vaddr":6443283752,"@id":"__imp_NtSecureConnectPort"}

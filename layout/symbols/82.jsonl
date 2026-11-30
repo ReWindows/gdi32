@@ -10,7 +10,7 @@
 {"/rva":342560,"/size":0,"/vaddr":6442793504,"@id":"DdEntry51"}
 {"/rva":339536,"/size":0,"/vaddr":6442790480,"@id":"DdEntry8"}
 {"/rva":293120,"/size":32,"/vaddr":6442744064,"@id":"DwmQueryCompositionId"}
-{"/rva":628000,"/size":260,"/vaddr":6443078944,"@id":"GetBrushBits"}
+{"/rva":628064,"/size":260,"/vaddr":6443079008,"@id":"GetBrushBits"}
 {"/rva":336864,"/size":0,"/vaddr":6442787808,"@id":"NtGdiCreateHalftonePalette"}
 {"/rva":336192,"/size":0,"/vaddr":6442787136,"@id":"NtGdiDdCreateSurfaceObject"}
 {"/rva":342672,"/size":0,"/vaddr":6442793616,"@id":"NtGdiDestroyOPMProtectedOutput"}

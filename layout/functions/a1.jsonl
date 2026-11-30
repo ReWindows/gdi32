@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":281760,"/size":288,"@id":"?Layout@@YAHPEAUSCRIPT_LAYOUT@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101888,"/size":587,"@id":"?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614368,"/size":128,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627532,"/size":124,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627596,"/size":124,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340448,"/size":16,"@id":"D3DKMTGetDeviceState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470928,"/size":48,"@id":"DdGetScanLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479104,"/size":64,"@id":"GetFontFileData"}

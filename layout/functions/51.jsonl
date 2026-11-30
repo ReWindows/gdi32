@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":93528,"/size":124,"@id":"?BuildOtlCache@@YAJPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637624,"/size":136,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637688,"/size":136,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325040,"/size":80,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146448,"/size":194,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318272,"/size":204,"@id":"CreateTempSpoolFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336192,"/size":16,"@id":"DdEntry19"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638352,"/size":204,"@id":"GdiArtificialDecrementDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638416,"/size":204,"@id":"GdiArtificialDecrementDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325664,"/size":304,"@id":"GdiDeleteSpoolFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463100,"/size":868,"@id":"GetTextExtentPointAInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344320,"/size":16,"@id":"NtGdiGetMonitorID"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":350896,"/size":16,"@id":"NtUserUpdatePerUserSystemParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145568,"/size":880,"@id":"RestoreDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58704,"/size":368,"@id":"SetViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722208,"/size":151,"@id":"ag_action_11_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722272,"/size":151,"@id":"ag_action_11_proc"}

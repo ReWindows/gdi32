@@ -15,6 +15,6 @@
 {"/rva":342192,"/size":16,"/vaddr":6442793136,"@id":"ZwGdiDdGetAvailDriverMemory"}
 {"/rva":344512,"/size":16,"/vaddr":6442795456,"@id":"ZwGdiGetStats"}
 {"/rva":346960,"/size":16,"/vaddr":6442797904,"@id":"ZwUserDoSoundConnect"}
-{"/rva":1446488,"/size":0,"/vaddr":6443897432,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
+{"/rva":1446504,"/size":0,"/vaddr":6443897448,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
 {"/rva":832936,"/size":0,"/vaddr":6443283880,"@id":"__imp_NtVdmControl"}
 {"/rva":333012,"/size":28,"/vaddr":6442783956,"@id":"memset"}

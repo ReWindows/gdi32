@@ -16,7 +16,7 @@
 {"/rva":336848,"/size":0,"/vaddr":6442787792,"@id":"NtUserAttachThreadInput"}
 {"/rva":333728,"/size":0,"/vaddr":6442784672,"@id":"NtUserVkKeyScanEx"}
 {"/rva":337504,"/size":16,"/vaddr":6442788448,"@id":"ZwUserPaintDesktop"}
-{"/rva":1446468,"/size":0,"/vaddr":6443897412,"@id":"__IMPORT_DESCRIPTOR_USER32"}
+{"/rva":1446484,"/size":0,"/vaddr":6443897428,"@id":"__IMPORT_DESCRIPTOR_USER32"}
 {"/rva":80112,"/size":364,"/vaddr":6442531056,"@id":"bGetCharWidthW"}
 {"/rva":1458232,"/size":0,"/vaddr":6443909176,"@id":"fpGetColorDirectoryW"}
 {"/rva":1455212,"/size":0,"/vaddr":6443906156,"@id":"g_iUseFontLinking"}

@@ -1,5 +1,5 @@
 {"/rva":839976,"/size":0,"/vaddr":6443290920,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
-{"/rva":730992,"/size":320,"/vaddr":6443181936,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":731056,"/size":320,"/vaddr":6443182000,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/rva":123280,"/size":0,"/vaddr":6442574224,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":615328,"/size":448,"/vaddr":6443066272,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":300816,"/size":128,"/vaddr":6442751760,"@id":"D3DKMTUnregisterTrimNotification"}
@@ -19,7 +19,7 @@
 {"/rva":347424,"/size":16,"/vaddr":6442798368,"@id":"ZwUserGetComboBoxInfo"}
 {"/rva":348304,"/size":16,"/vaddr":6442799248,"@id":"ZwUserGetWindowCompositionAttribute"}
 {"/rva":350544,"/size":16,"/vaddr":6442801488,"@id":"ZwUserShowSystemCursor"}
-{"/rva":1446188,"/size":0,"/vaddr":6443897132,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":1446204,"/size":0,"/vaddr":6443897148,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":833160,"/size":0,"/vaddr":6443284104,"@id":"__imp_NtQueryValueKey"}
 {"/rva":833104,"/size":0,"/vaddr":6443284048,"@id":"__imp_RtlUnicodeToMultiByteN"}
 {"/rva":831520,"/size":0,"/vaddr":6443282464,"@id":"__imp_SendMessageA"}

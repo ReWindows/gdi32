@@ -1,6 +1,6 @@
 {"/rva":453368,"/size":0,"/vaddr":6442904312,"@id":"??1?$MemoryBuffer@K@@QEAA@XZ"}
 {"/rva":1358560,"/size":0,"/vaddr":6443809504,"@id":"??_C@_1BA@MKONEDAA@?$AAM?$AAa?$AAr?$AAl?$AAe?$AAt?$AAt?$AA?$AA@"}
-{"/rva":797352,"/size":2212,"/vaddr":6443248296,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@@Z"}
+{"/rva":797416,"/size":2212,"/vaddr":6443248360,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@@Z"}
 {"/rva":79300,"/size":0,"/vaddr":6442530244,"@id":"?Init@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":86908,"/size":160,"/vaddr":6442537852,"@id":"?IsDifferentFace@@YAHAEBUFACEMETRICS@@0@Z"}
 {"/rva":318780,"/size":36,"/vaddr":6442769724,"@id":"?bIsPublicComment@MRGDICOMMENT@@QEAAHXZ"}
@@ -13,7 +13,7 @@
 {"/rva":343120,"/size":0,"/vaddr":6442794064,"@id":"NtGdiEngAlphaBlend"}
 {"/rva":343440,"/size":0,"/vaddr":6442794384,"@id":"NtGdiEngMarkBandingSurface"}
 {"/rva":349824,"/size":0,"/vaddr":6442800768,"@id":"NtUserSetAutoRotation"}
-{"/rva":638556,"/size":264,"/vaddr":6443089500,"@id":"QueryColorProfileEx"}
+{"/rva":638620,"/size":264,"/vaddr":6443089564,"@id":"QueryColorProfileEx"}
 {"/rva":286576,"/size":192,"/vaddr":6442737520,"@id":"SetMapMode"}
 {"/procedure_size":30,"/rva":351455,"/size":30,"/vaddr":6442802399,"@id":"UMPDDrvEnableDriver$fin$0"}
 {"/rva":341936,"/size":16,"/vaddr":6442792880,"@id":"ZwGdiDdDDIUnpinDirectFlipResources"}

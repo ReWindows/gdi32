@@ -8,6 +8,6 @@
 {"/rva":337888,"/size":16,"/vaddr":6442788832,"@id":"ZwDCompositionCreateConnection"}
 {"/rva":335072,"/size":16,"/vaddr":6442786016,"@id":"ZwGdiDdBlt"}
 {"/rva":348144,"/size":16,"/vaddr":6442799088,"@id":"ZwUserGetRawInputDeviceInfo"}
-{"/rva":1446348,"/size":0,"/vaddr":6443897292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
+{"/rva":1446364,"/size":0,"/vaddr":6443897308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
 {"/rva":832024,"/size":0,"/vaddr":6443282968,"@id":"__imp_GlobalLock"}
 {"/rva":831752,"/size":0,"/vaddr":6443282696,"@id":"__imp_SetLastError"}
