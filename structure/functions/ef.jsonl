@@ -1,5 +1,2 @@
-{"@id":"FlattenPath","symbol_ids":["FlattenPath"]}
-{"@id":"GetCharABCWidthsFloatW","symbol_ids":["GetCharABCWidthsFloatW"]}
-{"@id":"SetWinMetaFileBits","symbol_ids":["SetWinMetaFileBits"]}
 {"@id":"__imp_load_EnumFontFamiliesExW","symbol_ids":["__imp_load_EnumFontFamiliesExW"]}
-{"@id":"__imp_load_SetROP2","symbol_ids":["__imp_load_SetROP2"]}
+{"@id":"__imp_load_SetMetaRgn","symbol_ids":["__imp_load_SetMetaRgn"]}
