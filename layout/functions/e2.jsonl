@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":592564,"/size":72,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592756,"/size":72,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95072,"/size":128,"@id":"D3DKMTOpenAdapterFromGdiDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348592,"/size":32,"@id":"D3DKMTSignalSynchronizationObjectFromGpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490960,"/size":32,"@id":"GetCharWidthFloatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543952,"/size":96,"@id":"GetPolyFillMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339760,"/size":32,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349344,"/size":32,"@id":"D3DKMTSignalSynchronizationObjectFromGpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491152,"/size":32,"@id":"GetCharWidthFloatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544144,"/size":96,"@id":"GetPolyFillMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340512,"/size":32,"@id":"NtGdiRemoveFontMemResourceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76688,"/size":108,"@id":"ScriptFreeCache"}

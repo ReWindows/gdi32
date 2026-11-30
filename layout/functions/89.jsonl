@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":167776,"/size":88,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167888,"/size":88,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83116,"/size":133,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625968,"/size":112,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344592,"/size":32,"@id":"D3DKMTCheckSharedResourceAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364816,"/size":32,"@id":"NtUserSetCoreWindowPartner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626160,"/size":112,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345344,"/size":32,"@id":"D3DKMTCheckSharedResourceAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365568,"/size":32,"@id":"NtUserSetCoreWindowPartner"}
