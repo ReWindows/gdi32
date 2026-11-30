@@ -1,3 +1,9 @@
-{"@id":"GetDIBColorTable#1","symbol_ids":["GetDIBColorTable"]}
-{"@id":"PlgBlt#1","symbol_ids":["PlgBlt"]}
+{"@id":"D3DKMTCheckOcclusion","symbol_ids":["D3DKMTCheckOcclusion","NtGdiDdDDICheckOcclusion"]}
+{"@id":"EngFreeModule","symbol_ids":["EngFreeModule"]}
+{"@id":"NtGdiDeleteObjectApp","symbol_ids":["NtGdiDeleteObjectApp"]}
+{"@id":"NtGdiFrameRgn","symbol_ids":["NtGdiFrameRgn"]}
 {"@id":"__imp_load_GetKerningPairsW","symbol_ids":["__imp_load_GetKerningPairsW"]}
+{"@id":"__imp_load_GetLogColorSpaceA","symbol_ids":["__imp_load_GetLogColorSpaceA"]}
+{"@id":"__imp_load_NtGdiEngLineTo","symbol_ids":["__imp_load_NtGdiEngLineTo"]}
+{"@id":"__imp_load_NtGdiEngPlgBlt","symbol_ids":["__imp_load_NtGdiEngPlgBlt"]}
+{"@id":"__imp_load_NtGdiSetPixel","symbol_ids":["__imp_load_NtGdiSetPixel"]}

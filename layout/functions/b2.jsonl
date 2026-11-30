@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23888,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_clipping_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30704,"/size":16,"@id":"D3DKMTUpdateOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67968,"/size":160,"@id":"D3DKMTWaitForSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31216,"/size":16,"@id":"NtGdiEqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59632,"/size":16,"@id":"NtGdiSetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47024,"/size":32,"@id":"__imp_load_GetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48896,"/size":32,"@id":"__imp_load_NamedEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49664,"/size":32,"@id":"__imp_load_NtGdiChangeGhostFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27952,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_clipping_l1_1_0_dll"}

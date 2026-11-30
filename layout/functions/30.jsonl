@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17456,"/size":80,"@id":"SetTextAlign"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26080,"/size":32,"@id":"__imp_load_GetObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17776,"/size":64,"@id":"GetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12896,"/size":80,"@id":"SetTextAlign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45200,"/size":32,"@id":"__imp_load_GdiStartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20720,"/size":32,"@id":"__imp_load_GetObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6192,"/size":128,"@id":"iRectRelation"}

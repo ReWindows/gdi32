@@ -1,3 +1,7 @@
-{"@id":"CreateDCW","symbol_ids":["CreateDCW","CreateDCW_Forwarder"]}
-{"@id":"EnumFontFamiliesExW#1","symbol_ids":["EnumFontFamiliesExW"]}
+{"@id":"CreateDCW","symbol_ids":["CreateDCW"]}
+{"@id":"D3DKMTGetCachedHybridQueryValue","symbol_ids":["D3DKMTGetCachedHybridQueryValue","NtGdiDdDDIGetCachedHybridQueryValue"]}
+{"@id":"GdiQueryFonts","symbol_ids":["GdiQueryFonts","NtGdiQueryFonts"]}
+{"@id":"NtGdiGetCurrentDpiInfo","symbol_ids":["NtGdiGetCurrentDpiInfo"]}
+{"@id":"__imp_load_NtGdiGetEmbUFI","symbol_ids":["__imp_load_NtGdiGetEmbUFI"]}
 {"@id":"__imp_load_SetMapMode","symbol_ids":["__imp_load_SetMapMode"]}
+{"@id":"hGetPEBHandle","symbol_ids":["hGetPEBHandle"]}

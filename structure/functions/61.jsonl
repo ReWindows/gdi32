@@ -1,3 +1,9 @@
-{"@id":"GetFontFileInfo#1","symbol_ids":["GetFontFileInfo"]}
-{"@id":"SaveDC#1","symbol_ids":["SaveDC"]}
-{"@id":"__imp_load_OffsetRgn","symbol_ids":["__imp_load_OffsetRgn"]}
+{"@id":"D3DKMTDestroySynchronizationObject","symbol_ids":["D3DKMTDestroySynchronizationObject","NtGdiDdDDIDestroySynchronizationObject"]}
+{"@id":"D3DKMTOpenResourceFromNtHandle","symbol_ids":["D3DKMTOpenResourceFromNtHandle","NtGdiDdDDIOpenResourceFromNtHandle"]}
+{"@id":"GdiDescribePixelFormat","symbol_ids":["GdiDescribePixelFormat"]}
+{"@id":"MaskBlt","symbol_ids":["MaskBlt"]}
+{"@id":"__imp_load_CopyEnhMetaFileW","symbol_ids":["__imp_load_CopyEnhMetaFileW"]}
+{"@id":"__imp_load_DeviceCapabilitiesExA","symbol_ids":["__imp_load_DeviceCapabilitiesExA"]}
+{"@id":"__imp_load_GetICMProfileA","symbol_ids":["__imp_load_GetICMProfileA"]}
+{"@id":"__imp_load_GetNearestColor","symbol_ids":["__imp_load_GetNearestColor"]}
+{"@id":"__imp_load_NtGdiD3dValidateTextureStageState","symbol_ids":["__imp_load_NtGdiD3dValidateTextureStageState"]}

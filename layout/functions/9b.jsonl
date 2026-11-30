@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29648,"/size":32,"@id":"__imp_load_CreateFontIndirectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35472,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28288,"/size":16,"@id":"CreateOPMProtectedOutputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30736,"/size":16,"@id":"D3DKMTWaitForSynchronizationObject2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53296,"/size":16,"@id":"NtGdiGetAndSetDCDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53344,"/size":16,"@id":"NtGdiGetAppClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25248,"/size":32,"@id":"__imp_load_CreateFontIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47936,"/size":32,"@id":"__imp_load_GetStringBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32144,"/size":32,"@id":"__imp_load_NtGdiBRUSHOBJ_hGetColorTransform"}

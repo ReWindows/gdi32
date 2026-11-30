@@ -1,4 +1,10 @@
-{"/rva":34256,"/size":0,"/vaddr":6442485200,"@id":"IsBeginGdiRenderingPresent"}
-{"/rva":36432,"/size":0,"/vaddr":6442487376,"@id":"IsCreateRectRgnPresent"}
-{"/procedure_size":34,"/rva":37228,"/size":34,"/vaddr":6442488172,"@id":"__DllMainCRTStartup$filt$2"}
-{"/rva":27152,"/size":32,"/vaddr":6442478096,"@id":"__imp_load_GetBkColor"}
+{"/rva":34528,"/size":0,"/vaddr":6442485472,"@id":"DdEntry0"}
+{"/rva":45280,"/size":16,"/vaddr":6442496224,"@id":"GdiStartPageEMF"}
+{"/rva":31232,"/size":16,"/vaddr":6442482176,"@id":"NtGdiExtCreateRegion"}
+{"/rva":57904,"/size":0,"/vaddr":6442508848,"@id":"NtGdiSTROBJ_bEnum"}
+{"/rva":23008,"/size":32,"/vaddr":6442473952,"@id":"__imp_load_GetBkColor"}
+{"/rva":50912,"/size":32,"/vaddr":6442501856,"@id":"__imp_load_NtGdiCreateSessionMappedDIBSection"}
+{"/rva":61808,"/size":32,"/vaddr":6442512752,"@id":"__imp_load_ScaleViewportExtEx"}
+{"/rva":62384,"/size":32,"/vaddr":6442513328,"@id":"__imp_load_SetColorAdjustment"}
+{"/rva":63632,"/size":32,"/vaddr":6442514576,"@id":"__imp_load_UnloadNetworkFonts"}
+{"/rva":190240,"/size":0,"/vaddr":6442641184,"@id":"semDxTrimNotification"}
