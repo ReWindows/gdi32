@@ -9,3 +9,4 @@
 {"@id":"IsValidEnhMetaRecord","symbol_ids":["IsValidEnhMetaRecord"]}
 {"@id":"LpkPresent","symbol_ids":["LpkPresent"]}
 {"@id":"PolyPolyline","symbol_ids":["PolyPolyline"]}
+{"@id":"ULongMult","symbol_ids":["ULongMult"]}

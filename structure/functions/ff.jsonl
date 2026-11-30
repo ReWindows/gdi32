@@ -10,6 +10,7 @@
 {"@id":"MF_AnyBitBlt","symbol_ids":["MF_AnyBitBlt"]}
 {"@id":"NtUserSendInput","symbol_ids":["NtUserSendInput","ZwUserSendInput"]}
 {"@id":"NtUserSetFocus","symbol_ids":["NtUserSetFocus","ZwUserSetFocus"]}
+{"@id":"ULongLongMult","symbol_ids":["ULongLongMult"]}
 {"@id":"UMPDFreeMemory","symbol_ids":["UMPDFreeMemory"]}
 {"@id":"ag_action_2_proc","symbol_ids":["ag_action_2_proc"]}
 {"@id":"bAddPrinterHandle","symbol_ids":["bAddPrinterHandle"]}
