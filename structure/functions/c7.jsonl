@@ -9,6 +9,7 @@
 {"@id":"GdiSetBatchLimit","symbol_ids":["GdiSetBatchLimit"]}
 {"@id":"GetEUDCTimeStamp","symbol_ids":["GetEUDCTimeStamp"]}
 {"@id":"GetNearestPaletteIndex","symbol_ids":["GetNearestPaletteIndex"]}
+{"@id":"GetSizeOfColorTable","symbol_ids":["GetSizeOfColorTable"]}
 {"@id":"GetSystemPaletteEntries","symbol_ids":["GetSystemPaletteEntries"]}
 {"@id":"IcmGetDefaultCamp","symbol_ids":["IcmGetDefaultCamp"]}
 {"@id":"MF_SetDD","symbol_ids":["MF_SetDD"]}

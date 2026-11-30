@@ -9,4 +9,5 @@
 {"@id":"NtDCompositionGetFrameLegacyTokens","symbol_ids":["NtDCompositionGetFrameLegacyTokens","ZwDCompositionGetFrameLegacyTokens"]}
 {"@id":"NtDuplicateCompositionInputSink","symbol_ids":["NtDuplicateCompositionInputSink","ZwDuplicateCompositionInputSink"]}
 {"@id":"NtUserNotifyWinEvent","symbol_ids":["NtUserNotifyWinEvent","ZwUserNotifyWinEvent"]}
+{"@id":"UShortMult","symbol_ids":["UShortMult"]}
 {"@id":"vDeleteLOCALFONT","symbol_ids":["vDeleteLOCALFONT"]}
