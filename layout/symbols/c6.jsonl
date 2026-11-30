@@ -1,3 +1,8 @@
-{"/rva":70784,"/size":0,"/vaddr":6442521728,"@id":"??_C@_1BM@MIJKGICL@?$AAG?$AAe?$AAt?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
-{"/rva":50720,"/size":240,"/vaddr":6442501664,"@id":"PtInRegion_Forwarder"}
-{"/rva":59209,"/size":12,"/vaddr":6442510153,"@id":"__imp_load_CreateEnhMetaFileW"}
+{"/rva":28720,"/size":0,"/vaddr":6442479664,"@id":"ConfigureOPMProtectedOutput"}
+{"/rva":18784,"/size":16,"/vaddr":6442469728,"@id":"LpkGetEditControl"}
+{"/rva":33104,"/size":6,"/vaddr":6442484048,"@id":"NtGdiCreateBitmapFromDxSurface"}
+{"/rva":59360,"/size":0,"/vaddr":6442510304,"@id":"__imp_NtGdiDdDDIRemoveSurfaceFromSwapChain"}
+{"/rva":26499,"/size":29,"/vaddr":6442477443,"@id":"__imp_load_CreateEnhMetaFileW"}
+{"/rva":28166,"/size":26,"/vaddr":6442479110,"@id":"__imp_load_DwmHLSurfSetSignalOnDirty"}
+{"/rva":37238,"/size":26,"/vaddr":6442488182,"@id":"__imp_load_EngReleaseSemaphore"}
+{"/rva":33910,"/size":26,"/vaddr":6442484854,"@id":"__imp_load_NtGdiDdDestroyFullscreenSprite"}

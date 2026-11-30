@@ -1,4 +1,9 @@
-{"/rva":27936,"/size":0,"/vaddr":6442478880,"@id":"EnumFontFamiliesExA"}
-{"/rva":38160,"/size":0,"/vaddr":6442489104,"@id":"EnumFontsW"}
-{"/rva":57304,"/size":0,"/vaddr":6442508248,"@id":"IsGetTextAlignPresent"}
-{"/rva":103240,"/size":0,"/vaddr":6442554184,"@id":"__dllonexit_data"}
+{"/rva":36752,"/size":6,"/vaddr":6442487696,"@id":"EngFindResource"}
+{"/rva":51536,"/size":0,"/vaddr":6442502480,"@id":"EnumFontFamiliesExA"}
+{"/rva":25232,"/size":6,"/vaddr":6442476176,"@id":"EnumFontsW"}
+{"/rva":41808,"/size":6,"/vaddr":6442492752,"@id":"GetDeviceGammaRamp"}
+{"/rva":45576,"/size":0,"/vaddr":6442496520,"@id":"IsGetFontDataImplPresent"}
+{"/rva":26120,"/size":0,"/vaddr":6442477064,"@id":"IsGetTextAlignPresent"}
+{"/rva":34992,"/size":6,"/vaddr":6442485936,"@id":"NtGdiDdGetScanLine"}
+{"/rva":37296,"/size":6,"/vaddr":6442488240,"@id":"NtGdiEngStretchBlt"}
+{"/rva":40118,"/size":26,"/vaddr":6442491062,"@id":"__imp_load_GdiIsMetaPrintDC"}

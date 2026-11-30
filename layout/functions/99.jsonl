@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":58282,"/size":12,"@id":"__imp_load_CreateFontW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56722,"/size":12,"@id":"__imp_load_GdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11952,"/size":32,"@id":"#ordinal1004"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32374,"/size":26,"@id":"__imp_load_AnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25007,"/size":33,"@id":"__imp_load_CreateFontW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23718,"/size":26,"@id":"__imp_load_GdiTransparentBlt"}

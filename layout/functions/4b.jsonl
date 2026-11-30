@@ -1,2 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47888,"/size":256,"@id":"FillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57921,"/size":12,"@id":"__imp_load_CreateFontIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30544,"/size":16,"@id":"D3DKMTOutputDuplGetFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":16,"@id":"D3DKMTRender"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37136,"/size":6,"@id":"EngPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52032,"/size":32,"@id":"FillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46194,"/size":12,"@id":"__imp_load_Arc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32790,"/size":26,"@id":"__imp_load_ClearBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42998,"/size":26,"@id":"__imp_load_GetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44118,"/size":26,"@id":"__imp_load_NtGdiScaleValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45954,"/size":12,"@id":"__imp_load_RemoveFontResourceWImpl"}

@@ -1,1 +1,5 @@
-{"@id":"__imp_load_DeleteDC","symbol_ids":["__imp_load_DeleteDC"]}
+{"@id":"D3DKMTGetMultisampleMethodList","symbol_ids":["D3DKMTGetMultisampleMethodList","NtGdiDdDDIGetMultisampleMethodList"]}
+{"@id":"D3DKMTReclaimAllocations2","symbol_ids":["D3DKMTReclaimAllocations2","NtGdiDdDDIReclaimAllocations2"]}
+{"@id":"NtGdiSetMagicColors","symbol_ids":["NtGdiSetMagicColors","SetMagicColors"]}
+{"@id":"__imp_load_DwmGetSurfaceData","symbol_ids":["__imp_load_DwmGetSurfaceData"]}
+{"@id":"__imp_load_NtGdiEngStretchBlt","symbol_ids":["__imp_load_NtGdiEngStretchBlt"]}

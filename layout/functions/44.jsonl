@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":33232,"/size":6,"@id":"CreateDCExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29712,"/size":16,"@id":"D3DKMTGetAllocationPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31008,"/size":16,"@id":"D3DKMTReleaseProcessVidPnSourceOwners"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36560,"/size":6,"@id":"EngDeletePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39344,"/size":6,"@id":"GdiEntry4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36758,"/size":26,"@id":"__imp_load_EngFreeModule"}

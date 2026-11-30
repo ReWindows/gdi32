@@ -1,2 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40640,"/size":240,"@id":"GetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54158,"/size":133,"@id":"__imp_load_ExcludeClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30816,"/size":16,"@id":"D3DKMTQueryProtectedSessionInfoFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30912,"/size":16,"@id":"D3DKMTQueryVidPnExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31616,"/size":16,"@id":"D3DKMTUnOrderedPresentSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34576,"/size":6,"@id":"DdEntry26"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35824,"/size":6,"@id":"DdQueryVisRgnUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52896,"/size":80,"@id":"GetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24376,"/size":80,"@id":"IsCreateDIBitmapPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28447,"/size":33,"@id":"__imp_load_ExcludeClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44822,"/size":26,"@id":"__imp_load_SetRelAbs"}

@@ -1,4 +1,8 @@
-{"/rva":20144,"/size":0,"/vaddr":6442471088,"@id":"StretchDIBits"}
-{"/rva":4256,"/size":128,"/vaddr":6442455200,"@id":"_TlgEnableCallback"}
-{"/rva":110976,"/size":0,"/vaddr":6442561920,"@id":"__imp_CreateSolidBrush"}
-{"/rva":56818,"/size":12,"/vaddr":6442507762,"@id":"__imp_load_CreateDIBPatternBrushPt"}
+{"/rva":34704,"/size":0,"/vaddr":6442485648,"@id":"DdEntry3"}
+{"/rva":34832,"/size":6,"/vaddr":6442485776,"@id":"NtGdiDdGetFlipStatus"}
+{"/rva":13120,"/size":224,"/vaddr":6442464064,"@id":"StretchDIBits"}
+{"/rva":147680,"/size":0,"/vaddr":6442598624,"@id":"__imp_CreateSolidBrush"}
+{"/rva":152080,"/size":0,"/vaddr":6442603024,"@id":"__imp_EscapeImpl"}
+{"/rva":150416,"/size":0,"/vaddr":6442601360,"@id":"__imp_GdiEntry14"}
+{"/rva":23199,"/size":33,"/vaddr":6442474143,"@id":"__imp_load_CreateDIBPatternBrushPt"}
+{"/rva":43414,"/size":26,"/vaddr":6442494358,"@id":"__imp_load_NtGdiPATHOBJ_vEnumStart"}

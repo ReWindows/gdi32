@@ -1,7 +1,6 @@
-{"/rva":75072,"/size":0,"/vaddr":6442526016,"@id":"??_C@_1CE@HPFHOIII@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAB?$AAi?$AAt?$AAs?$AAE?$AAx?$AA?$AA@"}
-{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"GetFontLanguageInfo"}
-{"/rva":54476,"/size":78,"/vaddr":6442505420,"@id":"IsCreateICWPresent"}
-{"/rva":60564,"/size":0,"/vaddr":6442511508,"@id":"IsSetPolyFillModePresent"}
-{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"Polygon_Stub"}
-{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"SetColorSpace_Stub"}
-{"/rva":20800,"/size":0,"/vaddr":6442471744,"@id":"SwapBuffers"}
+{"/rva":42032,"/size":6,"/vaddr":6442492976,"@id":"GetFontLanguageInfo"}
+{"/rva":31456,"/size":16,"/vaddr":6442482400,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/rva":36944,"/size":6,"/vaddr":6442487888,"@id":"NtGdiEngLineTo"}
+{"/rva":120817,"/size":0,"/vaddr":6442571761,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":24288,"/size":8,"/vaddr":6442475232,"@id":"SwapBuffers"}
+{"/rva":152608,"/size":0,"/vaddr":6442603552,"@id":"__imp_DwmHLsurfSetUpdatedId"}

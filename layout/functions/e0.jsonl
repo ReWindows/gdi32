@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55804,"/size":80,"@id":"IsCreateBitmapIndirectPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25952,"/size":256,"@id":"SetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28192,"/size":6,"@id":"#ordinal1000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30352,"/size":16,"@id":"D3DKMTOpenAdapterFromLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39760,"/size":6,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24456,"/size":78,"@id":"IsCreateBitmapIndirectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24096,"/size":6,"@id":"SetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44054,"/size":26,"@id":"__imp_load_NtGdiSTROBJ_vEnumStart"}

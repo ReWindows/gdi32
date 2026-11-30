@@ -1,3 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4656,"/size":256,"@id":"GetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37904,"/size":256,"@id":"GetFontUnicodeRanges"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55295,"/size":133,"@id":"__imp_load_EnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":16,"@id":"D3DKMTDispMgrSourceOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36720,"/size":6,"@id":"EngFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38032,"/size":6,"@id":"FONTOBJ_pxoGetXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12944,"/size":80,"@id":"GetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42096,"/size":6,"@id":"GetFontUnicodeRanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46242,"/size":12,"@id":"__imp_load_CreatePenIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37046,"/size":26,"@id":"__imp_load_EngMultiByteToUnicodeN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22101,"/size":27,"@id":"__imp_load_EnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38422,"/size":26,"@id":"__imp_load_GdiConvertAndCheckDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38614,"/size":26,"@id":"__imp_load_GdiConvertFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32662,"/size":26,"@id":"__imp_load_NtGdiCLIPOBJ_ppoGetPath"}

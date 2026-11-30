@@ -1,4 +1,9 @@
-{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"GetGlyphOutlineA_Stub"}
-{"/rva":59556,"/size":0,"/vaddr":6442510500,"@id":"IsBeginGdiRenderingPresent"}
-{"/rva":60564,"/size":0,"/vaddr":6442511508,"@id":"IsCreateRectRgnPresent"}
-{"/rva":57118,"/size":12,"/vaddr":6442508062,"@id":"__imp_load_GetBkColor"}
+{"/rva":33968,"/size":0,"/vaddr":6442484912,"@id":"DdEntry0"}
+{"/rva":40912,"/size":6,"/vaddr":6442491856,"@id":"GdiStartPageEMF"}
+{"/rva":31280,"/size":16,"/vaddr":6442482224,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
+{"/rva":43952,"/size":0,"/vaddr":6442494896,"@id":"NtGdiSTROBJ_bEnum"}
+{"/rva":24630,"/size":12,"/vaddr":6442475574,"@id":"__imp_load_GetBkColor"}
+{"/rva":44150,"/size":26,"/vaddr":6442495094,"@id":"__imp_load_ScaleViewportExtEx"}
+{"/rva":44470,"/size":26,"/vaddr":6442495414,"@id":"__imp_load_SetColorAdjustment"}
+{"/rva":45046,"/size":26,"/vaddr":6442495990,"@id":"__imp_load_UnloadNetworkFonts"}
+{"/rva":141184,"/size":0,"/vaddr":6442592128,"@id":"semDxTrimNotification"}

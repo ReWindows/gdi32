@@ -1,4 +1,11 @@
-{"/rva":10864,"/size":0,"/vaddr":6442461808,"@id":"GetLayout"}
-{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsGetWorldTransformPresent"}
-{"/rva":60963,"/size":12,"/vaddr":6442511907,"@id":"__imp_load_ExtCreateRegion"}
-{"/rva":53626,"/size":6,"/vaddr":6442504570,"@id":"_initterm"}
+{"/rva":22480,"/size":6,"/vaddr":6442473424,"@id":"GetLayout"}
+{"/rva":28816,"/size":16,"/vaddr":6442479760,"@id":"NtGdiDdDDIAcquireSwapChain"}
+{"/rva":29808,"/size":16,"/vaddr":6442480752,"@id":"NtGdiDdDDIGetDisplayModeList"}
+{"/rva":31936,"/size":16,"/vaddr":6442482880,"@id":"NtGdiGetCertificateSize"}
+{"/rva":140936,"/size":0,"/vaddr":6442591880,"@id":"__hmod__ext_ms_win_gdi_internal_desktop_l1_1_1_dll"}
+{"/rva":152040,"/size":0,"/vaddr":6442602984,"@id":"__imp_CreateDCAImpl"}
+{"/rva":151312,"/size":0,"/vaddr":6442602256,"@id":"__imp_GetStretchBltMode"}
+{"/rva":58568,"/size":0,"/vaddr":6442509512,"@id":"__imp_NtGdiDdDDIDestroyOutputDupl"}
+{"/rva":58640,"/size":0,"/vaddr":6442509584,"@id":"__imp_NtGdiDdDDIEnumAdapters2"}
+{"/rva":59032,"/size":0,"/vaddr":6442509976,"@id":"__imp_NtGdiDdDDIOpenKeyedMutex2"}
+{"/rva":32598,"/size":26,"/vaddr":6442483542,"@id":"__imp_load_NtGdiCLIPOBJ_bEnum"}

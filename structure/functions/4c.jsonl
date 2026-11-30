@@ -1,3 +1,6 @@
-{"@id":"_TlgWrite","symbol_ids":["_TlgWrite"]}
+{"@id":"EngTransparentBlt","symbol_ids":["EngTransparentBlt","NtGdiEngTransparentBlt"]}
+{"@id":"GdiPlayDCScript","symbol_ids":["GdiPlayDCScript"]}
+{"@id":"QueryFontAssocStatus","symbol_ids":["QueryFontAssocStatus"]}
 {"@id":"__imp_load_GetWindowOrgEx","symbol_ids":["__imp_load_GetWindowOrgEx"]}
+{"@id":"__imp_load_SetMiterLimitImpl","symbol_ids":["__imp_load_SetMiterLimitImpl"]}
 {"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}

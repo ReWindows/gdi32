@@ -1,2 +1,7 @@
-{"@id":"IsBeginGdiRenderingPresent","symbol_ids":["IsBeginGdiRenderingPresent","IsCreateBitmapFromDxSurface2Present","IsEndGdiRenderingPresent"]}
+{"@id":"DdEntry0","symbol_ids":["DdEntry0","NtGdiDxgGenericThunk"]}
+{"@id":"GdiStartPageEMF","symbol_ids":["GdiStartPageEMF"]}
+{"@id":"NtGdiSTROBJ_bEnum","symbol_ids":["NtGdiSTROBJ_bEnum","STROBJ_bEnum"]}
 {"@id":"__imp_load_GetBkColor","symbol_ids":["__imp_load_GetBkColor"]}
+{"@id":"__imp_load_ScaleViewportExtEx","symbol_ids":["__imp_load_ScaleViewportExtEx"]}
+{"@id":"__imp_load_SetColorAdjustment","symbol_ids":["__imp_load_SetColorAdjustment"]}
+{"@id":"__imp_load_UnloadNetworkFonts","symbol_ids":["__imp_load_UnloadNetworkFonts"]}

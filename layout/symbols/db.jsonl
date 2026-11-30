@@ -1,2 +1,11 @@
-{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsChoosePixelFormatPresent"}
-{"/rva":59507,"/size":12,"/vaddr":6442510451,"@id":"__imp_load_EndPath"}
+{"/rva":33456,"/size":6,"/vaddr":6442484400,"@id":"CreateDiscardableBitmap"}
+{"/rva":19120,"/size":64,"/vaddr":6442470064,"@id":"CreatePatternBrushStub"}
+{"/rva":33648,"/size":6,"/vaddr":6442484592,"@id":"CreateScalableFontResourceA"}
+{"/rva":35056,"/size":0,"/vaddr":6442486000,"@id":"DdEntry4"}
+{"/rva":35408,"/size":0,"/vaddr":6442486352,"@id":"DdEntry5"}
+{"/rva":38192,"/size":6,"/vaddr":6442489136,"@id":"FontIsLinked"}
+{"/rva":31952,"/size":0,"/vaddr":6442482896,"@id":"GetCertificateSizeByHandle"}
+{"/rva":29936,"/size":16,"/vaddr":6442480880,"@id":"NtGdiDdDDIGetProcessDeviceLostSupport"}
+{"/rva":43504,"/size":6,"/vaddr":6442494448,"@id":"PATHOBJ_vGetBounds"}
+{"/rva":151952,"/size":0,"/vaddr":6442602896,"@id":"__imp_NtGdiXLATEOBJ_iXlate"}
+{"/rva":42070,"/size":26,"/vaddr":6442493014,"@id":"__imp_load_NtGdiGetFontUnicodeRanges"}

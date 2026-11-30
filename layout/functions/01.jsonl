@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57034,"/size":12,"@id":"__imp_load_SetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29264,"/size":16,"@id":"D3DKMTCreateProtectedSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34608,"/size":6,"@id":"DdEntry27"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34614,"/size":26,"@id":"__imp_load_NtGdiDdGetAvailDriverMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35798,"/size":26,"@id":"__imp_load_NtGdiDdQueryVisRgnUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33942,"/size":26,"@id":"__imp_load_NtGdiDxgGenericThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43670,"/size":26,"@id":"__imp_load_PolyTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24102,"/size":26,"@id":"__imp_load_SetDIBColorTable"}

@@ -1,5 +1,8 @@
-{"/rva":35936,"/size":0,"/vaddr":6442486880,"@id":"CreateFontW"}
-{"/rva":60644,"/size":0,"/vaddr":6442511588,"@id":"IsGetRandomRgnPresent"}
-{"/rva":25696,"/size":256,"/vaddr":6442476640,"@id":"OffsetWindowOrgEx_Forwarder"}
-{"/rva":7648,"/size":256,"/vaddr":6442458592,"@id":"SetDCBrushColor_Forwarder"}
-{"/rva":88144,"/size":0,"/vaddr":6442539088,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":25040,"/size":6,"/vaddr":6442475984,"@id":"CreateFontW"}
+{"/rva":14144,"/size":80,"/vaddr":6442465088,"@id":"GetViewportOrgExStub"}
+{"/rva":35696,"/size":6,"/vaddr":6442486640,"@id":"NtGdiDdAddAttachedSurface"}
+{"/rva":30352,"/size":16,"/vaddr":6442481296,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
+{"/rva":150528,"/size":0,"/vaddr":6442601472,"@id":"__imp_GdiGetBitmapBitsSize"}
+{"/rva":45726,"/size":12,"/vaddr":6442496670,"@id":"__imp_load_CreateScalableFontResourceWImpl"}
+{"/rva":38390,"/size":26,"/vaddr":6442489334,"@id":"__imp_load_GdiConsoleTextOut"}
+{"/rva":71000,"/size":0,"/vaddr":6442521944,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLN"}

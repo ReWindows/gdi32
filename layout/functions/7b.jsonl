@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57022,"/size":12,"@id":"__imp_load_GetBkMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29600,"/size":16,"@id":"D3DKMTEnumAdapters2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38672,"/size":6,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39408,"/size":6,"@id":"GdiEntry6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42544,"/size":6,"@id":"GetNumberOfPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44560,"/size":6,"@id":"SetDCDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36246,"/size":26,"@id":"__imp_load_EngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23750,"/size":26,"@id":"__imp_load_GetBkMode"}

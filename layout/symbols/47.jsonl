@@ -1,3 +1,12 @@
-{"/rva":39152,"/size":240,"/vaddr":6442490096,"@id":"CreateMetaFileA_Forwarder"}
-{"/rva":57384,"/size":0,"/vaddr":6442508328,"@id":"IsGetOutlineTextMetricsWPresent"}
-{"/rva":57106,"/size":12,"/vaddr":6442508050,"@id":"__imp_load_BitBlt"}
+{"/rva":35344,"/size":0,"/vaddr":6442486288,"@id":"DdEntry48"}
+{"/rva":52176,"/size":0,"/vaddr":6442503120,"@id":"GdiComment"}
+{"/rva":30976,"/size":16,"/vaddr":6442481920,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
+{"/rva":31600,"/size":16,"/vaddr":6442482544,"@id":"NtGdiDdDDITrimProcessCommitment"}
+{"/rva":45136,"/size":6,"/vaddr":6442496080,"@id":"UpdateICMRegKeyW"}
+{"/rva":150240,"/size":0,"/vaddr":6442601184,"@id":"__imp_GdiConvertBitmap"}
+{"/rva":151448,"/size":0,"/vaddr":6442602392,"@id":"__imp_NamedEscape"}
+{"/rva":148800,"/size":0,"/vaddr":6442599744,"@id":"__imp_NtGdiCLIPOBJ_bEnum"}
+{"/rva":58840,"/size":0,"/vaddr":6442509784,"@id":"__imp_NtGdiDdDDIGetRuntimeData"}
+{"/rva":24534,"/size":12,"/vaddr":6442475478,"@id":"__imp_load_BitBlt"}
+{"/rva":38486,"/size":26,"/vaddr":6442489430,"@id":"__imp_load_GdiConvertBitmapV5"}
+{"/rva":41494,"/size":26,"/vaddr":6442492438,"@id":"__imp_load_GetCharWidthFloatW"}

@@ -1,2 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27456,"/size":240,"@id":"CreateFontIndirectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59950,"/size":133,"@id":"__imp_load_ExtEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49680,"/size":160,"@id":"Arc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50464,"/size":64,"@id":"CreateFontIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28768,"/size":16,"@id":"D3DKMTAbandonSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29776,"/size":16,"@id":"D3DKMTGetDWMVerticalBlankEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30256,"/size":16,"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35088,"/size":6,"@id":"DdEntry40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39536,"/size":6,"@id":"GdiFixUpHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43728,"/size":6,"@id":"PolyTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41782,"/size":26,"@id":"__imp_load_GetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42262,"/size":26,"@id":"__imp_load_GetICMProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37494,"/size":26,"@id":"__imp_load_NtGdiEngUnlockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43734,"/size":26,"@id":"__imp_load_PtVisible"}
