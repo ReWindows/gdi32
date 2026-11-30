@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51920,"/size":12,"@id":"GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59856,"/size":80,"@id":"GetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30320,"/size":80,"@id":"SelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44124,"/size":20,"@id":"__imp_load_CreateFontIndirectExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54983,"/size":18,"@id":"__imp_load_ExtTextOutAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21312,"/size":272,"@id":"SelectClipPath"}

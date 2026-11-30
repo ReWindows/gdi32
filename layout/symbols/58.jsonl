@@ -1,11 +1,3 @@
-{"/rva":115389,"/size":0,"/vaddr":6442566333,"@id":"D3DKMTDestroyHwQueue"}
-{"/rva":33120,"/size":64,"/vaddr":6442484064,"@id":"EndDoc"}
-{"/rva":56560,"/size":12,"/vaddr":6442507504,"@id":"Feature_Servicing_LockHandleCache_TVS__private_IsEnabledFallback"}
-{"/rva":45552,"/size":12,"/vaddr":6442496496,"@id":"NtGdiD3dValidateTextureStageState"}
-{"/rva":153304,"/size":0,"/vaddr":6442604248,"@id":"__hmod__ext_ms_win_gdi_edgegdi_l1_1_0_dll"}
-{"/rva":162968,"/size":0,"/vaddr":6442613912,"@id":"__imp_GetCharacterPlacementW"}
-{"/rva":161400,"/size":0,"/vaddr":6442612344,"@id":"__imp_NtGdiDdCreateMoComp"}
-{"/rva":161440,"/size":0,"/vaddr":6442612384,"@id":"__imp_NtGdiDdDestroyMoComp"}
-{"/rva":48380,"/size":20,"/vaddr":6442499324,"@id":"__imp_load_GdiDeleteLocalDC"}
-{"/rva":50172,"/size":20,"/vaddr":6442501116,"@id":"__imp_load_GdiQueryTable"}
-{"/rva":51964,"/size":20,"/vaddr":6442502908,"@id":"__imp_load_GetMetaFileA"}
+{"/rva":80784,"/size":0,"/vaddr":6442531728,"@id":"??_C@_1BC@JONDGFGD@?$AAP?$AAo?$AAl?$AAy?$AAl?$AAi?$AAn?$AAe@"}
+{"/rva":65248,"/size":0,"/vaddr":6442516192,"@id":"EndDoc"}
+{"/rva":30496,"/size":272,"/vaddr":6442481440,"@id":"LPtoDP_Forwarder"}

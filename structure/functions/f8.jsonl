@@ -1,8 +1,1 @@
-{"@id":"CancelDC","symbol_ids":["CancelDC"]}
-{"@id":"GditPopCallerInfo","symbol_ids":["GditPopCallerInfo"]}
-{"@id":"NtGdiPATHOBJ_vGetBounds","symbol_ids":["NtGdiPATHOBJ_vGetBounds","PATHOBJ_vGetBounds"]}
-{"@id":"__imp_load_CreateHatchBrush","symbol_ids":["__imp_load_CreateHatchBrush"]}
-{"@id":"__imp_load_FloodFill","symbol_ids":["__imp_load_FloodFill"]}
-{"@id":"__imp_load_GetEnhMetaFileDescriptionW","symbol_ids":["__imp_load_GetEnhMetaFileDescriptionW"]}
-{"@id":"__imp_load_WidenPath","symbol_ids":["__imp_load_WidenPath"]}
-{"@id":"__imp_load_bInitSystemAndFontsDirectoriesW","symbol_ids":["__imp_load_bInitSystemAndFontsDirectoriesW"]}
+{"@id":"__imp_load_EndPage","symbol_ids":["__imp_load_EndPage"]}

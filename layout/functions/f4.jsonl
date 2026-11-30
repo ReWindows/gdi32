@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34272,"/size":16,"@id":"DDCCIGetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51888,"/size":12,"@id":"GetLogColorSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53360,"/size":12,"@id":"SetBitmapDimensionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20640,"/size":192,"@id":"StretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49404,"/size":20,"@id":"__imp_load_GdiGetDevmodeForPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58792,"/size":144,"@id":"wil_details_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38352,"/size":400,"@id":"StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10566,"/size":18,"@id":"__imp_load_GetFontData"}
