@@ -1,8 +1,2 @@
-{"@id":"CreateFontIndirectExA","symbol_ids":["CreateFontIndirectExA"]}
-{"@id":"GdiCreateLocalEnhMetaFile","symbol_ids":["GdiCreateLocalEnhMetaFile"]}
-{"@id":"GetICMProfileW","symbol_ids":["GetICMProfileW"]}
-{"@id":"GetTextExtentExPointA","symbol_ids":["GetTextExtentExPointA","GetTextExtentExPointAStub"]}
-{"@id":"NtGdiDvpAcquireNotification","symbol_ids":["NtGdiDvpAcquireNotification"]}
-{"@id":"__imp_load_GdiDrawStream","symbol_ids":["__imp_load_GdiDrawStream"]}
+{"@id":"CreateRectRgn#1","symbol_ids":["CreateRectRgn"]}
 {"@id":"__imp_load_GetTextExtentExPointW","symbol_ids":["__imp_load_GetTextExtentExPointW"]}
-{"@id":"__imp_load_NtGdiDdDestroySurface","symbol_ids":["__imp_load_NtGdiDdDestroySurface"]}
