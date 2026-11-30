@@ -1,6 +1,7 @@
 {"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z","symbol_ids":["?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"]}
 {"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z","symbol_ids":["?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"]}
 {"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z","symbol_ids":["?UnmapFile@EMFSpoolData@@QEAAXH@Z"]}
+{"@id":"?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKK@Z","symbol_ids":["?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKK@Z"]}
 {"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z","symbol_ids":["?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"IcmSelectExtPen","symbol_ids":["IcmSelectExtPen"]}
 {"@id":"NtGdiCreateClientObj","symbol_ids":["NtGdiCreateClientObj","ZwGdiCreateClientObj"]}

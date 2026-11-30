@@ -13,5 +13,4 @@
 {"@id":"NtUserCheckWindowThreadDesktop","symbol_ids":["NtUserCheckWindowThreadDesktop","ZwUserCheckWindowThreadDesktop"]}
 {"@id":"NtUserGetClassName","symbol_ids":["NtUserGetClassName","ZwUserGetClassName"]}
 {"@id":"NtUserSetMenuDefaultItem","symbol_ids":["NtUserSetMenuDefaultItem","ZwUserSetMenuDefaultItem"]}
-{"@id":"ULongAdd","symbol_ids":["ULongAdd"]}
 {"@id":"bInitSubsetterFunctionPointer","symbol_ids":["bInitSubsetterFunctionPointer"]}
