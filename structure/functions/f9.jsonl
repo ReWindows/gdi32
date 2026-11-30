@@ -1,5 +1,2 @@
-{"@id":"GetCertificateSize","symbol_ids":["GetCertificateSize","NtGdiGetCertificateSize"]}
-{"@id":"SetPixelV","symbol_ids":["SetPixelV"]}
 {"@id":"__imp_load_CreateBitmap","symbol_ids":["__imp_load_CreateBitmap"]}
-{"@id":"__imp_load_DeleteFont","symbol_ids":["__imp_load_DeleteFont"]}
 {"@id":"_guard_xfg_dispatch_icall_nop","symbol_ids":["_guard_xfg_dispatch_icall_nop"]}

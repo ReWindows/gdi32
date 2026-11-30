@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42144,"/size":12,"@id":"#ordinal1001"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48624,"/size":12,"@id":"GdiDrawStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48912,"/size":12,"@id":"GdiEntry16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50928,"/size":12,"@id":"GetCharABCWidthsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39216,"/size":12,"@id":"GetFontFileInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30800,"/size":96,"@id":"GetOutlineTextMetricsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52368,"/size":12,"@id":"GetTextFaceAliasW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15072,"/size":560,"@id":"SetRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48188,"/size":20,"@id":"__imp_load_GdiCreateLocalMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44320,"/size":304,"@id":"GetFontFileInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46336,"/size":272,"@id":"GetOutlineTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64960,"/size":288,"@id":"SetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13761,"/size":18,"@id":"__imp_load_SelectClipRgn"}
