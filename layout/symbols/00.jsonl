@@ -1,7 +1,7 @@
-{"/rva":35936,"/size":0,"/vaddr":6442486880,"@id":"DdEntry3"}
-{"/rva":36064,"/size":12,"/vaddr":6442487008,"@id":"NtGdiDdGetFlipStatus"}
-{"/rva":16592,"/size":224,"/vaddr":6442467536,"@id":"StretchDIBits"}
-{"/rva":164080,"/size":0,"/vaddr":6442615024,"@id":"__imp_CreateSolidBrush"}
-{"/rva":167864,"/size":0,"/vaddr":6442618808,"@id":"__imp_EscapeImpl"}
-{"/rva":166432,"/size":0,"/vaddr":6442617376,"@id":"__imp_GdiEntry14"}
-{"/rva":27573,"/size":27,"/vaddr":6442478517,"@id":"__imp_load_CreateDIBPatternBrushPt"}
+{"/rva":35808,"/size":0,"/vaddr":6442486752,"@id":"DdEntry3"}
+{"/rva":35936,"/size":12,"/vaddr":6442486880,"@id":"NtGdiDdGetFlipStatus"}
+{"/rva":16384,"/size":224,"/vaddr":6442467328,"@id":"StretchDIBits"}
+{"/rva":155888,"/size":0,"/vaddr":6442606832,"@id":"__imp_CreateSolidBrush"}
+{"/rva":159584,"/size":0,"/vaddr":6442610528,"@id":"__imp_EscapeImpl"}
+{"/rva":158192,"/size":0,"/vaddr":6442609136,"@id":"__imp_GdiEntry14"}
+{"/rva":27445,"/size":27,"/vaddr":6442478389,"@id":"__imp_load_CreateDIBPatternBrushPt"}

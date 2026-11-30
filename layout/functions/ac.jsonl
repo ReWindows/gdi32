@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24928,"/size":16,"@id":"CLIPOBJ_cEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31152,"/size":133,"@id":"CreateEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36396,"/size":20,"@id":"__imp_load_NtGdiDdReenableDirectDrawObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23760,"/size":112,"@id":"bDeleteLDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24704,"/size":16,"@id":"CLIPOBJ_cEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31024,"/size":133,"@id":"CreateEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36268,"/size":20,"@id":"__imp_load_NtGdiDdReenableDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23536,"/size":112,"@id":"bDeleteLDC"}

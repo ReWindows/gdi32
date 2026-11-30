@@ -3,5 +3,4 @@
 {"@id":"UpdateICMRegKeyW","symbol_ids":["UpdateICMRegKeyW"]}
 {"@id":"__imp_load_BitBlt","symbol_ids":["__imp_load_BitBlt"]}
 {"@id":"__imp_load_GdiConvertBitmapV5","symbol_ids":["__imp_load_GdiConvertBitmapV5"]}
-{"@id":"__imp_load_GditPushCallerInfo","symbol_ids":["__imp_load_GditPushCallerInfo"]}
 {"@id":"__imp_load_GetCharWidthFloatW","symbol_ids":["__imp_load_GetCharWidthFloatW"]}

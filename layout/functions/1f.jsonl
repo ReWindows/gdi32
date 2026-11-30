@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33760,"/size":133,"@id":"AbortPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36512,"/size":12,"@id":"DdEntry46"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46524,"/size":128,"@id":"Feature_Servicing_gdi_leak_tracking__private_IsEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21232,"/size":96,"@id":"GetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32444,"/size":139,"@id":"__imp_load_StartDocA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33632,"/size":133,"@id":"AbortPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36384,"/size":12,"@id":"DdEntry46"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21088,"/size":96,"@id":"GetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32316,"/size":139,"@id":"__imp_load_StartDocA"}

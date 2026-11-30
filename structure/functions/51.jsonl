@@ -6,6 +6,5 @@
 {"@id":"SetViewportExtEx","symbol_ids":["SetViewportExtEx","SetViewportExtExStub"]}
 {"@id":"__imp_load_CheckColorsInGamut","symbol_ids":["__imp_load_CheckColorsInGamut"]}
 {"@id":"__imp_load_DwmHLsurfSetUpdatedId","symbol_ids":["__imp_load_DwmHLsurfSetUpdatedId"]}
-{"@id":"__imp_load_GditPopCallerInfo","symbol_ids":["__imp_load_GditPopCallerInfo"]}
 {"@id":"__imp_load_NtGdiDdDestroyD3DBuffer","symbol_ids":["__imp_load_NtGdiDdDestroyD3DBuffer"]}
 {"@id":"__imp_load_NtGdiDdGetDC","symbol_ids":["__imp_load_NtGdiDdGetDC"]}

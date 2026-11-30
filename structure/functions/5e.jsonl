@@ -1,2 +1,2 @@
-{"@id":"EngCreateDeviceBitmap","symbol_ids":["EngCreateDeviceBitmap"]}
+{"@id":"EngCreateDeviceBitmap","symbol_ids":["EngCreateDeviceBitmap","NtGdiEngCreateDeviceBitmap"]}
 {"@id":"EnumEnhMetaFile","symbol_ids":["EnumEnhMetaFile","EnumEnhMetaFileStub"]}
