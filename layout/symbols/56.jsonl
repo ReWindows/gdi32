@@ -1,8 +1,7 @@
-{"/rva":23360,"/size":6,"/vaddr":6442474304,"@id":"GdiTransparentBlt"}
-{"/rva":45400,"/size":0,"/vaddr":6442496344,"@id":"IsEnumEnhMetaFilePresent"}
-{"/rva":43152,"/size":6,"/vaddr":6442494096,"@id":"MirrorRgn"}
-{"/rva":124780,"/size":0,"/vaddr":6442575724,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
-{"/rva":149944,"/size":0,"/vaddr":6442600888,"@id":"__imp_EngReleaseSemaphore"}
-{"/rva":147520,"/size":0,"/vaddr":6442598464,"@id":"__imp_GetCurrentObject"}
-{"/rva":24450,"/size":12,"/vaddr":6442475394,"@id":"__imp_load_SetViewportExtEx"}
-{"/rva":46704,"/size":1600,"/vaddr":6442497648,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"CreateBrushIndirect_Stub"}
+{"/rva":24816,"/size":0,"/vaddr":6442475760,"@id":"GdiTransparentBlt"}
+{"/rva":99652,"/size":0,"/vaddr":6442550596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":110712,"/size":0,"/vaddr":6442561656,"@id":"__imp_GetCurrentObject"}
+{"/rva":112216,"/size":0,"/vaddr":6442563160,"@id":"__imp_SetRectRgn"}
+{"/rva":56758,"/size":12,"/vaddr":6442507702,"@id":"__imp_load_SetViewportExtEx"}
+{"/rva":61488,"/size":2,"/vaddr":6442512432,"@id":"_guard_dispatch_icall_nop"}

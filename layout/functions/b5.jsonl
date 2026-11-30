@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29952,"/size":16,"@id":"D3DKMTOpenAdapterFromDeviceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25456,"/size":6,"@id":"SetTextCharacterExtra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22102,"/size":26,"@id":"__imp_load_GetObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36182,"/size":26,"@id":"__imp_load_NtGdiEngCreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37648,"/size":256,"@id":"SetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55452,"/size":12,"@id":"__imp_load_GetObjectW"}

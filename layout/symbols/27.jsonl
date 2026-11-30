@@ -1,7 +1,7 @@
-{"/rva":51872,"/size":160,"/vaddr":6442502816,"@id":"ExtTextOutA"}
-{"/rva":30784,"/size":16,"/vaddr":6442481728,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
-{"/rva":54784,"/size":112,"/vaddr":6442505728,"@id":"PolyPolygonStub"}
-{"/rva":147736,"/size":0,"/vaddr":6442598680,"@id":"__imp_CreateCompatibleBitmap"}
-{"/rva":148976,"/size":0,"/vaddr":6442599920,"@id":"__imp_StartDocWImpl"}
-{"/rva":22975,"/size":33,"/vaddr":6442473919,"@id":"__imp_load_GdiAlphaBlend"}
-{"/rva":44758,"/size":26,"/vaddr":6442495702,"@id":"__imp_load_SetSystemPaletteUse"}
+{"/rva":71112,"/size":0,"/vaddr":6442522056,"@id":"??_C@_1BE@EIGOMFJJ@?$AAG?$AAe?$AAt?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt?$AA?$AA@"}
+{"/rva":70168,"/size":0,"/vaddr":6442521112,"@id":"??_C@_1CA@BNCNBPMG@?$AAE?$AAx?$AAc?$AAl?$AAu?$AAd?$AAe?$AAC?$AAl?$AAi?$AAp?$AAR?$AAe?$AAc?$AAt?$AA?$AA@"}
+{"/rva":72448,"/size":0,"/vaddr":6442523392,"@id":"??_C@_1O@PNEPGJO@?$AAD?$AAP?$AAt?$AAo?$AAL?$AAP?$AA?$AA@"}
+{"/rva":35040,"/size":0,"/vaddr":6442485984,"@id":"ExtTextOutA"}
+{"/rva":41120,"/size":256,"/vaddr":6442492064,"@id":"SetMetaFileBitsEx_Forwarder"}
+{"/rva":110920,"/size":0,"/vaddr":6442561864,"@id":"__imp_CreateCompatibleBitmap"}
+{"/rva":56986,"/size":12,"/vaddr":6442507930,"@id":"__imp_load_GdiAlphaBlend"}

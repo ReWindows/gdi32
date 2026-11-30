@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29472,"/size":16,"@id":"D3DKMTGetMultisampleMethodList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30624,"/size":16,"@id":"D3DKMTReclaimAllocations2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44656,"/size":6,"@id":"NtGdiSetMagicColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27654,"/size":26,"@id":"__imp_load_DwmGetSurfaceData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37014,"/size":26,"@id":"__imp_load_NtGdiEngStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61490,"/size":34,"@id":"__DllMainCRTStartup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54687,"/size":133,"@id":"__imp_load_DeleteDC"}

@@ -1,7 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50240,"/size":224,"@id":"CreateFontA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35056,"/size":6,"@id":"DdEntry47"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35536,"/size":6,"@id":"DdNotifyFullscreenSpriteUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39216,"/size":6,"@id":"GdiEntry3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44560,"/size":6,"@id":"SetICMProfileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35382,"/size":26,"@id":"__imp_load_NtGdiDdGetDriverState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46398,"/size":12,"@id":"__imp_load_RemoveFontResourceA"}

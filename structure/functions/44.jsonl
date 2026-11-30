@@ -1,6 +1,0 @@
-{"@id":"CreateDCExW","symbol_ids":["CreateDCExW"]}
-{"@id":"D3DKMTGetAllocationPriority","symbol_ids":["D3DKMTGetAllocationPriority","NtGdiDdDDIGetAllocationPriority"]}
-{"@id":"D3DKMTReleaseProcessVidPnSourceOwners","symbol_ids":["D3DKMTReleaseProcessVidPnSourceOwners","NtGdiDdDDIReleaseProcessVidPnSourceOwners"]}
-{"@id":"EngDeletePalette","symbol_ids":["EngDeletePalette","NtGdiEngDeletePalette"]}
-{"@id":"GdiEntry4","symbol_ids":["GdiEntry4"]}
-{"@id":"__imp_load_EngFreeModule","symbol_ids":["__imp_load_EngFreeModule"]}
