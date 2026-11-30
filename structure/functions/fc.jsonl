@@ -1,4 +1,9 @@
-{"@id":"CreatePolygonRgn","symbol_ids":["CreatePolygonRgn","CreatePolygonRgn_Forwarder"]}
-{"@id":"IsCombineRgnPresent","symbol_ids":["IsCombineRgnPresent","IsCreatePolygonRgnPresent","IsCreateRectRgnIndirectPresent","IsCreateRectRgnPresent","IsEqualRgnPresent","IsExtCreateRegionPresent","IsFillRgnPresent","IsGetRegionDataPresent","IsGetRgnBoxPresent","IsIntersectClipRectPresent","IsOffsetRgnPresent","IsRectInRegionPresent","IsSelectClipRgnPresent","IsSetMetaRgnPresent","IsSetPolyFillModePresent","IsSetRectRgnPresent"]}
+{"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"]}
+{"@id":"CreatePolygonRgn","symbol_ids":["CreatePolygonRgn"]}
+{"@id":"ExtCreatePen","symbol_ids":["ExtCreatePen"]}
+{"@id":"__imp_load_EngDeleteSemaphore","symbol_ids":["__imp_load_EngDeleteSemaphore"]}
 {"@id":"__imp_load_GetDCBrushColor","symbol_ids":["__imp_load_GetDCBrushColor"]}
-{"@id":"__imp_load_GetRandomRgn","symbol_ids":["__imp_load_GetRandomRgn"]}
+{"@id":"__imp_load_NtGdiDdColorControl","symbol_ids":["__imp_load_NtGdiDdColorControl"]}
+{"@id":"__imp_load_NtGdiDdCreateD3DBuffer","symbol_ids":["__imp_load_NtGdiDdCreateD3DBuffer"]}
+{"@id":"__imp_load_NtGdiDdSetColorKey","symbol_ids":["__imp_load_NtGdiDdSetColorKey"]}
+{"@id":"__imp_load_SelectFontLocal","symbol_ids":["__imp_load_SelectFontLocal"]}

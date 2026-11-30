@@ -1,4 +1,5 @@
-{"@id":"GetOutlineTextMetricsW","symbol_ids":["GetOutlineTextMetricsW","GetOutlineTextMetricsW_Forwarder"]}
-{"@id":"__imp_load_CreateICW","symbol_ids":["__imp_load_CreateICW"]}
+{"@id":"?iRectRelation@@YAHPEAU_RECTL@@0@Z","symbol_ids":["?iRectRelation@@YAHPEAU_RECTL@@0@Z"]}
+{"@id":"EnableEUDC","symbol_ids":["EnableEUDC","NtGdiEnableEudc"]}
+{"@id":"GetOutlineTextMetricsW","symbol_ids":["GetOutlineTextMetricsW"]}
 {"@id":"__imp_load_GetFontFileData","symbol_ids":["__imp_load_GetFontFileData"]}
-{"@id":"__imp_load_SetStretchBltMode","symbol_ids":["__imp_load_SetStretchBltMode"]}
+{"@id":"dllmain_dispatch","symbol_ids":["dllmain_dispatch"]}

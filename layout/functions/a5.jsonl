@@ -1,1 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24400,"/size":112,"@id":"GetCharWidth32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43888,"/size":12,"@id":"#ordinal1006"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31152,"/size":72,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnregisterWilFeatureConfigurationChange@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79568,"/size":12,"@id":"?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45344,"/size":12,"@id":"CheckColorsInGamut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50016,"/size":12,"@id":"GdiConvertRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51872,"/size":12,"@id":"GdiPlayEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41056,"/size":12,"@id":"GetCharWidth32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56600,"/size":18,"@id":"__imp_load_CreateDCAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49292,"/size":20,"@id":"__imp_load_EudcUnloadLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44844,"/size":20,"@id":"__imp_load_ModerncoreGdiInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47116,"/size":20,"@id":"__imp_load_NtGdiDdGetBltStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35718,"/size":12,"@id":"_initialize_narrow_environment"}

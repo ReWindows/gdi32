@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5344,"/size":84,"@id":"IsCreateDCAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9465,"/size":18,"@id":"__imp_load_GetOutlineTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4696,"/size":16,"@id":"_encoded_null"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75004,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51660,"/size":20,"@id":"__imp_load_GdiIsMetaFileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41292,"/size":20,"@id":"__imp_load_GetOutlineTextMetricsW"}

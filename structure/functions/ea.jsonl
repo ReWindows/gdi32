@@ -1,2 +1,10 @@
-{"@id":"CreateBitmapIndirect","symbol_ids":["CreateBitmapIndirect","CreateBitmapIndirect_Forwarder"]}
+{"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z","symbol_ids":["?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"]}
+{"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z","symbol_ids":["?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"]}
+{"@id":"CreateBitmapIndirect","symbol_ids":["CreateBitmapIndirect","CreateBitmapIndirectStub"]}
+{"@id":"GdiIsMetaFileDC","symbol_ids":["GdiIsMetaFileDC"]}
+{"@id":"NtGdiSTROBJ_bEnumPositionsOnly","symbol_ids":["NtGdiSTROBJ_bEnumPositionsOnly","STROBJ_bEnumPositionsOnly"]}
+{"@id":"SetColorSpace","symbol_ids":["SetColorSpace"]}
+{"@id":"__imp_load_CreateFontIndirectExW","symbol_ids":["__imp_load_CreateFontIndirectExW"]}
+{"@id":"__imp_load_NtGdiDdQueryDirectDrawObject","symbol_ids":["__imp_load_NtGdiDdQueryDirectDrawObject"]}
 {"@id":"__imp_load_RectVisible","symbol_ids":["__imp_load_RectVisible"]}
+{"@id":"_o__seh_filter_dll","symbol_ids":["_o__seh_filter_dll","_seh_filter_dll"]}
