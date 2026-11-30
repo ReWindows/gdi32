@@ -1,2 +1,7 @@
-{"@id":"GetFontRealizationInfo#1","symbol_ids":["GetFontRealizationInfo"]}
-{"@id":"SetDIBitsToDevice","symbol_ids":["SetDIBitsToDevice","SetDIBitsToDevice_Forwarder"]}
+{"@id":"D3DKMTWaitForVerticalBlankEvent","symbol_ids":["D3DKMTWaitForVerticalBlankEvent","NtGdiDdDDIWaitForVerticalBlankEvent"]}
+{"@id":"NtGdiCombineRgn","symbol_ids":["NtGdiCombineRgn"]}
+{"@id":"NtGdiDvpFlipVideoPort","symbol_ids":["NtGdiDvpFlipVideoPort"]}
+{"@id":"NtGdiEngComputeGlyphSet","symbol_ids":["NtGdiEngComputeGlyphSet"]}
+{"@id":"SetDIBitsToDevice","symbol_ids":["SetDIBitsToDevice"]}
+{"@id":"__imp_load_GdiDeleteSpoolFileHandle","symbol_ids":["__imp_load_GdiDeleteSpoolFileHandle"]}
+{"@id":"__imp_load_SetWorldTransformImpl","symbol_ids":["__imp_load_SetWorldTransformImpl"]}

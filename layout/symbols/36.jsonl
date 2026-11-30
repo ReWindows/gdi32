@@ -1,6 +1,9 @@
-{"/rva":20352,"/size":64,"/vaddr":6442471296,"@id":"DeleteObject_Forwarder"}
-{"/rva":14032,"/size":0,"/vaddr":6442464976,"@id":"EnumFontFamiliesExA#1"}
-{"/rva":26320,"/size":0,"/vaddr":6442477264,"@id":"IsRestoreDCPresent"}
-{"/rva":46520,"/size":0,"/vaddr":6442497464,"@id":"_TraceLoggingMetadata"}
-{"/rva":67200,"/size":0,"/vaddr":6442518144,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_1_dll"}
-{"/rva":53456,"/size":0,"/vaddr":6442504400,"@id":"ext-ms-win-gdi-dc-create-l1-1-2_NULL_THUNK_DATA_DLB"}
+{"/rva":32944,"/size":16,"/vaddr":6442483888,"@id":"ColorMatchToTarget"}
+{"/rva":27344,"/size":16,"/vaddr":6442478288,"@id":"DwmGetRedirectionStyle"}
+{"/rva":190192,"/size":0,"/vaddr":6442641136,"@id":"DxTrimNotificationListHead"}
+{"/rva":40768,"/size":0,"/vaddr":6442491712,"@id":"FONTOBJ_cGetAllGlyphHandles"}
+{"/rva":189984,"/size":0,"/vaddr":6442640928,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_1_dll"}
+{"/rva":197808,"/size":0,"/vaddr":6442648752,"@id":"__imp_GetTextCharacterExtra"}
+{"/rva":79072,"/size":0,"/vaddr":6442530016,"@id":"__imp_NtGdiDdDDIMapGpuVirtualAddress"}
+{"/rva":31952,"/size":32,"/vaddr":6442482896,"@id":"__imp_load_AddFontResourceWImpl"}
+{"/rva":44768,"/size":32,"/vaddr":6442495712,"@id":"__imp_load_NtGdiQueryFonts"}

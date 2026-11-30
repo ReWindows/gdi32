@@ -1,2 +1,11 @@
-{"@id":"CreateRectRgnIndirect","symbol_ids":["CreateRectRgnIndirect","CreateRectRgnIndirect_Forwarder"]}
-{"@id":"OffsetViewportOrgEx#1","symbol_ids":["OffsetViewportOrgEx"]}
+{"@id":"CopyEnhMetaFileA","symbol_ids":["CopyEnhMetaFileA"]}
+{"@id":"CreateRectRgnIndirect","symbol_ids":["CreateRectRgnIndirect"]}
+{"@id":"ExtTextOutAImpl","symbol_ids":["ExtTextOutAImpl"]}
+{"@id":"GdiConvertEnhMetaFile","symbol_ids":["GdiConvertEnhMetaFile"]}
+{"@id":"GdiEndDocEMF","symbol_ids":["GdiEndDocEMF"]}
+{"@id":"GdiGetDC","symbol_ids":["GdiGetDC"]}
+{"@id":"GdiGetLocalDC","symbol_ids":["GdiGetLocalDC"]}
+{"@id":"NtGdiGradientFill","symbol_ids":["NtGdiGradientFill"]}
+{"@id":"__imp_load_FontIsLinked","symbol_ids":["__imp_load_FontIsLinked"]}
+{"@id":"__imp_load_NtGdiDdAddAttachedSurface","symbol_ids":["__imp_load_NtGdiDdAddAttachedSurface"]}
+{"@id":"__imp_load_NtGdiScaleViewportExtEx","symbol_ids":["__imp_load_NtGdiScaleViewportExtEx"]}

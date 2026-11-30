@@ -1,2 +1,11 @@
-{"@id":"DeleteDC","symbol_ids":["DeleteDC","DeleteDC_Forwarder"]}
-{"@id":"EnumFontFamiliesA#1","symbol_ids":["EnumFontFamiliesA"]}
+{"@id":"DdEntry24","symbol_ids":["DdEntry24","NtGdiDdDestroyD3DBuffer"]}
+{"@id":"DdEntry32","symbol_ids":["DdEntry32","NtGdiDdGetDxHandle"]}
+{"@id":"DeleteDC","symbol_ids":["DeleteDC"]}
+{"@id":"NtGdiGetBitmapBits","symbol_ids":["NtGdiGetBitmapBits"]}
+{"@id":"SelectFontLocal","symbol_ids":["SelectFontLocal"]}
+{"@id":"__imp_load_IsValidEnhMetaRecordOffExt","symbol_ids":["__imp_load_IsValidEnhMetaRecordOffExt"]}
+{"@id":"__imp_load_NtGdiCloseFigure","symbol_ids":["__imp_load_NtGdiCloseFigure"]}
+{"@id":"__imp_load_NtGdiExcludeClipRect","symbol_ids":["__imp_load_NtGdiExcludeClipRect"]}
+{"@id":"__imp_load_NtGdiGetMiterLimit","symbol_ids":["__imp_load_NtGdiGetMiterLimit"]}
+{"@id":"__imp_load_NtGdiGetTextExtent","symbol_ids":["__imp_load_NtGdiGetTextExtent"]}
+{"@id":"__tailMerge_ext_ms_win_gdi_private_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_private_l1_1_0_dll"]}
