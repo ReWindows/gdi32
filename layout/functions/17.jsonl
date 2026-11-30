@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36992,"/size":12,"@id":"EndFormPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25456,"/size":16,"@id":"EngUnlockSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59912,"/size":177,"@id":"GetImageTuple"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37100,"/size":20,"@id":"__imp_load_EngCreateDeviceBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60870,"/size":18,"@id":"__imp_load_GetTextCharsetInfo"}
