@@ -1,3 +1,11 @@
-{"/rva":54076,"/size":308,"/vaddr":6442505020,"@id":"DllMain"}
-{"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"GetMetaFileA_Stub"}
-{"/rva":111176,"/size":0,"/vaddr":6442562120,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLA"}
+{"/rva":122303,"/size":0,"/vaddr":6442573247,"@id":"D3DKMTNetDispStopMiracastDisplayDevice"}
+{"/rva":37280,"/size":12,"/vaddr":6442488224,"@id":"EngCreateDeviceSurface"}
+{"/rva":42432,"/size":12,"/vaddr":6442493376,"@id":"GetHFONT"}
+{"/rva":43840,"/size":12,"/vaddr":6442494784,"@id":"SelectBrushLocal"}
+{"/rva":71616,"/size":0,"/vaddr":6442522560,"@id":"__imp_NtGdiCreateHalftonePalette"}
+{"/rva":34412,"/size":20,"/vaddr":6442485356,"@id":"__imp_load_CopyMetaFileW"}
+{"/rva":32812,"/size":20,"/vaddr":6442483756,"@id":"__imp_load_DwmHLSurfGetDirtyRgn"}
+{"/rva":45656,"/size":18,"/vaddr":6442496600,"@id":"__imp_load_SetStretchBltModeImpl"}
+{"/rva":44800,"/size":12,"/vaddr":6442495744,"@id":"bMakePathNameW"}
+{"/rva":164288,"/size":0,"/vaddr":6442615232,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLA"}
+{"/rva":88592,"/size":0,"/vaddr":6442539536,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-3_NULL_THUNK_DATA_DLN"}

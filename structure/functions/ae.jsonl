@@ -1,2 +1,7 @@
-{"@id":"SetWindowOrgEx","symbol_ids":["SetWindowOrgEx","SetWindowOrgEx_Forwarder"]}
+{"@id":"DdEntry42","symbol_ids":["DdEntry42","NtGdiDdQueryMoCompStatus"]}
+{"@id":"SetPaletteEntries","symbol_ids":["SetPaletteEntries","SetPaletteEntriesStub"]}
+{"@id":"SetWindowOrgEx","symbol_ids":["SetWindowOrgEx","SetWindowOrgExStub"]}
+{"@id":"__imp_load_GdiEntry12","symbol_ids":["__imp_load_GdiEntry12"]}
+{"@id":"__imp_load_GetEnhMetaFileA","symbol_ids":["__imp_load_GetEnhMetaFileA"]}
 {"@id":"__imp_load_OffsetViewportOrgEx","symbol_ids":["__imp_load_OffsetViewportOrgEx"]}
+{"@id":"wil_details_NtQueryWnfStateData","symbol_ids":["wil_details_NtQueryWnfStateData"]}

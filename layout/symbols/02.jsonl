@@ -1,6 +1,10 @@
-{"/rva":67760,"/size":0,"/vaddr":6442518704,"@id":"??_C@_1EA@MAKNBBCG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":24704,"/size":0,"/vaddr":6442475648,"@id":"CreateDIBitmap"}
-{"/rva":63524,"/size":0,"/vaddr":6442514468,"@id":"IsCreatePolygonRgnPresent"}
-{"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"SetICMMode"}
-{"/rva":111280,"/size":0,"/vaddr":6442562224,"@id":"__imp_SetPixel"}
-{"/rva":55488,"/size":12,"/vaddr":6442506432,"@id":"_guard_check_icall_nop"}
+{"/rva":75952,"/size":0,"/vaddr":6442526896,"@id":"??_C@_1EA@MAKNBBCG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":18576,"/size":0,"/vaddr":6442469520,"@id":"CreateDIBitmap"}
+{"/rva":18576,"/size":128,"/vaddr":6442469520,"@id":"CreateDIBitmapStub"}
+{"/rva":41472,"/size":12,"/vaddr":6442492416,"@id":"GetBitmapDimensionEx"}
+{"/rva":39872,"/size":12,"/vaddr":6442490816,"@id":"GetCodePage"}
+{"/rva":59632,"/size":80,"/vaddr":6442510576,"@id":"GetCurrentPositionExStub"}
+{"/rva":43904,"/size":12,"/vaddr":6442494848,"@id":"SetAbortProc"}
+{"/rva":19616,"/size":80,"/vaddr":6442470560,"@id":"SetICMMode"}
+{"/rva":164360,"/size":0,"/vaddr":6442615304,"@id":"__imp_SetPixel"}
+{"/rva":50448,"/size":24,"/vaddr":6442501392,"@id":"_guard_check_icall_nop"}
