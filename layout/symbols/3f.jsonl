@@ -3,7 +3,7 @@
 {"/rva":664088,"/size":712,"/vaddr":6443115032,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
 {"/rva":795120,"/size":156,"/vaddr":6443246064,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
 {"/rva":610048,"/size":96,"/vaddr":6443060992,"@id":"?bCheckRecord@MRTRANSPARENTBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1356464,"/size":0,"/vaddr":6443807408,"@id":"?gidSimplifiedLigature@@3QBGB"}
+{"/rva":1356400,"/size":0,"/vaddr":6443807344,"@id":"?gidSimplifiedLigature@@3QBGB"}
 {"/rva":342384,"/size":0,"/vaddr":6442793328,"@id":"GetOPMInformation"}
 {"/rva":606168,"/size":268,"/vaddr":6443057112,"@id":"MF_WriteEscape"}
 {"/procedure_size":244,"/rva":44104,"/size":244,"/vaddr":6442495048,"@id":"MRMETAFILE::vInit"}

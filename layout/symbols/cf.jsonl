@@ -7,7 +7,7 @@
 {"/rva":755660,"/size":496,"/vaddr":6443206604,"@id":"?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":349232,"/size":16,"/vaddr":6442800176,"@id":"?ReallocOtlList@ClientData@@UEAAJPEAVotlList@@GGW4otlReallocOptions@@@Z"}
 {"/rva":23788,"/size":0,"/vaddr":6442474732,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@JK@Z"}
-{"/rva":1356608,"/size":0,"/vaddr":6443807552,"@id":"?gidOldTTFSimpArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":1356544,"/size":0,"/vaddr":6443807488,"@id":"?gidOldTTFSimpArabicShapes@@3QAY0EA@$$CBGA"}
 {"/rva":193196,"/size":36,"/vaddr":6442644140,"@id":"?lookupType@otlLookupTable@@QEBAGXZ"}
 {"/rva":338992,"/size":0,"/vaddr":6442789936,"@id":"D3DKMTOpenKeyedMutex2"}
 {"/rva":339552,"/size":0,"/vaddr":6442790496,"@id":"D3DKMTReserveGpuVirtualAddress"}
