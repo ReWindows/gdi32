@@ -569,9 +569,6 @@ pub struct otlAnchor { _opaque: [u8; 0] }
 pub struct otlCacheManager { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct otlCalculatedSingleSubTable { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct otlChainClassRuleSetTable { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -659,7 +656,13 @@ pub struct otlLangSysTable { _opaque: [u8; 0] }
 pub struct otlLigCaretListTable { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct otlLigGlyphTable { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct otlLigatureSubTable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct otlLigatureSubstLookup { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlList { _opaque: [u8; 0] }
@@ -696,9 +699,6 @@ pub struct otlMultiSubTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlMultiSubstLookup { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct otlOneSinglePosSubTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlPairPosLookup { _opaque: [u8; 0] }

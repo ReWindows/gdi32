@@ -1,6 +1,6 @@
 {"@id":"??ACShapingString@@QEBAKJ@Z","symbol_ids":["??ACShapingString@@QEBAKJ@Z"]}
 {"@id":"?AppendElement@@YA_NGGGPEAG0PEAPEAUCacheEntry@@AEAVotlResourceMgr@@@Z","symbol_ids":["?AppendElement@@YA_NGGGPEAG0PEAPEAUCacheEntry@@AEAVotlResourceMgr@@@Z","AppendElement"]}
-{"@id":"?ApplyLookup@@YAJJPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@JGAEBUotlMetrics@@00GGPEAGPEBE@Z","symbol_ids":["?ApplyLookup@@YAJJPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@JGAEBUotlMetrics@@00GGPEAGPEBE@Z","ApplyLookup"]}
+{"@id":"?ApplyLookup@@YAJJPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@JGAEBUotlMetrics@@00GGPEAGPEBE@Z","symbol_ids":["?ApplyLookup@@YAJJPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@JGAEBUotlMetrics@@00GGPEAGPEBE@Z"]}
 {"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z","symbol_ids":["?FindThaiWordBreakA@@YAXPEAEH0H@Z"]}
 {"@id":"DdCreateD3DBuffer","symbol_ids":["DdCreateD3DBuffer"]}
 {"@id":"EngTransparentBlt","symbol_ids":["EngTransparentBlt","NtGdiEngTransparentBlt","ZwGdiEngTransparentBlt"]}
