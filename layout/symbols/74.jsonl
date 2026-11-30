@@ -1,9 +1,7 @@
-{"/rva":76648,"/size":0,"/vaddr":6442527592,"@id":"??_C@_1BG@PFLLDFKF@?$AAS?$AAe?$AAt?$AAR?$AAe?$AAc?$AAt?$AAR?$AAg?$AAn@"}
-{"/rva":75376,"/size":0,"/vaddr":6442526320,"@id":"??_C@_1BK@FKNJEPPE@?$AAP?$AAl?$AAa?$AAy?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe@"}
-{"/rva":71344,"/size":0,"/vaddr":6442522288,"@id":"??_C@_1BK@NDNAGLIF@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAB?$AAi?$AAt?$AAm?$AAa?$AAp@"}
-{"/rva":74392,"/size":0,"/vaddr":6442525336,"@id":"??_C@_1BK@NEDBMJHO@?$AAG?$AAe?$AAt?$AAT?$AAe?$AAx?$AAt?$AAC?$AAo?$AAl?$AAo?$AAr@"}
-{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"GetGlyphOutlineA_Stub"}
-{"/rva":60660,"/size":0,"/vaddr":6442511604,"@id":"IsBeginGdiRenderingPresent"}
-{"/rva":61732,"/size":0,"/vaddr":6442512676,"@id":"IsCreateRectRgnPresent"}
-{"/procedure_size":34,"/rva":62892,"/size":34,"/vaddr":6442513836,"@id":"__DllMainCRTStartup$filt$2"}
-{"/rva":57772,"/size":18,"/vaddr":6442508716,"@id":"__imp_load_GetBkColor"}
+{"/rva":29808,"/size":0,"/vaddr":6442480752,"@id":"DdEntry0"}
+{"/rva":36912,"/size":12,"/vaddr":6442487856,"@id":"GdiStartPageEMF"}
+{"/rva":39952,"/size":0,"/vaddr":6442490896,"@id":"NtGdiSTROBJ_bEnum"}
+{"/rva":23224,"/size":18,"/vaddr":6442474168,"@id":"__imp_load_GetBkColor"}
+{"/rva":40156,"/size":20,"/vaddr":6442491100,"@id":"__imp_load_ScaleViewportExtEx"}
+{"/rva":40476,"/size":20,"/vaddr":6442491420,"@id":"__imp_load_SetColorAdjustment"}
+{"/rva":41020,"/size":20,"/vaddr":6442491964,"@id":"__imp_load_UnloadNetworkFonts"}

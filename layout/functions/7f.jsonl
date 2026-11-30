@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":58561,"/size":18,"@id":"__imp_load_ExtTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57412,"/size":18,"@id":"__imp_load_SetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37552,"/size":12,"@id":"GetCharWidthI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38928,"/size":12,"@id":"GetTextExtentExPointWPri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41232,"/size":12,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22732,"/size":20,"@id":"__imp_load_SetLayout"}

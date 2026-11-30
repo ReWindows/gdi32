@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35056,"/size":320,"@id":"ExtTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57574,"/size":18,"@id":"__imp_load_GdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47776,"/size":160,"@id":"ExtTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21893,"/size":27,"@id":"__imp_load_GdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40828,"/size":20,"@id":"__imp_load_SetSystemPaletteUse"}

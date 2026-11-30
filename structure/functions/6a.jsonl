@@ -1,1 +1,3 @@
-{"@id":"SetDIBitsToDevice","symbol_ids":["SetDIBitsToDevice","SetDIBitsToDevice_Forwarder"]}
+{"@id":"SetDIBitsToDevice","symbol_ids":["SetDIBitsToDevice"]}
+{"@id":"__imp_load_GdiDeleteSpoolFileHandle","symbol_ids":["__imp_load_GdiDeleteSpoolFileHandle"]}
+{"@id":"__imp_load_SetWorldTransformImpl","symbol_ids":["__imp_load_SetWorldTransformImpl"]}

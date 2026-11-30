@@ -1,1 +1,3 @@
-{"@id":"IsCreateCompatibleDCPresent","symbol_ids":["IsCreateCompatibleDCPresent","IsCreateDCWPresent","IsDeleteDCPresent"]}
+{"@id":"FONTOBJ_pvTrueTypeFontFile","symbol_ids":["FONTOBJ_pvTrueTypeFontFile","NtGdiFONTOBJ_pvTrueTypeFontFile"]}
+{"@id":"IsCreateCompatibleDCPresent","symbol_ids":["IsCreateCompatibleDCPresent"]}
+{"@id":"__imp_load_NtGdiEngCreateDeviceSurface","symbol_ids":["__imp_load_NtGdiEngCreateDeviceSurface"]}

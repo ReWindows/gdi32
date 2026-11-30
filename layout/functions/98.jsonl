@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50736,"/size":240,"@id":"PtInRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61227,"/size":139,"@id":"__imp_load_GetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58741,"/size":139,"@id":"__imp_load_GetTextExtentExPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29936,"/size":12,"@id":"DdEntry12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31792,"/size":12,"@id":"DrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39632,"/size":12,"@id":"PolyPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27744,"/size":16,"@id":"PtInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35580,"/size":20,"@id":"__imp_load_GdiGetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25140,"/size":139,"@id":"__imp_load_GetTextExtentExPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31228,"/size":20,"@id":"__imp_load_NtGdiD3dDrawPrimitives2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40348,"/size":20,"@id":"__imp_load_SetBitmapAttributes"}

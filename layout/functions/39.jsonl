@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29584,"/size":12,"@id":"DDCCIGetCapabilitiesStringLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34160,"/size":12,"@id":"GdiAddInitialFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":12,"@id":"GetMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33052,"/size":20,"@id":"__imp_load_EngQueryLocalTime"}

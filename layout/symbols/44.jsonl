@@ -1,3 +1,9 @@
-{"/rva":76368,"/size":0,"/vaddr":6442527312,"@id":"??_C@_1BC@HIHGFBGF@?$AAE?$AAq?$AAu?$AAa?$AAl?$AAR?$AAg?$AAn@"}
-{"/rva":5680,"/size":256,"/vaddr":6442456624,"@id":"CreateICW_Forwarder"}
-{"/rva":86700,"/size":0,"/vaddr":6442537644,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_create_l1_1_1_dll"}
+{"/rva":28912,"/size":12,"/vaddr":6442479856,"@id":"CreateDCExW"}
+{"/rva":102464,"/size":0,"/vaddr":6442553408,"@id":"D3DKMTGetAllocationPriority"}
+{"/rva":108793,"/size":0,"/vaddr":6442559737,"@id":"D3DKMTReleaseProcessVidPnSourceOwners"}
+{"/rva":32400,"/size":0,"/vaddr":6442483344,"@id":"EngDeletePalette"}
+{"/rva":35344,"/size":12,"/vaddr":6442486288,"@id":"GdiEntry4"}
+{"/rva":41468,"/size":0,"/vaddr":6442492412,"@id":"IsLineToImplPresent"}
+{"/rva":30224,"/size":12,"/vaddr":6442481168,"@id":"NtGdiDdDeleteDirectDrawObject"}
+{"/rva":143136,"/size":0,"/vaddr":6442594080,"@id":"__imp_GetPixelFormat"}
+{"/rva":32604,"/size":20,"/vaddr":6442483548,"@id":"__imp_load_EngFreeModule"}

@@ -1,5 +1,11 @@
-{"/rva":28496,"/size":0,"/vaddr":6442479440,"@id":"EnumFontFamiliesA"}
-{"/rva":104760,"/size":0,"/vaddr":6442555704,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_1_dll"}
-{"/rva":112136,"/size":0,"/vaddr":6442563080,"@id":"__imp_GetRegionData"}
-{"/rva":111296,"/size":0,"/vaddr":6442562240,"@id":"__imp_SetMapMode"}
-{"/rva":60109,"/size":18,"/vaddr":6442511053,"@id":"__imp_load_CreateEnhMetaFileA"}
+{"/rva":45488,"/size":96,"/vaddr":6442496432,"@id":"AnimatePaletteStub"}
+{"/rva":47328,"/size":0,"/vaddr":6442498272,"@id":"EnumFontFamiliesA"}
+{"/rva":29712,"/size":12,"/vaddr":6442480656,"@id":"NtGdiDDCCISetVCPFeature"}
+{"/rva":132496,"/size":0,"/vaddr":6442583440,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_1_dll"}
+{"/rva":142688,"/size":0,"/vaddr":6442593632,"@id":"__imp_GdiStartDocEMF"}
+{"/rva":139768,"/size":0,"/vaddr":6442590712,"@id":"__imp_SetMapMode"}
+{"/rva":26342,"/size":18,"/vaddr":6442477286,"@id":"__imp_load_CreateEnhMetaFileA"}
+{"/rva":36476,"/size":20,"/vaddr":6442487420,"@id":"__imp_load_GdiPlayScript"}
+{"/rva":38524,"/size":20,"/vaddr":6442489468,"@id":"__imp_load_NtGdiGetNumberOfPhysicalMonitors"}
+{"/rva":42014,"/size":18,"/vaddr":6442492958,"@id":"__imp_load_PolyBezierToImpl"}
+{"/rva":82824,"/size":0,"/vaddr":6442533768,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-0_NULL_THUNK_DATA_DLB"}

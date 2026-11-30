@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":168,"@id":"_TlgWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57250,"/size":18,"@id":"__imp_load_GetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53776,"/size":392,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33296,"/size":12,"@id":"EngTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":12,"@id":"GdiPlayDCScript"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39792,"/size":12,"@id":"QueryFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22444,"/size":20,"@id":"__imp_load_GetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42248,"/size":18,"@id":"__imp_load_SetMiterLimitImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20016,"/size":336,"@id":"__report_gsfailure"}

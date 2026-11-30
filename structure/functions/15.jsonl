@@ -1,4 +1,7 @@
-{"@id":"EqualRgn","symbol_ids":["EqualRgn","EqualRgn_Forwarder"]}
-{"@id":"Polyline","symbol_ids":["Polyline","Polyline_Forwarder"]}
-{"@id":"__imp_load_EqualRgn","symbol_ids":["__imp_load_EqualRgn"]}
-{"@id":"__imp_load_SetTextColor","symbol_ids":["__imp_load_SetTextColor"]}
+{"@id":"DdEntry54","symbol_ids":["DdEntry54","NtGdiDdUnlockD3D"]}
+{"@id":"EqualRgn","symbol_ids":["EqualRgn"]}
+{"@id":"GetStringBitmapW","symbol_ids":["GetStringBitmapW","NtGdiGetStringBitmapW"]}
+{"@id":"Polyline","symbol_ids":["Polyline","PolylineStub"]}
+{"@id":"__imp_load_CancelDC","symbol_ids":["__imp_load_CancelDC"]}
+{"@id":"__imp_load_GdiIsScreenDC","symbol_ids":["__imp_load_GdiIsScreenDC"]}
+{"@id":"__imp_load_NtGdiEngTextOut","symbol_ids":["__imp_load_NtGdiEngTextOut"]}

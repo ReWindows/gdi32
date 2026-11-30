@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":256,"@id":"GetCharWidthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33488,"/size":240,"@id":"GetTextFaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57358,"/size":18,"@id":"__imp_load_SetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45968,"/size":64,"@id":"CreateEllipticRgnIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30480,"/size":12,"@id":"DdEntry28"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":12,"@id":"DdEntry36"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32432,"/size":12,"@id":"EngDeletePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24160,"/size":12,"@id":"GetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24448,"/size":12,"@id":"GetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37276,"/size":20,"@id":"__imp_load_GetCharABCWidthsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23458,"/size":18,"@id":"__imp_load_SetWindowExtEx"}
