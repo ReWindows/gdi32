@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":78576,"/size":96,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58246,"/size":14,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55936,"/size":12,"@id":"UpdateICMRegKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48332,"/size":20,"@id":"__imp_load_DwmCreatedBitmapRemotingOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50277,"/size":27,"@id":"__imp_load_GdiCurrentProcessSplWow64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52908,"/size":20,"@id":"__imp_load_GetCharABCWidthsFloatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56942,"/size":18,"@id":"__imp_load_RectangleImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13486,"/size":18,"@id":"ApiSetQueryApiSetPresence"}

@@ -1,3 +1,1 @@
-{"@id":"GdiGetVariationStoreDelta","symbol_ids":["GdiGetVariationStoreDelta"]}
-{"@id":"GetGlyphOutlineW","symbol_ids":["GetGlyphOutlineW","GetGlyphOutlineWStub"]}
-{"@id":"__imp_load_GetMetaRgn","symbol_ids":["__imp_load_GetMetaRgn"]}
+{"@id":"GetGlyphOutlineW","symbol_ids":["GetGlyphOutlineW","GetGlyphOutlineW_Forwarder"]}

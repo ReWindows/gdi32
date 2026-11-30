@@ -1,9 +1,1 @@
-{"/rva":31008,"/size":60,"/vaddr":6442481952,"@id":"??1SubscriptionList@details_abi@wil@@QEAA@XZ"}
-{"/rva":36176,"/size":0,"/vaddr":6442487120,"@id":"DDCCIGetCapabilitiesStringLength"}
-{"/rva":43952,"/size":12,"/vaddr":6442494896,"@id":"DwmHLSurfCloseCompositorRef"}
-{"/rva":49600,"/size":12,"/vaddr":6442500544,"@id":"GdiAddInitialFonts"}
-{"/rva":58944,"/size":96,"/vaddr":6442509888,"@id":"GetEnhMetaFileDescriptionAStub"}
-{"/rva":53920,"/size":12,"/vaddr":6442504864,"@id":"GetMetaFileW"}
-{"/rva":195608,"/size":0,"/vaddr":6442646552,"@id":"__imp_GetArcDirection"}
-{"/rva":91832,"/size":0,"/vaddr":6442542776,"@id":"__imp_SelectObjectImpl"}
-{"/rva":49004,"/size":20,"/vaddr":6442499948,"@id":"__imp_load_EngQueryLocalTime"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetMetaFileW"}

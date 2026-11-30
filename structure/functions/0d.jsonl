@@ -1,6 +1,1 @@
-{"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z","symbol_ids":["?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"]}
-{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"]}
-{"@id":"CreateBitmapFromDxSurface2","symbol_ids":["CreateBitmapFromDxSurface2","NtGdiCreateBitmapFromDxSurface2"]}
-{"@id":"CreateSessionMappedDIBSection","symbol_ids":["CreateSessionMappedDIBSection"]}
-{"@id":"__imp_load_GdiPlayPrivatePageEMF","symbol_ids":["__imp_load_GdiPlayPrivatePageEMF"]}
-{"@id":"__imp_load_bMakePathNameW","symbol_ids":["__imp_load_bMakePathNameW"]}
+{"@id":"CreateBitmapFromDxSurface2","symbol_ids":["CreateBitmapFromDxSurface2","CreateBitmapFromDxSurface2_Forwarder"]}

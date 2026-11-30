@@ -1,7 +1,3 @@
-{"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z","symbol_ids":["?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"]}
-{"@id":"GetBrushAttributes","symbol_ids":["GetBrushAttributes"]}
-{"@id":"GetTextCharset","symbol_ids":["GetTextCharset"]}
-{"@id":"IsValidEnhMetaRecord","symbol_ids":["IsValidEnhMetaRecord"]}
-{"@id":"PolyPolyline","symbol_ids":["PolyPolyline"]}
-{"@id":"__imp_load_CreateColorSpaceA","symbol_ids":["__imp_load_CreateColorSpaceA"]}
+{"@id":"GetTextCharset","symbol_ids":["GetTextCharset","GetTextCharset_Forwarder"]}
+{"@id":"__imp_load_BeginPath","symbol_ids":["__imp_load_BeginPath"]}
 {"@id":"__imp_load_GetCharWidthA","symbol_ids":["__imp_load_GetCharWidthA"]}

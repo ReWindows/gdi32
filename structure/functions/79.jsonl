@@ -1,7 +1,0 @@
-{"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z","symbol_ids":["?FreeProcessHeap@details@wil@@YAXPEAX@Z"]}
-{"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
-{"@id":"DdEntry37","symbol_ids":["DdEntry37","NtGdiDdGetMoCompFormats"]}
-{"@id":"EngBitBlt","symbol_ids":["EngBitBlt","NtGdiEngBitBlt"]}
-{"@id":"IsGdiTrackHCreatePresent","symbol_ids":["IsGdiTrackHCreatePresent","IsGdiTrackHDeletePresent"]}
-{"@id":"ResetDCW","symbol_ids":["ResetDCW"]}
-{"@id":"__imp_load_GetBoundsRect","symbol_ids":["__imp_load_GetBoundsRect"]}

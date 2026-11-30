@@ -1,4 +1,2 @@
-{"@id":"CreateBrushIndirect","symbol_ids":["CreateBrushIndirect","CreateBrushIndirectStub"]}
-{"@id":"GdiGetBitmapBitsSize","symbol_ids":["GdiGetBitmapBitsSize"]}
-{"@id":"ResizePalette","symbol_ids":["ResizePalette","ResizePaletteStub"]}
-{"@id":"_vsnwprintf","symbol_ids":["_vsnwprintf"]}
+{"@id":"IsDeleteObjectPresent","symbol_ids":["IsDeleteObjectPresent"]}
+{"@id":"__imp_load_EndGdiRendering","symbol_ids":["__imp_load_EndGdiRendering"]}

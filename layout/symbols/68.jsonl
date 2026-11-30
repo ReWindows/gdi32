@@ -1,6 +1,6 @@
-{"/rva":53568,"/size":12,"/vaddr":6442504512,"@id":"GetFontLanguageInfo"}
-{"/rva":36560,"/size":16,"/vaddr":6442487504,"@id":"NtGdiEngLineTo"}
-{"/rva":166526,"/size":0,"/vaddr":6442617470,"@id":"ScriptPositionSingleGlyph"}
-{"/rva":39744,"/size":12,"/vaddr":6442490688,"@id":"SwapBuffers"}
-{"/rva":197120,"/size":0,"/vaddr":6442648064,"@id":"__imp_DwmHLsurfSetUpdatedId"}
-{"/rva":124952,"/size":0,"/vaddr":6442575896,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-2_NULL_THUNK_DATA_DLB"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetFontLanguageInfo"}
+{"/rva":5428,"/size":205,"/vaddr":6442456372,"@id":"IsCreateICWPresent"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsSetPolyFillModePresent"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"Polygon_Stub"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"SetColorSpace_Stub"}
+{"/rva":22864,"/size":0,"/vaddr":6442473808,"@id":"SwapBuffers"}

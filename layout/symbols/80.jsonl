@@ -1,6 +1,7 @@
-{"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsRestoreDCImplPresent"}
-{"/rva":37968,"/size":84,"/vaddr":6442488912,"@id":"IsSelectPalettePresent"}
-{"/rva":192912,"/size":0,"/vaddr":6442643856,"@id":"__imp_CreatePen"}
-{"/rva":196144,"/size":0,"/vaddr":6442647088,"@id":"__imp_PolyTextOutA"}
-{"/rva":91624,"/size":0,"/vaddr":6442542568,"@id":"__imp__seh_filter_dll"}
-{"/rva":38280,"/size":18,"/vaddr":6442489224,"@id":"__imp_load_SelectPalette"}
+{"/rva":11492,"/size":0,"/vaddr":6442462436,"@id":"IsCreateBitmapFromDxSurface2Present"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsExtTextOutWPresent"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsSelectPalettePresent"}
+{"/rva":32256,"/size":96,"/vaddr":6442483200,"@id":"SelectClipRgn_Forwarder"}
+{"/rva":74200,"/size":0,"/vaddr":6442525144,"@id":"__imp_CreatePen"}
+{"/rva":6522,"/size":18,"/vaddr":6442457466,"@id":"__imp_load_SelectPalette"}
+{"/rva":49768,"/size":0,"/vaddr":6442500712,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-1_NULL_THUNK_DATA_DLN"}

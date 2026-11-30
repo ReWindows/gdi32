@@ -1,7 +1,3 @@
-{"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z","symbol_ids":["?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"]}
-{"@id":"SetBkColor","symbol_ids":["SetBkColor","SetBkColorStub"]}
-{"@id":"SetDCBrushColor","symbol_ids":["SetDCBrushColor"]}
-{"@id":"__imp_load_GdiAddInitialFonts","symbol_ids":["__imp_load_GdiAddInitialFonts"]}
+{"@id":"SetBkColor","symbol_ids":["SetBkColor","SetBkColor_Forwarder"]}
+{"@id":"SetDCBrushColor","symbol_ids":["SetDCBrushColor","SetDCBrushColor_Forwarder"]}
 {"@id":"__imp_load_GetFontRealizationInfo","symbol_ids":["__imp_load_GetFontRealizationInfo"]}
-{"@id":"__imp_load_SetICMProfileA","symbol_ids":["__imp_load_SetICMProfileA"]}
-{"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"]}

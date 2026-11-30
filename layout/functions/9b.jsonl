@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":73968,"/size":508,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36144,"/size":16,"@id":"CreateOPMProtectedOutputs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41858,"/size":18,"@id":"__imp_load_CreateFontIndirectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54220,"/size":20,"@id":"__imp_load_GetStringBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9537,"/size":18,"@id":"__imp_load_CreateFontIndirectA"}

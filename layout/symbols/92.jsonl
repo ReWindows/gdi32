@@ -1,13 +1,3 @@
-{"/rva":182912,"/size":0,"/vaddr":6442633856,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":151372,"/size":0,"/vaddr":6442602316,"@id":"D3DKMTReleaseKeyedMutex"}
-{"/rva":46432,"/size":0,"/vaddr":6442497376,"@id":"DdEntry1"}
-{"/rva":39424,"/size":12,"/vaddr":6442490368,"@id":"GetWindowOrgEx"}
-{"/rva":29104,"/size":0,"/vaddr":6442480048,"@id":"InvertRgn"}
-{"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsDwmGetDirtyRgnImplPresent"}
-{"/rva":34360,"/size":80,"/vaddr":6442485304,"@id":"_RTC_Terminate"}
-{"/rva":193680,"/size":0,"/vaddr":6442644624,"@id":"__imp_CreateEllipticRgnIndirect"}
-{"/rva":194104,"/size":0,"/vaddr":6442645048,"@id":"__imp_NtGdiDdBeginMoCompFrame"}
-{"/rva":192848,"/size":0,"/vaddr":6442643792,"@id":"__imp_PatBlt"}
-{"/rva":49900,"/size":20,"/vaddr":6442500844,"@id":"__imp_load_GdiConvertEnhMetaFile"}
-{"/rva":54540,"/size":20,"/vaddr":6442505484,"@id":"__imp_load_MirrorRgn"}
-{"/procedure_size":12,"/rva":4464,"/size":12,"/vaddr":6442455408,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
+{"/rva":19216,"/size":0,"/vaddr":6442470160,"@id":"GetWindowOrgEx"}
+{"/rva":27296,"/size":80,"/vaddr":6442478240,"@id":"RemoveFontMemResourceEx_Forwarder"}
+{"/rva":74168,"/size":0,"/vaddr":6442525112,"@id":"__imp_PatBlt"}

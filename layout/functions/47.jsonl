@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59680,"/size":84,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47776,"/size":12,"@id":"DdEntry48"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23856,"/size":96,"@id":"GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55968,"/size":12,"@id":"UpdateICMRegKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40028,"/size":18,"@id":"__imp_load_BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49804,"/size":20,"@id":"__imp_load_GdiConvertBitmapV5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52652,"/size":20,"@id":"__imp_load_GditPushCallerInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53100,"/size":20,"@id":"__imp_load_GetCharWidthFloatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8586,"/size":18,"@id":"__imp_load_BitBlt"}

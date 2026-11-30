@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":60240,"/size":80,"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77220,"/size":152,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":16,"@id":"DdCreateFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49760,"/size":12,"@id":"GdiConvertBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33358,"/size":18,"@id":"__DllMainCRTStartup$filt$1"}
