@@ -1,7 +1,6 @@
-{"/rva":76864,"/size":0,"/vaddr":6442527808,"@id":"??_C@_1BE@EPEFKOAO@?$AAS?$AAt?$AAa?$AAr?$AAt?$AAP?$AAa?$AAg?$AAe@"}
-{"/rva":75072,"/size":0,"/vaddr":6442526016,"@id":"??_C@_1CE@HPFHOIII@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAB?$AAi?$AAt?$AAs@"}
-{"/rva":61732,"/size":0,"/vaddr":6442512676,"@id":"IsEqualRgnPresent"}
-{"/rva":59488,"/size":84,"/vaddr":6442510432,"@id":"IsGetWinMetaFileBitsPresent"}
-{"/rva":66400,"/size":0,"/vaddr":6442517344,"@id":"__imp_GetCurrentProcess"}
-{"/rva":111008,"/size":0,"/vaddr":6442561952,"@id":"__imp_MoveToEx"}
-{"/rva":111240,"/size":0,"/vaddr":6442562184,"@id":"__imp_OffsetWindowOrgEx"}
+{"/rva":98860,"/size":0,"/vaddr":6442549804,"@id":"D3DKMTCheckMonitorPowerState"}
+{"/rva":30960,"/size":12,"/vaddr":6442481904,"@id":"NtGdiDdQueryDirectDrawObject"}
+{"/rva":54016,"/size":0,"/vaddr":6442504960,"@id":"__imp_GetCurrentProcess"}
+{"/rva":143000,"/size":0,"/vaddr":6442593944,"@id":"__imp_GetGlyphIndicesA"}
+{"/rva":139736,"/size":0,"/vaddr":6442590680,"@id":"__imp_OffsetWindowOrgEx"}
+{"/rva":143352,"/size":0,"/vaddr":6442594296,"@id":"__imp_PaintRgn"}

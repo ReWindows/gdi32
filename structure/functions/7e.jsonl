@@ -1,1 +1,6 @@
+{"@id":"CopyMetaFileW","symbol_ids":["CopyMetaFileW"]}
+{"@id":"GdiConvertToDevmodeW","symbol_ids":["GdiConvertToDevmodeW"]}
+{"@id":"GetMiterLimit","symbol_ids":["GetMiterLimit"]}
 {"@id":"__imp_load_GetPixel","symbol_ids":["__imp_load_GetPixel"]}
+{"@id":"__imp_load_NtGdiDDCCIGetCapabilitiesStringLength","symbol_ids":["__imp_load_NtGdiDDCCIGetCapabilitiesStringLength"]}
+{"@id":"__imp_load_NtGdiEngMarkBandingSurface","symbol_ids":["__imp_load_NtGdiEngMarkBandingSurface"]}

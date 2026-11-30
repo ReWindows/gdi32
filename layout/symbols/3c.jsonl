@@ -1,5 +1,11 @@
-{"/rva":73872,"/size":0,"/vaddr":6442524816,"@id":"??_C@_1BK@ONIHEFGK@?$AAS?$AAe?$AAt?$AAT?$AAe?$AAx?$AAt?$AAA?$AAl?$AAi?$AAg?$AAn@"}
-{"/rva":27472,"/size":240,"/vaddr":6442478416,"@id":"CreateFontIndirectA_Forwarder"}
-{"/rva":57808,"/size":0,"/vaddr":6442508752,"@id":"IsGetTextExtentPointWPresent"}
-{"/rva":60756,"/size":0,"/vaddr":6442511700,"@id":"__tailMerge_ext_ms_win_gdi_render_l1_1_0_dll"}
-{"/rva":61378,"/size":0,"/vaddr":6442512322,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
+{"/rva":101850,"/size":0,"/vaddr":6442552794,"@id":"D3DKMTDispMgrTargetOperation"}
+{"/rva":112528,"/size":0,"/vaddr":6442563472,"@id":"D3DKMTVailDisconnect"}
+{"/rva":41468,"/size":0,"/vaddr":6442492412,"@id":"IsCreateScalableFontResourceWImplPresent"}
+{"/rva":24756,"/size":84,"/vaddr":6442475700,"@id":"IsGetTextExtentPointWPresent"}
+{"/rva":33712,"/size":12,"/vaddr":6442484656,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
+{"/rva":140528,"/size":0,"/vaddr":6442591472,"@id":"__imp_AddFontResourceExA"}
+{"/rva":141344,"/size":0,"/vaddr":6442592288,"@id":"__imp_NtGdiDdUnlockD3D"}
+{"/rva":143672,"/size":0,"/vaddr":6442594616,"@id":"__imp_SetRelAbs"}
+{"/rva":143704,"/size":0,"/vaddr":6442594648,"@id":"__imp_SetWinMetaFileBits"}
+{"/rva":38460,"/size":20,"/vaddr":6442489404,"@id":"__imp_load_GetMiterLimit"}
+{"/rva":30972,"/size":20,"/vaddr":6442481916,"@id":"__imp_load_NtGdiDdQueryMoCompStatus"}
