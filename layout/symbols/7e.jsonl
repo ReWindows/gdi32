@@ -1,2 +1,13 @@
-{"/rva":73896,"/size":0,"/vaddr":6442524840,"@id":"__imp_CreatePalette"}
-{"/rva":8028,"/size":18,"/vaddr":6442458972,"@id":"__imp_load_GetPixel"}
+{"/rva":100320,"/size":0,"/vaddr":6442551264,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
+{"/rva":79328,"/size":36,"/vaddr":6442530272,"@id":"?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/rva":45664,"/size":12,"/vaddr":6442496608,"@id":"CopyMetaFileW"}
+{"/rva":139678,"/size":0,"/vaddr":6442590622,"@id":"D3DKMTAcquireKeyedMutex2"}
+{"/rva":147606,"/size":0,"/vaddr":6442598550,"@id":"D3DKMTNetDispStartMiracastDisplayDevice2"}
+{"/rva":50048,"/size":12,"/vaddr":6442500992,"@id":"GdiConvertToDevmodeW"}
+{"/rva":53984,"/size":12,"/vaddr":6442504928,"@id":"GetMiterLimit"}
+{"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsSetStretchBltModeImplPresent"}
+{"/rva":192616,"/size":0,"/vaddr":6442643560,"@id":"__imp_CreatePalette"}
+{"/rva":90984,"/size":0,"/vaddr":6442541928,"@id":"__imp_IsDebuggerPresent"}
+{"/rva":92112,"/size":0,"/vaddr":6442543056,"@id":"__imp_NtGdiFONTOBJ_pxoGetXform"}
+{"/rva":40280,"/size":18,"/vaddr":6442491224,"@id":"__imp_load_GetPixel"}
+{"/procedure_size":131,"/rva":32064,"/size":131,"/vaddr":6442483008,"@id":"dllmain_crt_process_detach"}
