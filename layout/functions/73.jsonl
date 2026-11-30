@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40224,"/size":512,"@id":"CreateFontW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8160,"/size":352,"@id":"CreateFontW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54905,"/size":18,"@id":"__imp_load_CreateScalableFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47820,"/size":20,"@id":"__imp_load_GdiConsoleTextOut"}

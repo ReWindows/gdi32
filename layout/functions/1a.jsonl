@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23600,"/size":272,"@id":"CreateCompatibleBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15392,"/size":288,"@id":"CreateDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5239,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59248,"/size":64,"@id":"AddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21856,"/size":112,"@id":"CreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24160,"/size":112,"@id":"CreateDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45408,"/size":12,"@id":"DdEntry34"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34576,"/size":16,"@id":"EngCreateClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43024,"/size":16,"@id":"InternalDeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54923,"/size":18,"@id":"__imp_load_EndDocImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47468,"/size":20,"@id":"__imp_load_ExtFloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48844,"/size":20,"@id":"__imp_load_GdiEntry11"}

@@ -1,1 +1,5 @@
-{"@id":"__imp_load_CloseFigure","symbol_ids":["__imp_load_CloseFigure"]}
+{"@id":"GdiSetAttrs","symbol_ids":["GdiSetAttrs"]}
+{"@id":"NtGdiPATHOBJ_vEnumStartClipLines","symbol_ids":["NtGdiPATHOBJ_vEnumStartClipLines","PATHOBJ_vEnumStartClipLines"]}
+{"@id":"StrokePath","symbol_ids":["StrokePath"]}
+{"@id":"__imp_load_GdiSetServerAttr","symbol_ids":["__imp_load_GdiSetServerAttr"]}
+{"@id":"__imp_load_GetAspectRatioFilterEx","symbol_ids":["__imp_load_GetAspectRatioFilterEx"]}
