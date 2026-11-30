@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29504,"/size":16,"@id":"D3DKMTDestroyAllocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31600,"/size":16,"@id":"D3DKMTSetProcessSchedulingPriorityBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37744,"/size":12,"@id":"EngStretchBltROP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40752,"/size":12,"@id":"GdiIsMetaPrintDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42128,"/size":12,"@id":"GetCharABCWidthsFloatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13920,"/size":64,"@id":"SetStretchBltMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37244,"/size":20,"@id":"__imp_load_EngGetDriverName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26248,"/size":18,"@id":"__imp_load_TranslateCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20560,"/size":256,"@id":"SetStretchBltMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58144,"/size":139,"@id":"__imp_load_TranslateCharsetInfo"}

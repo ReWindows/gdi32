@@ -1,6 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29104,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29280,"/size":16,"@id":"D3DKMTCreateDCFromMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56032,"/size":112,"@id":"PolyDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45264,"/size":12,"@id":"SetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45840,"/size":12,"@id":"UnloadNetworkFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44988,"/size":20,"@id":"__imp_load_ScaleWindowExtEx"}

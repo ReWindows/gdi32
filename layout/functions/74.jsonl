@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":12,"@id":"DdEntry0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41488,"/size":12,"@id":"GdiStartPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44752,"/size":12,"@id":"NtGdiSTROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24440,"/size":18,"@id":"__imp_load_GetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44956,"/size":20,"@id":"__imp_load_ScaleViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45276,"/size":20,"@id":"__imp_load_SetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45820,"/size":20,"@id":"__imp_load_UnloadNetworkFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60660,"/size":84,"@id":"IsBeginGdiRenderingPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62892,"/size":34,"@id":"__DllMainCRTStartup$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57772,"/size":18,"@id":"__imp_load_GetBkColor"}
