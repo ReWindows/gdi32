@@ -1,3 +1,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5168,"/size":224,"@id":"CreateFontW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45586,"/size":18,"@id":"__imp_load_CreateScalableFontResourceWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38764,"/size":20,"@id":"__imp_load_GdiConsoleTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45944,"/size":18,"@id":"__imp_load_CreateScalableFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39020,"/size":20,"@id":"__imp_load_GdiConsoleTextOut"}

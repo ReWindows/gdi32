@@ -1,8 +1,8 @@
-{"/rva":33040,"/size":0,"/vaddr":6442483984,"@id":"#ordinal1010"}
-{"/rva":35296,"/size":133,"/vaddr":6442486240,"@id":"CreateScaledCompatibleBitmap"}
-{"/rva":28928,"/size":0,"/vaddr":6442479872,"@id":"IsCreatePenPresent"}
-{"/rva":130178,"/size":0,"/vaddr":6442581122,"@id":"LpkExtTextOut"}
-{"/rva":155784,"/size":0,"/vaddr":6442606728,"@id":"__imp_GditGetCallerTLStorage"}
+{"/rva":33296,"/size":0,"/vaddr":6442484240,"@id":"#ordinal1010"}
+{"/rva":35552,"/size":133,"/vaddr":6442486496,"@id":"CreateScaledCompatibleBitmap"}
+{"/rva":29184,"/size":0,"/vaddr":6442480128,"@id":"IsCreatePenPresent"}
+{"/rva":130274,"/size":0,"/vaddr":6442581218,"@id":"LpkExtTextOut"}
+{"/rva":155816,"/size":0,"/vaddr":6442606760,"@id":"__imp_GditGetCallerTLStorage"}
 {"/rva":153112,"/size":0,"/vaddr":6442604056,"@id":"__imp_SetTextAlignImpl"}
 {"/rva":155488,"/size":0,"/vaddr":6442606432,"@id":"__imp_WidenPath"}
-{"/rva":31317,"/size":18,"/vaddr":6442482261,"@id":"__imp_load_GetTextMetricsW"}
+{"/rva":31573,"/size":18,"/vaddr":6442482517,"@id":"__imp_load_GetTextMetricsW"}

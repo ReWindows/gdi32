@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25040,"/size":16,"@id":"BRUSHOBJ_hGetColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25472,"/size":16,"@id":"EngAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26336,"/size":16,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23120,"/size":96,"@id":"PolyBezierTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37452,"/size":20,"@id":"__imp_load_EngAcquireSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32322,"/size":18,"@id":"__imp_load_GetEnhMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32412,"/size":20,"@id":"__imp_load_PathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25296,"/size":16,"@id":"BRUSHOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25728,"/size":16,"@id":"EngAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26592,"/size":16,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23376,"/size":96,"@id":"PolyBezierTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37708,"/size":20,"@id":"__imp_load_EngAcquireSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32578,"/size":18,"@id":"__imp_load_GetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32668,"/size":20,"@id":"__imp_load_PathToRegion"}

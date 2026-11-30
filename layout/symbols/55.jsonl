@@ -1,7 +1,7 @@
-{"/rva":122740,"/size":0,"/vaddr":6442573684,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
-{"/rva":27036,"/size":0,"/vaddr":6442477980,"@id":"IsGetObjectAPresent"}
-{"/rva":25440,"/size":16,"/vaddr":6442476384,"@id":"NtGdiEnableEudc"}
-{"/rva":131808,"/size":0,"/vaddr":6442582752,"@id":"ScriptApplyDigitSubstitution"}
+{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
+{"/rva":27292,"/size":0,"/vaddr":6442478236,"@id":"IsGetObjectAPresent"}
+{"/rva":25696,"/size":16,"/vaddr":6442476640,"@id":"NtGdiEnableEudc"}
+{"/rva":131904,"/size":0,"/vaddr":6442582848,"@id":"ScriptApplyDigitSubstitution"}
 {"/rva":153960,"/size":0,"/vaddr":6442604904,"@id":"__imp_GdiConvertAndCheckDC"}
 {"/rva":63424,"/size":0,"/vaddr":6442514368,"@id":"__imp_NtGdiDDCCIGetVCPFeature"}
-{"/rva":43436,"/size":20,"/vaddr":6442494380,"@id":"__imp_load_GetTransform"}
+{"/rva":43692,"/size":20,"/vaddr":6442494636,"@id":"__imp_load_GetTransform"}

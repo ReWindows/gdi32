@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39712,"/size":12,"@id":"GdiEndPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41120,"/size":12,"@id":"GdiPlayScript"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18944,"/size":112,"@id":"GetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28800,"/size":12,"@id":"SetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39968,"/size":12,"@id":"GdiEndPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41376,"/size":12,"@id":"GdiPlayScript"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19200,"/size":112,"@id":"GetTextExtentPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29056,"/size":12,"@id":"SetPixelFormat"}

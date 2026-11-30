@@ -1,11 +1,11 @@
-{"/rva":121784,"/size":0,"/vaddr":6442572728,"@id":"D3DKMTUnlock2"}
-{"/rva":37088,"/size":0,"/vaddr":6442488032,"@id":"DdEntry54"}
+{"/rva":121880,"/size":0,"/vaddr":6442572824,"@id":"D3DKMTUnlock2"}
+{"/rva":37344,"/size":0,"/vaddr":6442488288,"@id":"DdEntry54"}
 {"/rva":4240,"/size":64,"/vaddr":6442455184,"@id":"EqualRgn"}
-{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"GetStringBitmapW"}
-{"/rva":21344,"/size":80,"/vaddr":6442472288,"@id":"GetTextColorStub"}
+{"/rva":26496,"/size":0,"/vaddr":6442477440,"@id":"GetStringBitmapW"}
+{"/rva":21600,"/size":80,"/vaddr":6442472544,"@id":"GetTextColorStub"}
 {"/rva":4752,"/size":0,"/vaddr":6442455696,"@id":"Polyline"}
 {"/rva":144856,"/size":0,"/vaddr":6442595800,"@id":"__hmod__ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":153920,"/size":0,"/vaddr":6442604864,"@id":"__imp_GdiAddGlsRecord"}
 {"/rva":151936,"/size":0,"/vaddr":6442602880,"@id":"__imp_GetBkMode"}
-{"/rva":34380,"/size":20,"/vaddr":6442485324,"@id":"__imp_load_CancelDC"}
-{"/rva":40812,"/size":20,"/vaddr":6442491756,"@id":"__imp_load_GdiIsScreenDC"}
+{"/rva":34636,"/size":20,"/vaddr":6442485580,"@id":"__imp_load_CancelDC"}
+{"/rva":41068,"/size":20,"/vaddr":6442492012,"@id":"__imp_load_GdiIsScreenDC"}

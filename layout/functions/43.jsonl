@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36032,"/size":12,"@id":"DdEntry24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36320,"/size":12,"@id":"DdEntry32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12176,"/size":128,"@id":"DeleteDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44288,"/size":12,"@id":"SelectFontLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43532,"/size":20,"@id":"__imp_load_IsValidEnhMetaRecordOffExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36288,"/size":12,"@id":"DdEntry24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36576,"/size":12,"@id":"DdEntry32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12192,"/size":128,"@id":"DeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44544,"/size":12,"@id":"SelectFontLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43788,"/size":20,"@id":"__imp_load_IsValidEnhMetaRecordOffExt"}

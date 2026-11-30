@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39776,"/size":12,"@id":"GdiEntry10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41516,"/size":20,"@id":"__imp_load_GdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43180,"/size":20,"@id":"__imp_load_GetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14416,"/size":224,"@id":"pldcGet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40032,"/size":12,"@id":"GdiEntry10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41772,"/size":20,"@id":"__imp_load_GdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43436,"/size":20,"@id":"__imp_load_GetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14672,"/size":224,"@id":"pldcGet"}
