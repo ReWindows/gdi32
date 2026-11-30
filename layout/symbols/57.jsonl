@@ -1,4 +1,7 @@
-{"/rva":17808,"/size":0,"/vaddr":6442468752,"@id":"PlgBlt"}
-{"/rva":99836,"/size":0,"/vaddr":6442550780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
-{"/rva":56472,"/size":139,"/vaddr":6442507416,"@id":"__imp_load_CreateDCA"}
-{"/rva":88792,"/size":0,"/vaddr":6442539736,"@id":"ext-ms-win-gdi-metafile-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":122587,"/size":0,"/vaddr":6442573531,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
+{"/rva":125000,"/size":0,"/vaddr":6442575944,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}
+{"/rva":38336,"/size":12,"/vaddr":6442489280,"@id":"GdiConvertBitmapV5"}
+{"/rva":28368,"/size":12,"/vaddr":6442479312,"@id":"PlgBlt"}
+{"/rva":162016,"/size":0,"/vaddr":6442612960,"@id":"__imp_FloodFill"}
+{"/rva":23360,"/size":128,"/vaddr":6442474304,"@id":"vSetPldc"}
+{"/rva":84288,"/size":0,"/vaddr":6442535232,"@id":"ext-ms-win-gdi-metafile-l1-1-1_NULL_THUNK_DATA_DLN"}

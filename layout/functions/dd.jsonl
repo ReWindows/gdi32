@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62675,"/size":18,"@id":"__imp_load_CreateBitmapFromDxSurface2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57464,"/size":18,"@id":"__imp_load_CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32928,"/size":12,"@id":"#ordinal1002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22864,"/size":96,"@id":"PolylineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27040,"/size":18,"@id":"__imp_load_CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45784,"/size":18,"@id":"__imp_load_PolyBezier"}

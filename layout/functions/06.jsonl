@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":43024,"/size":240,"@id":"CloseEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56928,"/size":84,"@id":"IsCreateHalftonePalettePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63728,"/size":18,"@id":"__imp_load_CombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59132,"/size":18,"@id":"__imp_load_GetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56464,"/size":112,"@id":"CloseEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24960,"/size":16,"@id":"DDCCISetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40320,"/size":12,"@id":"GdiPlayPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40480,"/size":12,"@id":"GdiQueryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29054,"/size":18,"@id":"__imp_load_GetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44920,"/size":18,"@id":"__imp_load_LineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45172,"/size":18,"@id":"__imp_load_SetICMModeImpl"}

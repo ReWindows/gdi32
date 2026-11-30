@@ -1,3 +1,11 @@
-{"/rva":75592,"/size":0,"/vaddr":6442526536,"@id":"??_C@_1BE@OAAJBHIE@?$AAB?$AAe?$AAg?$AAi?$AAn?$AAP?$AAa?$AAt?$AAh@"}
-{"/rva":74656,"/size":0,"/vaddr":6442525600,"@id":"??_C@_1CK@OMDIGLMG@?$AAG?$AAe?$AAt?$AAF?$AAo?$AAn?$AAt?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAR@"}
-{"/rva":60906,"/size":18,"/vaddr":6442511850,"@id":"__imp_load_GetKerningPairsA"}
+{"/rva":37408,"/size":12,"/vaddr":6442488352,"@id":"EngLoadModule"}
+{"/rva":40736,"/size":12,"/vaddr":6442491680,"@id":"GdiStartDocEMF"}
+{"/rva":44428,"/size":0,"/vaddr":6442495372,"@id":"IsEndPathImplPresent"}
+{"/rva":36064,"/size":12,"/vaddr":6442487008,"@id":"NtGdiDdGetMoCompBuffInfo"}
+{"/rva":43520,"/size":12,"/vaddr":6442494464,"@id":"SetBitmapAttributes"}
+{"/rva":160872,"/size":0,"/vaddr":6442611816,"@id":"__imp_CreatePenIndirect"}
+{"/rva":163904,"/size":0,"/vaddr":6442614848,"@id":"__imp_CreateScaledCompatibleBitmap"}
+{"/rva":164192,"/size":0,"/vaddr":6442615136,"@id":"__imp_DwmQueryCompositionId"}
+{"/rva":161216,"/size":0,"/vaddr":6442612160,"@id":"__imp_SetWorldTransformImpl"}
+{"/rva":39820,"/size":20,"/vaddr":6442490764,"@id":"__imp_load_GdiGetPageCount"}
+{"/rva":30798,"/size":18,"/vaddr":6442481742,"@id":"__imp_load_GetKerningPairsA"}

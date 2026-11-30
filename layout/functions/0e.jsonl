@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5728,"/size":272,"@id":"CreateICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51552,"/size":256,"@id":"SetPolyFillMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23216,"/size":144,"@id":"CreateICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21008,"/size":144,"@id":"D3DKMTRegisterTrimNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42336,"/size":12,"@id":"GetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61808,"/size":96,"@id":"Polygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22368,"/size":32,"@id":"SetPolyFillMode"}

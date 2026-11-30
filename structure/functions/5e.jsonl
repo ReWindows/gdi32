@@ -1,1 +1,3 @@
-{"@id":"__imp_load_GetRegionData","symbol_ids":["__imp_load_GetRegionData"]}
+{"@id":"EngCreateDeviceBitmap","symbol_ids":["EngCreateDeviceBitmap","NtGdiEngCreateDeviceBitmap"]}
+{"@id":"EnumEnhMetaFile","symbol_ids":["EnumEnhMetaFile","EnumEnhMetaFileStub"]}
+{"@id":"Feature_Servicing_2108c_29020701__private_IsEnabled","symbol_ids":["Feature_Servicing_2108c_29020701__private_IsEnabled"]}

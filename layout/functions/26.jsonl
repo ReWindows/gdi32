@@ -1,2 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59492,"/size":18,"@id":"__imp_load_CreateDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58880,"/size":18,"@id":"__imp_load_SetDIBitsToDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24720,"/size":16,"@id":"BRUSHOBJ_ulGetBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54256,"/size":192,"@id":"D3DKMTSignalSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54608,"/size":400,"@id":"DxTrimWnfCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25728,"/size":16,"@id":"GdiInitSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40160,"/size":12,"@id":"GdiIsUMPDSandboxingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28874,"/size":18,"@id":"__imp_load_CreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44866,"/size":18,"@id":"__imp_load_GetClipBoxImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42700,"/size":20,"@id":"__imp_load_LineDDA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28444,"/size":20,"@id":"__imp_load_SetDIBitsToDevice"}
