@@ -1,8 +1,5 @@
-{"@id":"GetPaletteEntries","symbol_ids":["GetPaletteEntries","GetPaletteEntriesStub"]}
-{"@id":"GetSystemPaletteUse","symbol_ids":["GetSystemPaletteUse"]}
-{"@id":"GetTextFaceA","symbol_ids":["GetTextFaceA","GetTextFaceAStub"]}
-{"@id":"SetViewportOrgEx","symbol_ids":["SetViewportOrgEx","SetViewportOrgExStub"]}
-{"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EventRegister_EventSetInformation"]}
-{"@id":"XLATEOBJ_piVector","symbol_ids":["XLATEOBJ_piVector"]}
+{"@id":"GetPaletteEntries","symbol_ids":["GetPaletteEntries","GetPaletteEntries_Forwarder"]}
+{"@id":"GetTextFaceA","symbol_ids":["GetTextFaceA","GetTextFaceA_Forwarder"]}
+{"@id":"SetViewportOrgEx","symbol_ids":["SetViewportOrgEx","SetViewportOrgEx_Forwarder"]}
 {"@id":"__imp_load_CreateDIBitmap","symbol_ids":["__imp_load_CreateDIBitmap"]}
-{"@id":"__imp_load_GetCharWidthFloatA","symbol_ids":["__imp_load_GetCharWidthFloatA"]}
+{"@id":"__imp_load_SetPolyFillMode","symbol_ids":["__imp_load_SetPolyFillMode"]}

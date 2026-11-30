@@ -1,11 +1,3 @@
-{"/rva":108062,"/size":0,"/vaddr":6442559006,"@id":"D3DKMTCreateKeyedMutex2"}
-{"/rva":111230,"/size":0,"/vaddr":6442562174,"@id":"D3DKMTGetPresentHistory"}
-{"/rva":44364,"/size":0,"/vaddr":6442495308,"@id":"IsRoundRectPresent"}
-{"/rva":134348,"/size":0,"/vaddr":6442585292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-gdi-internal-uap-l1-1-0"}
-{"/rva":159280,"/size":0,"/vaddr":6442610224,"@id":"__imp_SetBitmapAttributes"}
-{"/rva":28900,"/size":18,"/vaddr":6442479844,"@id":"__imp_load_CreateCompatibleBitmap"}
-{"/rva":39148,"/size":20,"/vaddr":6442490092,"@id":"__imp_load_GdiEntry16"}
-{"/rva":36108,"/size":20,"/vaddr":6442487052,"@id":"__imp_load_NtGdiDdLock"}
-{"/rva":43116,"/size":20,"/vaddr":6442494060,"@id":"__imp_load_RemoveFontResourceExA"}
-{"/rva":43596,"/size":20,"/vaddr":6442494540,"@id":"__imp_load_SetColorSpace"}
-{"/rva":44352,"/size":12,"/vaddr":6442495296,"@id":"gdiPlaySpoolStream"}
+{"/procedure_size":34,"/rva":64718,"/size":34,"/vaddr":6442515662,"@id":"__DllMainCRTStartup$filt$3"}
+{"/rva":112000,"/size":0,"/vaddr":6442562944,"@id":"__imp_EndPage"}
+{"/rva":59528,"/size":18,"/vaddr":6442510472,"@id":"__imp_load_CreateCompatibleBitmap"}

@@ -1,10 +1,6 @@
-{"/rva":113398,"/size":0,"/vaddr":6442564342,"@id":"D3DKMTOpenBundleObjectNtHandleFromName"}
-{"/rva":35264,"/size":12,"/vaddr":6442486208,"@id":"NtGdiDdColorControl"}
-{"/rva":158040,"/size":0,"/vaddr":6442608984,"@id":"__imp_GdiConvertFont"}
-{"/rva":158064,"/size":0,"/vaddr":6442609008,"@id":"__imp_GdiConvertRegion"}
-{"/rva":43180,"/size":20,"/vaddr":6442494124,"@id":"__imp_load_RemoveFontResourceTracking"}
-{"/rva":29080,"/size":18,"/vaddr":6442480024,"@id":"__imp_load_SetBkColor"}
-{"/rva":62512,"/size":0,"/vaddr":6442513456,"@id":"__imp_vFreeUFIHashTable"}
-{"/rva":69472,"/size":0,"/vaddr":6442520416,"@id":"__sz_ext_ms_win_gdi_internal_desktop_l1_1_1_dll"}
-{"/rva":62312,"/size":0,"/vaddr":6442513256,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":76432,"/size":0,"/vaddr":6442527376,"@id":"ext-ms-win-gdi-font-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":76904,"/size":0,"/vaddr":6442527848,"@id":"??_C@_1BA@JHCNAMCG@?$AAE?$AAn?$AAd?$AAP?$AAa?$AAg?$AAe@"}
+{"/rva":72736,"/size":0,"/vaddr":6442523680,"@id":"??_C@_1CA@EMAKDOIA@?$AAG?$AAd?$AAi?$AAG?$AAr?$AAa?$AAd?$AAi?$AAe?$AAn?$AAt?$AAF?$AAi?$AAl?$AAl@"}
+{"/rva":72928,"/size":0,"/vaddr":6442523872,"@id":"??_C@_1CC@CMPLCIC@?$AAS?$AAe?$AAt?$AAV?$AAi?$AAe?$AAw?$AAp?$AAo?$AAr?$AAt?$AAE?$AAx?$AAt?$AAE@"}
+{"/rva":22000,"/size":272,"/vaddr":6442472944,"@id":"GetWorldTransform_Forwarder"}
+{"/rva":58772,"/size":18,"/vaddr":6442509716,"@id":"__imp_load_SetBkColor"}
+{"/rva":88592,"/size":0,"/vaddr":6442539536,"@id":"ext-ms-win-gdi-font-l1-1-2_NULL_THUNK_DATA_DLN"}
