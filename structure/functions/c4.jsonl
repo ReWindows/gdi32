@@ -1,0 +1,4 @@
+{"@id":"D3DKMTDispMgrCreate","symbol_ids":["D3DKMTDispMgrCreate","NtGdiDdDDIDispMgrCreate"]}
+{"@id":"D3DKMTSubmitSignalSyncObjectsToHwQueue","symbol_ids":["D3DKMTSubmitSignalSyncObjectsToHwQueue","NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"]}
+{"@id":"GdiProcessSetup","symbol_ids":["GdiProcessSetup"]}
+{"@id":"__imp_load_NtGdiFONTOBJ_pfdg","symbol_ids":["__imp_load_NtGdiFONTOBJ_pfdg"]}

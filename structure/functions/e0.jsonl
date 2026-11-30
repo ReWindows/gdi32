@@ -1,2 +1,6 @@
-{"@id":"IsCreateBitmapIndirectPresent","symbol_ids":["IsCreateBitmapIndirectPresent","IsCreatePatternBrushPresent","IsCreatePenPresent","IsDPtoLPPresent","IsGdiAlphaBlendPresent","IsGetBkColorPresent","IsGetBkModePresent","IsGetPixelPresent","IsGetViewportOrgExPresent","IsOffsetViewportOrgExPresent","IsPatBltPresent","IsPolylinePresent","IsRectanglePresent","IsSetBkColorPresent","IsSetBkModePresent","IsSetStretchBltModePresent","IsSetWindowExtExPresent","IsSetWindowOrgExPresent"]}
-{"@id":"SetBrushOrgEx","symbol_ids":["SetBrushOrgEx","SetBrushOrgEx_Forwarder"]}
+{"@id":"#ordinal1000","symbol_ids":["#ordinal1000","DwmHLSurfSetSignalOnDirty"]}
+{"@id":"D3DKMTOpenAdapterFromLuid","symbol_ids":["D3DKMTOpenAdapterFromLuid","NtGdiDdDDIOpenAdapterFromLuid"]}
+{"@id":"GdiGetDevmodeForPage","symbol_ids":["GdiGetDevmodeForPage"]}
+{"@id":"IsCreateBitmapIndirectPresent","symbol_ids":["IsCreateBitmapIndirectPresent","IsCreatePatternBrushPresent","IsCreatePenPresent","IsDPtoLPPresent","IsGetBkColorPresent","IsGetPixelPresent","IsGetViewportOrgExPresent","IsPatBltPresent","IsPolylinePresent","IsSetBkColorPresent","IsSetWindowExtExPresent","IsSetWindowOrgExPresent"]}
+{"@id":"SetBrushOrgEx","symbol_ids":["SetBrushOrgEx"]}
+{"@id":"__imp_load_NtGdiSTROBJ_vEnumStart","symbol_ids":["__imp_load_NtGdiSTROBJ_vEnumStart"]}

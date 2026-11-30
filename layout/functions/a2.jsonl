@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57808,"/size":84,"@id":"IsAddFontMemResourceExPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31744,"/size":16,"@id":"D3DKMTShareObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39760,"/size":12,"@id":"GdiEntry14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39612,"/size":20,"@id":"__imp_load_GdiEntry1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38268,"/size":20,"@id":"__imp_load_NtGdiFONTOBJ_cGetGlyphs"}

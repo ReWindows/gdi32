@@ -1,4 +1,11 @@
-{"/rva":74176,"/size":0,"/vaddr":6442525120,"@id":"??_C@_1CG@EMLJENJN@?$AAG?$AAe?$AAt?$AAT?$AAe?$AAx?$AAt?$AAC?$AAh?$AAa?$AAr?$AAs?$AAe?$AAt?$AAI?$AAn?$AAf?$AAo?$AA?$AA@"}
-{"/rva":48896,"/size":0,"/vaddr":6442499840,"@id":"RectInRegion"}
-{"/rva":65952,"/size":0,"/vaddr":6442516896,"@id":"_load_config_used"}
-{"/rva":111744,"/size":0,"/vaddr":6442562688,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLA"}
+{"/rva":29232,"/size":0,"/vaddr":6442480176,"@id":"D3DKMTCreateBundleObject"}
+{"/rva":21104,"/size":80,"/vaddr":6442472048,"@id":"D3DKMTSetVidPnSourceOwner"}
+{"/rva":38992,"/size":12,"/vaddr":6442489936,"@id":"GdiConvertDC"}
+{"/rva":29264,"/size":16,"/vaddr":6442480208,"@id":"NtGdiDdDDICreateContextVirtual"}
+{"/rva":32192,"/size":16,"/vaddr":6442483136,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
+{"/rva":50512,"/size":240,"/vaddr":6442501456,"@id":"RectInRegion"}
+{"/rva":127374,"/size":0,"/vaddr":6442578318,"@id":"ScriptString_pSize"}
+{"/rva":64464,"/size":0,"/vaddr":6442515408,"@id":"__imp_RtlFreeHeap"}
+{"/rva":46436,"/size":18,"/vaddr":6442497380,"@id":"__imp_load_NtGdiCreateHalftonePalette"}
+{"/rva":61808,"/size":0,"/vaddr":6442512752,"@id":"_load_config_used"}
+{"/rva":152480,"/size":0,"/vaddr":6442603424,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLA"}

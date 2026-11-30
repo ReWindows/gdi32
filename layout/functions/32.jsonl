@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59294,"/size":18,"@id":"__imp_load_GetOutlineTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31888,"/size":16,"@id":"D3DKMTSubmitPresentBltToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41616,"/size":12,"@id":"GdiValidateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26230,"/size":18,"@id":"__imp_load_GetOutlineTextMetricsA"}

@@ -1,2 +1,12 @@
-{"/rva":72504,"/size":0,"/vaddr":6442523448,"@id":"??_C@_1BK@MJMKEAAA@?$AAP?$AAo?$AAl?$AAy?$AAB?$AAe?$AAz?$AAi?$AAe?$AAr?$AAT?$AAo?$AA?$AA@"}
-{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"GetMetaFileW"}
+{"/rva":34160,"/size":0,"/vaddr":6442485104,"@id":"DDCCIGetCapabilitiesStringLength"}
+{"/rva":28240,"/size":12,"/vaddr":6442479184,"@id":"DwmHLSurfCloseCompositorRef"}
+{"/rva":38736,"/size":12,"/vaddr":6442489680,"@id":"GdiAddInitialFonts"}
+{"/rva":53936,"/size":80,"/vaddr":6442504880,"@id":"GetEnhMetaFileDescriptionAStub"}
+{"/rva":43216,"/size":12,"/vaddr":6442494160,"@id":"GetMetaFileW"}
+{"/rva":29776,"/size":16,"/vaddr":6442480720,"@id":"NtDxgkEndTrackedWorkload"}
+{"/rva":30128,"/size":16,"/vaddr":6442481072,"@id":"NtGdiDdDDIGetPresentHistory"}
+{"/rva":31584,"/size":16,"/vaddr":6442482528,"@id":"NtGdiDdDDISetProcessDeviceRemovalSupport"}
+{"/rva":155040,"/size":0,"/vaddr":6442605984,"@id":"__imp_GetArcDirection"}
+{"/rva":64264,"/size":0,"/vaddr":6442515208,"@id":"__imp_MF_DeleteObject"}
+{"/rva":62336,"/size":0,"/vaddr":6442513280,"@id":"__imp_SelectObjectImpl"}
+{"/rva":37628,"/size":20,"/vaddr":6442488572,"@id":"__imp_load_EngQueryLocalTime"}
