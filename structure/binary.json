@@ -1,13 +1,9 @@
 {
-  "dependencies": [
-    "ntdll.dll",
-    "win32u.dll"
-  ],
   "file": "gdi32.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "FEBDCAE74040F6E9385D648DD4BA043B",
+  "pdb_guid": "570B48EFE51E2F00F2CBA1218F7E79E8",
   "pdb_name": "gdi32.pdb",
-  "sha256": "3efbdc2107bcc45ef9818c21d6ccd4318e3ffde3085973cc0d30acfcbf858881",
-  "timestamp": "2944372352"
+  "sha256": "0f723466431427857312bd4de0aca5862ffc19febbe81d0ef69364c397239e71",
+  "timestamp": "3233378958"
 }

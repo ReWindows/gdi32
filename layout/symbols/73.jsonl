@@ -1,7 +1,6 @@
-{"/rva":4624,"/size":0,"/vaddr":6442455568,"@id":"CreateFontW"}
-{"/rva":18256,"/size":80,"/vaddr":6442469200,"@id":"GetViewportOrgExStub"}
-{"/rva":36768,"/size":12,"/vaddr":6442487712,"@id":"NtGdiDdAddAttachedSurface"}
-{"/rva":158296,"/size":0,"/vaddr":6442609240,"@id":"__imp_GdiGetBitmapBitsSize"}
-{"/rva":44590,"/size":18,"/vaddr":6442495534,"@id":"__imp_load_CreateScalableFontResourceWImpl"}
-{"/rva":38124,"/size":20,"/vaddr":6442489068,"@id":"__imp_load_GdiConsoleTextOut"}
-{"/rva":76008,"/size":0,"/vaddr":6442526952,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":75000,"/size":0,"/vaddr":6442525944,"@id":"??_C@_1BK@LPEEHBPH@?$AAE?$AAn?$AAu?$AAm?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe@"}
+{"/rva":37136,"/size":0,"/vaddr":6442488080,"@id":"CreateFontW"}
+{"/rva":63608,"/size":0,"/vaddr":6442514552,"@id":"IsGetRandomRgnPresent"}
+{"/rva":26464,"/size":272,"/vaddr":6442477408,"@id":"OffsetWindowOrgEx_Forwarder"}
+{"/rva":7776,"/size":256,"/vaddr":6442458720,"@id":"SetDCBrushColor_Forwarder"}
+{"/rva":88272,"/size":0,"/vaddr":6442539216,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLN"}

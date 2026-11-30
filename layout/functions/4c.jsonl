@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25440,"/size":16,"@id":"EngTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40128,"/size":12,"@id":"GdiPlayDCScript"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43072,"/size":12,"@id":"QueryFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28124,"/size":20,"@id":"__imp_load_GetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45094,"/size":18,"@id":"__imp_load_SetMiterLimitImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24240,"/size":336,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59042,"/size":18,"@id":"__imp_load_GetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55568,"/size":392,"@id":"__report_gsfailure"}

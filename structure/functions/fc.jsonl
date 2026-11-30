@@ -1,8 +1,4 @@
-{"@id":"CreatePolygonRgn","symbol_ids":["CreatePolygonRgn"]}
-{"@id":"ExtCreatePen","symbol_ids":["ExtCreatePen"]}
-{"@id":"__imp_load_EngDeleteSemaphore","symbol_ids":["__imp_load_EngDeleteSemaphore"]}
+{"@id":"CreatePolygonRgn","symbol_ids":["CreatePolygonRgn","CreatePolygonRgn_Forwarder"]}
+{"@id":"IsCombineRgnPresent","symbol_ids":["IsCombineRgnPresent","IsCreatePolygonRgnPresent","IsCreateRectRgnIndirectPresent","IsCreateRectRgnPresent","IsEqualRgnPresent","IsExtCreateRegionPresent","IsFillRgnPresent","IsGetRegionDataPresent","IsGetRgnBoxPresent","IsIntersectClipRectPresent","IsOffsetRgnPresent","IsRectInRegionPresent","IsSelectClipRgnPresent","IsSetMetaRgnPresent","IsSetPolyFillModePresent","IsSetRectRgnPresent"]}
 {"@id":"__imp_load_GetDCBrushColor","symbol_ids":["__imp_load_GetDCBrushColor"]}
-{"@id":"__imp_load_NtGdiDdColorControl","symbol_ids":["__imp_load_NtGdiDdColorControl"]}
-{"@id":"__imp_load_NtGdiDdCreateD3DBuffer","symbol_ids":["__imp_load_NtGdiDdCreateD3DBuffer"]}
-{"@id":"__imp_load_NtGdiDdSetColorKey","symbol_ids":["__imp_load_NtGdiDdSetColorKey"]}
-{"@id":"__imp_load_SelectFontLocal","symbol_ids":["__imp_load_SelectFontLocal"]}
+{"@id":"__imp_load_GetRandomRgn","symbol_ids":["__imp_load_GetRandomRgn"]}

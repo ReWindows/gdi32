@@ -1,4 +1,1 @@
-{"@id":"EngMultiByteToUnicodeN","symbol_ids":["EngMultiByteToUnicodeN"]}
-{"@id":"GdiConvertFont","symbol_ids":["GdiConvertFont"]}
-{"@id":"GetBitmapBits","symbol_ids":["GetBitmapBits","GetBitmapBitsStub"]}
-{"@id":"GetTextExtentPointA","symbol_ids":["GetTextExtentPointA","GetTextExtentPointAStub"]}
+{"@id":"GetBitmapBits","symbol_ids":["GetBitmapBits","GetBitmapBits_Forwarder"]}

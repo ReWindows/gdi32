@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10272,"/size":144,"@id":"CreateDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50080,"/size":32,"@id":"D3DKMTSetDisplayPrivateDriverFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35424,"/size":12,"@id":"DdEntry2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36672,"/size":12,"@id":"DdEntry55"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36908,"/size":20,"@id":"__imp_load_DrawEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42380,"/size":20,"@id":"__imp_load_GetSystemPaletteUse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30540,"/size":18,"@id":"__imp_load_GetTextExtentPoint32W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28476,"/size":20,"@id":"__imp_load_SwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22544,"/size":304,"@id":"CreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60762,"/size":18,"@id":"__imp_load_GetTextExtentPoint32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58700,"/size":18,"@id":"__imp_load_SwapBuffers"}

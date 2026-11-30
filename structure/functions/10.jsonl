@@ -1,4 +1,2 @@
-{"@id":"DdEntry35","symbol_ids":["DdEntry35","NtGdiDdGetMoCompBuffInfo"]}
-{"@id":"__imp_load_GdiEndDocEMF","symbol_ids":["__imp_load_GdiEndDocEMF"]}
-{"@id":"__imp_load_NtGdiD3dContextDestroyAll","symbol_ids":["__imp_load_NtGdiD3dContextDestroyAll"]}
-{"@id":"__imp_load_NtGdiDdDestroyMoComp","symbol_ids":["__imp_load_NtGdiDdDestroyMoComp"]}
+{"@id":"_CRT_INIT","symbol_ids":["_CRT_INIT"]}
+{"@id":"__DllMainCRTStartup$fin$5","symbol_ids":["__DllMainCRTStartup$fin$5"]}
