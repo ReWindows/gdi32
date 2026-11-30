@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":91364,"/size":231,"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75856,"/size":112,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105024,"/size":64,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305304,"/size":92,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616544,"/size":240,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527808,"/size":424,"@id":"CheckAndGetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353024,"/size":16,"@id":"NtGdiWidenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355760,"/size":16,"@id":"NtUserHungWindowFromGhostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355968,"/size":16,"@id":"NtUserInjectMouseInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358064,"/size":16,"@id":"NtUserUnregisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305352,"/size":92,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616752,"/size":240,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527920,"/size":424,"@id":"CheckAndGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353072,"/size":16,"@id":"NtGdiWidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355808,"/size":16,"@id":"NtUserHungWindowFromGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356016,"/size":16,"@id":"NtUserInjectMouseInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358112,"/size":16,"@id":"NtUserUnregisterHotKey"}

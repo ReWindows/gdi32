@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":469280,"/size":96,"@id":"GetCharWidthI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176528,"/size":64,"@id":"GetTextExtentExPointWPri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601584,"/size":260,"@id":"MF_SetPaletteEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351360,"/size":16,"@id":"NtGdiGetDhpdev"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353072,"/size":16,"@id":"NtGdiXLATEOBJ_cGetPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340848,"/size":16,"@id":"NtUserCallNextHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355312,"/size":16,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603040,"/size":244,"@id":"WriteFontDataAsEMFComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469392,"/size":96,"@id":"GetCharWidthI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176576,"/size":64,"@id":"GetTextExtentExPointWPri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601776,"/size":260,"@id":"MF_SetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351408,"/size":16,"@id":"NtGdiGetDhpdev"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353120,"/size":16,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340896,"/size":16,"@id":"NtUserCallNextHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355360,"/size":16,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603232,"/size":244,"@id":"WriteFontDataAsEMFComment"}

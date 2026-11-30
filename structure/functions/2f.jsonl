@@ -4,6 +4,7 @@
 {"@id":"DdEntry15","symbol_ids":["DdEntry15","NtGdiDdCreateDirectDrawObject","ZwGdiDdCreateDirectDrawObject"]}
 {"@id":"EndDocPrinterEx","symbol_ids":["EndDocPrinterEx"]}
 {"@id":"GetAspectRatioFilterEx","symbol_ids":["GetAspectRatioFilterEx"]}
+{"@id":"LongToUShort","symbol_ids":["LongToUShort"]}
 {"@id":"NtUserGetCIMSSM","symbol_ids":["NtUserGetCIMSSM","ZwUserGetCIMSSM"]}
 {"@id":"NtUserSetThreadDesktop","symbol_ids":["NtUserSetThreadDesktop","ZwUserSetThreadDesktop"]}
 {"@id":"bRecordEmbedFonts","symbol_ids":["bRecordEmbedFonts"]}
