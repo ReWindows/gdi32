@@ -1,7 +1,1 @@
-{"@id":"GetOPMInformation","symbol_ids":["GetOPMInformation","NtGdiGetOPMInformation"]}
-{"@id":"__imp_load_ColorMatchToTarget","symbol_ids":["__imp_load_ColorMatchToTarget"]}
-{"@id":"__imp_load_EngCreateBitmap","symbol_ids":["__imp_load_EngCreateBitmap"]}
-{"@id":"__imp_load_EngCreateDeviceSurface","symbol_ids":["__imp_load_EngCreateDeviceSurface"]}
-{"@id":"__imp_load_GetGlyphOutlineWow","symbol_ids":["__imp_load_GetGlyphOutlineWow"]}
-{"@id":"__imp_load_GetTextExtentExPointA","symbol_ids":["__imp_load_GetTextExtentExPointA"]}
-{"@id":"bCreateDCW","symbol_ids":["bCreateDCW"]}
+{"@id":"IsExtTextOutAPresent","symbol_ids":["IsExtTextOutAPresent","IsExtTextOutWPresent","IsGetCharABCWidthsWPresent","IsGetCharWidth32APresent","IsGetCharWidthAPresent","IsGetCharWidthWPresent","IsGetGlyphIndicesWPresent","IsGetGlyphOutlineWPresent","IsGetKerningPairsAPresent","IsGetKerningPairsWPresent","IsGetOutlineTextMetricsAPresent","IsGetOutlineTextMetricsWPresent","IsGetTextCharsetInfoPresent","IsGetTextExtentExPointWPresent","IsGetTextFaceWPresent","IsSetTextAlignPresent","IsSetTextColorPresent","IsTextOutWPresent"]}

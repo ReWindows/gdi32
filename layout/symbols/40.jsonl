@@ -1,12 +1,4 @@
-{"/rva":72072,"/size":0,"/vaddr":6442523016,"@id":"??_C@_1DG@DIFDOBFI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":111142,"/size":0,"/vaddr":6442562086,"@id":"D3DKMTAcquireKeyedMutex"}
-{"/rva":20272,"/size":80,"/vaddr":6442471216,"@id":"GetClipRgnStub"}
-{"/rva":37780,"/size":84,"/vaddr":6442488724,"@id":"IsSetWindowOrgExPresent"}
-{"/rva":22864,"/size":80,"/vaddr":6442473808,"@id":"SetWorldTransform"}
-{"/rva":160128,"/size":0,"/vaddr":6442611072,"@id":"__imp_CreateEnhMetaFileA"}
-{"/rva":157680,"/size":0,"/vaddr":6442608624,"@id":"__imp_DescribePixelFormat"}
-{"/rva":158288,"/size":0,"/vaddr":6442609232,"@id":"__imp_GdiEntry16"}
-{"/rva":159144,"/size":0,"/vaddr":6442610088,"@id":"__imp_GetTextExtentExPointWPri"}
-{"/rva":47500,"/size":20,"/vaddr":6442498444,"@id":"__imp_load_GdiAddGlsRecord"}
-{"/rva":50956,"/size":20,"/vaddr":6442501900,"@id":"__imp_load_GetCharWidth32W"}
-{"/rva":56009,"/size":139,"/vaddr":6442506953,"@id":"__imp_load_UpdateColors"}
+{"/rva":76696,"/size":0,"/vaddr":6442527640,"@id":"??_C@_1DG@DIFDOBFI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":7744,"/size":84,"/vaddr":6442458688,"@id":"IsSetWindowOrgExPresent"}
+{"/rva":38080,"/size":0,"/vaddr":6442489024,"@id":"SetWorldTransform"}
+{"/rva":120072,"/size":0,"/vaddr":6442571016,"@id":"__imp_CreateEnhMetaFileA"}
