@@ -1,13 +1,3 @@
-{"/rva":46992,"/size":0,"/vaddr":6442497936,"@id":"#ordinal1008"}
-{"/rva":101189,"/size":0,"/vaddr":6442552133,"@id":"D3DKMTDestroyKeyedMutex"}
-{"/rva":104410,"/size":0,"/vaddr":6442555354,"@id":"D3DKMTInvalidateCache"}
-{"/rva":104512,"/size":0,"/vaddr":6442555456,"@id":"D3DKMTLock2"}
-{"/rva":33264,"/size":0,"/vaddr":6442484208,"@id":"EngTextOut"}
-{"/rva":35984,"/size":0,"/vaddr":6442486928,"@id":"GdiGetSpoolMessage"}
-{"/rva":22336,"/size":12,"/vaddr":6442473280,"@id":"GetBrushOrgEx"}
-{"/rva":38160,"/size":12,"/vaddr":6442489104,"@id":"GetGlyphOutlineWow"}
-{"/rva":141904,"/size":0,"/vaddr":6442592848,"@id":"__imp_ExtFloodFill"}
-{"/rva":140112,"/size":0,"/vaddr":6442591056,"@id":"__imp_GetTextAlign"}
-{"/rva":139480,"/size":0,"/vaddr":6442590424,"@id":"__imp_StretchBlt"}
-{"/rva":41708,"/size":18,"/vaddr":6442492652,"@id":"__imp_load_CloseFigureImpl"}
-{"/rva":42752,"/size":18,"/vaddr":6442493696,"@id":"__imp_load_GetTextExtentPoint32A"}
+{"/rva":25200,"/size":0,"/vaddr":6442476144,"@id":"GetBrushOrgEx"}
+{"/rva":111720,"/size":0,"/vaddr":6442562664,"@id":"__imp_GetTextAlign"}
+{"/rva":110976,"/size":0,"/vaddr":6442561920,"@id":"__imp_StretchBlt"}

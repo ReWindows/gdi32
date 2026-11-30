@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32624,"/size":12,"@id":"EngFreeModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24300,"/size":20,"@id":"__imp_load_GetKerningPairsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38300,"/size":20,"@id":"__imp_load_GetLogColorSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32764,"/size":20,"@id":"__imp_load_NtGdiEngLineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32988,"/size":20,"@id":"__imp_load_NtGdiEngPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59312,"/size":18,"@id":"__imp_load_GetKerningPairsW"}
