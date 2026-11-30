@@ -1,4 +1,4 @@
-{"/rva":662128,"/size":112,"/vaddr":6443113072,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
+{"/rva":662144,"/size":112,"/vaddr":6443113088,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
 {"/rva":68740,"/size":240,"/vaddr":6442519684,"@id":"?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z"}
 {"/rva":1337360,"/size":0,"/vaddr":6443788304,"@id":"?byArabicCharAttribute@ShapingLibraryInternal@@3QBEB"}
 {"/rva":336816,"/size":0,"/vaddr":6442787760,"@id":"D3DKMTPresentMultiPlaneOverlay2"}
@@ -11,7 +11,7 @@
 {"/rva":338816,"/size":0,"/vaddr":6442789760,"@id":"NtGdiEngCreateDeviceBitmap"}
 {"/rva":343072,"/size":0,"/vaddr":6442794016,"@id":"NtUserGetDesktopID"}
 {"/rva":346000,"/size":0,"/vaddr":6442796944,"@id":"NtUserSetWindowCompositionAttribute"}
-{"/rva":638944,"/size":352,"/vaddr":6443089888,"@id":"ScriptGetFontAlternateGlyphs"}
+{"/rva":638960,"/size":352,"/vaddr":6443089904,"@id":"ScriptGetFontAlternateGlyphs"}
 {"/rva":333584,"/size":16,"/vaddr":6442784528,"@id":"ZwDCompositionDuplicateSwapchainHandleToDwm"}
 {"/rva":334368,"/size":16,"/vaddr":6442785312,"@id":"ZwGdiAbortPath"}
 {"/rva":334640,"/size":16,"/vaddr":6442785584,"@id":"ZwGdiCancelDC"}

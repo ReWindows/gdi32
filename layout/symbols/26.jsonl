@@ -1,6 +1,6 @@
 {"/rva":175248,"/size":64,"/vaddr":6442626192,"@id":"??0?$CCacheSlot@UARABIC_FONT_CACHE_DATA@@$0BBG@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":1333488,"/size":0,"/vaddr":6443784432,"@id":"??_C@_0BB@GHMBNOIP@wglCreateContext?$AA@"}
-{"/rva":787240,"/size":276,"/vaddr":6443238184,"@id":"?AddToPutOutList@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@PEBGKKPEBEH@Z"}
+{"/rva":787256,"/size":276,"/vaddr":6443238200,"@id":"?AddToPutOutList@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@PEBGKKPEBEH@Z"}
 {"/rva":233744,"/size":0,"/vaddr":6442684688,"@id":"?FreeMem@CUspShapingClient@@UEAAXPEAX@Z"}
 {"/rva":608592,"/size":96,"/vaddr":6443059536,"@id":"?bCheckRecord@MRFILLRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":334560,"/size":0,"/vaddr":6442785504,"@id":"BRUSHOBJ_ulGetBrushColor"}

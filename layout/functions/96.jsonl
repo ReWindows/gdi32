@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":609488,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260832,"/size":896,"@id":"CombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729836,"/size":1428,"@id":"EditGetNextBoundaries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729852,"/size":1428,"@id":"EditGetNextBoundaries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166160,"/size":280,"@id":"EditStringAnalyse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338736,"/size":16,"@id":"EngCheckAbort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331936,"/size":16,"@id":"NtUserCloseClipboard"}

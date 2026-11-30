@@ -1,6 +1,6 @@
 {"/rva":288864,"/size":0,"/vaddr":6442739808,"@id":"#ordinal1010"}
 {"/rva":866864,"/size":0,"/vaddr":6443317808,"@id":"??_C@_0BH@GJDGICPH@UninstallColorProfileW?$AA@"}
-{"/rva":712520,"/size":448,"/vaddr":6443163464,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":712536,"/size":448,"/vaddr":6443163480,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/rva":869152,"/size":0,"/vaddr":6443320096,"@id":"?afnbMRPlay@@3QBQ8MR@@EAAHPEAXPEAUtagHANDLETABLE@@I@ZB"}
 {"/procedure_size":706,"/rva":152256,"/size":706,"/vaddr":6442603200,"@id":"CUspShapingDrawingSurface::DrawGlyphs"}
 {"/rva":95276,"/size":164,"/vaddr":6442546220,"@id":"GetDCObject"}
@@ -19,7 +19,7 @@
 {"/rva":336128,"/size":16,"/vaddr":6442787072,"@id":"ZwGdiDdDDIGetResourcePresentPrivateDriverData"}
 {"/rva":339824,"/size":16,"/vaddr":6442790768,"@id":"ZwGdiGetGlyphOutline"}
 {"/rva":331728,"/size":16,"/vaddr":6442782672,"@id":"ZwUserGetMenuBarInfo"}
-{"/procedure_size":131,"/rva":719904,"/size":131,"/vaddr":6443170848,"@id":"ag_action_8_proc"}
+{"/procedure_size":131,"/rva":719920,"/size":131,"/vaddr":6443170864,"@id":"ag_action_8_proc"}
 {"/rva":1460744,"/size":0,"/vaddr":6443911688,"@id":"gpwcSystemDir"}
 {"/procedure_size":294,"/rva":196284,"/size":294,"/vaddr":6442647228,"@id":"otlValueRecord::adjustPos"}
 {"/rva":1448768,"/size":0,"/vaddr":6443899712,"@id":"semGlLoad"}
