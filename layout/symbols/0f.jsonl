@@ -1,6 +1,10 @@
-{"/rva":72552,"/size":0,"/vaddr":6442523496,"@id":"??_C@_1BK@MJMKEAAA@?$AAP?$AAo?$AAl?$AAy?$AAB?$AAe?$AAz?$AAi?$AAe?$AAr?$AAT?$AAo@"}
-{"/rva":64448,"/size":12,"/vaddr":6442515392,"@id":"ApiSetQueryApiSetPresence"}
-{"/rva":13888,"/size":256,"/vaddr":6442464832,"@id":"CreatePen_Forwarder"}
-{"/rva":53840,"/size":224,"/vaddr":6442504784,"@id":"EndDoc_Forwarder"}
-{"/rva":111312,"/size":0,"/vaddr":6442562256,"@id":"__imp_GetDIBColorTable"}
-{"/rva":110752,"/size":0,"/vaddr":6442561696,"@id":"__imp_GetObjectW"}
+{"/rva":46320,"/size":16,"/vaddr":6442497264,"@id":"ApiSetQueryApiSetPresence"}
+{"/rva":58608,"/size":144,"/vaddr":6442509552,"@id":"RoundRectStub"}
+{"/rva":44512,"/size":12,"/vaddr":6442495456,"@id":"UpdateICMRegKeyA"}
+{"/rva":160208,"/size":0,"/vaddr":6442611152,"@id":"__imp_GetDIBColorTable"}
+{"/rva":159880,"/size":0,"/vaddr":6442610824,"@id":"__imp_GetObjectW"}
+{"/rva":36940,"/size":20,"/vaddr":6442487884,"@id":"__imp_load_DwmCreatedBitmapRemotingOutput"}
+{"/rva":38764,"/size":20,"/vaddr":6442489708,"@id":"__imp_load_GdiCurrentProcessSplWow64"}
+{"/rva":41452,"/size":20,"/vaddr":6442492396,"@id":"__imp_load_GetCharABCWidthsFloatA"}
+{"/rva":45330,"/size":18,"/vaddr":6442496274,"@id":"__imp_load_RectangleImpl"}
+{"/rva":74208,"/size":0,"/vaddr":6442525152,"@id":"gCacheHandleOffsets"}
