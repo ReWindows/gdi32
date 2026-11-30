@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30704,"/size":16,"@id":"GetTextColor#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30752,"/size":16,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49312,"/size":16,"@id":"NtGdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48320,"/size":32,"@id":"__imp_load_GetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57920,"/size":32,"@id":"__imp_load_NtGdiSTROBJ_bEnumPositionsOnly"}

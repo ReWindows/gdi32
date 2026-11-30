@@ -1,4 +1,6 @@
-{"@id":"GetBkMode#1","symbol_ids":["GetBkMode"]}
-{"@id":"GetCharWidth32A#1","symbol_ids":["GetCharWidth32A"]}
-{"@id":"GetEnhMetaFileBits#1","symbol_ids":["GetEnhMetaFileBits"]}
-{"@id":"SetBrushOrgEx","symbol_ids":["SetBrushOrgEx","SetBrushOrgEx_Forwarder"]}
+{"@id":"#ordinal1000","symbol_ids":["#ordinal1000","DwmHLSurfSetSignalOnDirty"]}
+{"@id":"D3DKMTOpenAdapterFromLuid","symbol_ids":["D3DKMTOpenAdapterFromLuid","NtGdiDdDDIOpenAdapterFromLuid"]}
+{"@id":"GdiGetDevmodeForPage","symbol_ids":["GdiGetDevmodeForPage"]}
+{"@id":"SetBrushOrgEx","symbol_ids":["SetBrushOrgEx"]}
+{"@id":"__imp_load_NtGdiCreateEllipticRgn","symbol_ids":["__imp_load_NtGdiCreateEllipticRgn"]}
+{"@id":"__imp_load_NtGdiSTROBJ_vEnumStart","symbol_ids":["__imp_load_NtGdiSTROBJ_vEnumStart"]}

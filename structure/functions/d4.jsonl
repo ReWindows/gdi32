@@ -1,2 +1,3 @@
-{"@id":"CreateEnhMetaFileA#1","symbol_ids":["CreateEnhMetaFileA"]}
-{"@id":"CreateEnhMetaFileW#1","symbol_ids":["CreateEnhMetaFileW"]}
+{"@id":"__imp_load_GdiEntry4","symbol_ids":["__imp_load_GdiEntry4"]}
+{"@id":"__imp_load_GdiSetPixelFormat","symbol_ids":["__imp_load_GdiSetPixelFormat"]}
+{"@id":"hdcCreateDCW","symbol_ids":["hdcCreateDCW"]}

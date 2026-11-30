@@ -1,6 +1,9 @@
-{"@id":"CreateCompatibleBitmap#1","symbol_ids":["CreateCompatibleBitmap"]}
-{"@id":"ExtTextOutA#1","symbol_ids":["ExtTextOutA"]}
-{"@id":"GetOutlineTextMetricsW#1","symbol_ids":["GetOutlineTextMetricsW"]}
-{"@id":"GetTextFaceA#1","symbol_ids":["GetTextFaceA"]}
-{"@id":"SetTextCharacterExtra","symbol_ids":["SetTextCharacterExtra","SetTextCharacterExtra_Forwarder"]}
+{"@id":"D3DKMTOpenAdapterFromDeviceName","symbol_ids":["D3DKMTOpenAdapterFromDeviceName","NtGdiDdDDIOpenAdapterFromDeviceName"]}
+{"@id":"NtGdiGetBitmapDimension","symbol_ids":["NtGdiGetBitmapDimension"]}
+{"@id":"NtGdiUpdateColors","symbol_ids":["NtGdiUpdateColors"]}
+{"@id":"SetTextCharacterExtra","symbol_ids":["SetTextCharacterExtra"]}
 {"@id":"__imp_load_GetObjectW","symbol_ids":["__imp_load_GetObjectW"]}
+{"@id":"__imp_load_NtGdiCreatePen","symbol_ids":["__imp_load_NtGdiCreatePen"]}
+{"@id":"__imp_load_NtGdiEngCreatePalette","symbol_ids":["__imp_load_NtGdiEngCreatePalette"]}
+{"@id":"__imp_load_NtGdiGetBoundsRect","symbol_ids":["__imp_load_NtGdiGetBoundsRect"]}
+{"@id":"__imp_load_NtGdiSaveDC","symbol_ids":["__imp_load_NtGdiSaveDC"]}

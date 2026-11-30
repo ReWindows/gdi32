@@ -1,4 +1,11 @@
-{"@id":"GetNearestPaletteIndex","symbol_ids":["GetNearestPaletteIndex","GetNearestPaletteIndex_Forwarder"]}
-{"@id":"GetSystemPaletteEntries","symbol_ids":["GetSystemPaletteEntries","GetSystemPaletteEntries_Forwarder"]}
-{"@id":"IsCloseMetaFilePresent","symbol_ids":["IsCloseMetaFilePresent","IsCreateMetaFileAPresent","IsDeleteEnhMetaFilePresent","IsDeleteMetaFilePresent","IsEnumMetaFilePresent","IsGetEnhMetaFileBitsPresent","IsGetEnhMetaFileHeaderPresent","IsGetMetaFileBitsExPresent","IsGetWinMetaFileBitsPresent","IsSetEnhMetaFileBitsPresent","IsSetMetaFileBitsExPresent"]}
+{"@id":"AnimatePalette","symbol_ids":["AnimatePalette","AnimatePaletteStub"]}
+{"@id":"ColorCorrectPalette","symbol_ids":["ColorCorrectPalette"]}
+{"@id":"DdEntry50","symbol_ids":["DdEntry50","NtGdiDdCreateSurfaceEx"]}
+{"@id":"GdiSetBatchLimit","symbol_ids":["GdiSetBatchLimit"]}
+{"@id":"GetEUDCTimeStamp","symbol_ids":["GetEUDCTimeStamp"]}
+{"@id":"GetNearestPaletteIndex","symbol_ids":["GetNearestPaletteIndex","GetNearestPaletteIndexStub"]}
+{"@id":"GetSystemPaletteEntries","symbol_ids":["GetSystemPaletteEntries","GetSystemPaletteEntriesStub"]}
+{"@id":"IsCloseMetaFilePresent","symbol_ids":["IsCloseMetaFilePresent","IsCreateMetaFileAPresent","IsDeleteEnhMetaFilePresent","IsDeleteMetaFilePresent","IsEnumMetaFilePresent","IsGetEnhMetaFileBitsPresent","IsGetMetaFileBitsExPresent","IsSetMetaFileBitsExPresent"]}
+{"@id":"NtGdiIcmBrushInfo","symbol_ids":["NtGdiIcmBrushInfo"]}
+{"@id":"__imp_load_NtGdiDvpGetVideoPortInputFormats","symbol_ids":["__imp_load_NtGdiDvpGetVideoPortInputFormats"]}
 {"@id":"__imp_load_SetPixel","symbol_ids":["__imp_load_SetPixel"]}

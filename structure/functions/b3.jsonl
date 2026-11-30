@@ -1,4 +1,12 @@
-{"@id":"CreateMetaFileW","symbol_ids":["CreateMetaFileW","CreateMetaFileW_Forwarder"]}
-{"@id":"GetRegionData#1","symbol_ids":["GetRegionData"]}
-{"@id":"GetWindowExtEx","symbol_ids":["GetWindowExtEx","GetWindowExtEx_Forwarder"]}
-{"@id":"__imp_load_StretchDIBits","symbol_ids":["__imp_load_StretchDIBits"]}
+{"@id":"#ordinal1013","symbol_ids":["#ordinal1013","DwmGenerateMoveData"]}
+{"@id":"CreateMetaFileW","symbol_ids":["CreateMetaFileW"]}
+{"@id":"D3DKMTNetDispStartMiracastDisplayDevice","symbol_ids":["D3DKMTNetDispStartMiracastDisplayDevice"]}
+{"@id":"GetWindowExtEx","symbol_ids":["GetWindowExtEx"]}
+{"@id":"NtGdiAddFontMemResourceEx","symbol_ids":["NtGdiAddFontMemResourceEx"]}
+{"@id":"NtGdiSetFontXform","symbol_ids":["NtGdiSetFontXform"]}
+{"@id":"PolyPolygon","symbol_ids":["PolyPolygon","PolyPolygonStub"]}
+{"@id":"__imp_load_GdiEntry3","symbol_ids":["__imp_load_GdiEntry3"]}
+{"@id":"__imp_load_NtGdiDdEndMoCompFrame","symbol_ids":["__imp_load_NtGdiDdEndMoCompFrame"]}
+{"@id":"__imp_load_NtGdiEnableEudc","symbol_ids":["__imp_load_NtGdiEnableEudc"]}
+{"@id":"__imp_load_PaintRgn","symbol_ids":["__imp_load_PaintRgn"]}
+{"@id":"cGetTTFFromFOT","symbol_ids":["cGetTTFFromFOT"]}

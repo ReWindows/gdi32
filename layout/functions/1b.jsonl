@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31680,"/size":32,"@id":"__imp_load_GetKerningPairsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39232,"/size":16,"@id":"EngLoadModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45232,"/size":16,"@id":"GdiStartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49360,"/size":16,"@id":"NtGdiAngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51808,"/size":16,"@id":"NtGdiDvpGetVideoPortField"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62176,"/size":16,"@id":"SetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63616,"/size":16,"@id":"StrokePathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43808,"/size":32,"@id":"__imp_load_GdiGetPageCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25472,"/size":32,"@id":"__imp_load_GetKerningPairsA"}
