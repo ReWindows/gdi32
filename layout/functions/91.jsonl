@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":757892,"/size":188,"@id":"?StoreUserFeatureRecord@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@PEBUTEXTRANGE_FEATURE_RECORD@@PEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758100,"/size":188,"@id":"?StoreUserFeatureRecord@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@PEBUTEXTRANGE_FEATURE_RECORD@@PEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522920,"/size":236,"@id":"CreateBitmapForDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564532,"/size":80,"@id":"GlmfBeginGlsBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505928,"/size":28,"@id":"IcmIsCacheable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350928,"/size":16,"@id":"NtUserIsTopLevelWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350992,"/size":16,"@id":"NtUserIsTopLevelWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548016,"/size":160,"@id":"PathToRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295952,"/size":16,"@id":"RectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296016,"/size":16,"@id":"RectVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462480,"/size":16,"@id":"SetVirtualResolution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547344,"/size":28,"@id":"UpdateColors"}

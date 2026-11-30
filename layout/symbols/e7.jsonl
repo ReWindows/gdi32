@@ -1,7 +1,7 @@
-{"/rva":668712,"/size":464,"/vaddr":6443119656,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/rva":668664,"/size":464,"/vaddr":6443119608,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
 {"/rva":110196,"/size":0,"/vaddr":6442561140,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/procedure_size":196,"/rva":242016,"/size":196,"/vaddr":6442692960,"@id":"CUspShapingClient::AllocMem"}
-{"/rva":343952,"/size":0,"/vaddr":6442794896,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
+{"/rva":344016,"/size":0,"/vaddr":6442794960,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
 {"/rva":477424,"/size":32,"/vaddr":6442928368,"@id":"DvpGetVideoPortLine"}
 {"/rva":535600,"/size":288,"/vaddr":6442986544,"@id":"EnumObjects"}
 {"/rva":162400,"/size":1200,"/vaddr":6442613344,"@id":"ExtTextOutW"}
@@ -9,9 +9,9 @@
 {"/rva":273824,"/size":448,"/vaddr":6442724768,"@id":"GetTextMetricsW"}
 {"/rva":601416,"/size":124,"/vaddr":6443052360,"@id":"MF_BoundRecord"}
 {"/procedure_size":163,"/rva":96332,"/size":163,"/vaddr":6442547276,"@id":"MemoryBuffer<unsigned char>::Resize"}
-{"/rva":350816,"/size":0,"/vaddr":6442801760,"@id":"NtUserInjectPointerInput"}
-{"/rva":352160,"/size":0,"/vaddr":6442803104,"@id":"NtUserSetImeHotKey"}
-{"/rva":341216,"/size":16,"/vaddr":6442792160,"@id":"ZwGdiCheckBitmapBits"}
-{"/rva":342000,"/size":16,"/vaddr":6442792944,"@id":"ZwGdiDdDDICheckVidPnExclusiveOwnership"}
-{"/rva":338736,"/size":16,"/vaddr":6442789680,"@id":"ZwGdiGetBitmapBits"}
-{"/rva":352352,"/size":16,"/vaddr":6442803296,"@id":"ZwUserSetPrecisionTouchPadConfiguration"}
+{"/rva":350880,"/size":0,"/vaddr":6442801824,"@id":"NtUserInjectPointerInput"}
+{"/rva":352224,"/size":0,"/vaddr":6442803168,"@id":"NtUserSetImeHotKey"}
+{"/rva":341280,"/size":16,"/vaddr":6442792224,"@id":"ZwGdiCheckBitmapBits"}
+{"/rva":342064,"/size":16,"/vaddr":6442793008,"@id":"ZwGdiDdDDICheckVidPnExclusiveOwnership"}
+{"/rva":338800,"/size":16,"/vaddr":6442789744,"@id":"ZwGdiGetBitmapBits"}
+{"/rva":352416,"/size":16,"/vaddr":6442803360,"@id":"ZwUserSetPrecisionTouchPadConfiguration"}

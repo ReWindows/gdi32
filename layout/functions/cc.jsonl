@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20728,"/size":112,"@id":"?GetGlyphs@UniversalEngineShaper@@QEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@GPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26864,"/size":68,"@id":"?GetNumSplitVowelComponents@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761432,"/size":316,"@id":"?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761640,"/size":316,"@id":"?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44192,"/size":657,"@id":"?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595092,"/size":372,"@id":"?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299136,"/size":144,"@id":"FillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337488,"/size":16,"@id":"NtGdiRectangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348560,"/size":16,"@id":"NtUserBlockInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338944,"/size":16,"@id":"NtUserCreateLocalMemHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352592,"/size":16,"@id":"NtUserSetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299200,"/size":144,"@id":"FillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337552,"/size":16,"@id":"NtGdiRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348624,"/size":16,"@id":"NtUserBlockInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339008,"/size":16,"@id":"NtUserCreateLocalMemHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352656,"/size":16,"@id":"NtUserSetWindowFeedbackSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166320,"/size":32,"@id":"SelectClipRgn"}
