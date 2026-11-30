@@ -1,5 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35584,"/size":16,"@id":"BRUSHOBJ_pvGetRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48368,"/size":12,"@id":"EngGetCurrentCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50672,"/size":12,"@id":"GdiEntry8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53136,"/size":12,"@id":"GetFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43096,"/size":205,"@id":"IsStartDocAPresent"}

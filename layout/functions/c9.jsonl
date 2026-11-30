@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69776,"/size":224,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15360,"/size":80,"@id":"SetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37536,"/size":12,"@id":"SetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49212,"/size":20,"@id":"__imp_load_GdiAddInitialFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40796,"/size":20,"@id":"__imp_load_GetFontRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55132,"/size":20,"@id":"__imp_load_SetICMProfileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79824,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20192,"/size":80,"@id":"SetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16080,"/size":80,"@id":"SetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9447,"/size":18,"@id":"__imp_load_GetFontRealizationInfo"}

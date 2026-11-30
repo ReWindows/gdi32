@@ -1,12 +1,4 @@
-{"/rva":95888,"/size":0,"/vaddr":6442546832,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb@"}
-{"/rva":71136,"/size":20,"/vaddr":6442522080,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
-{"/rva":73708,"/size":192,"/vaddr":6442524652,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
-{"/rva":177232,"/size":0,"/vaddr":6442628176,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
-{"/rva":176576,"/size":0,"/vaddr":6442627520,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
-{"/rva":138445,"/size":0,"/vaddr":6442589389,"@id":"D3DKMTDisplayMuxSwitchExecute"}
-{"/rva":36720,"/size":16,"/vaddr":6442487664,"@id":"NtGdiGetPhysicalMonitorDescription"}
-{"/rva":190864,"/size":0,"/vaddr":6442641808,"@id":"__imp_GdiConvertEnhMetaFile"}
-{"/rva":191800,"/size":0,"/vaddr":6442642744,"@id":"__imp_GetLogColorSpaceA"}
-{"/rva":42922,"/size":22,"/vaddr":6442493866,"@id":"__imp_load_PlayMetaFile"}
-{"/rva":87520,"/size":0,"/vaddr":6442538464,"@id":"__imp_memcpy"}
-{"/rva":164137,"/size":0,"/vaddr":6442615081,"@id":"ftsWordBreak"}
+{"/rva":10236,"/size":0,"/vaddr":6442461180,"@id":"IsCreateMetaFileWPresent"}
+{"/rva":31520,"/size":80,"/vaddr":6442482464,"@id":"StartDocW_Forwarder"}
+{"/rva":10923,"/size":18,"/vaddr":6442461867,"@id":"__imp_load_PlayMetaFile"}
+{"/rva":40704,"/size":0,"/vaddr":6442491648,"@id":"__sz_ext_ms_win_gdi_render_l1_1_0_dll"}

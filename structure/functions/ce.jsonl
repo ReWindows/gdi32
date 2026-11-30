@@ -1,10 +1,1 @@
-{"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
-{"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ","symbol_ids":["?RtlDllShutdownInProgress@details@wil@@YAEXZ"]}
-{"@id":"DPtoLP","symbol_ids":["DPtoLP","DPtoLPStub"]}
-{"@id":"DwmCreatedBitmapRemotingOutput","symbol_ids":["DwmCreatedBitmapRemotingOutput"]}
-{"@id":"ScaleWindowExtEx","symbol_ids":["ScaleWindowExtEx"]}
-{"@id":"__imp_load_CombineTransform","symbol_ids":["__imp_load_CombineTransform"]}
-{"@id":"__imp_load_EngMultiByteToWideChar","symbol_ids":["__imp_load_EngMultiByteToWideChar"]}
-{"@id":"__imp_load_NtGdiDdFlip","symbol_ids":["__imp_load_NtGdiDdFlip"]}
-{"@id":"__imp_load_cGetTTFFromFOT","symbol_ids":["__imp_load_cGetTTFFromFOT"]}
-{"@id":"`dllmain_crt_process_detach'::`1'::fin$1","symbol_ids":["`dllmain_crt_process_detach'::`1'::fin$1"]}
+{"@id":"DPtoLP","symbol_ids":["DPtoLP","DPtoLP_Forwarder"]}

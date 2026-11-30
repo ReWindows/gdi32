@@ -1,4 +1,1 @@
-{"@id":"SetDIBits","symbol_ids":["SetDIBits","SetDIBitsStub"]}
-{"@id":"__imp_load_CopyEnhMetaFileA","symbol_ids":["__imp_load_CopyEnhMetaFileA"]}
-{"@id":"__imp_load_PlayMetaFileRecord","symbol_ids":["__imp_load_PlayMetaFileRecord"]}
-{"@id":"__imp_load_UpdateICMRegKeyW","symbol_ids":["__imp_load_UpdateICMRegKeyW"]}
+{"@id":"SetDIBits","symbol_ids":["SetDIBits","SetDIBits_Forwarder"]}

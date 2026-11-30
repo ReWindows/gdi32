@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45264,"/size":12,"@id":"CopyMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49648,"/size":12,"@id":"GdiConvertToDevmodeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53584,"/size":12,"@id":"GetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39880,"/size":18,"@id":"__imp_load_GetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32536,"/size":131,"@id":"dllmain_crt_process_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8028,"/size":18,"@id":"__imp_load_GetPixel"}

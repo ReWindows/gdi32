@@ -1,6 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59056,"/size":128,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23824,"/size":96,"@id":"PolyDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54960,"/size":12,"@id":"SetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55504,"/size":12,"@id":"UnloadNetworkFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54716,"/size":20,"@id":"__imp_load_ScaleWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33848,"/size":44,"@id":"__scrt_release_startup_lock"}

@@ -1,11 +1,3 @@
-{"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ","symbol_ids":["?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"]}
-{"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z","symbol_ids":["?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"]}
-{"@id":"BitBlt","symbol_ids":["BitBlt","BitBltStub"]}
-{"@id":"__imp_load_AddFontResourceExW","symbol_ids":["__imp_load_AddFontResourceExW"]}
+{"@id":"BitBlt","symbol_ids":["BitBlt","BitBlt_Forwarder"]}
 {"@id":"__imp_load_CreateSolidBrush","symbol_ids":["__imp_load_CreateSolidBrush"]}
-{"@id":"__imp_load_EngGetPrinterDataFileName","symbol_ids":["__imp_load_EngGetPrinterDataFileName"]}
 {"@id":"__imp_load_GetCurrentObject","symbol_ids":["__imp_load_GetCurrentObject"]}
-{"@id":"__imp_load_GetFontLanguageInfo","symbol_ids":["__imp_load_GetFontLanguageInfo"]}
-{"@id":"__imp_load_NtGdiDdGetDxHandle","symbol_ids":["__imp_load_NtGdiDdGetDxHandle"]}
-{"@id":"__imp_load_NtGdiDdRenderMoComp","symbol_ids":["__imp_load_NtGdiDdRenderMoComp"]}
-{"@id":"__scrt_dllmain_crt_thread_detach","symbol_ids":["__scrt_dllmain_crt_thread_detach"]}

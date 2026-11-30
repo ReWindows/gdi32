@@ -1,11 +1,2 @@
-{"/rva":96024,"/size":0,"/vaddr":6442546968,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfigurationC@"}
-{"/rva":51152,"/size":12,"/vaddr":6442502096,"@id":"GdiGetVariationStoreDelta"}
-{"/rva":16848,"/size":96,"/vaddr":6442467792,"@id":"GetDIBitsStub"}
-{"/rva":19824,"/size":0,"/vaddr":6442470768,"@id":"GetGlyphOutlineW"}
-{"/rva":22720,"/size":64,"/vaddr":6442473664,"@id":"GetROP2Stub"}
-{"/rva":87608,"/size":0,"/vaddr":6442538552,"@id":"__imp_IcmDeleteLocalDC"}
-{"/rva":87896,"/size":0,"/vaddr":6442538840,"@id":"__imp_NtGdiFONTOBJ_cGetGlyphs"}
-{"/rva":191240,"/size":0,"/vaddr":6442642184,"@id":"__imp_RemoveFontResourceWImpl"}
-{"/rva":189680,"/size":0,"/vaddr":6442640624,"@id":"__imp_StretchDIBitsImpl"}
-{"/rva":53564,"/size":20,"/vaddr":6442504508,"@id":"__imp_load_GetMetaRgn"}
-{"/rva":177128,"/size":0,"/vaddr":6442628072,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}
+{"/rva":24512,"/size":0,"/vaddr":6442475456,"@id":"GetGlyphOutlineW"}
+{"/rva":15792,"/size":80,"/vaddr":6442466736,"@id":"SelectClipPath_Forwarder"}

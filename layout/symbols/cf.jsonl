@@ -1,12 +1,5 @@
-{"/rva":177344,"/size":0,"/vaddr":6442628288,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDX_EEA"}
-{"/rva":142980,"/size":0,"/vaddr":6442593924,"@id":"D3DKMTOpenKeyedMutex2"}
-{"/rva":146475,"/size":0,"/vaddr":6442597419,"@id":"D3DKMTReserveGpuVirtualAddress"}
-{"/rva":40848,"/size":12,"/vaddr":6442491792,"@id":"GetKerningPairsW"}
-{"/rva":88736,"/size":0,"/vaddr":6442539680,"@id":"__castguard_check_failure_os_handled_fptr"}
-{"/rva":192016,"/size":0,"/vaddr":6442642960,"@id":"__imp_PlayEnhMetaFileRecord"}
-{"/rva":189504,"/size":0,"/vaddr":6442640448,"@id":"__imp_SetROP2"}
-{"/rva":42742,"/size":18,"/vaddr":6442493686,"@id":"__imp_load_CloseMetaFile"}
-{"/rva":49564,"/size":20,"/vaddr":6442500508,"@id":"__imp_load_GdiConvertMetaFilePict"}
-{"/rva":56578,"/size":18,"/vaddr":6442507522,"@id":"__imp_load_RestoreDCImpl"}
-{"/rva":88808,"/size":0,"/vaddr":6442539752,"@id":"__xi_a"}
-{"/rva":87568,"/size":0,"/vaddr":6442538512,"@id":"api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":23584,"/size":96,"/vaddr":6442474528,"@id":"GetCharWidth32A_Forwarder"}
+{"/rva":24736,"/size":0,"/vaddr":6442475680,"@id":"GetKerningPairsW"}
+{"/rva":37864,"/size":0,"/vaddr":6442488808,"@id":"__castguard_check_failure_os_handled_fptr"}
+{"/rva":11175,"/size":21,"/vaddr":6442462119,"@id":"__imp_load_CloseMetaFile"}
+{"/rva":37888,"/size":0,"/vaddr":6442488832,"@id":"__xi_a"}

@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46480,"/size":12,"@id":"DdEntry22"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51344,"/size":12,"@id":"GdiIsScreenDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53296,"/size":12,"@id":"GetGraphicsMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41008,"/size":12,"@id":"RemoveFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39068,"/size":20,"@id":"__imp_load_GetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47612,"/size":20,"@id":"__imp_load_NtGdiDdUnlockD3D"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26240,"/size":80,"@id":"RemoveFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8514,"/size":18,"@id":"__imp_load_GetWorldTransform"}

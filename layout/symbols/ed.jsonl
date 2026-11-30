@@ -1,11 +1,2 @@
-{"/rva":94392,"/size":0,"/vaddr":6442545336,"@id":"??_C@_1DO@HEJCAOFB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAc@"}
-{"/rva":45168,"/size":12,"/vaddr":6442496112,"@id":"CopyEnhMetaFileA"}
-{"/rva":11136,"/size":480,"/vaddr":6442462080,"@id":"CreateRectRgnIndirect"}
-{"/rva":49488,"/size":12,"/vaddr":6442500432,"@id":"GdiConvertEnhMetaFile"}
-{"/rva":50192,"/size":12,"/vaddr":6442501136,"@id":"GdiEndDocEMF"}
-{"/rva":50896,"/size":12,"/vaddr":6442501840,"@id":"GdiGetDC"}
-{"/rva":50992,"/size":12,"/vaddr":6442501936,"@id":"GdiGetLocalDC"}
-{"/rva":192336,"/size":0,"/vaddr":6442643280,"@id":"__imp_UpdateICMRegKeyW"}
-{"/rva":49084,"/size":20,"/vaddr":6442500028,"@id":"__imp_load_FontIsLinked"}
-{"/rva":47740,"/size":20,"/vaddr":6442498684,"@id":"__imp_load_NtGdiDdAddAttachedSurface"}
-{"/rva":118264,"/size":0,"/vaddr":6442569208,"@id":"ext-ms-win-gdi-private-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":38896,"/size":0,"/vaddr":6442489840,"@id":"??_C@_1DO@HEJCAOFB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAc@"}
+{"/rva":29664,"/size":0,"/vaddr":6442480608,"@id":"CreateRectRgnIndirect"}

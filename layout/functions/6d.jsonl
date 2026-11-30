@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59288,"/size":28,"@id":"??$GetProcAddress@P6AJPEAX0@_E@details@wil@@YAP6AJPEAX0@_EPEAUHINSTANCE__@@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64124,"/size":360,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46064,"/size":12,"@id":"DdEntry10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38800,"/size":12,"@id":"GdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52912,"/size":12,"@id":"GetDCPenColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42064,"/size":133,"@id":"GetEnhMetaFileHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55792,"/size":84,"@id":"IsAddFontResourceAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48284,"/size":20,"@id":"__imp_load_EngDeleteSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43909,"/size":27,"@id":"__imp_load_SetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17648,"/size":128,"@id":"GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27648,"/size":96,"@id":"GetEnhMetaFileHeader"}

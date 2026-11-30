@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":72684,"/size":36,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47856,"/size":12,"@id":"DeviceCapabilitiesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56044,"/size":84,"@id":"IsTraceLoggingGdiBatchInProcessingPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18416,"/size":96,"@id":"LineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19984,"/size":80,"@id":"SetROP2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38908,"/size":20,"@id":"__imp_load_GetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40924,"/size":20,"@id":"__imp_load_GetProcessSessionFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47004,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79380,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19200,"/size":96,"@id":"LineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7722,"/size":18,"@id":"__imp_load_GetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10072,"/size":18,"@id":"__imp_load_GetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6756,"/size":20,"@id":"__imp_load_SaveDC"}

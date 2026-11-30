@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54640,"/size":12,"@id":"ResetDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52092,"/size":20,"@id":"__imp_load_GdiTrackHDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46236,"/size":20,"@id":"__imp_load_NtGdiDdCreateDirectDrawObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46940,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54588,"/size":20,"@id":"__imp_load_RemoveFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55484,"/size":20,"@id":"__imp_load_StrokeAndFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33388,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79760,"/size":52,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79712,"/size":27,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5000,"/size":205,"@id":"IsExcludeClipRectPresent"}

@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65156,"/size":716,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73492,"/size":216,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26944,"/size":64,"@id":"CreateBitmapIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51248,"/size":12,"@id":"GdiIsMetaFileDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36944,"/size":16,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55024,"/size":12,"@id":"SetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45692,"/size":20,"@id":"__imp_load_CreateFontIndirectExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47164,"/size":20,"@id":"__imp_load_NtGdiDdQueryDirectDrawObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44190,"/size":18,"@id":"__imp_load_RectVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35416,"/size":12,"@id":"_o__seh_filter_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16416,"/size":80,"@id":"CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5241,"/size":19,"@id":"__imp_load_RectVisible"}

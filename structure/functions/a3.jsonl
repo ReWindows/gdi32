@@ -1,5 +1,3 @@
-{"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBG@Z"]}
-{"@id":"GdiFlush","symbol_ids":["GdiFlush"]}
-{"@id":"GetROP2","symbol_ids":["GetROP2","GetROP2Stub"]}
-{"@id":"__imp_load_NtGdiDdCreateSurface","symbol_ids":["__imp_load_NtGdiDdCreateSurface"]}
+{"@id":"GdiFlush","symbol_ids":["GdiFlush","GdiFlush_Forwarder"]}
+{"@id":"__imp_load_CreateRectRgnIndirect","symbol_ids":["__imp_load_CreateRectRgnIndirect"]}
 {"@id":"__imp_load_SetDIBits","symbol_ids":["__imp_load_SetDIBits"]}

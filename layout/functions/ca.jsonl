@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71364,"/size":32,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31640,"/size":44,"@id":"?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46448,"/size":12,"@id":"DdEntry21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51024,"/size":12,"@id":"GdiGetLocalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55356,"/size":20,"@id":"__imp_load_SetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32084,"/size":18,"@id":"__DllMainCRTStartup$filt$4"}

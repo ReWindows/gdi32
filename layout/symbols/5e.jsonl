@@ -1,7 +1,2 @@
-{"/rva":48080,"/size":12,"/vaddr":6442499024,"@id":"EngCreateDeviceBitmap"}
-{"/rva":24080,"/size":0,"/vaddr":6442475024,"@id":"EnumEnhMetaFile"}
-{"/rva":189784,"/size":0,"/vaddr":6442640728,"@id":"__imp_Chord"}
-{"/rva":190680,"/size":0,"/vaddr":6442641624,"@id":"__imp_EnumFontsA"}
-{"/rva":34512,"/size":664,"/vaddr":6442485456,"@id":"__isa_available_init"}
-{"/rva":44566,"/size":0,"/vaddr":6442495510,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
-{"/rva":43782,"/size":0,"/vaddr":6442494726,"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsSetDIBitsToDevicePresent"}
+{"/rva":12979,"/size":18,"/vaddr":6442463923,"@id":"__imp_load_GetRegionData"}

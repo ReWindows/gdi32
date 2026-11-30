@@ -1,23 +1,8 @@
-{"/rva":135681,"/size":0,"/vaddr":6442586625,"@id":"D3DKMTCreateAllocation"}
-{"/rva":136689,"/size":0,"/vaddr":6442587633,"@id":"D3DKMTCreatePagingQueue"}
-{"/rva":143588,"/size":0,"/vaddr":6442594532,"@id":"D3DKMTOpenSyncObjectFromNtHandle"}
-{"/rva":55792,"/size":0,"/vaddr":6442506736,"@id":"IsPolygonPresent"}
-{"/rva":42640,"/size":84,"/vaddr":6442493584,"@id":"IsSetMetaFileBitsExPresent"}
-{"/rva":55792,"/size":84,"/vaddr":6442506736,"@id":"IsUpdateColorsPresent"}
-{"/rva":47664,"/size":12,"/vaddr":6442498608,"@id":"NtGdiDdWaitForVerticalBlank"}
-{"/rva":36128,"/size":16,"/vaddr":6442487072,"@id":"NtGdiEngFillPath"}
-{"/rva":54640,"/size":12,"/vaddr":6442505584,"@id":"ResetDCA"}
-{"/rva":101080,"/size":0,"/vaddr":6442552024,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
-{"/rva":188960,"/size":0,"/vaddr":6442639904,"@id":"__imp_GdiGradientFill"}
-{"/rva":88392,"/size":0,"/vaddr":6442539336,"@id":"__imp_NtGdiSetRectRgn"}
-{"/rva":188432,"/size":0,"/vaddr":6442639376,"@id":"__imp_RectVisible"}
-{"/rva":87368,"/size":0,"/vaddr":6442538312,"@id":"__imp__o__cexit"}
-{"/rva":52092,"/size":20,"/vaddr":6442503036,"@id":"__imp_load_GdiTrackHDelete"}
-{"/rva":46236,"/size":20,"/vaddr":6442497180,"@id":"__imp_load_NtGdiDdCreateDirectDrawObject"}
-{"/rva":46940,"/size":20,"/vaddr":6442497884,"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo"}
-{"/rva":54588,"/size":20,"/vaddr":6442505532,"@id":"__imp_load_RemoveFontResourceExW"}
-{"/rva":55484,"/size":20,"/vaddr":6442506428,"@id":"__imp_load_StrokeAndFillPath"}
-{"/rva":33388,"/size":56,"/vaddr":6442484332,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/rva":177152,"/size":0,"/vaddr":6442628096,"@id":"g_wil_details_featureProcessUsageHook"}
-{"/procedure_size":52,"/rva":79760,"/size":52,"/vaddr":6442530704,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":27,"/rva":79712,"/size":27,"/vaddr":6442530656,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":31744,"/size":0,"/vaddr":6442482688,"@id":"GetGlyphIndicesA_Stub"}
+{"/rva":25472,"/size":144,"/vaddr":6442476416,"@id":"GetTextExtentExPointI_Forwarder"}
+{"/rva":5000,"/size":0,"/vaddr":6442455944,"@id":"IsExcludeClipRectPresent"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsOffsetViewportOrgExPresent"}
+{"/rva":10404,"/size":205,"/vaddr":6442461348,"@id":"IsSetMetaFileBitsExPresent"}
+{"/rva":43212,"/size":0,"/vaddr":6442494156,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/rva":70328,"/size":0,"/vaddr":6442521272,"@id":"__imp_GdiGradientFill"}
+{"/rva":69632,"/size":0,"/vaddr":6442520576,"@id":"__imp_RectVisible"}

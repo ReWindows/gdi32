@@ -1,6 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22256,"/size":64,"@id":"BeginPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37056,"/size":16,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19088,"/size":80,"@id":"SaveDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44544,"/size":16,"@id":"SetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45084,"/size":20,"@id":"__imp_load_ColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56272,"/size":18,"@id":"__imp_load_EndPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28480,"/size":80,"@id":"BeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15712,"/size":80,"@id":"SaveDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31040,"/size":80,"@id":"SetMetaRgn"}

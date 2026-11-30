@@ -1,12 +1,1 @@
-{"/rva":177240,"/size":0,"/vaddr":6442628184,"@id":"?g_pfnNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@@_EEA"}
-{"/rva":150664,"/size":0,"/vaddr":6442601608,"@id":"D3DKMTWaitForVerticalBlankEvent"}
-{"/rva":78588,"/size":184,"/vaddr":6442529532,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
-{"/rva":36928,"/size":16,"/vaddr":6442487872,"@id":"STROBJ_bEnum"}
-{"/rva":10768,"/size":0,"/vaddr":6442461712,"@id":"SetDIBitsToDevice"}
-{"/rva":191032,"/size":0,"/vaddr":6442641976,"@id":"__imp_GdiEntry12"}
-{"/rva":88008,"/size":0,"/vaddr":6442538952,"@id":"__imp_NtGdiGetCertificateByHandle"}
-{"/rva":189688,"/size":0,"/vaddr":6442640632,"@id":"__imp_StartPageImpl"}
-{"/rva":49948,"/size":20,"/vaddr":6442500892,"@id":"__imp_load_GdiDeleteSpoolFileHandle"}
-{"/rva":57532,"/size":18,"/vaddr":6442508476,"@id":"__imp_load_MF_DeleteObjectHelper"}
-{"/rva":56758,"/size":18,"/vaddr":6442507702,"@id":"__imp_load_SetWorldTransformImpl"}
-{"/rva":57562,"/size":0,"/vaddr":6442508506,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_6_dll"}
+{"/rva":20544,"/size":0,"/vaddr":6442471488,"@id":"SetDIBitsToDevice"}

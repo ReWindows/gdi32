@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35632,"/size":16,"@id":"CLIPOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24880,"/size":64,"@id":"CreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5216,"/size":1072,"@id":"GetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36816,"/size":16,"@id":"HT_Get8BPPFormatPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32976,"/size":80,"@id":"_DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57082,"/size":18,"@id":"__imp_load_GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32192,"/size":80,"@id":"dllmain_crt_dispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14336,"/size":80,"@id":"CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29312,"/size":80,"@id":"GetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":68,"@id":"_DllMainCRTStartup"}

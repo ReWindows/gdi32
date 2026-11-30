@@ -1,15 +1,5 @@
-{"/rva":69776,"/size":224,"/vaddr":6442520720,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/rva":139246,"/size":0,"/vaddr":6442590190,"@id":"D3DKMTFlushHeapTransitions"}
-{"/rva":35552,"/size":16,"/vaddr":6442486496,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
-{"/rva":36880,"/size":16,"/vaddr":6442487824,"@id":"PATHOBJ_vEnumStart"}
-{"/rva":27920,"/size":112,"/vaddr":6442478864,"@id":"PlayEnhMetaFileStub"}
-{"/rva":159781,"/size":0,"/vaddr":6442610725,"@id":"ScriptBreak"}
-{"/rva":160457,"/size":0,"/vaddr":6442611401,"@id":"ScriptGetFontScriptTags"}
-{"/rva":15360,"/size":0,"/vaddr":6442466304,"@id":"SetBkColor"}
-{"/rva":37536,"/size":12,"/vaddr":6442488480,"@id":"SetDCBrushColor"}
-{"/rva":192416,"/size":0,"/vaddr":6442643360,"@id":"__imp_CloseFigureImpl"}
-{"/rva":192032,"/size":0,"/vaddr":6442642976,"@id":"__imp_PolyPatBlt"}
-{"/rva":49212,"/size":20,"/vaddr":6442500156,"@id":"__imp_load_GdiAddInitialFonts"}
-{"/rva":40796,"/size":20,"/vaddr":6442491740,"@id":"__imp_load_GetFontRealizationInfo"}
-{"/rva":55132,"/size":20,"/vaddr":6442506076,"@id":"__imp_load_SetICMProfileA"}
-{"/procedure_size":12,"/rva":79824,"/size":12,"/vaddr":6442530768,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/rva":15376,"/size":80,"/vaddr":6442466320,"@id":"GetStockObject_Forwarder"}
+{"/rva":20192,"/size":0,"/vaddr":6442471136,"@id":"SetBkColor"}
+{"/rva":16080,"/size":0,"/vaddr":6442467024,"@id":"SetDCBrushColor"}
+{"/rva":71184,"/size":0,"/vaddr":6442522128,"@id":"__imp_CreateRectRgn"}
+{"/rva":9447,"/size":18,"/vaddr":6442460391,"@id":"__imp_load_GetFontRealizationInfo"}

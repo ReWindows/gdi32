@@ -1,9 +1,5 @@
-{"/procedure_size":43,"/rva":31744,"/size":43,"/vaddr":6442482688,"@id":"CheckIsEdgeGdiProcessOnce"}
-{"/rva":28672,"/size":16,"/vaddr":6442479616,"@id":"Gdi32DllInitialize"}
-{"/rva":51728,"/size":12,"/vaddr":6442502672,"@id":"GdiRealizationInfo"}
-{"/rva":46800,"/size":12,"/vaddr":6442497744,"@id":"NtGdiDdGetDriverInfo"}
-{"/rva":190944,"/size":0,"/vaddr":6442641888,"@id":"__imp_GdiDeleteLocalDC"}
-{"/rva":191560,"/size":0,"/vaddr":6442642504,"@id":"__imp_GetCharABCWidthsA"}
-{"/rva":192880,"/size":0,"/vaddr":6442643824,"@id":"__imp_GetEnhMetaFilePaletteEntries"}
-{"/rva":87416,"/size":0,"/vaddr":6442538360,"@id":"__imp__initialize_onexit_table"}
-{"/rva":44172,"/size":18,"/vaddr":6442495116,"@id":"__imp_load_GetClipRgn"}
+{"/rva":18128,"/size":80,"/vaddr":6442469072,"@id":"GetBkMode_Forwarder"}
+{"/rva":14688,"/size":80,"/vaddr":6442465632,"@id":"GetDCBrushColor_Forwarder"}
+{"/rva":25216,"/size":112,"/vaddr":6442476160,"@id":"GetTextCharsetInfo_Forwarder"}
+{"/rva":70904,"/size":0,"/vaddr":6442521848,"@id":"__imp_GetEnhMetaFilePaletteEntries"}
+{"/rva":5223,"/size":18,"/vaddr":6442456167,"@id":"__imp_load_GetClipRgn"}

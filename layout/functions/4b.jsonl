@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36208,"/size":16,"@id":"EngPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26656,"/size":32,"@id":"FillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56920,"/size":18,"@id":"__imp_load_Arc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45020,"/size":20,"@id":"__imp_load_ClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53980,"/size":20,"@id":"__imp_load_GetViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56560,"/size":18,"@id":"__imp_load_RemoveFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30144,"/size":112,"@id":"FillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9483,"/size":18,"@id":"__imp_load_CreateFontIndirectW"}

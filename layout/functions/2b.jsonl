@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":77304,"/size":100,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48592,"/size":12,"@id":"EngQueryLocalTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38960,"/size":12,"@id":"GetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14800,"/size":144,"@id":"GetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56380,"/size":18,"@id":"__imp_load_FillPathImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50588,"/size":20,"@id":"__imp_load_GdiEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18528,"/size":80,"@id":"GetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30352,"/size":96,"@id":"GetRegionData"}

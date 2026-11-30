@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61752,"/size":108,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47664,"/size":12,"@id":"DdEntry56"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51888,"/size":12,"@id":"GdiSetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46140,"/size":20,"@id":"__imp_load_NtGdiDdCanCreateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6612,"/size":18,"@id":"__imp_load_GetClipBox"}
