@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":34656,"/size":6,"@id":"DdEntry53"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31232,"/size":16,"@id":"GetOPMRandomNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42016,"/size":6,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43936,"/size":6,"@id":"SetRelAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32806,"/size":26,"@id":"__imp_load_NtGdiDDCCIGetCapabilitiesString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42502,"/size":26,"@id":"__imp_load_NtGdiPATHOBJ_bEnumClipLines"}

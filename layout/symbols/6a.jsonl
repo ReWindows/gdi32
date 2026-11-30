@@ -1,0 +1,10 @@
+{"/rva":31040,"/size":0,"/vaddr":6442481984,"@id":"D3DKMTWaitForVerticalBlankEvent"}
+{"/rva":28944,"/size":16,"/vaddr":6442479888,"@id":"NtGdiDdDDIDestroyOverlay"}
+{"/rva":43072,"/size":6,"/vaddr":6442494016,"@id":"STROBJ_bEnum"}
+{"/rva":24368,"/size":6,"/vaddr":6442475312,"@id":"SetDIBitsToDevice"}
+{"/rva":146264,"/size":0,"/vaddr":6442597208,"@id":"__imp_GdiEntry12"}
+{"/rva":58312,"/size":0,"/vaddr":6442509256,"@id":"__imp_NtGdiDdDDICreatePagingQueue"}
+{"/rva":59520,"/size":0,"/vaddr":6442510464,"@id":"__imp_NtGdiGetCertificateByHandle"}
+{"/rva":148152,"/size":0,"/vaddr":6442599096,"@id":"__imp_StartPageImpl"}
+{"/rva":37990,"/size":26,"/vaddr":6442488934,"@id":"__imp_load_GdiDeleteSpoolFileHandle"}
+{"/rva":45094,"/size":12,"/vaddr":6442496038,"@id":"__imp_load_SetWorldTransformImpl"}

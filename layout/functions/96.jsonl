@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":5344,"/size":1120,"@id":"CombineRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30928,"/size":16,"@id":"D3DKMTUpdateAllocationProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35360,"/size":6,"@id":"EngCheckAbort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39622,"/size":26,"@id":"__imp_load_GdiPrinterThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31718,"/size":26,"@id":"__imp_load_NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41734,"/size":26,"@id":"__imp_load_NtGdiGetPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44390,"/size":26,"@id":"__imp_load_NtGdiXLATEOBJ_iXlate"}

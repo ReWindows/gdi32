@@ -1,0 +1,16 @@
+{"/rva":49136,"/size":64,"/vaddr":6442500080,"@id":"CloseMetaFileStub"}
+{"/rva":14160,"/size":0,"/vaddr":6442465104,"@id":"CreateCompatibleDC"}
+{"/rva":28608,"/size":0,"/vaddr":6442479552,"@id":"D3DKMTCreateContextVirtual"}
+{"/rva":33248,"/size":0,"/vaddr":6442484192,"@id":"DdEntry13"}
+{"/rva":36480,"/size":0,"/vaddr":6442487424,"@id":"EngStrokeAndFillPath"}
+{"/rva":25552,"/size":6,"/vaddr":6442476496,"@id":"GetFontRealizationInfo"}
+{"/rva":44584,"/size":0,"/vaddr":6442495528,"@id":"IsCreateBrushIndirectPresent"}
+{"/rva":28656,"/size":16,"/vaddr":6442479600,"@id":"NtGdiDdDDICreateHwContext"}
+{"/rva":44320,"/size":0,"/vaddr":6442495264,"@id":"NtGdiXFORMOBJ_iGetXform"}
+{"/rva":58832,"/size":0,"/vaddr":6442509776,"@id":"__imp_NtGdiDdDDIOpenResourceFromNtHandle"}
+{"/rva":59128,"/size":0,"/vaddr":6442510072,"@id":"__imp_NtGdiDdDDISetContextInProcessSchedulingPriority"}
+{"/rva":147456,"/size":0,"/vaddr":6442598400,"@id":"__imp_ResetDCA"}
+{"/rva":44782,"/size":12,"/vaddr":6442495726,"@id":"__imp_load_EscapeImpl"}
+{"/rva":35174,"/size":26,"/vaddr":6442486118,"@id":"__imp_load_NtGdiEndGdiRendering"}
+{"/rva":44262,"/size":26,"/vaddr":6442495206,"@id":"__imp_load_NtGdiXFORMOBJ_bApplyXform"}
+{"/rva":143544,"/size":0,"/vaddr":6442594488,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLA"}

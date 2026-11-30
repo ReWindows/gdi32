@@ -1,0 +1,16 @@
+{"/rva":49328,"/size":112,"/vaddr":6442500272,"@id":"CreateEnhMetaFileAStub"}
+{"/rva":30832,"/size":0,"/vaddr":6442481776,"@id":"D3DKMTSubmitSignalSyncObjectsToHwQueue"}
+{"/rva":27712,"/size":6,"/vaddr":6442478656,"@id":"DwmHLSurfSetSignalOnDirty"}
+{"/rva":39680,"/size":6,"/vaddr":6442490624,"@id":"GdiProcessSetup"}
+{"/rva":51296,"/size":96,"/vaddr":6442502240,"@id":"GetCharWidthAStub"}
+{"/rva":28512,"/size":16,"/vaddr":6442479456,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
+{"/rva":29920,"/size":16,"/vaddr":6442480864,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
+{"/rva":33760,"/size":6,"/vaddr":6442484704,"@id":"NtGdiDdGetAvailDriverMemory"}
+{"/rva":35648,"/size":6,"/vaddr":6442486592,"@id":"NtGdiEngDeleteClip"}
+{"/rva":35776,"/size":6,"/vaddr":6442486720,"@id":"NtGdiEngDeleteSurface"}
+{"/rva":147072,"/size":0,"/vaddr":6442598016,"@id":"__imp_GetMetaFileA"}
+{"/rva":58344,"/size":0,"/vaddr":6442509288,"@id":"__imp_NtGdiDdDDIDestroyAllocation2"}
+{"/rva":59040,"/size":0,"/vaddr":6442509984,"@id":"__imp_NtGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/rva":59328,"/size":0,"/vaddr":6442510272,"@id":"__imp_NtGdiDdDDISignalSynchronizationObjectFromGpu2"}
+{"/rva":37030,"/size":26,"/vaddr":6442487974,"@id":"__imp_load_NtGdiFONTOBJ_pfdg"}
+{"/rva":136952,"/size":0,"/vaddr":6442587896,"@id":"fpClosePrinter"}

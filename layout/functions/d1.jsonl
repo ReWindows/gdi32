@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29456,"/size":16,"@id":"D3DKMTInvalidateActiveVidPn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30192,"/size":16,"@id":"D3DKMTQueryStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23112,"/size":78,"@id":"IsCreatePalettePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42496,"/size":6,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43616,"/size":6,"@id":"SetColorAdjustment"}

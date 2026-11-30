@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29680,"/size":16,"@id":"D3DKMTOpenAdapterFromDeviceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25840,"/size":6,"@id":"SetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22966,"/size":26,"@id":"__imp_load_GetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35558,"/size":26,"@id":"__imp_load_NtGdiEngCreatePalette"}

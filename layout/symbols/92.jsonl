@@ -1,0 +1,10 @@
+{"/rva":30272,"/size":0,"/vaddr":6442481216,"@id":"D3DKMTReleaseKeyedMutex"}
+{"/rva":33120,"/size":0,"/vaddr":6442484064,"@id":"DdEntry1"}
+{"/rva":24144,"/size":6,"/vaddr":6442475088,"@id":"GetWindowOrgEx"}
+{"/rva":53056,"/size":0,"/vaddr":6442504000,"@id":"InvertRgn"}
+{"/rva":44584,"/size":0,"/vaddr":6442495528,"@id":"IsDwmGetDirtyRgnImplPresent"}
+{"/rva":144472,"/size":0,"/vaddr":6442595416,"@id":"__imp_CreateEllipticRgnIndirect"}
+{"/rva":144984,"/size":0,"/vaddr":6442595928,"@id":"__imp_NtGdiDdBeginMoCompFrame"}
+{"/rva":143640,"/size":0,"/vaddr":6442594584,"@id":"__imp_PatBlt"}
+{"/rva":37702,"/size":26,"/vaddr":6442488646,"@id":"__imp_load_GdiConvertEnhMetaFile"}
+{"/rva":42342,"/size":26,"/vaddr":6442493286,"@id":"__imp_load_MirrorRgn"}

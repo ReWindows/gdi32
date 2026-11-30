@@ -1,0 +1,7 @@
+{"/rva":23952,"/size":6,"/vaddr":6442474896,"@id":"GdiTransparentBlt"}
+{"/rva":44584,"/size":0,"/vaddr":6442495528,"@id":"IsEnumEnhMetaFilePresent"}
+{"/rva":42368,"/size":6,"/vaddr":6442493312,"@id":"MirrorRgn"}
+{"/rva":145792,"/size":0,"/vaddr":6442596736,"@id":"__imp_EngReleaseSemaphore"}
+{"/rva":143424,"/size":0,"/vaddr":6442594368,"@id":"__imp_GetCurrentObject"}
+{"/rva":24962,"/size":12,"/vaddr":6442475906,"@id":"__imp_load_SetViewportExtEx"}
+{"/rva":45808,"/size":32,"/vaddr":6442496752,"@id":"_guard_dispatch_icall_nop"}

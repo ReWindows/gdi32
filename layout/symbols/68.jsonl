@@ -1,0 +1,6 @@
+{"/rva":41152,"/size":6,"/vaddr":6442492096,"@id":"GetFontLanguageInfo"}
+{"/rva":30720,"/size":16,"/vaddr":6442481664,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/rva":36064,"/size":6,"/vaddr":6442487008,"@id":"NtGdiEngLineTo"}
+{"/rva":118750,"/size":0,"/vaddr":6442569694,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":24496,"/size":8,"/vaddr":6442475440,"@id":"SwapBuffers"}
+{"/rva":148448,"/size":0,"/vaddr":6442599392,"@id":"__imp_DwmHLsurfSetUpdatedId"}

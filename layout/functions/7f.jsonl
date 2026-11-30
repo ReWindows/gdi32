@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":40672,"/size":6,"@id":"GetCharWidthI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42048,"/size":6,"@id":"GetTextExtentExPointWPri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44352,"/size":6,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24406,"/size":26,"@id":"__imp_load_SetLayout"}

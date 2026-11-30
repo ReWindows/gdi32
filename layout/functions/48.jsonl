@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":12000,"/size":432,"@id":"D3DKMTCreateAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28752,"/size":16,"@id":"D3DKMTCreatePagingQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29824,"/size":16,"@id":"D3DKMTOpenSyncObjectFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43040,"/size":6,"@id":"ResetDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40102,"/size":26,"@id":"__imp_load_GdiTrackHDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33286,"/size":26,"@id":"__imp_load_NtGdiDdCreateDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33990,"/size":26,"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42950,"/size":26,"@id":"__imp_load_RemoveFontResourceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44102,"/size":26,"@id":"__imp_load_StrokeAndFillPath"}

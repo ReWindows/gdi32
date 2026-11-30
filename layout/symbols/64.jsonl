@@ -1,0 +1,8 @@
+{"/rva":30064,"/size":16,"/vaddr":6442481008,"@id":"NtGdiDdDDIQueryAdapterInfo"}
+{"/rva":41728,"/size":6,"/vaddr":6442492672,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/rva":146128,"/size":0,"/vaddr":6442597072,"@id":"__imp_GdiConvertEnhMetaFile"}
+{"/rva":147056,"/size":0,"/vaddr":6442598000,"@id":"__imp_GetLogColorSpaceA"}
+{"/rva":59336,"/size":0,"/vaddr":6442510280,"@id":"__imp_NtGdiDdDDISubmitCommand"}
+{"/rva":26986,"/size":12,"/vaddr":6442477930,"@id":"__imp_load_PlayMetaFile"}
+{"/rva":59944,"/size":0,"/vaddr":6442510888,"@id":"__imp_memcpy"}
+{"/rva":121657,"/size":0,"/vaddr":6442572601,"@id":"ftsWordBreak"}

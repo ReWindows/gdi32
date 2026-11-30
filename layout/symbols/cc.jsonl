@@ -1,0 +1,10 @@
+{"/rva":20832,"/size":64,"/vaddr":6442471776,"@id":"FillPath"}
+{"/rva":25960,"/size":0,"/vaddr":6442476904,"@id":"IsGetTextExtentExPointIPresent"}
+{"/rva":28672,"/size":16,"/vaddr":6442479616,"@id":"NtGdiDdDDICreateHwQueue"}
+{"/rva":29360,"/size":16,"/vaddr":6442480304,"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData"}
+{"/rva":15584,"/size":32,"/vaddr":6442466528,"@id":"SelectClipRgn"}
+{"/rva":146464,"/size":0,"/vaddr":6442597408,"@id":"__imp_GdiGetSpoolFileHandle"}
+{"/rva":143672,"/size":0,"/vaddr":6442594616,"@id":"__imp_GetBitmapBits"}
+{"/rva":44326,"/size":26,"/vaddr":6442495270,"@id":"__imp_load_NtGdiXLATEOBJ_cGetPalette"}
+{"/rva":24974,"/size":12,"/vaddr":6442475918,"@id":"__imp_load_SetViewportOrgEx"}
+{"/rva":23535,"/size":0,"/vaddr":6442474479,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_3_dll"}

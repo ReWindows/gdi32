@@ -1,0 +1,14 @@
+{"/rva":19200,"/size":80,"/vaddr":6442470144,"@id":"CreatePenStub"}
+{"/rva":30592,"/size":0,"/vaddr":6442481536,"@id":"D3DKMTSetStereoEnabled"}
+{"/rva":31184,"/size":0,"/vaddr":6442482128,"@id":"GetCertificateSize"}
+{"/rva":17952,"/size":96,"/vaddr":6442468896,"@id":"GetTextExtentPointWStub"}
+{"/rva":28256,"/size":16,"/vaddr":6442479200,"@id":"NtGdiConfigureOPMProtectedOutput"}
+{"/rva":29824,"/size":16,"/vaddr":6442480768,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
+{"/rva":34048,"/size":6,"/vaddr":6442484992,"@id":"NtGdiDdGetMoCompGuids"}
+{"/rva":42528,"/size":6,"/vaddr":6442493472,"@id":"PATHOBJ_bEnumClipLines"}
+{"/rva":43904,"/size":6,"/vaddr":6442494848,"@id":"SetPixelV"}
+{"/rva":148400,"/size":0,"/vaddr":6442599344,"@id":"__imp_DwmGetSurfaceData"}
+{"/rva":59312,"/size":0,"/vaddr":6442510256,"@id":"__imp_NtGdiDdDDISignalSynchronizationObjectFromCpu"}
+{"/rva":59856,"/size":0,"/vaddr":6442510800,"@id":"__imp_RtlDecodePointer"}
+{"/rva":143568,"/size":0,"/vaddr":6442594512,"@id":"__imp_SetWindowExtEx"}
+{"/rva":24686,"/size":12,"/vaddr":6442475630,"@id":"__imp_load_CreateBitmap"}

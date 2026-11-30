@@ -1,0 +1,10 @@
+{"/rva":12432,"/size":0,"/vaddr":6442463376,"@id":"#ordinal1004"}
+{"/rva":45856,"/size":0,"/vaddr":6442496800,"@id":"__guard_ss_verify_failure_rdx"}
+{"/rva":58600,"/size":0,"/vaddr":6442509544,"@id":"__imp_NtGdiDdDDIGetProcessSchedulingPriorityBand"}
+{"/rva":58856,"/size":0,"/vaddr":6442509800,"@id":"__imp_NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
+{"/rva":59016,"/size":0,"/vaddr":6442509960,"@id":"__imp_NtGdiDdDDIQueryResourceInfo"}
+{"/rva":31622,"/size":26,"/vaddr":6442482566,"@id":"__imp_load_AnyLinkedFonts"}
+{"/rva":25142,"/size":26,"/vaddr":6442476086,"@id":"__imp_load_CreateFontW"}
+{"/rva":23926,"/size":26,"/vaddr":6442474870,"@id":"__imp_load_GdiTransparentBlt"}
+{"/rva":59728,"/size":0,"/vaddr":6442510672,"@id":"__imp_vDeleteLOCALFONT"}
+{"/rva":88088,"/size":0,"/vaddr":6442539032,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLB"}

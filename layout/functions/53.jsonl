@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16848,"/size":272,"@id":"D3DKMTUnregisterTrimNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4560,"/size":144,"@id":"GetTextExtentExPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35846,"/size":26,"@id":"__imp_load_EngFindResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39494,"/size":26,"@id":"__imp_load_GdiPlayJournal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44550,"/size":26,"@id":"__imp_load_gdiPlaySpoolStream"}

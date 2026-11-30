@@ -1,0 +1,4 @@
+{"@id":"FillPath","symbol_ids":["FillPath"]}
+{"@id":"SelectClipRgn","symbol_ids":["SelectClipRgn"]}
+{"@id":"__imp_load_NtGdiXLATEOBJ_cGetPalette","symbol_ids":["__imp_load_NtGdiXLATEOBJ_cGetPalette"]}
+{"@id":"__imp_load_SetViewportOrgEx","symbol_ids":["__imp_load_SetViewportOrgEx"]}

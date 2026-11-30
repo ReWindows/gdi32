@@ -1,0 +1,7 @@
+{"/rva":119061,"/size":0,"/vaddr":6442570005,"@id":"ScriptStringAnalyse"}
+{"/rva":57816,"/size":0,"/vaddr":6442508760,"@id":"__imp_ApiSetQueryApiSetPresence"}
+{"/rva":147952,"/size":0,"/vaddr":6442598896,"@id":"__imp_ExtTextOutAImpl"}
+{"/rva":147344,"/size":0,"/vaddr":6442598288,"@id":"__imp_NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/rva":37318,"/size":26,"/vaddr":6442488262,"@id":"__imp_load_GdiAddFontResourceW"}
+{"/rva":40358,"/size":26,"/vaddr":6442491302,"@id":"__imp_load_GetBrushAttributes"}
+{"/rva":33382,"/size":26,"/vaddr":6442484326,"@id":"__imp_load_NtGdiDdCreateMoComp"}

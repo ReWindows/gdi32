@@ -1,0 +1,7 @@
+{"/rva":33536,"/size":0,"/vaddr":6442484480,"@id":"DdEntry21"}
+{"/rva":38976,"/size":6,"/vaddr":6442489920,"@id":"GdiGetLocalFont"}
+{"/rva":51712,"/size":144,"/vaddr":6442502656,"@id":"GetGlyphOutlineAStub"}
+{"/rva":136600,"/size":0,"/vaddr":6442587544,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":146544,"/size":0,"/vaddr":6442597488,"@id":"__imp_GdiIsUMPDSandboxingEnabled"}
+{"/rva":147288,"/size":0,"/vaddr":6442598232,"@id":"__imp_MirrorRgn"}
+{"/rva":43974,"/size":26,"/vaddr":6442494918,"@id":"__imp_load_SetTextJustification"}

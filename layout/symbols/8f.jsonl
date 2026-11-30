@@ -1,0 +1,16 @@
+{"/rva":64384,"/size":0,"/vaddr":6442515328,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY?$AA?$AA@"}
+{"/rva":28864,"/size":0,"/vaddr":6442479808,"@id":"D3DKMTDestroyDevice"}
+{"/rva":36032,"/size":0,"/vaddr":6442486976,"@id":"EngGradientFill"}
+{"/rva":38176,"/size":6,"/vaddr":6442489120,"@id":"GdiEntry1"}
+{"/rva":38272,"/size":6,"/vaddr":6442489216,"@id":"GdiEntry12"}
+{"/rva":13456,"/size":0,"/vaddr":6442464400,"@id":"GetStockObject"}
+{"/rva":41920,"/size":6,"/vaddr":6442492864,"@id":"GetStringBitmapA"}
+{"/rva":52640,"/size":0,"/vaddr":6442503584,"@id":"GetTextExtentPoint32A"}
+{"/rva":143624,"/size":0,"/vaddr":6442594568,"@id":"__imp_GetWorldTransform"}
+{"/rva":59816,"/size":0,"/vaddr":6442510760,"@id":"__imp_NtGdiDdDDIOutputDuplGetFrameInfo"}
+{"/rva":145536,"/size":0,"/vaddr":6442596480,"@id":"__imp_NtGdiEngCheckAbort"}
+{"/rva":32070,"/size":26,"/vaddr":6442483014,"@id":"__imp_load_ClearBrushAttributes"}
+{"/rva":38822,"/size":26,"/vaddr":6442489766,"@id":"__imp_load_GdiGetDC"}
+{"/rva":41222,"/size":26,"/vaddr":6442492166,"@id":"__imp_load_GetGlyphIndicesA"}
+{"/rva":45154,"/size":12,"/vaddr":6442496098,"@id":"__imp_load_GetGlyphOutlineA"}
+{"/rva":44038,"/size":26,"/vaddr":6442494982,"@id":"__imp_load_SetWinMetaFileBits"}

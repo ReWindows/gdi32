@@ -1,0 +1,11 @@
+{"/rva":49440,"/size":224,"/vaddr":6442500384,"@id":"CreateFontAStub"}
+{"/rva":40384,"/size":6,"/vaddr":6442491328,"@id":"GetBrushAttributes"}
+{"/rva":25712,"/size":6,"/vaddr":6442476656,"@id":"GetTextCharset"}
+{"/rva":42240,"/size":6,"/vaddr":6442493184,"@id":"IsValidEnhMetaRecord"}
+{"/rva":115935,"/size":0,"/vaddr":6442566879,"@id":"LpkPresent"}
+{"/rva":29232,"/size":16,"/vaddr":6442480176,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
+{"/rva":42784,"/size":6,"/vaddr":6442493728,"@id":"PolyPolyline"}
+{"/rva":15376,"/size":144,"/vaddr":6442466320,"@id":"SetDIBitsStub"}
+{"/rva":58224,"/size":0,"/vaddr":6442509168,"@id":"__imp_NtGdiDdDDICreateAllocation"}
+{"/rva":32390,"/size":26,"/vaddr":6442483334,"@id":"__imp_load_CreateColorSpaceA"}
+{"/rva":26074,"/size":12,"/vaddr":6442477018,"@id":"__imp_load_GetCharWidthA"}

@@ -1,0 +1,16 @@
+{"/rva":31584,"/size":6,"/vaddr":6442482528,"@id":"AddFontResourceTracking"}
+{"/rva":32448,"/size":6,"/vaddr":6442483392,"@id":"CreateColorSpaceW"}
+{"/rva":49328,"/size":0,"/vaddr":6442500272,"@id":"CreateEnhMetaFileA"}
+{"/rva":29568,"/size":0,"/vaddr":6442480512,"@id":"D3DKMTNetDispGetNextChunkInfo"}
+{"/rva":31264,"/size":0,"/vaddr":6442482208,"@id":"GetSuggestedOPMProtectedOutputArraySize"}
+{"/rva":44384,"/size":0,"/vaddr":6442495328,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
+{"/rva":43296,"/size":6,"/vaddr":6442494240,"@id":"ScaleViewportExtEx"}
+{"/rva":144720,"/size":0,"/vaddr":6442595664,"@id":"__imp_ClearBrushAttributes"}
+{"/rva":145776,"/size":0,"/vaddr":6442596720,"@id":"__imp_EngQueryEMFInfo"}
+{"/rva":59744,"/size":0,"/vaddr":6442510688,"@id":"__imp_IcmReleaseCachedColorSpace"}
+{"/rva":144552,"/size":0,"/vaddr":6442595496,"@id":"__imp_UnrealizeObject"}
+{"/rva":37350,"/size":26,"/vaddr":6442488294,"@id":"__imp_load_GdiAddGlsBounds"}
+{"/rva":40006,"/size":26,"/vaddr":6442490950,"@id":"__imp_load_GdiStartPageEMF"}
+{"/rva":40070,"/size":26,"/vaddr":6442491014,"@id":"__imp_load_GdiTrackHCreate"}
+{"/rva":41318,"/size":26,"/vaddr":6442492262,"@id":"__imp_load_GetHFONT"}
+{"/rva":45430,"/size":12,"/vaddr":6442496374,"@id":"__imp_load_GetTextExtentPointI"}

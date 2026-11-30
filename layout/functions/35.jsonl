@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28768,"/size":16,"@id":"D3DKMTCreateSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29312,"/size":16,"@id":"D3DKMTGetPresentQueueEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39520,"/size":6,"@id":"GdiPlayJournal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51616,"/size":80,"@id":"GetEnhMetaFileDescriptionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42880,"/size":6,"@id":"PtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25558,"/size":26,"@id":"__imp_load_GetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44006,"/size":26,"@id":"__imp_load_SetVirtualResolution"}

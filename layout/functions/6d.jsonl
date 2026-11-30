@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28944,"/size":16,"@id":"D3DKMTDestroyOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33152,"/size":6,"@id":"DdEntry10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23920,"/size":6,"@id":"GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40896,"/size":6,"@id":"GetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26560,"/size":6,"@id":"GetEnhMetaFileHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44584,"/size":78,"@id":"IsAddFontResourceAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43206,"/size":26,"@id":"__imp_load_NtGdiScaleRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27814,"/size":154,"@id":"__imp_load_SetDeviceGammaRamp"}

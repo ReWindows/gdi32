@@ -1,0 +1,7 @@
+{"/rva":25168,"/size":6,"/vaddr":6442476112,"@id":"CreateFontW"}
+{"/rva":15072,"/size":80,"/vaddr":6442466016,"@id":"GetViewportOrgExStub"}
+{"/rva":34816,"/size":6,"/vaddr":6442485760,"@id":"NtGdiDdAddAttachedSurface"}
+{"/rva":29712,"/size":16,"/vaddr":6442480656,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
+{"/rva":146384,"/size":0,"/vaddr":6442597328,"@id":"__imp_GdiGetBitmapBitsSize"}
+{"/rva":44734,"/size":12,"/vaddr":6442495678,"@id":"__imp_load_CreateScalableFontResourceWImpl"}
+{"/rva":37510,"/size":26,"/vaddr":6442488454,"@id":"__imp_load_GdiConsoleTextOut"}

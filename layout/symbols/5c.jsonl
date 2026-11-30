@@ -1,0 +1,13 @@
+{"/rva":30512,"/size":0,"/vaddr":6442481456,"@id":"D3DKMTSetMemoryBudgetTarget"}
+{"/rva":35808,"/size":0,"/vaddr":6442486752,"@id":"EngEraseSurface"}
+{"/rva":44584,"/size":0,"/vaddr":6442495528,"@id":"IsUnrealizeObjectPresent"}
+{"/rva":33824,"/size":6,"/vaddr":6442484768,"@id":"NtGdiD3dContextDestroyAll"}
+{"/rva":30320,"/size":16,"/vaddr":6442481264,"@id":"NtGdiDdDDIReleaseSwapChain"}
+{"/rva":30480,"/size":16,"/vaddr":6442481424,"@id":"NtGdiDdDDISetGammaRamp"}
+{"/rva":53136,"/size":0,"/vaddr":6442504080,"@id":"Pie"}
+{"/rva":144072,"/size":0,"/vaddr":6442595016,"@id":"__imp_GetTextMetricsW"}
+{"/rva":58376,"/size":0,"/vaddr":6442509320,"@id":"__imp_NtGdiDdDDIDestroyHwContext"}
+{"/rva":58968,"/size":0,"/vaddr":6442509912,"@id":"__imp_NtGdiDdDDIQueryAdapterInfo"}
+{"/rva":145248,"/size":0,"/vaddr":6442596192,"@id":"__imp_NtGdiDdLockD3D"}
+{"/rva":35238,"/size":26,"/vaddr":6442486182,"@id":"__imp_load_NtGdiEngAlphaBlend"}
+{"/rva":69392,"/size":0,"/vaddr":6442520336,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLN"}

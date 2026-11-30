@@ -1,0 +1,17 @@
+{"/rva":33280,"/size":0,"/vaddr":6442484224,"@id":"DdEntry14"}
+{"/rva":27680,"/size":6,"/vaddr":6442478624,"@id":"DwmHLSurfOpenCompositorRef"}
+{"/rva":19376,"/size":0,"/vaddr":6442470320,"@id":"GetTextAlign"}
+{"/rva":52864,"/size":0,"/vaddr":6442503808,"@id":"GetTextExtentPointI"}
+{"/rva":43264,"/size":0,"/vaddr":6442494208,"@id":"NtGdiScaleValues"}
+{"/rva":43776,"/size":6,"/vaddr":6442494720,"@id":"SetICMProfileW"}
+{"/rva":17728,"/size":176,"/vaddr":6442468672,"@id":"StretchBltStub"}
+{"/rva":143376,"/size":0,"/vaddr":6442594320,"@id":"__imp_ExcludeClipRect"}
+{"/rva":146448,"/size":0,"/vaddr":6442597392,"@id":"__imp_GdiGetPageCount"}
+{"/rva":59480,"/size":0,"/vaddr":6442510424,"@id":"__imp_NtGdiDestroyOPMProtectedOutput"}
+{"/rva":147376,"/size":0,"/vaddr":6442598320,"@id":"__imp_PlayMetaFileRecord"}
+{"/rva":147448,"/size":0,"/vaddr":6442598392,"@id":"__imp_RemoveFontResourceTracking"}
+{"/rva":24698,"/size":12,"/vaddr":6442475642,"@id":"__imp_load_CreateBitmapIndirect"}
+{"/rva":24890,"/size":12,"/vaddr":6442475834,"@id":"__imp_load_DPtoLP"}
+{"/rva":23250,"/size":12,"/vaddr":6442474194,"@id":"__imp_load_GetSystemPaletteEntries"}
+{"/rva":65568,"/size":0,"/vaddr":6442516512,"@id":"__sz_ext_ms_win_gdi_clipping_l1_1_0_dll"}
+{"/rva":57848,"/size":0,"/vaddr":6442508792,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

@@ -1,0 +1,4 @@
+{"@id":"D3DKMTCreateDevice","symbol_ids":["D3DKMTCreateDevice","NtGdiDdDDICreateDevice"]}
+{"@id":"EnableEUDC","symbol_ids":["EnableEUDC","NtGdiEnableEudc"]}
+{"@id":"GetOutlineTextMetricsW","symbol_ids":["GetOutlineTextMetricsW"]}
+{"@id":"__imp_load_GetFontFileData","symbol_ids":["__imp_load_GetFontFileData"]}

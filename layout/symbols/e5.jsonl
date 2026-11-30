@@ -1,0 +1,12 @@
+{"/rva":30416,"/size":0,"/vaddr":6442481360,"@id":"D3DKMTSetDisplayMode"}
+{"/rva":37120,"/size":0,"/vaddr":6442488064,"@id":"FONTOBJ_pvTrueTypeFontFile"}
+{"/rva":23312,"/size":78,"/vaddr":6442474256,"@id":"IsCreateCompatibleDCPresent"}
+{"/rva":23112,"/size":0,"/vaddr":6442474056,"@id":"IsGetObjectTypePresent"}
+{"/rva":36640,"/size":6,"/vaddr":6442487584,"@id":"NtGdiEngUnlockSurface"}
+{"/rva":117349,"/size":0,"/vaddr":6442568293,"@id":"ScriptCPtoX"}
+{"/rva":146440,"/size":0,"/vaddr":6442597384,"@id":"__imp_GdiGetLocalFont"}
+{"/rva":145256,"/size":0,"/vaddr":6442596200,"@id":"__imp_NtGdiDdQueryDirectDrawObject"}
+{"/rva":147832,"/size":0,"/vaddr":6442598776,"@id":"__imp_cGetTTFFromFOT"}
+{"/rva":35526,"/size":26,"/vaddr":6442486470,"@id":"__imp_load_NtGdiEngCreateDeviceSurface"}
+{"/rva":22786,"/size":0,"/vaddr":6442473730,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":148176,"/size":0,"/vaddr":6442599120,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-1_NULL_THUNK_DATA_DLA"}

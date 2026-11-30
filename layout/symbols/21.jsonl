@@ -1,0 +1,10 @@
+{"/rva":33792,"/size":0,"/vaddr":6442484736,"@id":"DdEntry29"}
+{"/rva":36384,"/size":6,"/vaddr":6442487328,"@id":"EngReleaseSemaphore"}
+{"/rva":136912,"/size":0,"/vaddr":6442587856,"@id":"GdiBatchLimit"}
+{"/rva":37056,"/size":6,"/vaddr":6442488000,"@id":"NtGdiFONTOBJ_pfdg"}
+{"/rva":118545,"/size":0,"/vaddr":6442569489,"@id":"ScriptLayout"}
+{"/rva":146904,"/size":0,"/vaddr":6442597848,"@id":"__imp_GetColorSpace"}
+{"/rva":143512,"/size":0,"/vaddr":6442594456,"@id":"__imp_GetDCBrushColor"}
+{"/rva":143632,"/size":0,"/vaddr":6442594576,"@id":"__imp_OffsetViewportOrgEx"}
+{"/rva":43782,"/size":26,"/vaddr":6442494726,"@id":"__imp_load_SetLayoutWidth"}
+{"/rva":88192,"/size":0,"/vaddr":6442539136,"@id":"ext-ms-win-gdi-wcs-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,0 +1,16 @@
+{"/rva":28976,"/size":0,"/vaddr":6442479920,"@id":"D3DKMTDestroySynchronizationObject"}
+{"/rva":29792,"/size":0,"/vaddr":6442480736,"@id":"D3DKMTOpenResourceFromNtHandle"}
+{"/rva":50288,"/size":112,"/vaddr":6442501232,"@id":"DwmGetDirtyRgn"}
+{"/rva":38048,"/size":6,"/vaddr":6442488992,"@id":"GdiDescribePixelFormat"}
+{"/rva":42336,"/size":6,"/vaddr":6442493280,"@id":"MaskBlt"}
+{"/rva":29808,"/size":16,"/vaddr":6442480752,"@id":"NtGdiDdDDIOpenSwapChain"}
+{"/rva":147960,"/size":0,"/vaddr":6442598904,"@id":"__imp_ExtTextOutWImpl"}
+{"/rva":144968,"/size":0,"/vaddr":6442595912,"@id":"__imp_NtGdiDxgGenericThunk"}
+{"/rva":147408,"/size":0,"/vaddr":6442598352,"@id":"__imp_PolyTextOutW"}
+{"/rva":59832,"/size":0,"/vaddr":6442510776,"@id":"__imp_RtlVirtualUnwind"}
+{"/rva":143680,"/size":0,"/vaddr":6442594624,"@id":"__imp_SetGraphicsMode"}
+{"/rva":32230,"/size":26,"/vaddr":6442483174,"@id":"__imp_load_CopyEnhMetaFileW"}
+{"/rva":35014,"/size":26,"/vaddr":6442485958,"@id":"__imp_load_DeviceCapabilitiesExA"}
+{"/rva":41350,"/size":26,"/vaddr":6442492294,"@id":"__imp_load_GetICMProfileA"}
+{"/rva":41606,"/size":26,"/vaddr":6442492550,"@id":"__imp_load_GetNearestColor"}
+{"/rva":34150,"/size":26,"/vaddr":6442485094,"@id":"__imp_load_NtGdiD3dValidateTextureStageState"}

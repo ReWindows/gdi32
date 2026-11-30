@@ -1,0 +1,11 @@
+{"/rva":30784,"/size":0,"/vaddr":6442481728,"@id":"D3DKMTSignalSynchronizationObjectFromGpu2"}
+{"/rva":34816,"/size":0,"/vaddr":6442485760,"@id":"DdEntry7"}
+{"/rva":39296,"/size":6,"/vaddr":6442490240,"@id":"GdiIsPlayMetafileDC"}
+{"/rva":40096,"/size":6,"/vaddr":6442491040,"@id":"GdiTrackHCreate"}
+{"/rva":23984,"/size":6,"/vaddr":6442474928,"@id":"GetBkMode"}
+{"/rva":40352,"/size":6,"/vaddr":6442491296,"@id":"GetBoundsRect"}
+{"/rva":26776,"/size":0,"/vaddr":6442477720,"@id":"IsGetMetaFileBitsExPresent"}
+{"/rva":29648,"/size":16,"/vaddr":6442480592,"@id":"NtGdiDdDDINetDispStopSessions"}
+{"/rva":58288,"/size":0,"/vaddr":6442509232,"@id":"__imp_NtGdiDdDDICreateKeyedMutex2"}
+{"/rva":147392,"/size":0,"/vaddr":6442598336,"@id":"__imp_PolyPolyline"}
+{"/rva":45514,"/size":12,"/vaddr":6442496458,"@id":"__imp_load_ResizePalette"}

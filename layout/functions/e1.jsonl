@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":30704,"/size":16,"@id":"D3DKMTSharedPrimaryLockNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34240,"/size":6,"@id":"DdEntry41"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15616,"/size":80,"@id":"GetClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21680,"/size":80,"@id":"GetTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43814,"/size":26,"@id":"__imp_load_NtGdiSetMagicColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45118,"/size":12,"@id":"__imp_load_StartPageImpl"}

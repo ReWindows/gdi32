@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":20512,"/size":64,"@id":"BeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30016,"/size":16,"@id":"D3DKMTPresentMultiPlaneOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30800,"/size":16,"@id":"D3DKMTSubmitCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31328,"/size":6,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14320,"/size":64,"@id":"SaveDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31312,"/size":16,"@id":"SetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32102,"/size":26,"@id":"__imp_load_ColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44770,"/size":12,"@id":"__imp_load_EndPathImpl"}

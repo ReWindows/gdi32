@@ -1,0 +1,11 @@
+{"/rva":34656,"/size":0,"/vaddr":6442485600,"@id":"DdEntry53"}
+{"/rva":31232,"/size":0,"/vaddr":6442482176,"@id":"GetOPMRandomNumber"}
+{"/rva":42016,"/size":0,"/vaddr":6442492960,"@id":"GetTextCharsetInfo"}
+{"/rva":28880,"/size":16,"/vaddr":6442479824,"@id":"NtGdiDdDDIDestroyHwContext"}
+{"/rva":30768,"/size":16,"/vaddr":6442481712,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}
+{"/rva":33632,"/size":6,"/vaddr":6442484576,"@id":"NtGdiDdDestroyD3DBuffer"}
+{"/rva":43936,"/size":6,"/vaddr":6442494880,"@id":"SetRelAbs"}
+{"/rva":58632,"/size":0,"/vaddr":6442509576,"@id":"__imp_NtGdiDdDDIGetSetSwapChainMetadata"}
+{"/rva":148312,"/size":0,"/vaddr":6442599256,"@id":"__imp_PlayEnhMetaFile"}
+{"/rva":32806,"/size":26,"/vaddr":6442483750,"@id":"__imp_load_NtGdiDDCCIGetCapabilitiesString"}
+{"/rva":42502,"/size":26,"/vaddr":6442493446,"@id":"__imp_load_NtGdiPATHOBJ_bEnumClipLines"}

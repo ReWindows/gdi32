@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28640,"/size":16,"@id":"D3DKMTCreateDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35136,"/size":6,"@id":"EnableEUDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25648,"/size":6,"@id":"GetOutlineTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25462,"/size":26,"@id":"__imp_load_GetFontFileData"}

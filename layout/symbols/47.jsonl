@@ -1,0 +1,12 @@
+{"/rva":34464,"/size":0,"/vaddr":6442485408,"@id":"DdEntry48"}
+{"/rva":51216,"/size":0,"/vaddr":6442502160,"@id":"GdiComment"}
+{"/rva":30272,"/size":16,"/vaddr":6442481216,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
+{"/rva":30864,"/size":16,"/vaddr":6442481808,"@id":"NtGdiDdDDITrimProcessCommitment"}
+{"/rva":44224,"/size":6,"/vaddr":6442495168,"@id":"UpdateICMRegKeyW"}
+{"/rva":146096,"/size":0,"/vaddr":6442597040,"@id":"__imp_GdiConvertBitmap"}
+{"/rva":147304,"/size":0,"/vaddr":6442598248,"@id":"__imp_NamedEscape"}
+{"/rva":144664,"/size":0,"/vaddr":6442595608,"@id":"__imp_NtGdiCLIPOBJ_bEnum"}
+{"/rva":58624,"/size":0,"/vaddr":6442509568,"@id":"__imp_NtGdiDdDDIGetRuntimeData"}
+{"/rva":24662,"/size":12,"/vaddr":6442475606,"@id":"__imp_load_BitBlt"}
+{"/rva":37606,"/size":26,"/vaddr":6442488550,"@id":"__imp_load_GdiConvertBitmapV5"}
+{"/rva":40614,"/size":26,"/vaddr":6442491558,"@id":"__imp_load_GetCharWidthFloatW"}

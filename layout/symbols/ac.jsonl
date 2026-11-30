@@ -1,0 +1,11 @@
+{"/rva":31904,"/size":0,"/vaddr":6442482848,"@id":"CLIPOBJ_cEnumStart"}
+{"/rva":26368,"/size":6,"/vaddr":6442477312,"@id":"CreateEnhMetaFileW"}
+{"/rva":28400,"/size":0,"/vaddr":6442479344,"@id":"D3DKMTChangeVideoMemoryReservation"}
+{"/rva":29152,"/size":0,"/vaddr":6442480096,"@id":"D3DKMTGetContextSchedulingPriority"}
+{"/rva":33120,"/size":6,"/vaddr":6442484064,"@id":"NtGdiD3dContextCreate"}
+{"/rva":144480,"/size":0,"/vaddr":6442595424,"@id":"__imp_CreateBrushIndirect"}
+{"/rva":145336,"/size":0,"/vaddr":6442596280,"@id":"__imp_NtGdiDdCreateSurfaceEx"}
+{"/rva":145936,"/size":0,"/vaddr":6442596880,"@id":"__imp_NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/rva":143816,"/size":0,"/vaddr":6442594760,"@id":"__imp_PlgBlt"}
+{"/rva":34278,"/size":26,"/vaddr":6442485222,"@id":"__imp_load_NtGdiDdReenableDirectDrawObject"}
+{"/rva":21168,"/size":96,"/vaddr":6442472112,"@id":"bDeleteLDC"}

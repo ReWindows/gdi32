@@ -1,0 +1,9 @@
+{"@id":"D3DKMTPinDirectFlipResources","symbol_ids":["D3DKMTPinDirectFlipResources","NtGdiDdDDIPinDirectFlipResources"]}
+{"@id":"EndPage","symbol_ids":["EndPage"]}
+{"@id":"GdiAddGlsBounds","symbol_ids":["GdiAddGlsBounds"]}
+{"@id":"LPtoDP","symbol_ids":["LPtoDP","LPtoDPStub"]}
+{"@id":"SetDIBColorTable","symbol_ids":["SetDIBColorTable"]}
+{"@id":"__imp_load_CreateDiscardableBitmap","symbol_ids":["__imp_load_CreateDiscardableBitmap"]}
+{"@id":"__imp_load_GdiReleaseLocalDC","symbol_ids":["__imp_load_GdiReleaseLocalDC"]}
+{"@id":"__imp_load_GetBitmapAttributes","symbol_ids":["__imp_load_GetBitmapAttributes"]}
+{"@id":"__imp_load_NtGdiEngDeletePath","symbol_ids":["__imp_load_NtGdiEngDeletePath"]}

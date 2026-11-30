@@ -1,0 +1,6 @@
+{"@id":"Chord","symbol_ids":["Chord"]}
+{"@id":"D3DKMTFreeGpuVirtualAddress","symbol_ids":["D3DKMTFreeGpuVirtualAddress","NtGdiDdDDIFreeGpuVirtualAddress"]}
+{"@id":"__imp_load_GdiCreateLocalEnhMetaFile","symbol_ids":["__imp_load_GdiCreateLocalEnhMetaFile"]}
+{"@id":"__imp_load_GetFontResourceInfoW","symbol_ids":["__imp_load_GetFontResourceInfoW"]}
+{"@id":"__imp_load_NtGdiGetPhysicalMonitorDescription","symbol_ids":["__imp_load_NtGdiGetPhysicalMonitorDescription"]}
+{"@id":"__imp_load_PolyPolyline","symbol_ids":["__imp_load_PolyPolyline"]}

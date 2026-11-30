@@ -1,0 +1,9 @@
+{"/rva":28896,"/size":0,"/vaddr":6442479840,"@id":"D3DKMTDestroyHwQueue"}
+{"/rva":21520,"/size":64,"/vaddr":6442472464,"@id":"EndDoc"}
+{"/rva":34176,"/size":6,"/vaddr":6442485120,"@id":"NtGdiD3dValidateTextureStageState"}
+{"/rva":146888,"/size":0,"/vaddr":6442597832,"@id":"__imp_GetCharacterPlacementW"}
+{"/rva":145048,"/size":0,"/vaddr":6442595992,"@id":"__imp_NtGdiDdCreateMoComp"}
+{"/rva":145088,"/size":0,"/vaddr":6442596032,"@id":"__imp_NtGdiDdDestroyMoComp"}
+{"/rva":37958,"/size":26,"/vaddr":6442488902,"@id":"__imp_load_GdiDeleteLocalDC"}
+{"/rva":39718,"/size":26,"/vaddr":6442490662,"@id":"__imp_load_GdiQueryTable"}
+{"/rva":41478,"/size":26,"/vaddr":6442492422,"@id":"__imp_load_GetMetaFileA"}

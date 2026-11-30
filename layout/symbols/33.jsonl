@@ -1,0 +1,16 @@
+{"/rva":29600,"/size":0,"/vaddr":6442480544,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceSupport"}
+{"/rva":36736,"/size":6,"/vaddr":6442487680,"@id":"EnumFontsA"}
+{"/rva":39584,"/size":6,"/vaddr":6442490528,"@id":"GdiPlayPrivatePageEMF"}
+{"/rva":51536,"/size":0,"/vaddr":6442502480,"@id":"GetEnhMetaFileBits"}
+{"/rva":28896,"/size":16,"/vaddr":6442479840,"@id":"NtGdiDdDDIDestroyHwQueue"}
+{"/rva":31040,"/size":16,"/vaddr":6442481984,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/rva":43200,"/size":0,"/vaddr":6442494144,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/rva":54944,"/size":0,"/vaddr":6442505888,"@id":"TextOutA"}
+{"/rva":15520,"/size":64,"/vaddr":6442466464,"@id":"__delayLoadHelper2"}
+{"/rva":143728,"/size":0,"/vaddr":6442594672,"@id":"__imp_CreateBitmap"}
+{"/rva":144448,"/size":0,"/vaddr":6442595392,"@id":"__imp_CreatePolyPolygonRgn"}
+{"/rva":145064,"/size":0,"/vaddr":6442596008,"@id":"__imp_NtGdiD3dContextDestroy"}
+{"/rva":145304,"/size":0,"/vaddr":6442596248,"@id":"__imp_NtGdiDdSetColorKey"}
+{"/rva":145704,"/size":0,"/vaddr":6442596648,"@id":"__imp_NtGdiEngGradientFill"}
+{"/rva":24986,"/size":150,"/vaddr":6442475930,"@id":"__imp_load_AddFontMemResourceEx"}
+{"/rva":40998,"/size":26,"/vaddr":6442491942,"@id":"__imp_load_GetEUDCTimeStampExW"}

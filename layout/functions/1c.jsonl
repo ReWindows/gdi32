@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":16,"@id":"D3DKMTCheckOcclusion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35904,"/size":6,"@id":"EngFreeModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25590,"/size":26,"@id":"__imp_load_GetKerningPairsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41414,"/size":26,"@id":"__imp_load_GetLogColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36038,"/size":26,"@id":"__imp_load_NtGdiEngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36262,"/size":26,"@id":"__imp_load_NtGdiEngPlgBlt"}

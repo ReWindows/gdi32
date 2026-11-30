@@ -1,0 +1,14 @@
+{"/rva":19760,"/size":0,"/vaddr":6442470704,"@id":"GetPaletteEntries"}
+{"/rva":41984,"/size":6,"/vaddr":6442492928,"@id":"GetSystemPaletteUse"}
+{"/rva":52976,"/size":0,"/vaddr":6442503920,"@id":"GetTextFaceA"}
+{"/rva":29888,"/size":16,"/vaddr":6442480832,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
+{"/rva":35360,"/size":6,"/vaddr":6442486304,"@id":"NtGdiEngCheckAbort"}
+{"/rva":119650,"/size":0,"/vaddr":6442570594,"@id":"ScriptString_pLogAttr"}
+{"/rva":13824,"/size":0,"/vaddr":6442464768,"@id":"SetViewportOrgEx"}
+{"/rva":44448,"/size":6,"/vaddr":6442495392,"@id":"XLATEOBJ_piVector"}
+{"/rva":143760,"/size":0,"/vaddr":6442594704,"@id":"__imp_CreatePatternBrush"}
+{"/rva":147104,"/size":0,"/vaddr":6442598048,"@id":"__imp_GetNearestColor"}
+{"/rva":24938,"/size":12,"/vaddr":6442475882,"@id":"__imp_load_CreateDIBitmap"}
+{"/rva":40582,"/size":26,"/vaddr":6442491526,"@id":"__imp_load_GetCharWidthFloatA"}
+{"/rva":64400,"/size":0,"/vaddr":6442515344,"@id":"gwszDisplayDevice"}
+{"/rva":88240,"/size":0,"/vaddr":6442539184,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-1_NULL_THUNK_DATA_DLB"}

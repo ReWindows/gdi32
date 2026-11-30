@@ -1,0 +1,5 @@
+{"@id":"CreateSolidBrush","symbol_ids":["CreateSolidBrush","CreateSolidBrushStub"]}
+{"@id":"GetColorSpace","symbol_ids":["GetColorSpace"]}
+{"@id":"GetObjectA","symbol_ids":["GetObjectA","GetObjectAStub"]}
+{"@id":"RemoveFontResourceExA","symbol_ids":["RemoveFontResourceExA"]}
+{"@id":"__imp_load_NtGdiDdUnattachSurface","symbol_ids":["__imp_load_NtGdiDdUnattachSurface"]}

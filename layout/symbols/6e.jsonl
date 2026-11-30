@@ -1,0 +1,15 @@
+{"/rva":19040,"/size":64,"/vaddr":6442469984,"@id":"GetBkColorStub"}
+{"/rva":26776,"/size":0,"/vaddr":6442477720,"@id":"IsEnumMetaFilePresent"}
+{"/rva":44584,"/size":0,"/vaddr":6442495528,"@id":"IsExtTextOutAImplPresent"}
+{"/rva":30304,"/size":16,"/vaddr":6442481248,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
+{"/rva":53392,"/size":0,"/vaddr":6442504336,"@id":"PlayMetaFile"}
+{"/rva":148248,"/size":0,"/vaddr":6442599192,"@id":"__imp_CreateMetaFileA"}
+{"/rva":145544,"/size":0,"/vaddr":6442596488,"@id":"__imp_EngComputeGlyphSet"}
+{"/rva":144648,"/size":0,"/vaddr":6442595592,"@id":"__imp_NtGdiBRUSHOBJ_ulGetBrushColor"}
+{"/rva":144784,"/size":0,"/vaddr":6442595728,"@id":"__imp_NtGdiCreateBitmapFromDxSurface"}
+{"/rva":144952,"/size":0,"/vaddr":6442595896,"@id":"__imp_NtGdiDdCreateFullscreenSprite"}
+{"/rva":58296,"/size":0,"/vaddr":6442509240,"@id":"__imp_NtGdiDdDDICreateOutputDupl"}
+{"/rva":145096,"/size":0,"/vaddr":6442596040,"@id":"__imp_NtGdiDdDestroySurface"}
+{"/rva":59512,"/size":0,"/vaddr":6442510456,"@id":"__imp_NtGdiGetCertificate"}
+{"/rva":147488,"/size":0,"/vaddr":6442598432,"@id":"__imp_NtGdiSTROBJ_dwGetCodePage"}
+{"/rva":147696,"/size":0,"/vaddr":6442598640,"@id":"__imp_SetTextJustification"}

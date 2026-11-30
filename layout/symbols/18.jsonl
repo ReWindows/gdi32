@@ -1,0 +1,8 @@
+{"/rva":37216,"/size":6,"/vaddr":6442488160,"@id":"FixBrushOrgEx"}
+{"/rva":29472,"/size":16,"/vaddr":6442480416,"@id":"NtGdiDdDDIInvalidateCache"}
+{"/rva":121299,"/size":0,"/vaddr":6442572243,"@id":"UspAllocTemp"}
+{"/rva":145456,"/size":0,"/vaddr":6442596400,"@id":"__imp_DeviceCapabilitiesExA"}
+{"/rva":145920,"/size":0,"/vaddr":6442596864,"@id":"__imp_ExtCreatePen"}
+{"/rva":58800,"/size":0,"/vaddr":6442509744,"@id":"__imp_NtGdiDdDDIOpenKeyedMutex"}
+{"/rva":45298,"/size":12,"/vaddr":6442496242,"@id":"__imp_load_FrameRgn"}
+{"/rva":87192,"/size":0,"/vaddr":6442538136,"@id":"ext-ms-win-gdi-draw-l1-1-3_NULL_THUNK_DATA_DLB"}

@@ -1,0 +1,9 @@
+{"/rva":29232,"/size":0,"/vaddr":6442480176,"@id":"D3DKMTGetMultiPlaneOverlayCaps"}
+{"/rva":13824,"/size":96,"/vaddr":6442464768,"@id":"SetViewportOrgExStub"}
+{"/rva":145288,"/size":0,"/vaddr":6442596232,"@id":"__imp_NtGdiDdRenderMoComp"}
+{"/rva":145568,"/size":0,"/vaddr":6442596512,"@id":"__imp_NtGdiEngCreateClip"}
+{"/rva":145976,"/size":0,"/vaddr":6442596920,"@id":"__imp_NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/rva":148064,"/size":0,"/vaddr":6442599008,"@id":"__imp_ResetDCWImpl"}
+{"/rva":39206,"/size":26,"/vaddr":6442490150,"@id":"__imp_load_GdiIsMetaFileDC"}
+{"/rva":25622,"/size":26,"/vaddr":6442476566,"@id":"__imp_load_GetOutlineTextMetricsW"}
+{"/rva":87216,"/size":0,"/vaddr":6442538160,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLB"}

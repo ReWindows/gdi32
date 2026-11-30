@@ -1,0 +1,15 @@
+{"/rva":12464,"/size":128,"/vaddr":6442463408,"@id":"D3DKMTCreateSynchronizationObject"}
+{"/rva":41472,"/size":6,"/vaddr":6442492416,"@id":"GetLogColorSpaceW"}
+{"/rva":51936,"/size":80,"/vaddr":6442502880,"@id":"GetMetaFileBitsExStub"}
+{"/rva":52224,"/size":0,"/vaddr":6442503168,"@id":"GetRasterizerCaps"}
+{"/rva":29088,"/size":16,"/vaddr":6442480032,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
+{"/rva":35712,"/size":6,"/vaddr":6442486656,"@id":"NtGdiEngDeletePath"}
+{"/rva":20384,"/size":64,"/vaddr":6442471328,"@id":"SelectClipPath"}
+{"/rva":144656,"/size":0,"/vaddr":6442595600,"@id":"__imp_NtGdiBeginGdiRendering"}
+{"/rva":145024,"/size":0,"/vaddr":6442595968,"@id":"__imp_NtGdiDdCreateDirectDrawObject"}
+{"/rva":59368,"/size":0,"/vaddr":6442510312,"@id":"__imp_NtGdiDdDDITrimProcessCommitment"}
+{"/rva":145112,"/size":0,"/vaddr":6442596056,"@id":"__imp_NtGdiDdEndMoCompFrame"}
+{"/rva":32582,"/size":26,"/vaddr":6442483526,"@id":"__imp_load_CreateFontIndirectExA"}
+{"/rva":44818,"/size":12,"/vaddr":6442495762,"@id":"__imp_load_ExtTextOutAImpl"}
+{"/rva":31782,"/size":26,"/vaddr":6442482726,"@id":"__imp_load_NtGdiBRUSHOBJ_ulGetBrushColor"}
+{"/rva":136984,"/size":0,"/vaddr":6442587928,"@id":"gW32PID"}

@@ -1,0 +1,12 @@
+{"@id":"D3DKMTDestroyDevice","symbol_ids":["D3DKMTDestroyDevice","NtGdiDdDDIDestroyDevice"]}
+{"@id":"EngGradientFill","symbol_ids":["EngGradientFill","NtGdiEngGradientFill"]}
+{"@id":"GdiEntry1","symbol_ids":["GdiEntry1"]}
+{"@id":"GdiEntry12","symbol_ids":["GdiEntry12"]}
+{"@id":"GetStockObject","symbol_ids":["GetStockObject","GetStockObjectStub"]}
+{"@id":"GetStringBitmapA","symbol_ids":["GetStringBitmapA"]}
+{"@id":"GetTextExtentPoint32A","symbol_ids":["GetTextExtentPoint32A","GetTextExtentPoint32AStub"]}
+{"@id":"__imp_load_ClearBrushAttributes","symbol_ids":["__imp_load_ClearBrushAttributes"]}
+{"@id":"__imp_load_GdiGetDC","symbol_ids":["__imp_load_GdiGetDC"]}
+{"@id":"__imp_load_GetGlyphIndicesA","symbol_ids":["__imp_load_GetGlyphIndicesA"]}
+{"@id":"__imp_load_GetGlyphOutlineA","symbol_ids":["__imp_load_GetGlyphOutlineA"]}
+{"@id":"__imp_load_SetWinMetaFileBits","symbol_ids":["__imp_load_SetWinMetaFileBits"]}

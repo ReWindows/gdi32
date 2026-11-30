@@ -1,0 +1,9 @@
+{"/rva":33088,"/size":0,"/vaddr":6442484032,"@id":"DdEntry0"}
+{"/rva":40032,"/size":6,"/vaddr":6442490976,"@id":"GdiStartPageEMF"}
+{"/rva":30528,"/size":16,"/vaddr":6442481472,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
+{"/rva":43072,"/size":0,"/vaddr":6442494016,"@id":"NtGdiSTROBJ_bEnum"}
+{"/rva":24758,"/size":12,"/vaddr":6442475702,"@id":"__imp_load_GetBkColor"}
+{"/rva":43270,"/size":26,"/vaddr":6442494214,"@id":"__imp_load_ScaleViewportExtEx"}
+{"/rva":43590,"/size":26,"/vaddr":6442494534,"@id":"__imp_load_SetColorAdjustment"}
+{"/rva":44134,"/size":26,"/vaddr":6442495078,"@id":"__imp_load_UnloadNetworkFonts"}
+{"/rva":136992,"/size":0,"/vaddr":6442587936,"@id":"semDxTrimNotification"}

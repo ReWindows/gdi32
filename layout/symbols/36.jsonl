@@ -1,0 +1,11 @@
+{"/rva":32160,"/size":6,"/vaddr":6442483104,"@id":"ColorMatchToTarget"}
+{"/rva":27552,"/size":6,"/vaddr":6442478496,"@id":"DwmGetRedirectionStyle"}
+{"/rva":136928,"/size":0,"/vaddr":6442587872,"@id":"DxTrimNotificationListHead"}
+{"/rva":36960,"/size":0,"/vaddr":6442487904,"@id":"FONTOBJ_cGetAllGlyphHandles"}
+{"/rva":19856,"/size":144,"/vaddr":6442470800,"@id":"GetGlyphOutlineWStub"}
+{"/rva":136688,"/size":0,"/vaddr":6442587632,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_1_dll"}
+{"/rva":144368,"/size":0,"/vaddr":6442595312,"@id":"__imp_GetTextCharacterExtra"}
+{"/rva":58704,"/size":0,"/vaddr":6442509648,"@id":"__imp_NtGdiDdDDIMapGpuVirtualAddress"}
+{"/rva":44686,"/size":12,"/vaddr":6442495630,"@id":"__imp_load_AddFontResourceWImpl"}
+{"/rva":40294,"/size":26,"/vaddr":6442491238,"@id":"__imp_load_NtGdiGetBitmapDpiScaleValue"}
+{"/rva":39686,"/size":26,"/vaddr":6442490630,"@id":"__imp_load_NtGdiQueryFonts"}

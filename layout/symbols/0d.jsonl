@@ -1,0 +1,11 @@
+{"/rva":32384,"/size":0,"/vaddr":6442483328,"@id":"CreateBitmapFromDxSurface2"}
+{"/rva":32768,"/size":6,"/vaddr":6442483712,"@id":"CreateSessionMappedDIBSection"}
+{"/rva":28544,"/size":0,"/vaddr":6442479488,"@id":"D3DKMTCloseAdapter"}
+{"/rva":30656,"/size":0,"/vaddr":6442481600,"@id":"D3DKMTSetVidPnSourceOwner1"}
+{"/rva":30976,"/size":0,"/vaddr":6442481920,"@id":"D3DKMTWaitForIdle"}
+{"/rva":44584,"/size":0,"/vaddr":6442495528,"@id":"IsGetTextExtentExPointAPresent"}
+{"/rva":58480,"/size":0,"/vaddr":6442509424,"@id":"__imp_NtGdiDdDDIFreeGpuVirtualAddress"}
+{"/rva":39558,"/size":26,"/vaddr":6442490502,"@id":"__imp_load_GdiPlayPrivatePageEMF"}
+{"/rva":44486,"/size":26,"/vaddr":6442495430,"@id":"__imp_load_bMakePathNameW"}
+{"/rva":143384,"/size":0,"/vaddr":6442594328,"@id":"ext-ms-win-gdi-clipping-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":74192,"/size":0,"/vaddr":6442525136,"@id":"ext-ms-win-gdi-metafile-l1-1-2_NULL_THUNK_DATA_DLN"}

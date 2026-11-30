@@ -1,0 +1,11 @@
+{"/rva":29328,"/size":0,"/vaddr":6442480272,"@id":"D3DKMTGetProcessSchedulingPriorityBand"}
+{"/rva":34752,"/size":0,"/vaddr":6442485696,"@id":"DdEntry56"}
+{"/rva":39936,"/size":6,"/vaddr":6442490880,"@id":"GdiSetPixelFormat"}
+{"/rva":52352,"/size":144,"/vaddr":6442503296,"@id":"GetTextExtentExPointAStub"}
+{"/rva":118275,"/size":0,"/vaddr":6442569219,"@id":"ScriptIsComplex"}
+{"/rva":44384,"/size":6,"/vaddr":6442495328,"@id":"XLATEOBJ_hGetColorTransform"}
+{"/rva":146296,"/size":0,"/vaddr":6442597240,"@id":"__imp_GdiEntry2"}
+{"/rva":145856,"/size":0,"/vaddr":6442596800,"@id":"__imp_NtGdiEngUnlockSurface"}
+{"/rva":148040,"/size":0,"/vaddr":6442598984,"@id":"__imp_RectangleImpl"}
+{"/rva":33190,"/size":26,"/vaddr":6442484134,"@id":"__imp_load_NtGdiDdCanCreateSurface"}
+{"/rva":38662,"/size":26,"/vaddr":6442489606,"@id":"__imp_load_NtGdiFullscreenControl"}

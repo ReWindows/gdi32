@@ -1,0 +1,14 @@
+{"/rva":50064,"/size":96,"/vaddr":6442501008,"@id":"DPtoLPStub"}
+{"/rva":39840,"/size":6,"/vaddr":6442490784,"@id":"GdiResetDCEMF"}
+{"/rva":19040,"/size":0,"/vaddr":6442469984,"@id":"GetBkColor"}
+{"/rva":44584,"/size":0,"/vaddr":6442495528,"@id":"IsStretchDIBitsImplPresent"}
+{"/rva":28848,"/size":16,"/vaddr":6442479792,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/rva":29072,"/size":16,"/vaddr":6442480016,"@id":"NtGdiDdDDIFlushHeapTransitions"}
+{"/rva":147968,"/size":0,"/vaddr":6442598912,"@id":"__imp_FillPathImpl"}
+{"/rva":147096,"/size":0,"/vaddr":6442598040,"@id":"__imp_GetMiterLimit"}
+{"/rva":143656,"/size":0,"/vaddr":6442594600,"@id":"__imp_GetPixel"}
+{"/rva":59288,"/size":0,"/vaddr":6442510232,"@id":"__imp_NtGdiDdDDISharedPrimaryLockNotification"}
+{"/rva":38566,"/size":26,"/vaddr":6442489510,"@id":"__imp_load_GdiEntry8"}
+{"/rva":39814,"/size":26,"/vaddr":6442490758,"@id":"__imp_load_GdiResetDCEMF"}
+{"/rva":42822,"/size":26,"/vaddr":6442493766,"@id":"__imp_load_PolyTextOutW"}
+{"/rva":45142,"/size":12,"/vaddr":6442496086,"@id":"__imp_load_StrokePathImpl"}

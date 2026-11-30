@@ -1,0 +1,15 @@
+{"/rva":31648,"/size":6,"/vaddr":6442482592,"@id":"AnyLinkedFonts"}
+{"/rva":49792,"/size":0,"/vaddr":6442500736,"@id":"CreatePenIndirect"}
+{"/rva":29936,"/size":16,"/vaddr":6442480880,"@id":"NtGdiDdDDIOutputDuplPresent"}
+{"/rva":30192,"/size":16,"/vaddr":6442481136,"@id":"NtGdiDdDDIQueryStatistics"}
+{"/rva":117890,"/size":0,"/vaddr":6442568834,"@id":"ScriptGetFontProperties"}
+{"/rva":148440,"/size":0,"/vaddr":6442599384,"@id":"__imp_DwmHLsurfSetPresentFlags"}
+{"/rva":146560,"/size":0,"/vaddr":6442597504,"@id":"__imp_GdiPlayDCScript"}
+{"/rva":148000,"/size":0,"/vaddr":6442598944,"@id":"__imp_LineToImpl"}
+{"/rva":59320,"/size":0,"/vaddr":6442510264,"@id":"__imp_NtGdiDdDDISignalSynchronizationObjectFromGpu"}
+{"/rva":144088,"/size":0,"/vaddr":6442595032,"@id":"__imp_TranslateCharsetInfo"}
+{"/rva":26878,"/size":12,"/vaddr":6442477822,"@id":"__imp_load_CreateMetaFileA"}
+{"/rva":26902,"/size":12,"/vaddr":6442477846,"@id":"__imp_load_DeleteMetaFile"}
+{"/rva":44294,"/size":26,"/vaddr":6442495238,"@id":"__imp_load_NtGdiXFORMOBJ_iGetXform"}
+{"/rva":24246,"/size":26,"/vaddr":6442475190,"@id":"__imp_load_PlgBlt"}
+{"/rva":136976,"/size":0,"/vaddr":6442587920,"@id":"ghICM"}

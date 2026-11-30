@@ -1,0 +1,12 @@
+{"/rva":28480,"/size":0,"/vaddr":6442479424,"@id":"D3DKMTCheckMultiPlaneOverlaySupport3"}
+{"/rva":36192,"/size":6,"/vaddr":6442487136,"@id":"EngMultiByteToUnicodeN"}
+{"/rva":37760,"/size":6,"/vaddr":6442488704,"@id":"GdiConvertFont"}
+{"/rva":4192,"/size":0,"/vaddr":6442455136,"@id":"GetBitmapBits"}
+{"/rva":52752,"/size":0,"/vaddr":6442503696,"@id":"GetTextExtentPointA"}
+{"/rva":44584,"/size":0,"/vaddr":6442495528,"@id":"IsGetTextMetricsAImplPresent"}
+{"/rva":24584,"/size":78,"/vaddr":6442475528,"@id":"IsStretchBltPresent"}
+{"/rva":30784,"/size":16,"/vaddr":6442481728,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu2"}
+{"/rva":117551,"/size":0,"/vaddr":6442568495,"@id":"ScriptGetCMap"}
+{"/rva":19664,"/size":96,"/vaddr":6442470608,"@id":"SetPixelStub"}
+{"/rva":136704,"/size":0,"/vaddr":6442587648,"@id":"__hmod__ext_ms_win_gdi_path_l1_1_0_dll"}
+{"/rva":59560,"/size":0,"/vaddr":6442510504,"@id":"__imp_GetRandomRgn"}

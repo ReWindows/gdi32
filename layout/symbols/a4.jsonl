@@ -1,0 +1,13 @@
+{"/rva":29968,"/size":0,"/vaddr":6442480912,"@id":"D3DKMTPinDirectFlipResources"}
+{"/rva":20960,"/size":64,"/vaddr":6442471904,"@id":"EndPage"}
+{"/rva":37376,"/size":6,"/vaddr":6442488320,"@id":"GdiAddGlsBounds"}
+{"/rva":16128,"/size":0,"/vaddr":6442467072,"@id":"LPtoDP"}
+{"/rva":24336,"/size":6,"/vaddr":6442475280,"@id":"SetDIBColorTable"}
+{"/rva":54528,"/size":96,"/vaddr":6442505472,"@id":"SetViewportExtExStub"}
+{"/rva":145472,"/size":0,"/vaddr":6442596416,"@id":"__imp_DwmCreatedBitmapRemotingOutput"}
+{"/rva":146592,"/size":0,"/vaddr":6442597536,"@id":"__imp_GdiPlayPrivatePageEMF"}
+{"/rva":146952,"/size":0,"/vaddr":6442597896,"@id":"__imp_GetEUDCTimeStampExW"}
+{"/rva":32518,"/size":26,"/vaddr":6442483462,"@id":"__imp_load_CreateDiscardableBitmap"}
+{"/rva":39782,"/size":26,"/vaddr":6442490726,"@id":"__imp_load_GdiReleaseLocalDC"}
+{"/rva":40230,"/size":26,"/vaddr":6442491174,"@id":"__imp_load_GetBitmapAttributes"}
+{"/rva":35686,"/size":26,"/vaddr":6442486630,"@id":"__imp_load_NtGdiEngDeletePath"}

@@ -1,0 +1,6 @@
+{"@id":"DdEntry53","symbol_ids":["DdEntry53","NtGdiDdUnlock"]}
+{"@id":"GetOPMRandomNumber","symbol_ids":["GetOPMRandomNumber","NtGdiGetOPMRandomNumber"]}
+{"@id":"GetTextCharsetInfo","symbol_ids":["GetTextCharsetInfo","NtGdiGetTextCharsetInfo"]}
+{"@id":"SetRelAbs","symbol_ids":["SetRelAbs"]}
+{"@id":"__imp_load_NtGdiDDCCIGetCapabilitiesString","symbol_ids":["__imp_load_NtGdiDDCCIGetCapabilitiesString"]}
+{"@id":"__imp_load_NtGdiPATHOBJ_bEnumClipLines","symbol_ids":["__imp_load_NtGdiPATHOBJ_bEnumClipLines"]}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":30112,"/size":16,"@id":"D3DKMTQueryFSEBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44128,"/size":6,"@id":"StrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44256,"/size":6,"@id":"WidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40774,"/size":26,"@id":"__imp_load_GetColorAdjustment"}

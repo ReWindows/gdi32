@@ -1,0 +1,12 @@
+{"/rva":31520,"/size":6,"/vaddr":6442482464,"@id":"AddFontResourceExA"}
+{"/rva":52496,"/size":0,"/vaddr":6442503440,"@id":"GetTextExtentExPointI"}
+{"/rva":26696,"/size":0,"/vaddr":6442477640,"@id":"IsPlayEnhMetaFilePresent"}
+{"/rva":44584,"/size":0,"/vaddr":6442495528,"@id":"IsResizePalettePresent"}
+{"/rva":28448,"/size":16,"/vaddr":6442479392,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/rva":35488,"/size":6,"/vaddr":6442486432,"@id":"NtGdiEngCreateClip"}
+{"/rva":13184,"/size":64,"/vaddr":6442464128,"@id":"SetBkMode"}
+{"/rva":146144,"/size":0,"/vaddr":6442597088,"@id":"__imp_GdiConvertMetaFilePict"}
+{"/rva":58512,"/size":0,"/vaddr":6442509456,"@id":"__imp_NtGdiDdDDIGetContextSchedulingPriority"}
+{"/rva":37478,"/size":26,"/vaddr":6442488422,"@id":"__imp_load_GdiCleanCacheDC"}
+{"/rva":40934,"/size":26,"/vaddr":6442491878,"@id":"__imp_load_GetETM"}
+{"/rva":69248,"/size":0,"/vaddr":6442520192,"@id":"ext-ms-win-gdi-dc-create-l1-1-1_NULL_THUNK_DATA_DLN"}

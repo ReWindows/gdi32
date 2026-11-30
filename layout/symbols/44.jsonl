@@ -1,0 +1,12 @@
+{"/rva":32480,"/size":6,"/vaddr":6442483424,"@id":"CreateDCExW"}
+{"/rva":29104,"/size":0,"/vaddr":6442480048,"@id":"D3DKMTGetAllocationPriority"}
+{"/rva":30304,"/size":0,"/vaddr":6442481248,"@id":"D3DKMTReleaseProcessVidPnSourceOwners"}
+{"/rva":35680,"/size":0,"/vaddr":6442486624,"@id":"EngDeletePalette"}
+{"/rva":38464,"/size":6,"/vaddr":6442489408,"@id":"GdiEntry4"}
+{"/rva":44584,"/size":0,"/vaddr":6442495528,"@id":"IsLineToImplPresent"}
+{"/rva":29328,"/size":16,"/vaddr":6442480272,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityBand"}
+{"/rva":33504,"/size":6,"/vaddr":6442484448,"@id":"NtGdiDdDeleteDirectDrawObject"}
+{"/rva":68760,"/size":0,"/vaddr":6442519704,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_create_l1_1_1_dll"}
+{"/rva":147144,"/size":0,"/vaddr":6442598088,"@id":"__imp_GetPixelFormat"}
+{"/rva":59048,"/size":0,"/vaddr":6442509992,"@id":"__imp_NtGdiDdDDIQueryVideoMemoryInfo"}
+{"/rva":35878,"/size":26,"/vaddr":6442486822,"@id":"__imp_load_EngFreeModule"}

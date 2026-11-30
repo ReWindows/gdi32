@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":27776,"/size":6,"@id":"#ordinal1002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29760,"/size":16,"@id":"D3DKMTOpenNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30576,"/size":16,"@id":"D3DKMTSetStablePowerState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20672,"/size":96,"@id":"PolylineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23262,"/size":12,"@id":"__imp_load_CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45466,"/size":12,"@id":"__imp_load_PolyBezier"}

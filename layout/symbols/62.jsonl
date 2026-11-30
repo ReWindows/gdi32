@@ -1,0 +1,13 @@
+{"/rva":65728,"/size":0,"/vaddr":6442516672,"@id":"??_C@_1EO@HCPNJFFA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAi?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?9?$AAd?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?9@"}
+{"/rva":49264,"/size":0,"/vaddr":6442500208,"@id":"CreateEllipticRgnIndirect"}
+{"/rva":33760,"/size":0,"/vaddr":6442484704,"@id":"DdEntry28"}
+{"/rva":34048,"/size":0,"/vaddr":6442484992,"@id":"DdEntry36"}
+{"/rva":35712,"/size":0,"/vaddr":6442486656,"@id":"EngDeletePath"}
+{"/rva":25456,"/size":6,"/vaddr":6442476400,"@id":"GetCharWidthW"}
+{"/rva":25744,"/size":6,"/vaddr":6442476688,"@id":"GetTextFaceW"}
+{"/rva":28576,"/size":16,"/vaddr":6442479520,"@id":"NtGdiDdDDICreateAllocation"}
+{"/rva":37088,"/size":6,"/vaddr":6442488032,"@id":"NtGdiFONTOBJ_pifi"}
+{"/rva":145416,"/size":0,"/vaddr":6442596360,"@id":"__imp_NtGdiDdAttachSurface"}
+{"/rva":58984,"/size":0,"/vaddr":6442509928,"@id":"__imp_NtGdiDdDDIQueryClockCalibration"}
+{"/rva":40390,"/size":26,"/vaddr":6442491334,"@id":"__imp_load_GetCharABCWidthsA"}
+{"/rva":24914,"/size":12,"/vaddr":6442475858,"@id":"__imp_load_SetWindowExtEx"}

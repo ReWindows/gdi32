@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":27712,"/size":6,"@id":"#ordinal1000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29712,"/size":16,"@id":"D3DKMTOpenAdapterFromLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38880,"/size":6,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24304,"/size":6,"@id":"SetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43174,"/size":26,"@id":"__imp_load_NtGdiSTROBJ_vEnumStart"}
