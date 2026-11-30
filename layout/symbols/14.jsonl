@@ -3,7 +3,7 @@
 {"/rva":52832,"/size":12,"/vaddr":6442503776,"@id":"GetBrushAttributes"}
 {"/rva":41344,"/size":12,"/vaddr":6442492288,"@id":"GetTextCharset"}
 {"/rva":54400,"/size":12,"/vaddr":6442505344,"@id":"IsValidEnhMetaRecord"}
-{"/rva":163688,"/size":0,"/vaddr":6442614632,"@id":"LpkPresent"}
+{"/rva":163672,"/size":0,"/vaddr":6442614616,"@id":"LpkPresent"}
 {"/rva":54784,"/size":12,"/vaddr":6442505728,"@id":"PolyPolyline"}
 {"/rva":12368,"/size":240,"/vaddr":6442463312,"@id":"SetDIBitsStub"}
 {"/rva":91376,"/size":0,"/vaddr":6442542320,"@id":"__imp_ReleaseSemaphore"}

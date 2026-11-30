@@ -1,5 +1,5 @@
 {"/rva":60096,"/size":144,"/vaddr":6442511040,"@id":"??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z"}
-{"/rva":145133,"/size":0,"/vaddr":6442596077,"@id":"D3DKMTGetDeviceState"}
+{"/rva":145117,"/size":0,"/vaddr":6442596061,"@id":"D3DKMTGetDeviceState"}
 {"/rva":51360,"/size":12,"/vaddr":6442502304,"@id":"GdiGetLocalBrush"}
 {"/rva":41120,"/size":12,"/vaddr":6442492064,"@id":"GetFontFileData"}
 {"/rva":193696,"/size":0,"/vaddr":6442644640,"@id":"__imp_Arc"}

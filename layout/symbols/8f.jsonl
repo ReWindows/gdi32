@@ -1,6 +1,6 @@
 {"/rva":59812,"/size":28,"/vaddr":6442510756,"@id":"??$GetProcAddress@P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z@details@wil@@YAP6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZPEAUHINSTANCE__@@PEBD@Z"}
-{"/rva":142777,"/size":0,"/vaddr":6442593721,"@id":"D3DKMTDestroyDevice"}
-{"/rva":145811,"/size":0,"/vaddr":6442596755,"@id":"D3DKMTGetProcessDeviceRemovalSupport"}
+{"/rva":142761,"/size":0,"/vaddr":6442593705,"@id":"D3DKMTDestroyDevice"}
+{"/rva":145795,"/size":0,"/vaddr":6442596739,"@id":"D3DKMTGetProcessDeviceRemovalSupport"}
 {"/rva":36544,"/size":0,"/vaddr":6442487488,"@id":"EngGradientFill"}
 {"/rva":50656,"/size":12,"/vaddr":6442501600,"@id":"GdiEntry1"}
 {"/rva":50752,"/size":12,"/vaddr":6442501696,"@id":"GdiEntry12"}

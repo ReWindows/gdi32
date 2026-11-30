@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":69928,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78672,"/size":96,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79580,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78752,"/size":96,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79660,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17824,"/size":128,"@id":"CreateFontIndirectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36224,"/size":16,"@id":"DDCCISaveCurrentSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37152,"/size":16,"@id":"GetPhysicalMonitors"}

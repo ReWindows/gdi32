@@ -3,7 +3,7 @@
 {"/rva":64236,"/size":52,"/vaddr":6442515180,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
 {"/rva":78300,"/size":84,"/vaddr":6442529244,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
 {"/rva":36096,"/size":0,"/vaddr":6442487040,"@id":"CreateBitmapFromDxSurface"}
-{"/rva":143896,"/size":0,"/vaddr":6442594840,"@id":"D3DKMTDisplayMuxSwitchPrepare"}
+{"/rva":143880,"/size":0,"/vaddr":6442594824,"@id":"D3DKMTDisplayMuxSwitchPrepare"}
 {"/rva":50144,"/size":133,"/vaddr":6442501088,"@id":"GdiCurrentProcessSplWow64"}
 {"/rva":22384,"/size":112,"/vaddr":6442473328,"@id":"SetWindowExtExStub"}
 {"/rva":18032,"/size":112,"/vaddr":6442468976,"@id":"SetWindowOrgExStub"}

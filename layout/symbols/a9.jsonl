@@ -1,4 +1,4 @@
-{"/rva":140217,"/size":0,"/vaddr":6442591161,"@id":"D3DKMTCheckMonitorPowerState"}
+{"/rva":140201,"/size":0,"/vaddr":6442591145,"@id":"D3DKMTCheckMonitorPowerState"}
 {"/rva":47552,"/size":12,"/vaddr":6442498496,"@id":"NtGdiDdQueryDirectDrawObject"}
 {"/rva":91248,"/size":0,"/vaddr":6442542192,"@id":"__imp_GetCurrentProcess"}
 {"/rva":195848,"/size":0,"/vaddr":6442646792,"@id":"__imp_GetGlyphIndicesA"}

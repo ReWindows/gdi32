@@ -3,6 +3,6 @@
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsEllipsePresent"}
 {"/rva":37504,"/size":0,"/vaddr":6442488448,"@id":"NtGdiXLATEOBJ_cGetPalette"}
 {"/rva":34292,"/size":68,"/vaddr":6442485236,"@id":"_RTC_Initialize"}
-{"/rva":170044,"/size":0,"/vaddr":6442620988,"@id":"__IMPORT_DESCRIPTOR_win32u"}
+{"/rva":170028,"/size":0,"/vaddr":6442620972,"@id":"__IMPORT_DESCRIPTOR_win32u"}
 {"/rva":193984,"/size":0,"/vaddr":6442644928,"@id":"__imp_CreateDIBPatternBrush"}
 {"/rva":39692,"/size":20,"/vaddr":6442490636,"@id":"__imp_load_SetLayout"}

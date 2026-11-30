@@ -1,10 +1,10 @@
 {"/rva":44048,"/size":0,"/vaddr":6442494992,"@id":"#ordinal1000"}
 {"/rva":31444,"/size":60,"/vaddr":6442482388,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/rva":148091,"/size":0,"/vaddr":6442599035,"@id":"D3DKMTOpenAdapterFromLuid"}
+{"/rva":148075,"/size":0,"/vaddr":6442599019,"@id":"D3DKMTOpenAdapterFromLuid"}
 {"/rva":51328,"/size":12,"/vaddr":6442502272,"@id":"GdiGetDevmodeForPage"}
 {"/rva":39860,"/size":0,"/vaddr":6442490804,"@id":"IsCreateBitmapIndirectPresent"}
 {"/rva":39584,"/size":12,"/vaddr":6442490528,"@id":"SetBrushOrgEx"}
-{"/rva":106864,"/size":0,"/vaddr":6442557808,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_1_dll"}
+{"/rva":106856,"/size":0,"/vaddr":6442557800,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_1_dll"}
 {"/rva":91512,"/size":0,"/vaddr":6442542456,"@id":"__imp_CloseThreadpoolTimer"}
 {"/rva":196608,"/size":0,"/vaddr":6442647552,"@id":"__imp_GetClipBoxImpl"}
 {"/rva":196032,"/size":0,"/vaddr":6442646976,"@id":"__imp_GetViewportExtEx"}

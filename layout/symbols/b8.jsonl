@@ -6,7 +6,7 @@
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsGetGlyphOutlineAPresent"}
 {"/rva":37280,"/size":0,"/vaddr":6442488224,"@id":"NtGdiPATHOBJ_vEnumStart"}
 {"/rva":22976,"/size":112,"/vaddr":6442473920,"@id":"PolygonStub"}
-{"/rva":165940,"/size":0,"/vaddr":6442616884,"@id":"ScriptGetLogicalWidths"}
+{"/rva":165924,"/size":0,"/vaddr":6442616868,"@id":"ScriptGetLogicalWidths"}
 {"/rva":55744,"/size":12,"/vaddr":6442506688,"@id":"SetTextJustification"}
 {"/rva":49132,"/size":20,"/vaddr":6442500076,"@id":"__imp_load_EnumFontFamiliesW"}
 {"/rva":38208,"/size":18,"/vaddr":6442489152,"@id":"__imp_load_GetPaletteEntries"}

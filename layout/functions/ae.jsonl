@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50764,"/size":20,"@id":"__imp_load_GdiEntry12"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57518,"/size":18,"@id":"__imp_load_GetEnhMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39500,"/size":20,"@id":"__imp_load_OffsetViewportOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80932,"/size":120,"@id":"wil_details_NtQueryWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80912,"/size":120,"@id":"wil_details_NtQueryWnfStateData"}

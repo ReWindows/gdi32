@@ -13,5 +13,5 @@
 {"/rva":57068,"/size":18,"/vaddr":6442508012,"@id":"__imp_load_SetTextAlignImpl"}
 {"/rva":180620,"/size":0,"/vaddr":6442631564,"@id":"__isa_enabled"}
 {"/rva":91888,"/size":0,"/vaddr":6442542832,"@id":"api-ms-win-gdi-internal-uap-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":107384,"/size":0,"/vaddr":6442558328,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":111624,"/size":0,"/vaddr":6442562568,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":107376,"/size":0,"/vaddr":6442558320,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":111616,"/size":0,"/vaddr":6442562560,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLN"}

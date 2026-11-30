@@ -1,7 +1,7 @@
 {"/rva":75232,"/size":420,"/vaddr":6442526176,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/rva":24736,"/size":0,"/vaddr":6442475680,"@id":"CreatePatternBrush"}
 {"/rva":26224,"/size":0,"/vaddr":6442477168,"@id":"CreateRoundRectRgn"}
-{"/rva":154998,"/size":0,"/vaddr":6442605942,"@id":"D3DKMTUnpinResources"}
+{"/rva":154982,"/size":0,"/vaddr":6442605926,"@id":"D3DKMTUnpinResources"}
 {"/rva":39776,"/size":0,"/vaddr":6442490720,"@id":"IsCreateDIBSectionPresent"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsCreateFontIndirectWImplPresent"}
 {"/rva":22112,"/size":0,"/vaddr":6442473056,"@id":"SelectPalette"}
@@ -11,5 +11,5 @@
 {"/rva":44028,"/size":20,"/vaddr":6442494972,"@id":"__imp_load_DwmHLSurfOpenCompositorRef"}
 {"/rva":51788,"/size":20,"/vaddr":6442502732,"@id":"__imp_load_GdiIsUMPDSandboxingEnabled"}
 {"/rva":52076,"/size":20,"/vaddr":6442503020,"@id":"__imp_load_GdiProcessSetup"}
-{"/rva":123424,"/size":0,"/vaddr":6442574368,"@id":"ext-ms-win-gdi-metafile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":123416,"/size":0,"/vaddr":6442574360,"@id":"ext-ms-win-gdi-metafile-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":197032,"/size":0,"/vaddr":6442647976,"@id":"ext-ms-win-gdi-path-l1-1-0_NULL_THUNK_DATA_DLA"}

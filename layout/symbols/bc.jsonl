@@ -1,10 +1,10 @@
 {"/rva":99600,"/size":0,"/vaddr":6442550544,"@id":"??_C@_08PHCNGLJD@ReturnNt@"}
 {"/rva":99944,"/size":0,"/vaddr":6442550888,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":141118,"/size":0,"/vaddr":6442592062,"@id":"D3DKMTCreateBundleObject"}
-{"/rva":153393,"/size":0,"/vaddr":6442604337,"@id":"D3DKMTSetVidPnSourceOwner"}
+{"/rva":141102,"/size":0,"/vaddr":6442592046,"@id":"D3DKMTCreateBundleObject"}
+{"/rva":153377,"/size":0,"/vaddr":6442604321,"@id":"D3DKMTSetVidPnSourceOwner"}
 {"/rva":49856,"/size":12,"/vaddr":6442500800,"@id":"GdiConvertDC"}
 {"/rva":9472,"/size":384,"/vaddr":6442460416,"@id":"RectInRegion"}
-{"/rva":167507,"/size":0,"/vaddr":6442618451,"@id":"ScriptString_pSize"}
+{"/rva":167491,"/size":0,"/vaddr":6442618435,"@id":"ScriptString_pSize"}
 {"/rva":196832,"/size":0,"/vaddr":6442647776,"@id":"__imp_ModerncoreDeleteDC"}
 {"/rva":91904,"/size":0,"/vaddr":6442542848,"@id":"__imp_RtlFreeHeap"}
 {"/rva":90624,"/size":0,"/vaddr":6442541568,"@id":"_load_config_used"}

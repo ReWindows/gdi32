@@ -1,12 +1,12 @@
-{"/rva":100568,"/size":0,"/vaddr":6442551512,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_6@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":100608,"/size":0,"/vaddr":6442551552,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_6@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":27968,"/size":64,"/vaddr":6442478912,"@id":"CreateMetaFileAStub"}
-{"/rva":143426,"/size":0,"/vaddr":6442594370,"@id":"D3DKMTDestroyTrackedWorkload"}
+{"/rva":143410,"/size":0,"/vaddr":6442594354,"@id":"D3DKMTDestroyTrackedWorkload"}
 {"/rva":46496,"/size":0,"/vaddr":6442497440,"@id":"DdEntry11"}
 {"/rva":49984,"/size":12,"/vaddr":6442500928,"@id":"GdiConvertPalette"}
 {"/rva":21728,"/size":0,"/vaddr":6442472672,"@id":"GetTextColor"}
 {"/rva":37376,"/size":16,"/vaddr":6442488320,"@id":"STROBJ_dwGetCodePage"}
-{"/rva":166915,"/size":0,"/vaddr":6442617859,"@id":"ScriptStringCPtoX"}
-{"/rva":167796,"/size":0,"/vaddr":6442618740,"@id":"ScriptXtoCP"}
+{"/rva":166899,"/size":0,"/vaddr":6442617843,"@id":"ScriptStringCPtoX"}
+{"/rva":167780,"/size":0,"/vaddr":6442618724,"@id":"ScriptXtoCP"}
 {"/rva":195640,"/size":0,"/vaddr":6442646584,"@id":"__imp_GetBoundsRect"}
 {"/rva":193424,"/size":0,"/vaddr":6442644368,"@id":"__imp_GetProcessSessionFonts"}
 {"/rva":51052,"/size":20,"/vaddr":6442501996,"@id":"__imp_load_GdiEntry7"}

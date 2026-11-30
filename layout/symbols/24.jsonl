@@ -1,6 +1,6 @@
 {"/rva":45536,"/size":12,"/vaddr":6442496480,"@id":"CombineTransform"}
 {"/rva":46112,"/size":12,"/vaddr":6442497056,"@id":"CreateHatchBrush"}
-{"/rva":148972,"/size":0,"/vaddr":6442599916,"@id":"D3DKMTOpenSyncObjectFromNtHandle2"}
+{"/rva":148956,"/size":0,"/vaddr":6442599900,"@id":"D3DKMTOpenSyncObjectFromNtHandle2"}
 {"/rva":52160,"/size":12,"/vaddr":6442503104,"@id":"GdiReleaseLocalDC"}
 {"/rva":59040,"/size":32,"/vaddr":6442509984,"@id":"GetGlyphOutline"}
 {"/rva":36400,"/size":16,"/vaddr":6442487344,"@id":"NtGdiEngAssociateSurface"}
@@ -13,4 +13,4 @@
 {"/rva":54508,"/size":20,"/vaddr":6442505452,"@id":"__imp_load_MaskBlt"}
 {"/rva":56044,"/size":20,"/vaddr":6442506988,"@id":"__imp_load_XLATEOBJ_piVector"}
 {"/rva":58260,"/size":0,"/vaddr":6442509204,"@id":"__scrt_stub_for_acrt_uninitialize"}
-{"/rva":108032,"/size":0,"/vaddr":6442558976,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLN"}
+{"/rva":108024,"/size":0,"/vaddr":6442558968,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLN"}

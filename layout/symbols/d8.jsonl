@@ -1,8 +1,8 @@
-{"/rva":100344,"/size":0,"/vaddr":6442551288,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
+{"/rva":100384,"/size":0,"/vaddr":6442551328,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
 {"/rva":183032,"/size":0,"/vaddr":6442633976,"@id":"?wil_details_ntdllModuleHandle@?1??wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ@4PEAU2@EA"}
 {"/rva":45152,"/size":12,"/vaddr":6442496096,"@id":"AddFontResourceExW"}
 {"/rva":38560,"/size":133,"/vaddr":6442489504,"@id":"ChoosePixelFormat"}
-{"/rva":154937,"/size":0,"/vaddr":6442605881,"@id":"D3DKMTUnpinDirectFlipResources"}
+{"/rva":154921,"/size":0,"/vaddr":6442605865,"@id":"D3DKMTUnpinDirectFlipResources"}
 {"/rva":25120,"/size":64,"/vaddr":6442476064,"@id":"GetTextCharacterExtraStub"}
 {"/rva":36384,"/size":16,"/vaddr":6442487328,"@id":"NtGdiEngAlphaBlend"}
 {"/rva":36592,"/size":16,"/vaddr":6442487536,"@id":"NtGdiEngMarkBandingSurface"}

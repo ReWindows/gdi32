@@ -1,14 +1,14 @@
 {"/rva":74900,"/size":104,"/vaddr":6442525844,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
 {"/rva":182856,"/size":0,"/vaddr":6442633800,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@_EEA"}
-{"/rva":142720,"/size":0,"/vaddr":6442593664,"@id":"D3DKMTDestroyDCFromMemory"}
+{"/rva":142704,"/size":0,"/vaddr":6442593648,"@id":"D3DKMTDestroyDCFromMemory"}
 {"/rva":7328,"/size":128,"/vaddr":6442458272,"@id":"DeleteObject"}
 {"/rva":50880,"/size":12,"/vaddr":6442501824,"@id":"GdiEntry2"}
 {"/rva":53280,"/size":12,"/vaddr":6442504224,"@id":"GetDCDpiScaleValue"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsExtSelectClipRgnImplPresent"}
 {"/rva":38052,"/size":84,"/vaddr":6442488996,"@id":"IsGetNearestPaletteIndexPresent"}
-{"/rva":163480,"/size":0,"/vaddr":6442614424,"@id":"LpkGetTextExtentExPoint"}
+{"/rva":163464,"/size":0,"/vaddr":6442614408,"@id":"LpkGetTextExtentExPoint"}
 {"/rva":37408,"/size":0,"/vaddr":6442488352,"@id":"NtGdiScaleRgn"}
-{"/rva":166637,"/size":0,"/vaddr":6442617581,"@id":"ScriptRecordDigitSubstitution"}
+{"/rva":166621,"/size":0,"/vaddr":6442617565,"@id":"ScriptRecordDigitSubstitution"}
 {"/rva":196808,"/size":0,"/vaddr":6442647752,"@id":"__imp_GdiDllInitialize"}
 {"/rva":196872,"/size":0,"/vaddr":6442647816,"@id":"__imp_GetEnhMetaFileBits"}
 {"/rva":57338,"/size":18,"/vaddr":6442508282,"@id":"__imp_load_CreateBrushIndirect"}

@@ -1,7 +1,7 @@
 {"/rva":66000,"/size":68,"/vaddr":6442516944,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/rva":46688,"/size":0,"/vaddr":6442497632,"@id":"DdEntry17"}
 {"/rva":12752,"/size":96,"/vaddr":6442463696,"@id":"GdiGetEntry"}
-{"/rva":169154,"/size":0,"/vaddr":6442620098,"@id":"UspFreeMem"}
+{"/rva":169138,"/size":0,"/vaddr":6442620082,"@id":"UspFreeMem"}
 {"/rva":195480,"/size":0,"/vaddr":6442646424,"@id":"__imp_GdiReleaseLocalDC"}
 {"/rva":91032,"/size":0,"/vaddr":6442541976,"@id":"__imp_UnhandledExceptionFilter"}
 {"/rva":196800,"/size":0,"/vaddr":6442647744,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-6_NULL_THUNK_DATA_DLA"}

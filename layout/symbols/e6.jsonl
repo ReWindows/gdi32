@@ -1,11 +1,11 @@
-{"/rva":100160,"/size":0,"/vaddr":6442551104,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
-{"/rva":78512,"/size":64,"/vaddr":6442529456,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/rva":100200,"/size":0,"/vaddr":6442551144,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
+{"/rva":78592,"/size":64,"/vaddr":6442529536,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":45440,"/size":12,"/vaddr":6442496384,"@id":"ClearBrushAttributes"}
-{"/rva":140292,"/size":0,"/vaddr":6442591236,"@id":"D3DKMTCheckMultiPlaneOverlaySupport"}
+{"/rva":140276,"/size":0,"/vaddr":6442591220,"@id":"D3DKMTCheckMultiPlaneOverlaySupport"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsAddFontResourceWImplPresent"}
 {"/rva":195872,"/size":0,"/vaddr":6442646816,"@id":"__imp_GetHFONT"}
 {"/rva":196248,"/size":0,"/vaddr":6442647192,"@id":"__imp_SetArcDirection"}
 {"/rva":57446,"/size":18,"/vaddr":6442508390,"@id":"__imp_load_EnumEnhMetaFile"}
 {"/rva":55212,"/size":20,"/vaddr":6442506156,"@id":"__imp_load_SetAbortProc"}
 {"/rva":39724,"/size":20,"/vaddr":6442490668,"@id":"__imp_load_SetPixelFormat"}
-{"/rva":111216,"/size":0,"/vaddr":6442562160,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":111208,"/size":0,"/vaddr":6442562152,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-0_NULL_THUNK_DATA_DLN"}

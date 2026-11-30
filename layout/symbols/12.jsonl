@@ -6,9 +6,9 @@
 {"/rva":182896,"/size":0,"/vaddr":6442633840,"@id":"?wil_details_kernelbaseModuleHandle@?1??wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z@4PEAUHINSTANCE__@@EA"}
 {"/rva":46208,"/size":133,"/vaddr":6442497152,"@id":"CreateScaledCompatibleBitmap"}
 {"/rva":39860,"/size":0,"/vaddr":6442490804,"@id":"IsCreatePenPresent"}
-{"/rva":163296,"/size":0,"/vaddr":6442614240,"@id":"LpkExtTextOut"}
+{"/rva":163280,"/size":0,"/vaddr":6442614224,"@id":"LpkExtTextOut"}
 {"/rva":196760,"/size":0,"/vaddr":6442647704,"@id":"__imp_GditGetCallerTLStorage"}
 {"/rva":194888,"/size":0,"/vaddr":6442645832,"@id":"__imp_SetTextAlignImpl"}
 {"/rva":196440,"/size":0,"/vaddr":6442647384,"@id":"__imp_WidenPath"}
 {"/rva":42249,"/size":23,"/vaddr":6442493193,"@id":"__imp_load_GetTextMetricsW"}
-{"/procedure_size":54,"/rva":82316,"/size":54,"/vaddr":6442533260,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/procedure_size":54,"/rva":82300,"/size":54,"/vaddr":6442533244,"@id":"`dllmain_dispatch'::`1'::filt$0"}

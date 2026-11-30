@@ -1,4 +1,4 @@
-{"/rva":141486,"/size":0,"/vaddr":6442592430,"@id":"D3DKMTCreateHwContext"}
+{"/rva":141470,"/size":0,"/vaddr":6442592414,"@id":"D3DKMTCreateHwContext"}
 {"/rva":36448,"/size":0,"/vaddr":6442487392,"@id":"EngCopyBits"}
 {"/rva":49824,"/size":12,"/vaddr":6442500768,"@id":"GdiConvertBrush"}
 {"/rva":29104,"/size":96,"/vaddr":6442480048,"@id":"InvertRgnStub"}
@@ -15,5 +15,5 @@
 {"/rva":194328,"/size":0,"/vaddr":6442645272,"@id":"__imp_NtGdiDdGetMoCompGuids"}
 {"/rva":193384,"/size":0,"/vaddr":6442644328,"@id":"__imp_RemoveFontMemResourceEx"}
 {"/rva":193016,"/size":0,"/vaddr":6442643960,"@id":"__imp_SetDIBColorTable"}
-{"/procedure_size":24,"/rva":82376,"/size":24,"/vaddr":6442533320,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
+{"/procedure_size":24,"/rva":82360,"/size":24,"/vaddr":6442533304,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
 {"/rva":35796,"/size":0,"/vaddr":6442486740,"@id":"_o_free"}

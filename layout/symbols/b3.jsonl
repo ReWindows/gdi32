@@ -1,6 +1,6 @@
 {"/rva":43728,"/size":0,"/vaddr":6442494672,"@id":"#ordinal1013"}
 {"/rva":42432,"/size":12,"/vaddr":6442493376,"@id":"CreateMetaFileW"}
-{"/rva":147526,"/size":0,"/vaddr":6442598470,"@id":"D3DKMTNetDispStartMiracastDisplayDevice"}
+{"/rva":147510,"/size":0,"/vaddr":6442598454,"@id":"D3DKMTNetDispStartMiracastDisplayDevice"}
 {"/rva":39392,"/size":12,"/vaddr":6442490336,"@id":"GetWindowExtEx"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsCreateDCAImplPresent"}
 {"/rva":47808,"/size":12,"/vaddr":6442498752,"@id":"NtGdiDdSetGammaRamp"}

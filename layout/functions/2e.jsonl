@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39308,"/size":20,"@id":"__imp_load_GetBrushOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41324,"/size":20,"@id":"__imp_load_GetProcessSessionFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47404,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82084,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82068,"/size":12,"@id":"memcmp"}

@@ -1,11 +1,11 @@
 {"/rva":180864,"/size":0,"/vaddr":6442631808,"@id":"?__type_info_root_node@@3U__type_info_node@@A"}
 {"/rva":182776,"/size":0,"/vaddr":6442633720,"@id":"?g_pfnFormatNtStatusMsg@details@wil@@3P6AXJPEAGK@ZEA"}
 {"/rva":9856,"/size":144,"/vaddr":6442460800,"@id":"D3DKMTOpenAdapterFromGdiDisplayName"}
-{"/rva":154109,"/size":0,"/vaddr":6442605053,"@id":"D3DKMTSignalSynchronizationObjectFromGpu"}
+{"/rva":154093,"/size":0,"/vaddr":6442605037,"@id":"D3DKMTSignalSynchronizationObjectFromGpu"}
 {"/rva":53056,"/size":12,"/vaddr":6442504000,"@id":"GetCharWidthFloatA"}
 {"/rva":54112,"/size":12,"/vaddr":6442505056,"@id":"GetPolyFillMode"}
 {"/rva":44768,"/size":12,"/vaddr":6442495712,"@id":"ModerncoreCreateICW"}
-{"/rva":165289,"/size":0,"/vaddr":6442616233,"@id":"ScriptFreeCache"}
+{"/rva":165273,"/size":0,"/vaddr":6442616217,"@id":"ScriptFreeCache"}
 {"/rva":194616,"/size":0,"/vaddr":6442645560,"@id":"__imp_EngCreateDeviceSurface"}
 {"/rva":193432,"/size":0,"/vaddr":6442644376,"@id":"__imp_GetTextExtentPoint32W"}
 {"/rva":92744,"/size":0,"/vaddr":6442543688,"@id":"__imp_NtGdiDDCCIGetCapabilitiesStringLength"}
@@ -15,5 +15,5 @@
 {"/rva":55660,"/size":20,"/vaddr":6442506604,"@id":"__imp_load_SetPixelV"}
 {"/rva":98880,"/size":0,"/vaddr":6442549824,"@id":"__sz_ext_ms_win_gdi_internal_desktop_l1_1_4_dll"}
 {"/rva":40550,"/size":0,"/vaddr":6442491494,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_2_dll"}
-{"/rva":122480,"/size":0,"/vaddr":6442573424,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLB"}
-{"/rva":111360,"/size":0,"/vaddr":6442562304,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-4_NULL_THUNK_DATA_DLN"}
+{"/rva":122472,"/size":0,"/vaddr":6442573416,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLB"}
+{"/rva":111352,"/size":0,"/vaddr":6442562296,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-4_NULL_THUNK_DATA_DLN"}

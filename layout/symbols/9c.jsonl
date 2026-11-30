@@ -1,8 +1,8 @@
 {"/rva":59568,"/size":112,"/vaddr":6442510512,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/rva":140369,"/size":0,"/vaddr":6442591313,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
-{"/rva":141309,"/size":0,"/vaddr":6442592253,"@id":"D3DKMTCreateDCFromMemory"}
-{"/rva":142838,"/size":0,"/vaddr":6442593782,"@id":"D3DKMTDestroyDoorbell"}
-{"/rva":143963,"/size":0,"/vaddr":6442594907,"@id":"D3DKMTDisplayPortOperation"}
+{"/rva":140353,"/size":0,"/vaddr":6442591297,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
+{"/rva":141293,"/size":0,"/vaddr":6442592237,"@id":"D3DKMTCreateDCFromMemory"}
+{"/rva":142822,"/size":0,"/vaddr":6442593766,"@id":"D3DKMTDestroyDoorbell"}
+{"/rva":143947,"/size":0,"/vaddr":6442594891,"@id":"D3DKMTDisplayPortOperation"}
 {"/rva":25328,"/size":128,"/vaddr":6442476272,"@id":"EnumEnhMetaFileStub"}
 {"/rva":27856,"/size":80,"/vaddr":6442478800,"@id":"GetNearestPaletteIndexStub"}
 {"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsPolyBezierPresent"}

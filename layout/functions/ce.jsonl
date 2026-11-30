@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48940,"/size":20,"@id":"__imp_load_EngMultiByteToWideChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47020,"/size":20,"@id":"__imp_load_NtGdiDdFlip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56140,"/size":20,"@id":"__imp_load_cGetTTFFromFOT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82290,"/size":20,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82274,"/size":20,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}

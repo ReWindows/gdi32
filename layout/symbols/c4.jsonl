@@ -1,6 +1,6 @@
 {"/rva":27504,"/size":112,"/vaddr":6442478448,"@id":"CreateEnhMetaFileAStub"}
-{"/rva":143486,"/size":0,"/vaddr":6442594430,"@id":"D3DKMTDispMgrCreate"}
-{"/rva":154540,"/size":0,"/vaddr":6442605484,"@id":"D3DKMTSubmitSignalSyncObjectsToHwQueue"}
+{"/rva":143470,"/size":0,"/vaddr":6442594414,"@id":"D3DKMTDispMgrCreate"}
+{"/rva":154524,"/size":0,"/vaddr":6442605468,"@id":"D3DKMTSubmitSignalSyncObjectsToHwQueue"}
 {"/rva":44048,"/size":12,"/vaddr":6442494992,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":52064,"/size":12,"/vaddr":6442503008,"@id":"GdiProcessSetup"}
 {"/rva":26304,"/size":112,"/vaddr":6442477248,"@id":"GetCharWidthAStub"}

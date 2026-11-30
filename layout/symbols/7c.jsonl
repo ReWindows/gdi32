@@ -8,7 +8,7 @@
 {"/rva":46656,"/size":12,"/vaddr":6442497600,"@id":"NtGdiDdCreateSurface"}
 {"/rva":37152,"/size":16,"/vaddr":6442488096,"@id":"NtGdiGetPhysicalMonitors"}
 {"/rva":59152,"/size":0,"/vaddr":6442510096,"@id":"RemoveFontResourceA"}
-{"/rva":106512,"/size":0,"/vaddr":6442557456,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_3_dll"}
+{"/rva":106504,"/size":0,"/vaddr":6442557448,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_3_dll"}
 {"/rva":193872,"/size":0,"/vaddr":6442644816,"@id":"__imp_CheckColorsInGamut"}
 {"/rva":195568,"/size":0,"/vaddr":6442646512,"@id":"__imp_GdiValidateHandle"}
 {"/rva":91472,"/size":0,"/vaddr":6442542416,"@id":"__imp_InitOnceExecuteOnce"}

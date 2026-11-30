@@ -1,7 +1,7 @@
 {"/rva":97784,"/size":0,"/vaddr":6442548728,"@id":"??_C@_1DG@IGEFNDBO@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":65652,"/size":220,"/vaddr":6442516596,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/rva":143358,"/size":0,"/vaddr":6442594302,"@id":"D3DKMTDestroySynchronizationObject"}
-{"/rva":148769,"/size":0,"/vaddr":6442599713,"@id":"D3DKMTOpenResourceFromNtHandle"}
+{"/rva":143342,"/size":0,"/vaddr":6442594286,"@id":"D3DKMTDestroySynchronizationObject"}
+{"/rva":148753,"/size":0,"/vaddr":6442599697,"@id":"D3DKMTOpenResourceFromNtHandle"}
 {"/rva":58768,"/size":112,"/vaddr":6442509712,"@id":"DwmGetDirtyRgn"}
 {"/rva":50368,"/size":12,"/vaddr":6442501312,"@id":"GdiDescribePixelFormat"}
 {"/rva":54496,"/size":12,"/vaddr":6442505440,"@id":"MaskBlt"}
@@ -19,5 +19,5 @@
 {"/rva":47500,"/size":20,"/vaddr":6442498444,"@id":"__imp_load_NtGdiD3dValidateTextureStageState"}
 {"/rva":35730,"/size":0,"/vaddr":6442486674,"@id":"_initialize_onexit_table"}
 {"/rva":35742,"/size":0,"/vaddr":6442486686,"@id":"_invalid_parameter_noinfo"}
-{"/procedure_size":25,"/rva":82265,"/size":25,"/vaddr":6442533209,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
-{"/rva":111416,"/size":0,"/vaddr":6442562360,"@id":"ext-ms-win-gdi-internal-uap-init-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":25,"/rva":82249,"/size":25,"/vaddr":6442533193,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/rva":111408,"/size":0,"/vaddr":6442562352,"@id":"ext-ms-win-gdi-internal-uap-init-l1-1-0_NULL_THUNK_DATA_DLN"}

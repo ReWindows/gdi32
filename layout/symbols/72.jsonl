@@ -1,12 +1,12 @@
 {"/rva":30976,"/size":32,"/vaddr":6442481920,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/rva":100640,"/size":0,"/vaddr":6442551584,"@id":"??_C@_0BI@PPNNEHE@GdiDllInitializeWrapper@"}
+{"/rva":100680,"/size":0,"/vaddr":6442551624,"@id":"??_C@_0BI@PPNNEHE@GdiDllInitializeWrapper@"}
 {"/rva":65456,"/size":100,"/vaddr":6442516400,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
 {"/rva":183024,"/size":0,"/vaddr":6442633968,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/rva":28160,"/size":0,"/vaddr":6442479104,"@id":"Arc"}
 {"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"CreateFontIndirectA"}
-{"/rva":139550,"/size":0,"/vaddr":6442590494,"@id":"D3DKMTAbandonSwapChain"}
-{"/rva":145072,"/size":0,"/vaddr":6442596016,"@id":"D3DKMTGetDWMVerticalBlankEvent"}
-{"/rva":147687,"/size":0,"/vaddr":6442598631,"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx"}
+{"/rva":139534,"/size":0,"/vaddr":6442590478,"@id":"D3DKMTAbandonSwapChain"}
+{"/rva":145056,"/size":0,"/vaddr":6442596000,"@id":"D3DKMTGetDWMVerticalBlankEvent"}
+{"/rva":147671,"/size":0,"/vaddr":6442598615,"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx"}
 {"/rva":47520,"/size":0,"/vaddr":6442498464,"@id":"DdEntry40"}
 {"/rva":51136,"/size":12,"/vaddr":6442502080,"@id":"GdiFixUpHandle"}
 {"/rva":39776,"/size":0,"/vaddr":6442490720,"@id":"IsGetBitmapBitsPresent"}
@@ -17,4 +17,4 @@
 {"/rva":54892,"/size":20,"/vaddr":6442505836,"@id":"__imp_load_PtVisible"}
 {"/rva":39046,"/size":0,"/vaddr":6442489990,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":58260,"/size":0,"/vaddr":6442509204,"@id":"__vcrt_thread_attach"}
-{"/procedure_size":23,"/rva":82236,"/size":23,"/vaddr":6442533180,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/procedure_size":23,"/rva":82220,"/size":23,"/vaddr":6442533164,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}

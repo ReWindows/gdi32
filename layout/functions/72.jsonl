@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":53356,"/size":20,"@id":"__imp_load_GetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53804,"/size":20,"@id":"__imp_load_GetICMProfileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54892,"/size":20,"@id":"__imp_load_PtVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82236,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82220,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}

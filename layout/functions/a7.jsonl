@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30812,"/size":164,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35952,"/size":16,"@id":"BRUSHOBJ_hGetColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36384,"/size":16,"@id":"EngAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81392,"/size":144,"@id":"GdipIsAssertEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81376,"/size":144,"@id":"GdipIsAssertEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":16,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20048,"/size":96,"@id":"PolyBezierTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48396,"/size":20,"@id":"__imp_load_EngAcquireSemaphore"}

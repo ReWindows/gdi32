@@ -1,9 +1,9 @@
 {"/rva":99008,"/size":0,"/vaddr":6442549952,"@id":"??_C@_1EO@HCPNJFFA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":141178,"/size":0,"/vaddr":6442592122,"@id":"D3DKMTCreateContext"}
-{"/rva":145197,"/size":0,"/vaddr":6442596141,"@id":"D3DKMTGetDisplayModeList"}
-{"/rva":149662,"/size":0,"/vaddr":6442600606,"@id":"D3DKMTPinResources"}
-{"/rva":151927,"/size":0,"/vaddr":6442602871,"@id":"D3DKMTResizeRingBuffer"}
-{"/rva":151995,"/size":0,"/vaddr":6442602939,"@id":"D3DKMTSetAllocationPriority"}
+{"/rva":141162,"/size":0,"/vaddr":6442592106,"@id":"D3DKMTCreateContext"}
+{"/rva":145181,"/size":0,"/vaddr":6442596125,"@id":"D3DKMTGetDisplayModeList"}
+{"/rva":149646,"/size":0,"/vaddr":6442600590,"@id":"D3DKMTPinResources"}
+{"/rva":151911,"/size":0,"/vaddr":6442602855,"@id":"D3DKMTResizeRingBuffer"}
+{"/rva":151979,"/size":0,"/vaddr":6442602923,"@id":"D3DKMTSetAllocationPriority"}
 {"/rva":52224,"/size":12,"/vaddr":6442503168,"@id":"GdiSetAttrs"}
 {"/rva":41588,"/size":0,"/vaddr":6442492532,"@id":"IsGetGlyphOutlineWPresent"}
 {"/rva":37296,"/size":0,"/vaddr":6442488240,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}

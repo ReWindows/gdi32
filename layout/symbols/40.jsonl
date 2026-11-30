@@ -1,5 +1,5 @@
 {"/rva":97576,"/size":0,"/vaddr":6442548520,"@id":"??_C@_1DG@DIFDOBFI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":139614,"/size":0,"/vaddr":6442590558,"@id":"D3DKMTAcquireKeyedMutex"}
+{"/rva":139598,"/size":0,"/vaddr":6442590542,"@id":"D3DKMTAcquireKeyedMutex"}
 {"/rva":17376,"/size":80,"/vaddr":6442468320,"@id":"GetClipRgnStub"}
 {"/rva":39860,"/size":84,"/vaddr":6442490804,"@id":"IsSetWindowOrgExPresent"}
 {"/rva":19968,"/size":80,"/vaddr":6442470912,"@id":"SetWorldTransform"}

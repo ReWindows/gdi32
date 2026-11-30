@@ -1,5 +1,5 @@
-{"/rva":100504,"/size":0,"/vaddr":6442551448,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":156048,"/size":0,"/vaddr":6442606992,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
+{"/rva":100544,"/size":0,"/vaddr":6442551488,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":156032,"/size":0,"/vaddr":6442606976,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
 {"/rva":51520,"/size":12,"/vaddr":6442502464,"@id":"GdiGetSpoolFileHandle"}
 {"/rva":41588,"/size":0,"/vaddr":6442492532,"@id":"IsGetOutlineTextMetricsAPresent"}
 {"/rva":193928,"/size":0,"/vaddr":6442644872,"@id":"__imp_CopyEnhMetaFileA"}

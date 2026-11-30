@@ -1,5 +1,5 @@
 {"/rva":77536,"/size":120,"/vaddr":6442528480,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
-{"/rva":151122,"/size":0,"/vaddr":6442602066,"@id":"D3DKMTReclaimAllocations"}
+{"/rva":151106,"/size":0,"/vaddr":6442602050,"@id":"D3DKMTReclaimAllocations"}
 {"/rva":48192,"/size":0,"/vaddr":6442499136,"@id":"DdEntry9"}
 {"/rva":49088,"/size":12,"/vaddr":6442500032,"@id":"EngWideCharToMultiByte"}
 {"/rva":44488,"/size":0,"/vaddr":6442495432,"@id":"IsGetClipRgnPresent"}

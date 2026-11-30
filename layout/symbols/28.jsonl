@@ -10,4 +10,4 @@
 {"/rva":92696,"/size":0,"/vaddr":6442543640,"@id":"__imp_NtGdiDdDestroyFullscreenSprite"}
 {"/rva":92248,"/size":0,"/vaddr":6442543192,"@id":"__imp_NtGdiGetPhysicalMonitorDescription"}
 {"/rva":196176,"/size":0,"/vaddr":6442647120,"@id":"__imp_RemoveFontResourceExA"}
-{"/rva":107808,"/size":0,"/vaddr":6442558752,"@id":"ext-ms-win-gdi-font-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":107800,"/size":0,"/vaddr":6442558744,"@id":"ext-ms-win-gdi-font-l1-1-0_NULL_THUNK_DATA_DLN"}

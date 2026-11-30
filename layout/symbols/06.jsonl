@@ -5,8 +5,8 @@
 {"/rva":51936,"/size":12,"/vaddr":6442502880,"@id":"GdiPlayPageEMF"}
 {"/rva":52096,"/size":12,"/vaddr":6442503040,"@id":"GdiQueryTable"}
 {"/rva":36784,"/size":16,"/vaddr":6442487728,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
-{"/rva":167363,"/size":0,"/vaddr":6442618307,"@id":"ScriptStringXtoCP"}
-{"/rva":169844,"/size":0,"/vaddr":6442620788,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":167347,"/size":0,"/vaddr":6442618291,"@id":"ScriptStringXtoCP"}
+{"/rva":169828,"/size":0,"/vaddr":6442620772,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
 {"/rva":182344,"/size":0,"/vaddr":6442633288,"@id":"__hmod__ext_ms_win_gdi_draw_l1_1_3_dll"}
 {"/rva":195728,"/size":0,"/vaddr":6442646672,"@id":"__imp_GetCharacterPlacementA"}
 {"/rva":196208,"/size":0,"/vaddr":6442647152,"@id":"__imp_ScaleViewportExtEx"}

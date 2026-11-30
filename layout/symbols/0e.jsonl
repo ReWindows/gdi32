@@ -1,7 +1,7 @@
-{"/rva":100688,"/size":0,"/vaddr":6442551632,"@id":"?gCacheHandleOffsets@@3PAKA"}
+{"/rva":100728,"/size":0,"/vaddr":6442551672,"@id":"?gCacheHandleOffsets@@3PAKA"}
 {"/rva":180488,"/size":0,"/vaddr":6442631432,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
-{"/rva":81536,"/size":128,"/vaddr":6442532480,"@id":"CreateICW"}
-{"/rva":151258,"/size":0,"/vaddr":6442602202,"@id":"D3DKMTRegisterTrimNotification"}
+{"/rva":81520,"/size":128,"/vaddr":6442532464,"@id":"CreateICW"}
+{"/rva":151242,"/size":0,"/vaddr":6442602186,"@id":"D3DKMTRegisterTrimNotification"}
 {"/rva":54080,"/size":12,"/vaddr":6442505024,"@id":"GetPixelFormat"}
 {"/rva":56360,"/size":84,"/vaddr":6442507304,"@id":"IsGdiTrackHDeletePresent"}
 {"/rva":47040,"/size":12,"/vaddr":6442497984,"@id":"NtGdiDdFlipToGDISurface"}

@@ -8,4 +8,4 @@
 {"/rva":56906,"/size":18,"/vaddr":6442507850,"@id":"__imp_load_PolyDrawImpl"}
 {"/rva":98320,"/size":0,"/vaddr":6442549264,"@id":"__sz_ext_ms_win_gdi_path_l1_1_0_dll"}
 {"/rva":35730,"/size":12,"/vaddr":6442486674,"@id":"_o__initialize_onexit_table"}
-{"/rva":123088,"/size":0,"/vaddr":6442574032,"@id":"ext-ms-win-gdi-font-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":123080,"/size":0,"/vaddr":6442574024,"@id":"ext-ms-win-gdi-font-l1-1-1_NULL_THUNK_DATA_DLB"}

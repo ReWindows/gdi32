@@ -1,9 +1,9 @@
 {"/rva":38720,"/size":133,"/vaddr":6442489664,"@id":"CreateDIBPatternBrushPt"}
 {"/rva":47296,"/size":12,"/vaddr":6442498240,"@id":"NtGdiDdGetInternalMoCompInfo"}
-{"/rva":106192,"/size":0,"/vaddr":6442557136,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_1_dll"}
+{"/rva":106184,"/size":0,"/vaddr":6442557128,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_1_dll"}
 {"/rva":91272,"/size":0,"/vaddr":6442542216,"@id":"__imp_GetProcessMitigationPolicy"}
 {"/rva":92144,"/size":0,"/vaddr":6442543088,"@id":"__imp_NtGdiInitSpool"}
 {"/rva":91824,"/size":0,"/vaddr":6442542768,"@id":"__imp_SetPolyFillModeImpl"}
 {"/rva":98496,"/size":0,"/vaddr":6442549440,"@id":"__sz_ext_ms_win_gdi_wcs_l1_1_0_dll"}
 {"/rva":182648,"/size":0,"/vaddr":6442633592,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
-{"/rva":82096,"/size":12,"/vaddr":6442533040,"@id":"memcpy"}
+{"/rva":82080,"/size":12,"/vaddr":6442533024,"@id":"memcpy"}

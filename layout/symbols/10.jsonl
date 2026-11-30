@@ -1,6 +1,6 @@
 {"/rva":64188,"/size":48,"/vaddr":6442515132,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
 {"/rva":71840,"/size":236,"/vaddr":6442522784,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
-{"/rva":78384,"/size":128,"/vaddr":6442529328,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/rva":78384,"/size":208,"/vaddr":6442529328,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/rva":47328,"/size":0,"/vaddr":6442498272,"@id":"DdEntry35"}
 {"/rva":26752,"/size":64,"/vaddr":6442477696,"@id":"DeleteMetaFileStub"}
 {"/rva":52640,"/size":12,"/vaddr":6442503584,"@id":"GditPushCallerInfo"}

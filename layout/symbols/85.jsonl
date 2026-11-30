@@ -1,10 +1,10 @@
 {"/rva":31256,"/size":32,"/vaddr":6442482200,"@id":"??1?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":100592,"/size":0,"/vaddr":6442551536,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_1@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":100632,"/size":0,"/vaddr":6442551576,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_1@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":31068,"/size":84,"/vaddr":6442482012,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
 {"/rva":36768,"/size":0,"/vaddr":6442487712,"@id":"FONTOBJ_cGetGlyphs"}
 {"/rva":53952,"/size":12,"/vaddr":6442504896,"@id":"GetMetaRgn"}
 {"/rva":54592,"/size":12,"/vaddr":6442505536,"@id":"NamedEscape"}
-{"/rva":166401,"/size":0,"/vaddr":6442617345,"@id":"ScriptPlace"}
+{"/rva":166385,"/size":0,"/vaddr":6442617329,"@id":"ScriptPlace"}
 {"/rva":193552,"/size":0,"/vaddr":6442644496,"@id":"__imp_GetTextExtentPointA"}
 {"/rva":91664,"/size":0,"/vaddr":6442542608,"@id":"__imp___C_specific_handler"}
 {"/rva":45388,"/size":20,"/vaddr":6442496332,"@id":"__imp_load_Chord"}
