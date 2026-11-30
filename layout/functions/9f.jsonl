@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8172,"/size":139,"@id":"__imp_load_GetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35152,"/size":16,"@id":"GetCharWidthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23904,"/size":96,"@id":"SetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38410,"/size":18,"@id":"__imp_load_GetViewportOrgEx"}

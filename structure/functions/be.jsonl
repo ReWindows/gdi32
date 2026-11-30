@@ -1,2 +1,11 @@
-{"@id":"PatBlt","symbol_ids":["PatBlt","PatBlt_Forwarder"]}
+{"@id":"Feature_Servicing_LockHandleCache_TVS__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_Servicing_LockHandleCache_TVS__private_IsEnabledDeviceUsageNoInline"]}
+{"@id":"GdiInitializeLanguagePack","symbol_ids":["GdiInitializeLanguagePack"]}
+{"@id":"GetKerningPairs","symbol_ids":["GetKerningPairs","GetKerningPairsA","GetKerningPairsAStub"]}
+{"@id":"GetTextCharacterExtra","symbol_ids":["GetTextCharacterExtra","GetTextCharacterExtraStub"]}
+{"@id":"PatBlt","symbol_ids":["PatBlt","PatBltStub"]}
 {"@id":"__imp_load_CreateCompatibleDC","symbol_ids":["__imp_load_CreateCompatibleDC"]}
+{"@id":"__imp_load_GetCharABCWidthsFloatW","symbol_ids":["__imp_load_GetCharABCWidthsFloatW"]}
+{"@id":"__imp_load_GetColorSpace","symbol_ids":["__imp_load_GetColorSpace"]}
+{"@id":"__imp_load_NtGdiDdResetVisrgn","symbol_ids":["__imp_load_NtGdiDdResetVisrgn"]}
+{"@id":"__imp_load_SaveDCImpl","symbol_ids":["__imp_load_SaveDCImpl"]}
+{"@id":"__imp_load_SetFontEnumeration","symbol_ids":["__imp_load_SetFontEnumeration"]}

@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50800,"/size":272,"@id":"SetTextCharacterExtra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7286,"/size":18,"@id":"__imp_load_GetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39552,"/size":12,"@id":"SetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46668,"/size":20,"@id":"__imp_load_EngCreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36428,"/size":20,"@id":"__imp_load_GetObjectW"}

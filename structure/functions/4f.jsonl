@@ -1,2 +1,4 @@
-{"@id":"GetProcessSessionFonts","symbol_ids":["GetProcessSessionFonts","GetProcessSessionFonts_Forwarder"]}
-{"@id":"__imp_load_SetTextAlign","symbol_ids":["__imp_load_SetTextAlign"]}
+{"@id":"AddFontResourceA","symbol_ids":["AddFontResourceA","AddFontResourceAStub"]}
+{"@id":"GetProcessSessionFonts","symbol_ids":["GetProcessSessionFonts"]}
+{"@id":"__imp_load_GdiInitializeLanguagePack","symbol_ids":["__imp_load_GdiInitializeLanguagePack"]}
+{"@id":"__imp_load_InvertRgn","symbol_ids":["__imp_load_InvertRgn"]}

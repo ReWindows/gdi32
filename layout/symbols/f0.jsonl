@@ -1,5 +1,12 @@
-{"/rva":80496,"/size":0,"/vaddr":6442531440,"@id":"??_C@_1BM@DIIHJMBE@?$AAS?$AAt?$AAr?$AAe?$AAt?$AAc?$AAh?$AAD?$AAI?$AAB?$AAi?$AAt?$AAs@"}
-{"/rva":25312,"/size":0,"/vaddr":6442476256,"@id":"CreateSolidBrush"}
-{"/rva":18896,"/size":0,"/vaddr":6442469840,"@id":"GetObjectA"}
-{"/rva":11204,"/size":0,"/vaddr":6442462148,"@id":"IsDeleteEnhMetaFilePresent"}
-{"/rva":7250,"/size":18,"/vaddr":6442458194,"@id":"__imp_load_RestoreDC"}
+{"/rva":22896,"/size":0,"/vaddr":6442473840,"@id":"CreateSolidBrush"}
+{"/rva":126645,"/size":0,"/vaddr":6442577589,"@id":"D3DKMTSubmitPresentToHwQueue"}
+{"/rva":51360,"/size":12,"/vaddr":6442502304,"@id":"GetColorSpace"}
+{"/rva":22592,"/size":0,"/vaddr":6442473536,"@id":"GetObjectA"}
+{"/rva":41152,"/size":0,"/vaddr":6442492096,"@id":"IsDeleteEnhMetaFilePresent"}
+{"/rva":34336,"/size":16,"/vaddr":6442485280,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/rva":53056,"/size":12,"/vaddr":6442504000,"@id":"RemoveFontResourceExA"}
+{"/rva":160936,"/size":0,"/vaddr":6442611880,"@id":"__imp_AddFontResourceA"}
+{"/rva":66896,"/size":0,"/vaddr":6442517840,"@id":"__imp_NtGdiEngLineTo"}
+{"/rva":67360,"/size":0,"/vaddr":6442518304,"@id":"__imp_NtGdiXFORMOBJ_iGetXform"}
+{"/rva":161296,"/size":0,"/vaddr":6442612240,"@id":"__imp_SetTextColorImpl"}
+{"/rva":46060,"/size":20,"/vaddr":6442497004,"@id":"__imp_load_NtGdiDdUnattachSurface"}
