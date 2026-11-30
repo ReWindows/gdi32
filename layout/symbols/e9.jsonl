@@ -1,0 +1,5 @@
+{"/rva":14528,"/size":0,"/vaddr":6442465472,"@id":"CreateBitmap"}
+{"/rva":28736,"/size":16,"/vaddr":6442479680,"@id":"NtGdiDdDDICreateDCFromMemory"}
+{"/rva":70460,"/size":0,"/vaddr":6442521404,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_print_l1_1_0_dll"}
+{"/rva":26463,"/size":33,"/vaddr":6442477407,"@id":"__imp_load_GetEnhMetaFilePaletteEntries"}
+{"/rva":46374,"/size":12,"/vaddr":6442497318,"@id":"__imp_load_PolyPolygon"}

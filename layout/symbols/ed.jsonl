@@ -1,0 +1,13 @@
+{"/rva":32720,"/size":6,"/vaddr":6442483664,"@id":"CopyEnhMetaFileA"}
+{"/rva":10448,"/size":32,"/vaddr":6442461392,"@id":"CreateRectRgnIndirect"}
+{"/rva":38352,"/size":6,"/vaddr":6442489296,"@id":"GdiConvertEnhMetaFile"}
+{"/rva":38896,"/size":6,"/vaddr":6442489840,"@id":"GdiEndDocEMF"}
+{"/rva":39632,"/size":6,"/vaddr":6442490576,"@id":"GdiGetDC"}
+{"/rva":39728,"/size":6,"/vaddr":6442490672,"@id":"GdiGetLocalDC"}
+{"/rva":29552,"/size":16,"/vaddr":6442480496,"@id":"NtGdiDdDDIGetProcessDeviceRemovalSupport"}
+{"/rva":30928,"/size":16,"/vaddr":6442481872,"@id":"NtGdiDdDDISetMonitorColorSpaceTransform"}
+{"/rva":58328,"/size":0,"/vaddr":6442509272,"@id":"__imp_NtGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/rva":151928,"/size":0,"/vaddr":6442602872,"@id":"__imp_UpdateICMRegKeyW"}
+{"/rva":37910,"/size":26,"/vaddr":6442488854,"@id":"__imp_load_FontIsLinked"}
+{"/rva":35414,"/size":26,"/vaddr":6442486358,"@id":"__imp_load_NtGdiDdAddAttachedSurface"}
+{"/rva":89784,"/size":0,"/vaddr":6442540728,"@id":"ext-ms-win-gdi-private-l1-1-0_NULL_THUNK_DATA_DLB"}

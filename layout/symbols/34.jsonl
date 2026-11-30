@@ -1,0 +1,16 @@
+{"/rva":49680,"/size":160,"/vaddr":6442500624,"@id":"ArcStub"}
+{"/rva":12848,"/size":0,"/vaddr":6442463792,"@id":"BitBlt"}
+{"/rva":45400,"/size":0,"/vaddr":6442496344,"@id":"IsSetMiterLimitImplPresent"}
+{"/rva":28816,"/size":16,"/vaddr":6442479760,"@id":"NtGdiDdDDICreateKeyedMutex2"}
+{"/rva":29136,"/size":16,"/vaddr":6442480080,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
+{"/rva":149480,"/size":0,"/vaddr":6442600424,"@id":"__imp_NtGdiD3dDrawPrimitives2"}
+{"/rva":59048,"/size":0,"/vaddr":6442509992,"@id":"__imp_NtGdiDdDDIOpenAdapterFromLuid"}
+{"/rva":149432,"/size":0,"/vaddr":6442600376,"@id":"__imp_NtGdiDdReleaseDC"}
+{"/rva":148416,"/size":0,"/vaddr":6442599360,"@id":"__imp_RemoveFontResourceA"}
+{"/rva":32022,"/size":26,"/vaddr":6442482966,"@id":"__imp_load_AddFontResourceExW"}
+{"/rva":24234,"/size":12,"/vaddr":6442475178,"@id":"__imp_load_CreateSolidBrush"}
+{"/rva":36598,"/size":26,"/vaddr":6442487542,"@id":"__imp_load_EngGetPrinterDataFileName"}
+{"/rva":22326,"/size":12,"/vaddr":6442473270,"@id":"__imp_load_GetCurrentObject"}
+{"/rva":41910,"/size":26,"/vaddr":6442492854,"@id":"__imp_load_GetFontLanguageInfo"}
+{"/rva":34518,"/size":26,"/vaddr":6442485462,"@id":"__imp_load_NtGdiDdGetDxHandle"}
+{"/rva":34966,"/size":26,"/vaddr":6442485910,"@id":"__imp_load_NtGdiDdRenderMoComp"}

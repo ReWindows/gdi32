@@ -1,0 +1,7 @@
+{"/rva":51872,"/size":160,"/vaddr":6442502816,"@id":"ExtTextOutA"}
+{"/rva":30784,"/size":16,"/vaddr":6442481728,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
+{"/rva":54784,"/size":112,"/vaddr":6442505728,"@id":"PolyPolygonStub"}
+{"/rva":147736,"/size":0,"/vaddr":6442598680,"@id":"__imp_CreateCompatibleBitmap"}
+{"/rva":148976,"/size":0,"/vaddr":6442599920,"@id":"__imp_StartDocWImpl"}
+{"/rva":22975,"/size":33,"/vaddr":6442473919,"@id":"__imp_load_GdiAlphaBlend"}
+{"/rva":44758,"/size":26,"/vaddr":6442495702,"@id":"__imp_load_SetSystemPaletteUse"}

@@ -1,0 +1,16 @@
+{"/rva":51088,"/size":0,"/vaddr":6442502032,"@id":"#ordinal1008"}
+{"/rva":29056,"/size":0,"/vaddr":6442480000,"@id":"D3DKMTDestroyKeyedMutex"}
+{"/rva":29744,"/size":0,"/vaddr":6442480688,"@id":"D3DKMTInvalidateCache"}
+{"/rva":29776,"/size":0,"/vaddr":6442480720,"@id":"D3DKMTLock2"}
+{"/rva":37168,"/size":0,"/vaddr":6442488112,"@id":"EngTextOut"}
+{"/rva":39888,"/size":0,"/vaddr":6442490832,"@id":"GdiGetSpoolMessage"}
+{"/rva":23424,"/size":6,"/vaddr":6442474368,"@id":"GetBrushOrgEx"}
+{"/rva":42064,"/size":6,"/vaddr":6442493008,"@id":"GetGlyphOutlineWow"}
+{"/rva":29008,"/size":16,"/vaddr":6442479952,"@id":"NtGdiDdDDIDestroyDevice"}
+{"/rva":30896,"/size":16,"/vaddr":6442481840,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}
+{"/rva":150080,"/size":0,"/vaddr":6442601024,"@id":"__imp_ExtFloodFill"}
+{"/rva":148304,"/size":0,"/vaddr":6442599248,"@id":"__imp_GetTextAlign"}
+{"/rva":58352,"/size":0,"/vaddr":6442509296,"@id":"__imp_NtGdiDdDDICheckOcclusion"}
+{"/rva":147672,"/size":0,"/vaddr":6442598616,"@id":"__imp_StretchBlt"}
+{"/rva":45606,"/size":12,"/vaddr":6442496550,"@id":"__imp_load_CloseFigureImpl"}
+{"/rva":46302,"/size":12,"/vaddr":6442497246,"@id":"__imp_load_GetTextExtentPoint32A"}

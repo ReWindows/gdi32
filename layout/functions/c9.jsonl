@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29296,"/size":16,"@id":"D3DKMTFlushHeapTransitions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13120,"/size":64,"@id":"SetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22160,"/size":8,"@id":"SetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38038,"/size":26,"@id":"__imp_load_GdiAddInitialFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25142,"/size":26,"@id":"__imp_load_GetFontRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44534,"/size":26,"@id":"__imp_load_SetICMProfileA"}

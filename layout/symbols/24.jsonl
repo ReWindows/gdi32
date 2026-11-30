@@ -1,0 +1,16 @@
+{"/rva":32688,"/size":6,"/vaddr":6442483632,"@id":"CombineTransform"}
+{"/rva":33328,"/size":6,"/vaddr":6442484272,"@id":"CreateHatchBrush"}
+{"/rva":30160,"/size":0,"/vaddr":6442481104,"@id":"D3DKMTOpenSyncObjectFromNtHandle2"}
+{"/rva":40592,"/size":6,"/vaddr":6442491536,"@id":"GdiReleaseLocalDC"}
+{"/rva":52656,"/size":16,"/vaddr":6442503600,"@id":"GetGlyphOutline"}
+{"/rva":30000,"/size":16,"/vaddr":6442480944,"@id":"NtGdiDdDDIOpenBundleObjectNtHandleFromName"}
+{"/rva":35920,"/size":6,"/vaddr":6442486864,"@id":"NtGdiEngAssociateSurface"}
+{"/rva":44240,"/size":6,"/vaddr":6442495184,"@id":"SetArcDirection"}
+{"/rva":152352,"/size":0,"/vaddr":6442603296,"@id":"__imp_GetMetaFileBitsEx"}
+{"/rva":148192,"/size":0,"/vaddr":6442599136,"@id":"__imp_GetTextFaceW"}
+{"/rva":149920,"/size":0,"/vaddr":6442600864,"@id":"__imp_NtGdiEngPlgBlt"}
+{"/rva":32086,"/size":26,"/vaddr":6442483030,"@id":"__imp_load_AngleArc"}
+{"/rva":40534,"/size":26,"/vaddr":6442491478,"@id":"__imp_load_GdiRealizationInfo"}
+{"/rva":43094,"/size":26,"/vaddr":6442494038,"@id":"__imp_load_MaskBlt"}
+{"/rva":45238,"/size":26,"/vaddr":6442496182,"@id":"__imp_load_XLATEOBJ_piVector"}
+{"/rva":71648,"/size":0,"/vaddr":6442522592,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLN"}

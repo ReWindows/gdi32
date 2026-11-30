@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":35664,"/size":6,"@id":"DeviceCapabilitiesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17888,"/size":80,"@id":"LineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4416,"/size":64,"@id":"SetROP2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23398,"/size":26,"@id":"__imp_load_GetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25270,"/size":26,"@id":"__imp_load_GetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34678,"/size":26,"@id":"__imp_load_NtGdiDdGetMoCompFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41462,"/size":26,"@id":"__imp_load_NtGdiGetCharWidthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42966,"/size":26,"@id":"__imp_load_NtGdiHT_Get8BPPMaskPalette"}

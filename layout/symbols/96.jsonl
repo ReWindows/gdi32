@@ -1,0 +1,15 @@
+{"/rva":6128,"/size":720,"/vaddr":6442457072,"@id":"CombineRgn"}
+{"/rva":31376,"/size":0,"/vaddr":6442482320,"@id":"D3DKMTUpdateAllocationProperty"}
+{"/rva":35984,"/size":0,"/vaddr":6442486928,"@id":"EngCheckAbort"}
+{"/rva":28368,"/size":16,"/vaddr":6442479312,"@id":"NtGdiCreateOPMProtectedOutputs"}
+{"/rva":28384,"/size":16,"/vaddr":6442479328,"@id":"NtGdiDdDDIAbandonSwapChain"}
+{"/rva":29664,"/size":16,"/vaddr":6442480608,"@id":"NtGdiDdDDIGetSetSwapChainMetadata"}
+{"/rva":29680,"/size":16,"/vaddr":6442480624,"@id":"NtGdiDdDDIGetSharedPrimaryHandle"}
+{"/rva":14272,"/size":80,"/vaddr":6442465216,"@id":"RectVisibleStub"}
+{"/rva":148488,"/size":0,"/vaddr":6442599432,"@id":"__imp_GetTextExtentExPointA"}
+{"/rva":60312,"/size":0,"/vaddr":6442511256,"@id":"__imp_RtlEnterCriticalSection"}
+{"/rva":60224,"/size":0,"/vaddr":6442511168,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":40406,"/size":26,"/vaddr":6442491350,"@id":"__imp_load_GdiPrinterThunk"}
+{"/rva":32214,"/size":26,"/vaddr":6442483158,"@id":"__imp_load_NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/rva":42518,"/size":26,"/vaddr":6442493462,"@id":"__imp_load_NtGdiGetPhysicalMonitors"}
+{"/rva":45206,"/size":26,"/vaddr":6442496150,"@id":"__imp_load_NtGdiXLATEOBJ_iXlate"}

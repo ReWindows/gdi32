@@ -1,0 +1,15 @@
+{"/rva":28368,"/size":0,"/vaddr":6442479312,"@id":"CreateOPMProtectedOutputs"}
+{"/rva":31488,"/size":0,"/vaddr":6442482432,"@id":"D3DKMTWaitForSynchronizationObject2"}
+{"/rva":32304,"/size":6,"/vaddr":6442483248,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
+{"/rva":28912,"/size":16,"/vaddr":6442479856,"@id":"NtGdiDdDDICreateSynchronizationObject"}
+{"/rva":149016,"/size":0,"/vaddr":6442599960,"@id":"__imp_CreateFontIndirectExW"}
+{"/rva":152368,"/size":0,"/vaddr":6442603312,"@id":"__imp_DeleteEnhMetaFile"}
+{"/rva":150336,"/size":0,"/vaddr":6442601280,"@id":"__imp_GdiCreateLocalMetaFilePict"}
+{"/rva":58344,"/size":0,"/vaddr":6442509288,"@id":"__imp_NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
+{"/rva":58704,"/size":0,"/vaddr":6442509648,"@id":"__imp_NtGdiDdDDIFlushHeapTransitions"}
+{"/rva":58920,"/size":0,"/vaddr":6442509864,"@id":"__imp_NtGdiDdDDIInvalidateActiveVidPn"}
+{"/rva":59360,"/size":0,"/vaddr":6442510304,"@id":"__imp_NtGdiDdDDIReclaimAllocations"}
+{"/rva":149464,"/size":0,"/vaddr":6442600408,"@id":"__imp_NtGdiDdSetExclusiveMode"}
+{"/rva":25814,"/size":12,"/vaddr":6442476758,"@id":"__imp_load_CreateFontIndirectA"}
+{"/rva":42678,"/size":26,"/vaddr":6442493622,"@id":"__imp_load_GetStringBitmapA"}
+{"/rva":32182,"/size":26,"/vaddr":6442483126,"@id":"__imp_load_NtGdiBRUSHOBJ_hGetColorTransform"}

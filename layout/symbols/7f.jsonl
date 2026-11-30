@@ -1,0 +1,6 @@
+{"/rva":41456,"/size":6,"/vaddr":6442492400,"@id":"GetCharWidthI"}
+{"/rva":42832,"/size":6,"/vaddr":6442493776,"@id":"GetTextExtentExPointWPri"}
+{"/rva":45400,"/size":0,"/vaddr":6442496344,"@id":"IsEllipsePresent"}
+{"/rva":45168,"/size":0,"/vaddr":6442496112,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/rva":148968,"/size":0,"/vaddr":6442599912,"@id":"__imp_CreateDIBPatternBrush"}
+{"/rva":23814,"/size":26,"/vaddr":6442474758,"@id":"__imp_load_SetLayout"}

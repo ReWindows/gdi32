@@ -1,0 +1,12 @@
+{"/rva":65600,"/size":0,"/vaddr":6442516544,"@id":"??_C@_1DG@IAOPIGDN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAr?$AAa?$AAw?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA2?$AA?$AA@"}
+{"/rva":49936,"/size":0,"/vaddr":6442500880,"@id":"CloseMetaFile"}
+{"/rva":33040,"/size":127,"/vaddr":6442483984,"@id":"CreateDPIScaledDIBSection"}
+{"/rva":41328,"/size":6,"/vaddr":6442492272,"@id":"GetCharABCWidthsI"}
+{"/rva":41360,"/size":6,"/vaddr":6442492304,"@id":"GetCharWidth32W"}
+{"/rva":53744,"/size":112,"/vaddr":6442504688,"@id":"GetTextExtentPoint32AStub"}
+{"/rva":43248,"/size":6,"/vaddr":6442494192,"@id":"OffsetClipRgn"}
+{"/rva":148704,"/size":0,"/vaddr":6442599648,"@id":"__imp_AbortPath"}
+{"/rva":151320,"/size":0,"/vaddr":6442602264,"@id":"__imp_GetPolyFillMode"}
+{"/rva":149968,"/size":0,"/vaddr":6442600912,"@id":"__imp_NtGdiEngStrokeAndFillPath"}
+{"/rva":41302,"/size":26,"/vaddr":6442492246,"@id":"__imp_load_GetCharABCWidthsI"}
+{"/rva":66496,"/size":0,"/vaddr":6442517440,"@id":"__sz_ext_ms_win_gdi_print_l1_1_0_dll"}

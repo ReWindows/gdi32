@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":16,"@id":"D3DKMTDestroyDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":16,"@id":"D3DKMTGetProcessDeviceRemovalSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36656,"/size":6,"@id":"EngGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38960,"/size":6,"@id":"GdiEntry1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39056,"/size":6,"@id":"GdiEntry12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13488,"/size":64,"@id":"GetStockObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42704,"/size":6,"@id":"GetStringBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53744,"/size":112,"@id":"GetTextExtentPoint32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32566,"/size":26,"@id":"__imp_load_ClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39606,"/size":26,"@id":"__imp_load_GdiGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42006,"/size":26,"@id":"__imp_load_GetGlyphIndicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46050,"/size":12,"@id":"__imp_load_GetGlyphOutlineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44854,"/size":26,"@id":"__imp_load_SetWinMetaFileBits"}

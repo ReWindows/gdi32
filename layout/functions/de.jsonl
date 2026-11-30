@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32432,"/size":6,"@id":"CLIPOBJ_ppoGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36944,"/size":6,"@id":"EngQueryEMFInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26528,"/size":6,"@id":"GetEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18288,"/size":112,"@id":"GetFontData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32918,"/size":26,"@id":"__imp_load_CreateColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39414,"/size":26,"@id":"__imp_load_GdiFixUpHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41654,"/size":26,"@id":"__imp_load_GetDCPenColor"}

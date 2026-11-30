@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":30304,"/size":16,"@id":"D3DKMTPollDisplayChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34896,"/size":6,"@id":"DdEntry42"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55536,"/size":96,"@id":"SetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14352,"/size":96,"@id":"SetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39030,"/size":26,"@id":"__imp_load_GdiEntry12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46230,"/size":12,"@id":"__imp_load_GetEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23590,"/size":26,"@id":"__imp_load_OffsetViewportOrgEx"}

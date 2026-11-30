@@ -1,0 +1,16 @@
+{"/rva":32240,"/size":0,"/vaddr":6442483184,"@id":"BRUSHOBJ_pvAllocRbrush"}
+{"/rva":36592,"/size":6,"/vaddr":6442487536,"@id":"EngGetDriverName"}
+{"/rva":31648,"/size":0,"/vaddr":6442482592,"@id":"GetCertificate"}
+{"/rva":23584,"/size":6,"/vaddr":6442474528,"@id":"GetWorldTransform"}
+{"/rva":29840,"/size":16,"/vaddr":6442480784,"@id":"NtGdiDdDDINetDispGetNextChunkInfo"}
+{"/rva":29952,"/size":16,"/vaddr":6442480896,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
+{"/rva":54576,"/size":0,"/vaddr":6442505520,"@id":"PolyBezier"}
+{"/rva":19760,"/size":96,"/vaddr":6442470704,"@id":"SetMiterLimit"}
+{"/rva":140904,"/size":0,"/vaddr":6442591848,"@id":"__hmod__ext_ms_win_gdi_wcs_l1_1_0_dll"}
+{"/rva":58728,"/size":0,"/vaddr":6442509672,"@id":"__imp_NtGdiDdDDIGetCachedHybridQueryValue"}
+{"/rva":59240,"/size":0,"/vaddr":6442510184,"@id":"__imp_NtGdiDdDDIPresentMultiPlaneOverlay3"}
+{"/rva":148024,"/size":0,"/vaddr":6442598968,"@id":"__imp_SetViewportExtEx"}
+{"/rva":40054,"/size":26,"/vaddr":6442490998,"@id":"__imp_load_GdiIsPlayMetafileDC"}
+{"/rva":45882,"/size":12,"/vaddr":6442496826,"@id":"__imp_load_ResetDCWImpl"}
+{"/rva":45942,"/size":12,"/vaddr":6442496886,"@id":"__imp_load_SetTextColorImpl"}
+{"/rva":24414,"/size":12,"/vaddr":6442475358,"@id":"__imp_load_SetWindowOrgEx"}

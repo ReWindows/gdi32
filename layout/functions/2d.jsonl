@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16688,"/size":128,"@id":"CreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29344,"/size":16,"@id":"D3DKMTGetCachedHybridQueryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40496,"/size":6,"@id":"GdiQueryFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24342,"/size":12,"@id":"__imp_load_SetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5168,"/size":352,"@id":"hGetPEBHandle"}

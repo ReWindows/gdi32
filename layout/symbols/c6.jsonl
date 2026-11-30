@@ -1,0 +1,8 @@
+{"/rva":28336,"/size":0,"/vaddr":6442479280,"@id":"ConfigureOPMProtectedOutput"}
+{"/rva":18864,"/size":16,"/vaddr":6442469808,"@id":"LpkGetEditControl"}
+{"/rva":32848,"/size":6,"/vaddr":6442483792,"@id":"NtGdiCreateBitmapFromDxSurface"}
+{"/rva":59416,"/size":0,"/vaddr":6442510360,"@id":"__imp_NtGdiDdDDIRemoveSurfaceFromSwapChain"}
+{"/rva":26115,"/size":29,"/vaddr":6442477059,"@id":"__imp_load_CreateEnhMetaFileW"}
+{"/rva":27782,"/size":26,"/vaddr":6442478726,"@id":"__imp_load_DwmHLSurfSetSignalOnDirty"}
+{"/rva":36982,"/size":26,"/vaddr":6442487926,"@id":"__imp_load_EngReleaseSemaphore"}
+{"/rva":33654,"/size":26,"/vaddr":6442484598,"@id":"__imp_load_NtGdiDdDestroyFullscreenSprite"}

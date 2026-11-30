@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":6,"@id":"AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30416,"/size":16,"@id":"D3DKMTQueryAllocationResidency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38576,"/size":6,"@id":"GdiCreateLocalMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27936,"/size":127,"@id":"SetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25838,"/size":12,"@id":"__imp_load_EnumFontFamiliesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41046,"/size":26,"@id":"__imp_load_GetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41878,"/size":26,"@id":"__imp_load_GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43446,"/size":26,"@id":"__imp_load_PlayEnhMetaFileRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22410,"/size":12,"@id":"__imp_load_RealizePalette"}

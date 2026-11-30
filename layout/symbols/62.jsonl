@@ -1,0 +1,15 @@
+{"/rva":66944,"/size":0,"/vaddr":6442517888,"@id":"??_C@_1EO@HCPNJFFA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAi?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?9?$AAd?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?9@"}
+{"/rva":50064,"/size":0,"/vaddr":6442501008,"@id":"CreateEllipticRgnIndirect"}
+{"/rva":34384,"/size":0,"/vaddr":6442485328,"@id":"DdEntry28"}
+{"/rva":34672,"/size":0,"/vaddr":6442485616,"@id":"DdEntry36"}
+{"/rva":36336,"/size":0,"/vaddr":6442487280,"@id":"EngDeletePath"}
+{"/rva":25072,"/size":6,"/vaddr":6442476016,"@id":"GetCharWidthW"}
+{"/rva":25360,"/size":6,"/vaddr":6442476304,"@id":"GetTextFaceW"}
+{"/rva":28672,"/size":16,"/vaddr":6442479616,"@id":"NtGdiDdDDICreateAllocation"}
+{"/rva":37712,"/size":6,"/vaddr":6442488656,"@id":"NtGdiFONTOBJ_pifi"}
+{"/rva":124860,"/size":0,"/vaddr":6442575804,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":149568,"/size":0,"/vaddr":6442600512,"@id":"__imp_NtGdiDdAttachSurface"}
+{"/rva":59272,"/size":0,"/vaddr":6442510216,"@id":"__imp_NtGdiDdDDIQueryClockCalibration"}
+{"/rva":41174,"/size":26,"/vaddr":6442492118,"@id":"__imp_load_GetCharABCWidthsA"}
+{"/rva":24402,"/size":12,"/vaddr":6442475346,"@id":"__imp_load_SetWindowExtEx"}
+{"/rva":152336,"/size":0,"/vaddr":6442603280,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-2_NULL_THUNK_DATA_DLA"}

@@ -1,0 +1,14 @@
+{"/rva":27744,"/size":0,"/vaddr":6442478688,"@id":"#ordinal1007"}
+{"/rva":30704,"/size":0,"/vaddr":6442481648,"@id":"D3DKMTReleaseSwapChain"}
+{"/rva":31328,"/size":0,"/vaddr":6442482272,"@id":"D3DKMTUnlock"}
+{"/rva":36912,"/size":0,"/vaddr":6442487856,"@id":"EngPlgBlt"}
+{"/rva":38160,"/size":6,"/vaddr":6442489104,"@id":"GdiConsoleTextOut"}
+{"/rva":39408,"/size":6,"/vaddr":6442490352,"@id":"GdiEntry9"}
+{"/rva":56048,"/size":112,"/vaddr":6442506992,"@id":"TextOutAStub"}
+{"/rva":70524,"/size":0,"/vaddr":6442521468,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_wcs_l1_1_0_dll"}
+{"/rva":147784,"/size":0,"/vaddr":6442598728,"@id":"__imp_DPtoLP"}
+{"/rva":147840,"/size":0,"/vaddr":6442598784,"@id":"__imp_GetBkColor"}
+{"/rva":33014,"/size":26,"/vaddr":6442483958,"@id":"__imp_load_CreateDPIScaledDIBSection"}
+{"/rva":45690,"/size":12,"/vaddr":6442496634,"@id":"__imp_load_ExtEscapeImpl"}
+{"/rva":38902,"/size":26,"/vaddr":6442489846,"@id":"__imp_load_GdiEndPageEMF"}
+{"/rva":75792,"/size":0,"/vaddr":6442526736,"@id":"ext-ms-win-gdi-path-l1-1-0_NULL_THUNK_DATA_DLN"}

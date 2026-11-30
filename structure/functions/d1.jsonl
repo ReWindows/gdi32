@@ -1,0 +1,7 @@
+{"@id":"D3DKMTInvalidateActiveVidPn","symbol_ids":["D3DKMTInvalidateActiveVidPn","NtGdiDdDDIInvalidateActiveVidPn"]}
+{"@id":"D3DKMTQueryStatistics","symbol_ids":["D3DKMTQueryStatistics","NtGdiDdDDIQueryStatistics"]}
+{"@id":"D3DKMTRegisterVailProcess","symbol_ids":["D3DKMTRegisterVailProcess","NtDxgkRegisterVailProcess"]}
+{"@id":"IsCreatePalettePresent","symbol_ids":["IsCreatePalettePresent","IsGetCurrentObjectPresent","IsGetObjectAPresent","IsGetObjectTypePresent","IsGetPaletteEntriesPresent","IsGetStockObjectPresent","IsGetSystemPaletteEntriesPresent","IsRealizePalettePresent","IsSelectPalettePresent"]}
+{"@id":"IsGetCharWidthAPresent","symbol_ids":["IsGetCharWidthAPresent","IsGetGlyphOutlineWPresent","IsGetKerningPairsAPresent","IsGetOutlineTextMetricsAPresent","IsGetTextExtentExPointWPresent"]}
+{"@id":"NtGdiPATHOBJ_bEnum","symbol_ids":["NtGdiPATHOBJ_bEnum","PATHOBJ_bEnum"]}
+{"@id":"SetColorAdjustment","symbol_ids":["SetColorAdjustment"]}

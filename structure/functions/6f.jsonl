@@ -1,0 +1,10 @@
+{"@id":"CreateFontIndirectExW","symbol_ids":["CreateFontIndirectExW"]}
+{"@id":"D3DKMTGetScanLine","symbol_ids":["D3DKMTGetScanLine","NtGdiDdDDIGetScanLine"]}
+{"@id":"EnumICMProfilesA","symbol_ids":["EnumICMProfilesA"]}
+{"@id":"GdiDllInitialize","symbol_ids":["GdiDllInitialize"]}
+{"@id":"GetCharWidthA","symbol_ids":["GetCharWidthA","GetCharWidthAStub"]}
+{"@id":"GetDIBColorTable","symbol_ids":["GetDIBColorTable"]}
+{"@id":"SetDCPenColor","symbol_ids":["SetDCPenColor"]}
+{"@id":"__imp_load_AddFontResourceA","symbol_ids":["__imp_load_AddFontResourceA"]}
+{"@id":"__imp_load_GetStockObject","symbol_ids":["__imp_load_GetStockObject"]}
+{"@id":"__imp_load_NtGdiPATHOBJ_vEnumStartClipLines","symbol_ids":["__imp_load_NtGdiPATHOBJ_vEnumStartClipLines"]}

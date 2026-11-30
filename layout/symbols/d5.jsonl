@@ -1,0 +1,13 @@
+{"/rva":4864,"/size":0,"/vaddr":6442455808,"@id":"#ordinal1016"}
+{"/rva":38032,"/size":6,"/vaddr":6442488976,"@id":"GdiAddGlsRecord"}
+{"/rva":45400,"/size":0,"/vaddr":6442496344,"@id":"IsMoveToExImplPresent"}
+{"/rva":30736,"/size":16,"/vaddr":6442481680,"@id":"NtGdiDdDDIRender"}
+{"/rva":55728,"/size":0,"/vaddr":6442506672,"@id":"SetWindowExtEx"}
+{"/rva":70652,"/size":0,"/vaddr":6442521596,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_2_dll"}
+{"/rva":140888,"/size":0,"/vaddr":6442591832,"@id":"__hmod__ext_ms_win_gdi_print_l1_1_0_dll"}
+{"/rva":147632,"/size":0,"/vaddr":6442598576,"@id":"__imp_EnumObjects"}
+{"/rva":150448,"/size":0,"/vaddr":6442601392,"@id":"__imp_GdiEntry15"}
+{"/rva":147560,"/size":0,"/vaddr":6442598504,"@id":"__imp_GetSystemPaletteEntries"}
+{"/rva":148680,"/size":0,"/vaddr":6442599624,"@id":"__imp_TextOutA"}
+{"/rva":41750,"/size":26,"/vaddr":6442492694,"@id":"__imp_load_GetEUDCTimeStamp"}
+{"/rva":44438,"/size":26,"/vaddr":6442495382,"@id":"__imp_load_SetDCDpiScaleValue"}

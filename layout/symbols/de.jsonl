@@ -1,0 +1,13 @@
+{"/rva":32432,"/size":0,"/vaddr":6442483376,"@id":"CLIPOBJ_ppoGetPath"}
+{"/rva":36944,"/size":6,"/vaddr":6442487888,"@id":"EngQueryEMFInfo"}
+{"/rva":26528,"/size":6,"/vaddr":6442477472,"@id":"GetEnhMetaFileW"}
+{"/rva":18288,"/size":112,"/vaddr":6442469232,"@id":"GetFontData"}
+{"/rva":35472,"/size":6,"/vaddr":6442486416,"@id":"NtGdiDdAlphaBlt"}
+{"/rva":30032,"/size":16,"/vaddr":6442480976,"@id":"NtGdiDdDDIOpenKeyedMutex2"}
+{"/rva":150224,"/size":0,"/vaddr":6442601168,"@id":"__imp_GdiCleanCacheDC"}
+{"/rva":59672,"/size":0,"/vaddr":6442510616,"@id":"__imp_NtGdiDdDDISubmitCommandToHwQueue"}
+{"/rva":149760,"/size":0,"/vaddr":6442600704,"@id":"__imp_NtGdiEngDeleteClip"}
+{"/rva":150120,"/size":0,"/vaddr":6442601064,"@id":"__imp_NtGdiFONTOBJ_pifi"}
+{"/rva":32918,"/size":26,"/vaddr":6442483862,"@id":"__imp_load_CreateColorSpaceW"}
+{"/rva":39414,"/size":26,"/vaddr":6442490358,"@id":"__imp_load_GdiFixUpHandle"}
+{"/rva":41654,"/size":26,"/vaddr":6442492598,"@id":"__imp_load_GetDCPenColor"}

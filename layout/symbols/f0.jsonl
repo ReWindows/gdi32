@@ -1,0 +1,13 @@
+{"/rva":17968,"/size":0,"/vaddr":6442468912,"@id":"CreateSolidBrush"}
+{"/rva":41616,"/size":6,"/vaddr":6442492560,"@id":"GetColorSpace"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"GetObjectA"}
+{"/rva":26880,"/size":0,"/vaddr":6442477824,"@id":"IsDeleteEnhMetaFilePresent"}
+{"/rva":33584,"/size":6,"/vaddr":6442484528,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/rva":29888,"/size":16,"/vaddr":6442480832,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/rva":43728,"/size":6,"/vaddr":6442494672,"@id":"RemoveFontResourceExA"}
+{"/rva":148632,"/size":0,"/vaddr":6442599576,"@id":"__imp_AddFontResourceA"}
+{"/rva":59224,"/size":0,"/vaddr":6442510168,"@id":"__imp_NtGdiDdDDIPresentMultiPlaneOverlay"}
+{"/rva":149864,"/size":0,"/vaddr":6442600808,"@id":"__imp_NtGdiEngLineTo"}
+{"/rva":151952,"/size":0,"/vaddr":6442602896,"@id":"__imp_NtGdiXFORMOBJ_iGetXform"}
+{"/rva":150648,"/size":0,"/vaddr":6442601592,"@id":"__imp_SetTextColorImpl"}
+{"/rva":35222,"/size":26,"/vaddr":6442486166,"@id":"__imp_load_NtGdiDdUnattachSurface"}

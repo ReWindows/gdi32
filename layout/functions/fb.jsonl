@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":37424,"/size":6,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40912,"/size":6,"@id":"GdiTrackHDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41040,"/size":6,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31983,"/size":33,"@id":"__imp_load_AddFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41526,"/size":26,"@id":"__imp_load_GetCharacterPlacementW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42998,"/size":26,"@id":"__imp_load_IsValidEnhMetaRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45798,"/size":12,"@id":"__imp_load_MoveToExImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43222,"/size":26,"@id":"__imp_load_OffsetClipRgn"}

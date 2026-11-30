@@ -1,0 +1,5 @@
+{"@id":"GetOPMInformation","symbol_ids":["GetOPMInformation","NtGdiGetOPMInformation"]}
+{"@id":"__imp_load_ColorMatchToTarget","symbol_ids":["__imp_load_ColorMatchToTarget"]}
+{"@id":"__imp_load_GetGlyphOutlineWow","symbol_ids":["__imp_load_GetGlyphOutlineWow"]}
+{"@id":"__imp_load_GetTextExtentExPointA","symbol_ids":["__imp_load_GetTextExtentExPointA"]}
+{"@id":"bCreateDCW","symbol_ids":["bCreateDCW"]}

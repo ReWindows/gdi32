@@ -1,0 +1,13 @@
+{"/rva":29360,"/size":0,"/vaddr":6442480304,"@id":"D3DKMTGetContextInProcessSchedulingPriority"}
+{"/rva":30016,"/size":0,"/vaddr":6442480960,"@id":"D3DKMTOpenKeyedMutex"}
+{"/rva":31616,"/size":16,"/vaddr":6442482560,"@id":"GdiSupportsFontChangeEvent"}
+{"/rva":42416,"/size":6,"/vaddr":6442493360,"@id":"GetNearestColor"}
+{"/rva":45400,"/size":0,"/vaddr":6442496344,"@id":"IsPiePresent"}
+{"/rva":150264,"/size":0,"/vaddr":6442601208,"@id":"__imp_GdiConvertBrush"}
+{"/rva":150720,"/size":0,"/vaddr":6442601664,"@id":"__imp_GdiLoadType1Fonts"}
+{"/rva":149096,"/size":0,"/vaddr":6442600040,"@id":"__imp_NtGdiDDCCISetVCPFeature"}
+{"/rva":58456,"/size":0,"/vaddr":6442509400,"@id":"__imp_NtGdiDdDDICreateKeyedMutex"}
+{"/rva":40630,"/size":26,"/vaddr":6442491574,"@id":"__imp_load_GdiSetAttrs"}
+{"/rva":26534,"/size":26,"/vaddr":6442477478,"@id":"__imp_load_GetWinMetaFileBits"}
+{"/rva":22134,"/size":26,"/vaddr":6442473078,"@id":"__imp_load_SetDCBrushColor"}
+{"/rva":46673,"/size":31,"/vaddr":6442497617,"@id":"memset"}

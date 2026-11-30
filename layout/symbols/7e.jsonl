@@ -1,0 +1,16 @@
+{"/rva":66432,"/size":0,"/vaddr":6442517376,"@id":"??_C@_1DI@CODJAGJL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAp?$AAr?$AAi?$AAn?$AAt?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":32816,"/size":6,"/vaddr":6442483760,"@id":"CopyMetaFileW"}
+{"/rva":28416,"/size":0,"/vaddr":6442479360,"@id":"D3DKMTAcquireKeyedMutex2"}
+{"/rva":48336,"/size":176,"/vaddr":6442499280,"@id":"D3DKMTNetDispStartMiracastDisplayDevice2"}
+{"/rva":38512,"/size":6,"/vaddr":6442489456,"@id":"GdiConvertToDevmodeW"}
+{"/rva":42384,"/size":6,"/vaddr":6442493328,"@id":"GetMiterLimit"}
+{"/rva":45400,"/size":0,"/vaddr":6442496344,"@id":"IsSetStretchBltModeImplPresent"}
+{"/rva":30672,"/size":16,"/vaddr":6442481616,"@id":"NtGdiDdDDIReleaseKeyedMutex2"}
+{"/rva":147568,"/size":0,"/vaddr":6442598512,"@id":"__imp_CreatePalette"}
+{"/rva":58992,"/size":0,"/vaddr":6442509936,"@id":"__imp_NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
+{"/rva":59800,"/size":0,"/vaddr":6442510744,"@id":"__imp_NtGdiDdDDIWaitForSynchronizationObject"}
+{"/rva":150136,"/size":0,"/vaddr":6442601080,"@id":"__imp_NtGdiFONTOBJ_pxoGetXform"}
+{"/rva":60288,"/size":0,"/vaddr":6442511232,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
+{"/rva":24282,"/size":12,"/vaddr":6442475226,"@id":"__imp_load_GetPixel"}
+{"/rva":33462,"/size":26,"/vaddr":6442484406,"@id":"__imp_load_NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/rva":36758,"/size":26,"/vaddr":6442487702,"@id":"__imp_load_NtGdiEngMarkBandingSurface"}

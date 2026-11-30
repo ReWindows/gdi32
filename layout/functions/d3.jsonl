@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":50528,"/size":64,"@id":"CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29120,"/size":16,"@id":"D3DKMTDestroyProtectedSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12672,"/size":80,"@id":"SetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46576,"/size":91,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44278,"/size":26,"@id":"__imp_load_SetBitmapDimensionEx"}

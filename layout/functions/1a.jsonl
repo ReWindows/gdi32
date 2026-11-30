@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":49520,"/size":64,"@id":"AddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16544,"/size":80,"@id":"CreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15472,"/size":112,"@id":"CreateDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28912,"/size":16,"@id":"D3DKMTCreateSynchronizationObject2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29808,"/size":16,"@id":"D3DKMTMapGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34608,"/size":6,"@id":"DdEntry34"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36112,"/size":6,"@id":"EngCreateClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8416,"/size":944,"@id":"InternalDeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45642,"/size":12,"@id":"__imp_load_EndDocImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37526,"/size":26,"@id":"__imp_load_ExtFloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38998,"/size":26,"@id":"__imp_load_GdiEntry11"}

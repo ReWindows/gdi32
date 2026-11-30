@@ -1,0 +1,13 @@
+{"/rva":27872,"/size":0,"/vaddr":6442478816,"@id":"#ordinal1002"}
+{"/rva":19088,"/size":64,"/vaddr":6442470032,"@id":"CreatePaletteStub"}
+{"/rva":30064,"/size":0,"/vaddr":6442481008,"@id":"D3DKMTOpenNtHandleFromName"}
+{"/rva":31008,"/size":0,"/vaddr":6442481952,"@id":"D3DKMTSetStablePowerState"}
+{"/rva":25656,"/size":80,"/vaddr":6442476600,"@id":"IsGetTextExtentExPointWPresent"}
+{"/rva":28576,"/size":16,"/vaddr":6442479520,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
+{"/rva":43280,"/size":6,"/vaddr":6442494224,"@id":"PATHOBJ_bEnum"}
+{"/rva":20176,"/size":96,"/vaddr":6442471120,"@id":"PolylineTo"}
+{"/rva":150936,"/size":0,"/vaddr":6442601880,"@id":"__imp_GetBitmapDimensionEx"}
+{"/rva":59088,"/size":0,"/vaddr":6442510032,"@id":"__imp_NtGdiDdDDIOpenNtHandleFromName"}
+{"/rva":22398,"/size":12,"/vaddr":6442473342,"@id":"__imp_load_CreatePalette"}
+{"/rva":46362,"/size":12,"/vaddr":6442497306,"@id":"__imp_load_PolyBezier"}
+{"/rva":57976,"/size":0,"/vaddr":6442508920,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}

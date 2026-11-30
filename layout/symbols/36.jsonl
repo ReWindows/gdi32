@@ -1,0 +1,12 @@
+{"/rva":65808,"/size":0,"/vaddr":6442516752,"@id":"??_C@_1DG@DOPJLEHL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAf?$AAo?$AAn?$AAt?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":32656,"/size":6,"/vaddr":6442483600,"@id":"ColorMatchToTarget"}
+{"/rva":27648,"/size":6,"/vaddr":6442478592,"@id":"DwmGetRedirectionStyle"}
+{"/rva":141136,"/size":0,"/vaddr":6442592080,"@id":"DxTrimNotificationListHead"}
+{"/rva":37584,"/size":0,"/vaddr":6442488528,"@id":"FONTOBJ_cGetAllGlyphHandles"}
+{"/rva":18944,"/size":144,"/vaddr":6442469888,"@id":"GetGlyphOutlineWStub"}
+{"/rva":140840,"/size":0,"/vaddr":6442591784,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_1_dll"}
+{"/rva":148496,"/size":0,"/vaddr":6442599440,"@id":"__imp_GetTextCharacterExtra"}
+{"/rva":58960,"/size":0,"/vaddr":6442509904,"@id":"__imp_NtGdiDdDDIMapGpuVirtualAddress"}
+{"/rva":45582,"/size":12,"/vaddr":6442496526,"@id":"__imp_load_AddFontResourceWImpl"}
+{"/rva":41078,"/size":26,"/vaddr":6442492022,"@id":"__imp_load_NtGdiGetBitmapDpiScaleValue"}
+{"/rva":40470,"/size":26,"/vaddr":6442491414,"@id":"__imp_load_NtGdiQueryFonts"}

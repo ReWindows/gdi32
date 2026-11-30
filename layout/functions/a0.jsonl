@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32912,"/size":6,"@id":"CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34128,"/size":6,"@id":"DdEntry20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36688,"/size":6,"@id":"EngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40432,"/size":6,"@id":"GdiPrinterThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44688,"/size":6,"@id":"SetMapperFlags"}

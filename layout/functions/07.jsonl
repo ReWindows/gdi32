@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29760,"/size":16,"@id":"D3DKMTLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19952,"/size":64,"@id":"EndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26592,"/size":128,"@id":"SetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39702,"/size":26,"@id":"__imp_load_GdiGetLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39798,"/size":26,"@id":"__imp_load_GdiGetPageHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42230,"/size":26,"@id":"__imp_load_GetLogColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34070,"/size":26,"@id":"__imp_load_NtGdiD3dContextDestroy"}

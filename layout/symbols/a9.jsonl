@@ -1,0 +1,7 @@
+{"/rva":28528,"/size":0,"/vaddr":6442479472,"@id":"D3DKMTCheckMonitorPowerState"}
+{"/rva":34864,"/size":6,"/vaddr":6442485808,"@id":"NtGdiDdQueryDirectDrawObject"}
+{"/rva":58088,"/size":0,"/vaddr":6442509032,"@id":"__imp_GetCurrentProcess"}
+{"/rva":151176,"/size":0,"/vaddr":6442602120,"@id":"__imp_GetGlyphIndicesA"}
+{"/rva":58608,"/size":0,"/vaddr":6442509552,"@id":"__imp_NtGdiDdDDIDestroyPagingQueue"}
+{"/rva":147928,"/size":0,"/vaddr":6442598872,"@id":"__imp_OffsetWindowOrgEx"}
+{"/rva":151528,"/size":0,"/vaddr":6442602472,"@id":"__imp_PaintRgn"}

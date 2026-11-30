@@ -1,0 +1,10 @@
+{"/rva":22848,"/size":127,"/vaddr":6442473792,"@id":"CreateDIBPatternBrushPt"}
+{"/rva":30352,"/size":16,"/vaddr":6442481296,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2"}
+{"/rva":34608,"/size":6,"/vaddr":6442485552,"@id":"NtGdiDdGetInternalMoCompInfo"}
+{"/rva":69980,"/size":0,"/vaddr":6442520924,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_1_dll"}
+{"/rva":58104,"/size":0,"/vaddr":6442509048,"@id":"__imp_GetProcessMitigationPolicy"}
+{"/rva":58656,"/size":0,"/vaddr":6442509600,"@id":"__imp_NtGdiDdDDIEnumAdapters"}
+{"/rva":150656,"/size":0,"/vaddr":6442601600,"@id":"__imp_NtGdiInitSpool"}
+{"/rva":58192,"/size":0,"/vaddr":6442509136,"@id":"__imp_SetPolyFillModeImpl"}
+{"/rva":66576,"/size":0,"/vaddr":6442517520,"@id":"__sz_ext_ms_win_gdi_wcs_l1_1_0_dll"}
+{"/rva":46667,"/size":6,"/vaddr":6442497611,"@id":"memcpy"}

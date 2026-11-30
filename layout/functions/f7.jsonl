@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":34928,"/size":6,"@id":"DdEntry43"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10304,"/size":144,"@id":"ExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39280,"/size":6,"@id":"GdiEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39504,"/size":6,"@id":"GdiGetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40144,"/size":6,"@id":"GdiIsTrackingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23808,"/size":6,"@id":"SetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46242,"/size":12,"@id":"__imp_load_GetEnhMetaFileDescriptionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45930,"/size":12,"@id":"__imp_load_SetTextAlignImpl"}

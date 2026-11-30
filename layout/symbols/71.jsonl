@@ -1,0 +1,13 @@
+{"/rva":29632,"/size":0,"/vaddr":6442480576,"@id":"D3DKMTGetRuntimeData"}
+{"/rva":29696,"/size":0,"/vaddr":6442480640,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
+{"/rva":27488,"/size":127,"/vaddr":6442478432,"@id":"DwmGenerateMoveData"}
+{"/rva":51536,"/size":112,"/vaddr":6442502480,"@id":"EnumFontFamiliesExAStub"}
+{"/rva":28688,"/size":16,"/vaddr":6442479632,"@id":"NtGdiDdDDICreateBundleObject"}
+{"/rva":35056,"/size":6,"/vaddr":6442486000,"@id":"NtGdiDdSetColorKey"}
+{"/rva":39888,"/size":6,"/vaddr":6442490832,"@id":"NtGdiGetSpoolMessage"}
+{"/rva":54240,"/size":160,"/vaddr":6442505184,"@id":"PieStub"}
+{"/rva":54400,"/size":0,"/vaddr":6442505344,"@id":"PlayEnhMetaFile"}
+{"/rva":148200,"/size":0,"/vaddr":6442599144,"@id":"__imp_GetGlyphIndicesW"}
+{"/rva":59432,"/size":0,"/vaddr":6442510376,"@id":"__imp_NtGdiDdDDIReserveGpuVirtualAddress"}
+{"/rva":25046,"/size":26,"/vaddr":6442475990,"@id":"__imp_load_GetCharWidthW"}
+{"/rva":39862,"/size":26,"/vaddr":6442490806,"@id":"__imp_load_NtGdiGetSpoolMessage"}

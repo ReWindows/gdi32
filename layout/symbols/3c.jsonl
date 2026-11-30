@@ -1,0 +1,12 @@
+{"/rva":29184,"/size":0,"/vaddr":6442480128,"@id":"D3DKMTDispMgrTargetOperation"}
+{"/rva":31440,"/size":0,"/vaddr":6442482384,"@id":"D3DKMTVailDisconnect"}
+{"/rva":45400,"/size":0,"/vaddr":6442496344,"@id":"IsCreateScalableFontResourceWImplPresent"}
+{"/rva":25736,"/size":78,"/vaddr":6442476680,"@id":"IsGetTextExtentPointWPresent"}
+{"/rva":37616,"/size":6,"/vaddr":6442488560,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
+{"/rva":148720,"/size":0,"/vaddr":6442599664,"@id":"__imp_AddFontResourceExA"}
+{"/rva":58784,"/size":0,"/vaddr":6442509728,"@id":"__imp_NtGdiDdDDIGetMultiPlaneOverlayCaps"}
+{"/rva":149520,"/size":0,"/vaddr":6442600464,"@id":"__imp_NtGdiDdUnlockD3D"}
+{"/rva":151856,"/size":0,"/vaddr":6442602800,"@id":"__imp_SetRelAbs"}
+{"/rva":151888,"/size":0,"/vaddr":6442602832,"@id":"__imp_SetWinMetaFileBits"}
+{"/rva":42358,"/size":26,"/vaddr":6442493302,"@id":"__imp_load_GetMiterLimit"}
+{"/rva":34870,"/size":26,"/vaddr":6442485814,"@id":"__imp_load_NtGdiDdQueryMoCompStatus"}

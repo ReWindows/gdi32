@@ -1,0 +1,6 @@
+{"@id":"GdiFlush","symbol_ids":["GdiFlush"]}
+{"@id":"GetROP2","symbol_ids":["GetROP2","GetROP2Stub"]}
+{"@id":"__imp_load_NtGdiDDCCIGetTimingReport","symbol_ids":["__imp_load_NtGdiDDCCIGetTimingReport"]}
+{"@id":"__imp_load_NtGdiDDCCISetVCPFeature","symbol_ids":["__imp_load_NtGdiDDCCISetVCPFeature"]}
+{"@id":"__imp_load_NtGdiDdCreateSurface","symbol_ids":["__imp_load_NtGdiDdCreateSurface"]}
+{"@id":"__imp_load_SetDIBits","symbol_ids":["__imp_load_SetDIBits"]}

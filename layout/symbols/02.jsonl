@@ -1,0 +1,12 @@
+{"/rva":15664,"/size":0,"/vaddr":6442466608,"@id":"CreateDIBitmap"}
+{"/rva":15664,"/size":128,"/vaddr":6442466608,"@id":"CreateDIBitmapStub"}
+{"/rva":41072,"/size":6,"/vaddr":6442492016,"@id":"GetBitmapDimensionEx"}
+{"/rva":39600,"/size":6,"/vaddr":6442490544,"@id":"GetCodePage"}
+{"/rva":52352,"/size":80,"/vaddr":6442503296,"@id":"GetCurrentPositionExStub"}
+{"/rva":28624,"/size":16,"/vaddr":6442479568,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}
+{"/rva":30544,"/size":16,"/vaddr":6442481488,"@id":"NtGdiDdDDIQueryResourceInfoFromNtHandle"}
+{"/rva":44208,"/size":6,"/vaddr":6442495152,"@id":"SetAbortProc"}
+{"/rva":18032,"/size":64,"/vaddr":6442468976,"@id":"SetICMMode"}
+{"/rva":58880,"/size":0,"/vaddr":6442509824,"@id":"__imp_NtGdiDdDDIGetScanLine"}
+{"/rva":147968,"/size":0,"/vaddr":6442598912,"@id":"__imp_SetPixel"}
+{"/rva":46528,"/size":16,"/vaddr":6442497472,"@id":"_guard_check_icall_nop"}

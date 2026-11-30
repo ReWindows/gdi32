@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32848,"/size":6,"@id":"CreateBitmapFromDxSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38608,"/size":127,"@id":"GdiCurrentProcessSplWow64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55824,"/size":80,"@id":"StartDocA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27686,"/size":26,"@id":"__imp_load_DwmHLSurfCloseCompositorRef"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29504,"/size":16,"@id":"D3DKMTGetPostCompositionCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36368,"/size":6,"@id":"EngDeleteSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24688,"/size":127,"@id":"EnumFontFamiliesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13792,"/size":32,"@id":"SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46062,"/size":12,"@id":"__imp_load_CreateFontIndirectWImpl"}

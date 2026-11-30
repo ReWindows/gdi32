@@ -1,0 +1,7 @@
+{"@id":"ArcTo","symbol_ids":["ArcTo"]}
+{"@id":"D3DKMTSetContextSchedulingPriority","symbol_ids":["D3DKMTSetContextSchedulingPriority","NtGdiDdDDISetContextSchedulingPriority"]}
+{"@id":"EngUnicodeToMultiByteN","symbol_ids":["EngUnicodeToMultiByteN"]}
+{"@id":"GetCharacterPlacementW","symbol_ids":["GetCharacterPlacementW"]}
+{"@id":"GetRelAbs","symbol_ids":["GetRelAbs"]}
+{"@id":"IsBitBltPresent","symbol_ids":["IsBitBltPresent","IsCreateBitmapPresent","IsCreateCompatibleBitmapPresent","IsCreateDIBSectionPresent","IsCreateSolidBrushPresent","IsGetBitmapBitsPresent","IsGetDIBitsPresent","IsSetDIBitsPresent","IsStretchBltPresent"]}
+{"@id":"__imp_load_NtGdiHT_Get8BPPFormatPalette","symbol_ids":["__imp_load_NtGdiHT_Get8BPPFormatPalette"]}

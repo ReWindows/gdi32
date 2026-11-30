@@ -1,0 +1,15 @@
+{"/rva":30208,"/size":0,"/vaddr":6442481152,"@id":"D3DKMTOutputDuplGetFrameInfo"}
+{"/rva":30736,"/size":0,"/vaddr":6442481680,"@id":"D3DKMTRender"}
+{"/rva":36880,"/size":0,"/vaddr":6442487824,"@id":"EngPaint"}
+{"/rva":52032,"/size":0,"/vaddr":6442502976,"@id":"FillRgn"}
+{"/rva":23912,"/size":0,"/vaddr":6442474856,"@id":"IsSetWindowExtExPresent"}
+{"/rva":29968,"/size":16,"/vaddr":6442480912,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
+{"/rva":37744,"/size":6,"/vaddr":6442488688,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/rva":140944,"/size":0,"/vaddr":6442591888,"@id":"__hmod__ext_ms_win_gdi_internal_desktop_l1_1_2_dll"}
+{"/rva":151464,"/size":0,"/vaddr":6442602408,"@id":"__imp_ModifyWorldTransform"}
+{"/rva":151648,"/size":0,"/vaddr":6442602592,"@id":"__imp_NtGdiSTROBJ_bGetAdvanceWidths"}
+{"/rva":46098,"/size":12,"/vaddr":6442497042,"@id":"__imp_load_Arc"}
+{"/rva":32534,"/size":26,"/vaddr":6442483478,"@id":"__imp_load_ClearBitmapAttributes"}
+{"/rva":42902,"/size":26,"/vaddr":6442493846,"@id":"__imp_load_GetViewportExtEx"}
+{"/rva":44022,"/size":26,"/vaddr":6442494966,"@id":"__imp_load_NtGdiScaleValues"}
+{"/rva":45858,"/size":12,"/vaddr":6442496802,"@id":"__imp_load_RemoveFontResourceWImpl"}

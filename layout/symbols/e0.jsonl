@@ -1,0 +1,13 @@
+{"/rva":27808,"/size":0,"/vaddr":6442478752,"@id":"#ordinal1000"}
+{"/rva":29984,"/size":0,"/vaddr":6442480928,"@id":"D3DKMTOpenAdapterFromLuid"}
+{"/rva":39664,"/size":6,"/vaddr":6442490608,"@id":"GdiGetDevmodeForPage"}
+{"/rva":23912,"/size":0,"/vaddr":6442474856,"@id":"IsCreateBitmapIndirectPresent"}
+{"/rva":23712,"/size":6,"/vaddr":6442474656,"@id":"SetBrushOrgEx"}
+{"/rva":70620,"/size":0,"/vaddr":6442521564,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_1_dll"}
+{"/rva":152152,"/size":0,"/vaddr":6442603096,"@id":"__imp_GetClipBoxImpl"}
+{"/rva":151400,"/size":0,"/vaddr":6442602344,"@id":"__imp_GetViewportExtEx"}
+{"/rva":149984,"/size":0,"/vaddr":6442600928,"@id":"__imp_NtGdiEngTextOut"}
+{"/rva":60168,"/size":0,"/vaddr":6442511112,"@id":"__imp_NtGdiOffsetRgn"}
+{"/rva":59968,"/size":0,"/vaddr":6442510912,"@id":"__imp_NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/rva":43958,"/size":26,"/vaddr":6442494902,"@id":"__imp_load_NtGdiSTROBJ_vEnumStart"}
+{"/rva":65392,"/size":0,"/vaddr":6442516336,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_2_dll"}

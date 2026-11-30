@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":51088,"/size":112,"@id":"#ordinal1008"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29056,"/size":16,"@id":"D3DKMTDestroyKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29744,"/size":16,"@id":"D3DKMTInvalidateCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29776,"/size":16,"@id":"D3DKMTLock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37168,"/size":6,"@id":"EngTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39888,"/size":6,"@id":"GdiGetSpoolMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23424,"/size":6,"@id":"GetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42064,"/size":6,"@id":"GetGlyphOutlineWow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45606,"/size":12,"@id":"__imp_load_CloseFigureImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46302,"/size":12,"@id":"__imp_load_GetTextExtentPoint32A"}

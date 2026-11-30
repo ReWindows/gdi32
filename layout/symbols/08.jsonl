@@ -1,0 +1,11 @@
+{"/rva":4352,"/size":0,"/vaddr":6442455296,"@id":"CreateBrushIndirect"}
+{"/rva":51648,"/size":112,"/vaddr":6442502592,"@id":"EnumMetaFileStub"}
+{"/rva":39536,"/size":6,"/vaddr":6442490480,"@id":"GdiGetBitmapBitsSize"}
+{"/rva":29216,"/size":16,"/vaddr":6442480160,"@id":"NtGdiDdDDIEnumAdapters2"}
+{"/rva":31392,"/size":16,"/vaddr":6442482336,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
+{"/rva":55264,"/size":0,"/vaddr":6442506208,"@id":"ResizePalette"}
+{"/rva":150024,"/size":0,"/vaddr":6442600968,"@id":"__imp_EnumFontFamiliesW"}
+{"/rva":152184,"/size":0,"/vaddr":6442603128,"@id":"__imp_MoveToExImpl"}
+{"/rva":58480,"/size":0,"/vaddr":6442509424,"@id":"__imp_NtGdiDdDDICreateOverlay"}
+{"/rva":148480,"/size":0,"/vaddr":6442599424,"@id":"__imp_SetPaletteEntries"}
+{"/rva":66032,"/size":0,"/vaddr":6442516976,"@id":"__sz_ext_ms_win_gdi_font_l1_1_3_dll"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14640,"/size":128,"@id":"CreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30240,"/size":16,"@id":"D3DKMTOutputDuplGetPointerShapeData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30832,"/size":16,"@id":"D3DKMTSetDisplayPrivateDriverFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34096,"/size":6,"@id":"DdEntry2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35344,"/size":6,"@id":"DdEntry55"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35670,"/size":26,"@id":"__imp_load_DrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42742,"/size":26,"@id":"__imp_load_GetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26091,"/size":12,"@id":"__imp_load_GetTextExtentPoint32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32854,"/size":26,"@id":"__imp_load_NtGdiCreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23878,"/size":26,"@id":"__imp_load_SwapBuffers"}

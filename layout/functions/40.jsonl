@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28400,"/size":16,"@id":"D3DKMTAcquireKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13616,"/size":80,"@id":"SetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38006,"/size":26,"@id":"__imp_load_GdiAddGlsRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41334,"/size":26,"@id":"__imp_load_GetCharWidth32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46494,"/size":18,"@id":"__imp_load_UpdateColors"}

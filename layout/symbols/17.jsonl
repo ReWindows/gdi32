@@ -1,0 +1,9 @@
+{"/rva":30096,"/size":0,"/vaddr":6442481040,"@id":"D3DKMTOpenResource2"}
+{"/rva":35792,"/size":6,"/vaddr":6442486736,"@id":"EndFormPage"}
+{"/rva":37264,"/size":0,"/vaddr":6442488208,"@id":"EngUnlockSurface"}
+{"/rva":58200,"/size":0,"/vaddr":6442509144,"@id":"__imp_FillRgn"}
+{"/rva":151144,"/size":0,"/vaddr":6442602088,"@id":"__imp_GetFontAssocStatus"}
+{"/rva":151216,"/size":0,"/vaddr":6442602160,"@id":"__imp_GetICMProfileW"}
+{"/rva":59424,"/size":0,"/vaddr":6442510368,"@id":"__imp_NtGdiDdDDIRender"}
+{"/rva":33622,"/size":26,"/vaddr":6442484566,"@id":"__imp_load_NtGdiDdCreateFullscreenSprite"}
+{"/rva":148272,"/size":0,"/vaddr":6442599216,"@id":"ext-ms-win-gdi-font-l1-1-1_NULL_THUNK_DATA_DLA"}

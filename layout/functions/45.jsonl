@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32528,"/size":6,"@id":"Chord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29312,"/size":16,"@id":"D3DKMTFreeGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38518,"/size":26,"@id":"__imp_load_GdiCreateLocalEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41942,"/size":26,"@id":"__imp_load_GetFontResourceInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42486,"/size":26,"@id":"__imp_load_NtGdiGetPhysicalMonitorDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43542,"/size":26,"@id":"__imp_load_PolyPolyline"}

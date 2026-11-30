@@ -1,0 +1,9 @@
+{"/rva":34000,"/size":0,"/vaddr":6442484944,"@id":"DdEntry17"}
+{"/rva":8080,"/size":80,"/vaddr":6442459024,"@id":"GdiGetEntry"}
+{"/rva":30288,"/size":16,"/vaddr":6442481232,"@id":"NtGdiDdDDIPinDirectFlipResources"}
+{"/rva":30320,"/size":16,"/vaddr":6442481264,"@id":"NtGdiDdDDIPresent"}
+{"/rva":124135,"/size":0,"/vaddr":6442575079,"@id":"UspFreeMem"}
+{"/rva":150816,"/size":0,"/vaddr":6442601760,"@id":"__imp_GdiReleaseLocalDC"}
+{"/rva":58840,"/size":0,"/vaddr":6442509784,"@id":"__imp_NtDxgkGetProcessList"}
+{"/rva":58320,"/size":0,"/vaddr":6442509264,"@id":"__imp_NtGdiDdDDICheckMonitorPowerState"}
+{"/rva":58000,"/size":0,"/vaddr":6442508944,"@id":"__imp_UnhandledExceptionFilter"}
