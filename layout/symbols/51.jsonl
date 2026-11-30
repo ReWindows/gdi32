@@ -5,7 +5,7 @@
 {"/rva":30640,"/size":16,"/vaddr":6442481584,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
 {"/rva":54864,"/size":16,"/vaddr":6442505808,"@id":"NtGdiGetMonitorID"}
 {"/rva":13984,"/size":64,"/vaddr":6442464928,"@id":"RestoreDC"}
-{"/rva":75168,"/size":0,"/vaddr":6442526112,"@id":"SetViewportExtEx"}
+{"/rva":75200,"/size":0,"/vaddr":6442526144,"@id":"SetViewportExtEx"}
 {"/rva":92652,"/size":0,"/vaddr":6442543596,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_3_dll"}
 {"/rva":80296,"/size":0,"/vaddr":6442531240,"@id":"__guard_check_icall_fptr"}
 {"/rva":197976,"/size":0,"/vaddr":6442648920,"@id":"__imp_ClearBitmapAttributes"}

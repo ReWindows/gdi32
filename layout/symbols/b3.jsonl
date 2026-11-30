@@ -7,7 +7,7 @@
 {"/rva":28688,"/size":16,"/vaddr":6442479632,"@id":"NtGdiDdDDICreateOverlay"}
 {"/rva":36624,"/size":16,"/vaddr":6442487568,"@id":"NtGdiDdSetGammaRamp"}
 {"/rva":59040,"/size":16,"/vaddr":6442509984,"@id":"NtGdiSetFontXform"}
-{"/rva":74192,"/size":0,"/vaddr":6442525136,"@id":"PolyPolygon"}
+{"/rva":74224,"/size":0,"/vaddr":6442525168,"@id":"PolyPolygon"}
 {"/rva":197704,"/size":0,"/vaddr":6442648648,"@id":"__imp_CreateFontA"}
 {"/rva":79608,"/size":0,"/vaddr":6442530552,"@id":"__imp_NtGdiDdDDISetVidPnSourceOwner"}
 {"/rva":198384,"/size":0,"/vaddr":6442649328,"@id":"__imp_NtGdiDdDeleteSurfaceObject"}

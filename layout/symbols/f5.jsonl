@@ -1,6 +1,6 @@
 {"/rva":28624,"/size":0,"/vaddr":6442479568,"@id":"D3DKMTCreateDevice"}
 {"/rva":37632,"/size":0,"/vaddr":6442488576,"@id":"EnableEUDC"}
-{"/rva":71888,"/size":80,"/vaddr":6442522832,"@id":"GdiCommentStub"}
+{"/rva":71920,"/size":80,"/vaddr":6442522864,"@id":"GdiCommentStub"}
 {"/rva":24512,"/size":16,"/vaddr":6442475456,"@id":"GetOutlineTextMetricsW"}
 {"/rva":48960,"/size":16,"/vaddr":6442499904,"@id":"NtGdiAbortDoc"}
 {"/rva":50352,"/size":16,"/vaddr":6442501296,"@id":"NtGdiCreateCompatibleDC"}

@@ -1,4 +1,4 @@
-{"/rva":70016,"/size":0,"/vaddr":6442520960,"@id":"CreateMetaFileA"}
+{"/rva":70048,"/size":0,"/vaddr":6442520992,"@id":"CreateMetaFileA"}
 {"/rva":28752,"/size":16,"/vaddr":6442479696,"@id":"NtGdiDdDDIDestroyAllocation"}
 {"/rva":57984,"/size":16,"/vaddr":6442508928,"@id":"STROBJ_bGetAdvanceWidths"}
 {"/rva":12064,"/size":80,"/vaddr":6442463008,"@id":"SetTextColor"}

@@ -3,7 +3,7 @@
 {"/rva":36336,"/size":16,"/vaddr":6442487280,"@id":"NtGdiDdReenableDirectDrawObject"}
 {"/rva":38784,"/size":16,"/vaddr":6442489728,"@id":"NtGdiEngEraseSurface"}
 {"/rva":61488,"/size":16,"/vaddr":6442512432,"@id":"RemoveFontResourceExW"}
-{"/rva":75760,"/size":0,"/vaddr":6442526704,"@id":"UnrealizeObject"}
+{"/rva":75792,"/size":0,"/vaddr":6442526736,"@id":"UnrealizeObject"}
 {"/rva":197152,"/size":0,"/vaddr":6442648096,"@id":"__imp_CreateDIBitmap"}
 {"/rva":200568,"/size":0,"/vaddr":6442651512,"@id":"__imp_GetTextMetricsAImpl"}
 {"/rva":200640,"/size":0,"/vaddr":6442651584,"@id":"__imp_MaskBlt"}

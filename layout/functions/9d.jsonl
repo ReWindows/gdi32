@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33744,"/size":16,"@id":"CreateFontIndirectWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28368,"/size":16,"@id":"D3DKMTCacheHybridQueryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72064,"/size":80,"@id":"GetCurrentPositionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72096,"/size":80,"@id":"GetCurrentPositionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46608,"/size":16,"@id":"GetEnhMetaFileDescriptionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54000,"/size":16,"@id":"NtGdiGetDIBitsInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57840,"/size":16,"@id":"NtGdiRoundRect"}

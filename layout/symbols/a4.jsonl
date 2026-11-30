@@ -1,6 +1,6 @@
 {"/rva":31968,"/size":16,"/vaddr":6442482912,"@id":"AddFontResourceWImpl"}
 {"/rva":29792,"/size":0,"/vaddr":6442480736,"@id":"D3DKMTPinDirectFlipResources"}
-{"/rva":70864,"/size":64,"/vaddr":6442521808,"@id":"EndPage"}
+{"/rva":70896,"/size":64,"/vaddr":6442521840,"@id":"EndPage"}
 {"/rva":41424,"/size":16,"/vaddr":6442492368,"@id":"GdiAddGlsBounds"}
 {"/rva":14832,"/size":0,"/vaddr":6442465776,"@id":"LPtoDP"}
 {"/rva":50928,"/size":16,"/vaddr":6442501872,"@id":"NtGdiCreateSessionMappedDIBSection"}
@@ -8,7 +8,7 @@
 {"/rva":31376,"/size":16,"/vaddr":6442482320,"@id":"NtGdiOpenDCW"}
 {"/rva":59952,"/size":16,"/vaddr":6442510896,"@id":"NtGdiStrokeAndFillPath"}
 {"/rva":22304,"/size":16,"/vaddr":6442473248,"@id":"SetDIBColorTable"}
-{"/rva":75168,"/size":96,"/vaddr":6442526112,"@id":"SetViewportExtExStub"}
+{"/rva":75200,"/size":96,"/vaddr":6442526144,"@id":"SetViewportExtExStub"}
 {"/rva":198776,"/size":0,"/vaddr":6442649720,"@id":"__imp_DwmCreatedBitmapRemotingOutput"}
 {"/rva":199952,"/size":0,"/vaddr":6442650896,"@id":"__imp_GdiPlayPrivatePageEMF"}
 {"/rva":200280,"/size":0,"/vaddr":6442651224,"@id":"__imp_GetEUDCTimeStampExW"}

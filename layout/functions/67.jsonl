@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28352,"/size":16,"@id":"D3DKMTAdjustFullscreenGamma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29888,"/size":16,"@id":"D3DKMTQueryAdapterInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72144,"/size":64,"@id":"GetEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72176,"/size":64,"@id":"GetEnhMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51072,"/size":16,"@id":"NtGdiDeleteColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61392,"/size":16,"@id":"RectangleImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45040,"/size":32,"@id":"__imp_load_GdiSetBatchLimit"}

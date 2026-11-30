@@ -1,6 +1,6 @@
 {"/rva":29696,"/size":0,"/vaddr":6442480640,"@id":"D3DKMTOpenSynchronizationObject"}
 {"/rva":30000,"/size":0,"/vaddr":6442480944,"@id":"D3DKMTQueryResourceInfoFromNtHandle"}
-{"/rva":71744,"/size":32,"/vaddr":6442522688,"@id":"FillRgnStub"}
+{"/rva":71776,"/size":32,"/vaddr":6442522720,"@id":"FillRgnStub"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsPolylineToImplPresent"}
 {"/rva":32448,"/size":16,"/vaddr":6442483392,"@id":"NtGdiCLIPOBJ_bEnum"}
 {"/rva":36384,"/size":16,"/vaddr":6442487328,"@id":"NtGdiDdReleaseDC"}

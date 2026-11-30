@@ -2,9 +2,9 @@
 {"/rva":39360,"/size":16,"/vaddr":6442490304,"@id":"EngMultiByteToUnicodeN"}
 {"/rva":41952,"/size":16,"/vaddr":6442492896,"@id":"GdiConvertFont"}
 {"/rva":4192,"/size":0,"/vaddr":6442455136,"@id":"GetBitmapBits"}
-{"/rva":73280,"/size":0,"/vaddr":6442524224,"@id":"GetTextExtentPointA"}
+{"/rva":73312,"/size":0,"/vaddr":6442524256,"@id":"GetTextExtentPointA"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsGetTextMetricsAImplPresent"}
-{"/rva":22556,"/size":84,"/vaddr":6442473500,"@id":"IsStretchBltPresent"}
+{"/rva":22640,"/size":96,"/vaddr":6442473584,"@id":"IsStretchBltPresent"}
 {"/rva":49680,"/size":16,"/vaddr":6442500624,"@id":"NtGdiChangeGhostFont"}
 {"/rva":30560,"/size":16,"/vaddr":6442481504,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu2"}
 {"/rva":51600,"/size":16,"/vaddr":6442502544,"@id":"NtGdiDvpDestroyVideoPort"}

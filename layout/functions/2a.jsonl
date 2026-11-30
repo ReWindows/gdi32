@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39696,"/size":16,"@id":"EngStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40512,"/size":16,"@id":"ExtEscapeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71776,"/size":112,"@id":"FrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71808,"/size":112,"@id":"FrameRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47664,"/size":16,"@id":"GetPhysicalMonitorDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31344,"/size":16,"@id":"NtGdiInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59568,"/size":16,"@id":"NtGdiSetSystemPaletteUse"}

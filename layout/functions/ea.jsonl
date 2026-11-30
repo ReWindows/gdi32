@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69488,"/size":64,"@id":"CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69520,"/size":64,"@id":"CreateBitmapIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28512,"/size":16,"@id":"D3DKMTCheckVidPnExclusiveOwnership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37584,"/size":16,"@id":"DwmGetDirtyRgnImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37824,"/size":16,"@id":"EndPageImpl"}

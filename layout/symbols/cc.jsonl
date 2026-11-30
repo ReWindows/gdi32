@@ -1,4 +1,4 @@
-{"/rva":71680,"/size":64,"/vaddr":6442522624,"@id":"FillPath"}
+{"/rva":71712,"/size":64,"/vaddr":6442522656,"@id":"FillPath"}
 {"/rva":29200,"/size":16,"/vaddr":6442480144,"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData"}
 {"/rva":57504,"/size":16,"/vaddr":6442508448,"@id":"NtGdiRectangle"}
 {"/rva":14928,"/size":32,"/vaddr":6442465872,"@id":"SelectClipRgn"}

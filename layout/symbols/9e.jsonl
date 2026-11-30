@@ -1,5 +1,5 @@
 {"/rva":68976,"/size":96,"/vaddr":6442519920,"@id":"AnimatePaletteStub"}
-{"/rva":71104,"/size":0,"/vaddr":6442522048,"@id":"EnumFontFamiliesA"}
+{"/rva":71136,"/size":0,"/vaddr":6442522080,"@id":"EnumFontFamiliesA"}
 {"/rva":34368,"/size":16,"/vaddr":6442485312,"@id":"NtGdiDDCCISetVCPFeature"}
 {"/rva":29216,"/size":16,"/vaddr":6442480160,"@id":"NtGdiDdDDIGetRuntimeData"}
 {"/rva":30224,"/size":16,"/vaddr":6442481168,"@id":"NtGdiDdDDISetContextSchedulingPriority"}

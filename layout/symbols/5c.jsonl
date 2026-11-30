@@ -5,7 +5,7 @@
 {"/rva":30304,"/size":16,"/vaddr":6442481248,"@id":"NtGdiDdDDISetGammaRamp"}
 {"/rva":51552,"/size":16,"/vaddr":6442502496,"@id":"NtGdiDvpCreateVideoPort"}
 {"/rva":58848,"/size":16,"/vaddr":6442509792,"@id":"NtGdiSetColorSpace"}
-{"/rva":73552,"/size":0,"/vaddr":6442524496,"@id":"Pie"}
+{"/rva":73584,"/size":0,"/vaddr":6442524528,"@id":"Pie"}
 {"/rva":197360,"/size":0,"/vaddr":6442648304,"@id":"__imp_GetTextMetricsW"}
 {"/rva":200792,"/size":0,"/vaddr":6442651736,"@id":"__imp_NtGdiCancelDC"}
 {"/rva":200808,"/size":0,"/vaddr":6442651752,"@id":"__imp_NtGdiCheckBitmapBits"}

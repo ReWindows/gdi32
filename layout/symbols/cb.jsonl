@@ -1,7 +1,7 @@
 {"/rva":30288,"/size":0,"/vaddr":6442481232,"@id":"D3DKMTSetFSEBlock"}
 {"/rva":34464,"/size":0,"/vaddr":6442485408,"@id":"DdDestroyFullscreenSprite"}
 {"/rva":27376,"/size":16,"/vaddr":6442478320,"@id":"DwmGetSurfaceData"}
-{"/rva":70688,"/size":0,"/vaddr":6442521632,"@id":"Ellipse"}
+{"/rva":70720,"/size":0,"/vaddr":6442521664,"@id":"Ellipse"}
 {"/rva":38496,"/size":16,"/vaddr":6442489440,"@id":"EngCreateSemaphore"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsCreatePolyPolygonRgnPresent"}
 {"/rva":25052,"/size":0,"/vaddr":6442475996,"@id":"IsEnumFontFamiliesAPresent"}

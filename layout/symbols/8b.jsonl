@@ -3,7 +3,7 @@
 {"/rva":20544,"/size":0,"/vaddr":6442471488,"@id":"IsRealizePalettePresent"}
 {"/rva":39840,"/size":16,"/vaddr":6442490784,"@id":"NtGdiEngStrokePath"}
 {"/rva":41040,"/size":16,"/vaddr":6442491984,"@id":"NtGdiFONTOBJ_pxoGetXform"}
-{"/rva":74880,"/size":0,"/vaddr":6442525824,"@id":"SetMetaFileBitsEx"}
+{"/rva":74912,"/size":0,"/vaddr":6442525856,"@id":"SetMetaFileBitsEx"}
 {"/rva":199440,"/size":0,"/vaddr":6442650384,"@id":"__imp_GdiArtificialDecrementDriver"}
 {"/rva":199888,"/size":0,"/vaddr":6442650832,"@id":"__imp_GdiIsPlayMetafileDC"}
 {"/rva":79512,"/size":0,"/vaddr":6442530456,"@id":"__imp_NtGdiDdDDISetDisplayMode"}

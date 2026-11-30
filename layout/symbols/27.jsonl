@@ -1,7 +1,7 @@
 {"/rva":4464,"/size":160,"/vaddr":6442455408,"@id":"ExtTextOutA"}
 {"/rva":49152,"/size":16,"/vaddr":6442500096,"@id":"NtGdiAddFontResourceW"}
 {"/rva":30208,"/size":16,"/vaddr":6442481152,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
-{"/rva":74192,"/size":112,"/vaddr":6442525136,"@id":"PolyPolygonStub"}
+{"/rva":74224,"/size":112,"/vaddr":6442525168,"@id":"PolyPolygonStub"}
 {"/rva":196992,"/size":0,"/vaddr":6442647936,"@id":"__imp_CreateCompatibleBitmap"}
 {"/rva":201456,"/size":0,"/vaddr":6442652400,"@id":"__imp_NtGdiGetCharWidthW"}
 {"/rva":201792,"/size":0,"/vaddr":6442652736,"@id":"__imp_NtGdiGetTextFaceW"}

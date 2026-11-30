@@ -6,7 +6,7 @@
 {"/rva":154685,"/size":0,"/vaddr":6442605629,"@id":"LpkGetTextExtentExPoint"}
 {"/rva":171997,"/size":0,"/vaddr":6442622941,"@id":"ScriptRecordDigitSubstitution"}
 {"/rva":79824,"/size":0,"/vaddr":6442530768,"@id":"__imp_GdiDllInitialize"}
-{"/rva":203192,"/size":0,"/vaddr":6442654136,"@id":"__imp_GetEnhMetaFileBits"}
+{"/rva":203272,"/size":0,"/vaddr":6442654216,"@id":"__imp_GetEnhMetaFileBits"}
 {"/rva":200680,"/size":0,"/vaddr":6442651624,"@id":"__imp_NtGdiAbortDoc"}
 {"/rva":79592,"/size":0,"/vaddr":6442530536,"@id":"__imp_NtGdiDdDDISetSyncRefreshCountWaitTarget"}
 {"/rva":201584,"/size":0,"/vaddr":6442652528,"@id":"__imp_NtGdiGetFontData"}

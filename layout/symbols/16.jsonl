@@ -1,6 +1,6 @@
 {"/rva":38208,"/size":0,"/vaddr":6442489152,"@id":"EngCopyBits"}
 {"/rva":41808,"/size":16,"/vaddr":6442492752,"@id":"GdiConvertBrush"}
-{"/rva":73472,"/size":80,"/vaddr":6442524416,"@id":"InvertRgnStub"}
+{"/rva":73504,"/size":80,"/vaddr":6442524448,"@id":"InvertRgnStub"}
 {"/rva":35088,"/size":16,"/vaddr":6442486032,"@id":"NtGdiD3dContextDestroy"}
 {"/rva":30448,"/size":16,"/vaddr":6442481392,"@id":"NtGdiDdDDISetVidPnSourceOwner1"}
 {"/rva":39888,"/size":16,"/vaddr":6442490832,"@id":"NtGdiEngTextOut"}

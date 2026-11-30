@@ -1,6 +1,6 @@
 {"/rva":28896,"/size":0,"/vaddr":6442479840,"@id":"D3DKMTDestroySynchronizationObject"}
 {"/rva":29616,"/size":0,"/vaddr":6442480560,"@id":"D3DKMTOpenResourceFromNtHandle"}
-{"/rva":70576,"/size":112,"/vaddr":6442521520,"@id":"DwmGetDirtyRgn"}
+{"/rva":70608,"/size":112,"/vaddr":6442521552,"@id":"DwmGetDirtyRgn"}
 {"/rva":42384,"/size":16,"/vaddr":6442493328,"@id":"GdiDescribePixelFormat"}
 {"/rva":48720,"/size":16,"/vaddr":6442499664,"@id":"MaskBlt"}
 {"/rva":29632,"/size":16,"/vaddr":6442480576,"@id":"NtGdiDdDDIOpenSwapChain"}

@@ -4,7 +4,7 @@
 {"/rva":29680,"/size":16,"/vaddr":6442480624,"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName"}
 {"/rva":54624,"/size":16,"/vaddr":6442505568,"@id":"NtGdiGetGlyphIndicesWInternal"}
 {"/rva":17552,"/size":0,"/vaddr":6442468496,"@id":"SetBitmapBits"}
-{"/rva":75360,"/size":80,"/vaddr":6442526304,"@id":"StartDocAStub"}
+{"/rva":75392,"/size":80,"/vaddr":6442526336,"@id":"StartDocAStub"}
 {"/rva":92780,"/size":0,"/vaddr":6442543724,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_metafile_l1_1_2_dll"}
 {"/rva":200376,"/size":0,"/vaddr":6442651320,"@id":"__imp_GetICMProfileA"}
 {"/rva":196744,"/size":0,"/vaddr":6442647688,"@id":"__imp_GetObjectType"}

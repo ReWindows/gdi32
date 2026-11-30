@@ -2,7 +2,7 @@
 {"/rva":15104,"/size":128,"/vaddr":6442466048,"@id":"CreateDIBitmapStub"}
 {"/rva":45552,"/size":16,"/vaddr":6442496496,"@id":"GetBitmapDimensionEx"}
 {"/rva":43536,"/size":16,"/vaddr":6442494480,"@id":"GetCodePage"}
-{"/rva":72064,"/size":80,"/vaddr":6442523008,"@id":"GetCurrentPositionExStub"}
+{"/rva":72096,"/size":80,"/vaddr":6442523040,"@id":"GetCurrentPositionExStub"}
 {"/rva":50832,"/size":16,"/vaddr":6442501776,"@id":"NtGdiCreateRoundRectRgn"}
 {"/rva":28512,"/size":16,"/vaddr":6442479456,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}
 {"/rva":30000,"/size":16,"/vaddr":6442480944,"@id":"NtGdiDdDDIQueryResourceInfoFromNtHandle"}

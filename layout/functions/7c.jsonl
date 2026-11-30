@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36432,"/size":16,"@id":"DdEntry45"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25984,"/size":16,"@id":"GetEnhMetaFilePaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15984,"/size":96,"@id":"LpkpInitializeEditControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74400,"/size":64,"@id":"RemoveFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26576,"/size":32,"@id":"__imp_load_CloseEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74432,"/size":64,"@id":"RemoveFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26320,"/size":32,"@id":"__imp_load_CloseEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21840,"/size":32,"@id":"__imp_load_GetDIBColorTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35104,"/size":32,"@id":"__imp_load_NtGdiDdDeleteDirectDrawObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51328,"/size":32,"@id":"__imp_load_NtGdiDrawStream"}

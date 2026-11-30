@@ -1,6 +1,6 @@
 {"/rva":34176,"/size":0,"/vaddr":6442485120,"@id":"DDCCIGetCapabilitiesStringLength"}
 {"/rva":27424,"/size":16,"/vaddr":6442478368,"@id":"DwmHLSurfCloseCompositorRef"}
-{"/rva":72288,"/size":80,"/vaddr":6442523232,"@id":"GetEnhMetaFileDescriptionAStub"}
+{"/rva":72320,"/size":80,"/vaddr":6442523264,"@id":"GetEnhMetaFileDescriptionAStub"}
 {"/rva":47376,"/size":16,"/vaddr":6442498320,"@id":"GetMetaFileW"}
 {"/rva":49728,"/size":16,"/vaddr":6442500672,"@id":"NtGdiCheckBitmapBits"}
 {"/rva":29152,"/size":16,"/vaddr":6442480096,"@id":"NtGdiDdDDIGetPresentHistory"}

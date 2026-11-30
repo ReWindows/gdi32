@@ -3,8 +3,8 @@
 {"/rva":36720,"/size":0,"/vaddr":6442487664,"@id":"DdEntry50"}
 {"/rva":45072,"/size":16,"/vaddr":6442496016,"@id":"GdiSetBatchLimit"}
 {"/rva":46512,"/size":16,"/vaddr":6442497456,"@id":"GetEUDCTimeStamp"}
-{"/rva":72688,"/size":0,"/vaddr":6442523632,"@id":"GetNearestPaletteIndex"}
-{"/rva":72752,"/size":80,"/vaddr":6442523696,"@id":"GetOutlineTextMetricsAStub"}
+{"/rva":72720,"/size":0,"/vaddr":6442523664,"@id":"GetNearestPaletteIndex"}
+{"/rva":72784,"/size":80,"/vaddr":6442523728,"@id":"GetOutlineTextMetricsAStub"}
 {"/rva":18288,"/size":0,"/vaddr":6442469232,"@id":"GetSystemPaletteEntries"}
 {"/rva":26224,"/size":0,"/vaddr":6442477168,"@id":"IsCloseMetaFilePresent"}
 {"/rva":28544,"/size":16,"/vaddr":6442479488,"@id":"NtGdiDdDDIConfigureSharedResource"}

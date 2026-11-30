@@ -6,7 +6,7 @@
 {"/rva":29616,"/size":16,"/vaddr":6442480560,"@id":"NtGdiDdDDIOpenResourceFromNtHandle"}
 {"/rva":30656,"/size":16,"/vaddr":6442481600,"@id":"NtGdiDdDDIUpdateAllocationProperty"}
 {"/rva":52944,"/size":16,"/vaddr":6442503888,"@id":"NtGdiExtTextOutW"}
-{"/rva":75040,"/size":0,"/vaddr":6442525984,"@id":"SetPaletteEntries"}
+{"/rva":75072,"/size":0,"/vaddr":6442526016,"@id":"SetPaletteEntries"}
 {"/rva":13856,"/size":0,"/vaddr":6442464800,"@id":"SetWindowOrgEx"}
 {"/rva":196800,"/size":0,"/vaddr":6442647744,"@id":"__imp_GdiFlush"}
 {"/rva":198320,"/size":0,"/vaddr":6442649264,"@id":"__imp_NtGdiDdColorControl"}

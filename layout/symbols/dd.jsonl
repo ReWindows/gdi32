@@ -4,7 +4,7 @@
 {"/rva":30368,"/size":0,"/vaddr":6442481312,"@id":"D3DKMTSetStablePowerState"}
 {"/rva":28464,"/size":16,"/vaddr":6442479408,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
 {"/rva":56784,"/size":16,"/vaddr":6442507728,"@id":"PATHOBJ_bEnum"}
-{"/rva":74304,"/size":96,"/vaddr":6442525248,"@id":"PolylineTo"}
+{"/rva":74336,"/size":96,"/vaddr":6442525280,"@id":"PolylineTo"}
 {"/rva":61728,"/size":16,"/vaddr":6442512672,"@id":"RestoreDCImpl"}
 {"/rva":200112,"/size":0,"/vaddr":6442651056,"@id":"__imp_GetBitmapDimensionEx"}
 {"/rva":79184,"/size":0,"/vaddr":6442530128,"@id":"__imp_NtGdiDdDDIOpenNtHandleFromName"}

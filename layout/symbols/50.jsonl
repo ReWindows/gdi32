@@ -9,5 +9,5 @@
 {"/rva":201984,"/size":0,"/vaddr":6442652928,"@id":"__imp_NtGdiPATHOBJ_bEnum"}
 {"/rva":202208,"/size":0,"/vaddr":6442653152,"@id":"__imp_NtGdiSaveDC"}
 {"/rva":196856,"/size":0,"/vaddr":6442647800,"@id":"__imp_SetDIBits"}
-{"/rva":203272,"/size":0,"/vaddr":6442654216,"@id":"__imp_SetMetaFileBitsEx"}
+{"/rva":203192,"/size":0,"/vaddr":6442654136,"@id":"__imp_SetMetaFileBitsEx"}
 {"/rva":46240,"/size":32,"/vaddr":6442497184,"@id":"__imp_load_GetColorAdjustment"}

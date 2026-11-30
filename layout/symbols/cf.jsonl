@@ -5,7 +5,7 @@
 {"/rva":201528,"/size":0,"/vaddr":6442652472,"@id":"__imp_NtGdiGetDeviceGammaRamp"}
 {"/rva":202664,"/size":0,"/vaddr":6442653608,"@id":"__imp_PlayEnhMetaFileRecord"}
 {"/rva":197784,"/size":0,"/vaddr":6442648728,"@id":"__imp_SetROP2"}
-{"/rva":26320,"/size":32,"/vaddr":6442477264,"@id":"__imp_load_CloseMetaFile"}
+{"/rva":26352,"/size":32,"/vaddr":6442477296,"@id":"__imp_load_CloseMetaFile"}
 {"/rva":41968,"/size":32,"/vaddr":6442492912,"@id":"__imp_load_GdiConvertMetaFilePict"}
 {"/rva":51952,"/size":32,"/vaddr":6442502896,"@id":"__imp_load_NtGdiDvpGetVideoPortOutputFormats"}
 {"/rva":61696,"/size":32,"/vaddr":6442512640,"@id":"__imp_load_RestoreDCImpl"}

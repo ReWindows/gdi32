@@ -1,4 +1,4 @@
-{"/rva":69424,"/size":64,"/vaddr":6442520368,"@id":"CloseMetaFileStub"}
+{"/rva":69456,"/size":64,"/vaddr":6442520400,"@id":"CloseMetaFileStub"}
 {"/rva":13584,"/size":0,"/vaddr":6442464528,"@id":"CreateCompatibleDC"}
 {"/rva":28592,"/size":0,"/vaddr":6442479536,"@id":"D3DKMTCreateContextVirtual"}
 {"/rva":34752,"/size":0,"/vaddr":6442485696,"@id":"DdEntry13"}

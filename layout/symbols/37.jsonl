@@ -1,5 +1,5 @@
 {"/rva":33072,"/size":16,"/vaddr":6442484016,"@id":"CopyEnhMetaFileW"}
-{"/rva":70256,"/size":96,"/vaddr":6442521200,"@id":"CreateScalableFontResourceW"}
+{"/rva":70288,"/size":96,"/vaddr":6442521232,"@id":"CreateScalableFontResourceW"}
 {"/rva":31056,"/size":16,"/vaddr":6442482000,"@id":"IcmDeleteLocalDC"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsGetTextExtentPointAPresent"}
 {"/rva":29696,"/size":16,"/vaddr":6442480640,"@id":"NtGdiDdDDIOpenSynchronizationObject"}

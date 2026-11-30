@@ -1,5 +1,5 @@
 {"/rva":36576,"/size":0,"/vaddr":6442487520,"@id":"DdEntry48"}
-{"/rva":71888,"/size":0,"/vaddr":6442522832,"@id":"GdiComment"}
+{"/rva":71920,"/size":0,"/vaddr":6442522864,"@id":"GdiComment"}
 {"/rva":30096,"/size":16,"/vaddr":6442481040,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
 {"/rva":30592,"/size":16,"/vaddr":6442481536,"@id":"NtGdiDdDDITrimProcessCommitment"}
 {"/rva":61680,"/size":16,"/vaddr":6442512624,"@id":"ResetDCWImpl"}

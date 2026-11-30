@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38880,"/size":16,"@id":"EngFindResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71216,"/size":112,"@id":"EnumFontFamiliesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71248,"/size":112,"@id":"EnumFontFamiliesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24032,"/size":16,"@id":"EnumFontsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46416,"/size":16,"@id":"GetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25136,"/size":96,"@id":"IsGetTextAlignPresent"}

@@ -1,6 +1,6 @@
 {"/rva":28352,"/size":0,"/vaddr":6442479296,"@id":"D3DKMTAdjustFullscreenGamma"}
 {"/rva":29888,"/size":0,"/vaddr":6442480832,"@id":"D3DKMTQueryAdapterInfo"}
-{"/rva":72144,"/size":0,"/vaddr":6442523088,"@id":"GetEnhMetaFileA"}
+{"/rva":72176,"/size":0,"/vaddr":6442523120,"@id":"GetEnhMetaFileA"}
 {"/rva":51072,"/size":16,"/vaddr":6442502016,"@id":"NtGdiDeleteColorSpace"}
 {"/rva":61392,"/size":16,"/vaddr":6442512336,"@id":"RectangleImpl"}
 {"/rva":172508,"/size":0,"/vaddr":6442623452,"@id":"ScriptStringGetOrder"}

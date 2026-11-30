@@ -1,4 +1,4 @@
-{"/rva":69488,"/size":0,"/vaddr":6442520432,"@id":"CreateBitmapIndirect"}
+{"/rva":69520,"/size":0,"/vaddr":6442520464,"@id":"CreateBitmapIndirect"}
 {"/rva":28512,"/size":0,"/vaddr":6442479456,"@id":"D3DKMTCheckVidPnExclusiveOwnership"}
 {"/rva":37584,"/size":16,"/vaddr":6442488528,"@id":"DwmGetDirtyRgnImpl"}
 {"/rva":37824,"/size":16,"/vaddr":6442488768,"@id":"EndPageImpl"}

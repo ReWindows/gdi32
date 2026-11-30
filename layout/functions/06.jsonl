@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69296,"/size":64,"@id":"CloseEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69296,"/size":96,"@id":"CloseEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34368,"/size":16,"@id":"DDCCISetVCPFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44544,"/size":16,"@id":"GdiPlayPageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44832,"/size":16,"@id":"GdiQueryTable"}

@@ -4,7 +4,7 @@
 {"/rva":20128,"/size":16,"/vaddr":6442471072,"@id":"GetDCBrushColor"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsEscapeImplPresent"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsFillPathImplPresent"}
-{"/rva":73888,"/size":96,"/vaddr":6442524832,"@id":"PolyBezierStub"}
+{"/rva":73920,"/size":96,"/vaddr":6442524864,"@id":"PolyBezierStub"}
 {"/rva":197456,"/size":0,"/vaddr":6442648400,"@id":"__imp_EnumFontsW"}
 {"/rva":200608,"/size":0,"/vaddr":6442651552,"@id":"__imp_IsValidEnhMetaRecord"}
 {"/rva":79504,"/size":0,"/vaddr":6442530448,"@id":"__imp_NtGdiDdDDISetContextSchedulingPriority"}

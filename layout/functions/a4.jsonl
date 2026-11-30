@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31968,"/size":16,"@id":"AddFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29792,"/size":16,"@id":"D3DKMTPinDirectFlipResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70864,"/size":64,"@id":"EndPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70896,"/size":64,"@id":"EndPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41424,"/size":16,"@id":"GdiAddGlsBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14832,"/size":96,"@id":"LPtoDP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50928,"/size":16,"@id":"NtGdiCreateSessionMappedDIBSection"}

@@ -1,8 +1,8 @@
-{"/rva":69360,"/size":64,"/vaddr":6442520304,"@id":"CloseFigure"}
+{"/rva":69392,"/size":64,"/vaddr":6442520336,"@id":"CloseFigure"}
 {"/rva":30272,"/size":0,"/vaddr":6442481216,"@id":"D3DKMTSetDodIndirectSwapchain"}
 {"/rva":37920,"/size":16,"/vaddr":6442488864,"@id":"EngAcquireSemaphore"}
 {"/rva":43872,"/size":16,"/vaddr":6442494816,"@id":"GdiGetPageHandle"}
-{"/rva":22556,"/size":0,"/vaddr":6442473500,"@id":"IsCreatePatternBrushPresent"}
+{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"IsCreatePatternBrushPresent"}
 {"/rva":172078,"/size":0,"/vaddr":6442623022,"@id":"ScriptShape"}
 {"/rva":189920,"/size":0,"/vaddr":6442640864,"@id":"__hmod__ext_ms_win_gdi_dc_create_l1_1_1_dll"}
 {"/rva":199624,"/size":0,"/vaddr":6442650568,"@id":"__imp_GdiEntry10"}

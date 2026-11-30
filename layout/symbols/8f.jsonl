@@ -5,7 +5,7 @@
 {"/rva":42720,"/size":16,"/vaddr":6442493664,"@id":"GdiEntry12"}
 {"/rva":12576,"/size":0,"/vaddr":6442463520,"@id":"GetStockObject"}
 {"/rva":47952,"/size":16,"/vaddr":6442498896,"@id":"GetStringBitmapA"}
-{"/rva":73168,"/size":0,"/vaddr":6442524112,"@id":"GetTextExtentPoint32A"}
+{"/rva":73200,"/size":0,"/vaddr":6442524144,"@id":"GetTextExtentPoint32A"}
 {"/rva":49920,"/size":16,"/vaddr":6442500864,"@id":"NtGdiColorCorrectPalette"}
 {"/rva":61008,"/size":16,"/vaddr":6442511952,"@id":"PolyDrawImpl"}
 {"/rva":196872,"/size":0,"/vaddr":6442647816,"@id":"__imp_GetWorldTransform"}

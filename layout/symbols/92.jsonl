@@ -1,7 +1,7 @@
 {"/rva":30096,"/size":0,"/vaddr":6442481040,"@id":"D3DKMTReleaseKeyedMutex"}
 {"/rva":34560,"/size":0,"/vaddr":6442485504,"@id":"DdEntry1"}
 {"/rva":22016,"/size":16,"/vaddr":6442472960,"@id":"GetWindowOrgEx"}
-{"/rva":73472,"/size":0,"/vaddr":6442524416,"@id":"InvertRgn"}
+{"/rva":73504,"/size":0,"/vaddr":6442524448,"@id":"InvertRgn"}
 {"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsDwmGetDirtyRgnImplPresent"}
 {"/rva":197712,"/size":0,"/vaddr":6442648656,"@id":"__imp_CreateEllipticRgnIndirect"}
 {"/rva":198288,"/size":0,"/vaddr":6442649232,"@id":"__imp_NtGdiDdBeginMoCompFrame"}

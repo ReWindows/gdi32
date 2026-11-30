@@ -1,7 +1,7 @@
 {"/rva":44064,"/size":16,"/vaddr":6442495008,"@id":"GdiInitializeLanguagePack"}
-{"/rva":72528,"/size":0,"/vaddr":6442523472,"@id":"GetKerningPairs"}
-{"/rva":72960,"/size":0,"/vaddr":6442523904,"@id":"GetTextCharacterExtra"}
-{"/rva":73392,"/size":80,"/vaddr":6442524336,"@id":"GetTextFaceAStub"}
+{"/rva":72560,"/size":0,"/vaddr":6442523504,"@id":"GetKerningPairs"}
+{"/rva":72992,"/size":0,"/vaddr":6442523936,"@id":"GetTextCharacterExtra"}
+{"/rva":73424,"/size":80,"/vaddr":6442524368,"@id":"GetTextFaceAStub"}
 {"/rva":51984,"/size":16,"/vaddr":6442502928,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
 {"/rva":53904,"/size":16,"/vaddr":6442504848,"@id":"NtGdiGetDCPoint"}
 {"/rva":48000,"/size":16,"/vaddr":6442498944,"@id":"NtGdiGetStringBitmapW"}

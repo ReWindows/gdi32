@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22064,"/size":16,"@id":"GetWorldTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50784,"/size":16,"@id":"NtGdiCreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57456,"/size":16,"@id":"NtGdiRectVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73888,"/size":96,"@id":"PolyBezier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74944,"/size":96,"@id":"SetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73920,"/size":96,"@id":"PolyBezier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74976,"/size":96,"@id":"SetMiterLimit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44176,"/size":32,"@id":"__imp_load_GdiIsPlayMetafileDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52096,"/size":32,"@id":"__imp_load_NtGdiDvpUpdateVideoPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56032,"/size":32,"@id":"__imp_load_NtGdiHfontCreate"}

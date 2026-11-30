@@ -7,8 +7,8 @@
 {"/rva":29392,"/size":16,"/vaddr":6442480336,"@id":"NtGdiDdDDINetDispGetNextChunkInfo"}
 {"/rva":29504,"/size":16,"/vaddr":6442480448,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
 {"/rva":57456,"/size":16,"/vaddr":6442508400,"@id":"NtGdiRectVisible"}
-{"/rva":73888,"/size":0,"/vaddr":6442524832,"@id":"PolyBezier"}
-{"/rva":74944,"/size":96,"/vaddr":6442525888,"@id":"SetMiterLimit"}
+{"/rva":73920,"/size":0,"/vaddr":6442524864,"@id":"PolyBezier"}
+{"/rva":74976,"/size":96,"/vaddr":6442525920,"@id":"SetMiterLimit"}
 {"/rva":190032,"/size":0,"/vaddr":6442640976,"@id":"__hmod__ext_ms_win_gdi_wcs_l1_1_0_dll"}
 {"/rva":78904,"/size":0,"/vaddr":6442529848,"@id":"__imp_NtGdiDdDDIGetCachedHybridQueryValue"}
 {"/rva":79328,"/size":0,"/vaddr":6442530272,"@id":"__imp_NtGdiDdDDIPresentMultiPlaneOverlay3"}

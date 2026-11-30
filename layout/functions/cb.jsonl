@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30288,"/size":16,"@id":"D3DKMTSetFSEBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34464,"/size":16,"@id":"DdDestroyFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70688,"/size":112,"@id":"Ellipse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70720,"/size":112,"@id":"Ellipse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38496,"/size":16,"@id":"EngCreateSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52080,"/size":16,"@id":"NtGdiDvpReleaseNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52176,"/size":16,"@id":"NtGdiDvpWaitForVideoPortSync"}

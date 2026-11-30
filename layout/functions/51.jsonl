@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42336,"/size":16,"@id":"GdiDeleteSpoolFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54864,"/size":16,"@id":"NtGdiGetMonitorID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13984,"/size":64,"@id":"RestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75168,"/size":96,"@id":"SetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75200,"/size":96,"@id":"SetViewportExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32608,"/size":32,"@id":"__imp_load_CheckColorsInGamut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27632,"/size":32,"@id":"__imp_load_DwmHLsurfSetUpdatedId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35296,"/size":32,"@id":"__imp_load_NtGdiDdDestroyD3DBuffer"}

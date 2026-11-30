@@ -1,4 +1,4 @@
-{"/rva":70016,"/size":64,"/vaddr":6442520960,"@id":"CreateMetaFileAStub"}
+{"/rva":70048,"/size":64,"/vaddr":6442520992,"@id":"CreateMetaFileAStub"}
 {"/rva":34656,"/size":0,"/vaddr":6442485600,"@id":"DdEntry11"}
 {"/rva":42048,"/size":16,"/vaddr":6442492992,"@id":"GdiConvertPalette"}
 {"/rva":17392,"/size":0,"/vaddr":6442468336,"@id":"GetTextColor"}

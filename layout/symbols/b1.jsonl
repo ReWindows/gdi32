@@ -1,10 +1,10 @@
 {"/rva":11616,"/size":128,"/vaddr":6442462560,"@id":"D3DKMTCreateSynchronizationObject"}
 {"/rva":47280,"/size":16,"/vaddr":6442498224,"@id":"GetLogColorSpaceW"}
-{"/rva":72608,"/size":80,"/vaddr":6442523552,"@id":"GetMetaFileBitsExStub"}
-{"/rva":72896,"/size":0,"/vaddr":6442523840,"@id":"GetRasterizerCaps"}
+{"/rva":72640,"/size":80,"/vaddr":6442523584,"@id":"GetMetaFileBitsExStub"}
+{"/rva":72928,"/size":0,"/vaddr":6442523872,"@id":"GetRasterizerCaps"}
 {"/rva":29008,"/size":16,"/vaddr":6442479952,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
 {"/rva":38640,"/size":16,"/vaddr":6442489584,"@id":"NtGdiEngDeletePath"}
-{"/rva":74816,"/size":64,"/vaddr":6442525760,"@id":"SelectClipPath"}
+{"/rva":74848,"/size":64,"/vaddr":6442525792,"@id":"SelectClipPath"}
 {"/rva":197912,"/size":0,"/vaddr":6442648856,"@id":"__imp_NtGdiBeginGdiRendering"}
 {"/rva":198328,"/size":0,"/vaddr":6442649272,"@id":"__imp_NtGdiDdCreateDirectDrawObject"}
 {"/rva":79688,"/size":0,"/vaddr":6442530632,"@id":"__imp_NtGdiDdDDITrimProcessCommitment"}

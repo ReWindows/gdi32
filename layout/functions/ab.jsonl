@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29856,"/size":16,"@id":"D3DKMTPresentMultiPlaneOverlay2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36384,"/size":16,"@id":"DdEntry44"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70512,"/size":64,"@id":"DeleteMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70544,"/size":64,"@id":"DeleteMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38256,"/size":16,"@id":"EngCreateBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41376,"/size":16,"@id":"GdiAddFontResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24080,"/size":16,"@id":"GetCharABCWidthsW"}

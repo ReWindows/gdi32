@@ -1,7 +1,7 @@
 {"/rva":65280,"/size":16,"/vaddr":6442516224,"@id":"ApiSetQueryApiSetPresence"}
 {"/rva":30576,"/size":16,"/vaddr":6442481520,"@id":"NtGdiDdDDISubmitCommand"}
 {"/rva":53808,"/size":16,"/vaddr":6442504752,"@id":"NtGdiGetDCDword"}
-{"/rva":74672,"/size":144,"/vaddr":6442525616,"@id":"RoundRectStub"}
+{"/rva":74704,"/size":144,"/vaddr":6442525648,"@id":"RoundRectStub"}
 {"/rva":63456,"/size":16,"/vaddr":6442514400,"@id":"StartPageImpl"}
 {"/rva":63696,"/size":16,"/vaddr":6442514640,"@id":"UpdateICMRegKeyA"}
 {"/rva":197120,"/size":0,"/vaddr":6442648064,"@id":"__imp_GetDIBColorTable"}

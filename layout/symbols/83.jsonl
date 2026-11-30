@@ -8,9 +8,9 @@
 {"/rva":171556,"/size":0,"/vaddr":6442622500,"@id":"ScriptItemizeOpenType"}
 {"/rva":62736,"/size":16,"/vaddr":6442513680,"@id":"SetLayoutWidth"}
 {"/rva":31424,"/size":16,"/vaddr":6442482368,"@id":"SetOPMSigningKeyAndSequenceNumbers"}
-{"/rva":75440,"/size":80,"/vaddr":6442526384,"@id":"StartDocW"}
+{"/rva":75472,"/size":80,"/vaddr":6442526416,"@id":"StartDocW"}
 {"/rva":63408,"/size":16,"/vaddr":6442514352,"@id":"StartFormPage"}
-{"/rva":203256,"/size":0,"/vaddr":6442654200,"@id":"__imp_CloseMetaFile"}
+{"/rva":203264,"/size":0,"/vaddr":6442654208,"@id":"__imp_CloseMetaFile"}
 {"/rva":200048,"/size":0,"/vaddr":6442650992,"@id":"__imp_GdiSetServerAttr"}
 {"/rva":202864,"/size":0,"/vaddr":6442653808,"@id":"__imp_SetAbortProc"}
 {"/rva":197760,"/size":0,"/vaddr":6442648704,"@id":"__imp_gdiPlaySpoolStream"}
