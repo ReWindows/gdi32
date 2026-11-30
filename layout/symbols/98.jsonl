@@ -1,5 +1,12 @@
-{"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"GetTextExtentPointA_Stub"}
-{"/rva":52384,"/size":0,"/vaddr":6442503328,"@id":"PtInRegion"}
-{"/rva":99876,"/size":0,"/vaddr":6442550820,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
-{"/rva":63019,"/size":139,"/vaddr":6442513963,"@id":"__imp_load_GetDeviceCaps"}
-{"/rva":60533,"/size":139,"/vaddr":6442511477,"@id":"__imp_load_GetTextExtentExPointI"}
+{"/rva":35200,"/size":0,"/vaddr":6442486144,"@id":"DdEntry12"}
+{"/rva":36960,"/size":12,"/vaddr":6442487904,"@id":"DrawEscape"}
+{"/rva":24992,"/size":16,"/vaddr":6442475936,"@id":"NtGdiDestroyPhysicalMonitor"}
+{"/rva":43168,"/size":12,"/vaddr":6442494112,"@id":"PolyPatBlt"}
+{"/rva":33584,"/size":16,"/vaddr":6442484528,"@id":"PtInRegion"}
+{"/rva":60016,"/size":80,"/vaddr":6442510960,"@id":"SetMetaFileBitsExStub"}
+{"/rva":138968,"/size":0,"/vaddr":6442589912,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":161576,"/size":0,"/vaddr":6442612520,"@id":"__imp_NtGdiD3dValidateTextureStageState"}
+{"/rva":39468,"/size":20,"/vaddr":6442490412,"@id":"__imp_load_GdiGetBatchLimit"}
+{"/rva":30806,"/size":139,"/vaddr":6442481750,"@id":"__imp_load_GetTextExtentExPointI"}
+{"/rva":36492,"/size":20,"/vaddr":6442487436,"@id":"__imp_load_NtGdiD3dDrawPrimitives2"}
+{"/rva":43660,"/size":20,"/vaddr":6442494604,"@id":"__imp_load_SetBitmapAttributes"}

@@ -1,5 +1,11 @@
-{"/rva":71936,"/size":0,"/vaddr":6442522880,"@id":"??_C@_1O@LFMJHFFK@?$AAP?$AAa?$AAt?$AAB?$AAl?$AAt@"}
-{"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"Arc_Stub"}
-{"/rva":34576,"/size":256,"/vaddr":6442485520,"@id":"GetTextFaceW_Forwarder"}
-{"/rva":64296,"/size":0,"/vaddr":6442515240,"@id":"IsStartDocWPresent"}
-{"/rva":51312,"/size":240,"/vaddr":6442502256,"@id":"SetMetaRgn_Forwarder"}
+{"/rva":34048,"/size":12,"/vaddr":6442484992,"@id":"Chord"}
+{"/rva":54032,"/size":112,"/vaddr":6442504976,"@id":"CloseEnhMetaFileStub"}
+{"/rva":114734,"/size":0,"/vaddr":6442565678,"@id":"D3DKMTFreeGpuVirtualAddress"}
+{"/rva":44588,"/size":0,"/vaddr":6442495532,"@id":"IsExtTextOutWImplPresent"}
+{"/rva":25168,"/size":16,"/vaddr":6442476112,"@id":"NtGdiEngCreateDeviceSurface"}
+{"/rva":161344,"/size":0,"/vaddr":6442612288,"@id":"__imp_NtGdiDdCanCreateD3DBuffer"}
+{"/rva":161456,"/size":0,"/vaddr":6442612400,"@id":"__imp_NtGdiDdFlip"}
+{"/rva":38540,"/size":20,"/vaddr":6442489484,"@id":"__imp_load_GdiCreateLocalEnhMetaFile"}
+{"/rva":41996,"/size":20,"/vaddr":6442492940,"@id":"__imp_load_GetFontResourceInfoW"}
+{"/rva":43180,"/size":20,"/vaddr":6442494124,"@id":"__imp_load_PolyPolyline"}
+{"/rva":149768,"/size":0,"/vaddr":6442600712,"@id":"g_wil_details_pfnFeatureLoggingHook"}

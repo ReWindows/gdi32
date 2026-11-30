@@ -1,6 +1,8 @@
-{"/rva":63608,"/size":84,"/vaddr":6442514552,"@id":"IsPtInRegionPresent"}
-{"/rva":63524,"/size":0,"/vaddr":6442514468,"@id":"IsSetMetaRgnPresent"}
-{"/rva":87404,"/size":0,"/vaddr":6442538348,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/procedure_size":37,"/rva":64752,"/size":37,"/vaddr":6442515696,"@id":"__DllMainCRTStartup$filt$4"}
-{"/rva":104752,"/size":0,"/vaddr":6442555696,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
-{"/rva":112104,"/size":0,"/vaddr":6442563048,"@id":"__imp_GetRgnBox"}
+{"/rva":35520,"/size":0,"/vaddr":6442486464,"@id":"DdEntry21"}
+{"/rva":39744,"/size":12,"/vaddr":6442490688,"@id":"GdiGetLocalFont"}
+{"/rva":57056,"/size":144,"/vaddr":6442508000,"@id":"GetGlyphOutlineAStub"}
+{"/rva":148984,"/size":0,"/vaddr":6442599928,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":162536,"/size":0,"/vaddr":6442613480,"@id":"__imp_GdiIsUMPDSandboxingEnabled"}
+{"/rva":163224,"/size":0,"/vaddr":6442614168,"@id":"__imp_MirrorRgn"}
+{"/rva":44140,"/size":20,"/vaddr":6442495084,"@id":"__imp_load_SetTextJustification"}
+{"/rva":67984,"/size":0,"/vaddr":6442518928,"@id":"win32u_NULL_THUNK_DATA"}

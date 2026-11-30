@@ -1,3 +1,6 @@
-{"/rva":76968,"/size":0,"/vaddr":6442527912,"@id":"??_C@_1BK@JHMIDBDI@?$AAO?$AAC?$AAF?$AAW?$AA_?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAd@"}
-{"/rva":70704,"/size":0,"/vaddr":6442521648,"@id":"??_C@_1O@LIONKMLA@?$AAS?$AAa?$AAv?$AAe?$AAD?$AAC@"}
-{"/rva":110736,"/size":0,"/vaddr":6442561680,"@id":"__imp_RestoreDC"}
+{"/rva":120294,"/size":0,"/vaddr":6442571238,"@id":"D3DKMTQueryResourceInfo"}
+{"/rva":35168,"/size":12,"/vaddr":6442486112,"@id":"NtGdiDdBlt"}
+{"/rva":161928,"/size":0,"/vaddr":6442612872,"@id":"__imp_EngWideCharToMultiByte"}
+{"/rva":162560,"/size":0,"/vaddr":6442613504,"@id":"__imp_GdiPlayEMF"}
+{"/rva":67584,"/size":0,"/vaddr":6442518528,"@id":"__imp_NtGdiGetRgnBox"}
+{"/rva":32812,"/size":20,"/vaddr":6442483756,"@id":"__imp_load_DwmHLsurfSetPresentFlags"}

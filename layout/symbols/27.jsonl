@@ -1,5 +1,6 @@
-{"/rva":73392,"/size":0,"/vaddr":6442524336,"@id":"??_C@_1BM@IPIKMAFL@?$AAG?$AAe?$AAt?$AAC?$AAh?$AAa?$AAr?$AAW?$AAi?$AAd?$AAt?$AAh?$AAA@"}
-{"/rva":36192,"/size":0,"/vaddr":6442487136,"@id":"ExtTextOutA"}
-{"/rva":42512,"/size":256,"/vaddr":6442493456,"@id":"SetMetaFileBitsEx_Forwarder"}
-{"/rva":110920,"/size":0,"/vaddr":6442561864,"@id":"__imp_CreateCompatibleBitmap"}
-{"/rva":59366,"/size":18,"/vaddr":6442510310,"@id":"__imp_load_GdiAlphaBlend"}
+{"/rva":56144,"/size":176,"/vaddr":6442507088,"@id":"ExtTextOutA"}
+{"/rva":59280,"/size":112,"/vaddr":6442510224,"@id":"PolyPolygonStub"}
+{"/rva":159992,"/size":0,"/vaddr":6442610936,"@id":"__imp_CreateCompatibleBitmap"}
+{"/rva":161208,"/size":0,"/vaddr":6442612152,"@id":"__imp_StartDocWImpl"}
+{"/rva":27605,"/size":27,"/vaddr":6442478549,"@id":"__imp_load_GdiAlphaBlend"}
+{"/rva":44108,"/size":20,"/vaddr":6442495052,"@id":"__imp_load_SetSystemPaletteUse"}

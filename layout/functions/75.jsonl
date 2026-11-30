@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61919,"/size":18,"@id":"__imp_load_SetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43744,"/size":12,"@id":"SetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37228,"/size":20,"@id":"__imp_load_EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32004,"/size":18,"@id":"__imp_load_SetMetaFileBitsEx"}

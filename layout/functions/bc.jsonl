@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50496,"/size":272,"@id":"RectInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23936,"/size":80,"@id":"D3DKMTSetVidPnSourceOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38336,"/size":12,"@id":"GdiConvertDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53280,"/size":304,"@id":"RectInRegion"}
