@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":335648,"/size":16,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292656,"/size":192,"@id":"EditCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338784,"/size":16,"@id":"FONTOBJ_pQueryGlyphAttrs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470592,"/size":80,"@id":"GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470624,"/size":80,"@id":"GetETM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272864,"/size":192,"@id":"GetObjectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332000,"/size":16,"@id":"NtGdiCombineTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339312,"/size":16,"@id":"NtGdiGetGlyphIndicesW"}

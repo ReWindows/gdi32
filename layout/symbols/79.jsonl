@@ -7,8 +7,8 @@
 {"/rva":337424,"/size":0,"/vaddr":6442788368,"@id":"DdEntry37"}
 {"/rva":338240,"/size":0,"/vaddr":6442789184,"@id":"EngBitBlt"}
 {"/rva":339888,"/size":0,"/vaddr":6442790832,"@id":"NtGdiMirrorWindowOrg"}
-{"/rva":542272,"/size":16,"/vaddr":6442993216,"@id":"ResetDCW"}
-{"/procedure_size":62,"/rva":525712,"/size":62,"/vaddr":6442976656,"@id":"StringLengthWorkerW"}
+{"/rva":542304,"/size":16,"/vaddr":6442993248,"@id":"ResetDCW"}
+{"/procedure_size":62,"/rva":525744,"/size":62,"/vaddr":6442976688,"@id":"StringLengthWorkerW"}
 {"/rva":336352,"/size":16,"/vaddr":6442787296,"@id":"ZwGdiDdDDIQueryAdapterInfo"}
 {"/rva":336672,"/size":16,"/vaddr":6442787616,"@id":"ZwGdiDdDDISetDisplayMode"}
 {"/rva":336864,"/size":16,"/vaddr":6442787808,"@id":"ZwGdiDdDDIShareObjects"}

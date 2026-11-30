@@ -1,12 +1,12 @@
 {"/rva":77136,"/size":0,"/vaddr":6442528080,"@id":"?HebrewEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":727188,"/size":68,"/vaddr":6443178132,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
+{"/rva":726772,"/size":68,"/vaddr":6443177716,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
 {"/rva":163120,"/size":0,"/vaddr":6442614064,"@id":"?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/rva":608464,"/size":160,"/vaddr":6443059408,"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":186700,"/size":200,"/vaddr":6442637644,"@id":"?getCoverageTable@otlSingleSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":553088,"/size":112,"/vaddr":6443004032,"@id":"AbortPath"}
+{"/rva":553120,"/size":112,"/vaddr":6443004064,"@id":"AbortPath"}
 {"/rva":336640,"/size":0,"/vaddr":6442787584,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
 {"/rva":330880,"/size":0,"/vaddr":6442781824,"@id":"DdEntry46"}
-{"/rva":472380,"/size":772,"/vaddr":6442923324,"@id":"GetOutlineTextMetricsInternalA"}
+{"/rva":472412,"/size":772,"/vaddr":6442923356,"@id":"GetOutlineTextMetricsInternalA"}
 {"/rva":260032,"/size":144,"/vaddr":6442710976,"@id":"GetPixel"}
 {"/procedure_size":189,"/rva":54720,"/size":189,"/vaddr":6442505664,"@id":"HangulLoadTbl"}
 {"/rva":601960,"/size":176,"/vaddr":6443052904,"@id":"MF_SetPixelFormat"}

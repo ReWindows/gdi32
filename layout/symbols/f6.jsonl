@@ -2,9 +2,9 @@
 {"/rva":288352,"/size":0,"/vaddr":6442739296,"@id":"#ordinal1009"}
 {"/rva":655616,"/size":48,"/vaddr":6443106560,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
 {"/rva":624524,"/size":60,"/vaddr":6443075468,"@id":"?IsBenignSpace@@YA_NG@Z"}
-{"/rva":540576,"/size":80,"/vaddr":6442991520,"@id":"CreateDIBPatternBrush"}
+{"/rva":540608,"/size":80,"/vaddr":6442991552,"@id":"CreateDIBPatternBrush"}
 {"/rva":80432,"/size":48,"/vaddr":6442531376,"@id":"EnumFontFamiliesW"}
-{"/rva":469456,"/size":32,"/vaddr":6442920400,"@id":"GetCharWidthFloatW"}
+{"/rva":469488,"/size":32,"/vaddr":6442920432,"@id":"GetCharWidthFloatW"}
 {"/rva":333632,"/size":0,"/vaddr":6442784576,"@id":"NtDCompositionSetVisualInputSink"}
 {"/rva":330384,"/size":0,"/vaddr":6442781328,"@id":"NtGdiComputeXformCoefficients"}
 {"/rva":335472,"/size":0,"/vaddr":6442786416,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}

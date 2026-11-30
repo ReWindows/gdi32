@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":611120,"/size":112,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127824,"/size":217,"@id":"?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":52,"@id":"?markArray@MkLigaPosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494424,"/size":392,"@id":"BuildIcmProfilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494456,"/size":392,"@id":"BuildIcmProfilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336112,"/size":16,"@id":"D3DKMTOpenSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331424,"/size":16,"@id":"GetCharWidthInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570432,"/size":1140,"@id":"InitGlPrinting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570464,"/size":1140,"@id":"InitGlPrinting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299704,"/size":128,"@id":"NextBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339328,"/size":16,"@id":"NtGdiGetGlyphIndicesWInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341840,"/size":16,"@id":"NtUserCreateWindowStation"}

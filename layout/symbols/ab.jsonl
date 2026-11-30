@@ -7,7 +7,7 @@
 {"/rva":277072,"/size":224,"/vaddr":6442728016,"@id":"EditIchToXY"}
 {"/rva":338304,"/size":0,"/vaddr":6442789248,"@id":"EngCreateBitmap"}
 {"/rva":323872,"/size":184,"/vaddr":6442774816,"@id":"GdiAddFontResourceW"}
-{"/rva":469296,"/size":32,"/vaddr":6442920240,"@id":"GetCharABCWidthsW"}
+{"/rva":469328,"/size":32,"/vaddr":6442920272,"@id":"GetCharABCWidthsW"}
 {"/rva":338336,"/size":0,"/vaddr":6442789280,"@id":"NtGdiEngCreateDeviceBitmap"}
 {"/rva":342592,"/size":0,"/vaddr":6442793536,"@id":"NtUserGetDesktopID"}
 {"/rva":345520,"/size":0,"/vaddr":6442796464,"@id":"NtUserSetWindowCompositionAttribute"}

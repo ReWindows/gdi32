@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":330560,"/size":16,"@id":"NtGdiSetLayout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340560,"/size":16,"@id":"NtGdiSetPixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345184,"/size":16,"@id":"NtUserSetImmersiveBackgroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563532,"/size":132,"@id":"StringCbCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563564,"/size":132,"@id":"StringCbCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324056,"/size":868,"@id":"pwszAllocNtMultiplePath"}

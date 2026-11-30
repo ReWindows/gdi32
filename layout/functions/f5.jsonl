@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":610080,"/size":96,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319320,"/size":172,"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335088,"/size":16,"@id":"D3DKMTCreateDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479728,"/size":48,"@id":"DdFlipToGDISurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479760,"/size":48,"@id":"DdFlipToGDISurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338144,"/size":16,"@id":"EnableEUDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471240,"/size":296,"@id":"GetGlyphOutlineInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471272,"/size":296,"@id":"GetGlyphOutlineInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93104,"/size":40,"@id":"GetOutlineTextMetricsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594900,"/size":224,"@id":"MF_FillRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597668,"/size":276,"@id":"MF_Poly"}

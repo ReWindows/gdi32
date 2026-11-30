@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":338352,"/size":16,"@id":"EngCreateDeviceSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273120,"/size":88,"@id":"GetHFONT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134288,"/size":528,"@id":"LpkGetNextWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736496,"/size":352,"@id":"LpkInternalPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736080,"/size":352,"@id":"LpkInternalPSMTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337984,"/size":16,"@id":"NtGdiDvpGetVideoPortInputFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338688,"/size":16,"@id":"NtGdiEnumFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341568,"/size":16,"@id":"NtUserBuildPropList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345856,"/size":16,"@id":"NtUserUnlockWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527840,"/size":12,"@id":"SelectBrushLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527872,"/size":12,"@id":"SelectBrushLocal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298692,"/size":300,"@id":"UnloadUserModePrinterDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325824,"/size":272,"@id":"bMakePathNameW"}

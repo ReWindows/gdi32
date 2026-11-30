@@ -5,10 +5,10 @@
 {"/rva":316464,"/size":0,"/vaddr":6442767408,"@id":"?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":56920,"/size":168,"/vaddr":6442507864,"@id":"?valueRecord@otlSinglePosArraySubTable@@QEAA?AVotlValueRecord@@GPEBE@Z"}
 {"/rva":330800,"/size":0,"/vaddr":6442781744,"@id":"DdEntry23"}
-{"/rva":545184,"/size":1728,"/vaddr":6442996128,"@id":"Escape"}
+{"/rva":545216,"/size":1728,"/vaddr":6442996160,"@id":"Escape"}
 {"/rva":338800,"/size":0,"/vaddr":6442789744,"@id":"FONTOBJ_pfdg"}
 {"/procedure_size":873,"/rva":61840,"/size":873,"/vaddr":6442512784,"@id":"GenericEngineSimpleGetGlyphs"}
-{"/rva":535900,"/size":144,"/vaddr":6442986844,"@id":"MF16_RecordParms9"}
+{"/rva":535932,"/size":144,"/vaddr":6442986876,"@id":"MF16_RecordParms9"}
 {"/rva":338176,"/size":0,"/vaddr":6442789120,"@id":"NtGdiEndGdiRendering"}
 {"/rva":342288,"/size":0,"/vaddr":6442793232,"@id":"NtUserEnableMouseInPointer"}
 {"/rva":342480,"/size":0,"/vaddr":6442793424,"@id":"NtUserGetClipboardAccessToken"}

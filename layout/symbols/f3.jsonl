@@ -2,7 +2,7 @@
 {"/rva":74016,"/size":0,"/vaddr":6442524960,"@id":"?HangulEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":25568,"/size":72,"/vaddr":6442476512,"@id":"?ReorderCharsBackwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"}
 {"/rva":262032,"/size":496,"/vaddr":6442712976,"@id":"?WriteCache@@YA_NPEAUCacheEntry@@GPEAGGGGG@Z"}
-{"/rva":582212,"/size":84,"/vaddr":6443033156,"@id":"?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z"}
+{"/rva":582204,"/size":84,"/vaddr":6443033148,"@id":"?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z"}
 {"/rva":618848,"/size":576,"/vaddr":6443069792,"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":336256,"/size":0,"/vaddr":6442787200,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
 {"/rva":339424,"/size":0,"/vaddr":6442790368,"@id":"NtGdiGetNumberOfPhysicalMonitors"}

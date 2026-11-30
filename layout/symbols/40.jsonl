@@ -1,8 +1,8 @@
 {"/rva":15668,"/size":0,"/vaddr":6442466612,"@id":"?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
 {"/rva":1442088,"/size":0,"/vaddr":6443893032,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":334784,"/size":0,"/vaddr":6442785728,"@id":"D3DKMTAcquireKeyedMutex"}
-{"/rva":563696,"/size":28,"/vaddr":6443014640,"@id":"FreeCallback"}
-{"/rva":517780,"/size":556,"/vaddr":6442968724,"@id":"IcmTranslateColorObjects"}
+{"/rva":563728,"/size":28,"/vaddr":6443014672,"@id":"FreeCallback"}
+{"/rva":517812,"/size":556,"/vaddr":6442968756,"@id":"IcmTranslateColorObjects"}
 {"/rva":334000,"/size":0,"/vaddr":6442784944,"@id":"NtGdiArcInternal"}
 {"/rva":336064,"/size":0,"/vaddr":6442787008,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
 {"/rva":336928,"/size":0,"/vaddr":6442787872,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}

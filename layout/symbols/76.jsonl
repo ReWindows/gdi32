@@ -2,13 +2,13 @@
 {"/rva":162456,"/size":0,"/vaddr":6442613400,"@id":"?GDIShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":58240,"/size":0,"/vaddr":6442509184,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/rva":13764,"/size":0,"/vaddr":6442464708,"@id":"?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z"}
-{"/rva":581468,"/size":0,"/vaddr":6443032412,"@id":"?ULongMult@@YAJKKPEAK@Z"}
+{"/rva":467688,"/size":0,"/vaddr":6442918632,"@id":"?ULongMult@@YAJKKPEAK@Z"}
 {"/rva":296384,"/size":96,"/vaddr":6442747328,"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":812980,"/size":176,"/vaddr":6443263924,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
+{"/rva":813008,"/size":176,"/vaddr":6443263952,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
 {"/rva":188240,"/size":32,"/vaddr":6442639184,"@id":"?lookupCount@otlFeatureTable@@QEBAGXZ"}
 {"/rva":95360,"/size":112,"/vaddr":6442546304,"@id":"GdiRealizationInfo"}
-{"/rva":528664,"/size":136,"/vaddr":6442979608,"@id":"GetBitmap16Size"}
-{"/rva":536044,"/size":216,"/vaddr":6442986988,"@id":"MF16_RecordParmsPoly"}
+{"/rva":528696,"/size":136,"/vaddr":6442979640,"@id":"GetBitmap16Size"}
+{"/rva":536076,"/size":216,"/vaddr":6442987020,"@id":"MF16_RecordParmsPoly"}
 {"/rva":594728,"/size":172,"/vaddr":6443045672,"@id":"MF_ExtFloodFill"}
 {"/rva":333936,"/size":0,"/vaddr":6442784880,"@id":"NtGdiAddRemoteFontToDC"}
 {"/rva":330912,"/size":0,"/vaddr":6442781856,"@id":"NtGdiCreatePaletteInternal"}
@@ -18,7 +18,7 @@
 {"/rva":345120,"/size":0,"/vaddr":6442796064,"@id":"NtUserSetGestureConfig"}
 {"/rva":345488,"/size":0,"/vaddr":6442796432,"@id":"NtUserSetWindowArrangement"}
 {"/rva":328496,"/size":0,"/vaddr":6442779440,"@id":"NtUserWindowFromPoint"}
-{"/rva":563864,"/size":184,"/vaddr":6443014808,"@id":"RemoteRasterizerCompatible"}
+{"/rva":563896,"/size":184,"/vaddr":6443014840,"@id":"RemoteRasterizerCompatible"}
 {"/rva":335056,"/size":16,"/vaddr":6442786000,"@id":"ZwGdiDdDDICreateContextVirtual"}
 {"/rva":335840,"/size":16,"/vaddr":6442786784,"@id":"ZwGdiDdDDIMarkDeviceAsError"}
 {"/rva":331648,"/size":16,"/vaddr":6442782592,"@id":"ZwGdiOpenDCW"}

@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":63756,"/size":116,"@id":"?GetNextChar@@YAXPEB_WJPEAKPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178472,"/size":300,"@id":"?IsGsubFeatureInFont@ShapingLibraryInternal@@YA_NPEAVIShapingClient@@PEAVIShapingFont@@JJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334064,"/size":16,"@id":"BRUSHOBJ_pvGetRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479632,"/size":96,"@id":"DdFlip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479664,"/size":96,"@id":"DdFlip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321888,"/size":64,"@id":"EngGetCurrentCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486144,"/size":16,"@id":"GdiEntry8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486176,"/size":16,"@id":"GdiEntry8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294000,"/size":32,"@id":"GetFontAssocStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342928,"/size":16,"@id":"NtUserGetMouseMovePointsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329616,"/size":16,"@id":"NtUserMapVirtualKeyEx"}

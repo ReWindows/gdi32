@@ -1,7 +1,7 @@
 {"/rva":15840,"/size":52,"/vaddr":6442466784,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
 {"/rva":215776,"/size":0,"/vaddr":6442666720,"@id":"?GetDefaultGlyphs@COtlsClient@@UEAAJPEBVotlList@@PEAV2@@Z"}
-{"/rva":753332,"/size":220,"/vaddr":6443204276,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
-{"/rva":817728,"/size":1168,"/vaddr":6443268672,"@id":"?apply@otlCursivePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/rva":752916,"/size":220,"/vaddr":6443203860,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
+{"/rva":817756,"/size":1168,"/vaddr":6443268700,"@id":"?apply@otlCursivePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":607728,"/size":176,"/vaddr":6443058672,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":871920,"/size":0,"/vaddr":6443322864,"@id":"?gScriptTags@@3QBKB"}
 {"/procedure_size":197,"/rva":294272,"/size":197,"/vaddr":6442745216,"@id":"ArabicLoadTbl"}

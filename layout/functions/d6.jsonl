@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":331568,"/size":16,"@id":"NtUserGetWindowPlacement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141792,"/size":224,"@id":"SaveDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159392,"/size":96,"@id":"SetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476696,"/size":68,"@id":"bSetUpUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476728,"/size":68,"@id":"bSetUpUnicodeString"}

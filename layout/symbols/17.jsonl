@@ -1,7 +1,7 @@
-{"/rva":714496,"/size":44,"/vaddr":6443165440,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
+{"/rva":714248,"/size":44,"/vaddr":6443165192,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
 {"/rva":105072,"/size":80,"/vaddr":6442556016,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":336080,"/size":0,"/vaddr":6442787024,"@id":"D3DKMTOpenResource2"}
-{"/rva":545152,"/size":16,"/vaddr":6442996096,"@id":"EndFormPage"}
+{"/rva":545184,"/size":16,"/vaddr":6442996128,"@id":"EndFormPage"}
 {"/rva":338672,"/size":0,"/vaddr":6442789616,"@id":"EngUnlockSurface"}
 {"/procedure_size":1983,"/rva":5024,"/size":1983,"/vaddr":6442455968,"@id":"KhmerEngineGetGlyphs"}
 {"/procedure_size":271,"/rva":76752,"/size":271,"/vaddr":6442527696,"@id":"KhmerEngineLoadEngine"}

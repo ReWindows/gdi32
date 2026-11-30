@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":644048,"/size":284,"@id":"?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646000,"/size":128,"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334032,"/size":16,"@id":"BRUSHOBJ_hGetColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496336,"/size":336,"@id":"ColorMatchToTargetInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496368,"/size":336,"@id":"ColorMatchToTargetInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338208,"/size":16,"@id":"EngAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333344,"/size":16,"@id":"NtDCompositionReleaseAllResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328464,"/size":16,"@id":"NtGdiFlush"}

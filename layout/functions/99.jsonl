@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":278848,"/size":32,"@id":"#ordinal1004"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482192,"/size":32,"@id":"DdSetColorKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482224,"/size":32,"@id":"DdSetColorKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332752,"/size":16,"@id":"NtBindCompositionSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330208,"/size":16,"@id":"NtGdiGetTextFaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328976,"/size":16,"@id":"NtUserCreateCaret"}

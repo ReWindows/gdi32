@@ -1,13 +1,13 @@
 {"/rva":1333128,"/size":0,"/vaddr":6443784072,"@id":"??_C@_0CM@IGEMNJEL@?5?$CB?$CC?$CD$?$CF?$CG?8?$CI?$CJ?$CK?$CL?0?9?4?10123456789?3?$DL?$DM?$DN?$DO?$DP@"}
-{"/rva":723116,"/size":236,"/vaddr":6443174060,"@id":"?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z"}
+{"/rva":722700,"/size":236,"/vaddr":6443173644,"@id":"?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z"}
 {"/rva":234060,"/size":116,"/vaddr":6442685004,"@id":"?Alloc@CStackAllocator@@QEAAPEAXK@Z"}
-{"/rva":726404,"/size":124,"/vaddr":6443177348,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
+{"/rva":725988,"/size":124,"/vaddr":6443176932,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
 {"/rva":654176,"/size":248,"/vaddr":6443105120,"@id":"?IsNextStrongLTR@@YAHHHPEAUTOKEN@@0PEBUtag_SCRIPT_CONTROL@@@Z"}
 {"/rva":23184,"/size":0,"/vaddr":6442474128,"@id":"?StoreDefaultFontFeatures@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
 {"/rva":612272,"/size":128,"/vaddr":6443063216,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":335120,"/size":0,"/vaddr":6442786064,"@id":"D3DKMTCreateKeyedMutex2"}
 {"/rva":335600,"/size":0,"/vaddr":6442786544,"@id":"D3DKMTGetPresentHistory"}
-{"/rva":728140,"/size":84,"/vaddr":6443179084,"@id":"ECIsDBCSLeadByte"}
+{"/rva":727724,"/size":84,"/vaddr":6443178668,"@id":"ECIsDBCSLeadByte"}
 {"/procedure_size":283,"/rva":173024,"/size":283,"/vaddr":6442623968,"@id":"EnumScripts"}
 {"/procedure_size":321,"/rva":138936,"/size":321,"/vaddr":6442589880,"@id":"IsCombinableGenericTextOut"}
 {"/rva":595264,"/size":248,"/vaddr":6443046208,"@id":"MF_FrameRgn"}
@@ -19,4 +19,4 @@
 {"/rva":819208,"/size":0,"/vaddr":6443270152,"@id":"__imp_MessageBeep"}
 {"/rva":820936,"/size":0,"/vaddr":6443271880,"@id":"__imp_memcmp"}
 {"/procedure_size":210,"/rva":37796,"/size":210,"/vaddr":6442488740,"@id":"findBaseLigature"}
-{"/rva":542480,"/size":28,"/vaddr":6442993424,"@id":"gdiPlaySpoolStream"}
+{"/rva":542512,"/size":28,"/vaddr":6442993456,"@id":"gdiPlaySpoolStream"}

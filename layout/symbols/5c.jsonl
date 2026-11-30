@@ -14,7 +14,7 @@
 {"/rva":341744,"/size":0,"/vaddr":6442792688,"@id":"NtUserClearForeground"}
 {"/rva":343744,"/size":0,"/vaddr":6442794688,"@id":"NtUserInjectGesture"}
 {"/rva":329664,"/size":0,"/vaddr":6442780608,"@id":"NtUserMoveWindow"}
-{"/rva":549024,"/size":432,"/vaddr":6442999968,"@id":"Pie"}
+{"/rva":549056,"/size":432,"/vaddr":6443000000,"@id":"Pie"}
 {"/rva":335152,"/size":16,"/vaddr":6442786096,"@id":"ZwGdiDdDDICreateOverlay"}
 {"/rva":328352,"/size":16,"/vaddr":6442779296,"@id":"ZwGdiSelectBitmap"}
 {"/rva":330432,"/size":16,"/vaddr":6442781376,"@id":"ZwGdiUnrealizeObject"}
@@ -23,4 +23,4 @@
 {"/rva":343136,"/size":16,"/vaddr":6442794080,"@id":"ZwUserGetPriorityClipboardFormat"}
 {"/rva":331776,"/size":16,"/vaddr":6442782720,"@id":"ZwUserSetWindowPlacement"}
 {"/rva":820832,"/size":0,"/vaddr":6443271776,"@id":"__imp_RtlDeleteCriticalSection"}
-{"/rva":476764,"/size":404,"/vaddr":6442927708,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
+{"/rva":476796,"/size":404,"/vaddr":6442927740,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}

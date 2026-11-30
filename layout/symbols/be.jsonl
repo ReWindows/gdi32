@@ -1,11 +1,11 @@
 {"/rva":1262176,"/size":0,"/vaddr":6443713120,"@id":"??_C@_08MHLNLIMN@Segoe?5UI?$AA@"}
 {"/rva":218592,"/size":0,"/vaddr":6442669536,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
 {"/rva":28064,"/size":48,"/vaddr":6442479008,"@id":"?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
-{"/rva":581436,"/size":0,"/vaddr":6443032380,"@id":"?ULongLongAdd@@YAJ_K0PEA_K@Z"}
+{"/rva":581468,"/size":0,"/vaddr":6443032412,"@id":"?ULongLongAdd@@YAJ_K0PEA_K@Z"}
 {"/rva":866000,"/size":0,"/vaddr":6443316944,"@id":"?pccUnicodeClass@@3QBQEBQEBFB"}
 {"/procedure_size":270,"/rva":70832,"/size":270,"/vaddr":6442521776,"@id":"BuildThaiFSM"}
 {"/rva":112128,"/size":128,"/vaddr":6442563072,"@id":"GdiInitializeLanguagePack"}
-{"/rva":471600,"/size":0,"/vaddr":6442922544,"@id":"GetKerningPairs"}
+{"/rva":471632,"/size":0,"/vaddr":6442922576,"@id":"GetKerningPairs"}
 {"/rva":78096,"/size":92,"/vaddr":6442529040,"@id":"GetTextCharacterExtra"}
 {"/rva":338016,"/size":0,"/vaddr":6442788960,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
 {"/rva":330000,"/size":0,"/vaddr":6442780944,"@id":"NtGdiGetDCPoint"}

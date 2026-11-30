@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":330128,"/size":16,"@id":"NtUserGetClassName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332288,"/size":16,"@id":"NtUserSetMenuDefaultItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52324,"/size":24,"@id":"ULongAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567988,"/size":144,"@id":"bInitSubsetterFunctionPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568020,"/size":144,"@id":"bInitSubsetterFunctionPointer"}

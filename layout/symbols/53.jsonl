@@ -1,5 +1,5 @@
 {"/rva":827720,"/size":0,"/vaddr":6443278664,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
-{"/rva":725504,"/size":320,"/vaddr":6443176448,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":725088,"/size":320,"/vaddr":6443176032,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/rva":119136,"/size":0,"/vaddr":6442570080,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":610608,"/size":416,"/vaddr":6443061552,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":293360,"/size":128,"/vaddr":6442744304,"@id":"D3DKMTUnregisterTrimNotification"}
@@ -23,4 +23,4 @@
 {"/rva":820864,"/size":0,"/vaddr":6443271808,"@id":"__imp_NtQueryValueKey"}
 {"/rva":820808,"/size":0,"/vaddr":6443271752,"@id":"__imp_RtlUnicodeToMultiByteN"}
 {"/rva":819232,"/size":0,"/vaddr":6443270176,"@id":"__imp_SendMessageA"}
-{"/rva":475884,"/size":812,"/vaddr":6442926828,"@id":"bGetCharWidthA"}
+{"/rva":475916,"/size":812,"/vaddr":6442926860,"@id":"bGetCharWidthA"}

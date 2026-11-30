@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":803392,"/size":448,"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803256,"/size":448,"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655272,"/size":344,"@id":"?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582856,"/size":412,"@id":"?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496672,"/size":348,"@id":"CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582848,"/size":412,"@id":"?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496704,"/size":348,"@id":"CreateColorSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337168,"/size":16,"@id":"DdEntry20"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338496,"/size":16,"@id":"EngLineTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302592,"/size":2444,"@id":"GdiPrinterThunk"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":331616,"/size":16,"@id":"NtUserGetOpenClipboardWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346176,"/size":16,"@id":"NtUserSetClassLongPtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146360,"/size":216,"@id":"SetFontXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468880,"/size":192,"@id":"SetMapperFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468912,"/size":192,"@id":"SetMapperFlags"}

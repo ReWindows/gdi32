@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21016,"/size":216,"@id":"??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712580,"/size":552,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712260,"/size":552,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164680,"/size":303,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283372,"/size":164,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142016,"/size":539,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815240,"/size":136,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540736,"/size":32,"@id":"CreateEllipticRgnIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815268,"/size":136,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540768,"/size":32,"@id":"CreateEllipticRgnIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337280,"/size":16,"@id":"DdEntry28"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337440,"/size":16,"@id":"DdEntry36"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338416,"/size":16,"@id":"EngDeletePath"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":330320,"/size":16,"@id":"NtGdiDeleteClientObj"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331120,"/size":16,"@id":"NtUserGetClassInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346160,"/size":16,"@id":"NtVisualCaptureBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492932,"/size":428,"@id":"bVerifyFOT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492964,"/size":428,"@id":"bVerifyFOT"}

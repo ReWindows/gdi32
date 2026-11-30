@@ -1,6 +1,6 @@
-{"/rva":712220,"/size":204,"/vaddr":6443163164,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":712056,"/size":204,"/vaddr":6443163000,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":85432,"/size":0,"/vaddr":6442536376,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
-{"/rva":811184,"/size":272,"/vaddr":6443262128,"@id":"?IsGlyphInLookup@@YA_NGGGGAEBVotlGDefHeader@@PEBEAEBVotlClassDef@@@Z"}
+{"/rva":811212,"/size":272,"/vaddr":6443262156,"@id":"?IsGlyphInLookup@@YA_NGGGGAEBVotlGDefHeader@@PEBEAEBVotlClassDef@@@Z"}
 {"/rva":83176,"/size":168,"/vaddr":6442534120,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
 {"/rva":319008,"/size":80,"/vaddr":6442769952,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":621264,"/size":48,"/vaddr":6443072208,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -8,11 +8,11 @@
 {"/rva":338432,"/size":0,"/vaddr":6442789376,"@id":"EngDeleteSurface"}
 {"/rva":40912,"/size":48,"/vaddr":6442491856,"@id":"EnumMetaFile"}
 {"/procedure_size":638,"/rva":84788,"/size":638,"/vaddr":6442535732,"@id":"GetFontDetails"}
-{"/rva":471184,"/size":56,"/vaddr":6442922128,"@id":"GetGlyphOutlineA"}
+{"/rva":471216,"/size":56,"/vaddr":6442922160,"@id":"GetGlyphOutlineA"}
 {"/rva":339760,"/size":0,"/vaddr":6442790704,"@id":"HT_Get8BPPMaskPalette"}
-{"/rva":508276,"/size":180,"/vaddr":6442959220,"@id":"IcmGetColorSpaceByName"}
+{"/rva":508308,"/size":180,"/vaddr":6442959252,"@id":"IcmGetColorSpaceByName"}
 {"/procedure_size":446,"/rva":80964,"/size":446,"/vaddr":6442531908,"@id":"InitUnistor"}
-{"/rva":734576,"/size":1664,"/vaddr":6443185520,"@id":"LpkGetCharacterPlacement"}
+{"/rva":734160,"/size":1664,"/vaddr":6443185104,"@id":"LpkGetCharacterPlacement"}
 {"/rva":597580,"/size":88,"/vaddr":6443048524,"@id":"MF_OffsetWindowOrgEx"}
 {"/rva":328208,"/size":0,"/vaddr":6442779152,"@id":"NtUserCallOneParam"}
 {"/rva":332064,"/size":0,"/vaddr":6442783008,"@id":"NtUserGetCaretBlinkTime"}
@@ -21,4 +21,4 @@
 {"/rva":332800,"/size":16,"/vaddr":6442783744,"@id":"ZwCreateCompositionSurfaceHandle"}
 {"/rva":337952,"/size":16,"/vaddr":6442788896,"@id":"ZwGdiDvpGetVideoPortField"}
 {"/rva":346096,"/size":16,"/vaddr":6442797040,"@id":"ZwUserWaitForMsgAndEvent"}
-{"/rva":493368,"/size":488,"/vaddr":6442944312,"@id":"iScaleEnum"}
+{"/rva":493400,"/size":488,"/vaddr":6442944344,"@id":"iScaleEnum"}

@@ -1,13 +1,13 @@
-{"/rva":739908,"/size":64,"/vaddr":6443190852,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":739492,"/size":64,"/vaddr":6443190436,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":867568,"/size":0,"/vaddr":6443318512,"@id":"?CommonEngine@@3QBUCOMMON_CALLOUT@@B"}
-{"/rva":798844,"/size":428,"/vaddr":6443249788,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
-{"/rva":799504,"/size":72,"/vaddr":6443250448,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
+{"/rva":798780,"/size":428,"/vaddr":6443249724,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
+{"/rva":713472,"/size":72,"/vaddr":6443164416,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
 {"/rva":25288,"/size":0,"/vaddr":6442476232,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
 {"/rva":255120,"/size":0,"/vaddr":6442706064,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":239712,"/size":0,"/vaddr":6442690656,"@id":"?ShapingGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WJPEAGPEAUSHAPING_CHARPROP@@J6PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/procedure_size":24,"/rva":218560,"/size":24,"/vaddr":6442669504,"@id":"CUspShapingFont::ReleaseFontTable"}
-{"/rva":577456,"/size":352,"/vaddr":6443028400,"@id":"CopyEnhMetaFileW"}
-{"/rva":489456,"/size":432,"/vaddr":6442940400,"@id":"CreateScalableFontResourceW"}
+{"/rva":577488,"/size":352,"/vaddr":6443028432,"@id":"CopyEnhMetaFileW"}
+{"/rva":489488,"/size":432,"/vaddr":6442940432,"@id":"CreateScalableFontResourceW"}
 {"/rva":306700,"/size":180,"/vaddr":6442757644,"@id":"IcmDeleteLocalDC"}
 {"/rva":332832,"/size":0,"/vaddr":6442783776,"@id":"NtDCompositionAddCrossDeviceVisualChild"}
 {"/rva":336176,"/size":0,"/vaddr":6442787120,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
@@ -16,7 +16,7 @@
 {"/rva":342496,"/size":0,"/vaddr":6442793440,"@id":"NtUserGetClipboardViewer"}
 {"/rva":343248,"/size":0,"/vaddr":6442794192,"@id":"NtUserGetRawInputDeviceList"}
 {"/rva":344736,"/size":0,"/vaddr":6442795680,"@id":"NtUserRemoteConnect"}
-{"/rva":571852,"/size":256,"/vaddr":6443022796,"@id":"PrintMfWithGl"}
+{"/rva":571884,"/size":256,"/vaddr":6443022828,"@id":"PrintMfWithGl"}
 {"/procedure_size":209,"/rva":174816,"/size":209,"/vaddr":6442625760,"@id":"ShapingLibraryInternal::CCacheSlot<ARABIC_FONT_CACHE_DATA,278,65536>::Init"}
 {"/rva":333168,"/size":16,"/vaddr":6442784112,"@id":"ZwDCompositionGetChannels"}
 {"/rva":336656,"/size":16,"/vaddr":6442787600,"@id":"ZwGdiDdDDISetContextSchedulingPriority"}

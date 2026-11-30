@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":140464,"/size":226,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180160,"/size":112,"@id":"?ligatureArray@MkLigaPosSubTable@@QEAA?AVotlLigatureArrayTable@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467372,"/size":152,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533292,"/size":60,"@id":"MF16_DeleteRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533324,"/size":60,"@id":"MF16_DeleteRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339344,"/size":16,"@id":"NtGdiGetGlyphOutline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342176,"/size":16,"@id":"NtUserDwmGetRemoteSessionOcclusionEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342720,"/size":16,"@id":"NtUserGetGestureInfo"}

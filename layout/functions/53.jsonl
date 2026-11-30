@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":725504,"/size":320,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725088,"/size":320,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119136,"/size":264,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610608,"/size":416,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293360,"/size":128,"@id":"D3DKMTUnregisterTrimNotification"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343536,"/size":16,"@id":"NtUserHidePointerContactVisualization"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343616,"/size":16,"@id":"NtUserImpersonateDdeClientWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147280,"/size":4624,"@id":"ScriptTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475884,"/size":812,"@id":"bGetCharWidthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475916,"/size":812,"@id":"bGetCharWidthA"}

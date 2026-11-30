@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":337312,"/size":16,"@id":"DdEntry30"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337584,"/size":16,"@id":"DdEntry45"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293488,"/size":100,"@id":"EditVerifyText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578208,"/size":288,"@id":"GetEnhMetaFilePaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578240,"/size":288,"@id":"GetEnhMetaFilePaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307496,"/size":96,"@id":"IcmDeleteCachedColorTransforms"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296580,"/size":152,"@id":"LoadUserModePrinterDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341248,"/size":16,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344672,"/size":16,"@id":"NtUserRegisterTouchHitTestingWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491184,"/size":16,"@id":"RemoveFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491216,"/size":16,"@id":"RemoveFontResourceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326896,"/size":36,"@id":"__security_check_cookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346464,"/size":35,"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0"}

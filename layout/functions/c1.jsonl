@@ -2,14 +2,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10676,"/size":660,"@id":"?PositionOtlGlyphs@@YAJPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236464,"/size":1195,"@id":"?ShlShapeOT@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAPEAUtextrange_properties@@HPEAG6PEAUtag_SCRIPT_VISATTR@@4@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194800,"/size":800,"@id":"?SubstituteOtlGlyphs@@YAJPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497020,"/size":660,"@id":"CreateColorSpaceInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497052,"/size":660,"@id":"CreateColorSpaceInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336176,"/size":16,"@id":"D3DKMTOpenSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336432,"/size":16,"@id":"D3DKMTQueryResourceInfoFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534676,"/size":172,"@id":"MF16_PolyTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534708,"/size":172,"@id":"MF16_PolyTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338192,"/size":16,"@id":"NtGdiEndPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340384,"/size":16,"@id":"NtGdiSetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332208,"/size":16,"@id":"NtUserConvertMemHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328480,"/size":16,"@id":"NtUserRedrawWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330848,"/size":16,"@id":"NtUserSetProcessWindowStation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172560,"/size":120,"@id":"ScriptStringFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567672,"/size":316,"@id":"bGetDistGlyphIndices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567704,"/size":316,"@id":"bGetDistGlyphIndices"}

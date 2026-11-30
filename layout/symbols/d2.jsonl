@@ -2,9 +2,9 @@
 {"/rva":862360,"/size":0,"/vaddr":6443313304,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW?$AA@"}
 {"/rva":94020,"/size":60,"/vaddr":6442544964,"@id":"?GetEscapementID@@YAIJ@Z"}
 {"/rva":1456656,"/size":0,"/vaddr":6443907600,"@id":"?gfMemoryInitFailed@@3HA"}
-{"/rva":486736,"/size":80,"/vaddr":6442937680,"@id":"AddFontMemResourceEx"}
+{"/rva":486768,"/size":80,"/vaddr":6442937712,"@id":"AddFontMemResourceEx"}
 {"/rva":335104,"/size":0,"/vaddr":6442786048,"@id":"D3DKMTCreateKeyedMutex"}
-{"/rva":573008,"/size":48,"/vaddr":6443023952,"@id":"EngGetPrinterDataFileName"}
+{"/rva":573040,"/size":48,"/vaddr":6443023984,"@id":"EngGetPrinterDataFileName"}
 {"/rva":334832,"/size":0,"/vaddr":6442785776,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":335920,"/size":0,"/vaddr":6442786864,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDeviceEx"}
 {"/rva":336384,"/size":0,"/vaddr":6442787328,"@id":"NtGdiDdDDIQueryClockCalibration"}

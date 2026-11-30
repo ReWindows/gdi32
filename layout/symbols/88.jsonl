@@ -7,7 +7,7 @@
 {"/rva":620160,"/size":80,"/vaddr":6443071104,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":336752,"/size":0,"/vaddr":6442787696,"@id":"D3DKMTSetQueuedLimit"}
 {"/rva":337472,"/size":0,"/vaddr":6442788416,"@id":"DdEntry39"}
-{"/rva":527536,"/size":48,"/vaddr":6442978480,"@id":"GdiCleanCacheDC"}
+{"/rva":527568,"/size":48,"/vaddr":6442978512,"@id":"GdiCleanCacheDC"}
 {"/rva":268080,"/size":192,"/vaddr":6442719024,"@id":"GetObjectType"}
 {"/procedure_size":264,"/rva":119136,"/size":264,"/vaddr":6442570080,"@id":"MRD::bCheckRecord"}
 {"/rva":338288,"/size":0,"/vaddr":6442789232,"@id":"NtGdiEngCopyBits"}

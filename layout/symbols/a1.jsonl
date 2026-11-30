@@ -5,9 +5,9 @@
 {"/rva":609648,"/size":128,"/vaddr":6443060592,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":622348,"/size":124,"/vaddr":6443073292,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/rva":335536,"/size":0,"/vaddr":6442786480,"@id":"D3DKMTGetDeviceState"}
-{"/rva":481872,"/size":48,"/vaddr":6442932816,"@id":"DdGetScanLine"}
-{"/rva":527584,"/size":0,"/vaddr":6442978528,"@id":"GdiGetLocalBrush"}
-{"/rva":490048,"/size":64,"/vaddr":6442940992,"@id":"GetFontFileData"}
+{"/rva":481904,"/size":48,"/vaddr":6442932848,"@id":"DdGetScanLine"}
+{"/rva":527616,"/size":0,"/vaddr":6442978560,"@id":"GdiGetLocalBrush"}
+{"/rva":490080,"/size":64,"/vaddr":6442941024,"@id":"GetFontFileData"}
 {"/rva":341136,"/size":0,"/vaddr":6442792080,"@id":"NtRIMAddInputObserver"}
 {"/rva":343488,"/size":0,"/vaddr":6442794432,"@id":"NtUserGhostWindowFromHungWindow"}
 {"/rva":331632,"/size":0,"/vaddr":6442782576,"@id":"NtUserSetThreadState"}

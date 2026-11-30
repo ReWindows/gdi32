@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":631512,"/size":212,"@id":"?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616208,"/size":544,"@id":"?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618192,"/size":176,"@id":"?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585800,"/size":72,"@id":"CJSCAN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479456,"/size":48,"@id":"DdDestroyD3DBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585792,"/size":80,"@id":"CJSCAN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479488,"/size":48,"@id":"DdDestroyD3DBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337712,"/size":16,"@id":"DdEntry56"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483376,"/size":32,"@id":"DvpWaitForVideoPortSync"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554272,"/size":16,"@id":"GdiSetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483408,"/size":32,"@id":"DvpWaitForVideoPortSync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554304,"/size":16,"@id":"GdiSetPixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310160,"/size":288,"@id":"IcmSaveDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590848,"/size":280,"@id":"MF_ArcChordPie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339056,"/size":16,"@id":"NtGdiGetColorAdjustment"}
