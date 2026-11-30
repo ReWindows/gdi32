@@ -1,3 +1,12 @@
-{"/rva":83848,"/size":0,"/vaddr":6442534792,"@id":"??_C@_1BE@OAAJBHIE@?$AAB?$AAe?$AAg?$AAi?$AAn?$AAP?$AAa?$AAt?$AAh@"}
-{"/rva":82912,"/size":0,"/vaddr":6442533856,"@id":"??_C@_1CK@OMDIGLMG@?$AAG?$AAe?$AAt?$AAF?$AAo?$AAn?$AAt?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAR@"}
-{"/rva":10746,"/size":18,"/vaddr":6442461690,"@id":"__imp_load_GetKerningPairsA"}
+{"/rva":46784,"/size":12,"/vaddr":6442497728,"@id":"EngLoadModule"}
+{"/rva":50272,"/size":12,"/vaddr":6442501216,"@id":"GdiStartDocEMF"}
+{"/rva":54112,"/size":0,"/vaddr":6442505056,"@id":"IsEndPathImplPresent"}
+{"/rva":45248,"/size":12,"/vaddr":6442496192,"@id":"NtGdiDdGetMoCompBuffInfo"}
+{"/rva":53184,"/size":12,"/vaddr":6442504128,"@id":"SetBitmapAttributes"}
+{"/rva":156792,"/size":0,"/vaddr":6442607736,"@id":"__imp_CreatePenIndirect"}
+{"/rva":159856,"/size":0,"/vaddr":6442610800,"@id":"__imp_CreateScaledCompatibleBitmap"}
+{"/rva":160256,"/size":0,"/vaddr":6442611200,"@id":"__imp_DwmQueryCompositionId"}
+{"/rva":156928,"/size":0,"/vaddr":6442607872,"@id":"__imp_SetWorldTransformImpl"}
+{"/rva":49388,"/size":20,"/vaddr":6442500332,"@id":"__imp_load_GdiGetPageCount"}
+{"/rva":39922,"/size":18,"/vaddr":6442490866,"@id":"__imp_load_GetKerningPairsA"}
+{"/rva":159920,"/size":0,"/vaddr":6442610864,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-4_NULL_THUNK_DATA_DLA"}

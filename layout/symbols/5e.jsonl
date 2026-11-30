@@ -1,5 +1,6 @@
-{"/rva":80024,"/size":0,"/vaddr":6442530968,"@id":"??_C@_1BG@NBLBBPKG@?$AAG?$AAe?$AAt?$AAM?$AAa?$AAp?$AAM?$AAo?$AAd?$AAe@"}
-{"/rva":81184,"/size":0,"/vaddr":6442532128,"@id":"??_C@_1BM@FNEBHIFF@?$AAS?$AAe?$AAt?$AAB?$AAr?$AAu?$AAs?$AAh?$AAO?$AAr?$AAg?$AAE?$AAx@"}
-{"/rva":83336,"/size":0,"/vaddr":6442534280,"@id":"??_C@_1CG@DCDLGLAC@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAB@"}
-{"/rva":7828,"/size":0,"/vaddr":6442458772,"@id":"IsSetDIBitsToDevicePresent"}
-{"/rva":13779,"/size":18,"/vaddr":6442464723,"@id":"__imp_load_GetRegionData"}
+{"/rva":46400,"/size":12,"/vaddr":6442497344,"@id":"EngCreateDeviceBitmap"}
+{"/rva":28688,"/size":0,"/vaddr":6442479632,"@id":"EnumEnhMetaFile"}
+{"/rva":157016,"/size":0,"/vaddr":6442607960,"@id":"__imp_Chord"}
+{"/rva":157912,"/size":0,"/vaddr":6442608856,"@id":"__imp_EnumFontsA"}
+{"/rva":42886,"/size":0,"/vaddr":6442493830,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
+{"/rva":42102,"/size":0,"/vaddr":6442493046,"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"}
