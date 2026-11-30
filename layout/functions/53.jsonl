@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26592,"/size":160,"@id":"GetTextExtentExPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22496,"/size":144,"@id":"GetTextExtentExPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48716,"/size":20,"@id":"__imp_load_EngFindResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51916,"/size":20,"@id":"__imp_load_GdiPlayJournal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56172,"/size":20,"@id":"__imp_load_gdiPlaySpoolStream"}
