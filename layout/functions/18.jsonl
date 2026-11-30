@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32572,"/size":160,"@id":"??0otlDeviceTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705448,"/size":504,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279040,"/size":48,"@id":"?bPlay@MRBEGINPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319744,"/size":16,"@id":"NtUserGetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129216,"/size":116,"@id":"UspAllocTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705640,"/size":504,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279792,"/size":48,"@id":"?bPlay@MRBEGINPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320496,"/size":16,"@id":"NtUserGetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129968,"/size":116,"@id":"UspAllocTemp"}

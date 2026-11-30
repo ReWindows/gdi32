@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":799748,"/size":620,"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246072,"/size":230,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327136,"/size":16,"@id":"D3DKMTReleaseKeyedMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325056,"/size":16,"@id":"DdEntry1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278304,"/size":112,"@id":"GetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554368,"/size":240,"@id":"InvertRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315540,"/size":128,"@id":"bFileIsOnTheHardDrive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246824,"/size":230,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327888,"/size":16,"@id":"D3DKMTReleaseKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325808,"/size":16,"@id":"DdEntry1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279056,"/size":112,"@id":"GetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554560,"/size":240,"@id":"InvertRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316292,"/size":128,"@id":"bFileIsOnTheHardDrive"}
