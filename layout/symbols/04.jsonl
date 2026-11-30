@@ -1,11 +1,5 @@
-{"/rva":88480,"/size":0,"/vaddr":6442539424,"@id":"??_C@_1DC@IJIHOACG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAl?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
-{"/rva":34432,"/size":0,"/vaddr":6442485376,"@id":"DdCreateFullscreenSprite"}
-{"/rva":41728,"/size":16,"/vaddr":6442492672,"@id":"GdiConvertBitmap"}
-{"/rva":22572,"/size":0,"/vaddr":6442473516,"@id":"IsGetBkColorPresent"}
-{"/rva":154928,"/size":0,"/vaddr":6442605872,"@id":"LpkTabbedTextOut"}
-{"/rva":50608,"/size":16,"/vaddr":6442501552,"@id":"NtGdiCreateHatchBrushInternal"}
-{"/rva":31312,"/size":16,"/vaddr":6442482256,"@id":"NtGdiGetEntry"}
-{"/rva":57088,"/size":16,"/vaddr":6442508032,"@id":"NtGdiPathToRegion"}
-{"/rva":59248,"/size":16,"/vaddr":6442510192,"@id":"SetMagicColors"}
-{"/rva":198144,"/size":0,"/vaddr":6442649088,"@id":"__imp_CreateFontIndirectWImpl"}
-{"/rva":202536,"/size":0,"/vaddr":6442653480,"@id":"__imp_NtGdiTransformPoints"}
+{"/rva":44688,"/size":0,"/vaddr":6442495632,"@id":"??_C@_1DC@IJIHOACG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAl?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":10000,"/size":0,"/vaddr":6442460944,"@id":"GetWorldTransform#1"}
+{"/rva":29552,"/size":0,"/vaddr":6442480496,"@id":"IsGetBkColorPresent"}
+{"/rva":11600,"/size":192,"/vaddr":6442462544,"@id":"SetDIBitsToDevice_Forwarder"}
+{"/procedure_size":34,"/rva":37194,"/size":34,"/vaddr":6442488138,"@id":"__DllMainCRTStartup$filt$1"}
