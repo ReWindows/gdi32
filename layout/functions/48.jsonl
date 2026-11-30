@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14240,"/size":416,"@id":"D3DKMTCreateAllocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43616,"/size":12,"@id":"ResetDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40940,"/size":20,"@id":"__imp_load_GdiTrackHDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35244,"/size":20,"@id":"__imp_load_NtGdiDdCreateDirectDrawObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35948,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43532,"/size":20,"@id":"__imp_load_RemoveFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44428,"/size":20,"@id":"__imp_load_StrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55960,"/size":84,"@id":"IsExcludeClipRectPresent"}
