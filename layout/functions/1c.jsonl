@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61104,"/size":18,"@id":"__imp_load_GetKerningPairsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37376,"/size":12,"@id":"EngFreeModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29948,"/size":20,"@id":"__imp_load_GetKerningPairsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42380,"/size":20,"@id":"__imp_load_GetLogColorSpaceA"}
