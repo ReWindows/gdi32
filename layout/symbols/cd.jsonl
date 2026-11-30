@@ -2,6 +2,6 @@
 {"/rva":7828,"/size":0,"/vaddr":6442458772,"@id":"IsSetViewportExtExPresent"}
 {"/rva":95536,"/size":0,"/vaddr":6442546480,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_0_dll"}
 {"/rva":120376,"/size":0,"/vaddr":6442571320,"@id":"__imp_CreatePolygonRgn"}
-{"/rva":74624,"/size":0,"/vaddr":6442525568,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":74632,"/size":0,"/vaddr":6442525576,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":119880,"/size":0,"/vaddr":6442570824,"@id":"__imp_GetFontUnicodeRanges"}
 {"/rva":13550,"/size":18,"/vaddr":6442464494,"@id":"__imp_load_FillRgn"}

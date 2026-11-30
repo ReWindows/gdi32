@@ -1,5 +1,5 @@
 {"/rva":7828,"/size":0,"/vaddr":6442458772,"@id":"IsGetWindowExtExPresent"}
-{"/rva":74824,"/size":0,"/vaddr":6442525768,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":74832,"/size":0,"/vaddr":6442525776,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":9332,"/size":18,"/vaddr":6442460276,"@id":"__imp_load_CreateDIBSection"}
 {"/rva":8720,"/size":18,"/vaddr":6442459664,"@id":"__imp_load_SetDIBitsToDevice"}
 {"/rva":101072,"/size":0,"/vaddr":6442552016,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLB"}

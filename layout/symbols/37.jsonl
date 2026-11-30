@@ -1,3 +1,3 @@
 {"/rva":118984,"/size":0,"/vaddr":6442569928,"@id":"__imp_GetStockObject"}
-{"/rva":74728,"/size":0,"/vaddr":6442525672,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":74736,"/size":0,"/vaddr":6442525680,"@id":"__imp_GetSystemTimeAsFileTime"}
 {"/rva":102376,"/size":0,"/vaddr":6442553320,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLB"}

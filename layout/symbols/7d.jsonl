@@ -6,4 +6,4 @@
 {"/rva":120448,"/size":0,"/vaddr":6442571392,"@id":"__imp_CreateRoundRectRgn"}
 {"/rva":120144,"/size":0,"/vaddr":6442571088,"@id":"__imp_PathToRegion"}
 {"/rva":12201,"/size":18,"/vaddr":6442463145,"@id":"__imp_load_CloseFigure"}
-{"/rva":74512,"/size":0,"/vaddr":6442525456,"@id":"api-ms-win-core-crt-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":74520,"/size":0,"/vaddr":6442525464,"@id":"api-ms-win-core-crt-l2-1-0_NULL_THUNK_DATA"}

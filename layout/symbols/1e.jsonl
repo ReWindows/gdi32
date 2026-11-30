@@ -1,6 +1,6 @@
 {"/rva":28880,"/size":256,"/vaddr":6442479824,"@id":"GetMapMode_Forwarder"}
 {"/rva":11120,"/size":0,"/vaddr":6442462064,"@id":"IsCreateMetaFileAPresent"}
-{"/rva":74520,"/size":0,"/vaddr":6442525464,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":74528,"/size":0,"/vaddr":6442525472,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":120264,"/size":0,"/vaddr":6442571208,"@id":"__imp_ExtEscape"}
 {"/rva":10530,"/size":18,"/vaddr":6442461474,"@id":"__imp_load_EnumFontFamiliesA"}
 {"/rva":7466,"/size":18,"/vaddr":6442458410,"@id":"__imp_load_RealizePalette"}

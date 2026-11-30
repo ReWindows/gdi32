@@ -4,7 +4,7 @@
 {"/rva":7744,"/size":0,"/vaddr":6442458688,"@id":"IsCreatePatternBrushPresent"}
 {"/rva":7828,"/size":0,"/vaddr":6442458772,"@id":"IsSetBrushOrgExPresent"}
 {"/rva":37504,"/size":288,"/vaddr":6442488448,"@id":"SetWindowExtEx_Forwarder"}
-{"/rva":75884,"/size":0,"/vaddr":6442526828,"@id":"__guard_iat_table"}
+{"/rva":75892,"/size":0,"/vaddr":6442526836,"@id":"__guard_iat_table"}
 {"/rva":112992,"/size":0,"/vaddr":6442563936,"@id":"__hmod__ext_ms_win_gdi_dc_create_l1_1_1_dll"}
 {"/rva":113200,"/size":0,"/vaddr":6442564144,"@id":"__hmod__ext_ms_win_rtcore_gdi_devcaps_l1_1_1_dll"}
 {"/rva":10674,"/size":18,"/vaddr":6442461618,"@id":"__imp_load_GetCharWidth32A"}

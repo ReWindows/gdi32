@@ -3,6 +3,6 @@
 {"/rva":29680,"/size":0,"/vaddr":6442480624,"@id":"GetWindowExtEx"}
 {"/rva":9440,"/size":0,"/vaddr":6442460384,"@id":"IsCreateFontWPresent"}
 {"/rva":7828,"/size":0,"/vaddr":6442458772,"@id":"IsGetBrushOrgExPresent"}
-{"/rva":74592,"/size":0,"/vaddr":6442525536,"@id":"__imp_GetProcessHeap"}
+{"/rva":74600,"/size":0,"/vaddr":6442525544,"@id":"__imp_GetProcessHeap"}
 {"/rva":9062,"/size":18,"/vaddr":6442460006,"@id":"__imp_load_StretchDIBits"}
-{"/rva":74616,"/size":0,"/vaddr":6442525560,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":74624,"/size":0,"/vaddr":6442525568,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

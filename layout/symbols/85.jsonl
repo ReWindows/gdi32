@@ -4,6 +4,6 @@
 {"/rva":27200,"/size":272,"/vaddr":6442478144,"@id":"GetBitmapBits_Forwarder"}
 {"/rva":54848,"/size":256,"/vaddr":6442505792,"@id":"GetEnhMetaFilePaletteEntries_Forwarder"}
 {"/rva":9524,"/size":0,"/vaddr":6442460468,"@id":"IsGetTextMetricsWPresent"}
-{"/rva":74480,"/size":0,"/vaddr":6442525424,"@id":"__imp___C_specific_handler"}
+{"/rva":74488,"/size":0,"/vaddr":6442525432,"@id":"__imp___C_specific_handler"}
 {"/rva":10367,"/size":0,"/vaddr":6442461311,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_3_dll"}
-{"/rva":74744,"/size":0,"/vaddr":6442525688,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":74752,"/size":0,"/vaddr":6442525696,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

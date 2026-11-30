@@ -1,6 +1,6 @@
 {"/rva":76344,"/size":0,"/vaddr":6442527288,"@id":"??_C@_1DC@IJIHOACG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":76640,"/size":0,"/vaddr":6442527584,"@id":"??_C@_1DG@IAOPIGDN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":65728,"/size":0,"/vaddr":6442516672,"@id":"StartDocA"}
-{"/rva":74736,"/size":0,"/vaddr":6442525680,"@id":"__imp_GetTickCount"}
+{"/rva":74744,"/size":0,"/vaddr":6442525688,"@id":"__imp_GetTickCount"}
 {"/rva":119944,"/size":0,"/vaddr":6442570888,"@id":"__imp_SetEnhMetaFileBits"}
 {"/rva":119216,"/size":0,"/vaddr":6442570160,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLA"}

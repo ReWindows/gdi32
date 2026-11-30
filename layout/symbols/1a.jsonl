@@ -5,4 +5,4 @@
 {"/rva":7828,"/size":0,"/vaddr":6442458772,"@id":"IsGdiGradientFillPresent"}
 {"/rva":119776,"/size":0,"/vaddr":6442570720,"@id":"__imp_GetKerningPairsA"}
 {"/rva":5239,"/size":12,"/vaddr":6442456183,"@id":"_initterm_e"}
-{"/rva":74488,"/size":0,"/vaddr":6442525432,"@id":"api-ms-win-core-crt-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":74496,"/size":0,"/vaddr":6442525440,"@id":"api-ms-win-core-crt-l1-1-0_NULL_THUNK_DATA"}
