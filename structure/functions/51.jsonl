@@ -1,4 +1,5 @@
 {"@id":"?BuildOtlCache@@YAJPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z","symbol_ids":["?BuildOtlCache@@YAJPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"]}
+{"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z","symbol_ids":["?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"]}
 {"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSAVEDC::bPlay"]}
 {"@id":"CreateTempSpoolFile","symbol_ids":["CreateTempSpoolFile"]}

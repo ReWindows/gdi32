@@ -9,4 +9,5 @@
 {"@id":"NtGdiCombineTransform","symbol_ids":["NtGdiCombineTransform","ZwGdiCombineTransform"]}
 {"@id":"NtGdiGetGlyphIndicesW","symbol_ids":["NtGdiGetGlyphIndicesW","ZwGdiGetGlyphIndicesW"]}
 {"@id":"NtUserValidateRect","symbol_ids":["NtUserValidateRect","ZwUserValidateRect"]}
+{"@id":"UMPDPointerFromOffset","symbol_ids":["UMPDPointerFromOffset"]}
 {"@id":"bInternalPlayEMF","symbol_ids":["bInternalPlayEMF"]}

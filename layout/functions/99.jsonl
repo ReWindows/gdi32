@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":287936,"/size":32,"@id":"#ordinal1004"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482096,"/size":32,"@id":"DdSetColorKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344992,"/size":16,"@id":"NtBindCompositionSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342448,"/size":16,"@id":"NtGdiGetTextFaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341216,"/size":16,"@id":"NtUserCreateCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483952,"/size":32,"@id":"DdSetColorKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346848,"/size":16,"@id":"NtBindCompositionSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344304,"/size":16,"@id":"NtGdiGetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343072,"/size":16,"@id":"NtUserCreateCaret"}

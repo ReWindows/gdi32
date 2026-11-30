@@ -4,6 +4,7 @@
 {"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z","symbol_ids":["?bClipped@MF@@QEAAHAEAVERECTL@@@Z"]}
 {"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CheckAndGetBitmapBits","symbol_ids":["CheckAndGetBitmapBits"]}
+{"@id":"FindDriverForCookie","symbol_ids":["FindDriverForCookie"]}
 {"@id":"NtGdiWidenPath","symbol_ids":["NtGdiWidenPath","ZwGdiWidenPath"]}
 {"@id":"NtUserHungWindowFromGhostWindow","symbol_ids":["NtUserHungWindowFromGhostWindow","ZwUserHungWindowFromGhostWindow"]}
 {"@id":"NtUserInjectMouseInput","symbol_ids":["NtUserInjectMouseInput","ZwUserInjectMouseInput"]}
