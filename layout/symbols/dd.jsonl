@@ -1,0 +1,7 @@
+{"/rva":24288,"/size":112,"/vaddr":6442475232,"@id":"GetCharABCWidthsW_Forwarder"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetTextExtentExPointWPresent"}
+{"/rva":22448,"/size":192,"/vaddr":6442473392,"@id":"StretchBlt_Forwarder"}
+{"/rva":11715,"/size":18,"/vaddr":6442462659,"@id":"__imp_load_CreateBitmapFromDxSurface2"}
+{"/rva":6504,"/size":18,"/vaddr":6442457448,"@id":"__imp_load_CreatePalette"}
+{"/rva":41752,"/size":0,"/vaddr":6442492696,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":54456,"/size":0,"/vaddr":6442505400,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}

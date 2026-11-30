@@ -1,0 +1,4 @@
+{"/rva":18928,"/size":96,"/vaddr":6442469872,"@id":"GetPixel_Forwarder"}
+{"/rva":16032,"/size":96,"/vaddr":6442466976,"@id":"SelectObject_Forwarder"}
+{"/rva":21216,"/size":0,"/vaddr":6442472160,"@id":"SetDIBits"}
+{"/rva":67288,"/size":0,"/vaddr":6442518232,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_0_dll"}

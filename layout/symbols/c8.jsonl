@@ -1,0 +1,5 @@
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetCharacterPlacementA"}
+{"/rva":8724,"/size":0,"/vaddr":6442459668,"@id":"IsGetFontDataPresent"}
+{"/rva":31968,"/size":0,"/vaddr":6442482912,"@id":"OffsetRgn"}
+{"/rva":67352,"/size":0,"/vaddr":6442518296,"@id":"__hmod__ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":74808,"/size":0,"/vaddr":6442525752,"@id":"__imp_GetTextExtentPointW"}

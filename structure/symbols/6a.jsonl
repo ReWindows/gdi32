@@ -1,0 +1,1 @@
+{"@id":"SetDIBitsToDevice","confidence":"certain","coverage":"auto","exported":true,"id":"SetDIBitsToDevice","is_code":true,"kind":"c-func","library":false,"mangled":"SetDIBitsToDevice","ordinal":187,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}

@@ -1,0 +1,4 @@
+{"/rva":14448,"/size":0,"/vaddr":6442465392,"@id":"CreatePalette"}
+{"/rva":30544,"/size":0,"/vaddr":6442481488,"@id":"GetDeviceCaps"}
+{"/rva":4336,"/size":68,"/vaddr":6442455280,"@id":"_DllMainCRTStartup"}
+{"/rva":74384,"/size":0,"/vaddr":6442525328,"@id":"__imp_SetViewportOrgEx"}

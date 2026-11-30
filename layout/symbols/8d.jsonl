@@ -1,0 +1,5 @@
+{"/rva":5344,"/size":84,"/vaddr":6442456288,"@id":"IsCreateDCAPresent"}
+{"/rva":8724,"/size":0,"/vaddr":6442459668,"@id":"IsGetFontRealizationInfoPresent"}
+{"/rva":9465,"/size":18,"/vaddr":6442460409,"@id":"__imp_load_GetOutlineTextMetricsW"}
+{"/rva":4696,"/size":16,"/vaddr":6442455640,"@id":"_encoded_null"}
+{"/rva":53296,"/size":0,"/vaddr":6442504240,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLB"}

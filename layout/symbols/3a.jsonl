@@ -1,0 +1,4 @@
+{"/rva":15312,"/size":96,"/vaddr":6442466256,"@id":"GetObjectW_Forwarder"}
+{"/rva":74064,"/size":0,"/vaddr":6442525008,"@id":"__imp_StretchDIBits"}
+{"/rva":8442,"/size":18,"/vaddr":6442459386,"@id":"__imp_load_GdiGradientFill"}
+{"/rva":11121,"/size":18,"/vaddr":6442462065,"@id":"__imp_load_PlayEnhMetaFile"}

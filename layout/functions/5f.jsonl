@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31008,"/size":112,"@id":"CreateRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12648,"/size":84,"@id":"IsCreateRoundRectRgnPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8550,"/size":18,"@id":"__imp_load_GetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7776,"/size":18,"@id":"__imp_load_LPtoDP"}

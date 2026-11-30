@@ -1,0 +1,5 @@
+{"/rva":24624,"/size":0,"/vaddr":6442475568,"@id":"GetCharWidthW"}
+{"/rva":27104,"/size":0,"/vaddr":6442478048,"@id":"GetTextFaceW"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsSelectClipRgnPresent"}
+{"/rva":60812,"/size":0,"/vaddr":6442511756,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":8190,"/size":18,"/vaddr":6442459134,"@id":"__imp_load_SetWindowExtEx"}

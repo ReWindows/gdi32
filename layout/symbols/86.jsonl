@@ -1,0 +1,7 @@
+{"/rva":18688,"/size":0,"/vaddr":6442469632,"@id":"GetDIBits"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsRectanglePresent"}
+{"/rva":67120,"/size":0,"/vaddr":6442518064,"@id":"__hmod__ext_ms_win_gdi_dc_create_l1_1_2_dll"}
+{"/rva":41800,"/size":0,"/vaddr":6442492744,"@id":"__imp_HeapFree"}
+{"/rva":75264,"/size":0,"/vaddr":6442526208,"@id":"__imp_SelectClipRgn"}
+{"/rva":11733,"/size":19,"/vaddr":6442462677,"@id":"__imp_load_BeginGdiRendering"}
+{"/rva":41696,"/size":0,"/vaddr":6442492640,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

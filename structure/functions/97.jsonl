@@ -1,0 +1,4 @@
+{"@id":"EndGdiRendering","symbol_ids":["EndGdiRendering","EndGdiRendering_Forwarder"]}
+{"@id":"__imp_load_CreateMetaFileW","symbol_ids":["__imp_load_CreateMetaFileW"]}
+{"@id":"__imp_load_ExtTextOutA","symbol_ids":["__imp_load_ExtTextOutA"]}
+{"@id":"__imp_load_GetCharABCWidthsW","symbol_ids":["__imp_load_GetCharABCWidthsW"]}

@@ -1,0 +1,4 @@
+{"/rva":14992,"/size":0,"/vaddr":6442465936,"@id":"GetLayout"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsGetWorldTransformPresent"}
+{"/rva":13033,"/size":18,"/vaddr":6442463977,"@id":"__imp_load_ExtCreateRegion"}
+{"/rva":4953,"/size":23,"/vaddr":6442455897,"@id":"_initterm"}

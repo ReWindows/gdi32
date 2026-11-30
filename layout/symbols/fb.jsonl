@@ -1,0 +1,6 @@
+{"/rva":17264,"/size":80,"/vaddr":6442468208,"@id":"CreatePatternBrush_Forwarder"}
+{"/rva":11196,"/size":0,"/vaddr":6442462140,"@id":"IsBeginPathPresent"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsRectInRegionPresent"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"MaskBlt_Stub"}
+{"/rva":73976,"/size":0,"/vaddr":6442524920,"@id":"__imp_GetLayout"}
+{"/rva":12319,"/size":21,"/vaddr":6442463263,"@id":"__imp_load_DeleteObject"}

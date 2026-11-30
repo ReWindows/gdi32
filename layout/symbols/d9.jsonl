@@ -1,0 +1,3 @@
+{"/procedure_size":18,"/rva":33394,"/size":18,"/vaddr":6442484338,"@id":"__DllMainCRTStartup$filt$3"}
+{"/rva":75136,"/size":0,"/vaddr":6442526080,"@id":"__imp_EndPage"}
+{"/rva":8568,"/size":18,"/vaddr":6442459512,"@id":"__imp_load_CreateCompatibleBitmap"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":30832,"/size":96,"@id":"CreatePolygonRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12564,"/size":84,"@id":"IsCombineRgnPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6594,"/size":18,"@id":"__imp_load_GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12907,"/size":18,"@id":"__imp_load_GetRandomRgn"}

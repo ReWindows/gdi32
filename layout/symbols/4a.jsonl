@@ -1,0 +1,7 @@
+{"/rva":23712,"/size":128,"/vaddr":6442474656,"@id":"EnumFontFamiliesExW_Forwarder"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsGdiAlphaBlendPresent"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetCharWidthWPresent"}
+{"/rva":21824,"/size":0,"/vaddr":6442472768,"@id":"SetStretchBltMode"}
+{"/rva":9097,"/size":139,"/vaddr":6442460041,"@id":"__imp_load_TranslateCharsetInfo"}
+{"/rva":74608,"/size":0,"/vaddr":6442525552,"@id":"ext-ms-win-gdi-font-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":49736,"/size":0,"/vaddr":6442500680,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}

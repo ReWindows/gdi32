@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14528,"/size":112,"@id":"EnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24128,"/size":160,"@id":"ExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14736,"/size":80,"@id":"GetCurrentObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27200,"/size":96,"@id":"GetTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7902,"/size":18,"@id":"__imp_load_OffsetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13456,"/size":18,"@id":"__imp_load_StartPage"}

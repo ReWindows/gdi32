@@ -1,0 +1,3 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31552,"/size":96,"@id":"GetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13087,"/size":18,"@id":"__imp_load_CreatePolygonRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8334,"/size":18,"@id":"__imp_load_StretchBlt"}

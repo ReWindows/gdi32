@@ -1,0 +1,5 @@
+{"/rva":29072,"/size":0,"/vaddr":6442480016,"@id":"GetMetaFileBitsEx"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsCreateDIBitmapPresent"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsCreateRectRgnIndirectPresent"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsSetBkColorPresent"}
+{"/rva":5205,"/size":18,"/vaddr":6442456149,"@id":"__imp_load_ExcludeClipRect"}

@@ -1,0 +1,5 @@
+{"/rva":45152,"/size":0,"/vaddr":6442496096,"@id":"??_C@_1EI@GKHBELDE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetEnhMetaFileA"}
+{"/rva":31648,"/size":96,"/vaddr":6442482592,"@id":"GetRegionData_Forwarder"}
+{"/rva":26592,"/size":160,"/vaddr":6442477536,"@id":"GetTextExtentExPointW_Forwarder"}
+{"/rva":75312,"/size":0,"/vaddr":6442526256,"@id":"__imp_EqualRgn"}

@@ -1,0 +1,4 @@
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetMetaFileW_Stub"}
+{"/rva":27296,"/size":0,"/vaddr":6442478240,"@id":"RemoveFontMemResourceEx"}
+{"/rva":48060,"/size":0,"/vaddr":6442499004,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":8514,"/size":18,"/vaddr":6442459458,"@id":"__imp_load_GetWorldTransform"}

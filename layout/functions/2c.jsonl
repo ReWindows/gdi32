@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15408,"/size":112,"@id":"GetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27008,"/size":96,"@id":"GetTextFaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22016,"/size":112,"@id":"SetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8316,"/size":18,"@id":"__imp_load_CreateDIBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13051,"/size":18,"@id":"__imp_load_SetPolyFillMode"}

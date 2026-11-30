@@ -1,0 +1,4 @@
+{"/rva":26176,"/size":0,"/vaddr":6442477120,"@id":"GetTextCharsetInfo"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"TextOutA_Stub"}
+{"/rva":75032,"/size":0,"/vaddr":6442525976,"@id":"__imp_PlayEnhMetaFile"}
+{"/rva":7541,"/size":0,"/vaddr":6442458485,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_2_dll"}

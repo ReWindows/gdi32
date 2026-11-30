@@ -1,0 +1,9 @@
+{"/rva":30832,"/size":0,"/vaddr":6442481776,"@id":"CreatePolygonRgn"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"ExtCreatePen"}
+{"/rva":15600,"/size":112,"/vaddr":6442466544,"@id":"GetSystemPaletteEntries_Forwarder"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsCombineRgnPresent"}
+{"/rva":21824,"/size":80,"/vaddr":6442472768,"@id":"SetStretchBltMode_Forwarder"}
+{"/rva":75064,"/size":0,"/vaddr":6442526008,"@id":"__imp_CloseFigure"}
+{"/rva":75192,"/size":0,"/vaddr":6442526136,"@id":"__imp_GetDeviceCaps"}
+{"/rva":6594,"/size":18,"/vaddr":6442457538,"@id":"__imp_load_GetDCBrushColor"}
+{"/rva":12907,"/size":18,"/vaddr":6442463851,"@id":"__imp_load_GetRandomRgn"}

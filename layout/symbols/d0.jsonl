@@ -1,0 +1,4 @@
+{"/rva":31552,"/size":0,"/vaddr":6442482496,"@id":"GetRandomRgn"}
+{"/rva":32928,"/size":56,"/vaddr":6442483872,"@id":"StartPage_Forwarder"}
+{"/rva":13087,"/size":18,"/vaddr":6442464031,"@id":"__imp_load_CreatePolygonRgn"}
+{"/rva":8334,"/size":18,"/vaddr":6442459278,"@id":"__imp_load_StretchBlt"}

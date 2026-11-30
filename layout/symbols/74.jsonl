@@ -1,0 +1,5 @@
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetGlyphOutlineA_Stub"}
+{"/rva":11492,"/size":0,"/vaddr":6442462436,"@id":"IsBeginGdiRenderingPresent"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsCreateRectRgnPresent"}
+{"/procedure_size":18,"/rva":33376,"/size":18,"/vaddr":6442484320,"@id":"__DllMainCRTStartup$filt$2"}
+{"/rva":8604,"/size":18,"/vaddr":6442459548,"@id":"__imp_load_GetBkColor"}

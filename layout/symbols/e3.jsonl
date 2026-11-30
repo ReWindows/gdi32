@@ -1,0 +1,10 @@
+{"/rva":44736,"/size":0,"/vaddr":6442495680,"@id":"??_C@_1DK@LMHBCAL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsCreateCompatibleBitmapPresent"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetCharABCWidthsWPresent"}
+{"/rva":19616,"/size":112,"/vaddr":6442470560,"@id":"MoveToEx_Forwarder"}
+{"/rva":47644,"/size":0,"/vaddr":6442498588,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_2_dll"}
+{"/rva":75296,"/size":0,"/vaddr":6442526240,"@id":"__imp_ExtCreateRegion"}
+{"/rva":11031,"/size":18,"/vaddr":6442461975,"@id":"__imp_load_DeleteEnhMetaFile"}
+{"/rva":13159,"/size":139,"/vaddr":6442464103,"@id":"__imp_load_SetRectRgn"}
+{"/rva":74864,"/size":0,"/vaddr":6442525808,"@id":"ext-ms-win-gdi-font-l1-1-2_NULL_THUNK_DATA_DLA"}
+{"/rva":75216,"/size":0,"/vaddr":6442526160,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-1_NULL_THUNK_DATA_DLA"}

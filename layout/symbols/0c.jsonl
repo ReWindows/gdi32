@@ -1,0 +1,5 @@
+{"/rva":18320,"/size":80,"/vaddr":6442469264,"@id":"GetBkColor_Forwarder"}
+{"/rva":13336,"/size":0,"/vaddr":6442464280,"@id":"IsEndDocPresent"}
+{"/rva":6052,"/size":205,"/vaddr":6442456996,"@id":"IsSetDCBrushColorPresent"}
+{"/rva":73776,"/size":0,"/vaddr":6442524720,"@id":"__imp_CreateCompatibleDC"}
+{"/rva":75304,"/size":0,"/vaddr":6442526248,"@id":"__imp_SetPolyFillMode"}

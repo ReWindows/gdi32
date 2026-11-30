@@ -1,0 +1,4 @@
+{"@id":"GetTextExtentPointW","symbol_ids":["GetTextExtentPointW","GetTextExtentPointW_Forwarder"]}
+{"@id":"SetPixelFormat","symbol_ids":["SetPixelFormat","SetPixelFormat_Forwarder"]}
+{"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
+{"@id":"__imp_load_SetBkMode","symbol_ids":["__imp_load_SetBkMode"]}

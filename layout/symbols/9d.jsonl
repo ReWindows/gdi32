@@ -1,0 +1,5 @@
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"CreateColorSpaceW_Stub"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetCurrentPositionEx"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsOffsetRgnPresent"}
+{"/rva":75080,"/size":0,"/vaddr":6442526024,"@id":"__imp_EndPath"}
+{"/rva":74832,"/size":0,"/vaddr":6442525776,"@id":"__imp_GetTextColor"}

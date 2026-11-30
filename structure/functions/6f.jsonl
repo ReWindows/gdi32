@@ -1,0 +1,4 @@
+{"@id":"GetCharWidthA","symbol_ids":["GetCharWidthA","GetCharWidthA_Forwarder"]}
+{"@id":"GetDIBColorTable","symbol_ids":["GetDIBColorTable","GetDIBColorTable_Forwarder"]}
+{"@id":"__imp_load_GetStockObject","symbol_ids":["__imp_load_GetStockObject"]}
+{"@id":"__imp_load_IntersectClipRect","symbol_ids":["__imp_load_IntersectClipRect"]}

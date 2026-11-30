@@ -1,0 +1,4 @@
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsGetBkModePresent"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsGetObjectAPresent"}
+{"/rva":15872,"/size":80,"/vaddr":6442466816,"@id":"SaveDC_Forwarder"}
+{"/rva":75096,"/size":0,"/vaddr":6442526040,"@id":"__imp_BeginPath"}

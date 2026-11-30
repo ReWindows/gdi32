@@ -1,0 +1,5 @@
+{"/rva":31344,"/size":0,"/vaddr":6442482288,"@id":"ExtCreateRegion"}
+{"/rva":28992,"/size":80,"/vaddr":6442479936,"@id":"GetEnhMetaFileW_Forwarder"}
+{"/rva":21376,"/size":0,"/vaddr":6442472320,"@id":"SetGraphicsMode"}
+{"/rva":48528,"/size":0,"/vaddr":6442499472,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":49520,"/size":0,"/vaddr":6442500464,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLN"}

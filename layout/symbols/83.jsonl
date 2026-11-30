@@ -1,0 +1,5 @@
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"EnumFontFamiliesW_Stub"}
+{"/rva":25216,"/size":96,"/vaddr":6442476160,"@id":"GetFontUnicodeRanges_Forwarder"}
+{"/rva":32848,"/size":0,"/vaddr":6442483792,"@id":"StartDocW"}
+{"/rva":74960,"/size":0,"/vaddr":6442525904,"@id":"__imp_CloseMetaFile"}
+{"/rva":5802,"/size":0,"/vaddr":6442456746,"@id":"__tailMerge_ext_ms_win_gdi_dc_create_l1_1_1_dll"}

@@ -1,0 +1,8 @@
+{"/rva":10404,"/size":0,"/vaddr":6442461348,"@id":"IsDeleteMetaFilePresent"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsGetViewportOrgExPresent"}
+{"/rva":21712,"/size":0,"/vaddr":6442472656,"@id":"SetPixel"}
+{"/rva":27376,"/size":80,"/vaddr":6442478320,"@id":"SetTextAlign_Forwarder"}
+{"/rva":60612,"/size":0,"/vaddr":6442511556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":74552,"/size":0,"/vaddr":6442525496,"@id":"__imp_GetFontFileData"}
+{"/rva":73824,"/size":0,"/vaddr":6442524768,"@id":"__imp_GetObjectA"}
+{"/rva":11085,"/size":18,"/vaddr":6442462029,"@id":"__imp_load_GetEnhMetaFileHeader"}

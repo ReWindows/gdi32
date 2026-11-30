@@ -1,0 +1,9 @@
+{"/rva":27936,"/size":80,"/vaddr":6442478880,"@id":"CloseMetaFile_Forwarder"}
+{"/rva":16672,"/size":128,"/vaddr":6442467616,"@id":"CreateBitmap_Forwarder"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"CreateColorSpaceW"}
+{"/rva":28016,"/size":0,"/vaddr":6442478960,"@id":"CreateEnhMetaFileA"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"ExtSelectClipRgn_Stub"}
+{"/rva":25312,"/size":128,"/vaddr":6442476256,"@id":"GetGlyphIndicesW_Forwarder"}
+{"/rva":41952,"/size":0,"/vaddr":6442492896,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
+{"/rva":41992,"/size":0,"/vaddr":6442492936,"@id":"__xi_z"}
+{"/rva":49304,"/size":0,"/vaddr":6442500248,"@id":"ext-ms-win-gdi-metafile-l1-1-0_NULL_THUNK_DATA_DLN"}

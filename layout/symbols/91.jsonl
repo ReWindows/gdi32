@@ -1,0 +1,6 @@
+{"/rva":18576,"/size":112,"/vaddr":6442469520,"@id":"GetDIBColorTable_Forwarder"}
+{"/rva":24864,"/size":128,"/vaddr":6442475808,"@id":"GetFontFileData_Forwarder"}
+{"/rva":29984,"/size":0,"/vaddr":6442480928,"@id":"PathToRegion"}
+{"/rva":13728,"/size":0,"/vaddr":6442464672,"@id":"RectVisible"}
+{"/rva":6720,"/size":18,"/vaddr":6442457664,"@id":"__imp_load_GetDCOrgEx"}
+{"/rva":5506,"/size":0,"/vaddr":6442456450,"@id":"__tailMerge_ext_ms_win_gdi_dc_create_l1_1_2_dll"}

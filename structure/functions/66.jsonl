@@ -1,0 +1,4 @@
+{"@id":"GetFontFileInfo","symbol_ids":["GetFontFileInfo","GetFontFileInfo_Forwarder"]}
+{"@id":"GetOutlineTextMetricsA","symbol_ids":["GetOutlineTextMetricsA","GetOutlineTextMetricsA_Forwarder"]}
+{"@id":"SetRectRgn","symbol_ids":["SetRectRgn","SetRectRgn_Forwarder"]}
+{"@id":"__imp_load_SelectClipRgn","symbol_ids":["__imp_load_SelectClipRgn"]}

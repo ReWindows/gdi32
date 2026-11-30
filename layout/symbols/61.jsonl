@@ -1,0 +1,6 @@
+{"/rva":44024,"/size":0,"/vaddr":6442494968,"@id":"??_C@_1DG@IGEFNDBO@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":5968,"/size":0,"/vaddr":6442456912,"@id":"IsGetDCBrushColorPresent"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"MaskBlt"}
+{"/rva":21456,"/size":80,"/vaddr":6442472400,"@id":"SetLayout_Forwarder"}
+{"/rva":74128,"/size":0,"/vaddr":6442525072,"@id":"__imp_SetGraphicsMode"}
+{"/rva":13015,"/size":18,"/vaddr":6442463959,"@id":"__imp_load_OffsetRgn"}

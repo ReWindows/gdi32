@@ -1,0 +1,2 @@
+{"@id":"GetClipBox","confidence":"certain","coverage":"auto","exported":true,"id":"GetClipBox","is_code":true,"kind":"c-func","library":false,"mangled":"GetClipBox","ordinal":85,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}
+{"@id":"GetTextMetricsA","confidence":"certain","coverage":"auto","exported":true,"id":"GetTextMetricsA","is_code":true,"kind":"c-func","library":false,"mangled":"GetTextMetricsA","ordinal":143,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}

@@ -1,0 +1,8 @@
+{"/rva":17264,"/size":0,"/vaddr":6442468208,"@id":"CreatePatternBrush"}
+{"/rva":31120,"/size":0,"/vaddr":6442482064,"@id":"CreateRoundRectRgn"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetTextMetricsA_Stub"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsCreateDIBSectionPresent"}
+{"/rva":16128,"/size":0,"/vaddr":6442467072,"@id":"SelectPalette"}
+{"/rva":54168,"/size":0,"/vaddr":6442505112,"@id":"ext-ms-win-gdi-metafile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":75104,"/size":0,"/vaddr":6442526048,"@id":"ext-ms-win-gdi-path-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":75200,"/size":0,"/vaddr":6442526144,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLA"}

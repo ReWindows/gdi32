@@ -1,0 +1,4 @@
+{"/rva":17440,"/size":0,"/vaddr":6442468384,"@id":"CreateSolidBrush"}
+{"/rva":15136,"/size":0,"/vaddr":6442466080,"@id":"GetObjectA"}
+{"/rva":10404,"/size":0,"/vaddr":6442461348,"@id":"IsDeleteEnhMetaFilePresent"}
+{"/rva":6450,"/size":18,"/vaddr":6442457394,"@id":"__imp_load_RestoreDC"}

@@ -1,0 +1,4 @@
+{"/rva":28144,"/size":0,"/vaddr":6442479088,"@id":"CreateEnhMetaFileW"}
+{"/rva":10236,"/size":0,"/vaddr":6442461180,"@id":"IsGetEnhMetaFilePaletteEntriesPresent"}
+{"/rva":74472,"/size":0,"/vaddr":6442525416,"@id":"__imp_PlgBlt"}
+{"/rva":33232,"/size":48,"/vaddr":6442484176,"@id":"_guard_dispatch_icall"}

@@ -1,0 +1,7 @@
+{"/rva":28352,"/size":0,"/vaddr":6442479296,"@id":"CreateMetaFileW"}
+{"/rva":19120,"/size":0,"/vaddr":6442470064,"@id":"GetWindowExtEx"}
+{"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"IsCreateFontWPresent"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsGetBrushOrgExPresent"}
+{"/rva":41792,"/size":0,"/vaddr":6442492736,"@id":"__imp_GetProcessHeap"}
+{"/rva":8262,"/size":18,"/vaddr":6442459206,"@id":"__imp_load_StretchDIBits"}
+{"/rva":41824,"/size":0,"/vaddr":6442492768,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

@@ -1,0 +1,5 @@
+{"@id":"GetDCOrgEx","symbol_ids":["GetDCOrgEx","GetDCOrgEx_Forwarder"]}
+{"@id":"IsExtEscapePresent","symbol_ids":["IsExtEscapePresent"]}
+{"@id":"TextOutW","symbol_ids":["TextOutW","TextOutW_Forwarder"]}
+{"@id":"__imp_load_EnumMetaFile","symbol_ids":["__imp_load_EnumMetaFile"]}
+{"@id":"__imp_load_SelectObject","symbol_ids":["__imp_load_SelectObject"]}

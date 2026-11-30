@@ -1,0 +1,7 @@
+{"/rva":30704,"/size":128,"/vaddr":6442481648,"@id":"CombineRgn_Forwarder"}
+{"/rva":23968,"/size":160,"/vaddr":6442474912,"@id":"ExtTextOutA_Forwarder"}
+{"/rva":33024,"/size":48,"/vaddr":6442483968,"@id":"GetCurrentDpiInfo"}
+{"/rva":31552,"/size":96,"/vaddr":6442482496,"@id":"GetRandomRgn_Forwarder"}
+{"/rva":12564,"/size":84,"/vaddr":6442463508,"@id":"IsSetRectRgnPresent"}
+{"/rva":27376,"/size":0,"/vaddr":6442478320,"@id":"SetTextAlign"}
+{"/rva":6257,"/size":18,"/vaddr":6442457201,"@id":"__imp_load_GetObjectA"}

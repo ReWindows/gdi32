@@ -1,0 +1,6 @@
+{"/rva":13904,"/size":128,"/vaddr":6442464848,"@id":"CreateDCA_Forwarder"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"CreateFontA_Stub"}
+{"/rva":28512,"/size":0,"/vaddr":6442479456,"@id":"DeleteMetaFile"}
+{"/rva":24288,"/size":0,"/vaddr":6442475232,"@id":"GetCharABCWidthsW"}
+{"/rva":15408,"/size":112,"/vaddr":6442466352,"@id":"GetPaletteEntries_Forwarder"}
+{"/rva":31744,"/size":96,"/vaddr":6442482688,"@id":"GetRgnBox_Forwarder"}

@@ -1,0 +1,8 @@
+{"/rva":44848,"/size":0,"/vaddr":6442495792,"@id":"??_C@_1EK@OKIGLHIA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":31344,"/size":96,"/vaddr":6442482288,"@id":"ExtCreateRegion_Forwarder"}
+{"/rva":5968,"/size":0,"/vaddr":6442456912,"@id":"IsGetLayoutPresent"}
+{"/procedure_size":18,"/rva":33340,"/size":18,"/vaddr":6442484284,"@id":"__DllMainCRTStartup$filt$0"}
+{"/rva":75336,"/size":0,"/vaddr":6442526280,"@id":"__imp_CreateRectRgnIndirect"}
+{"/rva":5772,"/size":18,"/vaddr":6442456716,"@id":"__imp_load_DeleteDC"}
+{"/rva":10778,"/size":0,"/vaddr":6442461722,"@id":"__tailMerge_ext_ms_win_gdi_metafile_l1_1_1_dll"}
+{"/rva":53776,"/size":0,"/vaddr":6442504720,"@id":"ext-ms-win-gdi-font-l1-1-0_NULL_THUNK_DATA_DLB"}

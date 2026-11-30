@@ -1,0 +1,4 @@
+{"/rva":22944,"/size":112,"/vaddr":6442473888,"@id":"AddFontMemResourceEx_Forwarder"}
+{"/rva":26352,"/size":0,"/vaddr":6442477296,"@id":"GetTextColor"}
+{"/rva":74816,"/size":0,"/vaddr":6442525760,"@id":"__imp_GetProcessSessionFonts"}
+{"/rva":10162,"/size":18,"/vaddr":6442461106,"@id":"__imp_load_GetFontFileInfo"}

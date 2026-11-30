@@ -1,0 +1,5 @@
+{"/rva":25584,"/size":96,"/vaddr":6442476528,"@id":"GetKerningPairsA_Forwarder"}
+{"/rva":8724,"/size":0,"/vaddr":6442459668,"@id":"IsCreateFontIndirectWPresent"}
+{"/rva":74296,"/size":0,"/vaddr":6442525240,"@id":"__imp_SetWindowExtEx"}
+{"/rva":7686,"/size":18,"/vaddr":6442458630,"@id":"__imp_load_CreateBitmap"}
+{"/rva":33328,"/size":12,"/vaddr":6442484272,"@id":"_guard_xfg_dispatch_icall_nop"}

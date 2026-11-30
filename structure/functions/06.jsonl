@@ -1,0 +1,4 @@
+{"@id":"CloseEnhMetaFile","symbol_ids":["CloseEnhMetaFile","CloseEnhMetaFile_Forwarder"]}
+{"@id":"IsCreateHalftonePalettePresent","symbol_ids":["IsCreateHalftonePalettePresent","IsEnumObjectsPresent","IsGetDCBrushColorPresent","IsGetLayoutPresent","IsGetNearestPaletteIndexPresent","IsSelectClipPathPresent"]}
+{"@id":"__imp_load_CombineRgn","symbol_ids":["__imp_load_CombineRgn"]}
+{"@id":"__imp_load_GetBitmapBits","symbol_ids":["__imp_load_GetBitmapBits"]}

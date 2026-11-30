@@ -1,0 +1,5 @@
+{"/rva":15072,"/size":0,"/vaddr":6442466016,"@id":"GetNearestPaletteIndex"}
+{"/rva":15600,"/size":0,"/vaddr":6442466544,"@id":"GetSystemPaletteEntries"}
+{"/rva":10320,"/size":0,"/vaddr":6442461264,"@id":"IsCloseMetaFilePresent"}
+{"/rva":74408,"/size":0,"/vaddr":6442525352,"@id":"__imp_GetBrushOrgEx"}
+{"/rva":8424,"/size":18,"/vaddr":6442459368,"@id":"__imp_load_SetPixel"}

@@ -1,0 +1,6 @@
+{"/rva":14288,"/size":0,"/vaddr":6442465232,"@id":"DeleteDC"}
+{"/rva":30304,"/size":112,"/vaddr":6442481248,"@id":"EndGdiRendering_Forwarder"}
+{"/rva":29824,"/size":80,"/vaddr":6442480768,"@id":"EndPath_Forwarder"}
+{"/rva":74568,"/size":0,"/vaddr":6442525512,"@id":"__imp_EnumFontFamiliesA"}
+{"/rva":75344,"/size":0,"/vaddr":6442526288,"@id":"__imp_SetMetaRgn"}
+{"/rva":75232,"/size":0,"/vaddr":6442526176,"@id":"ext-ms-win-rtcore-gdi-object-l1-1-0_NULL_THUNK_DATA_DLA"}

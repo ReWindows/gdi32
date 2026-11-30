@@ -1,0 +1,3 @@
+{"@id":"CreatePalette","symbol_ids":["CreatePalette","CreatePalette_Forwarder"]}
+{"@id":"GetDeviceCaps","symbol_ids":["GetDeviceCaps","GetDeviceCaps_Forwarder"]}
+{"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}

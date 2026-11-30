@@ -1,0 +1,5 @@
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"ExtSelectClipRgn"}
+{"/rva":14816,"/size":0,"/vaddr":6442465760,"@id":"GetDCBrushColor"}
+{"/rva":74784,"/size":0,"/vaddr":6442525728,"@id":"__imp_EnumFontsW"}
+{"/rva":41728,"/size":0,"/vaddr":6442492672,"@id":"__imp__initterm"}
+{"/rva":11139,"/size":18,"/vaddr":6442462083,"@id":"__imp_load_GetEnhMetaFileW"}

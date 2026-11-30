@@ -1,0 +1,4 @@
+{"/rva":24992,"/size":128,"/vaddr":6442475936,"@id":"GetFontFileInfo_Forwarder"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsRealizePalettePresent"}
+{"/rva":29584,"/size":0,"/vaddr":6442480528,"@id":"SetMetaFileBitsEx"}
+{"/rva":10054,"/size":18,"/vaddr":6442460998,"@id":"__imp_load_GetTextExtentPointW"}

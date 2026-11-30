@@ -1,0 +1,4 @@
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsGetClipBoxPresent"}
+{"/rva":9964,"/size":18,"/vaddr":6442460908,"@id":"__imp_load_CreateFontW"}
+{"/rva":8010,"/size":18,"/vaddr":6442458954,"@id":"__imp_load_GdiTransparentBlt"}
+{"/rva":54624,"/size":0,"/vaddr":6442505568,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLB"}

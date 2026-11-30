@@ -1,0 +1,6 @@
+{"/rva":15792,"/size":80,"/vaddr":6442466736,"@id":"RestoreDC_Forwarder"}
+{"/rva":21376,"/size":80,"/vaddr":6442472320,"@id":"SetGraphicsMode_Forwarder"}
+{"/rva":27536,"/size":80,"/vaddr":6442478480,"@id":"SetTextColor_Forwarder"}
+{"/rva":67360,"/size":0,"/vaddr":6442518304,"@id":"__hmod__ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
+{"/rva":75040,"/size":0,"/vaddr":6442525984,"@id":"__imp_GetEnhMetaFileW"}
+{"/rva":10108,"/size":18,"/vaddr":6442461052,"@id":"__imp_load_GetTextExtentExPointW"}

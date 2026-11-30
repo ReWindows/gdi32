@@ -1,0 +1,1 @@
+{"@id":"CreateRectRgnIndirect","confidence":"certain","coverage":"auto","exported":true,"id":"CreateRectRgnIndirect","is_code":true,"kind":"c-func","library":false,"mangled":"CreateRectRgnIndirect","ordinal":40,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}

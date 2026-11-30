@@ -1,0 +1,4 @@
+{"@id":"BeginGdiRendering","symbol_ids":["BeginGdiRendering","BeginGdiRendering_Forwarder"]}
+{"@id":"GetEnhMetaFilePaletteEntries","symbol_ids":["GetEnhMetaFilePaletteEntries","GetEnhMetaFilePaletteEntries_Forwarder"]}
+{"@id":"__imp_load_CloseEnhMetaFile","symbol_ids":["__imp_load_CloseEnhMetaFile"]}
+{"@id":"__imp_load_GetDIBColorTable","symbol_ids":["__imp_load_GetDIBColorTable"]}

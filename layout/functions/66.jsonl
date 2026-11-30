@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":24992,"/size":128,"@id":"GetFontFileInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25776,"/size":96,"@id":"GetOutlineTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32512,"/size":128,"@id":"SetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12961,"/size":18,"@id":"__imp_load_SelectClipRgn"}

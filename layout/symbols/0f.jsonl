@@ -1,0 +1,5 @@
+{"/rva":13486,"/size":18,"/vaddr":6442464430,"@id":"ApiSetQueryApiSetPresence"}
+{"/rva":17344,"/size":96,"/vaddr":6442468288,"@id":"CreatePen_Forwarder"}
+{"/rva":32640,"/size":64,"/vaddr":6442483584,"@id":"EndDoc_Forwarder"}
+{"/rva":74448,"/size":0,"/vaddr":6442525392,"@id":"__imp_GetDIBColorTable"}
+{"/rva":73888,"/size":0,"/vaddr":6442524832,"@id":"__imp_GetObjectW"}

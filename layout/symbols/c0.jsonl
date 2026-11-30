@@ -1,0 +1,3 @@
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetGlyphIndicesA"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsGetSystemPaletteEntriesPresent"}
+{"/rva":8100,"/size":18,"/vaddr":6442459044,"@id":"__imp_load_GetDIBits"}

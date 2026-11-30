@@ -1,0 +1,4 @@
+{"/rva":25968,"/size":128,"/vaddr":6442476912,"@id":"GetProcessSessionFonts_Forwarder"}
+{"/rva":15520,"/size":0,"/vaddr":6442466464,"@id":"GetStockObject"}
+{"/rva":74080,"/size":0,"/vaddr":6442525024,"@id":"__imp_GetWorldTransform"}
+{"/rva":10621,"/size":0,"/vaddr":6442461565,"@id":"__tailMerge_ext_ms_win_gdi_metafile_l1_1_0_dll"}

@@ -1,0 +1,2 @@
+{"@id":"CreateFontIndirectW","confidence":"certain","coverage":"auto","exported":true,"id":"CreateFontIndirectW","is_code":true,"kind":"c-func","library":false,"mangled":"CreateFontIndirectW","ordinal":28,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}
+{"@id":"__imp_GetTextFaceA","confidence":"certain","coverage":"auto","exported":false,"id":"__imp_GetTextFaceA","is_code":false,"kind":"c-func","library":false,"mangled":"__imp_GetTextFaceA","provenance":"pdb","sig":{"is_const":false,"params":[],"parse_ok":false}}

@@ -1,0 +1,3 @@
+{"@id":"BeginPath","confidence":"certain","coverage":"auto","exported":true,"id":"BeginPath","is_code":true,"kind":"c-func","library":false,"mangled":"BeginPath","ordinal":5,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}
+{"@id":"SaveDC","confidence":"certain","coverage":"auto","exported":true,"id":"SaveDC","is_code":true,"kind":"c-func","library":false,"mangled":"SaveDC","ordinal":174,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}
+{"@id":"SetMetaRgn","confidence":"certain","coverage":"auto","exported":true,"id":"SetMetaRgn","is_code":true,"kind":"c-func","library":false,"mangled":"SetMetaRgn","ordinal":194,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}

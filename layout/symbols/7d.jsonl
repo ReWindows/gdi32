@@ -1,0 +1,8 @@
+{"/rva":28432,"/size":80,"/vaddr":6442479376,"@id":"DeleteEnhMetaFile_Forwarder"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetGlyphOutlineWPresent"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"StrokePath"}
+{"/rva":27616,"/size":128,"/vaddr":6442478560,"@id":"TextOutW_Forwarder"}
+{"/rva":75392,"/size":0,"/vaddr":6442526336,"@id":"__imp_CreateRoundRectRgn"}
+{"/rva":75088,"/size":0,"/vaddr":6442526032,"@id":"__imp_PathToRegion"}
+{"/rva":11401,"/size":18,"/vaddr":6442462345,"@id":"__imp_load_CloseFigure"}
+{"/rva":41736,"/size":0,"/vaddr":6442492680,"@id":"api-ms-win-core-crt-l2-1-0_NULL_THUNK_DATA"}

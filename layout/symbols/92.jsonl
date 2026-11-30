@@ -1,0 +1,3 @@
+{"/rva":19216,"/size":0,"/vaddr":6442470160,"@id":"GetWindowOrgEx"}
+{"/rva":27296,"/size":80,"/vaddr":6442478240,"@id":"RemoveFontMemResourceEx_Forwarder"}
+{"/rva":74168,"/size":0,"/vaddr":6442525112,"@id":"__imp_PatBlt"}

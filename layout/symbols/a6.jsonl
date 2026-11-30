@@ -1,0 +1,5 @@
+{"/rva":18400,"/size":0,"/vaddr":6442469344,"@id":"GetBkMode"}
+{"/rva":10404,"/size":0,"/vaddr":6442461348,"@id":"IsGetMetaFileBitsExPresent"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsSetStretchBltModePresent"}
+{"/rva":47548,"/size":0,"/vaddr":6442498492,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_2_dll"}
+{"/rva":75400,"/size":0,"/vaddr":6442526344,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-1_NULL_THUNK_DATA_DLA"}

@@ -1,0 +1,4 @@
+{"/rva":20080,"/size":0,"/vaddr":6442471024,"@id":"PlgBlt"}
+{"/rva":60752,"/size":0,"/vaddr":6442511696,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
+{"/rva":5633,"/size":139,"/vaddr":6442456577,"@id":"__imp_load_CreateDCA"}
+{"/rva":49352,"/size":0,"/vaddr":6442500296,"@id":"ext-ms-win-gdi-metafile-l1-1-1_NULL_THUNK_DATA_DLN"}

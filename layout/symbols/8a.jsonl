@@ -1,0 +1,4 @@
+{"/rva":28592,"/size":0,"/vaddr":6442479536,"@id":"EnumMetaFile"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetGlyphOutlineA"}
+{"/rva":74264,"/size":0,"/vaddr":6442525208,"@id":"__imp_GetViewportOrgEx"}
+{"/rva":10000,"/size":18,"/vaddr":6442460944,"@id":"__imp_load_EnumFontsW"}

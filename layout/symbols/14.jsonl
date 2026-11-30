@@ -1,0 +1,5 @@
+{"/rva":16800,"/size":96,"/vaddr":6442467744,"@id":"CreateCompatibleBitmap_Forwarder"}
+{"/rva":31120,"/size":128,"/vaddr":6442482064,"@id":"CreateRoundRectRgn_Forwarder"}
+{"/rva":26288,"/size":0,"/vaddr":6442477232,"@id":"GetTextCharset"}
+{"/rva":11455,"/size":18,"/vaddr":6442462399,"@id":"__imp_load_BeginPath"}
+{"/rva":9411,"/size":18,"/vaddr":6442460355,"@id":"__imp_load_GetCharWidthA"}

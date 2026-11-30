@@ -1,0 +1,7 @@
+{"/rva":17120,"/size":144,"/vaddr":6442468064,"@id":"CreateDIBitmap_Forwarder"}
+{"/rva":19312,"/size":0,"/vaddr":6442470256,"@id":"GetWorldTransform"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetTextFaceWPresent"}
+{"/rva":20784,"/size":112,"/vaddr":6442471728,"@id":"SetBrushOrgEx_Forwarder"}
+{"/rva":74320,"/size":0,"/vaddr":6442525264,"@id":"__imp_SetViewportExtEx"}
+{"/rva":8226,"/size":18,"/vaddr":6442459170,"@id":"__imp_load_SetWindowOrgEx"}
+{"/rva":73816,"/size":0,"/vaddr":6442524760,"@id":"ext-ms-win-gdi-dc-create-l1-1-2_NULL_THUNK_DATA_DLA"}

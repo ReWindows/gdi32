@@ -1,0 +1,3 @@
+{"@id":"CreateICW","confidence":"certain","coverage":"auto","exported":true,"id":"CreateICW","is_code":true,"kind":"c-func","library":false,"mangled":"CreateICW","ordinal":32,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}
+{"@id":"Polygon","confidence":"certain","coverage":"auto","exported":true,"id":"Polygon","is_code":true,"kind":"c-func","library":false,"mangled":"Polygon","ordinal":165,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}
+{"@id":"SetPolyFillMode","confidence":"certain","coverage":"auto","exported":true,"id":"SetPolyFillMode","is_code":true,"kind":"c-func","library":false,"mangled":"SetPolyFillMode","ordinal":197,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}

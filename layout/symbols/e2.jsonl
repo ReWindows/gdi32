@@ -1,0 +1,4 @@
+{"/rva":75176,"/size":0,"/vaddr":6442526120,"@id":"__imp_EndGdiRendering"}
+{"/rva":74792,"/size":0,"/vaddr":6442525736,"@id":"__imp_GetTextExtentPoint32W"}
+{"/rva":9248,"/size":0,"/vaddr":6442460192,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_2_dll"}
+{"/rva":53088,"/size":0,"/vaddr":6442504032,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLB"}

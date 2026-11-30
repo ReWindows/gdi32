@@ -1,0 +1,5 @@
+{"/rva":18928,"/size":0,"/vaddr":6442469872,"@id":"GetPixel"}
+{"/rva":41832,"/size":0,"/vaddr":6442492776,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":74392,"/size":0,"/vaddr":6442525336,"@id":"__imp_LPtoDP"}
+{"/rva":10198,"/size":18,"/vaddr":6442461142,"@id":"__imp_load_GetFontUnicodeRanges"}
+{"/rva":13438,"/size":18,"/vaddr":6442464382,"@id":"__imp_load_StartDocA"}

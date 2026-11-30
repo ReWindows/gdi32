@@ -1,0 +1,5 @@
+{"/rva":16976,"/size":0,"/vaddr":6442467920,"@id":"CreateDIBSection"}
+{"/rva":24128,"/size":160,"/vaddr":6442475072,"@id":"ExtTextOutW_Forwarder"}
+{"/rva":19216,"/size":96,"/vaddr":6442470160,"@id":"GetWindowOrgEx_Forwarder"}
+{"/rva":9802,"/size":18,"/vaddr":6442460746,"@id":"__imp_load_GetTextExtentPoint32W"}
+{"/rva":7740,"/size":18,"/vaddr":6442458684,"@id":"__imp_load_SwapBuffers"}

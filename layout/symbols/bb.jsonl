@@ -1,0 +1,5 @@
+{"/rva":18320,"/size":0,"/vaddr":6442469264,"@id":"GetBkColor"}
+{"/rva":28816,"/size":96,"/vaddr":6442479760,"@id":"GetEnhMetaFileHeader_Forwarder"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsGetDIBColorTablePresent"}
+{"/rva":5968,"/size":84,"/vaddr":6442456912,"@id":"IsSelectClipPathPresent"}
+{"/rva":74240,"/size":0,"/vaddr":6442525184,"@id":"__imp_GetPixel"}

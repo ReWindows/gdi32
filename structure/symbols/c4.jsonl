@@ -1,0 +1,1 @@
+{"@id":"IsGetTextCharsetInfoPresent","confidence":"certain","coverage":"auto","exported":false,"id":"IsGetTextCharsetInfoPresent","is_code":true,"kind":"c-func","library":false,"mangled":"IsGetTextCharsetInfoPresent","provenance":"pdb","sig":{"is_const":false,"params":[],"parse_ok":false}}

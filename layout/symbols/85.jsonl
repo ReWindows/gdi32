@@ -1,0 +1,7 @@
+{"/rva":31008,"/size":112,"/vaddr":6442481952,"@id":"CreateRectRgn_Forwarder"}
+{"/rva":18224,"/size":96,"/vaddr":6442469168,"@id":"GetBitmapBits_Forwarder"}
+{"/rva":28912,"/size":80,"/vaddr":6442479856,"@id":"GetEnhMetaFilePaletteEntries_Forwarder"}
+{"/rva":8724,"/size":0,"/vaddr":6442459668,"@id":"IsGetTextMetricsWPresent"}
+{"/rva":41704,"/size":0,"/vaddr":6442492648,"@id":"__imp___C_specific_handler"}
+{"/rva":9567,"/size":0,"/vaddr":6442460511,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_3_dll"}
+{"/rva":41888,"/size":0,"/vaddr":6442492832,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

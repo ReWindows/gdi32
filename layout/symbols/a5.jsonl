@@ -1,0 +1,5 @@
+{"/rva":45280,"/size":0,"/vaddr":6442496224,"@id":"??_C@_1EC@CFNBFEHK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":24400,"/size":0,"/vaddr":6442475344,"@id":"GetCharWidth32A"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetKerningPairsWPresent"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsSetTextColorPresent"}
+{"/rva":74944,"/size":0,"/vaddr":6442525888,"@id":"__imp_GetWinMetaFileBits"}

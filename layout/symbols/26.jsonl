@@ -1,0 +1,5 @@
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsGetWindowExtExPresent"}
+{"/rva":41928,"/size":0,"/vaddr":6442492872,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":8532,"/size":18,"/vaddr":6442459476,"@id":"__imp_load_CreateDIBSection"}
+{"/rva":7920,"/size":18,"/vaddr":6442458864,"@id":"__imp_load_SetDIBitsToDevice"}
+{"/rva":53120,"/size":0,"/vaddr":6442504064,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLB"}

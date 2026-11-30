@@ -1,0 +1,5 @@
+{"/rva":29664,"/size":80,"/vaddr":6442480608,"@id":"BeginPath_Forwarder"}
+{"/rva":26288,"/size":64,"/vaddr":6442477232,"@id":"GetTextCharset_Forwarder"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetViewportExtEx"}
+{"/rva":11473,"/size":19,"/vaddr":6442462417,"@id":"__imp_load_FillPath"}
+{"/rva":6684,"/size":18,"/vaddr":6442457628,"@id":"__imp_load_GetPaletteEntries"}

@@ -1,0 +1,6 @@
+{"/rva":22944,"/size":0,"/vaddr":6442473888,"@id":"AddFontMemResourceEx"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetGlyphIndicesWPresent"}
+{"/rva":19728,"/size":0,"/vaddr":6442470672,"@id":"OffsetViewportOrgEx"}
+{"/rva":73960,"/size":0,"/vaddr":6442524904,"@id":"__imp_CreateHalftonePalette"}
+{"/rva":8046,"/size":18,"/vaddr":6442458990,"@id":"__imp_load_CreatePatternBrush"}
+{"/rva":8352,"/size":18,"/vaddr":6442459296,"@id":"__imp_load_SetGraphicsMode"}

@@ -1,0 +1,5 @@
+{"/rva":15520,"/size":80,"/vaddr":6442466464,"@id":"GetStockObject_Forwarder"}
+{"/rva":20624,"/size":0,"/vaddr":6442471568,"@id":"SetBkColor"}
+{"/rva":16240,"/size":0,"/vaddr":6442467184,"@id":"SetDCBrushColor"}
+{"/rva":75280,"/size":0,"/vaddr":6442526224,"@id":"__imp_CreateRectRgn"}
+{"/rva":9447,"/size":18,"/vaddr":6442460391,"@id":"__imp_load_GetFontRealizationInfo"}

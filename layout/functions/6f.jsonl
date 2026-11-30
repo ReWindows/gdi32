@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":24512,"/size":112,"@id":"GetCharWidthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18576,"/size":112,"@id":"GetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6648,"/size":18,"@id":"__imp_load_GetStockObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12545,"/size":19,"@id":"__imp_load_IntersectClipRect"}

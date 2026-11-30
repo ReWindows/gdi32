@@ -1,0 +1,5 @@
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsCreatePalettePresent"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetCharWidthAPresent"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsGetDIBitsPresent"}
+{"/rva":74704,"/size":0,"/vaddr":6442525648,"@id":"__imp_TextOutW"}
+{"/rva":6540,"/size":18,"/vaddr":6442457484,"@id":"__imp_load_CreateHalftonePalette"}

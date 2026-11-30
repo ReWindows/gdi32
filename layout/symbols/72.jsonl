@@ -1,0 +1,7 @@
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"Arc"}
+{"/rva":23056,"/size":0,"/vaddr":6442474000,"@id":"CreateFontIndirectA"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsGetBitmapBitsPresent"}
+{"/rva":27456,"/size":80,"/vaddr":6442478400,"@id":"SetTextCharacterExtra_Forwarder"}
+{"/rva":41904,"/size":0,"/vaddr":6442492848,"@id":"__imp_EncodePointer"}
+{"/rva":12041,"/size":139,"/vaddr":6442462985,"@id":"__imp_load_ExtEscape"}
+{"/rva":7106,"/size":0,"/vaddr":6442458050,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_0_dll"}

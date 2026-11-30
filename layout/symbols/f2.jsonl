@@ -1,0 +1,4 @@
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"ExtCreatePen_Stub"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetMetaFileA"}
+{"/rva":21456,"/size":0,"/vaddr":6442472400,"@id":"SetLayout"}
+{"/rva":74688,"/size":0,"/vaddr":6442525632,"@id":"__imp_SetTextColor"}

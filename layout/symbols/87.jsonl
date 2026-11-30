@@ -1,0 +1,5 @@
+{"/rva":15072,"/size":64,"/vaddr":6442466016,"@id":"GetNearestPaletteIndex_Forwarder"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsGdiTransparentBltPresent"}
+{"/rva":67128,"/size":0,"/vaddr":6442518072,"@id":"__hmod__ext_ms_win_gdi_dc_create_l1_1_0_dll"}
+{"/rva":73936,"/size":0,"/vaddr":6442524880,"@id":"__imp_GetClipBox"}
+{"/rva":6612,"/size":18,"/vaddr":6442457556,"@id":"__imp_load_GetClipBox"}

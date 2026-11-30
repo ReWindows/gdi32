@@ -1,0 +1,5 @@
+{"/rva":28432,"/size":0,"/vaddr":6442479376,"@id":"DeleteEnhMetaFile"}
+{"/rva":14992,"/size":80,"/vaddr":6442465936,"@id":"GetLayout_Forwarder"}
+{"/rva":26752,"/size":0,"/vaddr":6442477696,"@id":"GetTextExtentPoint32W"}
+{"/rva":60712,"/size":0,"/vaddr":6442511656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":73808,"/size":0,"/vaddr":6442524752,"@id":"__imp_CreateDCA"}

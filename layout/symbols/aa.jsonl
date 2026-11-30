@@ -1,0 +1,4 @@
+{"/rva":16896,"/size":0,"/vaddr":6442467840,"@id":"CreateDIBPatternBrushPt"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetCharacterPlacementA_Stub"}
+{"/rva":26752,"/size":128,"/vaddr":6442477696,"@id":"GetTextExtentPoint32W_Forwarder"}
+{"/rva":47420,"/size":0,"/vaddr":6442498364,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_1_dll"}

@@ -1,0 +1,1 @@
+{"@id":"GetMetaFileW","confidence":"certain","coverage":"auto","exported":true,"id":"GetMetaFileW","is_code":true,"kind":"c-func","library":false,"mangled":"GetMetaFileW","ordinal":116,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}

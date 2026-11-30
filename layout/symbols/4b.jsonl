@@ -1,0 +1,5 @@
+{"/rva":31440,"/size":0,"/vaddr":6442482384,"@id":"FillRgn"}
+{"/rva":18480,"/size":96,"/vaddr":6442469424,"@id":"GetBrushOrgEx_Forwarder"}
+{"/rva":19024,"/size":96,"/vaddr":6442469968,"@id":"GetViewportOrgEx_Forwarder"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsSetWindowExtExPresent"}
+{"/rva":9483,"/size":18,"/vaddr":6442460427,"@id":"__imp_load_CreateFontIndirectW"}

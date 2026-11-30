@@ -1,0 +1,7 @@
+{"/rva":14032,"/size":128,"/vaddr":6442464976,"@id":"CreateDCW_Forwarder"}
+{"/rva":29904,"/size":0,"/vaddr":6442480848,"@id":"FillPath"}
+{"/rva":8892,"/size":205,"/vaddr":6442459836,"@id":"IsGetTextExtentExPointIPresent"}
+{"/rva":32256,"/size":0,"/vaddr":6442483200,"@id":"SelectClipRgn"}
+{"/rva":74152,"/size":0,"/vaddr":6442525096,"@id":"__imp_GetBitmapBits"}
+{"/rva":7866,"/size":18,"/vaddr":6442458810,"@id":"__imp_load_SetViewportOrgEx"}
+{"/rva":7384,"/size":0,"/vaddr":6442458328,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_3_dll"}

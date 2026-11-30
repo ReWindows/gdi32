@@ -1,0 +1,7 @@
+{"/rva":43168,"/size":0,"/vaddr":6442494112,"@id":"??_C@_1EA@HIBBHGED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"IsGetFontUnicodeRangesPresent"}
+{"/rva":29296,"/size":0,"/vaddr":6442480240,"@id":"PlayEnhMetaFile"}
+{"/rva":22352,"/size":96,"/vaddr":6442473296,"@id":"SetWorldTransform_Forwarder"}
+{"/rva":33072,"/size":48,"/vaddr":6442484016,"@id":"UnrealizeObject_Stub"}
+{"/rva":74672,"/size":0,"/vaddr":6442525616,"@id":"__imp_GetGlyphIndicesW"}
+{"/rva":9236,"/size":139,"/vaddr":6442460180,"@id":"__imp_load_GetCharWidthW"}

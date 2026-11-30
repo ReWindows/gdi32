@@ -1,0 +1,7 @@
+{"/rva":27008,"/size":96,"/vaddr":6442477952,"@id":"GetTextFaceA_Forwarder"}
+{"/rva":22128,"/size":0,"/vaddr":6442473072,"@id":"SetWindowExtEx"}
+{"/rva":4404,"/size":276,"/vaddr":6442455348,"@id":"__DllMainCRTStartup"}
+{"/rva":67400,"/size":0,"/vaddr":6442518344,"@id":"__hmod__ext_ms_win_gdi_print_l1_1_0_dll"}
+{"/rva":73984,"/size":0,"/vaddr":6442524928,"@id":"__imp_EnumObjects"}
+{"/rva":73920,"/size":0,"/vaddr":6442524864,"@id":"__imp_GetSystemPaletteEntries"}
+{"/rva":73832,"/size":0,"/vaddr":6442524776,"@id":"__imp_SelectObject"}

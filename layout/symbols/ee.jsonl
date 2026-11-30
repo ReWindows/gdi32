@@ -1,0 +1,4 @@
+{"/rva":18032,"/size":192,"/vaddr":6442468976,"@id":"GdiTransparentBlt_Forwarder"}
+{"/rva":15312,"/size":0,"/vaddr":6442466256,"@id":"GetObjectW"}
+{"/rva":7992,"/size":18,"/vaddr":6442458936,"@id":"__imp_load_ChoosePixelFormat"}
+{"/rva":75056,"/size":0,"/vaddr":6442526000,"@id":"ext-ms-win-gdi-metafile-l1-1-2_NULL_THUNK_DATA_DLA"}

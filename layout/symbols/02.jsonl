@@ -1,0 +1,6 @@
+{"/rva":43104,"/size":0,"/vaddr":6442494048,"@id":"??_C@_1EA@MAKNBBCG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":17120,"/size":0,"/vaddr":6442468064,"@id":"CreateDIBitmap"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsCreatePolygonRgnPresent"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"SetICMMode"}
+{"/rva":74416,"/size":0,"/vaddr":6442525360,"@id":"__imp_SetPixel"}
+{"/rva":4976,"/size":24,"/vaddr":6442455920,"@id":"_guard_check_icall_nop"}

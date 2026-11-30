@@ -1,0 +1,5 @@
+{"/rva":23456,"/size":0,"/vaddr":6442474400,"@id":"EnumFontFamiliesA"}
+{"/rva":67160,"/size":0,"/vaddr":6442518104,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_1_dll"}
+{"/rva":75272,"/size":0,"/vaddr":6442526216,"@id":"__imp_GetRegionData"}
+{"/rva":74432,"/size":0,"/vaddr":6442525376,"@id":"__imp_SetMapMode"}
+{"/rva":10941,"/size":18,"/vaddr":6442461885,"@id":"__imp_load_CreateEnhMetaFileA"}

@@ -1,0 +1,5 @@
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetTextExtentPointA_Stub"}
+{"/rva":32064,"/size":0,"/vaddr":6442483008,"@id":"PtInRegion"}
+{"/rva":60792,"/size":0,"/vaddr":6442511736,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":12180,"/size":139,"/vaddr":6442463124,"@id":"__imp_load_GetDeviceCaps"}
+{"/rva":9694,"/size":18,"/vaddr":6442460638,"@id":"__imp_load_GetTextExtentExPointI"}

@@ -1,0 +1,2 @@
+{"@id":"IsCreateBitmapIndirectPresent","symbol_ids":["IsCreateBitmapIndirectPresent","IsCreatePatternBrushPresent","IsCreatePenPresent","IsDPtoLPPresent","IsGdiAlphaBlendPresent","IsGetBkColorPresent","IsGetBkModePresent","IsGetPixelPresent","IsGetViewportOrgExPresent","IsOffsetViewportOrgExPresent","IsPatBltPresent","IsPolylinePresent","IsRectanglePresent","IsSetBkColorPresent","IsSetBkModePresent","IsSetStretchBltModePresent","IsSetWindowExtExPresent","IsSetWindowOrgExPresent"]}
+{"@id":"SetBrushOrgEx","symbol_ids":["SetBrushOrgEx","SetBrushOrgEx_Forwarder"]}

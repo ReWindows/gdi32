@@ -1,0 +1,9 @@
+{"/rva":30064,"/size":0,"/vaddr":6442481008,"@id":"BeginGdiRendering"}
+{"/rva":28912,"/size":0,"/vaddr":6442479856,"@id":"GetEnhMetaFilePaletteEntries"}
+{"/rva":8808,"/size":84,"/vaddr":6442459752,"@id":"IsTextOutWPresent"}
+{"/rva":16128,"/size":112,"/vaddr":6442467072,"@id":"SelectPalette_Forwarder"}
+{"/rva":47676,"/size":0,"/vaddr":6442498620,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_3_dll"}
+{"/rva":11157,"/size":18,"/vaddr":6442462101,"@id":"__imp_load_CloseEnhMetaFile"}
+{"/rva":8496,"/size":18,"/vaddr":6442459440,"@id":"__imp_load_GetDIBColorTable"}
+{"/rva":45584,"/size":0,"/vaddr":6442496528,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":10482,"/size":0,"/vaddr":6442461426,"@id":"__tailMerge_ext_ms_win_gdi_metafile_l1_1_2_dll"}

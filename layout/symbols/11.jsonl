@@ -1,0 +1,7 @@
+{"/rva":21904,"/size":112,"/vaddr":6442472848,"@id":"SetViewportExtEx_Forwarder"}
+{"/rva":67328,"/size":0,"/vaddr":6442518272,"@id":"__hmod__ext_ms_win_gdi_render_l1_1_0_dll"}
+{"/rva":74576,"/size":0,"/vaddr":6442525520,"@id":"__imp_EnumFontFamiliesExW"}
+{"/rva":74360,"/size":0,"/vaddr":6442525304,"@id":"__imp_SetDIBitsToDevice"}
+{"/rva":43296,"/size":0,"/vaddr":6442494240,"@id":"__sz_ext_ms_win_gdi_dc_create_l1_1_2_dll"}
+{"/rva":44704,"/size":0,"/vaddr":6442495648,"@id":"__sz_ext_ms_win_gdi_path_l1_1_0_dll"}
+{"/rva":53792,"/size":0,"/vaddr":6442504736,"@id":"ext-ms-win-gdi-font-l1-1-1_NULL_THUNK_DATA_DLB"}

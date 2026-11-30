@@ -1,0 +1,2 @@
+{"@id":"IsCreatePalettePresent","symbol_ids":["IsCreatePalettePresent","IsGetClipBoxPresent","IsGetCurrentObjectPresent","IsGetDCOrgExPresent","IsGetObjectAPresent","IsGetObjectTypePresent","IsGetObjectWPresent","IsGetPaletteEntriesPresent","IsGetStockObjectPresent","IsGetSystemPaletteEntriesPresent","IsRealizePalettePresent","IsRestoreDCPresent","IsSaveDCPresent","IsSelectObjectPresent","IsSelectPalettePresent","IsSetDCBrushColorPresent"]}
+{"@id":"__imp_load_CreateHalftonePalette","symbol_ids":["__imp_load_CreateHalftonePalette"]}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31248,"/size":96,"@id":"EqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20384,"/size":112,"@id":"Polyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13069,"/size":18,"@id":"__imp_load_EqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9784,"/size":18,"@id":"__imp_load_SetTextColor"}

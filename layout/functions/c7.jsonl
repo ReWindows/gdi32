@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15072,"/size":64,"@id":"GetNearestPaletteIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15600,"/size":112,"@id":"GetSystemPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10320,"/size":84,"@id":"IsCloseMetaFilePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8424,"/size":18,"@id":"__imp_load_SetPixel"}

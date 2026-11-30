@@ -1,0 +1,5 @@
+{"/rva":4104,"/size":232,"/vaddr":6442455048,"@id":"_CRT_INIT"}
+{"/procedure_size":16,"/rva":33430,"/size":16,"/vaddr":6442484374,"@id":"__DllMainCRTStartup$fin$5"}
+{"/rva":74920,"/size":0,"/vaddr":6442525864,"@id":"__imp_DeleteMetaFile"}
+{"/rva":74016,"/size":0,"/vaddr":6442524960,"@id":"__imp_SetWorldTransform"}
+{"/rva":45584,"/size":0,"/vaddr":6442496528,"@id":"__pfnDliFailureHook2"}

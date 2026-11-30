@@ -1,0 +1,4 @@
+{"@id":"CreateRectRgn","symbol_ids":["CreateRectRgn","CreateRectRgn_Forwarder"]}
+{"@id":"IsCreateRoundRectRgnPresent","symbol_ids":["IsCreateRoundRectRgnPresent","IsGetRandomRgnPresent","IsPtInRegionPresent"]}
+{"@id":"__imp_load_GetWindowExtEx","symbol_ids":["__imp_load_GetWindowExtEx"]}
+{"@id":"__imp_load_LPtoDP","symbol_ids":["__imp_load_LPtoDP"]}

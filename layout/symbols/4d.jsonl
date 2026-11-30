@@ -1,0 +1,9 @@
+{"/rva":13824,"/size":0,"/vaddr":6442464768,"@id":"CreateCompatibleDC"}
+{"/rva":16896,"/size":80,"/vaddr":6442467840,"@id":"CreateDIBPatternBrushPt_Forwarder"}
+{"/rva":25120,"/size":0,"/vaddr":6442476064,"@id":"GetFontRealizationInfo"}
+{"/rva":15232,"/size":80,"/vaddr":6442466176,"@id":"GetObjectType_Forwarder"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsSaveDCPresent"}
+{"/rva":22864,"/size":80,"/vaddr":6442473808,"@id":"SwapBuffers_Forwarder"}
+{"/rva":74680,"/size":0,"/vaddr":6442525624,"@id":"__imp_ExtTextOutW"}
+{"/rva":75288,"/size":0,"/vaddr":6442526232,"@id":"__imp_OffsetRgn"}
+{"/rva":74008,"/size":0,"/vaddr":6442524952,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLA"}

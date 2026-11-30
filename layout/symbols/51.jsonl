@@ -1,0 +1,4 @@
+{"/rva":15792,"/size":0,"/vaddr":6442466736,"@id":"RestoreDC"}
+{"/rva":21904,"/size":0,"/vaddr":6442472848,"@id":"SetViewportExtEx"}
+{"/rva":47516,"/size":0,"/vaddr":6442498460,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_3_dll"}
+{"/rva":41920,"/size":0,"/vaddr":6442492864,"@id":"__guard_check_icall_fptr"}

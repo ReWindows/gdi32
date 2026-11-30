@@ -1,0 +1,4 @@
+{"/rva":23968,"/size":0,"/vaddr":6442474912,"@id":"ExtTextOutA"}
+{"/rva":29584,"/size":80,"/vaddr":6442480528,"@id":"SetMetaFileBitsEx_Forwarder"}
+{"/rva":74056,"/size":0,"/vaddr":6442525000,"@id":"__imp_CreateCompatibleBitmap"}
+{"/rva":8406,"/size":18,"/vaddr":6442459350,"@id":"__imp_load_GdiAlphaBlend"}
