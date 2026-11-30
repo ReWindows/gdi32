@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":97204,"/size":76,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187520,"/size":228,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351872,"/size":16,"@id":"DdEntry0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334816,"/size":32,"@id":"GdiStartPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344128,"/size":16,"@id":"NtGdiExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353984,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357968,"/size":16,"@id":"NtUserNotifyIMEStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118800,"/size":96,"@id":"UspProcessAttach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97300,"/size":76,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187616,"/size":228,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351968,"/size":16,"@id":"DdEntry0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334912,"/size":32,"@id":"GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344224,"/size":16,"@id":"NtGdiExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354080,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358064,"/size":16,"@id":"NtUserNotifyIMEStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118896,"/size":96,"@id":"UspProcessAttach"}

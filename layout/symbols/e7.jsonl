@@ -1,17 +1,17 @@
-{"/rva":659832,"/size":464,"/vaddr":6443110776,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
-{"/rva":109668,"/size":0,"/vaddr":6442560612,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
-{"/procedure_size":196,"/rva":241408,"/size":196,"/vaddr":6442692352,"@id":"CUspShapingClient::AllocMem"}
-{"/rva":350688,"/size":0,"/vaddr":6442801632,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
-{"/rva":484848,"/size":32,"/vaddr":6442935792,"@id":"DvpGetVideoPortLine"}
-{"/rva":542992,"/size":288,"/vaddr":6442993936,"@id":"EnumObjects"}
-{"/rva":161792,"/size":1200,"/vaddr":6442612736,"@id":"ExtTextOutW"}
-{"/rva":101984,"/size":76,"/vaddr":6442552928,"@id":"GetCurrentObject"}
-{"/rva":273216,"/size":448,"/vaddr":6442724160,"@id":"GetTextMetricsW"}
-{"/rva":593400,"/size":124,"/vaddr":6443044344,"@id":"MF_BoundRecord"}
-{"/procedure_size":163,"/rva":95804,"/size":163,"/vaddr":6442546748,"@id":"MemoryBuffer<unsigned char>::Resize"}
-{"/rva":357552,"/size":0,"/vaddr":6442808496,"@id":"NtUserInjectPointerInput"}
-{"/rva":358896,"/size":0,"/vaddr":6442809840,"@id":"NtUserSetImeHotKey"}
-{"/rva":347952,"/size":16,"/vaddr":6442798896,"@id":"ZwGdiCheckBitmapBits"}
-{"/rva":348736,"/size":16,"/vaddr":6442799680,"@id":"ZwGdiDdDDICheckVidPnExclusiveOwnership"}
-{"/rva":345472,"/size":16,"/vaddr":6442796416,"@id":"ZwGdiGetBitmapBits"}
-{"/rva":359088,"/size":16,"/vaddr":6442810032,"@id":"ZwUserSetPrecisionTouchPadConfiguration"}
+{"/rva":659704,"/size":464,"/vaddr":6443110648,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/rva":109764,"/size":0,"/vaddr":6442560708,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
+{"/procedure_size":196,"/rva":241504,"/size":196,"/vaddr":6442692448,"@id":"CUspShapingClient::AllocMem"}
+{"/rva":350784,"/size":0,"/vaddr":6442801728,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
+{"/rva":484720,"/size":32,"/vaddr":6442935664,"@id":"DvpGetVideoPortLine"}
+{"/rva":542864,"/size":288,"/vaddr":6442993808,"@id":"EnumObjects"}
+{"/rva":161888,"/size":1200,"/vaddr":6442612832,"@id":"ExtTextOutW"}
+{"/rva":102080,"/size":76,"/vaddr":6442553024,"@id":"GetCurrentObject"}
+{"/rva":273312,"/size":448,"/vaddr":6442724256,"@id":"GetTextMetricsW"}
+{"/rva":593272,"/size":124,"/vaddr":6443044216,"@id":"MF_BoundRecord"}
+{"/procedure_size":163,"/rva":95900,"/size":163,"/vaddr":6442546844,"@id":"MemoryBuffer<unsigned char>::Resize"}
+{"/rva":357648,"/size":0,"/vaddr":6442808592,"@id":"NtUserInjectPointerInput"}
+{"/rva":358992,"/size":0,"/vaddr":6442809936,"@id":"NtUserSetImeHotKey"}
+{"/rva":348048,"/size":16,"/vaddr":6442798992,"@id":"ZwGdiCheckBitmapBits"}
+{"/rva":348832,"/size":16,"/vaddr":6442799776,"@id":"ZwGdiDdDDICheckVidPnExclusiveOwnership"}
+{"/rva":345568,"/size":16,"/vaddr":6442796512,"@id":"ZwGdiGetBitmapBits"}
+{"/rva":359184,"/size":16,"/vaddr":6442810128,"@id":"ZwUserSetPrecisionTouchPadConfiguration"}
