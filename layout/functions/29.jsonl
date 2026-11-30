@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36656,"/size":6,"@id":"EngUnicodeToMultiByteN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40816,"/size":6,"@id":"GetCharacterPlacementW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41904,"/size":6,"@id":"GetRelAbs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24552,"/size":80,"@id":"IsBitBltPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24632,"/size":78,"@id":"IsBitBltPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42198,"/size":26,"@id":"__imp_load_NtGdiHT_Get8BPPFormatPalette"}

@@ -1,5 +1,5 @@
 {"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsRestoreDCImplPresent"}
-{"/rva":23160,"/size":78,"/vaddr":6442474104,"@id":"IsSelectPalettePresent"}
+{"/rva":23080,"/size":80,"/vaddr":6442474024,"@id":"IsSelectPalettePresent"}
 {"/rva":29584,"/size":16,"/vaddr":6442480528,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
 {"/rva":30896,"/size":16,"/vaddr":6442481840,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
 {"/rva":143752,"/size":0,"/vaddr":6442594696,"@id":"__imp_CreatePen"}

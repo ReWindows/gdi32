@@ -4,8 +4,8 @@
 {"/rva":12640,"/size":0,"/vaddr":6442463584,"@id":"DdQueryDisplaySettingsUniqueness"}
 {"/rva":48396,"/size":260,"/vaddr":6442499340,"@id":"DeleteRegion"}
 {"/rva":25928,"/size":0,"/vaddr":6442476872,"@id":"IsCreateFontIndirectAPresent"}
-{"/rva":23160,"/size":0,"/vaddr":6442474104,"@id":"IsGetCurrentObjectPresent"}
-{"/rva":24552,"/size":0,"/vaddr":6442475496,"@id":"IsPatBltPresent"}
+{"/rva":23080,"/size":0,"/vaddr":6442474024,"@id":"IsGetCurrentObjectPresent"}
+{"/rva":24632,"/size":0,"/vaddr":6442475576,"@id":"IsPatBltPresent"}
 {"/rva":16176,"/size":96,"/vaddr":6442467120,"@id":"LPtoDPStub"}
 {"/rva":28688,"/size":16,"/vaddr":6442479632,"@id":"NtGdiDdDDICreateDevice"}
 {"/rva":143368,"/size":0,"/vaddr":6442594312,"@id":"__imp_GetClipRgn"}

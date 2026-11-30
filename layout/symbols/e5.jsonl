@@ -1,7 +1,7 @@
 {"/rva":30464,"/size":0,"/vaddr":6442481408,"@id":"D3DKMTSetDisplayMode"}
 {"/rva":37168,"/size":0,"/vaddr":6442488112,"@id":"FONTOBJ_pvTrueTypeFontFile"}
 {"/rva":23360,"/size":78,"/vaddr":6442474304,"@id":"IsCreateCompatibleDCPresent"}
-{"/rva":23160,"/size":0,"/vaddr":6442474104,"@id":"IsGetObjectTypePresent"}
+{"/rva":23080,"/size":0,"/vaddr":6442474024,"@id":"IsGetObjectTypePresent"}
 {"/rva":36688,"/size":6,"/vaddr":6442487632,"@id":"NtGdiEngUnlockSurface"}
 {"/rva":117317,"/size":0,"/vaddr":6442568261,"@id":"ScriptCPtoX"}
 {"/rva":146440,"/size":0,"/vaddr":6442597384,"@id":"__imp_GdiGetLocalFont"}
