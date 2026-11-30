@@ -1,10 +1,10 @@
-{"/rva":117605,"/size":0,"/vaddr":6442568549,"@id":"D3DKMTOpenBundleObjectNtHandleFromName"}
-{"/rva":35568,"/size":12,"/vaddr":6442486512,"@id":"NtGdiDdColorControl"}
+{"/rva":117535,"/size":0,"/vaddr":6442568479,"@id":"D3DKMTOpenBundleObjectNtHandleFromName"}
+{"/rva":35456,"/size":12,"/vaddr":6442486400,"@id":"NtGdiDdColorControl"}
 {"/rva":158104,"/size":0,"/vaddr":6442609048,"@id":"__imp_GdiConvertFont"}
 {"/rva":158128,"/size":0,"/vaddr":6442609072,"@id":"__imp_GdiConvertRegion"}
-{"/rva":43932,"/size":20,"/vaddr":6442494876,"@id":"__imp_load_RemoveFontResourceTracking"}
-{"/rva":29290,"/size":18,"/vaddr":6442480234,"@id":"__imp_load_SetBkColor"}
+{"/rva":43788,"/size":20,"/vaddr":6442494732,"@id":"__imp_load_RemoveFontResourceTracking"}
+{"/rva":29178,"/size":18,"/vaddr":6442480122,"@id":"__imp_load_SetBkColor"}
 {"/rva":66544,"/size":0,"/vaddr":6442517488,"@id":"__imp_vFreeUFIHashTable"}
 {"/rva":73216,"/size":0,"/vaddr":6442524160,"@id":"__sz_ext_ms_win_gdi_internal_desktop_l1_1_1_dll"}
 {"/rva":66424,"/size":0,"/vaddr":6442517368,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":79368,"/size":0,"/vaddr":6442530312,"@id":"ext-ms-win-gdi-font-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":79352,"/size":0,"/vaddr":6442530296,"@id":"ext-ms-win-gdi-font-l1-1-2_NULL_THUNK_DATA_DLN"}

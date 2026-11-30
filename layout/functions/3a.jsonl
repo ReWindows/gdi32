@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25296,"/size":16,"@id":"DestroyOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25312,"/size":16,"@id":"DestroyPhysicalMonitorInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49304,"/size":152,"@id":"Feature_Servicing_Type1_Telemetry__private_IsEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35132,"/size":20,"@id":"__imp_load_CreateScalableFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45518,"/size":18,"@id":"__imp_load_ExtTextOutWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28149,"/size":27,"@id":"__imp_load_GdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32264,"/size":18,"@id":"__imp_load_PlayEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25184,"/size":16,"@id":"DestroyOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25200,"/size":16,"@id":"DestroyPhysicalMonitorInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46700,"/size":104,"@id":"Feature_Servicing_Type1_Telemetry__private_IsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35020,"/size":20,"@id":"__imp_load_CreateScalableFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45374,"/size":18,"@id":"__imp_load_ExtTextOutWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28037,"/size":27,"@id":"__imp_load_GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32152,"/size":18,"@id":"__imp_load_PlayEnhMetaFile"}

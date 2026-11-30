@@ -1,9 +1,8 @@
-{"/rva":33936,"/size":133,"/vaddr":6442484880,"@id":"AbortPath"}
-{"/rva":121308,"/size":0,"/vaddr":6442572252,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
-{"/rva":36688,"/size":0,"/vaddr":6442487632,"@id":"DdEntry46"}
-{"/rva":46844,"/size":128,"/vaddr":6442497788,"@id":"Feature_Servicing_gdi_leak_tracking__private_IsEnabled"}
-{"/rva":21360,"/size":0,"/vaddr":6442472304,"@id":"GetPixel"}
-{"/rva":138174,"/size":0,"/vaddr":6442589118,"@id":"UspAllocCache"}
+{"/rva":33824,"/size":133,"/vaddr":6442484768,"@id":"AbortPath"}
+{"/rva":121238,"/size":0,"/vaddr":6442572182,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
+{"/rva":36576,"/size":0,"/vaddr":6442487520,"@id":"DdEntry46"}
+{"/rva":21248,"/size":0,"/vaddr":6442472192,"@id":"GetPixel"}
+{"/rva":138083,"/size":0,"/vaddr":6442589027,"@id":"UspAllocCache"}
 {"/rva":66400,"/size":0,"/vaddr":6442517344,"@id":"__imp_GetCurrentProcessId"}
 {"/rva":156208,"/size":0,"/vaddr":6442607152,"@id":"__imp_LPtoDP"}
-{"/rva":32540,"/size":139,"/vaddr":6442483484,"@id":"__imp_load_StartDocA"}
+{"/rva":32428,"/size":139,"/vaddr":6442483372,"@id":"__imp_load_StartDocA"}

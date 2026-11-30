@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41072,"/size":12,"@id":"GdiSetAttrs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26256,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61440,"/size":80,"@id":"StrokePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41148,"/size":20,"@id":"__imp_load_GdiSetServerAttr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41628,"/size":20,"@id":"__imp_load_GetAspectRatioFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40928,"/size":12,"@id":"GdiSetAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26144,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61312,"/size":80,"@id":"StrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41004,"/size":20,"@id":"__imp_load_GdiSetServerAttr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41484,"/size":20,"@id":"__imp_load_GetAspectRatioFilterEx"}

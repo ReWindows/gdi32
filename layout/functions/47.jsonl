@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36752,"/size":12,"@id":"DdEntry48"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52192,"/size":96,"@id":"GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44912,"/size":12,"@id":"UpdateICMRegKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28984,"/size":18,"@id":"__imp_load_BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38748,"/size":20,"@id":"__imp_load_GdiConvertBitmapV5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41564,"/size":20,"@id":"__imp_load_GditPushCallerInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42012,"/size":20,"@id":"__imp_load_GetCharWidthFloatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36640,"/size":12,"@id":"DdEntry48"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52064,"/size":96,"@id":"GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44768,"/size":12,"@id":"UpdateICMRegKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28872,"/size":18,"@id":"__imp_load_BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38636,"/size":20,"@id":"__imp_load_GdiConvertBitmapV5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41420,"/size":20,"@id":"__imp_load_GditPushCallerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41868,"/size":20,"@id":"__imp_load_GetCharWidthFloatW"}

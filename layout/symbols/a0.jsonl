@@ -1,10 +1,10 @@
 {"/rva":72728,"/size":0,"/vaddr":6442523672,"@id":"??_C@_1DO@CMEHOFGE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":34672,"/size":12,"/vaddr":6442485616,"@id":"CreateColorSpaceA"}
-{"/rva":35792,"/size":0,"/vaddr":6442486736,"@id":"DdEntry20"}
-{"/rva":25536,"/size":0,"/vaddr":6442476480,"@id":"EngLineTo"}
-{"/rva":40880,"/size":12,"/vaddr":6442491824,"@id":"GdiPrinterThunk"}
-{"/rva":44560,"/size":12,"/vaddr":6442495504,"@id":"SetMapperFlags"}
+{"/rva":34560,"/size":12,"/vaddr":6442485504,"@id":"CreateColorSpaceA"}
+{"/rva":35680,"/size":0,"/vaddr":6442486624,"@id":"DdEntry20"}
+{"/rva":25424,"/size":0,"/vaddr":6442476368,"@id":"EngLineTo"}
+{"/rva":40736,"/size":12,"/vaddr":6442491680,"@id":"GdiPrinterThunk"}
+{"/rva":44416,"/size":12,"/vaddr":6442495360,"@id":"SetMapperFlags"}
 {"/rva":155784,"/size":0,"/vaddr":6442606728,"@id":"__imp_GetPaletteEntries"}
-{"/rva":159176,"/size":0,"/vaddr":6442610120,"@id":"__imp_IsValidEnhMetaRecordOffExt"}
+{"/rva":159168,"/size":0,"/vaddr":6442610112,"@id":"__imp_IsValidEnhMetaRecordOffExt"}
 {"/rva":67656,"/size":0,"/vaddr":6442518600,"@id":"__imp_NtGdiBRUSHOBJ_pvGetRbrush"}
 {"/rva":67336,"/size":0,"/vaddr":6442518280,"@id":"__imp_NtGdiDeleteObjectApp"}

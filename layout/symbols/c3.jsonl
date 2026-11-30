@@ -1,9 +1,9 @@
-{"/rva":115170,"/size":0,"/vaddr":6442566114,"@id":"D3DKMTGetPostCompositionCaps"}
-{"/rva":33056,"/size":12,"/vaddr":6442484000,"@id":"DwmHLsurfSetPresentFlags"}
-{"/rva":37616,"/size":12,"/vaddr":6442488560,"@id":"EngDeleteSemaphore"}
-{"/rva":29680,"/size":133,"/vaddr":6442480624,"@id":"EnumFontFamiliesExW"}
-{"/rva":15104,"/size":112,"/vaddr":6442466048,"@id":"SelectObject"}
+{"/rva":115100,"/size":0,"/vaddr":6442566044,"@id":"D3DKMTGetPostCompositionCaps"}
+{"/rva":32944,"/size":12,"/vaddr":6442483888,"@id":"DwmHLsurfSetPresentFlags"}
+{"/rva":37504,"/size":12,"/vaddr":6442488448,"@id":"EngDeleteSemaphore"}
+{"/rva":29568,"/size":133,"/vaddr":6442480512,"@id":"EnumFontFamiliesExW"}
+{"/rva":14992,"/size":112,"/vaddr":6442465936,"@id":"SelectObject"}
 {"/rva":67712,"/size":0,"/vaddr":6442518656,"@id":"__guard_xfg_check_icall_fptr"}
-{"/rva":159144,"/size":0,"/vaddr":6442610088,"@id":"__imp_GetTextFaceAliasW"}
+{"/rva":159136,"/size":0,"/vaddr":6442610080,"@id":"__imp_GetTextFaceAliasW"}
 {"/rva":155760,"/size":0,"/vaddr":6442606704,"@id":"__imp_RealizePalette"}
-{"/rva":46022,"/size":18,"/vaddr":6442496966,"@id":"__imp_load_CreateFontIndirectWImpl"}
+{"/rva":45878,"/size":18,"/vaddr":6442496822,"@id":"__imp_load_CreateFontIndirectWImpl"}

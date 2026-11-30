@@ -1,9 +1,9 @@
-{"/rva":113117,"/size":0,"/vaddr":6442564061,"@id":"D3DKMTDestroyPagingQueue"}
-{"/rva":32000,"/size":0,"/vaddr":6442482944,"@id":"IsGetEnhMetaFileBitsPresent"}
-{"/rva":36656,"/size":12,"/vaddr":6442487600,"@id":"NtGdiDdRenderMoComp"}
-{"/rva":25648,"/size":16,"/vaddr":6442476592,"@id":"NtGdiEngStrokeAndFillPath"}
+{"/rva":113047,"/size":0,"/vaddr":6442563991,"@id":"D3DKMTDestroyPagingQueue"}
+{"/rva":31888,"/size":0,"/vaddr":6442482832,"@id":"IsGetEnhMetaFileBitsPresent"}
+{"/rva":36544,"/size":12,"/vaddr":6442487488,"@id":"NtGdiDdRenderMoComp"}
+{"/rva":25536,"/size":16,"/vaddr":6442476480,"@id":"NtGdiEngStrokeAndFillPath"}
 {"/rva":157720,"/size":0,"/vaddr":6442608664,"@id":"__imp_EngAcquireSemaphore"}
 {"/rva":156136,"/size":0,"/vaddr":6442607080,"@id":"__imp_GetMapMode"}
 {"/rva":67624,"/size":0,"/vaddr":6442518568,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":156056,"/size":0,"/vaddr":6442607000,"@id":"__imp_SetWindowOrgEx"}
-{"/rva":39900,"/size":20,"/vaddr":6442490844,"@id":"__imp_load_GdiEntry9"}
+{"/rva":39788,"/size":20,"/vaddr":6442490732,"@id":"__imp_load_GdiEntry9"}

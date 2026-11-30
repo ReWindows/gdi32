@@ -1,5 +1,5 @@
-{"/rva":45116,"/size":0,"/vaddr":6442496060,"@id":"IsRestoreDCImplPresent"}
-{"/rva":26924,"/size":84,"/vaddr":6442477868,"@id":"IsSelectPalettePresent"}
+{"/rva":44972,"/size":0,"/vaddr":6442495916,"@id":"IsRestoreDCImplPresent"}
+{"/rva":26812,"/size":84,"/vaddr":6442477756,"@id":"IsSelectPalettePresent"}
 {"/rva":156048,"/size":0,"/vaddr":6442606992,"@id":"__imp_CreatePen"}
-{"/rva":159272,"/size":0,"/vaddr":6442610216,"@id":"__imp_PolyTextOutA"}
-{"/rva":27236,"/size":18,"/vaddr":6442478180,"@id":"__imp_load_SelectPalette"}
+{"/rva":159264,"/size":0,"/vaddr":6442610208,"@id":"__imp_PolyTextOutA"}
+{"/rva":27124,"/size":18,"/vaddr":6442478068,"@id":"__imp_load_SelectPalette"}
