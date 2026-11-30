@@ -1,9 +1,7 @@
-{"/rva":32224,"/size":0,"/vaddr":6442483168,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
-{"/rva":40528,"/size":12,"/vaddr":6442491472,"@id":"GdiGetSpoolFileHandle"}
-{"/rva":25888,"/size":0,"/vaddr":6442476832,"@id":"IsGetOutlineTextMetricsAPresent"}
-{"/rva":31088,"/size":16,"/vaddr":6442482032,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
-{"/rva":152992,"/size":0,"/vaddr":6442603936,"@id":"__imp_CopyEnhMetaFileA"}
-{"/rva":154368,"/size":0,"/vaddr":6442605312,"@id":"__imp_GdiConvertDC"}
-{"/rva":152416,"/size":0,"/vaddr":6442603360,"@id":"__imp_GetTextCharset"}
-{"/rva":153976,"/size":0,"/vaddr":6442604920,"@id":"__imp_NtGdiEngLockSurface"}
-{"/rva":145208,"/size":0,"/vaddr":6442596152,"@id":"pGdiSharedMemory"}
+{"/rva":69344,"/size":0,"/vaddr":6442520288,"@id":"??_C@_1DK@LMHBCAL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAr?$AAe?$AAn?$AAd?$AAe?$AAr?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":28752,"/size":256,"/vaddr":6442479696,"@id":"GetCharWidthA_Forwarder"}
+{"/rva":30592,"/size":240,"/vaddr":6442481536,"@id":"GetOutlineTextMetricsW_Forwarder"}
+{"/rva":36672,"/size":240,"/vaddr":6442487616,"@id":"GetTextColor_Forwarder"}
+{"/rva":32992,"/size":256,"/vaddr":6442483936,"@id":"GetTextMetricsW_Forwarder"}
+{"/rva":57976,"/size":0,"/vaddr":6442508920,"@id":"IsGetOutlineTextMetricsAPresent"}
+{"/rva":111640,"/size":0,"/vaddr":6442562584,"@id":"__imp_GetTextCharset"}

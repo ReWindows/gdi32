@@ -1,5 +1,2 @@
-{"@id":"D3DKMTAddSurfaceToSwapChain","symbol_ids":["D3DKMTAddSurfaceToSwapChain","NtGdiDdDDIAddSurfaceToSwapChain"]}
-{"@id":"D3DKMTOfferAllocations","symbol_ids":["D3DKMTOfferAllocations","NtGdiDdDDIOfferAllocations"]}
-{"@id":"ExtSelectClipRgn","symbol_ids":["ExtSelectClipRgn"]}
-{"@id":"GetDCBrushColor","symbol_ids":["GetDCBrushColor"]}
+{"@id":"GetDCBrushColor","symbol_ids":["GetDCBrushColor","GetDCBrushColor_Forwarder"]}
 {"@id":"__imp_load_GetEnhMetaFileW","symbol_ids":["__imp_load_GetEnhMetaFileW"]}
