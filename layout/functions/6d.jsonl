@@ -1,7 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35104,"/size":12,"@id":"DdEntry10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27920,"/size":12,"@id":"GdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41888,"/size":12,"@id":"GetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41472,"/size":12,"@id":"GetDCPenColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31184,"/size":133,"@id":"GetEnhMetaFileHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44748,"/size":84,"@id":"IsAddFontResourceAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37292,"/size":20,"@id":"__imp_load_EngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44332,"/size":84,"@id":"IsAddFontResourceAPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32876,"/size":20,"@id":"__imp_load_SetDeviceGammaRamp"}

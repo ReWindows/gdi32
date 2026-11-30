@@ -1,9 +1,9 @@
 {"/rva":34400,"/size":12,"/vaddr":6442485344,"@id":"CreateDCExW"}
-{"/rva":114977,"/size":0,"/vaddr":6442565921,"@id":"D3DKMTGetAllocationPriority"}
-{"/rva":121161,"/size":0,"/vaddr":6442572105,"@id":"D3DKMTReleaseProcessVidPnSourceOwners"}
-{"/rva":37248,"/size":12,"/vaddr":6442488192,"@id":"EngDeletePalette"}
-{"/rva":39424,"/size":12,"/vaddr":6442490368,"@id":"GdiEntry4"}
-{"/rva":44748,"/size":0,"/vaddr":6442495692,"@id":"IsLineToImplPresent"}
+{"/rva":110207,"/size":0,"/vaddr":6442561151,"@id":"D3DKMTGetAllocationPriority"}
+{"/rva":116391,"/size":0,"/vaddr":6442567335,"@id":"D3DKMTReleaseProcessVidPnSourceOwners"}
+{"/rva":25184,"/size":0,"/vaddr":6442476128,"@id":"EngDeletePalette"}
+{"/rva":39232,"/size":12,"/vaddr":6442490176,"@id":"GdiEntry4"}
+{"/rva":44332,"/size":0,"/vaddr":6442495276,"@id":"IsLineToImplPresent"}
 {"/rva":35456,"/size":12,"/vaddr":6442486400,"@id":"NtGdiDdDeleteDirectDrawObject"}
-{"/rva":163160,"/size":0,"/vaddr":6442614104,"@id":"__imp_GetPixelFormat"}
-{"/rva":37356,"/size":20,"/vaddr":6442488300,"@id":"__imp_load_EngFreeModule"}
+{"/rva":158984,"/size":0,"/vaddr":6442609928,"@id":"__imp_GetPixelFormat"}
+{"/rva":37164,"/size":20,"/vaddr":6442488108,"@id":"__imp_load_EngFreeModule"}

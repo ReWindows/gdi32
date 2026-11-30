@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34080,"/size":12,"@id":"ClearBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45834,"/size":18,"@id":"__imp_load_EnumEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43756,"/size":20,"@id":"__imp_load_SetAbortProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45418,"/size":18,"@id":"__imp_load_EnumEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43340,"/size":20,"@id":"__imp_load_SetAbortProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28444,"/size":20,"@id":"__imp_load_SetPixelFormat"}

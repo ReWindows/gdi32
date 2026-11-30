@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34720,"/size":12,"@id":"CreateFontIndirectExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37824,"/size":12,"@id":"EnumICMProfilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37632,"/size":12,"@id":"EnumICMProfilesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33488,"/size":16,"@id":"GdiDllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55312,"/size":112,"@id":"GetCharWidthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54848,"/size":112,"@id":"GetCharWidthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28048,"/size":12,"@id":"GetDIBColorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44032,"/size":12,"@id":"SetDCPenColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45672,"/size":18,"@id":"__imp_load_AddFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43616,"/size":12,"@id":"SetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45256,"/size":18,"@id":"__imp_load_AddFontResourceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26854,"/size":18,"@id":"__imp_load_GetStockObject"}

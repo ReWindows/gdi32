@@ -1,9 +1,9 @@
-{"/rva":24736,"/size":16,"/vaddr":6442475680,"@id":"NtGdiBeginGdiRendering"}
+{"/rva":24640,"/size":16,"/vaddr":6442475584,"@id":"NtGdiBeginGdiRendering"}
 {"/rva":36416,"/size":12,"/vaddr":6442487360,"@id":"NtGdiDdSetExclusiveMode"}
-{"/rva":79584,"/size":0,"/vaddr":6442530528,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_d3dkmt_dxcore_l1_1_0_dll"}
-{"/rva":67560,"/size":0,"/vaddr":6442518504,"@id":"__imp_NtGdiEngStretchBltROP"}
-{"/rva":66424,"/size":0,"/vaddr":6442517368,"@id":"__imp_QueryPerformanceCounter"}
-{"/rva":160040,"/size":0,"/vaddr":6442610984,"@id":"__imp_SetLayout"}
-{"/rva":39404,"/size":20,"/vaddr":6442490348,"@id":"__imp_load_GdiEntry4"}
-{"/rva":40748,"/size":20,"/vaddr":6442491692,"@id":"__imp_load_GdiSetPixelFormat"}
-{"/rva":66768,"/size":0,"/vaddr":6442517712,"@id":"__imp_toupper"}
+{"/rva":75216,"/size":0,"/vaddr":6442526160,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_d3dkmt_dxcore_l1_1_0_dll"}
+{"/rva":62824,"/size":0,"/vaddr":6442513768,"@id":"__imp_NtGdiEngStretchBltROP"}
+{"/rva":62312,"/size":0,"/vaddr":6442513256,"@id":"__imp_QueryPerformanceCounter"}
+{"/rva":155944,"/size":0,"/vaddr":6442606888,"@id":"__imp_SetLayout"}
+{"/rva":39212,"/size":20,"/vaddr":6442490156,"@id":"__imp_load_GdiEntry4"}
+{"/rva":40556,"/size":20,"/vaddr":6442491500,"@id":"__imp_load_GdiSetPixelFormat"}
+{"/rva":62656,"/size":0,"/vaddr":6442513600,"@id":"__imp_toupper"}

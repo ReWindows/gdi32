@@ -1,8 +1,7 @@
-{"/rva":19920,"/size":0,"/vaddr":6442470864,"@id":"#ordinal1004"}
-{"/rva":71552,"/size":0,"/vaddr":6442522496,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
-{"/rva":79744,"/size":0,"/vaddr":6442530688,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_4_dll"}
+{"/rva":19872,"/size":0,"/vaddr":6442470816,"@id":"#ordinal1004"}
+{"/rva":67472,"/size":0,"/vaddr":6442518416,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
 {"/rva":33868,"/size":20,"/vaddr":6442484812,"@id":"__imp_load_AnyLinkedFonts"}
 {"/rva":30931,"/size":18,"/vaddr":6442481875,"@id":"__imp_load_CreateFontW"}
 {"/rva":27932,"/size":20,"/vaddr":6442478876,"@id":"__imp_load_GdiTransparentBlt"}
-{"/rva":66688,"/size":0,"/vaddr":6442517632,"@id":"__imp_vDeleteLOCALFONT"}
-{"/rva":95960,"/size":0,"/vaddr":6442546904,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":62576,"/size":0,"/vaddr":6442513520,"@id":"__imp_vDeleteLOCALFONT"}
+{"/rva":91288,"/size":0,"/vaddr":6442542232,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLB"}

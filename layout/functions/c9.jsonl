@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16144,"/size":80,"@id":"SetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16096,"/size":80,"@id":"SetBkColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26656,"/size":12,"@id":"SetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38220,"/size":20,"@id":"__imp_load_GdiAddInitialFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38028,"/size":20,"@id":"__imp_load_GdiAddInitialFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29884,"/size":20,"@id":"__imp_load_GetFontRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44076,"/size":20,"@id":"__imp_load_SetICMProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43660,"/size":20,"@id":"__imp_load_SetICMProfileA"}

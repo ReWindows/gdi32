@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34816,"/size":12,"@id":"CreateScalableFontResourceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36128,"/size":12,"@id":"DdEntry4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36480,"/size":12,"@id":"DdEntry5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38112,"/size":12,"@id":"FontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37920,"/size":12,"@id":"FontIsLinked"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25744,"/size":16,"@id":"GetCertificateSizeByHandle"}
