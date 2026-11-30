@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":52764,"/size":228,"@id":"_CRT_INIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62997,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35312,"/size":12,"@id":"DdEntry35"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41840,"/size":12,"@id":"GditPushCallerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39548,"/size":20,"@id":"__imp_load_GdiEndDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35100,"/size":20,"@id":"__imp_load_NtGdiD3dContextDestroyAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34844,"/size":20,"@id":"__imp_load_NtGdiDdDestroyMoComp"}

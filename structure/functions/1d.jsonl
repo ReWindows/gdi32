@@ -1,4 +1,5 @@
-{"@id":"GetTextExtentPointW","symbol_ids":["GetTextExtentPointW","GetTextExtentPointW_Forwarder"]}
-{"@id":"SetPixelFormat","symbol_ids":["SetPixelFormat","SetPixelFormat_Forwarder"]}
-{"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
-{"@id":"__imp_load_SetBkMode","symbol_ids":["__imp_load_SetBkMode"]}
+{"@id":"D3DKMTGetOverlayState","symbol_ids":["D3DKMTGetOverlayState","NtGdiDdDDIGetOverlayState"]}
+{"@id":"GdiEndPageEMF","symbol_ids":["GdiEndPageEMF"]}
+{"@id":"GdiPlayScript","symbol_ids":["GdiPlayScript"]}
+{"@id":"GetTextExtentPointW","symbol_ids":["GetTextExtentPointW","GetTextExtentPointWStub"]}
+{"@id":"SetPixelFormat","symbol_ids":["SetPixelFormat"]}

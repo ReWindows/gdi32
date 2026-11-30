@@ -1,1 +1,4 @@
+{"@id":"D3DKMTOpenBundleObjectNtHandleFromName","symbol_ids":["D3DKMTOpenBundleObjectNtHandleFromName","NtGdiDdDDIOpenBundleObjectNtHandleFromName"]}
+{"@id":"__imp_load_NtGdiFONTOBJ_pifi","symbol_ids":["__imp_load_NtGdiFONTOBJ_pifi"]}
+{"@id":"__imp_load_RemoveFontResourceTracking","symbol_ids":["__imp_load_RemoveFontResourceTracking"]}
 {"@id":"__imp_load_SetBkColor","symbol_ids":["__imp_load_SetBkColor"]}

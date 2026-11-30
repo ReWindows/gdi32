@@ -1,2 +1,5 @@
-{"@id":"SetWindowExtEx","symbol_ids":["SetWindowExtEx","SetWindowExtEx_Forwarder"]}
-{"@id":"__DllMainCRTStartup","symbol_ids":["__DllMainCRTStartup"]}
+{"@id":"#ordinal1016","symbol_ids":["#ordinal1016","DrvQueryMonitorUniqueness"]}
+{"@id":"D3DKMTUpdateTrackedWorkload","symbol_ids":["D3DKMTUpdateTrackedWorkload","NtDxgkUpdateTrackedWorkload"]}
+{"@id":"GdiAddGlsRecord","symbol_ids":["GdiAddGlsRecord"]}
+{"@id":"SetWindowExtEx","symbol_ids":["SetWindowExtEx","SetWindowExtExStub"]}
+{"@id":"__imp_load_GetEUDCTimeStamp","symbol_ids":["__imp_load_GetEUDCTimeStamp"]}

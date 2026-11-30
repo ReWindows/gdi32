@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23248,"/size":256,"@id":"SetWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53060,"/size":316,"@id":"__DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5056,"/size":32,"@id":"#ordinal1016"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":16,"@id":"D3DKMTUpdateTrackedWorkload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38704,"/size":12,"@id":"GdiAddGlsRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57184,"/size":96,"@id":"SetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42652,"/size":20,"@id":"__imp_load_GetEUDCTimeStamp"}

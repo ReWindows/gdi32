@@ -1,2 +1,5 @@
-{"@id":"CreateDIBitmap","symbol_ids":["CreateDIBitmap","CreateDIBitmap_Forwarder"]}
+{"@id":"CreateDIBitmap","symbol_ids":["CreateDIBitmap","CreateDIBitmapStub"]}
+{"@id":"GetBitmapDimensionEx","symbol_ids":["GetBitmapDimensionEx"]}
+{"@id":"SetAbortProc","symbol_ids":["SetAbortProc"]}
+{"@id":"SetICMMode","symbol_ids":["SetICMMode"]}
 {"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}

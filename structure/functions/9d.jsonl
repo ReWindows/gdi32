@@ -1,0 +1,5 @@
+{"@id":"D3DKMTCacheHybridQueryValue","symbol_ids":["D3DKMTCacheHybridQueryValue","NtGdiDdDDICacheHybridQueryValue"]}
+{"@id":"GetCurrentPositionEx","symbol_ids":["GetCurrentPositionEx","GetCurrentPositionExStub"]}
+{"@id":"GetEnhMetaFileDescriptionW","symbol_ids":["GetEnhMetaFileDescriptionW"]}
+{"@id":"__imp_load_GdiGetLocalFont","symbol_ids":["__imp_load_GdiGetLocalFont"]}
+{"@id":"__imp_load_GetEnhMetaFilePixelFormat","symbol_ids":["__imp_load_GetEnhMetaFilePixelFormat"]}

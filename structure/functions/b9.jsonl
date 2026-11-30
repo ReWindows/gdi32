@@ -1,1 +1,4 @@
-{"@id":"CreateFontIndirectW","symbol_ids":["CreateFontIndirectW","CreateFontIndirectW_Forwarder"]}
+{"@id":"CreateFontIndirectW","symbol_ids":["CreateFontIndirectW"]}
+{"@id":"DDCCISaveCurrentSettings","symbol_ids":["DDCCISaveCurrentSettings","NtGdiDDCCISaveCurrentSettings"]}
+{"@id":"GetPhysicalMonitors","symbol_ids":["GetPhysicalMonitors","NtGdiGetPhysicalMonitors"]}
+{"@id":"__imp_load_GetCurrentPositionEx","symbol_ids":["__imp_load_GetCurrentPositionEx"]}

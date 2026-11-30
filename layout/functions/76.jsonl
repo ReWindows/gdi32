@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54391,"/size":18,"@id":"__imp_load_GetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16656,"/size":96,"@id":"Gdi32DllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41232,"/size":12,"@id":"GdiRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28844,"/size":18,"@id":"__imp_load_GetClipRgn"}

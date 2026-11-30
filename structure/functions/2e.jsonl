@@ -1,4 +1,8 @@
-{"@id":"LineTo","symbol_ids":["LineTo","LineTo_Forwarder"]}
+{"@id":"DeviceCapabilitiesExA","symbol_ids":["DeviceCapabilitiesExA"]}
+{"@id":"LineTo","symbol_ids":["LineTo"]}
+{"@id":"SetROP2","symbol_ids":["SetROP2","SetROP2Stub"]}
 {"@id":"__imp_load_GetBrushOrgEx","symbol_ids":["__imp_load_GetBrushOrgEx"]}
 {"@id":"__imp_load_GetProcessSessionFonts","symbol_ids":["__imp_load_GetProcessSessionFonts"]}
-{"@id":"__imp_load_SaveDC","symbol_ids":["__imp_load_SaveDC"]}
+{"@id":"__imp_load_NtGdiDdGetMoCompFormats","symbol_ids":["__imp_load_NtGdiDdGetMoCompFormats"]}
+{"@id":"__imp_load_NtGdiGetCharWidthInfo","symbol_ids":["__imp_load_NtGdiGetCharWidthInfo"]}
+{"@id":"__imp_load_NtGdiHT_Get8BPPMaskPalette","symbol_ids":["__imp_load_NtGdiHT_Get8BPPMaskPalette"]}
