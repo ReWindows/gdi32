@@ -1,1 +1,10 @@
-{"/rva":60576,"/size":0,"/vaddr":6442511520,"@id":"CreateRectRgnIndirect"}
+{"/rva":43632,"/size":12,"/vaddr":6442494576,"@id":"CopyEnhMetaFileA"}
+{"/rva":9856,"/size":656,"/vaddr":6442460800,"@id":"CreateRectRgnIndirect"}
+{"/rva":47952,"/size":12,"/vaddr":6442498896,"@id":"GdiConvertEnhMetaFile"}
+{"/rva":48656,"/size":12,"/vaddr":6442499600,"@id":"GdiEndDocEMF"}
+{"/rva":49360,"/size":12,"/vaddr":6442500304,"@id":"GdiGetDC"}
+{"/rva":49456,"/size":12,"/vaddr":6442500400,"@id":"GdiGetLocalDC"}
+{"/rva":163664,"/size":0,"/vaddr":6442614608,"@id":"__imp_UpdateICMRegKeyW"}
+{"/rva":47548,"/size":20,"/vaddr":6442498492,"@id":"__imp_load_FontIsLinked"}
+{"/rva":46204,"/size":20,"/vaddr":6442497148,"@id":"__imp_load_NtGdiDdAddAttachedSurface"}
+{"/rva":96648,"/size":0,"/vaddr":6442547592,"@id":"ext-ms-win-gdi-private-l1-1-0_NULL_THUNK_DATA_DLB"}
