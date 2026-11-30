@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13888,"/size":256,"@id":"CreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16432,"/size":272,"@id":"GetViewportOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57590,"/size":18,"@id":"__imp_load_GetNearestPaletteIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23840,"/size":96,"@id":"CreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41408,"/size":12,"@id":"GetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18256,"/size":80,"@id":"GetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40236,"/size":20,"@id":"__imp_load_GdiPlayPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27030,"/size":18,"@id":"__imp_load_GetNearestPaletteIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35948,"/size":20,"@id":"__imp_load_NtGdiDdGetInternalMoCompInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36076,"/size":20,"@id":"__imp_load_NtGdiDdGetScanLine"}

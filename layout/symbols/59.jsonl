@@ -1,4 +1,9 @@
-{"/rva":74808,"/size":0,"/vaddr":6442525752,"@id":"??_C@_1BM@KMJHCKME@?$AAC?$AAl?$AAo?$AAs?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe@"}
-{"/rva":30752,"/size":272,"/vaddr":6442481696,"@id":"GetFontData_Forwarder"}
-{"/rva":66232,"/size":0,"/vaddr":6442517176,"@id":"__imp_ApiSetQueryApiSetPresence"}
-{"/rva":112192,"/size":0,"/vaddr":6442563136,"@id":"__imp_CombineRgn"}
+{"/rva":118295,"/size":0,"/vaddr":6442569239,"@id":"D3DKMTSetVidPnSourceOwner2"}
+{"/rva":131338,"/size":0,"/vaddr":6442582282,"@id":"ScriptStringAnalyse"}
+{"/rva":134224,"/size":0,"/vaddr":6442585168,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":62120,"/size":0,"/vaddr":6442513064,"@id":"__imp_ApiSetQueryApiSetPresence"}
+{"/rva":159608,"/size":0,"/vaddr":6442610552,"@id":"__imp_ExtTextOutAImpl"}
+{"/rva":63144,"/size":0,"/vaddr":6442514088,"@id":"__imp_NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/rva":37964,"/size":20,"/vaddr":6442488908,"@id":"__imp_load_GdiAddFontResourceW"}
+{"/rva":41004,"/size":20,"/vaddr":6442491948,"@id":"__imp_load_GetBrushAttributes"}
+{"/rva":35372,"/size":20,"/vaddr":6442486316,"@id":"__imp_load_NtGdiDdCreateMoComp"}
