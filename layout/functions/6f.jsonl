@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":109072,"/size":837,"@id":"?CacheFontLinkingData@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67348,"/size":364,"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607696,"/size":64,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607744,"/size":64,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121312,"/size":156,"@id":"CreateFontIndirectExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336160,"/size":16,"@id":"D3DKMTGetScanLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498144,"/size":160,"@id":"EnumICMProfilesA"}

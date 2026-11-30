@@ -1,8 +1,8 @@
-{"/rva":808052,"/size":152,"/vaddr":6443258996,"@id":"??0otlContextCoverageSubTable@@QEAA@PEBE0@Z"}
-{"/rva":1332584,"/size":0,"/vaddr":6443783528,"@id":"??_C@_1BA@DMMGCODP@?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AA?$AA@"}
+{"/rva":808104,"/size":152,"/vaddr":6443259048,"@id":"??0otlContextCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/rva":1332632,"/size":0,"/vaddr":6443783576,"@id":"??_C@_1BA@DMMGCODP@?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AA?$AA@"}
 {"/rva":40204,"/size":144,"/vaddr":6442491148,"@id":"?DeleteGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/rva":807744,"/size":60,"/vaddr":6443258688,"@id":"?ligGlyphTable@otlLigCaretListTable@@QEBA?AVotlLigGlyphTable@@GPEBE@Z"}
-{"/rva":722012,"/size":280,"/vaddr":6443172956,"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/rva":807796,"/size":60,"/vaddr":6443258740,"@id":"?ligGlyphTable@otlLigCaretListTable@@QEBA?AVotlLigGlyphTable@@GPEBE@Z"}
+{"/rva":722684,"/size":280,"/vaddr":6443173628,"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/procedure_size":129,"/rva":185736,"/size":129,"/vaddr":6442636680,"@id":"AppendElement"}
 {"/rva":335696,"/size":0,"/vaddr":6442786640,"@id":"D3DKMTDestroyAllocation"}
 {"/rva":339072,"/size":0,"/vaddr":6442790016,"@id":"EngStretchBltROP"}
@@ -16,5 +16,5 @@
 {"/rva":342608,"/size":16,"/vaddr":6442793552,"@id":"ZwUserDrawCaption"}
 {"/rva":333056,"/size":16,"/vaddr":6442784000,"@id":"ZwUserEnumDisplaySettings"}
 {"/rva":330096,"/size":16,"/vaddr":6442781040,"@id":"ZwUserMapVirtualKeyEx"}
-{"/rva":1437896,"/size":0,"/vaddr":6443888840,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
+{"/rva":1437928,"/size":0,"/vaddr":6443888872,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
 {"/rva":823792,"/size":0,"/vaddr":6443274736,"@id":"__imp_LocalAlloc"}

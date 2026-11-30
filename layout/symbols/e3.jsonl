@@ -1,11 +1,11 @@
-{"/rva":868944,"/size":0,"/vaddr":6443319888,"@id":"??_C@_1JM@JCDKMKEL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
-{"/rva":656560,"/size":48,"/vaddr":6443107504,"@id":"?AllocMem@ClientData@@UEAAJHPEAPEAX@Z"}
-{"/rva":784440,"/size":144,"/vaddr":6443235384,"@id":"?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z"}
+{"/rva":868992,"/size":0,"/vaddr":6443319936,"@id":"??_C@_1JM@JCDKMKEL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
+{"/rva":656608,"/size":48,"/vaddr":6443107552,"@id":"?AllocMem@ClientData@@UEAAJHPEAPEAX@Z"}
+{"/rva":785112,"/size":144,"/vaddr":6443236056,"@id":"?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z"}
 {"/rva":119112,"/size":136,"/vaddr":6442570056,"@id":"?bSetTransform@MF@@QEAAHPEAX@Z"}
-{"/rva":1451564,"/size":0,"/vaddr":6443902508,"@id":"?gfArabicLocale@@3HA"}
+{"/rva":1451580,"/size":0,"/vaddr":6443902524,"@id":"?gfArabicLocale@@3HA"}
 {"/procedure_size":491,"/rva":218576,"/size":491,"/vaddr":6442669520,"@id":"CUspShapingFont::GetGlyphDefaultAdvanceWidths"}
 {"/rva":337936,"/size":0,"/vaddr":6442788880,"@id":"DdEntry38"}
-{"/rva":731664,"/size":64,"/vaddr":6443182608,"@id":"EditNextWord"}
+{"/rva":732336,"/size":64,"/vaddr":6443183280,"@id":"EditNextWord"}
 {"/rva":505696,"/size":436,"/vaddr":6442956640,"@id":"IcmCreateTemporaryColorProfile"}
 {"/rva":333888,"/size":0,"/vaddr":6442784832,"@id":"NtDCompositionReplaceVisualChildren"}
 {"/rva":334432,"/size":0,"/vaddr":6442785376,"@id":"NtGdiAddRemoteMMInstanceToDC"}
@@ -20,4 +20,4 @@
 {"/rva":331792,"/size":16,"/vaddr":6442782736,"@id":"ZwGdiDdLockD3D"}
 {"/rva":338400,"/size":16,"/vaddr":6442789344,"@id":"ZwGdiDvpGetVideoPortBandwidth"}
 {"/rva":823512,"/size":0,"/vaddr":6443274456,"@id":"__imp_GetActiveWindow"}
-{"/rva":1350016,"/size":0,"/vaddr":6443800960,"@id":"g_CaretShapes"}
+{"/rva":1350080,"/size":0,"/vaddr":6443801024,"@id":"g_CaretShapes"}

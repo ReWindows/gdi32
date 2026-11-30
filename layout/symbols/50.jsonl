@@ -1,10 +1,10 @@
 {"/rva":178504,"/size":28,"/vaddr":6442629448,"@id":"?CombineMinorQueryErrors@@YAJJJ@Z"}
-{"/rva":712504,"/size":0,"/vaddr":6443163448,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
-{"/rva":809908,"/size":1460,"/vaddr":6443260852,"@id":"?FillAlternatesList@@YAJAEAVotlResourceMgr@@JJJGPEAVotlList@@@Z"}
+{"/rva":713172,"/size":0,"/vaddr":6443164116,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
+{"/rva":809960,"/size":1460,"/vaddr":6443260904,"@id":"?FillAlternatesList@@YAJAEAVotlResourceMgr@@JJJGPEAVotlList@@@Z"}
 {"/rva":346768,"/size":0,"/vaddr":6442797712,"@id":"?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z"}
-{"/rva":645648,"/size":832,"/vaddr":6443096592,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
+{"/rva":645696,"/size":832,"/vaddr":6443096640,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":186996,"/size":416,"/vaddr":6442637940,"@id":"?apply@otlSingleSubstLookup@@QEAAJPEAVotlList@@GGPEAGPEBE@Z"}
-{"/rva":608736,"/size":80,"/vaddr":6443059680,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":608784,"/size":80,"/vaddr":6443059728,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/procedure_size":282,"/rva":216016,"/size":282,"/vaddr":6442666960,"@id":"COtlsClient::AllocMem"}
 {"/procedure_size":360,"/rva":216304,"/size":360,"/vaddr":6442667248,"@id":"COtlsClient::GetDefaultGlyphs"}
 {"/rva":156712,"/size":532,"/vaddr":6442607656,"@id":"GetTextExtentPointWInternal"}
@@ -21,6 +21,6 @@
 {"/rva":337792,"/size":16,"/vaddr":6442788736,"@id":"ZwGdiDdGetDC"}
 {"/rva":330704,"/size":16,"/vaddr":6442781648,"@id":"ZwGdiStretchDIBitsInternal"}
 {"/rva":329632,"/size":16,"/vaddr":6442780576,"@id":"ZwUserShowScrollBar"}
-{"/rva":1437976,"/size":0,"/vaddr":6443888920,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
+{"/rva":1438008,"/size":0,"/vaddr":6443888952,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
 {"/procedure_size":10,"/rva":346784,"/size":10,"/vaddr":6442797728,"@id":"ag_action_1_r_proc"}
 {"/rva":1450032,"/size":0,"/vaddr":6443900976,"@id":"fpGetColorProfileHeader"}

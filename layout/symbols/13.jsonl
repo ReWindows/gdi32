@@ -1,11 +1,11 @@
-{"/rva":1333912,"/size":0,"/vaddr":6443784856,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf?$AA@"}
+{"/rva":867424,"/size":0,"/vaddr":6443318368,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf?$AA@"}
 {"/rva":867200,"/size":0,"/vaddr":6443318144,"@id":"??_C@_0BE@PPPKJBKL@WcsCreateIccProfile?$AA@"}
 {"/rva":1337800,"/size":0,"/vaddr":6443788744,"@id":"??_C@_1BG@DMKOINIB@?$AAA?$AAr?$AAa?$AAb?$AAi?$AAc?$AA?5?$AAU?$AAD?$AAF?$AA?$AA@"}
-{"/rva":733400,"/size":920,"/vaddr":6443184344,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
+{"/rva":734072,"/size":920,"/vaddr":6443185016,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
 {"/rva":173424,"/size":0,"/vaddr":6442624368,"@id":"?GenericEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":632512,"/size":72,"/vaddr":6443083456,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
-{"/rva":613360,"/size":112,"/vaddr":6443064304,"@id":"?bPlay@MRCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":618848,"/size":176,"/vaddr":6443069792,"@id":"?bPlay@MRSCALEWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":632560,"/size":72,"/vaddr":6443083504,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":613408,"/size":112,"/vaddr":6443064352,"@id":"?bPlay@MRCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":618896,"/size":176,"/vaddr":6443069840,"@id":"?bPlay@MRSCALEWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":180368,"/size":0,"/vaddr":6442631312,"@id":"?mark1Coverage@MkMkPosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":337696,"/size":0,"/vaddr":6442788640,"@id":"DdEntry22"}
 {"/rva":41040,"/size":1152,"/vaddr":6442491984,"@id":"ExtTextOutInternalA"}
@@ -22,4 +22,4 @@
 {"/rva":341280,"/size":16,"/vaddr":6442792224,"@id":"ZwGdiUpdateColors"}
 {"/rva":342320,"/size":16,"/vaddr":6442793264,"@id":"ZwUserCreateWindowStation"}
 {"/rva":345584,"/size":16,"/vaddr":6442796528,"@id":"ZwUserSetFeatureReportResponse"}
-{"/rva":1438116,"/size":0,"/vaddr":6443889060,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
+{"/rva":1438148,"/size":0,"/vaddr":6443889092,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}

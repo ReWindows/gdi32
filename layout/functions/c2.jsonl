@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343408,"/size":16,"@id":"NtUserGetMouseMovePointsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330096,"/size":16,"@id":"NtUserMapVirtualKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330432,"/size":16,"@id":"NtUserUnhookWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639824,"/size":464,"@id":"ScriptGetFontLanguageTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639872,"/size":464,"@id":"ScriptGetFontLanguageTags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327412,"/size":60,"@id":"__raise_securityfailure"}

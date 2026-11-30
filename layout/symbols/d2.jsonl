@@ -1,7 +1,7 @@
 {"/rva":830280,"/size":0,"/vaddr":6443281224,"@id":"??_7CUspShapingCacheWriterBuffer@@6B@"}
 {"/rva":866456,"/size":0,"/vaddr":6443317400,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW?$AA@"}
 {"/rva":94100,"/size":60,"/vaddr":6442545044,"@id":"?GetEscapementID@@YAIJ@Z"}
-{"/rva":1460752,"/size":0,"/vaddr":6443911696,"@id":"?gfMemoryInitFailed@@3HA"}
+{"/rva":1460768,"/size":0,"/vaddr":6443911712,"@id":"?gfMemoryInitFailed@@3HA"}
 {"/rva":487168,"/size":80,"/vaddr":6442938112,"@id":"AddFontMemResourceEx"}
 {"/rva":335584,"/size":0,"/vaddr":6442786528,"@id":"D3DKMTCreateKeyedMutex"}
 {"/rva":573552,"/size":48,"/vaddr":6443024496,"@id":"EngGetPrinterDataFileName"}
@@ -20,6 +20,6 @@
 {"/rva":341504,"/size":16,"/vaddr":6442792448,"@id":"ZwQueryCompositionInputQueueAndTransform"}
 {"/rva":332976,"/size":16,"/vaddr":6442783920,"@id":"ZwUserCountClipboardFormats"}
 {"/rva":342896,"/size":16,"/vaddr":6442793840,"@id":"ZwUserGetAutoRotationState"}
-{"/rva":1438176,"/size":0,"/vaddr":6443889120,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
+{"/rva":1438208,"/size":0,"/vaddr":6443889152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
 {"/rva":823968,"/size":0,"/vaddr":6443274912,"@id":"__imp_IsValidLocale"}
 {"/rva":824672,"/size":0,"/vaddr":6443275616,"@id":"__imp_NtSecureConnectPort"}

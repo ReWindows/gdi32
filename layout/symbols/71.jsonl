@@ -1,6 +1,6 @@
 {"/rva":62832,"/size":0,"/vaddr":6442513776,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/rva":617600,"/size":80,"/vaddr":6443068544,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1347920,"/size":0,"/vaddr":6443798864,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":617648,"/size":80,"/vaddr":6443068592,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1347984,"/size":0,"/vaddr":6443798928,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":336144,"/size":0,"/vaddr":6442787088,"@id":"D3DKMTGetRuntimeData"}
 {"/rva":336208,"/size":0,"/vaddr":6442787152,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
 {"/rva":482160,"/size":48,"/vaddr":6442933104,"@id":"DdGetMoCompBuffInfo"}
@@ -19,4 +19,4 @@
 {"/rva":332736,"/size":16,"/vaddr":6442783680,"@id":"ZwGdiCloseFigure"}
 {"/rva":340528,"/size":16,"/vaddr":6442791472,"@id":"ZwGdiPlgBlt"}
 {"/rva":345344,"/size":16,"/vaddr":6442796288,"@id":"ZwUserSetActivationFilter"}
-{"/rva":1460789,"/size":0,"/vaddr":6443911733,"@id":"cHighTrailByteSet1"}
+{"/rva":1460805,"/size":0,"/vaddr":6443911749,"@id":"cHighTrailByteSet1"}

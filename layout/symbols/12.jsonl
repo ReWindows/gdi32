@@ -1,11 +1,11 @@
 {"/rva":288864,"/size":0,"/vaddr":6442739808,"@id":"#ordinal1010"}
 {"/rva":866864,"/size":0,"/vaddr":6443317808,"@id":"??_C@_0BH@GJDGICPH@UninstallColorProfileW?$AA@"}
-{"/rva":711852,"/size":448,"/vaddr":6443162796,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
-{"/rva":869104,"/size":0,"/vaddr":6443320048,"@id":"?afnbMRPlay@@3QBQ8MR@@EAAHPEAXPEAUtagHANDLETABLE@@I@ZB"}
+{"/rva":712520,"/size":448,"/vaddr":6443163464,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":869152,"/size":0,"/vaddr":6443320096,"@id":"?afnbMRPlay@@3QBQ8MR@@EAAHPEAXPEAUtagHANDLETABLE@@I@ZB"}
 {"/procedure_size":706,"/rva":152256,"/size":706,"/vaddr":6442603200,"@id":"CUspShapingDrawingSurface::DrawGlyphs"}
 {"/rva":95276,"/size":164,"/vaddr":6442546220,"@id":"GetDCObject"}
 {"/rva":42192,"/size":84,"/vaddr":6442493136,"@id":"LpkExtTextOut"}
-{"/rva":603272,"/size":348,"/vaddr":6443054216,"@id":"MF_WriteNamedEscape"}
+{"/rva":603320,"/size":348,"/vaddr":6443054264,"@id":"MF_WriteNamedEscape"}
 {"/rva":334032,"/size":0,"/vaddr":6442784976,"@id":"NtDCompositionSetResourceFloatProperty"}
 {"/rva":337216,"/size":0,"/vaddr":6442788160,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
 {"/rva":342176,"/size":0,"/vaddr":6442793120,"@id":"NtUserCheckProcessSession"}
@@ -19,7 +19,7 @@
 {"/rva":336128,"/size":16,"/vaddr":6442787072,"@id":"ZwGdiDdDDIGetResourcePresentPrivateDriverData"}
 {"/rva":339824,"/size":16,"/vaddr":6442790768,"@id":"ZwGdiGetGlyphOutline"}
 {"/rva":331728,"/size":16,"/vaddr":6442782672,"@id":"ZwUserGetMenuBarInfo"}
-{"/procedure_size":131,"/rva":719232,"/size":131,"/vaddr":6443170176,"@id":"ag_action_8_proc"}
-{"/rva":1460728,"/size":0,"/vaddr":6443911672,"@id":"gpwcSystemDir"}
+{"/procedure_size":131,"/rva":719904,"/size":131,"/vaddr":6443170848,"@id":"ag_action_8_proc"}
+{"/rva":1460744,"/size":0,"/vaddr":6443911688,"@id":"gpwcSystemDir"}
 {"/procedure_size":294,"/rva":196284,"/size":294,"/vaddr":6442647228,"@id":"otlValueRecord::adjustPos"}
 {"/rva":1448768,"/size":0,"/vaddr":6443899712,"@id":"semGlLoad"}

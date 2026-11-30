@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":653964,"/size":596,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654012,"/size":596,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12704,"/size":65,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610560,"/size":96,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613248,"/size":112,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610608,"/size":96,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613296,"/size":112,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335824,"/size":16,"@id":"D3DKMTDestroyPagingQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334256,"/size":16,"@id":"NtDCompositionTelemetryTouchInteractionEnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340592,"/size":16,"@id":"NtGdiPtVisible"}

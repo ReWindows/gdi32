@@ -1,7 +1,7 @@
-{"/rva":740052,"/size":64,"/vaddr":6443190996,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/rva":871664,"/size":0,"/vaddr":6443322608,"@id":"?CommonEngine@@3QBUCOMMON_CALLOUT@@B"}
-{"/rva":799888,"/size":432,"/vaddr":6443250832,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
-{"/rva":713876,"/size":72,"/vaddr":6443164820,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
+{"/rva":740724,"/size":64,"/vaddr":6443191668,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":871712,"/size":0,"/vaddr":6443322656,"@id":"?CommonEngine@@3QBUCOMMON_CALLOUT@@B"}
+{"/rva":799940,"/size":432,"/vaddr":6443250884,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
+{"/rva":714544,"/size":72,"/vaddr":6443165488,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
 {"/rva":25288,"/size":0,"/vaddr":6442476232,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
 {"/rva":255632,"/size":0,"/vaddr":6442706576,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":240240,"/size":0,"/vaddr":6442691184,"@id":"?ShapingGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WJPEAGPEAUSHAPING_CHARPROP@@J6PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
@@ -24,6 +24,6 @@
 {"/rva":333024,"/size":16,"/vaddr":6442783968,"@id":"ZwGdiGetSystemPaletteUse"}
 {"/rva":328960,"/size":16,"/vaddr":6442779904,"@id":"ZwUserRedrawWindow"}
 {"/rva":346400,"/size":16,"/vaddr":6442797344,"@id":"ZwUserUpdateDefaultDesktopThumbnail"}
-{"/rva":1437796,"/size":0,"/vaddr":6443888740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}
+{"/rva":1437828,"/size":0,"/vaddr":6443888772,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}
 {"/rva":824464,"/size":0,"/vaddr":6443275408,"@id":"__imp_GetSystemTimeAsFileTime"}
 {"/rva":824264,"/size":0,"/vaddr":6443275208,"@id":"__imp_RegQueryInfoKeyW"}

@@ -1,4 +1,4 @@
-{"/rva":1266288,"/size":0,"/vaddr":6443717232,"@id":"??_C@_0O@KBHKHBJH@Malgun?5Gothic?$AA@"}
+{"/rva":1266336,"/size":0,"/vaddr":6443717280,"@id":"??_C@_0O@KBHKHBJH@Malgun?5Gothic?$AA@"}
 {"/rva":280600,"/size":0,"/vaddr":6442731544,"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/rva":268400,"/size":144,"/vaddr":6442719344,"@id":"CreateCompatibleDC"}
 {"/rva":335536,"/size":0,"/vaddr":6442786480,"@id":"D3DKMTCreateContextVirtual"}
@@ -17,6 +17,6 @@
 {"/rva":344864,"/size":16,"/vaddr":6442795808,"@id":"ZwUserQueryInformationThread"}
 {"/rva":345696,"/size":16,"/vaddr":6442796640,"@id":"ZwUserSetLayeredWindowAttributes"}
 {"/rva":328928,"/size":16,"/vaddr":6442779872,"@id":"ZwUserTranslateAccelerator"}
-{"/rva":1438136,"/size":0,"/vaddr":6443889080,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
+{"/rva":1438168,"/size":0,"/vaddr":6443889112,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
 {"/rva":824752,"/size":0,"/vaddr":6443275696,"@id":"__imp_RtlCompareMemory"}
 {"/rva":824832,"/size":0,"/vaddr":6443275776,"@id":"__imp_RtlMultiByteToUnicodeN"}

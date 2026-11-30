@@ -1,12 +1,12 @@
 {"/rva":196096,"/size":188,"/vaddr":6442647040,"@id":"??0otlClassDef@@QEAA@PEBE0@Z"}
 {"/rva":56216,"/size":68,"/vaddr":6442507160,"@id":"??0otlFeatureTable@@QEAA@PEBE0@Z"}
-{"/rva":629060,"/size":212,"/vaddr":6443080004,"@id":"?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":629108,"/size":212,"/vaddr":6443080052,"@id":"?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/rva":61048,"/size":0,"/vaddr":6442511992,"@id":"?FillReallocatedThaiLaoShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
 {"/rva":72420,"/size":164,"/vaddr":6442523364,"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z"}
-{"/rva":749596,"/size":300,"/vaddr":6443200540,"@id":"?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/rva":670684,"/size":116,"/vaddr":6443121628,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
-{"/rva":618576,"/size":96,"/vaddr":6443069520,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1366352,"/size":0,"/vaddr":6443817296,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
+{"/rva":750268,"/size":300,"/vaddr":6443201212,"@id":"?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":670732,"/size":116,"/vaddr":6443121676,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
+{"/rva":618624,"/size":96,"/vaddr":6443069568,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1344640,"/size":0,"/vaddr":6443795584,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
 {"/rva":146688,"/size":128,"/vaddr":6442597632,"@id":"GetLayout"}
 {"/procedure_size":973,"/rva":9696,"/size":973,"/vaddr":6442460640,"@id":"IndicEngineGetGlyphPositions"}
 {"/rva":535544,"/size":692,"/vaddr":6442986488,"@id":"MF16_RecordDIBits"}
@@ -20,6 +20,6 @@
 {"/rva":329120,"/size":16,"/vaddr":6442780064,"@id":"ZwUserSelectPalette"}
 {"/rva":345792,"/size":16,"/vaddr":6442796736,"@id":"ZwUserSetObjectInformation"}
 {"/rva":346224,"/size":16,"/vaddr":6442797168,"@id":"ZwUserSwitchDesktop"}
-{"/rva":1437836,"/size":0,"/vaddr":6443888780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
+{"/rva":1437868,"/size":0,"/vaddr":6443888812,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
 {"/rva":823600,"/size":0,"/vaddr":6443274544,"@id":"__imp_CreateFileW"}
-{"/rva":1140848,"/size":0,"/vaddr":6443591792,"@id":"__real@42c80000"}
+{"/rva":1140896,"/size":0,"/vaddr":6443591840,"@id":"__real@42c80000"}

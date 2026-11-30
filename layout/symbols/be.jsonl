@@ -1,8 +1,8 @@
-{"/rva":1266272,"/size":0,"/vaddr":6443717216,"@id":"??_C@_08MHLNLIMN@Segoe?5UI?$AA@"}
+{"/rva":1266320,"/size":0,"/vaddr":6443717264,"@id":"??_C@_08MHLNLIMN@Segoe?5UI?$AA@"}
 {"/rva":219120,"/size":0,"/vaddr":6442670064,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
 {"/rva":28064,"/size":48,"/vaddr":6442479008,"@id":"?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
 {"/rva":526212,"/size":0,"/vaddr":6442977156,"@id":"?ULongLongAdd@@YAJ_K0PEA_K@Z"}
-{"/rva":870096,"/size":0,"/vaddr":6443321040,"@id":"?pccUnicodeClass@@3QBQEBQEBFB"}
+{"/rva":870144,"/size":0,"/vaddr":6443321088,"@id":"?pccUnicodeClass@@3QBQEBQEBFB"}
 {"/procedure_size":270,"/rva":70912,"/size":270,"/vaddr":6442521856,"@id":"BuildThaiFSM"}
 {"/rva":112208,"/size":128,"/vaddr":6442563152,"@id":"GdiInitializeLanguagePack"}
 {"/rva":472032,"/size":0,"/vaddr":6442922976,"@id":"GetKerningPairs"}

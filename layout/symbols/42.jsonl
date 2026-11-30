@@ -1,8 +1,8 @@
 {"/rva":831796,"/size":0,"/vaddr":6443282740,"@id":"??_C@_13HOIJIPNN@?$AA?5?$AA?$AA@"}
 {"/rva":111092,"/size":0,"/vaddr":6442562036,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
-{"/rva":585924,"/size":236,"/vaddr":6443036868,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
+{"/rva":585972,"/size":236,"/vaddr":6443036916,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
 {"/rva":338144,"/size":0,"/vaddr":6442789088,"@id":"DdEntry52"}
-{"/rva":730592,"/size":1072,"/vaddr":6443181536,"@id":"EditMoveSelection"}
+{"/rva":731264,"/size":1072,"/vaddr":6443182208,"@id":"EditMoveSelection"}
 {"/rva":542624,"/size":32,"/vaddr":6442993568,"@id":"GdiSetLastError"}
 {"/rva":339456,"/size":0,"/vaddr":6442790400,"@id":"GetCOPPCompatibleOPMInformation"}
 {"/rva":333344,"/size":0,"/vaddr":6442784288,"@id":"NtDCompositionBeginFrame"}
@@ -12,7 +12,7 @@
 {"/rva":331296,"/size":0,"/vaddr":6442782240,"@id":"NtUserCloseDesktop"}
 {"/rva":342352,"/size":0,"/vaddr":6442793296,"@id":"NtUserDeferWindowPosAndBand"}
 {"/rva":345088,"/size":0,"/vaddr":6442796032,"@id":"NtUserRegisterServicesProcess"}
-{"/rva":638192,"/size":352,"/vaddr":6443089136,"@id":"ScriptStringGetLogicalWidths"}
+{"/rva":638240,"/size":352,"/vaddr":6443089184,"@id":"ScriptStringGetLogicalWidths"}
 {"/rva":469504,"/size":16,"/vaddr":6442920448,"@id":"SetSystemPaletteUse"}
 {"/rva":299472,"/size":256,"/vaddr":6442750416,"@id":"StartPage"}
 {"/rva":336384,"/size":16,"/vaddr":6442787328,"@id":"ZwGdiDdDDINetDispStartMiracastDisplayDevice"}
@@ -22,6 +22,6 @@
 {"/rva":341200,"/size":16,"/vaddr":6442792144,"@id":"ZwGdiSwapBuffers"}
 {"/rva":329136,"/size":16,"/vaddr":6442780080,"@id":"ZwUserCallNextHookEx"}
 {"/rva":342480,"/size":16,"/vaddr":6442793424,"@id":"ZwUserDiscardPointerFrameMessages"}
-{"/rva":1438036,"/size":0,"/vaddr":6443888980,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
+{"/rva":1438068,"/size":0,"/vaddr":6443889012,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
 {"/rva":824736,"/size":0,"/vaddr":6443275680,"@id":"__imp_RtlAllocateHeap"}
 {"/rva":1449976,"/size":0,"/vaddr":6443900920,"@id":"fpTranslateBitmapBits"}

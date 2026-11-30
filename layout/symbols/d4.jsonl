@@ -1,7 +1,7 @@
-{"/rva":1333224,"/size":0,"/vaddr":6443784168,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
-{"/rva":1346704,"/size":0,"/vaddr":6443797648,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":1333272,"/size":0,"/vaddr":6443784216,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
+{"/rva":1346768,"/size":0,"/vaddr":6443797712,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":1098,"/rva":85512,"/size":1098,"/vaddr":6442536456,"@id":"FillCMAP"}
-{"/rva":589356,"/size":284,"/vaddr":6443040300,"@id":"MF_AnyClipRect"}
+{"/rva":589404,"/size":284,"/vaddr":6443040348,"@id":"MF_AnyClipRect"}
 {"/rva":334576,"/size":0,"/vaddr":6442785520,"@id":"NtGdiBeginGdiRendering"}
 {"/rva":338096,"/size":0,"/vaddr":6442789040,"@id":"NtGdiDdSetExclusiveMode"}
 {"/rva":344320,"/size":0,"/vaddr":6442795264,"@id":"NtUserInternalGetWindowIcon"}
