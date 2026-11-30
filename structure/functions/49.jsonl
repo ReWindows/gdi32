@@ -1,3 +1,4 @@
+{"@id":"D3DKMTDispMgrSourceOperation","symbol_ids":["D3DKMTDispMgrSourceOperation","NtGdiDdDDIDispMgrSourceOperation"]}
 {"@id":"EngFillPath","symbol_ids":["EngFillPath","NtGdiEngFillPath"]}
 {"@id":"FONTOBJ_pxoGetXform","symbol_ids":["FONTOBJ_pxoGetXform","NtGdiFONTOBJ_pxoGetXform"]}
 {"@id":"GetClipRgn","symbol_ids":["GetClipRgn","GetClipRgnStub"]}

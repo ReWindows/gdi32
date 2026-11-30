@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41622,"/size":26,"@id":"__imp_load_GetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34294,"/size":26,"@id":"__imp_load_NtGdiDdQueryMoCompStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29520,"/size":16,"@id":"D3DKMTDispMgrTargetOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42406,"/size":26,"@id":"__imp_load_GetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35078,"/size":26,"@id":"__imp_load_NtGdiDdQueryMoCompStatus"}

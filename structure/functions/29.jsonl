@@ -3,5 +3,5 @@
 {"@id":"EngUnicodeToMultiByteN","symbol_ids":["EngUnicodeToMultiByteN"]}
 {"@id":"GetCharacterPlacementW","symbol_ids":["GetCharacterPlacementW"]}
 {"@id":"GetRelAbs","symbol_ids":["GetRelAbs"]}
-{"@id":"IsBitBltPresent","symbol_ids":["IsBitBltPresent","IsCreateBitmapIndirectPresent","IsCreateBitmapPresent","IsCreateCompatibleBitmapPresent","IsCreateDIBSectionPresent","IsCreatePatternBrushPresent","IsCreatePenPresent","IsCreateSolidBrushPresent","IsDPtoLPPresent","IsGetBitmapBitsPresent","IsGetBkColorPresent","IsGetDIBitsPresent","IsGetPixelPresent","IsGetViewportOrgExPresent","IsPatBltPresent","IsPolylinePresent","IsSetBkColorPresent","IsSetDIBitsPresent","IsSetWindowExtExPresent","IsSetWindowOrgExPresent","IsStretchBltPresent"]}
+{"@id":"IsBitBltPresent","symbol_ids":["IsBitBltPresent","IsCreateBitmapPresent","IsCreateCompatibleBitmapPresent","IsCreateDIBSectionPresent","IsCreateSolidBrushPresent","IsGetBitmapBitsPresent","IsGetDIBitsPresent","IsSetDIBitsPresent","IsStretchBltPresent"]}
 {"@id":"__imp_load_NtGdiHT_Get8BPPFormatPalette","symbol_ids":["__imp_load_NtGdiHT_Get8BPPFormatPalette"]}

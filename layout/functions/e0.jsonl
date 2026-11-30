@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27760,"/size":6,"@id":"#ordinal1000"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29760,"/size":16,"@id":"D3DKMTOpenAdapterFromLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38928,"/size":6,"@id":"GdiGetDevmodeForPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24352,"/size":6,"@id":"SetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43222,"/size":26,"@id":"__imp_load_NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28144,"/size":6,"@id":"#ordinal1000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30304,"/size":16,"@id":"D3DKMTOpenAdapterFromLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39712,"/size":6,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24248,"/size":80,"@id":"IsCreateBitmapIndirectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24048,"/size":6,"@id":"SetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44006,"/size":26,"@id":"__imp_load_NtGdiSTROBJ_vEnumStart"}

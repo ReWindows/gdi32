@@ -1,8 +1,8 @@
-{"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsRestoreDCImplPresent"}
-{"/rva":23160,"/size":78,"/vaddr":6442474104,"@id":"IsSelectPalettePresent"}
-{"/rva":29584,"/size":16,"/vaddr":6442480528,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
-{"/rva":30896,"/size":16,"/vaddr":6442481840,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
-{"/rva":143752,"/size":0,"/vaddr":6442594696,"@id":"__imp_CreatePen"}
-{"/rva":58576,"/size":0,"/vaddr":6442509520,"@id":"__imp_NtGdiDdDDIGetPostCompositionCaps"}
-{"/rva":147400,"/size":0,"/vaddr":6442598344,"@id":"__imp_PolyTextOutA"}
-{"/rva":23334,"/size":12,"/vaddr":6442474278,"@id":"__imp_load_SelectPalette"}
+{"/rva":45448,"/size":0,"/vaddr":6442496392,"@id":"IsRestoreDCImplPresent"}
+{"/rva":22504,"/size":80,"/vaddr":6442473448,"@id":"IsSelectPalettePresent"}
+{"/rva":30128,"/size":16,"/vaddr":6442481072,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
+{"/rva":31536,"/size":16,"/vaddr":6442482480,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/rva":147864,"/size":0,"/vaddr":6442598808,"@id":"__imp_CreatePen"}
+{"/rva":58784,"/size":0,"/vaddr":6442509728,"@id":"__imp_NtGdiDdDDIGetPostCompositionCaps"}
+{"/rva":151544,"/size":0,"/vaddr":6442602488,"@id":"__imp_PolyTextOutA"}
+{"/rva":22758,"/size":12,"/vaddr":6442473702,"@id":"__imp_load_SelectPalette"}

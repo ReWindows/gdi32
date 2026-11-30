@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":43600,"/size":6,"@id":"SetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35958,"/size":26,"@id":"__imp_load_EngGetCurrentCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35478,"/size":26,"@id":"__imp_load_NtGdiEngCreateBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26998,"/size":12,"@id":"__imp_load_SetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44384,"/size":6,"@id":"SetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36742,"/size":26,"@id":"__imp_load_EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36262,"/size":26,"@id":"__imp_load_NtGdiEngCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27390,"/size":12,"@id":"__imp_load_SetMetaFileBitsEx"}

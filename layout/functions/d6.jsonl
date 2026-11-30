@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20560,"/size":64,"@id":"BeginPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30064,"/size":16,"@id":"D3DKMTPresentMultiPlaneOverlay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30848,"/size":16,"@id":"D3DKMTSubmitCommand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31376,"/size":6,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14368,"/size":64,"@id":"SaveDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31360,"/size":16,"@id":"SetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32150,"/size":26,"@id":"__imp_load_ColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44818,"/size":12,"@id":"__imp_load_EndPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20272,"/size":64,"@id":"BeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30624,"/size":16,"@id":"D3DKMTPresentMultiPlaneOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31488,"/size":16,"@id":"D3DKMTSubmitCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32032,"/size":6,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13760,"/size":64,"@id":"SaveDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32016,"/size":16,"@id":"SetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32806,"/size":26,"@id":"__imp_load_ColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45714,"/size":12,"@id":"__imp_load_EndPathImpl"}

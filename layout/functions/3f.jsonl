@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31264,"/size":16,"@id":"GetOPMInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32182,"/size":26,"@id":"__imp_load_ColorMatchToTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41302,"/size":26,"@id":"__imp_load_GetGlyphOutlineWow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45442,"/size":12,"@id":"__imp_load_GetTextExtentExPointA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17408,"/size":304,"@id":"bCreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31920,"/size":16,"@id":"GetOPMInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32838,"/size":26,"@id":"__imp_load_ColorMatchToTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42086,"/size":26,"@id":"__imp_load_GetGlyphOutlineWow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46338,"/size":12,"@id":"__imp_load_GetTextExtentExPointA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16064,"/size":288,"@id":"bCreateDCW"}

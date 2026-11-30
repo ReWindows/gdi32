@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29728,"/size":16,"@id":"D3DKMTOpenAdapterFromDeviceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25888,"/size":6,"@id":"SetTextCharacterExtra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23014,"/size":26,"@id":"__imp_load_GetObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35606,"/size":26,"@id":"__imp_load_NtGdiEngCreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30272,"/size":16,"@id":"D3DKMTOpenAdapterFromDeviceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25792,"/size":6,"@id":"SetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22438,"/size":26,"@id":"__imp_load_GetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36390,"/size":26,"@id":"__imp_load_NtGdiEngCreatePalette"}

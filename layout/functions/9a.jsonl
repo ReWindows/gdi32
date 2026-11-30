@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34704,"/size":6,"@id":"DdEntry53"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31280,"/size":16,"@id":"GetOPMRandomNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42064,"/size":6,"@id":"GetTextCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43984,"/size":6,"@id":"SetRelAbs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32854,"/size":26,"@id":"__imp_load_NtGdiDDCCIGetCapabilitiesString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42550,"/size":26,"@id":"__imp_load_NtGdiPATHOBJ_bEnumClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35488,"/size":6,"@id":"DdEntry53"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31936,"/size":16,"@id":"GetOPMRandomNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42848,"/size":6,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44800,"/size":6,"@id":"SetRelAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33638,"/size":26,"@id":"__imp_load_NtGdiDDCCIGetCapabilitiesString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43334,"/size":26,"@id":"__imp_load_NtGdiPATHOBJ_bEnumClipLines"}

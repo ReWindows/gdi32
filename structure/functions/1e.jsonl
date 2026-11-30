@@ -1,7 +1,6 @@
 {"@id":"AngleArc","symbol_ids":["AngleArc"]}
 {"@id":"D3DKMTQueryAllocationResidency","symbol_ids":["D3DKMTQueryAllocationResidency","NtGdiDdDDIQueryAllocationResidency"]}
 {"@id":"GdiCreateLocalMetaFilePict","symbol_ids":["GdiCreateLocalMetaFilePict"]}
-{"@id":"IS_INDEX_IN_USER_SHARED_ARRAY","symbol_ids":["IS_INDEX_IN_USER_SHARED_ARRAY"]}
 {"@id":"SetDeviceGammaRamp","symbol_ids":["SetDeviceGammaRamp"]}
 {"@id":"__imp_load_EnumFontFamiliesA","symbol_ids":["__imp_load_EnumFontFamiliesA"]}
 {"@id":"__imp_load_GetBitmapDimensionEx","symbol_ids":["__imp_load_GetBitmapDimensionEx"]}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29408,"/size":16,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37072,"/size":6,"@id":"FONTOBJ_pQueryGlyphAttrs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41008,"/size":6,"@id":"GetETM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23040,"/size":6,"@id":"GetObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23571,"/size":141,"@id":"__imp_load_ChoosePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36694,"/size":26,"@id":"__imp_load_EngWideCharToMultiByte"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29936,"/size":16,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37856,"/size":6,"@id":"FONTOBJ_pQueryGlyphAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41792,"/size":6,"@id":"GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22464,"/size":6,"@id":"GetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22995,"/size":29,"@id":"__imp_load_ChoosePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37478,"/size":26,"@id":"__imp_load_EngWideCharToMultiByte"}

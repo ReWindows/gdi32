@@ -1,4 +1,5 @@
 {"@id":"CloseFigure","symbol_ids":["CloseFigure"]}
+{"@id":"D3DKMTPresentRedirected","symbol_ids":["D3DKMTPresentRedirected","NtGdiDdDDIPresentRedirected"]}
 {"@id":"D3DKMTSetDodIndirectSwapchain","symbol_ids":["D3DKMTSetDodIndirectSwapchain","NtGdiDdDDISetDodIndirectSwapchain"]}
 {"@id":"EngAcquireSemaphore","symbol_ids":["EngAcquireSemaphore"]}
 {"@id":"GdiGetPageHandle","symbol_ids":["GdiGetPageHandle"]}

@@ -1,4 +1,5 @@
 {"@id":"CreateMetaFileA","symbol_ids":["CreateMetaFileA","CreateMetaFileAStub"]}
+{"@id":"D3DKMTDestroyProtectedSession","symbol_ids":["D3DKMTDestroyProtectedSession","NtGdiDdDDIDestroyProtectedSession"]}
 {"@id":"SetTextColor","symbol_ids":["SetTextColor"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
 {"@id":"__imp_load_SetBitmapDimensionEx","symbol_ids":["__imp_load_SetBitmapDimensionEx"]}

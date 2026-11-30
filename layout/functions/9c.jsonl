@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28512,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28672,"/size":16,"@id":"D3DKMTCreateDCFromMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53600,"/size":112,"@id":"PolyDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43632,"/size":6,"@id":"SetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44208,"/size":6,"@id":"UnloadNetworkFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43350,"/size":26,"@id":"__imp_load_ScaleWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28896,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29072,"/size":16,"@id":"D3DKMTCreateDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54512,"/size":112,"@id":"PolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44416,"/size":6,"@id":"SetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45024,"/size":6,"@id":"UnloadNetworkFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44134,"/size":26,"@id":"__imp_load_ScaleWindowExtEx"}

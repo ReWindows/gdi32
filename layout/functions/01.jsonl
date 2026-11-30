@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33776,"/size":6,"@id":"DdEntry27"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33782,"/size":26,"@id":"__imp_load_NtGdiDdGetAvailDriverMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34966,"/size":26,"@id":"__imp_load_NtGdiDdQueryVisRgnUniqueness"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33110,"/size":26,"@id":"__imp_load_NtGdiDxgGenericThunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42838,"/size":26,"@id":"__imp_load_PolyTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24358,"/size":26,"@id":"__imp_load_SetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29216,"/size":16,"@id":"D3DKMTCreateProtectedSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34560,"/size":6,"@id":"DdEntry27"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34566,"/size":26,"@id":"__imp_load_NtGdiDdGetAvailDriverMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35750,"/size":26,"@id":"__imp_load_NtGdiDdQueryVisRgnUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33894,"/size":26,"@id":"__imp_load_NtGdiDxgGenericThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43622,"/size":26,"@id":"__imp_load_PolyTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24054,"/size":26,"@id":"__imp_load_SetDIBColorTable"}

@@ -1,4 +1,6 @@
+{"@id":"D3DKMTQueryProtectedSessionInfoFromNtHandle","symbol_ids":["D3DKMTQueryProtectedSessionInfoFromNtHandle","NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle"]}
 {"@id":"D3DKMTQueryVidPnExclusiveOwnership","symbol_ids":["D3DKMTQueryVidPnExclusiveOwnership","NtGdiDdDDIQueryVidPnExclusiveOwnership"]}
+{"@id":"D3DKMTUnOrderedPresentSwapChain","symbol_ids":["D3DKMTUnOrderedPresentSwapChain","NtGdiDdDDIUnOrderedPresentSwapChain"]}
 {"@id":"DdEntry26","symbol_ids":["DdEntry26","NtGdiDdFlip"]}
 {"@id":"DdQueryVisRgnUniqueness","symbol_ids":["DdQueryVisRgnUniqueness","NtGdiDdQueryVisRgnUniqueness"]}
 {"@id":"GetMetaFileBitsEx","symbol_ids":["GetMetaFileBitsEx","GetMetaFileBitsExStub"]}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32432,"/size":6,"@id":"CreateBitmapFromDxSurface2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32816,"/size":6,"@id":"CreateSessionMappedDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28592,"/size":16,"@id":"D3DKMTCloseAdapter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30704,"/size":16,"@id":"D3DKMTSetVidPnSourceOwner1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31024,"/size":16,"@id":"D3DKMTWaitForIdle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39606,"/size":26,"@id":"__imp_load_GdiPlayPrivatePageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44534,"/size":26,"@id":"__imp_load_bMakePathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33088,"/size":6,"@id":"CreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33632,"/size":6,"@id":"CreateSessionMappedDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28976,"/size":16,"@id":"D3DKMTCloseAdapter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19632,"/size":80,"@id":"D3DKMTSetVidPnSourceOwner1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31680,"/size":16,"@id":"D3DKMTWaitForIdle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40390,"/size":26,"@id":"__imp_load_GdiPlayPrivatePageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45350,"/size":26,"@id":"__imp_load_bMakePathNameW"}

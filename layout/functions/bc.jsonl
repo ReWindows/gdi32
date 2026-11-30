@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30688,"/size":16,"@id":"D3DKMTSetVidPnSourceOwner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37744,"/size":6,"@id":"GdiConvertDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21808,"/size":256,"@id":"RectInRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44710,"/size":12,"@id":"__imp_load_NtGdiCreateHalftonePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29024,"/size":16,"@id":"D3DKMTCreateBundleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21392,"/size":80,"@id":"D3DKMTSetVidPnSourceOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38528,"/size":6,"@id":"GdiConvertDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49168,"/size":240,"@id":"RectInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45606,"/size":12,"@id":"__imp_load_NtGdiCreateHalftonePalette"}

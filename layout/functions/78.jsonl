@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29440,"/size":16,"@id":"D3DKMTGetSetSwapChainMetadata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43024,"/size":6,"@id":"RemoveFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55088,"/size":64,"@id":"UnrealizeObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37846,"/size":26,"@id":"__imp_load_GdiConvertPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44986,"/size":12,"@id":"__imp_load_PolylineToImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43478,"/size":26,"@id":"__imp_load_SetArcDirection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22096,"/size":224,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29984,"/size":16,"@id":"D3DKMTGetSetSwapChainMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43808,"/size":6,"@id":"RemoveFontResourceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55840,"/size":64,"@id":"UnrealizeObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38630,"/size":26,"@id":"__imp_load_GdiConvertPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45882,"/size":12,"@id":"__imp_load_PolylineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44262,"/size":26,"@id":"__imp_load_SetArcDirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21504,"/size":224,"@id":"__security_init_cookie"}

@@ -1,4 +1,5 @@
-{"@id":"D3DKMTSetVidPnSourceOwner","symbol_ids":["D3DKMTSetVidPnSourceOwner","NtGdiDdDDISetVidPnSourceOwner"]}
+{"@id":"D3DKMTCreateBundleObject","symbol_ids":["D3DKMTCreateBundleObject","NtGdiDdDDICreateBundleObject"]}
+{"@id":"D3DKMTSetVidPnSourceOwner","symbol_ids":["D3DKMTSetVidPnSourceOwner"]}
 {"@id":"GdiConvertDC","symbol_ids":["GdiConvertDC"]}
 {"@id":"RectInRegion","symbol_ids":["RectInRegion"]}
 {"@id":"__imp_load_NtGdiCreateHalftonePalette","symbol_ids":["__imp_load_NtGdiCreateHalftonePalette"]}

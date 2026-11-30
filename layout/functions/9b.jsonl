@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28336,"/size":16,"@id":"CreateOPMProtectedOutputs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31040,"/size":16,"@id":"D3DKMTWaitForSynchronizationObject2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26086,"/size":12,"@id":"__imp_load_CreateFontIndirectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41942,"/size":26,"@id":"__imp_load_GetStringBitmapA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31734,"/size":26,"@id":"__imp_load_NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28704,"/size":16,"@id":"CreateOPMProtectedOutputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31696,"/size":16,"@id":"D3DKMTWaitForSynchronizationObject2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26150,"/size":12,"@id":"__imp_load_CreateFontIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42726,"/size":26,"@id":"__imp_load_GetStringBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32390,"/size":26,"@id":"__imp_load_NtGdiBRUSHOBJ_hGetColorTransform"}

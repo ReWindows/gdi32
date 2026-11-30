@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31696,"/size":6,"@id":"AnyLinkedFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49824,"/size":64,"@id":"CreatePenIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26926,"/size":12,"@id":"__imp_load_CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26950,"/size":12,"@id":"__imp_load_DeleteMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44342,"/size":26,"@id":"__imp_load_NtGdiXFORMOBJ_iGetXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24294,"/size":26,"@id":"__imp_load_PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32352,"/size":6,"@id":"AnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50576,"/size":64,"@id":"CreatePenIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27318,"/size":12,"@id":"__imp_load_CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27342,"/size":12,"@id":"__imp_load_DeleteMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45158,"/size":26,"@id":"__imp_load_NtGdiXFORMOBJ_iGetXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23990,"/size":26,"@id":"__imp_load_PlgBlt"}

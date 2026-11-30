@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29920,"/size":16,"@id":"D3DKMTOpenSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30224,"/size":16,"@id":"D3DKMTQueryResourceInfoFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35190,"/size":26,"@id":"__imp_load_EndFormPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43798,"/size":26,"@id":"__imp_load_SetICMProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30480,"/size":16,"@id":"D3DKMTOpenSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30832,"/size":16,"@id":"D3DKMTQueryResourceInfoFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35974,"/size":26,"@id":"__imp_load_EndFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44614,"/size":26,"@id":"__imp_load_SetICMProfileW"}

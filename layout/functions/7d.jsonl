@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28640,"/size":16,"@id":"D3DKMTCreateContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29248,"/size":16,"@id":"D3DKMTGetDisplayModeList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30416,"/size":16,"@id":"D3DKMTSetAllocationPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39920,"/size":6,"@id":"GdiSetAttrs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42640,"/size":6,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54912,"/size":64,"@id":"StrokePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39990,"/size":26,"@id":"__imp_load_GdiSetServerAttr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40246,"/size":26,"@id":"__imp_load_GetAspectRatioFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29040,"/size":16,"@id":"D3DKMTCreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29760,"/size":16,"@id":"D3DKMTGetDisplayModeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31040,"/size":16,"@id":"D3DKMTSetAllocationPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40704,"/size":6,"@id":"GdiSetAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43424,"/size":6,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55664,"/size":64,"@id":"StrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40774,"/size":26,"@id":"__imp_load_GdiSetServerAttr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41030,"/size":26,"@id":"__imp_load_GetAspectRatioFilterEx"}

@@ -1,7 +1,7 @@
-{"/rva":4704,"/size":160,"/vaddr":6442455648,"@id":"ExtTextOutA"}
-{"/rva":30432,"/size":16,"/vaddr":6442481376,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
-{"/rva":53712,"/size":112,"/vaddr":6442504656,"@id":"PolyPolygonStub"}
-{"/rva":143744,"/size":0,"/vaddr":6442594688,"@id":"__imp_CreateCompatibleBitmap"}
-{"/rva":148144,"/size":0,"/vaddr":6442599088,"@id":"__imp_StartDocWImpl"}
-{"/rva":23750,"/size":154,"/vaddr":6442474694,"@id":"__imp_load_GdiAlphaBlend"}
-{"/rva":43990,"/size":26,"/vaddr":6442494934,"@id":"__imp_load_SetSystemPaletteUse"}
+{"/rva":51856,"/size":160,"/vaddr":6442502800,"@id":"ExtTextOutA"}
+{"/rva":31056,"/size":16,"/vaddr":6442482000,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
+{"/rva":54624,"/size":112,"/vaddr":6442505568,"@id":"PolyPolygonStub"}
+{"/rva":147648,"/size":0,"/vaddr":6442598592,"@id":"__imp_CreateCompatibleBitmap"}
+{"/rva":148976,"/size":0,"/vaddr":6442599920,"@id":"__imp_StartDocWImpl"}
+{"/rva":23311,"/size":33,"/vaddr":6442474255,"@id":"__imp_load_GdiAlphaBlend"}
+{"/rva":44806,"/size":26,"/vaddr":6442495750,"@id":"__imp_load_SetSystemPaletteUse"}
