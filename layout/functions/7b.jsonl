@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38720,"/size":12,"@id":"GdiConvertMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39616,"/size":12,"@id":"GdiEntry6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25920,"/size":16,"@id":"GetNumberOfPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37164,"/size":20,"@id":"__imp_load_EngComputeGlyphSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28092,"/size":20,"@id":"__imp_load_GetBkMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46936,"/size":188,"@id":"wil_StagingConfig_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59420,"/size":18,"@id":"__imp_load_GetBkMode"}

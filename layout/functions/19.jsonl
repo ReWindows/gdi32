@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23008,"/size":64,"@id":"CloseFigure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37152,"/size":12,"@id":"EngAcquireSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40096,"/size":12,"@id":"GdiGetPageHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29877,"/size":27,"@id":"__imp_load_GetCharWidth32A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45548,"/size":18,"@id":"__imp_load_SelectClipPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45296,"/size":240,"@id":"CloseFigure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60834,"/size":18,"@id":"__imp_load_GetCharWidth32A"}

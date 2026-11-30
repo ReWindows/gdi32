@@ -1,5 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39296,"/size":12,"@id":"GdiEntry10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41004,"/size":20,"@id":"__imp_load_GdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42764,"/size":20,"@id":"__imp_load_GetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22128,"/size":192,"@id":"pldcGet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49252,"/size":760,"@id":"wil_details_StagingConfig_Load"}

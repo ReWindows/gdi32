@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21936,"/size":80,"@id":"CreateHalftonePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36672,"/size":12,"@id":"DdEntry51"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36928,"/size":12,"@id":"DdEntry8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45944,"/size":18,"@id":"__imp_load_Ellipse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42956,"/size":20,"@id":"__imp_load_GetTextExtentExPointWPri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46820,"/size":116,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10608,"/size":240,"@id":"CreateHalftonePalette"}
