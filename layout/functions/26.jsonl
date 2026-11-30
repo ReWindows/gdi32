@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":179892,"/size":64,"@id":"??0?$CCacheSlot@UARABIC_FONT_CACHE_DATA@@$0BBG@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797884,"/size":276,"@id":"?AddToPutOutList@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@PEBGKKPEBEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798636,"/size":276,"@id":"?AddToPutOutList@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@PEBGKKPEBEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239424,"/size":170,"@id":"?FreeMem@CUspShapingClient@@UEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612816,"/size":96,"@id":"?bCheckRecord@MRFILLRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613840,"/size":96,"@id":"?bCheckRecord@MRFILLRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338960,"/size":16,"@id":"BRUSHOBJ_ulGetBrushColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272320,"/size":176,"@id":"D3DKMTSignalSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471376,"/size":96,"@id":"DdUpdateOverlay"}

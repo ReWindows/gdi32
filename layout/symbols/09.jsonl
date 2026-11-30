@@ -1,4 +1,4 @@
-{"/rva":632188,"/size":2280,"/vaddr":6443083132,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
+{"/rva":633116,"/size":2280,"/vaddr":6443084060,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
 {"/procedure_size":587,"/rva":101888,"/size":587,"/vaddr":6442552832,"@id":"CUspShapingCacheWriter::SubmitCacheSlot"}
 {"/procedure_size":256,"/rva":223952,"/size":256,"/vaddr":6442674896,"@id":"CUspShapingFont::GetDefaultGlyphs#1"}
 {"/rva":339168,"/size":0,"/vaddr":6442790112,"@id":"CreateBitmapFromDxSurface"}
@@ -11,13 +11,14 @@
 {"/rva":333248,"/size":0,"/vaddr":6442784192,"@id":"NtUserWaitMessage"}
 {"/procedure_size":1195,"/rva":242672,"/size":1195,"/vaddr":6442693616,"@id":"ShlShapeOT"}
 {"/rva":540032,"/size":416,"/vaddr":6442990976,"@id":"StartDocA"}
+{"/rva":579284,"/size":36,"/vaddr":6443030228,"@id":"UMPDValidateParameters"}
 {"/rva":338640,"/size":16,"/vaddr":6442789584,"@id":"ZwDCompositionTelemetryTouchInteractionBegin"}
 {"/rva":342032,"/size":16,"/vaddr":6442792976,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent2"}
 {"/rva":337520,"/size":16,"/vaddr":6442788464,"@id":"ZwGdiSetFontEnumeration"}
 {"/rva":348496,"/size":16,"/vaddr":6442799440,"@id":"ZwUserImpersonateDdeClientWindow"}
 {"/rva":349552,"/size":16,"/vaddr":6442800496,"@id":"ZwUserRegisterTouchHitTestingWindow"}
 {"/rva":350720,"/size":16,"/vaddr":6442801664,"@id":"ZwUserUnloadKeyboardLayout"}
-{"/rva":832648,"/size":0,"/vaddr":6443283592,"@id":"__imp_GetTickCount"}
-{"/rva":831632,"/size":0,"/vaddr":6443282576,"@id":"__imp_TranslateMessage"}
-{"/rva":833112,"/size":0,"/vaddr":6443284056,"@id":"__imp_memmove"}
-{"/rva":1377680,"/size":0,"/vaddr":6443828624,"@id":"__xmm@00000006000000080000000800000008"}
+{"/rva":836744,"/size":0,"/vaddr":6443287688,"@id":"__imp_GetTickCount"}
+{"/rva":835728,"/size":0,"/vaddr":6443286672,"@id":"__imp_TranslateMessage"}
+{"/rva":837208,"/size":0,"/vaddr":6443288152,"@id":"__imp_memmove"}
+{"/rva":1381776,"/size":0,"/vaddr":6443832720,"@id":"__xmm@00000006000000080000000800000008"}

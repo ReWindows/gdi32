@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":294060,"/size":280,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562320,"/size":64,"@id":"EngMultiByteToWideChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583424,"/size":256,"@id":"GetEnhMetaFilePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584352,"/size":256,"@id":"GetEnhMetaFilePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337296,"/size":16,"@id":"NtGdiEndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337312,"/size":16,"@id":"NtGdiFillPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337616,"/size":16,"@id":"NtUserActivateKeyboardLayout"}

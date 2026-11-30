@@ -1,7 +1,7 @@
-{"/rva":635136,"/size":60,"/vaddr":6443086080,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/rva":636064,"/size":60,"/vaddr":6443087008,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/rva":38652,"/size":128,"/vaddr":6442489596,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/rva":614048,"/size":96,"/vaddr":6443064992,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1464816,"/size":0,"/vaddr":6443915760,"@id":"?otlVersion@@3JA"}
+{"/rva":615072,"/size":96,"/vaddr":6443066016,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1468912,"/size":0,"/vaddr":6443919856,"@id":"?otlVersion@@3JA"}
 {"/rva":327040,"/size":96,"/vaddr":6442777984,"@id":"CancelDC"}
 {"/rva":301636,"/size":156,"/vaddr":6442752580,"@id":"DeletePrinterHandle"}
 {"/procedure_size":375,"/rva":103320,"/size":375,"/vaddr":6442554264,"@id":"LoadGlyphMetricsWithGetCharABCWidthsI"}
@@ -18,9 +18,9 @@
 {"/rva":337488,"/size":16,"/vaddr":6442788432,"@id":"ZwGdiExtEscape"}
 {"/rva":336304,"/size":16,"/vaddr":6442787248,"@id":"ZwGdiGetCharWidthInfo"}
 {"/rva":334160,"/size":16,"/vaddr":6442785104,"@id":"ZwUserGetCPD"}
-{"/rva":831592,"/size":0,"/vaddr":6443282536,"@id":"__imp_GetKeyboardLayoutList"}
-{"/rva":831984,"/size":0,"/vaddr":6443282928,"@id":"__imp_LocalFree"}
-{"/rva":833144,"/size":0,"/vaddr":6443284088,"@id":"__imp_RtlInitializeCriticalSection"}
-{"/rva":1469008,"/size":0,"/vaddr":6443919952,"@id":"gfpMergeFontPackage"}
-{"/rva":1458664,"/size":0,"/vaddr":6443909608,"@id":"pcfDeleteList"}
-{"/rva":1458648,"/size":0,"/vaddr":6443909592,"@id":"pcfFreeListCFONT"}
+{"/rva":835688,"/size":0,"/vaddr":6443286632,"@id":"__imp_GetKeyboardLayoutList"}
+{"/rva":836080,"/size":0,"/vaddr":6443287024,"@id":"__imp_LocalFree"}
+{"/rva":837240,"/size":0,"/vaddr":6443288184,"@id":"__imp_RtlInitializeCriticalSection"}
+{"/rva":1473104,"/size":0,"/vaddr":6443924048,"@id":"gfpMergeFontPackage"}
+{"/rva":1462760,"/size":0,"/vaddr":6443913704,"@id":"pcfDeleteList"}
+{"/rva":1462744,"/size":0,"/vaddr":6443913688,"@id":"pcfFreeListCFONT"}

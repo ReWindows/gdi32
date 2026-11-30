@@ -1,6 +1,6 @@
-{"/rva":875512,"/size":0,"/vaddr":6443326456,"@id":"??_C@_0BJ@HJCGNJFP@WcsGetUsePerUserProfiles?$AA@"}
+{"/rva":879608,"/size":0,"/vaddr":6443330552,"@id":"??_C@_0BJ@HJCGNJFP@WcsGetUsePerUserProfiles?$AA@"}
 {"/rva":301012,"/size":0,"/vaddr":6442751956,"@id":"?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@JPEBE@Z"}
-{"/rva":815736,"/size":200,"/vaddr":6443266680,"@id":"?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z"}
+{"/rva":816668,"/size":200,"/vaddr":6443267612,"@id":"?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z"}
 {"/rva":57880,"/size":48,"/vaddr":6442508824,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
 {"/rva":342496,"/size":0,"/vaddr":6442793440,"@id":"DdEntry48"}
 {"/rva":319760,"/size":96,"/vaddr":6442770704,"@id":"GdiComment"}
@@ -9,8 +9,8 @@
 {"/rva":349184,"/size":0,"/vaddr":6442800128,"@id":"NtUserPrintWindow"}
 {"/rva":337152,"/size":0,"/vaddr":6442788096,"@id":"NtUserSetWindowsHookAW"}
 {"/rva":350592,"/size":0,"/vaddr":6442801536,"@id":"NtUserSlicerControl"}
-{"/rva":578496,"/size":32,"/vaddr":6443029440,"@id":"UpdateICMRegKeyW"}
+{"/rva":579424,"/size":32,"/vaddr":6443030368,"@id":"UpdateICMRegKeyW"}
 {"/rva":339904,"/size":16,"/vaddr":6442790848,"@id":"ZwGdiDdDDICreateAllocation"}
 {"/rva":350080,"/size":16,"/vaddr":6442801024,"@id":"ZwUserSetInternalWindowPos"}
 {"/rva":350672,"/size":16,"/vaddr":6442801616,"@id":"ZwUserTransformPoint"}
-{"/rva":832424,"/size":0,"/vaddr":6443283368,"@id":"__imp_RegQueryValueExA"}
+{"/rva":836520,"/size":0,"/vaddr":6443287464,"@id":"__imp_RegQueryValueExA"}

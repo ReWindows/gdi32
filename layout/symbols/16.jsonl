@@ -1,8 +1,8 @@
-{"/rva":1341672,"/size":0,"/vaddr":6443792616,"@id":"??_C@_0BA@HBOPHFOA@GlmfEndGlsBlock?$AA@"}
-{"/rva":875224,"/size":0,"/vaddr":6443326168,"@id":"??_C@_0BD@DDMINCLJ@GetColorDirectoryW?$AA@"}
-{"/rva":1341368,"/size":0,"/vaddr":6443792312,"@id":"??_C@_17PGBJPCEM@?$AAE?$AAM?$AAF?$AA?$AA@"}
-{"/rva":874912,"/size":0,"/vaddr":6443325856,"@id":"??_C@_1DG@NAGNEBJF@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAU?$AAm?$AAp?$AAd?$AAB?$AAu?$AAf?$AAf?$AAe?$AAr?$AAS?$AAi?$AAz?$AAe?$AAC?$AAh?$AAe?$AAc?$AAk?$AA?$AA@"}
-{"/rva":351264,"/size":0,"/vaddr":6442802208,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAJGPEAPEAUotlPlacement@@@Z"}
+{"/rva":1345768,"/size":0,"/vaddr":6443796712,"@id":"??_C@_0BA@HBOPHFOA@GlmfEndGlsBlock?$AA@"}
+{"/rva":879320,"/size":0,"/vaddr":6443330264,"@id":"??_C@_0BD@DDMINCLJ@GetColorDirectoryW?$AA@"}
+{"/rva":1345464,"/size":0,"/vaddr":6443796408,"@id":"??_C@_17PGBJPCEM@?$AAE?$AAM?$AAF?$AA?$AA@"}
+{"/rva":879008,"/size":0,"/vaddr":6443329952,"@id":"??_C@_1DG@NAGNEBJF@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAU?$AAm?$AAp?$AAd?$AAB?$AAu?$AAf?$AAf?$AAe?$AAr?$AAS?$AAi?$AAz?$AAe?$AAC?$AAh?$AAe?$AAc?$AAk?$AA?$AA@"}
+{"/rva":351152,"/size":0,"/vaddr":6442802096,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAJGPEAPEAUotlPlacement@@@Z"}
 {"/rva":25992,"/size":0,"/vaddr":6442476936,"@id":"?ReorderPrebaseTypes@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
 {"/rva":132256,"/size":0,"/vaddr":6442583200,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":56192,"/size":648,"/vaddr":6442507136,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
@@ -19,5 +19,5 @@
 {"/rva":346960,"/size":16,"/vaddr":6442797904,"@id":"ZwUserDragDetect"}
 {"/rva":347712,"/size":16,"/vaddr":6442798656,"@id":"ZwUserGetKeyNameText"}
 {"/rva":350560,"/size":16,"/vaddr":6442801504,"@id":"ZwUserShutdownReasonDestroy"}
-{"/rva":833120,"/size":0,"/vaddr":6443284064,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":105,"/rva":724176,"/size":105,"/vaddr":6443175120,"@id":"ag_action_3_r_proc"}
+{"/rva":837216,"/size":0,"/vaddr":6443288160,"@id":"__imp_RtlUnicodeToMultiByteSize"}
+{"/procedure_size":105,"/rva":724928,"/size":105,"/vaddr":6443175872,"@id":"ag_action_3_r_proc"}

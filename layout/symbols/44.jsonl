@@ -1,13 +1,13 @@
-{"/rva":874528,"/size":0,"/vaddr":6443325472,"@id":"??_C@_0BC@EJIMBLC@GetPrinterDriverW?$AA@"}
+{"/rva":878624,"/size":0,"/vaddr":6443329568,"@id":"??_C@_0BC@EJIMBLC@GetPrinterDriverW?$AA@"}
 {"/rva":199424,"/size":88,"/vaddr":6442650368,"@id":"?AllocMem@otlResourceMgr@@QEAAPEAXH@Z"}
 {"/rva":79760,"/size":0,"/vaddr":6442530704,"@id":"?Clear@?$AutoBuffer@G$0BA@@@QEAAXXZ"}
-{"/rva":1454328,"/size":0,"/vaddr":6443905272,"@id":"?HebrCurrFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":1458424,"/size":0,"/vaddr":6443909368,"@id":"?HebrCurrFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":116676,"/size":0,"/vaddr":6442567620,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
-{"/rva":746784,"/size":544,"/vaddr":6443197728,"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":747536,"/size":544,"/vaddr":6443198480,"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":320976,"/size":64,"/vaddr":6442771920,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":185024,"/size":0,"/vaddr":6442635968,"@id":"?coverage@otlAlternateSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":193988,"/size":60,"/vaddr":6442644932,"@id":"?featureRecord@otlFeatureListTable@@QEBA?AVotlFeatureRecord@@GPEBE@Z"}
-{"/rva":1280944,"/size":0,"/vaddr":6443731888,"@id":"?s_SyriacExtraDiacClass@ShapingLibraryInternal@@3QBEB"}
+{"/rva":1285040,"/size":0,"/vaddr":6443735984,"@id":"?s_SyriacExtraDiacClass@ShapingLibraryInternal@@3QBEB"}
 {"/rva":328560,"/size":48,"/vaddr":6442779504,"@id":"CreateDCExW"}
 {"/rva":341440,"/size":0,"/vaddr":6442792384,"@id":"D3DKMTReleaseProcessVidPnSourceOwners"}
 {"/rva":343280,"/size":0,"/vaddr":6442794224,"@id":"EngDeletePalette"}
@@ -26,6 +26,6 @@
 {"/rva":344256,"/size":16,"/vaddr":6442795200,"@id":"ZwGdiGetLinkedUFIs"}
 {"/rva":334768,"/size":16,"/vaddr":6442785712,"@id":"ZwUserGetObjectInformation"}
 {"/rva":350592,"/size":16,"/vaddr":6442801536,"@id":"ZwUserSlicerControl"}
-{"/rva":833072,"/size":0,"/vaddr":6443284016,"@id":"__imp_NtOpenFile"}
-{"/rva":833168,"/size":0,"/vaddr":6443284112,"@id":"__imp_NtOpenKey"}
+{"/rva":837168,"/size":0,"/vaddr":6443288112,"@id":"__imp_NtOpenFile"}
+{"/rva":837264,"/size":0,"/vaddr":6443288208,"@id":"__imp_NtOpenKey"}
 {"/rva":99060,"/size":84,"/vaddr":6442550004,"@id":"cjGetNonFontObject"}

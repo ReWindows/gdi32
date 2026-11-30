@@ -1,5 +1,5 @@
 {"/rva":186224,"/size":0,"/vaddr":6442637168,"@id":"??0otlChainSubTable@@QEAA@PEBE0@Z"}
-{"/rva":875280,"/size":0,"/vaddr":6443326224,"@id":"??_C@_0BM@DLFHAFHL@CreateMultiProfileTransform?$AA@"}
+{"/rva":879376,"/size":0,"/vaddr":6443330320,"@id":"??_C@_0BM@DLFHAFHL@CreateMultiProfileTransform?$AA@"}
 {"/rva":85332,"/size":0,"/vaddr":6442536276,"@id":"?InitUnistor@@YAXXZ"}
 {"/rva":36004,"/size":0,"/vaddr":6442486948,"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z"}
 {"/rva":531936,"/size":384,"/vaddr":6442982880,"@id":"AbortDoc"}
@@ -20,4 +20,4 @@
 {"/rva":345088,"/size":16,"/vaddr":6442796032,"@id":"ZwGdiRoundRect"}
 {"/rva":333168,"/size":16,"/vaddr":6442784112,"@id":"ZwUserMessageCall"}
 {"/rva":557896,"/size":352,"/vaddr":6443008840,"@id":"bRecordEmbedFonts"}
-{"/rva":1456880,"/size":0,"/vaddr":6443907824,"@id":"g_DigitSubstitute"}
+{"/rva":1460976,"/size":0,"/vaddr":6443911920,"@id":"g_DigitSubstitute"}

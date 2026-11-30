@@ -1,10 +1,10 @@
-{"/rva":874480,"/size":0,"/vaddr":6443325424,"@id":"??_C@_0M@NKCDPIJB@ReadPrinter?$AA@"}
+{"/rva":878576,"/size":0,"/vaddr":6443329520,"@id":"??_C@_0M@NKCDPIJB@ReadPrinter?$AA@"}
 {"/rva":65104,"/size":2052,"/vaddr":6442516048,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/procedure_size":216,"/rva":221024,"/size":216,"/vaddr":6442671968,"@id":"COtlsClient::FreeMem"}
 {"/rva":340272,"/size":0,"/vaddr":6442791216,"@id":"D3DKMTEnumAdapters2"}
 {"/rva":468864,"/size":1792,"/vaddr":6442919808,"@id":"DdGetDriverInfo"}
 {"/rva":95140,"/size":412,"/vaddr":6442546084,"@id":"EnumFontsInternalW"}
-{"/rva":608912,"/size":160,"/vaddr":6443059856,"@id":"GdiConvertMetaFilePict"}
+{"/rva":609840,"/size":160,"/vaddr":6443060784,"@id":"GdiConvertMetaFilePict"}
 {"/rva":475120,"/size":16,"/vaddr":6442926064,"@id":"GdiEntry6"}
 {"/rva":344304,"/size":0,"/vaddr":6442795248,"@id":"GetNumberOfPhysicalMonitors"}
 {"/rva":337760,"/size":0,"/vaddr":6442788704,"@id":"NtDCompositionCapturePointer"}
@@ -18,5 +18,5 @@
 {"/rva":334848,"/size":16,"/vaddr":6442785792,"@id":"ZwGdiGetNearestColor"}
 {"/rva":336848,"/size":16,"/vaddr":6442787792,"@id":"ZwUserPaintMenuBar"}
 {"/rva":350960,"/size":16,"/vaddr":6442801904,"@id":"ZwUserWaitForInputIdle"}
-{"/rva":831568,"/size":0,"/vaddr":6443282512,"@id":"__imp_GetSystemMetrics"}
+{"/rva":835664,"/size":0,"/vaddr":6443286608,"@id":"__imp_GetSystemMetrics"}
 {"/rva":516892,"/size":132,"/vaddr":6442967836,"@id":"vDeleteLOCALFONT"}

@@ -1,11 +1,11 @@
-{"/rva":1263360,"/size":0,"/vaddr":6443714304,"@id":"??_C@_1JM@JCDKMKEL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
-{"/rva":662144,"/size":48,"/vaddr":6443113088,"@id":"?AllocMem@ClientData@@UEAAJHPEAPEAX@Z"}
-{"/rva":795752,"/size":144,"/vaddr":6443246696,"@id":"?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z"}
+{"/rva":1267456,"/size":0,"/vaddr":6443718400,"@id":"??_C@_1JM@JCDKMKEL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
+{"/rva":663072,"/size":48,"/vaddr":6443114016,"@id":"?AllocMem@ClientData@@UEAAJHPEAPEAX@Z"}
+{"/rva":796504,"/size":144,"/vaddr":6443247448,"@id":"?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z"}
 {"/rva":123136,"/size":144,"/vaddr":6442574080,"@id":"?bSetTransform@MF@@QEAAHPEAX@Z"}
-{"/rva":1459772,"/size":0,"/vaddr":6443910716,"@id":"?gfArabicLocale@@3HA"}
+{"/rva":1463868,"/size":0,"/vaddr":6443914812,"@id":"?gfArabicLocale@@3HA"}
 {"/procedure_size":491,"/rva":224256,"/size":491,"/vaddr":6442675200,"@id":"CUspShapingFont::GetGlyphDefaultAdvanceWidths"}
 {"/rva":342336,"/size":0,"/vaddr":6442793280,"@id":"DdEntry38"}
-{"/rva":738000,"/size":64,"/vaddr":6443188944,"@id":"EditNextWord"}
+{"/rva":738752,"/size":64,"/vaddr":6443189696,"@id":"EditNextWord"}
 {"/rva":494288,"/size":436,"/vaddr":6442945232,"@id":"IcmCreateTemporaryColorProfile"}
 {"/rva":338288,"/size":0,"/vaddr":6442789232,"@id":"NtDCompositionReplaceVisualChildren"}
 {"/rva":338832,"/size":0,"/vaddr":6442789776,"@id":"NtGdiAddRemoteMMInstanceToDC"}
@@ -19,5 +19,5 @@
 {"/rva":339568,"/size":16,"/vaddr":6442790512,"@id":"ZwGdiDdColorControl"}
 {"/rva":336192,"/size":16,"/vaddr":6442787136,"@id":"ZwGdiDdLockD3D"}
 {"/rva":342800,"/size":16,"/vaddr":6442793744,"@id":"ZwGdiDvpGetVideoPortBandwidth"}
-{"/rva":831736,"/size":0,"/vaddr":6443282680,"@id":"__imp_GetActiveWindow"}
-{"/rva":1358576,"/size":0,"/vaddr":6443809520,"@id":"g_CaretShapes"}
+{"/rva":835832,"/size":0,"/vaddr":6443286776,"@id":"__imp_GetActiveWindow"}
+{"/rva":1362672,"/size":0,"/vaddr":6443813616,"@id":"g_CaretShapes"}

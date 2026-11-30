@@ -1,10 +1,10 @@
 {"/rva":157776,"/size":0,"/vaddr":6442608720,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
 {"/rva":65044,"/size":60,"/vaddr":6442515988,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
 {"/rva":8784,"/size":0,"/vaddr":6442459728,"@id":"?IndicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":635904,"/size":388,"/vaddr":6443086848,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
-{"/rva":1154240,"/size":0,"/vaddr":6443605184,"@id":"?arKashidaPriority@ShapingLibraryInternal@@3QAY0BIA@$$CBEA"}
-{"/rva":615888,"/size":96,"/vaddr":6443066832,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":734704,"/size":152,"/vaddr":6443185648,"@id":"EditCchInWidth"}
+{"/rva":636832,"/size":388,"/vaddr":6443087776,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
+{"/rva":1158336,"/size":0,"/vaddr":6443609280,"@id":"?arKashidaPriority@ShapingLibraryInternal@@3QAY0BIA@$$CBEA"}
+{"/rva":616816,"/size":96,"/vaddr":6443067760,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":735456,"/size":152,"/vaddr":6443186400,"@id":"EditCchInWidth"}
 {"/rva":321632,"/size":544,"/vaddr":6442772576,"@id":"IcmInitIcmInfo"}
 {"/rva":311644,"/size":208,"/vaddr":6442762588,"@id":"IcmReleaseDCColorSpace"}
 {"/rva":337488,"/size":0,"/vaddr":6442788432,"@id":"NtGdiExtEscape"}
@@ -14,5 +14,5 @@
 {"/rva":315912,"/size":1224,"/vaddr":6442766856,"@id":"ProcessPages"}
 {"/rva":341760,"/size":16,"/vaddr":6442792704,"@id":"ZwGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":350336,"/size":16,"/vaddr":6442801280,"@id":"ZwUserSetThreadInputBlocked"}
-{"/rva":831664,"/size":0,"/vaddr":6443282608,"@id":"__imp_InitializeLpkHooks"}
-{"/rva":1458200,"/size":0,"/vaddr":6443909144,"@id":"fpUninstallColorProfileW"}
+{"/rva":835760,"/size":0,"/vaddr":6443286704,"@id":"__imp_InitializeLpkHooks"}
+{"/rva":1462296,"/size":0,"/vaddr":6443913240,"@id":"fpUninstallColorProfileW"}

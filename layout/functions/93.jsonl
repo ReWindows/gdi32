@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":815936,"/size":396,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816868,"/size":396,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222592,"/size":504,"@id":"?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167968,"/size":96,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328528,"/size":32,"@id":"ClearBitmapAttributes"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347456,"/size":16,"@id":"NtUserGetDManipHookInitFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334640,"/size":16,"@id":"NtUserGetWindowDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481232,"/size":16,"@id":"RemoveFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648160,"/size":1232,"@id":"ScriptShapeOpenType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649088,"/size":1232,"@id":"ScriptShapeOpenType"}

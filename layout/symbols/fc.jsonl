@@ -1,12 +1,12 @@
 {"/rva":454364,"/size":64,"/vaddr":6442905308,"@id":"??0otlLookupFormat@@QEAA@PEBEK0@Z"}
-{"/rva":1329600,"/size":0,"/vaddr":6443780544,"@id":"??_7CUspShapingClient@@6B@"}
-{"/rva":800556,"/size":5132,"/vaddr":6443251500,"@id":"?BuildDynamicStatesStaticInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@@Z"}
-{"/rva":810876,"/size":232,"/vaddr":6443261820,"@id":"?GetArabicLigatureAttributes@ShapingLibraryInternal@@YAHPEB_WKHPEAEH@Z"}
+{"/rva":1333696,"/size":0,"/vaddr":6443784640,"@id":"??_7CUspShapingClient@@6B@"}
+{"/rva":801308,"/size":5132,"/vaddr":6443252252,"@id":"?BuildDynamicStatesStaticInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@@Z"}
+{"/rva":811628,"/size":232,"/vaddr":6443262572,"@id":"?GetArabicLigatureAttributes@ShapingLibraryInternal@@YAHPEB_WKHPEAEH@Z"}
 {"/rva":38348,"/size":64,"/vaddr":6442489292,"@id":"?NextCharInLiga@@YAGPEBVotlList@@G@Z"}
 {"/rva":453488,"/size":96,"/vaddr":6442904432,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
 {"/rva":240496,"/size":0,"/vaddr":6442691440,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
-{"/rva":721716,"/size":168,"/vaddr":6443172660,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
-{"/rva":818008,"/size":116,"/vaddr":6443268952,"@id":"?isNewTag@@YA_NGPEAVotlList@@J@Z"}
+{"/rva":722464,"/size":168,"/vaddr":6443173408,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/rva":818940,"/size":116,"/vaddr":6443269884,"@id":"?isNewTag@@YA_NGPEAVotlList@@J@Z"}
 {"/procedure_size":968,"/rva":291060,"/size":968,"/vaddr":6442742004,"@id":"CreateFallbackFont"}
 {"/rva":327168,"/size":64,"/vaddr":6442778112,"@id":"CreatePolygonRgn"}
 {"/rva":339760,"/size":0,"/vaddr":6442790704,"@id":"D3DKMTCheckExclusiveOwnership"}
@@ -21,5 +21,5 @@
 {"/rva":342448,"/size":16,"/vaddr":6442793392,"@id":"ZwGdiDdReleaseDC"}
 {"/rva":347472,"/size":16,"/vaddr":6442798416,"@id":"ZwUserGetDesktopID"}
 {"/rva":348800,"/size":16,"/vaddr":6442799744,"@id":"ZwUserIsTouchWindow"}
-{"/rva":1446144,"/size":0,"/vaddr":6443897088,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
-{"/rva":832016,"/size":0,"/vaddr":6443282960,"@id":"__imp_GlobalSize"}
+{"/rva":1450240,"/size":0,"/vaddr":6443901184,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
+{"/rva":836112,"/size":0,"/vaddr":6443287056,"@id":"__imp_GlobalSize"}

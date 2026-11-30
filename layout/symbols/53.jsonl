@@ -1,9 +1,9 @@
-{"/rva":839976,"/size":0,"/vaddr":6443290920,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
-{"/rva":731984,"/size":320,"/vaddr":6443182928,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":844072,"/size":0,"/vaddr":6443295016,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
+{"/rva":732736,"/size":320,"/vaddr":6443183680,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/rva":123280,"/size":0,"/vaddr":6442574224,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":615440,"/size":448,"/vaddr":6443066384,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":616368,"/size":448,"/vaddr":6443067312,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":300784,"/size":128,"/vaddr":6442751728,"@id":"D3DKMTUnregisterTrimNotification"}
-{"/rva":1342072,"/size":0,"/vaddr":6443793016,"@id":"GUID_NTCallbacks"}
+{"/rva":1346168,"/size":0,"/vaddr":6443797112,"@id":"GUID_NTCallbacks"}
 {"/rva":41936,"/size":96,"/vaddr":6442492880,"@id":"GetTextExtentExPointW"}
 {"/rva":340656,"/size":0,"/vaddr":6442791600,"@id":"NtGdiDdDDILock"}
 {"/rva":344384,"/size":0,"/vaddr":6442795328,"@id":"NtGdiGetPerBandInfo"}
@@ -19,8 +19,8 @@
 {"/rva":347392,"/size":16,"/vaddr":6442798336,"@id":"ZwUserGetComboBoxInfo"}
 {"/rva":348272,"/size":16,"/vaddr":6442799216,"@id":"ZwUserGetWindowCompositionAttribute"}
 {"/rva":350512,"/size":16,"/vaddr":6442801456,"@id":"ZwUserShowSystemCursor"}
-{"/rva":1446204,"/size":0,"/vaddr":6443897148,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
-{"/rva":833160,"/size":0,"/vaddr":6443284104,"@id":"__imp_NtQueryValueKey"}
-{"/rva":833104,"/size":0,"/vaddr":6443284048,"@id":"__imp_RtlUnicodeToMultiByteN"}
-{"/rva":831520,"/size":0,"/vaddr":6443282464,"@id":"__imp_SendMessageA"}
+{"/rva":1450300,"/size":0,"/vaddr":6443901244,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":837256,"/size":0,"/vaddr":6443288200,"@id":"__imp_NtQueryValueKey"}
+{"/rva":837200,"/size":0,"/vaddr":6443288144,"@id":"__imp_RtlUnicodeToMultiByteN"}
+{"/rva":835616,"/size":0,"/vaddr":6443286560,"@id":"__imp_SendMessageA"}
 {"/rva":464892,"/size":812,"/vaddr":6442915836,"@id":"bGetCharWidthA"}

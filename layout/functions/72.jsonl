@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":68296,"/size":438,"@id":"?FindRephAnchor@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAKPEAGGPEAUotlGlyphInfo@@3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106196,"/size":40,"@id":"?FlipWords@@YAXPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103320,"/size":375,"@id":"?LoadGlyphMetricsWithGetCharABCWidthsI@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579948,"/size":320,"@id":"?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580876,"/size":320,"@id":"?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532608,"/size":432,"@id":"Arc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292272,"/size":108,"@id":"CreateFontIndirectA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339648,"/size":16,"@id":"D3DKMTAbandonSwapChain"}

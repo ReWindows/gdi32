@@ -1,9 +1,9 @@
-{"/rva":808912,"/size":444,"/vaddr":6443259856,"@id":"?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"}
+{"/rva":809664,"/size":444,"/vaddr":6443260608,"@id":"?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"}
 {"/rva":302204,"/size":0,"/vaddr":6442753148,"@id":"?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
-{"/rva":740656,"/size":188,"/vaddr":6443191600,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
+{"/rva":741408,"/size":188,"/vaddr":6443192352,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
 {"/rva":172384,"/size":0,"/vaddr":6442623328,"@id":"?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":60652,"/size":0,"/vaddr":6442511596,"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z"}
-{"/rva":792572,"/size":864,"/vaddr":6443243516,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
+{"/rva":793324,"/size":864,"/vaddr":6443244268,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
 {"/rva":341840,"/size":0,"/vaddr":6442792784,"@id":"D3DKMTSignalSynchronizationObjectFromGpu2"}
 {"/rva":339488,"/size":0,"/vaddr":6442790432,"@id":"DdEntry7"}
 {"/rva":514864,"/size":96,"/vaddr":6442965808,"@id":"GdiIsPlayMetafileDC"}
@@ -21,6 +21,6 @@
 {"/rva":350720,"/size":0,"/vaddr":6442801664,"@id":"NtUserUnloadKeyboardLayout"}
 {"/rva":346336,"/size":16,"/vaddr":6442797280,"@id":"ZwUserAcquireIAMKey"}
 {"/rva":349632,"/size":16,"/vaddr":6442800576,"@id":"ZwUserRemoteRedrawRectangle"}
-{"/rva":832608,"/size":0,"/vaddr":6443283552,"@id":"__imp_EnterCriticalSection"}
-{"/rva":1329408,"/size":0,"/vaddr":6443780352,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}
-{"/rva":1264144,"/size":0,"/vaddr":6443715088,"@id":"codepages"}
+{"/rva":836704,"/size":0,"/vaddr":6443287648,"@id":"__imp_EnterCriticalSection"}
+{"/rva":1333504,"/size":0,"/vaddr":6443784448,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}
+{"/rva":1268240,"/size":0,"/vaddr":6443719184,"@id":"codepages"}

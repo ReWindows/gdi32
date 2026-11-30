@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":336880,"/size":16,"@id":"NtGdiCombineTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344192,"/size":16,"@id":"NtGdiGetGlyphIndicesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336320,"/size":16,"@id":"NtUserValidateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578048,"/size":64,"@id":"UMPDPointerFromOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578864,"/size":64,"@id":"UMPDPointerFromOffset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133552,"/size":3088,"@id":"bInternalPlayEMF"}

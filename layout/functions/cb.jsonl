@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":471600,"/size":32,"@id":"DvpColorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54544,"/size":236,"@id":"Ellipse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561840,"/size":64,"@id":"EngCreateSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598108,"/size":464,"@id":"MF_DoMaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599036,"/size":464,"@id":"MF_DoMaskBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545024,"/size":140,"@id":"MirrorRgnDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342928,"/size":16,"@id":"NtGdiDvpReleaseNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342960,"/size":16,"@id":"NtGdiDvpWaitForVideoPortSync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343904,"/size":16,"@id":"NtGdiGetCharABCWidthsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348816,"/size":16,"@id":"NtUserIsWindowBroadcastingDpiToChildren"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330608,"/size":77,"@id":"StringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611132,"/size":54,"@id":"StringLengthWorkerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612060,"/size":54,"@id":"StringLengthWorkerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464368,"/size":448,"@id":"bGetCharABCWidthsA"}

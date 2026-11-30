@@ -1,10 +1,10 @@
 {"/rva":183160,"/size":28,"/vaddr":6442634104,"@id":"?CombineMinorQueryErrors@@YAJJJ@Z"}
-{"/rva":809736,"/size":0,"/vaddr":6443260680,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
-{"/rva":820580,"/size":1460,"/vaddr":6443271524,"@id":"?FillAlternatesList@@YAJAEAVotlResourceMgr@@JJJGPEAVotlList@@@Z"}
-{"/rva":351248,"/size":0,"/vaddr":6442802192,"@id":"?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z"}
-{"/rva":651232,"/size":832,"/vaddr":6443102176,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
+{"/rva":810488,"/size":0,"/vaddr":6443261432,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
+{"/rva":821512,"/size":1460,"/vaddr":6443272456,"@id":"?FillAlternatesList@@YAJAEAVotlResourceMgr@@JJJGPEAVotlList@@@Z"}
+{"/rva":351264,"/size":0,"/vaddr":6442802208,"@id":"?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z"}
+{"/rva":652160,"/size":832,"/vaddr":6443103104,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":192700,"/size":416,"/vaddr":6442643644,"@id":"?apply@otlSingleSubstLookup@@QEAAJPEAVotlList@@GGPEAGPEBE@Z"}
-{"/rva":613008,"/size":80,"/vaddr":6443063952,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":614032,"/size":80,"/vaddr":6443064976,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/procedure_size":282,"/rva":221696,"/size":282,"/vaddr":6442672640,"@id":"COtlsClient::AllocMem"}
 {"/procedure_size":360,"/rva":221984,"/size":360,"/vaddr":6442672928,"@id":"COtlsClient::GetDefaultGlyphs"}
 {"/rva":161464,"/size":532,"/vaddr":6442612408,"@id":"GetTextExtentPointWInternal"}
@@ -21,6 +21,6 @@
 {"/rva":342192,"/size":16,"/vaddr":6442793136,"@id":"ZwGdiDdGetDC"}
 {"/rva":335104,"/size":16,"/vaddr":6442786048,"@id":"ZwGdiStretchDIBitsInternal"}
 {"/rva":334032,"/size":16,"/vaddr":6442784976,"@id":"ZwUserShowScrollBar"}
-{"/rva":1446264,"/size":0,"/vaddr":6443897208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
-{"/procedure_size":10,"/rva":351168,"/size":10,"/vaddr":6442802112,"@id":"ag_action_1_r_proc"}
-{"/rva":1458224,"/size":0,"/vaddr":6443909168,"@id":"fpGetColorProfileHeader"}
+{"/rva":1450360,"/size":0,"/vaddr":6443901304,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
+{"/procedure_size":10,"/rva":351184,"/size":10,"/vaddr":6442802128,"@id":"ag_action_1_r_proc"}
+{"/rva":1462320,"/size":0,"/vaddr":6443913264,"@id":"fpGetColorProfileHeader"}

@@ -1,11 +1,11 @@
-{"/rva":838200,"/size":0,"/vaddr":6443289144,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc?$AA?$AA@"}
-{"/rva":874872,"/size":0,"/vaddr":6443325816,"@id":"??_C@_1CC@IKDNJDLM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
+{"/rva":842296,"/size":0,"/vaddr":6443293240,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc?$AA?$AA@"}
+{"/rva":878968,"/size":0,"/vaddr":6443329912,"@id":"??_C@_1CC@IKDNJDLM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
 {"/rva":97512,"/size":924,"/vaddr":6442548456,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":756804,"/size":92,"/vaddr":6443207748,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/rva":883952,"/size":0,"/vaddr":6443334896,"@id":"?byHebrewCharAttribute@ShapingLibraryInternal@@3QBEB"}
+{"/rva":757556,"/size":92,"/vaddr":6443208500,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":888048,"/size":0,"/vaddr":6443338992,"@id":"?byHebrewCharAttribute@ShapingLibraryInternal@@3QBEB"}
 {"/rva":341152,"/size":0,"/vaddr":6442792096,"@id":"D3DKMTPinDirectFlipResources"}
 {"/rva":534352,"/size":16,"/vaddr":6442985296,"@id":"EndPage"}
-{"/rva":590720,"/size":48,"/vaddr":6443041664,"@id":"GdiAddGlsBounds"}
+{"/rva":591648,"/size":48,"/vaddr":6443042592,"@id":"GdiAddGlsBounds"}
 {"/rva":331448,"/size":88,"/vaddr":6442782392,"@id":"GetGlyphOutlineInternalW"}
 {"/procedure_size":197,"/rva":104172,"/size":197,"/vaddr":6442555116,"@id":"GetRunSideBearings"}
 {"/rva":171200,"/size":196,"/vaddr":6442622144,"@id":"LPtoDP"}
@@ -17,5 +17,5 @@
 {"/rva":336352,"/size":0,"/vaddr":6442787296,"@id":"NtUserOpenClipboard"}
 {"/rva":326496,"/size":48,"/vaddr":6442777440,"@id":"SetDIBColorTable"}
 {"/rva":344368,"/size":16,"/vaddr":6442795312,"@id":"ZwGdiGetPath"}
-{"/rva":877240,"/size":0,"/vaddr":6443328184,"@id":"__real@3d800000"}
-{"/rva":1454944,"/size":0,"/vaddr":6443905888,"@id":"fpSplReadPrinter"}
+{"/rva":881336,"/size":0,"/vaddr":6443332280,"@id":"__real@3d800000"}
+{"/rva":1459040,"/size":0,"/vaddr":6443909984,"@id":"fpSplReadPrinter"}

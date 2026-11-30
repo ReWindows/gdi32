@@ -1,9 +1,9 @@
 {"/rva":19032,"/size":0,"/vaddr":6442469976,"@id":"??1UniversalEngineShaper@@QEAA@XZ"}
 {"/rva":257632,"/size":496,"/vaddr":6442708576,"@id":"?CanMerge@@YA_NPEAUtag_SCRIPT_ITEM@@0@Z"}
 {"/rva":74184,"/size":0,"/vaddr":6442525128,"@id":"?HandleOldArabicTTFFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/rva":650112,"/size":284,"/vaddr":6443101056,"@id":"?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z"}
-{"/rva":652064,"/size":128,"/vaddr":6443103008,"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
-{"/rva":1469136,"/size":0,"/vaddr":6443920080,"@id":"?eof@@3EA"}
+{"/rva":651040,"/size":284,"/vaddr":6443101984,"@id":"?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z"}
+{"/rva":652992,"/size":128,"/vaddr":6443103936,"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/rva":1473232,"/size":0,"/vaddr":6443924176,"@id":"?eof@@3EA"}
 {"/rva":338912,"/size":0,"/vaddr":6442789856,"@id":"BRUSHOBJ_hGetColorTransform"}
 {"/rva":485360,"/size":336,"/vaddr":6442936304,"@id":"ColorMatchToTargetInternal"}
 {"/rva":286320,"/size":32,"/vaddr":6442737264,"@id":"DrvQueryAdapterPopulationUniqueness"}
@@ -13,7 +13,7 @@
 {"/rva":344848,"/size":0,"/vaddr":6442795792,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
 {"/rva":346640,"/size":0,"/vaddr":6442797584,"@id":"NtUserClipCursor"}
 {"/rva":325088,"/size":176,"/vaddr":6442776032,"@id":"PolyBezierTo"}
-{"/rva":646368,"/size":1248,"/vaddr":6443097312,"@id":"ScriptPlaceOpenType"}
+{"/rva":647296,"/size":1248,"/vaddr":6443098240,"@id":"ScriptPlaceOpenType"}
 {"/procedure_size":117,"/rva":13736,"/size":117,"/vaddr":6442464680,"@id":"ShapingLibraryInternal::UniversalEngineGsubFontFeatures::CollectUniversalFontFeatures"}
 {"/rva":338032,"/size":16,"/vaddr":6442788976,"@id":"ZwDCompositionGetAnimationTime"}
 {"/rva":338544,"/size":16,"/vaddr":6442789488,"@id":"ZwDCompositionSubmitDWMBatch"}
@@ -21,4 +21,4 @@
 {"/rva":335680,"/size":16,"/vaddr":6442786624,"@id":"ZwGdiDdDestroySurface"}
 {"/rva":336800,"/size":16,"/vaddr":6442787744,"@id":"ZwUserCreateLocalMemHandle"}
 {"/rva":333296,"/size":16,"/vaddr":6442784240,"@id":"ZwUserPostMessage"}
-{"/rva":831848,"/size":0,"/vaddr":6443282792,"@id":"__imp_SetFilePointerEx"}
+{"/rva":835944,"/size":0,"/vaddr":6443286888,"@id":"__imp_SetFilePointerEx"}

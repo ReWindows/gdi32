@@ -1,7 +1,7 @@
-{"/rva":1273192,"/size":0,"/vaddr":6443724136,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
+{"/rva":1277288,"/size":0,"/vaddr":6443728232,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
 {"/rva":25004,"/size":52,"/vaddr":6442475948,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/rva":193152,"/size":320,"/vaddr":6442644096,"@id":"?GetScriptFeatureLookupLists@@YAJJAEAVotlResourceMgr@@PEAVotlScriptListTable@@PEAVotlFeatureListTable@@PEAVotlLookupListTable@@PEAPEBE@Z"}
-{"/rva":827820,"/size":924,"/vaddr":6443278764,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/rva":828752,"/size":924,"/vaddr":6443279696,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/rva":167168,"/size":52,"/vaddr":6442618112,"@id":"CheckUpdateNLSScriptSettings"}
 {"/rva":340624,"/size":0,"/vaddr":6442791568,"@id":"D3DKMTInvalidateActiveVidPn"}
 {"/rva":341328,"/size":0,"/vaddr":6442792272,"@id":"D3DKMTQueryStatistics"}
@@ -17,8 +17,8 @@
 {"/rva":343344,"/size":16,"/vaddr":6442794288,"@id":"ZwGdiEngFillPath"}
 {"/rva":350704,"/size":16,"/vaddr":6442801648,"@id":"ZwUserUndelegateInput"}
 {"/rva":351008,"/size":16,"/vaddr":6442801952,"@id":"ZwUserWindowFromPhysicalPoint"}
-{"/rva":832192,"/size":0,"/vaddr":6443283136,"@id":"__imp_GetACP"}
-{"/rva":832624,"/size":0,"/vaddr":6443283568,"@id":"__imp_InitializeCriticalSection"}
-{"/rva":832752,"/size":0,"/vaddr":6443283696,"@id":"__imp_NtRegisterThreadTerminatePort"}
-{"/rva":1457000,"/size":0,"/vaddr":6443907944,"@id":"gufiLocalType1Rasterizer"}
+{"/rva":836288,"/size":0,"/vaddr":6443287232,"@id":"__imp_GetACP"}
+{"/rva":836720,"/size":0,"/vaddr":6443287664,"@id":"__imp_InitializeCriticalSection"}
+{"/rva":836848,"/size":0,"/vaddr":6443287792,"@id":"__imp_NtRegisterThreadTerminatePort"}
+{"/rva":1461096,"/size":0,"/vaddr":6443912040,"@id":"gufiLocalType1Rasterizer"}
 {"/procedure_size":211,"/rva":58280,"/size":211,"/vaddr":6442509224,"@id":"vFreeMDC"}

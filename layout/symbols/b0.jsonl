@@ -1,9 +1,9 @@
 {"/rva":11528,"/size":0,"/vaddr":6442462472,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@UotlGlyphInfo@@@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUotlGlyphInfo@@GGGG@Z"}
-{"/rva":1273112,"/size":0,"/vaddr":6443724056,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota?$AA@"}
-{"/rva":755744,"/size":180,"/vaddr":6443206688,"@id":"?FillReallocatedShapeBfrs@ShapingLibraryInternal@@YAGGGPEAK0PEAUtag_OtlShapeInfo@1@@Z"}
+{"/rva":1277208,"/size":0,"/vaddr":6443728152,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota?$AA@"}
+{"/rva":756496,"/size":180,"/vaddr":6443207440,"@id":"?FillReallocatedShapeBfrs@ShapingLibraryInternal@@YAGGGPEAK0PEAUtag_OtlShapeInfo@1@@Z"}
 {"/rva":31116,"/size":108,"/vaddr":6442482060,"@id":"?FinalizeOffsets@ShapingLibraryInternal@@YAXAEAUSylAttributes@1@AEAW4ConsonantState@1@G@Z"}
 {"/rva":81120,"/size":0,"/vaddr":6442532064,"@id":"?KhmerEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":616096,"/size":112,"/vaddr":6443067040,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":617024,"/size":112,"/vaddr":6443067968,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":340304,"/size":0,"/vaddr":6442791248,"@id":"D3DKMTEvict"}
 {"/rva":470688,"/size":48,"/vaddr":6442921632,"@id":"DdGetInternalMoCompInfo"}
 {"/procedure_size":230,"/rva":173700,"/size":230,"/vaddr":6442624644,"@id":"GDIPlace"}
@@ -19,6 +19,6 @@
 {"/rva":349440,"/size":16,"/vaddr":6442800384,"@id":"ZwUserRegisterPointerDeviceNotifications"}
 {"/rva":335728,"/size":16,"/vaddr":6442786672,"@id":"ZwUserSetProcessWindowStation"}
 {"/rva":351040,"/size":16,"/vaddr":6442801984,"@id":"ZwVisualCaptureBits"}
-{"/rva":832144,"/size":0,"/vaddr":6443283088,"@id":"__imp_GetOEMCP"}
-{"/rva":1377712,"/size":0,"/vaddr":6443828656,"@id":"__xmm@80000000800000008000000080000000"}
-{"/rva":1455192,"/size":0,"/vaddr":6443906136,"@id":"gbDisableMetaFiles"}
+{"/rva":836240,"/size":0,"/vaddr":6443287184,"@id":"__imp_GetOEMCP"}
+{"/rva":1381808,"/size":0,"/vaddr":6443832752,"@id":"__xmm@80000000800000008000000080000000"}
+{"/rva":1459288,"/size":0,"/vaddr":6443910232,"@id":"gbDisableMetaFiles"}

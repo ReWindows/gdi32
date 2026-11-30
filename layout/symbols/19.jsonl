@@ -1,6 +1,6 @@
-{"/rva":746276,"/size":112,"/vaddr":6443197220,"@id":"?OtlErrorToSherr@@YAJJ@Z"}
-{"/rva":1152816,"/size":0,"/vaddr":6443603760,"@id":"?ScriptProperties@@3QBUSCRIPT_PROPERTIES@@B"}
-{"/rva":637108,"/size":28,"/vaddr":6443088052,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
+{"/rva":747028,"/size":112,"/vaddr":6443197972,"@id":"?OtlErrorToSherr@@YAJJ@Z"}
+{"/rva":1156912,"/size":0,"/vaddr":6443607856,"@id":"?ScriptProperties@@3QBUSCRIPT_PROPERTIES@@B"}
+{"/rva":638036,"/size":28,"/vaddr":6443088980,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
 {"/rva":325312,"/size":80,"/vaddr":6442776256,"@id":"CloseFigure"}
 {"/rva":341584,"/size":0,"/vaddr":6442792528,"@id":"D3DKMTSetDodIndirectSwapchain"}
 {"/rva":561712,"/size":16,"/vaddr":6443012656,"@id":"EngAcquireSemaphore"}
@@ -12,4 +12,4 @@
 {"/rva":348560,"/size":16,"/vaddr":6442799504,"@id":"ZwUserInitializeInputDeviceInjection"}
 {"/rva":348672,"/size":16,"/vaddr":6442799616,"@id":"ZwUserInjectPointerInput"}
 {"/rva":348736,"/size":16,"/vaddr":6442799680,"@id":"ZwUserIsChildWindowDpiMessageEnabled"}
-{"/rva":831712,"/size":0,"/vaddr":6443282656,"@id":"__imp_GetWindowRect"}
+{"/rva":835808,"/size":0,"/vaddr":6443286752,"@id":"__imp_GetWindowRect"}

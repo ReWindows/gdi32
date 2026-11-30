@@ -1,13 +1,13 @@
-{"/rva":874320,"/size":0,"/vaddr":6443325264,"@id":"??_C@_0BC@PKOHFJLJ@QueryColorProfile?$AA@"}
+{"/rva":878416,"/size":0,"/vaddr":6443329360,"@id":"??_C@_0BC@PKOHFJLJ@QueryColorProfile?$AA@"}
 {"/rva":279648,"/size":0,"/vaddr":6442730592,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
 {"/rva":23832,"/size":0,"/vaddr":6442474776,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
-{"/rva":661792,"/size":224,"/vaddr":6443112736,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
+{"/rva":662720,"/size":224,"/vaddr":6443113664,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":247024,"/size":0,"/vaddr":6442697968,"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z"}
 {"/rva":340816,"/size":0,"/vaddr":6442791760,"@id":"D3DKMTNetDispStopMiracastDisplayDevice"}
 {"/rva":343232,"/size":0,"/vaddr":6442794176,"@id":"EngCreateDeviceSurface"}
 {"/rva":280592,"/size":88,"/vaddr":6442731536,"@id":"GetHFONT"}
 {"/rva":139152,"/size":528,"/vaddr":6442590096,"@id":"LpkGetNextWord"}
-{"/rva":742976,"/size":352,"/vaddr":6443193920,"@id":"LpkInternalPSMTextOut"}
+{"/rva":743728,"/size":352,"/vaddr":6443194672,"@id":"LpkInternalPSMTextOut"}
 {"/rva":339728,"/size":0,"/vaddr":6442790672,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/rva":342864,"/size":0,"/vaddr":6442793808,"@id":"NtGdiDvpGetVideoPortInputFormats"}
 {"/rva":343568,"/size":0,"/vaddr":6442794512,"@id":"NtGdiEnumFonts"}
@@ -20,7 +20,7 @@
 {"/rva":337312,"/size":16,"/vaddr":6442788256,"@id":"ZwGdiFillPath"}
 {"/rva":348448,"/size":16,"/vaddr":6442799392,"@id":"ZwUserHungWindowFromGhostWindow"}
 {"/rva":349840,"/size":16,"/vaddr":6442800784,"@id":"ZwUserSetChildWindowNoActivate"}
-{"/rva":832168,"/size":0,"/vaddr":6443283112,"@id":"__imp_IsDBCSLeadByte"}
+{"/rva":836264,"/size":0,"/vaddr":6443287208,"@id":"__imp_IsDBCSLeadByte"}
 {"/rva":330704,"/size":272,"/vaddr":6442781648,"@id":"bMakePathNameW"}
-{"/rva":1455216,"/size":0,"/vaddr":6443906160,"@id":"g_cCachedFontsID"}
-{"/rva":1455220,"/size":0,"/vaddr":6443906164,"@id":"g_iMaxScript"}
+{"/rva":1459312,"/size":0,"/vaddr":6443910256,"@id":"g_cCachedFontsID"}
+{"/rva":1459316,"/size":0,"/vaddr":6443910260,"@id":"g_iMaxScript"}

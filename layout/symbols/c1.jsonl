@@ -1,4 +1,4 @@
-{"/rva":839984,"/size":0,"/vaddr":6443290928,"@id":"??_7COtlsClient@@6B@"}
+{"/rva":844080,"/size":0,"/vaddr":6443295024,"@id":"??_7COtlsClient@@6B@"}
 {"/rva":298328,"/size":0,"/vaddr":6442749272,"@id":"?BuildExtenderGlyphTable@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGK@Z"}
 {"/rva":9764,"/size":660,"/vaddr":6442460708,"@id":"?PositionOtlGlyphs@@YAJPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111@Z"}
 {"/rva":242672,"/size":0,"/vaddr":6442693616,"@id":"?ShlShapeOT@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAPEAUtextrange_properties@@HPEAG6PEAUtag_SCRIPT_VISATTR@@4@Z"}
@@ -19,7 +19,7 @@
 {"/rva":345760,"/size":16,"/vaddr":6442796704,"@id":"ZwGdiXLATEOBJ_cGetPalette"}
 {"/rva":348816,"/size":16,"/vaddr":6442799760,"@id":"ZwUserIsWindowBroadcastingDpiToChildren"}
 {"/rva":349360,"/size":16,"/vaddr":6442800304,"@id":"ZwUserRegisterDManipHook"}
-{"/rva":832864,"/size":0,"/vaddr":6443283808,"@id":"__imp_LdrFindResourceEx_U"}
+{"/rva":836960,"/size":0,"/vaddr":6443287904,"@id":"__imp_LdrFindResourceEx_U"}
 {"/rva":556856,"/size":316,"/vaddr":6443007800,"@id":"bGetDistGlyphIndices"}
-{"/rva":1264208,"/size":0,"/vaddr":6443715152,"@id":"charsets"}
-{"/rva":1458192,"/size":0,"/vaddr":6443909136,"@id":"fpInstallColorProfileW"}
+{"/rva":1268304,"/size":0,"/vaddr":6443719248,"@id":"charsets"}
+{"/rva":1462288,"/size":0,"/vaddr":6443913232,"@id":"fpInstallColorProfileW"}

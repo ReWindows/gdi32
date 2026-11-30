@@ -1,6 +1,6 @@
 {"/rva":191608,"/size":0,"/vaddr":6442642552,"@id":"??0otlLigGlyphTable@@QEAA@PEBE0@Z"}
-{"/rva":1341600,"/size":0,"/vaddr":6443792544,"@id":"??_C@_0BB@GIMCIPEM@GlmfInitPlayback?$AA@"}
-{"/rva":838528,"/size":0,"/vaddr":6443289472,"@id":"?pScriptProperties@@3QBQEBUSCRIPT_PROPERTIES@@B"}
+{"/rva":1345696,"/size":0,"/vaddr":6443796640,"@id":"??_C@_0BB@GIMCIPEM@GlmfInitPlayback?$AA@"}
+{"/rva":842624,"/size":0,"/vaddr":6443293568,"@id":"?pScriptProperties@@3QBQEBUSCRIPT_PROPERTIES@@B"}
 {"/rva":476656,"/size":128,"/vaddr":6442927600,"@id":"AddType1Font"}
 {"/rva":520128,"/size":208,"/vaddr":6442971072,"@id":"CopyMetaFileA"}
 {"/rva":546064,"/size":48,"/vaddr":6442997008,"@id":"GetEUDCTimeStampExW"}
@@ -10,7 +10,7 @@
 {"/rva":337120,"/size":0,"/vaddr":6442788064,"@id":"NtUserGetGUIThreadInfo"}
 {"/rva":349344,"/size":0,"/vaddr":6442800288,"@id":"NtUserRegisterBSDRWindow"}
 {"/rva":350208,"/size":0,"/vaddr":6442801152,"@id":"NtUserSetPrecisionTouchPadConfiguration"}
-{"/rva":640224,"/size":360,"/vaddr":6443091168,"@id":"ScriptGetLogicalWidths"}
+{"/rva":641152,"/size":360,"/vaddr":6443092096,"@id":"ScriptGetLogicalWidths"}
 {"/rva":111296,"/size":192,"/vaddr":6442562240,"@id":"SetTextJustification"}
 {"/rva":346432,"/size":16,"/vaddr":6442797376,"@id":"ZwUserBuildHimcList"}
 {"/rva":333136,"/size":16,"/vaddr":6442784080,"@id":"ZwUserCallNoParam"}

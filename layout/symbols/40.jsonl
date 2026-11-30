@@ -1,5 +1,5 @@
 {"/rva":13860,"/size":0,"/vaddr":6442464804,"@id":"?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
-{"/rva":1454376,"/size":0,"/vaddr":6443905320,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":1458472,"/size":0,"/vaddr":6443909416,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":339664,"/size":0,"/vaddr":6442790608,"@id":"D3DKMTAcquireKeyedMutex"}
 {"/rva":552880,"/size":28,"/vaddr":6443003824,"@id":"FreeCallback"}
 {"/rva":506812,"/size":556,"/vaddr":6442957756,"@id":"IcmTranslateColorObjects"}
@@ -15,5 +15,5 @@
 {"/rva":336208,"/size":16,"/vaddr":6442787152,"@id":"ZwGdiDdUnlockD3D"}
 {"/rva":348144,"/size":16,"/vaddr":6442799088,"@id":"ZwUserGetRawPointerDeviceData"}
 {"/rva":334512,"/size":16,"/vaddr":6442785456,"@id":"ZwUserSetWindowLong"}
-{"/rva":1464688,"/size":0,"/vaddr":6443915632,"@id":"ghSpooler"}
+{"/rva":1468784,"/size":0,"/vaddr":6443919728,"@id":"ghSpooler"}
 {"/procedure_size":32,"/rva":351385,"/size":32,"/vaddr":6442802329,"@id":"pmf16AllocMF16$filt$0"}
