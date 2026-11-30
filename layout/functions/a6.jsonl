@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46048,"/size":12,"@id":"DdEntry7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49632,"/size":12,"@id":"GdiIsPlayMetafileDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50368,"/size":12,"@id":"GdiTrackHCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37184,"/size":12,"@id":"GetBkMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50720,"/size":12,"@id":"GetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46540,"/size":20,"@id":"__imp_load_EngDeletePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55883,"/size":18,"@id":"__imp_load_ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27728,"/size":256,"@id":"GetBkMode"}
