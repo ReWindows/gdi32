@@ -1,3 +1,1 @@
-{"@id":"GetTransform","symbol_ids":["GetTransform"]}
-{"@id":"__imp_load_DwmGetRedirectionStyle","symbol_ids":["__imp_load_DwmGetRedirectionStyle"]}
-{"@id":"__imp_load_GetFontDataImpl","symbol_ids":["__imp_load_GetFontDataImpl"]}
+{"@id":"GetKerningPairsA","symbol_ids":["GetKerningPairsA","GetKerningPairsA_Forwarder"]}

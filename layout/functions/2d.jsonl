@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5200,"/size":128,"@id":"CreateDCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25744,"/size":16,"@id":"GdiQueryFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28892,"/size":18,"@id":"__imp_load_SetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6384,"/size":368,"@id":"hGetPEBHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5456,"/size":272,"@id":"CreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58664,"/size":18,"@id":"__imp_load_SetMapMode"}

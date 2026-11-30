@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36704,"/size":12,"@id":"DdEntry53"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25920,"/size":16,"@id":"GetOPMRandomNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26000,"/size":16,"@id":"GetTextCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43936,"/size":12,"@id":"SetRelAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35664,"/size":256,"@id":"GetTextCharsetInfo"}

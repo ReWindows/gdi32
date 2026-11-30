@@ -1,10 +1,3 @@
-{"/rva":113491,"/size":0,"/vaddr":6442564435,"@id":"D3DKMTDestroyHwQueue"}
-{"/rva":23840,"/size":64,"/vaddr":6442474784,"@id":"EndDoc"}
-{"/rva":79192,"/size":0,"/vaddr":6442530136,"@id":"Feature_Servicing_2108c_29020701__private_descriptor"}
-{"/rva":36224,"/size":12,"/vaddr":6442487168,"@id":"NtGdiD3dValidateTextureStageState"}
-{"/rva":162856,"/size":0,"/vaddr":6442613800,"@id":"__imp_GetCharacterPlacementW"}
-{"/rva":161384,"/size":0,"/vaddr":6442612328,"@id":"__imp_NtGdiDdCreateMoComp"}
-{"/rva":161424,"/size":0,"/vaddr":6442612368,"@id":"__imp_NtGdiDdDestroyMoComp"}
-{"/rva":38821,"/size":27,"/vaddr":6442489765,"@id":"__imp_load_GdiDeleteLocalDC"}
-{"/rva":40460,"/size":20,"/vaddr":6442491404,"@id":"__imp_load_GdiQueryTable"}
-{"/rva":42124,"/size":20,"/vaddr":6442493068,"@id":"__imp_load_GetMetaFileA"}
+{"/rva":72528,"/size":0,"/vaddr":6442523472,"@id":"??_C@_1BC@JONDGFGD@?$AAP?$AAo?$AAl?$AAy?$AAl?$AAi?$AAn?$AAe@"}
+{"/rva":53840,"/size":0,"/vaddr":6442504784,"@id":"EndDoc"}
+{"/rva":26208,"/size":256,"/vaddr":6442477152,"@id":"LPtoDP_Forwarder"}

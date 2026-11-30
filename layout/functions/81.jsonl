@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26720,"/size":12,"@id":"GetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11088,"/size":240,"@id":"GetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63993,"/size":18,"@id":"__imp_load_ExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55466,"/size":22,"@id":"_initterm"}

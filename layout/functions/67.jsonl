@@ -1,4 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59184,"/size":64,"@id":"GetEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40620,"/size":20,"@id":"__imp_load_GdiSetBatchLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35980,"/size":20,"@id":"__imp_load_NtGdiDdGetFlipStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49628,"/size":436,"@id":"wil_details_StagingConfig_QueryFeatureState"}

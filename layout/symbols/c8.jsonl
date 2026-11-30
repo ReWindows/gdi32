@@ -1,10 +1,6 @@
-{"/rva":41408,"/size":12,"/vaddr":6442492352,"@id":"GetCharacterPlacementA"}
-{"/rva":5952,"/size":432,"/vaddr":6442456896,"@id":"OffsetRgn"}
-{"/rva":43264,"/size":12,"/vaddr":6442494208,"@id":"RemoveFontResourceTracking"}
-{"/rva":50088,"/size":36,"/vaddr":6442501032,"@id":"__GSHandlerCheck"}
-{"/rva":162808,"/size":0,"/vaddr":6442613752,"@id":"__imp_GetCharABCWidthsI"}
-{"/rva":160624,"/size":0,"/vaddr":6442611568,"@id":"__imp_GetTextExtentPointW"}
-{"/rva":161688,"/size":0,"/vaddr":6442612632,"@id":"__imp_NtGdiDdUnattachSurface"}
-{"/rva":67736,"/size":0,"/vaddr":6442518680,"@id":"__imp_NtGdiEngCreateBitmap"}
-{"/rva":39564,"/size":20,"/vaddr":6442490508,"@id":"__imp_load_GdiGetBitmapBitsSize"}
-{"/rva":36748,"/size":20,"/vaddr":6442487692,"@id":"__imp_load_NtGdiDdUpdateOverlay"}
+{"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"GetCharacterPlacementA"}
+{"/rva":59684,"/size":0,"/vaddr":6442510628,"@id":"IsGetFontDataPresent"}
+{"/rva":50240,"/size":0,"/vaddr":6442501184,"@id":"OffsetRgn"}
+{"/rva":64460,"/size":36,"/vaddr":6442515404,"@id":"__GSHandlerCheck"}
+{"/rva":104952,"/size":0,"/vaddr":6442555896,"@id":"__hmod__ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":111672,"/size":0,"/vaddr":6442562616,"@id":"__imp_GetTextExtentPointW"}

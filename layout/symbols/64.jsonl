@@ -1,7 +1,4 @@
-{"/rva":149792,"/size":0,"/vaddr":6442600736,"@id":"?g_MicrosoftTelemetryAssertLock@@3U_RTL_SRWLOCK@@A"}
-{"/rva":25936,"/size":16,"/vaddr":6442476880,"@id":"NtGdiGetPhysicalMonitorDescription"}
-{"/rva":162128,"/size":0,"/vaddr":6442613072,"@id":"__imp_GdiConvertEnhMetaFile"}
-{"/rva":163016,"/size":0,"/vaddr":6442613960,"@id":"__imp_GetLogColorSpaceA"}
-{"/rva":32122,"/size":18,"/vaddr":6442483066,"@id":"__imp_load_PlayMetaFile"}
-{"/rva":66808,"/size":0,"/vaddr":6442517752,"@id":"__imp_memcpy"}
-{"/rva":138430,"/size":0,"/vaddr":6442589374,"@id":"ftsWordBreak"}
+{"/rva":61196,"/size":0,"/vaddr":6442512140,"@id":"IsCreateMetaFileWPresent"}
+{"/rva":52880,"/size":256,"/vaddr":6442503824,"@id":"StartDocW_Forwarder"}
+{"/rva":61883,"/size":18,"/vaddr":6442512827,"@id":"__imp_load_PlayMetaFile"}
+{"/rva":69456,"/size":0,"/vaddr":6442520400,"@id":"__sz_ext_ms_win_gdi_render_l1_1_0_dll"}

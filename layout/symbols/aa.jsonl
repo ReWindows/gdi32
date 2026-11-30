@@ -1,9 +1,5 @@
-{"/rva":27536,"/size":133,"/vaddr":6442478480,"@id":"CreateDIBPatternBrushPt"}
-{"/rva":36032,"/size":12,"/vaddr":6442486976,"@id":"NtGdiDdGetInternalMoCompInfo"}
-{"/rva":79216,"/size":0,"/vaddr":6442530160,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_1_dll"}
-{"/rva":66440,"/size":0,"/vaddr":6442517384,"@id":"__imp_GetProcessMitigationPolicy"}
-{"/rva":68000,"/size":0,"/vaddr":6442518944,"@id":"__imp_NtGdiInitSpool"}
-{"/rva":66752,"/size":0,"/vaddr":6442517696,"@id":"__imp_SetPolyFillModeImpl"}
-{"/rva":73328,"/size":0,"/vaddr":6442524272,"@id":"__sz_ext_ms_win_gdi_wcs_l1_1_0_dll"}
-{"/rva":50221,"/size":12,"/vaddr":6442501165,"@id":"memcpy"}
-{"/rva":46904,"/size":232,"/vaddr":6442497848,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/rva":75240,"/size":0,"/vaddr":6442526184,"@id":"??_C@_1CG@EJDLKBKO@?$AAS?$AAe?$AAt?$AAE?$AAn?$AAh?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAB@"}
+{"/rva":25008,"/size":0,"/vaddr":6442475952,"@id":"CreateDIBPatternBrushPt"}
+{"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"GetCharacterPlacementA_Stub"}
+{"/rva":38384,"/size":272,"/vaddr":6442489328,"@id":"GetTextExtentPoint32W_Forwarder"}
+{"/rva":86860,"/size":0,"/vaddr":6442537804,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_1_dll"}

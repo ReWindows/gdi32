@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19552,"/size":128,"@id":"D3DKMTCreateSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42112,"/size":12,"@id":"GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60048,"/size":80,"@id":"GetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22400,"/size":80,"@id":"SelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34764,"/size":20,"@id":"__imp_load_CreateFontIndirectExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44812,"/size":18,"@id":"__imp_load_ExtTextOutAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11328,"/size":256,"@id":"SelectClipPath"}

@@ -1,5 +1,1 @@
-{"@id":"DdEntry24","symbol_ids":["DdEntry24","NtGdiDdDestroyD3DBuffer"]}
-{"@id":"DdEntry32","symbol_ids":["DdEntry32","NtGdiDdGetDxHandle"]}
-{"@id":"DeleteDC","symbol_ids":["DeleteDC"]}
-{"@id":"SelectFontLocal","symbol_ids":["SelectFontLocal"]}
-{"@id":"__imp_load_IsValidEnhMetaRecordOffExt","symbol_ids":["__imp_load_IsValidEnhMetaRecordOffExt"]}
+{"@id":"DeleteDC","symbol_ids":["DeleteDC","DeleteDC_Forwarder"]}

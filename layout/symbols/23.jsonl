@@ -1,10 +1,5 @@
-{"/rva":71816,"/size":0,"/vaddr":6442522760,"@id":"??_C@_1DC@DBDLIHED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":14720,"/size":224,"/vaddr":6442465664,"@id":"BitBltStub"}
-{"/rva":120226,"/size":0,"/vaddr":6442571170,"@id":"D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName"}
-{"/rva":42432,"/size":12,"/vaddr":6442493376,"@id":"GetStretchBltMode"}
-{"/rva":44428,"/size":0,"/vaddr":6442495372,"@id":"IsAnimatePalettePresent"}
-{"/rva":160992,"/size":0,"/vaddr":6442611936,"@id":"__imp_FrameRgn"}
-{"/rva":163112,"/size":0,"/vaddr":6442614056,"@id":"__imp_GetStringBitmapA"}
-{"/rva":161728,"/size":0,"/vaddr":6442612672,"@id":"__imp_NtGdiDdGetDriverState"}
-{"/rva":163784,"/size":0,"/vaddr":6442614728,"@id":"__imp_PolylineToImpl"}
-{"/rva":80184,"/size":0,"/vaddr":6442531128,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":68144,"/size":0,"/vaddr":6442519088,"@id":"??_C@_1DC@DBDLIHED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":23120,"/size":256,"/vaddr":6442474064,"@id":"DPtoLP_Forwarder"}
+{"/rva":57012,"/size":0,"/vaddr":6442507956,"@id":"IsSelectObjectPresent"}
+{"/rva":59168,"/size":18,"/vaddr":6442510112,"@id":"__imp_load_PolyBezierTo"}
+{"/rva":87760,"/size":0,"/vaddr":6442538704,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLN"}

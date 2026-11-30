@@ -1,12 +1,5 @@
-{"/rva":73080,"/size":0,"/vaddr":6442524024,"@id":"??_C@_1DO@CMEHOFGE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":34432,"/size":12,"/vaddr":6442485376,"@id":"CreateColorSpaceA"}
-{"/rva":35552,"/size":0,"/vaddr":6442486496,"@id":"DdEntry20"}
-{"/rva":25376,"/size":0,"/vaddr":6442476320,"@id":"EngLineTo"}
-{"/rva":74076,"/size":0,"/vaddr":6442525020,"@id":"Feature_Servicing_2108c_29020701_logged_traits"}
-{"/rva":40416,"/size":12,"/vaddr":6442491360,"@id":"GdiPrinterThunk"}
-{"/rva":43872,"/size":12,"/vaddr":6442494816,"@id":"SetMapperFlags"}
-{"/rva":159832,"/size":0,"/vaddr":6442610776,"@id":"__imp_GetPaletteEntries"}
-{"/rva":163168,"/size":0,"/vaddr":6442614112,"@id":"__imp_IsValidEnhMetaRecordOffExt"}
-{"/rva":67976,"/size":0,"/vaddr":6442518920,"@id":"__imp_NtGdiBRUSHOBJ_pvGetRbrush"}
-{"/rva":67528,"/size":0,"/vaddr":6442518472,"@id":"__imp_NtGdiDeleteObjectApp"}
-{"/rva":66480,"/size":0,"/vaddr":6442517424,"@id":"__imp_ReleaseSRWLockExclusive"}
+{"/rva":69104,"/size":0,"/vaddr":6442520048,"@id":"??_C@_1DO@CMEHOFGE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":6000,"/size":240,"/vaddr":6442456944,"@id":"DeleteDC_Forwarder"}
+{"/rva":18688,"/size":320,"/vaddr":6442469632,"@id":"SetDIBits_Forwarder"}
+{"/rva":110728,"/size":0,"/vaddr":6442561672,"@id":"__imp_GetPaletteEntries"}
+{"/rva":56750,"/size":18,"/vaddr":6442507694,"@id":"__imp_load_CreateDCW"}

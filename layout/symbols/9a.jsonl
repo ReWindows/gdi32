@@ -1,9 +1,6 @@
-{"/rva":74696,"/size":0,"/vaddr":6442525640,"@id":"??_C@_0BE@EJLHMHKC@ModerncoreCreateICW@"}
-{"/rva":36704,"/size":0,"/vaddr":6442487648,"@id":"DdEntry53"}
-{"/rva":25920,"/size":0,"/vaddr":6442476864,"@id":"GetOPMRandomNumber"}
-{"/rva":26000,"/size":0,"/vaddr":6442476944,"@id":"GetTextCharsetInfo"}
-{"/rva":149584,"/size":0,"/vaddr":6442600528,"@id":"HotPatchSpareGlobal1"}
-{"/rva":35680,"/size":12,"/vaddr":6442486624,"@id":"NtGdiDdDestroyD3DBuffer"}
-{"/rva":43936,"/size":12,"/vaddr":6442494880,"@id":"SetRelAbs"}
-{"/rva":164056,"/size":0,"/vaddr":6442615000,"@id":"__imp_PlayEnhMetaFile"}
-{"/rva":27542,"/size":0,"/vaddr":6442478486,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_2_dll"}
+{"/rva":75392,"/size":0,"/vaddr":6442526336,"@id":"??_C@_1CA@CHLOGAON@?$AAP?$AAl?$AAa?$AAy?$AAE?$AAn?$AAh?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe@"}
+{"/rva":35664,"/size":0,"/vaddr":6442486608,"@id":"GetTextCharsetInfo"}
+{"/rva":105048,"/size":0,"/vaddr":6442555992,"@id":"HotPatchSpareGlobal1"}
+{"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"TextOutA_Stub"}
+{"/rva":111896,"/size":0,"/vaddr":6442562840,"@id":"__imp_PlayEnhMetaFile"}
+{"/rva":58519,"/size":0,"/vaddr":6442509463,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_2_dll"}
