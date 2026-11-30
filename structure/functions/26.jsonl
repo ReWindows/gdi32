@@ -6,6 +6,7 @@
 {"@id":"D3DKMTSignalSynchronizationObject","symbol_ids":["D3DKMTSignalSynchronizationObject"]}
 {"@id":"DdUpdateOverlay","symbol_ids":["DdUpdateOverlay"]}
 {"@id":"DxTrimWnfCallback","symbol_ids":["DxTrimWnfCallback"]}
+{"@id":"GdiGetNonCoreBitmapBitsSize","symbol_ids":["GdiGetNonCoreBitmapBitsSize"]}
 {"@id":"GdiInitSpool","symbol_ids":["GdiInitSpool","NtGdiInitSpool","ZwGdiInitSpool"]}
 {"@id":"GdiIsUMPDSandboxingEnabled","symbol_ids":["GdiIsUMPDSandboxingEnabled"]}
 {"@id":"NtUserGetAltTabInfo","symbol_ids":["NtUserGetAltTabInfo","ZwUserGetAltTabInfo"]}

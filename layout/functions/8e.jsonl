@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10160,"/size":52,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206736,"/size":360,"@id":"?GetDefaultGlyphs@COtlsClient@@UEAAJPEBVotlList@@PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756500,"/size":220,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820540,"/size":1016,"@id":"?apply@otlCursivePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611568,"/size":176,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207472,"/size":360,"@id":"?GetDefaultGlyphs@COtlsClient@@UEAAJPEBVotlList@@PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756692,"/size":220,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820712,"/size":1016,"@id":"?apply@otlCursivePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611664,"/size":176,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68192,"/size":68,"@id":"DeleteEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160688,"/size":32,"@id":"GetTextExtentPoint32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161424,"/size":32,"@id":"GetTextExtentPoint32W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70960,"/size":64,"@id":"IsValidMetaHeader16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322800,"/size":16,"@id":"NtUserEnableMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321792,"/size":16,"@id":"NtUserGetScrollBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323424,"/size":16,"@id":"NtUserEnableMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322416,"/size":16,"@id":"NtUserGetScrollBarInfo"}

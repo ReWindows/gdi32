@@ -5,8 +5,8 @@
 class MR {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKK@Z
-    int bCheckBitmap(tagHANDLETABLE *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long);
+    // Symbol: ?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKK@Z
+    int bCheckBitmap(tagHANDLETABLE *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKK@Z
     int bCheckBitmapInfo(tagHANDLETABLE *, unsigned long, unsigned long, unsigned long);
