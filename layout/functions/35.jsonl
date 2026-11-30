@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40288,"/size":12,"@id":"GdiPlayJournal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59344,"/size":96,"@id":"GetEnhMetaFileDescriptionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43136,"/size":12,"@id":"PtVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30012,"/size":20,"@id":"__imp_load_GetGlyphIndicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44012,"/size":20,"@id":"__imp_load_SetVirtualResolution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40192,"/size":12,"@id":"GdiPlayJournal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55200,"/size":96,"@id":"GetEnhMetaFileDescriptionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43040,"/size":12,"@id":"PtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29916,"/size":20,"@id":"__imp_load_GetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43916,"/size":20,"@id":"__imp_load_SetVirtualResolution"}

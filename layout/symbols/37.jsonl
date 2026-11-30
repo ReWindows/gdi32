@@ -1,7 +1,7 @@
-{"/rva":34336,"/size":12,"/vaddr":6442485280,"@id":"CopyEnhMetaFileW"}
-{"/rva":57408,"/size":112,"/vaddr":6442508352,"@id":"CreateScalableFontResourceW"}
-{"/rva":44428,"/size":0,"/vaddr":6442495372,"@id":"IsGetTextExtentPointAPresent"}
-{"/rva":159888,"/size":0,"/vaddr":6442610832,"@id":"__imp_GetStockObject"}
-{"/rva":66520,"/size":0,"/vaddr":6442517464,"@id":"__imp_GetSystemTimeAsFileTime"}
-{"/rva":35916,"/size":20,"/vaddr":6442486860,"@id":"__imp_load_NtGdiDdGetDriverInfo"}
-{"/rva":73280,"/size":0,"/vaddr":6442524224,"@id":"__sz_ext_ms_win_gdi_private_l1_1_0_dll"}
+{"/rva":34240,"/size":12,"/vaddr":6442485184,"@id":"CopyEnhMetaFileW"}
+{"/rva":53264,"/size":112,"/vaddr":6442504208,"@id":"CreateScalableFontResourceW"}
+{"/rva":44332,"/size":0,"/vaddr":6442495276,"@id":"IsGetTextExtentPointAPresent"}
+{"/rva":155792,"/size":0,"/vaddr":6442606736,"@id":"__imp_GetStockObject"}
+{"/rva":62376,"/size":0,"/vaddr":6442513320,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":35820,"/size":20,"/vaddr":6442486764,"@id":"__imp_load_NtGdiDdGetDriverInfo"}
+{"/rva":69136,"/size":0,"/vaddr":6442520080,"@id":"__sz_ext_ms_win_gdi_private_l1_1_0_dll"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61584,"/size":112,"@id":"PolyDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43616,"/size":12,"@id":"SetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44160,"/size":12,"@id":"UnloadNetworkFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43340,"/size":20,"@id":"__imp_load_ScaleWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57440,"/size":112,"@id":"PolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43520,"/size":12,"@id":"SetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44064,"/size":12,"@id":"UnloadNetworkFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43244,"/size":20,"@id":"__imp_load_ScaleWindowExtEx"}

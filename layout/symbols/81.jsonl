@@ -1,7 +1,7 @@
-{"/rva":26720,"/size":12,"/vaddr":6442477664,"@id":"GetLayout"}
-{"/rva":25824,"/size":16,"/vaddr":6442476768,"@id":"NtGdiGetCertificateSize"}
-{"/rva":149232,"/size":0,"/vaddr":6442600176,"@id":"__hmod__ext_ms_win_gdi_internal_desktop_l1_1_1_dll"}
-{"/rva":163640,"/size":0,"/vaddr":6442614584,"@id":"__imp_CreateDCAImpl"}
-{"/rva":163104,"/size":0,"/vaddr":6442614048,"@id":"__imp_GetStretchBltMode"}
-{"/rva":73472,"/size":0,"/vaddr":6442524416,"@id":"__sz_ext_ms_win_dx_d3dkmt_dxcore_l1_1_0_dll"}
-{"/rva":96336,"/size":0,"/vaddr":6442547280,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-3_NULL_THUNK_DATA_DLB"}
+{"/rva":26624,"/size":12,"/vaddr":6442477568,"@id":"GetLayout"}
+{"/rva":25728,"/size":16,"/vaddr":6442476672,"@id":"NtGdiGetCertificateSize"}
+{"/rva":145136,"/size":0,"/vaddr":6442596080,"@id":"__hmod__ext_ms_win_gdi_internal_desktop_l1_1_1_dll"}
+{"/rva":159544,"/size":0,"/vaddr":6442610488,"@id":"__imp_CreateDCAImpl"}
+{"/rva":159008,"/size":0,"/vaddr":6442609952,"@id":"__imp_GetStretchBltMode"}
+{"/rva":69328,"/size":0,"/vaddr":6442520272,"@id":"__sz_ext_ms_win_dx_d3dkmt_dxcore_l1_1_0_dll"}
+{"/rva":91728,"/size":0,"/vaddr":6442542672,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-3_NULL_THUNK_DATA_DLB"}

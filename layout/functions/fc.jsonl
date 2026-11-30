@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55280,"/size":156,"@id":"CreatePolygonRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37856,"/size":12,"@id":"ExtCreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37196,"/size":20,"@id":"__imp_load_EngDeleteSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26501,"/size":27,"@id":"__imp_load_GetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35308,"/size":20,"@id":"__imp_load_NtGdiDdColorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35404,"/size":20,"@id":"__imp_load_NtGdiDdCreateD3DBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36460,"/size":20,"@id":"__imp_load_NtGdiDdSetColorKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43404,"/size":20,"@id":"__imp_load_SelectFontLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51136,"/size":156,"@id":"CreatePolygonRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37760,"/size":12,"@id":"ExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37100,"/size":20,"@id":"__imp_load_EngDeleteSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26405,"/size":27,"@id":"__imp_load_GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35212,"/size":20,"@id":"__imp_load_NtGdiDdColorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35308,"/size":20,"@id":"__imp_load_NtGdiDdCreateD3DBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36364,"/size":20,"@id":"__imp_load_NtGdiDdSetColorKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43308,"/size":20,"@id":"__imp_load_SelectFontLocal"}

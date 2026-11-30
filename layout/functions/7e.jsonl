@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34400,"/size":12,"@id":"CopyMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54032,"/size":192,"@id":"D3DKMTNetDispStartMiracastDisplayDevice2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38592,"/size":12,"@id":"GdiConvertToDevmodeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42240,"/size":12,"@id":"GetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29090,"/size":18,"@id":"__imp_load_GetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34304,"/size":12,"@id":"CopyMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49888,"/size":192,"@id":"D3DKMTNetDispStartMiracastDisplayDevice2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38496,"/size":12,"@id":"GdiConvertToDevmodeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42144,"/size":12,"@id":"GetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28994,"/size":18,"@id":"__imp_load_GetPixel"}
