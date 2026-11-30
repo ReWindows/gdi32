@@ -731,6 +731,9 @@ pub struct otlSinglePosLookup { _opaque: [u8; 0] }
 pub struct otlSingleSubstLookup { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct otlTable { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct otlTableCacheData { _opaque: [u8; 0] }
 
 #[repr(C)]
