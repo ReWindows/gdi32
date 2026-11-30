@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9982,"/size":18,"@id":"__imp_load_GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39468,"/size":20,"@id":"__imp_load_GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44588,"/size":20,"@id":"__imp_load_NtGdiDdBeginMoCompFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56183,"/size":18,"@id":"__imp_load_UnrealizeObject"}

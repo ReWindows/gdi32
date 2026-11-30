@@ -1,3 +1,14 @@
-{"/rva":29664,"/size":0,"/vaddr":6442480608,"@id":"BeginPath"}
-{"/rva":15872,"/size":0,"/vaddr":6442466816,"@id":"SaveDC"}
-{"/rva":32352,"/size":0,"/vaddr":6442483296,"@id":"SetMetaRgn"}
+{"/rva":26160,"/size":64,"/vaddr":6442477104,"@id":"BeginPath"}
+{"/rva":122124,"/size":0,"/vaddr":6442573068,"@id":"D3DKMTPresentMultiPlaneOverlay"}
+{"/rva":126393,"/size":0,"/vaddr":6442577337,"@id":"D3DKMTSubmitCommand"}
+{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsGetEnhMetaFileDescriptionAPresent"}
+{"/rva":34320,"/size":16,"/vaddr":6442485264,"@id":"NtGdiDDCCIGetVCPFeature"}
+{"/rva":35136,"/size":16,"/vaddr":6442486080,"@id":"NtGdiGetCertificateSizeByHandle"}
+{"/rva":35568,"/size":0,"/vaddr":6442486512,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/rva":22688,"/size":80,"/vaddr":6442473632,"@id":"SaveDC"}
+{"/rva":43056,"/size":16,"/vaddr":6442494000,"@id":"SetMetaRgn"}
+{"/rva":161064,"/size":0,"/vaddr":6442612008,"@id":"__imp_AddFontResourceTracking"}
+{"/rva":161136,"/size":0,"/vaddr":6442612080,"@id":"__imp_ColorCorrectPalette"}
+{"/rva":162792,"/size":0,"/vaddr":6442613736,"@id":"__imp_PolyDrawImpl"}
+{"/rva":43596,"/size":20,"/vaddr":6442494540,"@id":"__imp_load_ColorCorrectPalette"}
+{"/rva":54959,"/size":18,"/vaddr":6442505903,"@id":"__imp_load_EndPathImpl"}

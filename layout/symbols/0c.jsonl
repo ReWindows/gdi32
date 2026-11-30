@@ -1,5 +1,10 @@
-{"/rva":18320,"/size":80,"/vaddr":6442469264,"@id":"GetBkColor_Forwarder"}
-{"/rva":13336,"/size":0,"/vaddr":6442464280,"@id":"IsEndDocPresent"}
-{"/rva":6052,"/size":205,"/vaddr":6442456996,"@id":"IsSetDCBrushColorPresent"}
-{"/rva":73776,"/size":0,"/vaddr":6442524720,"@id":"__imp_CreateCompatibleDC"}
-{"/rva":75304,"/size":0,"/vaddr":6442526248,"@id":"__imp_SetPolyFillMode"}
+{"/rva":119348,"/size":0,"/vaddr":6442570292,"@id":"D3DKMTMakeResident"}
+{"/rva":28736,"/size":144,"/vaddr":6442479680,"@id":"GetTextExtentExPointIStub"}
+{"/rva":153224,"/size":0,"/vaddr":6442604168,"@id":"__hmod__ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
+{"/rva":161200,"/size":0,"/vaddr":6442612144,"@id":"__imp_CreateColorSpaceW"}
+{"/rva":159776,"/size":0,"/vaddr":6442610720,"@id":"__imp_CreateCompatibleDC"}
+{"/rva":160824,"/size":0,"/vaddr":6442611768,"@id":"__imp_GetEnhMetaFileDescriptionA"}
+{"/rva":161344,"/size":0,"/vaddr":6442612288,"@id":"__imp_NtGdiDdBlt"}
+{"/rva":161392,"/size":0,"/vaddr":6442612336,"@id":"__imp_NtGdiDdCreateD3DBuffer"}
+{"/rva":67200,"/size":0,"/vaddr":6442518144,"@id":"__imp_NtGdiHT_Get8BPPMaskPalette"}
+{"/rva":46988,"/size":20,"/vaddr":6442497932,"@id":"__imp_load_EngLoadModule"}
