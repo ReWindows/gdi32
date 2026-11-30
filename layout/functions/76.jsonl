@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31504,"/size":43,"@id":"CheckIsEdgeGdiProcessOnce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30176,"/size":16,"@id":"Gdi32DllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52128,"/size":12,"@id":"GdiRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44572,"/size":18,"@id":"__imp_load_GetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5223,"/size":18,"@id":"__imp_load_GetClipRgn"}

@@ -1,12 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59852,"/size":80,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62832,"/size":96,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35968,"/size":16,"@id":"BRUSHOBJ_pvAllocRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48800,"/size":12,"@id":"EngGetDriverName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36976,"/size":16,"@id":"GetCertificate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39456,"/size":12,"@id":"GetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28704,"/size":96,"@id":"PolyBezier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24336,"/size":112,"@id":"SetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51724,"/size":20,"@id":"__imp_load_GdiIsPlayMetafileDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56996,"/size":18,"@id":"__imp_load_ResetDCWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57086,"/size":18,"@id":"__imp_load_SetTextColorImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40424,"/size":18,"@id":"__imp_load_SetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19312,"/size":96,"@id":"GetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8226,"/size":18,"@id":"__imp_load_SetWindowOrgEx"}

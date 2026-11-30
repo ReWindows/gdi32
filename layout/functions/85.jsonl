@@ -1,9 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31256,"/size":32,"@id":"??1?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31068,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36768,"/size":16,"@id":"FONTOBJ_cGetGlyphs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53952,"/size":12,"@id":"GetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54592,"/size":12,"@id":"NamedEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45388,"/size":20,"@id":"__imp_load_Chord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48172,"/size":20,"@id":"__imp_load_NtGdiDdAlphaBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48076,"/size":20,"@id":"__imp_load_NtGdiDdWaitForVerticalBlank"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55468,"/size":20,"@id":"__imp_load_SetDCPenColor"}

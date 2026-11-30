@@ -1,9 +1,3 @@
-{"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ","symbol_ids":["??1FeatureStateManager@details@wil@@QEAA@XZ"]}
-{"@id":"BRUSHOBJ_hGetColorTransform","symbol_ids":["BRUSHOBJ_hGetColorTransform","NtGdiBRUSHOBJ_hGetColorTransform"]}
-{"@id":"EngAlphaBlend","symbol_ids":["EngAlphaBlend","NtGdiEngAlphaBlend"]}
-{"@id":"GdipIsAssertEnabled","symbol_ids":["GdipIsAssertEnabled"]}
-{"@id":"NtGdiPATHOBJ_bEnumClipLines","symbol_ids":["NtGdiPATHOBJ_bEnumClipLines","PATHOBJ_bEnumClipLines"]}
-{"@id":"PolyBezierTo","symbol_ids":["PolyBezierTo"]}
-{"@id":"__imp_load_EngAcquireSemaphore","symbol_ids":["__imp_load_EngAcquireSemaphore"]}
+{"@id":"PolyBezierTo","symbol_ids":["PolyBezierTo","PolyBezierTo_Forwarder"]}
 {"@id":"__imp_load_GetEnhMetaFileBits","symbol_ids":["__imp_load_GetEnhMetaFileBits"]}
 {"@id":"__imp_load_PathToRegion","symbol_ids":["__imp_load_PathToRegion"]}

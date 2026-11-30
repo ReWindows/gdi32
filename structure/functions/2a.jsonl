@@ -1,9 +1,1 @@
-{"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"]}
-{"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"]}
-{"@id":"EngStretchBlt","symbol_ids":["EngStretchBlt","NtGdiEngStretchBlt"]}
-{"@id":"FrameRgn","symbol_ids":["FrameRgn","FrameRgnStub"]}
-{"@id":"GetBitmapDpiScaleValue","symbol_ids":["GetBitmapDpiScaleValue","NtGdiGetBitmapDpiScaleValue"]}
-{"@id":"GetPhysicalMonitorDescription","symbol_ids":["GetPhysicalMonitorDescription","NtGdiGetPhysicalMonitorDescription"]}
-{"@id":"IsPseudoDesktopDcForFilteredProcess","symbol_ids":["IsPseudoDesktopDcForFilteredProcess"]}
 {"@id":"__imp_load_GetLayout","symbol_ids":["__imp_load_GetLayout"]}
-{"@id":"__imp_load_StartDocWImpl","symbol_ids":["__imp_load_StartDocWImpl"]}

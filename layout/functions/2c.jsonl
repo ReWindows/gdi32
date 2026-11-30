@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69020,"/size":804,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7W4FailureFlags@2@PEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77372,"/size":164,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79236,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24800,"/size":112,"@id":"GetPaletteEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54240,"/size":12,"@id":"GetSystemPaletteUse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27200,"/size":96,"@id":"GetTextFaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17456,"/size":112,"@id":"SetViewportOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56032,"/size":12,"@id":"XLATEOBJ_piVector"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40442,"/size":18,"@id":"__imp_load_CreateDIBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53068,"/size":20,"@id":"__imp_load_GetCharWidthFloatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15408,"/size":112,"@id":"GetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27008,"/size":96,"@id":"GetTextFaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22016,"/size":112,"@id":"SetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8316,"/size":18,"@id":"__imp_load_CreateDIBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13051,"/size":18,"@id":"__imp_load_SetPolyFillMode"}

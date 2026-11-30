@@ -1,9 +1,2 @@
-{"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"]}
-{"@id":"EnumICMProfilesW","symbol_ids":["EnumICMProfilesW"]}
-{"@id":"GdiTrackHDelete","symbol_ids":["GdiTrackHDelete"]}
-{"@id":"GetBitmapAttributes","symbol_ids":["GetBitmapAttributes"]}
-{"@id":"__imp_load_AddFontResourceExA","symbol_ids":["__imp_load_AddFontResourceExA"]}
-{"@id":"__imp_load_GetCharacterPlacementW","symbol_ids":["__imp_load_GetCharacterPlacementW"]}
-{"@id":"__imp_load_IsValidEnhMetaRecord","symbol_ids":["__imp_load_IsValidEnhMetaRecord"]}
-{"@id":"__imp_load_MoveToExImpl","symbol_ids":["__imp_load_MoveToExImpl"]}
-{"@id":"__imp_load_OffsetClipRgn","symbol_ids":["__imp_load_OffsetClipRgn"]}
+{"@id":"IsBeginPathPresent","symbol_ids":["IsBeginPathPresent","IsCloseFigurePresent","IsEndPathPresent","IsFillPathPresent","IsPathToRegionPresent"]}
+{"@id":"__imp_load_DeleteObject","symbol_ids":["__imp_load_DeleteObject"]}
