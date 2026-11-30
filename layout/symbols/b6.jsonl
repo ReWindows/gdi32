@@ -1,5 +1,12 @@
-{"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"AbortDoc_Stub"}
-{"/rva":104856,"/size":0,"/vaddr":6442555800,"@id":"__hmod__ext_ms_win_gdi_font_l1_1_3_dll"}
-{"/rva":111528,"/size":0,"/vaddr":6442562472,"@id":"__imp_GetCharWidthA"}
-{"/rva":111408,"/size":0,"/vaddr":6442562352,"@id":"__imp_GetFontFileInfo"}
-{"/rva":60461,"/size":18,"/vaddr":6442511405,"@id":"__imp_load_RemoveFontMemResourceEx"}
+{"/rva":10000,"/size":80,"/vaddr":6442460944,"@id":"D3DKMTOpenAdapterFromHdc"}
+{"/rva":124872,"/size":0,"/vaddr":6442575816,"@id":"D3DKMTQueryProtectedSessionStatus"}
+{"/rva":25776,"/size":16,"/vaddr":6442476720,"@id":"NtGdiQueryFonts"}
+{"/rva":5856,"/size":96,"/vaddr":6442456800,"@id":"SetMapModeStub"}
+{"/rva":153208,"/size":0,"/vaddr":6442604152,"@id":"__hmod__ext_ms_win_gdi_font_l1_1_3_dll"}
+{"/rva":166752,"/size":0,"/vaddr":6442617696,"@id":"__imp_GdiProcessSetup"}
+{"/rva":164632,"/size":0,"/vaddr":6442615576,"@id":"__imp_GetCharWidthA"}
+{"/rva":167072,"/size":0,"/vaddr":6442618016,"@id":"__imp_GetDeviceGammaRamp"}
+{"/rva":164512,"/size":0,"/vaddr":6442615456,"@id":"__imp_GetFontFileInfo"}
+{"/rva":37804,"/size":20,"/vaddr":6442488748,"@id":"__imp_load_EngUnicodeToMultiByteN"}
+{"/rva":30236,"/size":20,"/vaddr":6442481180,"@id":"__imp_load_RemoveFontMemResourceEx"}
+{"/rva":70984,"/size":0,"/vaddr":6442521928,"@id":"__imp_wcsncpy_s"}

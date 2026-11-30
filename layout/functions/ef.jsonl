@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61050,"/size":18,"@id":"__imp_load_EnumFontFamiliesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64101,"/size":18,"@id":"__imp_load_SetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38176,"/size":12,"@id":"FlattenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41664,"/size":12,"@id":"GetCharABCWidthsFloatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44512,"/size":12,"@id":"SetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29525,"/size":27,"@id":"__imp_load_EnumFontFamiliesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46376,"/size":18,"@id":"__imp_load_SetROP2"}

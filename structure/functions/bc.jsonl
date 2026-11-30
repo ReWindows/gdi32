@@ -1,1 +1,3 @@
-{"@id":"RectInRegion","symbol_ids":["RectInRegion","RectInRegion_Forwarder"]}
+{"@id":"D3DKMTSetVidPnSourceOwner","symbol_ids":["D3DKMTSetVidPnSourceOwner"]}
+{"@id":"GdiConvertDC","symbol_ids":["GdiConvertDC"]}
+{"@id":"RectInRegion","symbol_ids":["RectInRegion"]}

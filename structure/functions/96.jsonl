@@ -1,1 +1,3 @@
-{"@id":"CombineRgn","symbol_ids":["CombineRgn","CombineRgn_Forwarder"]}
+{"@id":"CombineRgn","symbol_ids":["CombineRgn"]}
+{"@id":"EngCheckAbort","symbol_ids":["EngCheckAbort","NtGdiEngCheckAbort"]}
+{"@id":"__imp_load_GdiPrinterThunk","symbol_ids":["__imp_load_GdiPrinterThunk"]}
