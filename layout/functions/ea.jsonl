@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":49984,"/size":64,"@id":"CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28960,"/size":16,"@id":"D3DKMTCheckVidPnExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40064,"/size":6,"@id":"GdiIsMetaFileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43936,"/size":6,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44480,"/size":6,"@id":"SetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33478,"/size":26,"@id":"__imp_load_CreateFontIndirectExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35046,"/size":26,"@id":"__imp_load_NtGdiDdQueryDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28650,"/size":22,"@id":"__imp_load_RectVisible"}

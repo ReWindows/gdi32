@@ -1,0 +1,4 @@
+{"/rva":32038,"/size":26,"/vaddr":6442482982,"@id":"__imp_load_AbortPath"}
+{"/rva":46482,"/size":12,"/vaddr":6442497426,"@id":"__imp_load_SetBitmapBits"}
+{"/rva":25798,"/size":26,"/vaddr":6442476742,"@id":"__imp_load_TextOutW"}
+{"/rva":139264,"/size":0,"/vaddr":6442590208,"@id":"__security_cookie"}

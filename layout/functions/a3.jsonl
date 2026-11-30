@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":23504,"/size":127,"@id":"GdiFlush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53104,"/size":64,"@id":"GetROP2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33702,"/size":26,"@id":"__imp_load_NtGdiDDCCIGetTimingReport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33798,"/size":26,"@id":"__imp_load_NtGdiDDCCISetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34150,"/size":26,"@id":"__imp_load_NtGdiDdCreateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24666,"/size":12,"@id":"__imp_load_SetDIBits"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29824,"/size":16,"@id":"D3DKMTGetOverlayState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38976,"/size":6,"@id":"GdiEndPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40448,"/size":6,"@id":"GdiPlayScript"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17632,"/size":112,"@id":"GetTextExtentPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24208,"/size":6,"@id":"SetPixelFormat"}

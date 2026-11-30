@@ -1,0 +1,6 @@
+{"@id":"#ordinal1002","symbol_ids":["#ordinal1002","DwmHLsurfSetUpdatedId"]}
+{"@id":"D3DKMTOpenNtHandleFromName","symbol_ids":["D3DKMTOpenNtHandleFromName","NtGdiDdDDIOpenNtHandleFromName"]}
+{"@id":"D3DKMTSetStablePowerState","symbol_ids":["D3DKMTSetStablePowerState","NtGdiDdDDISetStablePowerState"]}
+{"@id":"PolylineTo","symbol_ids":["PolylineTo"]}
+{"@id":"__imp_load_CreatePalette","symbol_ids":["__imp_load_CreatePalette"]}
+{"@id":"__imp_load_PolyBezier","symbol_ids":["__imp_load_PolyBezier"]}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":49568,"/size":96,"@id":"AnimatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32832,"/size":6,"@id":"ColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35392,"/size":6,"@id":"DdEntry50"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40736,"/size":6,"@id":"GdiSetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41824,"/size":6,"@id":"GetEUDCTimeStamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52960,"/size":64,"@id":"GetNearestPaletteIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19136,"/size":96,"@id":"GetSystemPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27136,"/size":80,"@id":"IsCloseMetaFilePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24690,"/size":12,"@id":"__imp_load_SetPixel"}

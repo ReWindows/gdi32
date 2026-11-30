@@ -1,0 +1,15 @@
+{"/rva":65416,"/size":0,"/vaddr":6442516360,"@id":"??_C@_1DG@JCFKCJND@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAr?$AAa?$AAw?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
+{"/rva":34400,"/size":0,"/vaddr":6442485344,"@id":"DdEntry22"}
+{"/rva":40160,"/size":6,"/vaddr":6442491104,"@id":"GdiIsScreenDC"}
+{"/rva":42144,"/size":6,"/vaddr":6442493088,"@id":"GetGraphicsMode"}
+{"/rva":25760,"/size":6,"/vaddr":6442476704,"@id":"RemoveFontMemResourceEx"}
+{"/rva":70420,"/size":0,"/vaddr":6442521364,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":150480,"/size":0,"/vaddr":6442601424,"@id":"__imp_GdiEntry7"}
+{"/rva":150808,"/size":0,"/vaddr":6442601752,"@id":"__imp_GdiSetAttrs"}
+{"/rva":58384,"/size":0,"/vaddr":6442509328,"@id":"__imp_NtGdiDdDDICreateContext"}
+{"/rva":58648,"/size":0,"/vaddr":6442509592,"@id":"__imp_NtGdiDdDDIEscape"}
+{"/rva":59480,"/size":0,"/vaddr":6442510424,"@id":"__imp_NtGdiDdDDISetProcessSchedulingPriorityBand"}
+{"/rva":151648,"/size":0,"/vaddr":6442602592,"@id":"__imp_SetBkModeImpl"}
+{"/rva":151968,"/size":0,"/vaddr":6442602912,"@id":"__imp_bInitSystemAndFontsDirectoriesW"}
+{"/rva":23894,"/size":26,"/vaddr":6442474838,"@id":"__imp_load_GetWorldTransform"}
+{"/rva":35494,"/size":26,"/vaddr":6442486438,"@id":"__imp_load_NtGdiDdUnlockD3D"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29328,"/size":16,"@id":"D3DKMTDestroyDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5520,"/size":64,"@id":"DeleteObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39232,"/size":6,"@id":"GdiEntry2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41696,"/size":6,"@id":"GetDCDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22584,"/size":78,"@id":"IsGetNearestPaletteIndexPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44064,"/size":6,"@id":"NtGdiScaleRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46158,"/size":12,"@id":"__imp_load_CreateBrushIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39206,"/size":26,"@id":"__imp_load_GdiEntry2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39334,"/size":26,"@id":"__imp_load_GdiEntry6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39590,"/size":26,"@id":"__imp_load_GdiGetCharDimensions"}

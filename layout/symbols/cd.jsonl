@@ -1,0 +1,12 @@
+{"/rva":28432,"/size":128,"/vaddr":6442479376,"@id":"ExcludeClipRect"}
+{"/rva":24408,"/size":0,"/vaddr":6442475352,"@id":"IsSetViewportExtExPresent"}
+{"/rva":33088,"/size":6,"/vaddr":6442484032,"@id":"NtGdiCreateBitmapFromDxSurface2"}
+{"/rva":44000,"/size":0,"/vaddr":6442494944,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/rva":70004,"/size":0,"/vaddr":6442520948,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_0_dll"}
+{"/rva":152304,"/size":0,"/vaddr":6442603248,"@id":"__imp_CreateDPIScaledDIBSection"}
+{"/rva":150672,"/size":0,"/vaddr":6442601616,"@id":"__imp_GdiIsScreenDC"}
+{"/rva":58056,"/size":0,"/vaddr":6442509000,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":59200,"/size":0,"/vaddr":6442510144,"@id":"__imp_NtGdiDdDDIPresentRedirected"}
+{"/rva":150680,"/size":0,"/vaddr":6442601624,"@id":"__imp_SetMiterLimitImpl"}
+{"/rva":39718,"/size":26,"/vaddr":6442490662,"@id":"__imp_load_GdiGetLocalBrush"}
+{"/rva":33990,"/size":26,"/vaddr":6442484934,"@id":"__imp_load_NtGdiDdBlt"}

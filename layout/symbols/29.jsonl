@@ -1,0 +1,12 @@
+{"/rva":32384,"/size":6,"/vaddr":6442483328,"@id":"ArcTo"}
+{"/rva":31072,"/size":0,"/vaddr":6442482016,"@id":"D3DKMTSetContextSchedulingPriority"}
+{"/rva":37440,"/size":6,"/vaddr":6442488384,"@id":"EngUnicodeToMultiByteN"}
+{"/rva":41600,"/size":6,"/vaddr":6442492544,"@id":"GetCharacterPlacementW"}
+{"/rva":42688,"/size":6,"/vaddr":6442493632,"@id":"GetRelAbs"}
+{"/rva":24328,"/size":0,"/vaddr":6442475272,"@id":"IsBitBltPresent"}
+{"/rva":25912,"/size":0,"/vaddr":6442476856,"@id":"IsGetKerningPairsAPresent"}
+{"/rva":29168,"/size":16,"/vaddr":6442480112,"@id":"NtGdiDdDDICreateOutputDupl"}
+{"/rva":70196,"/size":0,"/vaddr":6442521140,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_path_l1_1_0_dll"}
+{"/rva":58248,"/size":0,"/vaddr":6442509192,"@id":"__imp_NtGdiDdDDIAcquireSwapChain"}
+{"/rva":59512,"/size":0,"/vaddr":6442510456,"@id":"__imp_NtGdiDdDDISetStereoEnabled"}
+{"/rva":42982,"/size":26,"/vaddr":6442493926,"@id":"__imp_load_NtGdiHT_Get8BPPFormatPalette"}

@@ -1,0 +1,16 @@
+{"/rva":49568,"/size":0,"/vaddr":6442500512,"@id":"AnimatePalette"}
+{"/rva":32832,"/size":6,"/vaddr":6442483776,"@id":"ColorCorrectPalette"}
+{"/rva":35392,"/size":0,"/vaddr":6442486336,"@id":"DdEntry50"}
+{"/rva":40736,"/size":6,"/vaddr":6442491680,"@id":"GdiSetBatchLimit"}
+{"/rva":41824,"/size":6,"/vaddr":6442492768,"@id":"GetEUDCTimeStamp"}
+{"/rva":52960,"/size":0,"/vaddr":6442503904,"@id":"GetNearestPaletteIndex"}
+{"/rva":53024,"/size":80,"/vaddr":6442503968,"@id":"GetOutlineTextMetricsAStub"}
+{"/rva":19136,"/size":0,"/vaddr":6442470080,"@id":"GetSystemPaletteEntries"}
+{"/rva":27136,"/size":0,"/vaddr":6442478080,"@id":"IsCloseMetaFilePresent"}
+{"/rva":28992,"/size":16,"/vaddr":6442479936,"@id":"NtGdiDdDDIConfigureSharedResource"}
+{"/rva":36288,"/size":6,"/vaddr":6442487232,"@id":"NtGdiEngCreateBitmap"}
+{"/rva":150360,"/size":0,"/vaddr":6442601304,"@id":"__imp_GdiDrawStream"}
+{"/rva":147984,"/size":0,"/vaddr":6442598928,"@id":"__imp_GetBrushOrgEx"}
+{"/rva":58696,"/size":0,"/vaddr":6442509640,"@id":"__imp_NtGdiDdDDIGetAllocationPriority"}
+{"/rva":149592,"/size":0,"/vaddr":6442600536,"@id":"__imp_NtGdiDestroyPhysicalMonitor"}
+{"/rva":24690,"/size":12,"/vaddr":6442475634,"@id":"__imp_load_SetPixel"}

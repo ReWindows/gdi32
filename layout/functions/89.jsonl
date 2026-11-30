@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28944,"/size":16,"@id":"D3DKMTCheckSharedResourceAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25638,"/size":26,"@id":"__imp_load_GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33958,"/size":26,"@id":"__imp_load_NtGdiDdBeginMoCompFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46530,"/size":12,"@id":"__imp_load_UnrealizeObject"}

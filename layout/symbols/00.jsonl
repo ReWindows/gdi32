@@ -1,0 +1,8 @@
+{"/rva":34656,"/size":0,"/vaddr":6442485600,"@id":"DdEntry3"}
+{"/rva":34784,"/size":6,"/vaddr":6442485728,"@id":"NtGdiDdGetFlipStatus"}
+{"/rva":13072,"/size":224,"/vaddr":6442464016,"@id":"StretchDIBits"}
+{"/rva":147680,"/size":0,"/vaddr":6442598624,"@id":"__imp_CreateSolidBrush"}
+{"/rva":152080,"/size":0,"/vaddr":6442603024,"@id":"__imp_EscapeImpl"}
+{"/rva":150416,"/size":0,"/vaddr":6442601360,"@id":"__imp_GdiEntry14"}
+{"/rva":23151,"/size":33,"/vaddr":6442474095,"@id":"__imp_load_CreateDIBPatternBrushPt"}
+{"/rva":43366,"/size":26,"/vaddr":6442494310,"@id":"__imp_load_NtGdiPATHOBJ_vEnumStart"}

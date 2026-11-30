@@ -1,0 +1,13 @@
+{"/rva":29088,"/size":0,"/vaddr":6442480032,"@id":"D3DKMTCreateDevice"}
+{"/rva":31216,"/size":0,"/vaddr":6442482160,"@id":"D3DKMTSetMonitorColorSpaceTransform"}
+{"/rva":35968,"/size":0,"/vaddr":6442486912,"@id":"EnableEUDC"}
+{"/rva":52160,"/size":80,"/vaddr":6442503104,"@id":"GdiCommentStub"}
+{"/rva":25600,"/size":6,"/vaddr":6442476544,"@id":"GetOutlineTextMetricsW"}
+{"/rva":28832,"/size":16,"/vaddr":6442479776,"@id":"NtGdiDdDDIChangeVideoMemoryReservation"}
+{"/rva":148952,"/size":0,"/vaddr":6442599896,"@id":"__imp_CreateDCExW"}
+{"/rva":149816,"/size":0,"/vaddr":6442600760,"@id":"__imp_EngFreeModule"}
+{"/rva":149880,"/size":0,"/vaddr":6442600824,"@id":"__imp_NtGdiEngMarkBandingSurface"}
+{"/rva":151456,"/size":0,"/vaddr":6442602400,"@id":"__imp_OffsetClipRgn"}
+{"/rva":57984,"/size":0,"/vaddr":6442508928,"@id":"__imp_SetUnhandledExceptionFilter"}
+{"/rva":25414,"/size":26,"/vaddr":6442476358,"@id":"__imp_load_GetFontFileData"}
+{"/rva":75632,"/size":0,"/vaddr":6442526576,"@id":"ext-ms-win-gdi-wcs-l1-1-0_NULL_THUNK_DATA_DLN"}

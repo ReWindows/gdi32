@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":30384,"/size":16,"@id":"D3DKMTOpenResource2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36000,"/size":6,"@id":"EndFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37472,"/size":6,"@id":"EngUnlockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33830,"/size":26,"@id":"__imp_load_NtGdiDdCreateFullscreenSprite"}

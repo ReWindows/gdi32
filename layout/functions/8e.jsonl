@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":50944,"/size":64,"@id":"DeleteEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18128,"/size":112,"@id":"GetTextExtentPoint32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39878,"/size":26,"@id":"__imp_load_GdiGetSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46398,"/size":12,"@id":"__imp_load_Pie"}

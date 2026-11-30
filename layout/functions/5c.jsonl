@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31200,"/size":16,"@id":"D3DKMTSetMemoryBudgetTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36640,"/size":6,"@id":"EngEraseSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54080,"/size":160,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36070,"/size":26,"@id":"__imp_load_NtGdiEngAlphaBlend"}

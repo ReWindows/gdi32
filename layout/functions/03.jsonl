@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":34432,"/size":6,"@id":"DdEntry23"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51744,"/size":112,"@id":"Escape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37888,"/size":6,"@id":"FONTOBJ_pfdg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19712,"/size":112,"@id":"Rectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41286,"/size":26,"@id":"__imp_load_GetCharABCWidthsFloatI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45810,"/size":12,"@id":"__imp_load_GetTextMetricsAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35686,"/size":26,"@id":"__imp_load_NtGdiDdAttachSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24022,"/size":26,"@id":"__imp_load_SetBrushOrgEx"}

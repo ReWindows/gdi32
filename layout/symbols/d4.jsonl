@@ -1,0 +1,7 @@
+{"/rva":32544,"/size":6,"/vaddr":6442483488,"@id":"NtGdiBeginGdiRendering"}
+{"/rva":35296,"/size":6,"/vaddr":6442486240,"@id":"NtGdiDdSetExclusiveMode"}
+{"/rva":149952,"/size":0,"/vaddr":6442600896,"@id":"__imp_NtGdiEngStretchBltROP"}
+{"/rva":58104,"/size":0,"/vaddr":6442509048,"@id":"__imp_QueryPerformanceCounter"}
+{"/rva":147688,"/size":0,"/vaddr":6442598632,"@id":"__imp_SetLayout"}
+{"/rva":39270,"/size":26,"/vaddr":6442490214,"@id":"__imp_load_GdiEntry4"}
+{"/rva":40742,"/size":26,"/vaddr":6442491686,"@id":"__imp_load_GdiSetPixelFormat"}

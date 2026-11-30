@@ -1,0 +1,14 @@
+{"/rva":31664,"/size":0,"/vaddr":6442482608,"@id":"D3DKMTUpdateOverlay"}
+{"/rva":48768,"/size":140,"/vaddr":6442499712,"@id":"D3DKMTWaitForSynchronizationObject"}
+{"/rva":22504,"/size":0,"/vaddr":6442473448,"@id":"IsGetPaletteEntriesPresent"}
+{"/rva":29600,"/size":16,"/vaddr":6442480544,"@id":"NtGdiDdDDIExtractBundleObject"}
+{"/rva":30672,"/size":16,"/vaddr":6442481616,"@id":"NtGdiDdDDIPresentRedirected"}
+{"/rva":66980,"/size":0,"/vaddr":6442517924,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":147672,"/size":0,"/vaddr":6442598616,"@id":"__imp_BitBlt"}
+{"/rva":148040,"/size":0,"/vaddr":6442598984,"@id":"__imp_ChoosePixelFormat"}
+{"/rva":59232,"/size":0,"/vaddr":6442510176,"@id":"__imp_NtGdiDdDDIQueryFSEBlock"}
+{"/rva":149768,"/size":0,"/vaddr":6442600712,"@id":"__imp_NtGdiEngDeletePath"}
+{"/rva":42118,"/size":26,"/vaddr":6442493062,"@id":"__imp_load_GetGraphicsMode"}
+{"/rva":43238,"/size":26,"/vaddr":6442494182,"@id":"__imp_load_NamedEscape"}
+{"/rva":28438,"/size":0,"/vaddr":6442479382,"@id":"__tailMerge_ext_ms_win_gdi_clipping_l1_1_0_dll"}
+{"/rva":89264,"/size":0,"/vaddr":6442540208,"@id":"ext-ms-win-gdi-metafile-l1-1-2_NULL_THUNK_DATA_DLB"}

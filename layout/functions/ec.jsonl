@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28784,"/size":16,"@id":"D3DKMTAddSurfaceToSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30256,"/size":16,"@id":"D3DKMTOfferAllocations"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12336,"/size":96,"@id":"ExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22240,"/size":6,"@id":"GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26838,"/size":26,"@id":"__imp_load_GetEnhMetaFileW"}

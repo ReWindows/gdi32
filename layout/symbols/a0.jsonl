@@ -1,0 +1,11 @@
+{"/rva":33120,"/size":6,"/vaddr":6442484064,"@id":"CreateColorSpaceA"}
+{"/rva":34336,"/size":0,"/vaddr":6442485280,"@id":"DdEntry20"}
+{"/rva":36896,"/size":0,"/vaddr":6442487840,"@id":"EngLineTo"}
+{"/rva":40480,"/size":6,"/vaddr":6442491424,"@id":"GdiPrinterThunk"}
+{"/rva":44736,"/size":6,"/vaddr":6442495680,"@id":"SetMapperFlags"}
+{"/rva":147552,"/size":0,"/vaddr":6442598496,"@id":"__imp_GetPaletteEntries"}
+{"/rva":151408,"/size":0,"/vaddr":6442602352,"@id":"__imp_IsValidEnhMetaRecordOffExt"}
+{"/rva":148776,"/size":0,"/vaddr":6442599720,"@id":"__imp_NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/rva":59328,"/size":0,"/vaddr":6442510272,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex"}
+{"/rva":59632,"/size":0,"/vaddr":6442510576,"@id":"__imp_NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/rva":59968,"/size":0,"/vaddr":6442510912,"@id":"__imp_NtGdiDeleteObjectApp"}

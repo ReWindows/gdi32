@@ -1,0 +1,5 @@
+{"@id":"D3DKMTGetRuntimeData","symbol_ids":["D3DKMTGetRuntimeData","NtGdiDdDDIGetRuntimeData"]}
+{"@id":"D3DKMTGetSharedResourceAdapterLuid","symbol_ids":["D3DKMTGetSharedResourceAdapterLuid","NtGdiDdDDIGetSharedResourceAdapterLuid"]}
+{"@id":"PlayEnhMetaFile","symbol_ids":["PlayEnhMetaFile","PlayEnhMetaFileStub"]}
+{"@id":"__imp_load_GetCharWidthW","symbol_ids":["__imp_load_GetCharWidthW"]}
+{"@id":"__imp_load_NtGdiGetSpoolMessage","symbol_ids":["__imp_load_NtGdiGetSpoolMessage"]}

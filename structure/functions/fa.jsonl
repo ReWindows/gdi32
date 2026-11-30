@@ -1,0 +1,4 @@
+{"@id":"D3DKMTDestroyContext","symbol_ids":["D3DKMTDestroyContext","NtGdiDdDDIDestroyContext"]}
+{"@id":"OffsetWindowOrgEx","symbol_ids":["OffsetWindowOrgEx"]}
+{"@id":"__imp_load_GdiConvertBitmap","symbol_ids":["__imp_load_GdiConvertBitmap"]}
+{"@id":"__imp_load_NtGdiCLIPOBJ_cEnumStart","symbol_ids":["__imp_load_NtGdiCLIPOBJ_cEnumStart"]}

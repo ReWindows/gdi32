@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29488,"/size":16,"@id":"D3DKMTDispMgrCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31520,"/size":16,"@id":"D3DKMTSubmitSignalSyncObjectsToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40512,"/size":6,"@id":"GdiProcessSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37862,"/size":26,"@id":"__imp_load_NtGdiFONTOBJ_pfdg"}

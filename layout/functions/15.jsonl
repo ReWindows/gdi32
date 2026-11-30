@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31600,"/size":16,"@id":"D3DKMTUnlock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35520,"/size":6,"@id":"DdEntry54"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19904,"/size":16,"@id":"EqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42784,"/size":6,"@id":"GetStringBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4352,"/size":96,"@id":"Polyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32646,"/size":26,"@id":"__imp_load_CancelDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40134,"/size":26,"@id":"__imp_load_GdiIsScreenDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37350,"/size":26,"@id":"__imp_load_NtGdiEngTextOut"}

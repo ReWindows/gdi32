@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15568,"/size":144,"@id":"ConvertOpenAllocationInfoToV2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38400,"/size":6,"@id":"GdiConvertAndCheckDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11056,"/size":416,"@id":"GdiReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42528,"/size":6,"@id":"GetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35782,"/size":26,"@id":"__imp_load_DescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40230,"/size":26,"@id":"__imp_load_GdiLoadType1Fonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27366,"/size":12,"@id":"__imp_load_GetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37286,"/size":26,"@id":"__imp_load_NtGdiEngStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44934,"/size":26,"@id":"__imp_load_StartFormPage"}

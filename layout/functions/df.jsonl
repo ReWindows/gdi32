@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29168,"/size":16,"@id":"D3DKMTCreateOutputDupl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22272,"/size":127,"@id":"GetDCOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25824,"/size":8,"@id":"TextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27354,"/size":12,"@id":"__imp_load_EnumMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46302,"/size":12,"@id":"__imp_load_GetROP2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43974,"/size":26,"@id":"__imp_load_NtGdiSTROBJ_dwGetCodePage"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":33408,"/size":6,"@id":"CreateDiscardableBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33600,"/size":6,"@id":"CreateScalableFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35008,"/size":6,"@id":"DdEntry4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35360,"/size":6,"@id":"DdEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38144,"/size":6,"@id":"FontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31904,"/size":16,"@id":"GetCertificateSizeByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42022,"/size":26,"@id":"__imp_load_NtGdiGetFontUnicodeRanges"}

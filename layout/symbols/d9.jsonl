@@ -1,0 +1,12 @@
+{"/rva":29152,"/size":0,"/vaddr":6442480096,"@id":"D3DKMTCreateKeyedMutex2"}
+{"/rva":29856,"/size":0,"/vaddr":6442480800,"@id":"D3DKMTGetPresentHistory"}
+{"/rva":45448,"/size":0,"/vaddr":6442496392,"@id":"IsRoundRectPresent"}
+{"/rva":30320,"/size":16,"/vaddr":6442481264,"@id":"NtGdiDdDDIOpenKeyedMutex"}
+{"/rva":124164,"/size":0,"/vaddr":6442575108,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-gdi-internal-uap-l1-1-0"}
+{"/rva":151712,"/size":0,"/vaddr":6442602656,"@id":"__imp_SetBitmapAttributes"}
+{"/rva":24534,"/size":12,"/vaddr":6442475478,"@id":"__imp_load_CreateCompatibleBitmap"}
+{"/rva":39174,"/size":26,"/vaddr":6442490118,"@id":"__imp_load_GdiEntry16"}
+{"/rva":34950,"/size":26,"/vaddr":6442485894,"@id":"__imp_load_NtGdiDdLock"}
+{"/rva":43750,"/size":26,"/vaddr":6442494694,"@id":"__imp_load_RemoveFontResourceExA"}
+{"/rva":44454,"/size":26,"/vaddr":6442495398,"@id":"__imp_load_SetColorSpace"}
+{"/rva":45440,"/size":8,"/vaddr":6442496384,"@id":"gdiPlaySpoolStream"}

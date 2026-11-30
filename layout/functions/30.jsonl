@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":30992,"/size":16,"@id":"D3DKMTRemoveSurfaceFromSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17888,"/size":64,"@id":"GetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12816,"/size":80,"@id":"SetTextAlign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40806,"/size":26,"@id":"__imp_load_GdiStartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22686,"/size":12,"@id":"__imp_load_GetObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8016,"/size":128,"@id":"iRectRelation"}

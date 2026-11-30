@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32064,"/size":127,"@id":"AbortPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":16,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35232,"/size":6,"@id":"DdEntry46"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18752,"/size":80,"@id":"GetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33766,"/size":26,"@id":"__imp_load_NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27662,"/size":133,"@id":"__imp_load_StartDocA"}

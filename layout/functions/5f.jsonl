@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":10272,"/size":784,"@id":"CreateRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33728,"/size":6,"@id":"DDCCIGetTimingReport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35808,"/size":6,"@id":"DescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37760,"/size":6,"@id":"ExtFloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33542,"/size":26,"@id":"__imp_load_CreateICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23830,"/size":26,"@id":"__imp_load_GetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24774,"/size":12,"@id":"__imp_load_LPtoDP"}

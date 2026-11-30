@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29376,"/size":16,"@id":"D3DKMTDestroyHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21328,"/size":64,"@id":"EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38790,"/size":26,"@id":"__imp_load_GdiDeleteLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40550,"/size":26,"@id":"__imp_load_GdiQueryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42310,"/size":26,"@id":"__imp_load_GetMetaFileA"}

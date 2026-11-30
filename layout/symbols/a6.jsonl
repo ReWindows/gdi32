@@ -1,0 +1,13 @@
+{"/rva":31472,"/size":0,"/vaddr":6442482416,"@id":"D3DKMTSignalSynchronizationObjectFromGpu2"}
+{"/rva":35648,"/size":0,"/vaddr":6442486592,"@id":"DdEntry7"}
+{"/rva":40128,"/size":6,"/vaddr":6442491072,"@id":"GdiIsPlayMetafileDC"}
+{"/rva":40928,"/size":6,"/vaddr":6442491872,"@id":"GdiTrackHCreate"}
+{"/rva":23728,"/size":6,"/vaddr":6442474672,"@id":"GetBkMode"}
+{"/rva":41184,"/size":6,"/vaddr":6442492128,"@id":"GetBoundsRect"}
+{"/rva":27216,"/size":0,"/vaddr":6442478160,"@id":"IsGetMetaFileBitsExPresent"}
+{"/rva":30240,"/size":16,"/vaddr":6442481184,"@id":"NtGdiDdDDINetDispStopSessions"}
+{"/rva":30784,"/size":16,"/vaddr":6442481728,"@id":"NtGdiDdDDIQueryProtectedSessionStatus"}
+{"/rva":69876,"/size":0,"/vaddr":6442520820,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_2_dll"}
+{"/rva":58440,"/size":0,"/vaddr":6442509384,"@id":"__imp_NtGdiDdDDICreateKeyedMutex2"}
+{"/rva":151536,"/size":0,"/vaddr":6442602480,"@id":"__imp_PolyPolyline"}
+{"/rva":46458,"/size":12,"/vaddr":6442497402,"@id":"__imp_load_ResizePalette"}

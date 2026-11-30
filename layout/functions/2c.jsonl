@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":19376,"/size":96,"@id":"GetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42816,"/size":6,"@id":"GetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53920,"/size":80,"@id":"GetTextFaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12976,"/size":96,"@id":"SetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45312,"/size":6,"@id":"XLATEOBJ_piVector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24762,"/size":12,"@id":"__imp_load_CreateDIBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41414,"/size":26,"@id":"__imp_load_GetCharWidthFloatA"}

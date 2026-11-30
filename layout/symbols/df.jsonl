@@ -1,0 +1,13 @@
+{"/rva":29168,"/size":0,"/vaddr":6442480112,"@id":"D3DKMTCreateOutputDupl"}
+{"/rva":22272,"/size":127,"/vaddr":6442473216,"@id":"GetDCOrgEx"}
+{"/rva":28864,"/size":16,"/vaddr":6442479808,"@id":"NtGdiDdDDICheckMonitorPowerState"}
+{"/rva":25824,"/size":8,"/vaddr":6442476768,"@id":"TextOutW"}
+{"/rva":151336,"/size":0,"/vaddr":6442602280,"@id":"__imp_GetSystemPaletteUse"}
+{"/rva":59528,"/size":0,"/vaddr":6442510472,"@id":"__imp_NtGdiDdDDISetVidPnSourceHwProtection"}
+{"/rva":151672,"/size":0,"/vaddr":6442602616,"@id":"__imp_ScaleWindowExtEx"}
+{"/rva":147512,"/size":0,"/vaddr":6442598456,"@id":"__imp_SetDCBrushColor"}
+{"/rva":152224,"/size":0,"/vaddr":6442603168,"@id":"__imp_UpdateColors"}
+{"/rva":27354,"/size":12,"/vaddr":6442478298,"@id":"__imp_load_EnumMetaFile"}
+{"/rva":46302,"/size":12,"/vaddr":6442497246,"@id":"__imp_load_GetROP2"}
+{"/rva":43974,"/size":26,"/vaddr":6442494918,"@id":"__imp_load_NtGdiSTROBJ_dwGetCodePage"}
+{"/rva":88536,"/size":0,"/vaddr":6442539480,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLB"}

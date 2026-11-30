@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29360,"/size":16,"@id":"D3DKMTDestroyHwContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30656,"/size":16,"@id":"D3DKMTPresentMultiPlaneOverlay3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31440,"/size":16,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22080,"/size":127,"@id":"EnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12064,"/size":160,"@id":"ExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15712,"/size":64,"@id":"GetCurrentObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25728,"/size":6,"@id":"GetTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46134,"/size":12,"@id":"__imp_load_AnimatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27795,"/size":29,"@id":"__imp_load_DwmGenerateMoveData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32518,"/size":26,"@id":"__imp_load_NtGdiBeginGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23958,"/size":26,"@id":"__imp_load_OffsetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46434,"/size":12,"@id":"__imp_load_Polygon"}

@@ -1,0 +1,8 @@
+{"/rva":45448,"/size":0,"/vaddr":6442496392,"@id":"IsRestoreDCImplPresent"}
+{"/rva":22504,"/size":80,"/vaddr":6442473448,"@id":"IsSelectPalettePresent"}
+{"/rva":30128,"/size":16,"/vaddr":6442481072,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
+{"/rva":31536,"/size":16,"/vaddr":6442482480,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/rva":147864,"/size":0,"/vaddr":6442598808,"@id":"__imp_CreatePen"}
+{"/rva":58784,"/size":0,"/vaddr":6442509728,"@id":"__imp_NtGdiDdDDIGetPostCompositionCaps"}
+{"/rva":151544,"/size":0,"/vaddr":6442602488,"@id":"__imp_PolyTextOutA"}
+{"/rva":22758,"/size":12,"/vaddr":6442473702,"@id":"__imp_load_SelectPalette"}

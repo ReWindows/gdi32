@@ -1,0 +1,10 @@
+{"/rva":31712,"/size":0,"/vaddr":6442482656,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
+{"/rva":22504,"/size":0,"/vaddr":6442473448,"@id":"IsGetObjectAPresent"}
+{"/rva":31376,"/size":16,"/vaddr":6442482320,"@id":"NtGdiDdDDIShareObjects"}
+{"/rva":35968,"/size":6,"/vaddr":6442486912,"@id":"NtGdiEnableEudc"}
+{"/rva":119233,"/size":0,"/vaddr":6442570177,"@id":"ScriptApplyDigitSubstitution"}
+{"/rva":150232,"/size":0,"/vaddr":6442601176,"@id":"__imp_GdiConvertAndCheckDC"}
+{"/rva":149072,"/size":0,"/vaddr":6442600016,"@id":"__imp_NtGdiDDCCIGetVCPFeature"}
+{"/rva":59464,"/size":0,"/vaddr":6442510408,"@id":"__imp_NtGdiDdDDISetMemoryBudgetTarget"}
+{"/rva":42918,"/size":26,"/vaddr":6442493862,"@id":"__imp_load_GetTransform"}
+{"/rva":43910,"/size":26,"/vaddr":6442494854,"@id":"__imp_load_NtGdiSTROBJ_bEnumPositionsOnly"}

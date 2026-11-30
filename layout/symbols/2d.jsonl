@@ -1,0 +1,13 @@
+{"/rva":15952,"/size":112,"/vaddr":6442466896,"@id":"CreateDCW"}
+{"/rva":29680,"/size":0,"/vaddr":6442480624,"@id":"D3DKMTGetCachedHybridQueryValue"}
+{"/rva":40544,"/size":0,"/vaddr":6442491488,"@id":"GdiQueryFonts"}
+{"/rva":28848,"/size":16,"/vaddr":6442479792,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
+{"/rva":29920,"/size":16,"/vaddr":6442480864,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/rva":34688,"/size":6,"/vaddr":6442485632,"@id":"NtGdiDdGetDC"}
+{"/rva":148744,"/size":0,"/vaddr":6442599688,"@id":"__imp_AnyLinkedFonts"}
+{"/rva":150896,"/size":0,"/vaddr":6442601840,"@id":"__imp_GetAspectRatioFilterEx"}
+{"/rva":59696,"/size":0,"/vaddr":6442510640,"@id":"__imp_NtGdiDdDDIUpdateOverlay"}
+{"/rva":149320,"/size":0,"/vaddr":6442600264,"@id":"__imp_NtGdiDdGetDxHandle"}
+{"/rva":151472,"/size":0,"/vaddr":6442602416,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
+{"/rva":24678,"/size":12,"/vaddr":6442475622,"@id":"__imp_load_SetMapMode"}
+{"/rva":4720,"/size":352,"/vaddr":6442455664,"@id":"hGetPEBHandle"}

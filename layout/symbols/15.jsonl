@@ -1,0 +1,13 @@
+{"/rva":31600,"/size":0,"/vaddr":6442482544,"@id":"D3DKMTUnlock2"}
+{"/rva":35520,"/size":0,"/vaddr":6442486464,"@id":"DdEntry54"}
+{"/rva":19904,"/size":16,"/vaddr":6442470848,"@id":"EqualRgn"}
+{"/rva":42784,"/size":0,"/vaddr":6442493728,"@id":"GetStringBitmapW"}
+{"/rva":18304,"/size":64,"/vaddr":6442469248,"@id":"GetTextColorStub"}
+{"/rva":4352,"/size":0,"/vaddr":6442455296,"@id":"Polyline"}
+{"/rva":140760,"/size":0,"/vaddr":6442591704,"@id":"__hmod__ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/rva":150192,"/size":0,"/vaddr":6442601136,"@id":"__imp_GdiAddGlsRecord"}
+{"/rva":147808,"/size":0,"/vaddr":6442598752,"@id":"__imp_GetBkMode"}
+{"/rva":58416,"/size":0,"/vaddr":6442509360,"@id":"__imp_NtGdiDdDDICreateHwContext"}
+{"/rva":32646,"/size":26,"/vaddr":6442483590,"@id":"__imp_load_CancelDC"}
+{"/rva":40134,"/size":26,"/vaddr":6442491078,"@id":"__imp_load_GdiIsScreenDC"}
+{"/rva":37350,"/size":26,"/vaddr":6442488294,"@id":"__imp_load_NtGdiEngTextOut"}

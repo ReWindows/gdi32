@@ -1,0 +1,9 @@
+{"/rva":30000,"/size":0,"/vaddr":6442480944,"@id":"D3DKMTGetSharedPrimaryHandle"}
+{"/rva":38080,"/size":6,"/vaddr":6442489024,"@id":"FlattenPath"}
+{"/rva":41344,"/size":6,"/vaddr":6442492288,"@id":"GetCharABCWidthsFloatW"}
+{"/rva":44928,"/size":6,"/vaddr":6442495872,"@id":"SetWinMetaFileBits"}
+{"/rva":70324,"/size":0,"/vaddr":6442521268,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_clipping_l1_1_0_dll"}
+{"/rva":140896,"/size":0,"/vaddr":6442591840,"@id":"__hmod__ext_ms_win_gdi_private_l1_1_0_dll"}
+{"/rva":59184,"/size":0,"/vaddr":6442510128,"@id":"__imp_NtGdiDdDDIPresentMultiPlaneOverlay2"}
+{"/rva":24998,"/size":26,"/vaddr":6442475942,"@id":"__imp_load_EnumFontFamiliesExW"}
+{"/rva":46506,"/size":12,"/vaddr":6442497450,"@id":"__imp_load_SetROP2"}

@@ -1,0 +1,3 @@
+{"@id":"CreateBrushIndirect","symbol_ids":["CreateBrushIndirect","CreateBrushIndirectStub"]}
+{"@id":"GdiGetBitmapBitsSize","symbol_ids":["GdiGetBitmapBitsSize"]}
+{"@id":"ResizePalette","symbol_ids":["ResizePalette","ResizePaletteStub"]}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":40032,"/size":6,"@id":"GdiInitializeLanguagePack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52800,"/size":80,"@id":"GetKerningPairs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53232,"/size":64,"@id":"GetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13984,"/size":112,"@id":"PatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22862,"/size":133,"@id":"__imp_load_CreateCompatibleDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41318,"/size":26,"@id":"__imp_load_GetCharABCWidthsFloatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41638,"/size":26,"@id":"__imp_load_GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35206,"/size":26,"@id":"__imp_load_NtGdiDdResetVisrgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45942,"/size":12,"@id":"__imp_load_SaveDCImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44550,"/size":26,"@id":"__imp_load_SetFontEnumeration"}

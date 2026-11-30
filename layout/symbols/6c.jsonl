@@ -1,0 +1,13 @@
+{"/rva":65120,"/size":0,"/vaddr":6442516064,"@id":"??_C@_1EA@GKKENJKN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAc?$AAr?$AAe?$AAa?$AAt?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA2?$AA?$AA@"}
+{"/rva":34112,"/size":6,"/vaddr":6442485056,"@id":"NtGdiDdColorControl"}
+{"/rva":150280,"/size":0,"/vaddr":6442601224,"@id":"__imp_GdiConvertFont"}
+{"/rva":150304,"/size":0,"/vaddr":6442601248,"@id":"__imp_GdiConvertRegion"}
+{"/rva":59720,"/size":0,"/vaddr":6442510664,"@id":"__imp_NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":36582,"/size":26,"/vaddr":6442487526,"@id":"__imp_load_NtGdiEngDeleteSurface"}
+{"/rva":37894,"/size":26,"/vaddr":6442488838,"@id":"__imp_load_NtGdiFONTOBJ_pifi"}
+{"/rva":43814,"/size":26,"/vaddr":6442494758,"@id":"__imp_load_RemoveFontResourceTracking"}
+{"/rva":24654,"/size":12,"/vaddr":6442475598,"@id":"__imp_load_SetBkColor"}
+{"/rva":59952,"/size":0,"/vaddr":6442510896,"@id":"__imp_vFreeUFIHashTable"}
+{"/rva":66640,"/size":0,"/vaddr":6442517584,"@id":"__sz_ext_ms_win_gdi_internal_desktop_l1_1_1_dll"}
+{"/rva":58096,"/size":0,"/vaddr":6442509040,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":71368,"/size":0,"/vaddr":6442522312,"@id":"ext-ms-win-gdi-font-l1-1-2_NULL_THUNK_DATA_DLN"}

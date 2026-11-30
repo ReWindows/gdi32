@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31360,"/size":16,"@id":"D3DKMTSetYieldPercentage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36480,"/size":6,"@id":"EngDeleteClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44672,"/size":6,"@id":"SetLayoutWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55584,"/size":80,"@id":"StartDocW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44960,"/size":6,"@id":"StartFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37606,"/size":26,"@id":"__imp_load_EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42342,"/size":26,"@id":"__imp_load_GetMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35142,"/size":26,"@id":"__imp_load_NtGdiDdReleaseDC"}

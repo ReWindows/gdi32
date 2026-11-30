@@ -1,0 +1,17 @@
+{"/rva":50512,"/size":0,"/vaddr":6442501456,"@id":"CreateMetaFileA"}
+{"/rva":29456,"/size":0,"/vaddr":6442480400,"@id":"D3DKMTDestroyProtectedSession"}
+{"/rva":29280,"/size":16,"/vaddr":6442480224,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/rva":29504,"/size":16,"/vaddr":6442480448,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
+{"/rva":43968,"/size":6,"/vaddr":6442494912,"@id":"STROBJ_bGetAdvanceWidths"}
+{"/rva":12256,"/size":80,"/vaddr":6442463200,"@id":"SetTextColor"}
+{"/rva":46624,"/size":91,"/vaddr":6442497568,"@id":"__GSHandlerCheckCommon"}
+{"/rva":148120,"/size":0,"/vaddr":6442599064,"@id":"__imp_CreateFontIndirectA"}
+{"/rva":152064,"/size":0,"/vaddr":6442603008,"@id":"__imp_EndPageImpl"}
+{"/rva":152400,"/size":0,"/vaddr":6442603344,"@id":"__imp_GetEnhMetaFileHeader"}
+{"/rva":58480,"/size":0,"/vaddr":6442509424,"@id":"__imp_NtGdiDdDDICreateSwapChain"}
+{"/rva":58488,"/size":0,"/vaddr":6442509432,"@id":"__imp_NtGdiDdDDICreateSynchronizationObject"}
+{"/rva":59496,"/size":0,"/vaddr":6442510440,"@id":"__imp_NtGdiDdDDISetQueuedLimit"}
+{"/rva":149312,"/size":0,"/vaddr":6442600256,"@id":"__imp_NtGdiDdGetDriverInfo"}
+{"/rva":151792,"/size":0,"/vaddr":6442602736,"@id":"__imp_SetICMProfileW"}
+{"/rva":44326,"/size":26,"/vaddr":6442495270,"@id":"__imp_load_SetBitmapDimensionEx"}
+{"/rva":88568,"/size":0,"/vaddr":6442539512,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLB"}

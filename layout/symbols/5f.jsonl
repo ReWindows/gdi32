@@ -1,0 +1,13 @@
+{"/rva":10272,"/size":784,"/vaddr":6442461216,"@id":"CreateRectRgn"}
+{"/rva":33728,"/size":0,"/vaddr":6442484672,"@id":"DDCCIGetTimingReport"}
+{"/rva":35808,"/size":6,"/vaddr":6442486752,"@id":"DescribePixelFormat"}
+{"/rva":51408,"/size":112,"/vaddr":6442502352,"@id":"EnumFontFamiliesAStub"}
+{"/rva":37760,"/size":6,"/vaddr":6442488704,"@id":"ExtFloodFill"}
+{"/rva":150992,"/size":0,"/vaddr":6442601936,"@id":"__imp_GetCharWidthFloatA"}
+{"/rva":148264,"/size":0,"/vaddr":6442599208,"@id":"__imp_GetTextExtentExPointW"}
+{"/rva":151800,"/size":0,"/vaddr":6442602744,"@id":"__imp_SetLayoutWidth"}
+{"/rva":33542,"/size":26,"/vaddr":6442484486,"@id":"__imp_load_CreateICA"}
+{"/rva":23830,"/size":26,"/vaddr":6442474774,"@id":"__imp_load_GetWindowExtEx"}
+{"/rva":24774,"/size":12,"/vaddr":6442475718,"@id":"__imp_load_LPtoDP"}
+{"/rva":23350,"/size":0,"/vaddr":6442474294,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_1_dll"}
+{"/rva":141088,"/size":0,"/vaddr":6442592032,"@id":"g_systemCallFilterId"}

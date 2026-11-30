@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17744,"/size":64,"@id":"CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41664,"/size":6,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17056,"/size":80,"@id":"GetObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27216,"/size":78,"@id":"IsDeleteEnhMetaFilePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43776,"/size":6,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35430,"/size":26,"@id":"__imp_load_NtGdiDdUnattachSurface"}

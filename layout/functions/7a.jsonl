@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32288,"/size":6,"@id":"AddFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33152,"/size":6,"@id":"CreateColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50112,"/size":112,"@id":"CreateEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30160,"/size":16,"@id":"D3DKMTNetDispGetNextChunkInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31968,"/size":16,"@id":"GetSuggestedOPMProtectedOutputArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45248,"/size":6,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44128,"/size":6,"@id":"ScaleViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38182,"/size":26,"@id":"__imp_load_GdiAddGlsBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40838,"/size":26,"@id":"__imp_load_GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40902,"/size":26,"@id":"__imp_load_GdiTrackHCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42150,"/size":26,"@id":"__imp_load_GetHFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46374,"/size":12,"@id":"__imp_load_GetTextExtentPointI"}
