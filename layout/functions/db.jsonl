@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35296,"/size":12,"@id":"CreateDiscardableBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35488,"/size":12,"@id":"CreateScalableFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36800,"/size":12,"@id":"DdEntry4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37152,"/size":12,"@id":"DdEntry5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38784,"/size":12,"@id":"FontIsLinked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41856,"/size":12,"@id":"GdiWaitForTextReady"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26336,"/size":16,"@id":"GetCertificateSizeByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35856,"/size":12,"@id":"CreateDiscardableBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":12,"@id":"CreateScalableFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37360,"/size":12,"@id":"DdEntry4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37712,"/size":12,"@id":"DdEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39344,"/size":12,"@id":"FontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42416,"/size":12,"@id":"GdiWaitForTextReady"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26896,"/size":16,"@id":"GetCertificateSizeByHandle"}

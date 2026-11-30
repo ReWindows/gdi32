@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35072,"/size":12,"@id":"CreateDCExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37920,"/size":12,"@id":"EngDeletePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40256,"/size":12,"@id":"GdiEntry4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38028,"/size":20,"@id":"__imp_load_EngFreeModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35632,"/size":12,"@id":"CreateDCExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38480,"/size":12,"@id":"EngDeletePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40816,"/size":12,"@id":"GdiEntry4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38588,"/size":20,"@id":"__imp_load_EngFreeModule"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22448,"/size":32,"@id":"#ordinal1016"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38880,"/size":12,"@id":"GdiAddGlsRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52720,"/size":112,"@id":"SetWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42700,"/size":20,"@id":"__imp_load_GetEUDCTimeStamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23008,"/size":32,"@id":"#ordinal1016"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39440,"/size":12,"@id":"GdiAddGlsRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53456,"/size":112,"@id":"SetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43260,"/size":20,"@id":"__imp_load_GetEUDCTimeStamp"}

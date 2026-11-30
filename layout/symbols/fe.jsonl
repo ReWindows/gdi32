@@ -1,8 +1,8 @@
-{"/rva":111540,"/size":0,"/vaddr":6442562484,"@id":"D3DKMTFlipOverlay"}
-{"/rva":40576,"/size":0,"/vaddr":6442491520,"@id":"GdiGetCodePage"}
-{"/rva":37152,"/size":12,"/vaddr":6442488096,"@id":"NtGdiD3dDrawPrimitives2"}
-{"/rva":36704,"/size":12,"/vaddr":6442487648,"@id":"NtGdiDdGetMoCompFormats"}
-{"/rva":26832,"/size":0,"/vaddr":6442477776,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/rva":111636,"/size":0,"/vaddr":6442562580,"@id":"D3DKMTFlipOverlay"}
+{"/rva":41136,"/size":0,"/vaddr":6442492080,"@id":"GdiGetCodePage"}
+{"/rva":37712,"/size":12,"/vaddr":6442488656,"@id":"NtGdiD3dDrawPrimitives2"}
+{"/rva":37264,"/size":12,"/vaddr":6442488208,"@id":"NtGdiDdGetMoCompFormats"}
+{"/rva":27392,"/size":0,"/vaddr":6442478336,"@id":"NtGdiXLATEOBJ_iXlate"}
 {"/rva":62400,"/size":0,"/vaddr":6442513344,"@id":"__imp_GdiSupportsFontChangeEvent"}
 {"/rva":145276,"/size":0,"/vaddr":6442596220,"@id":"gCookie"}
 {"/rva":145448,"/size":0,"/vaddr":6442596392,"@id":"g_wil_details_ntdllModuleHandle"}

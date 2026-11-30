@@ -833,6 +833,12 @@
       "first_windows": "10.0.22621.2792",
       "key": "3073656436-483BD0A60FE0DF29F3C24BD5676A3AC3-1",
       "sha256": "84118e96d997003e0d26eecab2344f6170fd2b9bbb649bd86dbcc7c826a4f082"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.22621.3672",
+      "key": "1396557738-383D9099146DD4AAB68E5E2A11845DEE-1",
+      "sha256": "caadd65408eea72ca37bc93e6448a97375c93afa678a7f7d65c46c9e0bf65703"
     }
   ],
   "format": 2,

@@ -1,8 +1,8 @@
-{"/rva":115614,"/size":0,"/vaddr":6442566558,"@id":"D3DKMTOpenResource2"}
-{"/rva":37664,"/size":12,"/vaddr":6442488608,"@id":"EndFormPage"}
-{"/rva":26048,"/size":0,"/vaddr":6442476992,"@id":"EngUnlockSurface"}
+{"/rva":115710,"/size":0,"/vaddr":6442566654,"@id":"D3DKMTOpenResource2"}
+{"/rva":38224,"/size":12,"/vaddr":6442489168,"@id":"EndFormPage"}
+{"/rva":26608,"/size":0,"/vaddr":6442477552,"@id":"EngUnlockSurface"}
 {"/rva":62464,"/size":0,"/vaddr":6442513408,"@id":"__imp_FillRgn"}
 {"/rva":154864,"/size":0,"/vaddr":6442605808,"@id":"__imp_GetFontAssocStatus"}
 {"/rva":154928,"/size":0,"/vaddr":6442605872,"@id":"__imp_GetICMProfileW"}
-{"/rva":37772,"/size":20,"/vaddr":6442488716,"@id":"__imp_load_EngCreateDeviceBitmap"}
+{"/rva":38332,"/size":20,"/vaddr":6442489276,"@id":"__imp_load_EngCreateDeviceBitmap"}
 {"/rva":152384,"/size":0,"/vaddr":6442603328,"@id":"ext-ms-win-gdi-font-l1-1-1_NULL_THUNK_DATA_DLA"}
