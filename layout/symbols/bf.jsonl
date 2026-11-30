@@ -1,6 +1,6 @@
 {"/rva":186320,"/size":68,"/vaddr":6442637264,"@id":"??0otlScriptTable@@QEAA@PEBE0@Z"}
 {"/rva":875080,"/size":0,"/vaddr":6443326024,"@id":"??_C@_0BA@CLKBFLLK@CheckBitmapBits?$AA@"}
-{"/rva":662016,"/size":32,"/vaddr":6443112960,"@id":"?FreeMem@ClientData@@UEAAJPEAX@Z"}
+{"/rva":662080,"/size":32,"/vaddr":6443113024,"@id":"?FreeMem@ClientData@@UEAAJPEAX@Z"}
 {"/rva":172056,"/size":0,"/vaddr":6442623000,"@id":"?ShapingGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@PEB_WJPEAUSHAPING_BREAKINGPROP@@@Z"}
 {"/rva":624544,"/size":672,"/vaddr":6443075488,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1271664,"/size":0,"/vaddr":6443722608,"@id":"?digitScript@@3QBW4SCRIPT@@B"}
@@ -14,6 +14,6 @@
 {"/procedure_size":555,"/rva":15392,"/size":555,"/vaddr":6442466336,"@id":"UniversalEngineShaper::ApplyPositionalAlternatesFeatures"}
 {"/rva":346688,"/size":16,"/vaddr":6442797632,"@id":"ZwUserCompositionInputSinkLuidFromPoint"}
 {"/rva":335104,"/size":16,"/vaddr":6442786048,"@id":"ZwUserDefSetText"}
-{"/procedure_size":294,"/rva":722880,"/size":294,"/vaddr":6443173824,"@id":"ag_action_3_proc"}
+{"/procedure_size":294,"/rva":722944,"/size":294,"/vaddr":6443173888,"@id":"ag_action_3_proc"}
 {"/procedure_size":132,"/rva":73156,"/size":132,"/vaddr":6442524100,"@id":"vFreeMF"}
 {"/rva":832696,"/size":0,"/vaddr":6443283640,"@id":"api-ms-win-core-sysinfo-l1-2-1_NULL_THUNK_DATA"}

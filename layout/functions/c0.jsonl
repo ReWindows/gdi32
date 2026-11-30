@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":454568,"/size":164,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247584,"/size":653,"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60260,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814408,"/size":168,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814472,"/size":168,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62920,"/size":136,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339920,"/size":16,"@id":"D3DKMTConfigureSharedResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340544,"/size":16,"@id":"D3DKMTGetProcessSchedulingPriorityClass"}

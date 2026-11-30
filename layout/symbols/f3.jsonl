@@ -8,7 +8,7 @@
 {"/rva":344336,"/size":0,"/vaddr":6442795280,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
 {"/rva":346736,"/size":0,"/vaddr":6442797680,"@id":"NtUserCreateInputContext"}
 {"/rva":348640,"/size":0,"/vaddr":6442799584,"@id":"NtUserInjectDeviceInput"}
-{"/rva":639712,"/size":160,"/vaddr":6443090656,"@id":"ScriptCacheGetHeight"}
+{"/rva":639776,"/size":160,"/vaddr":6443090720,"@id":"ScriptCacheGetHeight"}
 {"/rva":132976,"/size":432,"/vaddr":6442583920,"@id":"SetDIBits"}
 {"/rva":338832,"/size":16,"/vaddr":6442789776,"@id":"ZwGdiAddFontResourceW"}
 {"/rva":336768,"/size":16,"/vaddr":6442787712,"@id":"ZwGdiGetRasterizerCaps"}

@@ -1,7 +1,7 @@
 {"/rva":300728,"/size":88,"/vaddr":6442751672,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
 {"/rva":578696,"/size":152,"/vaddr":6443029640,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
 {"/rva":611696,"/size":144,"/vaddr":6443062640,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":823172,"/size":172,"/vaddr":6443274116,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/rva":823236,"/size":172,"/vaddr":6443274180,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":340480,"/size":0,"/vaddr":6442791424,"@id":"D3DKMTGetMultisampleMethodList"}
 {"/rva":341424,"/size":0,"/vaddr":6442792368,"@id":"D3DKMTReclaimAllocations2"}
 {"/rva":607044,"/size":204,"/vaddr":6443057988,"@id":"MF_SetPixelV"}

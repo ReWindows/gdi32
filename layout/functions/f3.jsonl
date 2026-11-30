@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":623920,"/size":624,"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346736,"/size":16,"@id":"NtUserCreateInputContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348640,"/size":16,"@id":"NtUserInjectDeviceInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639712,"/size":160,"@id":"ScriptCacheGetHeight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639776,"/size":160,"@id":"ScriptCacheGetHeight"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132976,"/size":432,"@id":"SetDIBits"}

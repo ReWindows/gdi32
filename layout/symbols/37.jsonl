@@ -1,7 +1,7 @@
-{"/rva":745396,"/size":64,"/vaddr":6443196340,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":745460,"/size":64,"/vaddr":6443196404,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":878816,"/size":0,"/vaddr":6443329760,"@id":"?CommonEngine@@3QBUCOMMON_CALLOUT@@B"}
-{"/rva":810112,"/size":432,"/vaddr":6443261056,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
-{"/rva":810776,"/size":72,"/vaddr":6443261720,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
+{"/rva":810176,"/size":432,"/vaddr":6443261120,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
+{"/rva":810840,"/size":72,"/vaddr":6443261784,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
 {"/rva":23480,"/size":0,"/vaddr":6442474424,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
 {"/rva":261312,"/size":0,"/vaddr":6442712256,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":245920,"/size":0,"/vaddr":6442696864,"@id":"?ShapingGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WJPEAGPEAUSHAPING_CHARPROP@@J6PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
@@ -24,6 +24,6 @@
 {"/rva":337456,"/size":16,"/vaddr":6442788400,"@id":"ZwGdiGetSystemPaletteUse"}
 {"/rva":333392,"/size":16,"/vaddr":6442784336,"@id":"ZwUserRedrawWindow"}
 {"/rva":350832,"/size":16,"/vaddr":6442801776,"@id":"ZwUserUpdateDefaultDesktopThumbnail"}
-{"/rva":1446068,"/size":0,"/vaddr":6443897012,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}
+{"/rva":1446084,"/size":0,"/vaddr":6443897028,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}
 {"/rva":832688,"/size":0,"/vaddr":6443283632,"@id":"__imp_GetSystemTimeAsFileTime"}
 {"/rva":832432,"/size":0,"/vaddr":6443283376,"@id":"__imp_RegQueryInfoKeyW"}

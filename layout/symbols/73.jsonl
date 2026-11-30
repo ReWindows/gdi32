@@ -15,5 +15,5 @@
 {"/rva":350032,"/size":16,"/vaddr":6442800976,"@id":"ZwUserSetGestureConfig"}
 {"/rva":333072,"/size":16,"/vaddr":6442784016,"@id":"ZwUserSetSensorPresence"}
 {"/rva":350800,"/size":16,"/vaddr":6442801744,"@id":"ZwUserUnregisterSessionPort"}
-{"/rva":1446428,"/size":0,"/vaddr":6443897372,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
+{"/rva":1446444,"/size":0,"/vaddr":6443897388,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
 {"/rva":873640,"/size":0,"/vaddr":6443324584,"@id":"gszDisplayDevice"}

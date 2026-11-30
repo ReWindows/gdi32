@@ -1,11 +1,11 @@
 {"/rva":578576,"/size":0,"/vaddr":6443029520,"@id":"#ordinal1006"}
 {"/rva":874344,"/size":0,"/vaddr":6443325288,"@id":"??_C@_0M@JHNENLFF@SeekPrinter?$AA@"}
-{"/rva":706804,"/size":164,"/vaddr":6443157748,"@id":"?AllocIndex2LigMap@@YAJPEAU_INDEX2LIGINFO@@PEAULigatureSubst@@@Z"}
+{"/rva":706868,"/size":164,"/vaddr":6443157812,"@id":"?AllocIndex2LigMap@@YAJPEAU_INDEX2LIGINFO@@PEAULigatureSubst@@@Z"}
 {"/rva":220768,"/size":28,"/vaddr":6442671712,"@id":"?LookupsInCache@otlCacheManager@@QEAAGXZ"}
-{"/rva":636116,"/size":284,"/vaddr":6443087060,"@id":"?ResetPrinterW@PROXYPORT@@QEAAHPEAX0PEAU_PRINTER_DEFAULTSW@@@Z"}
+{"/rva":636180,"/size":284,"/vaddr":6443087124,"@id":"?ResetPrinterW@PROXYPORT@@QEAAHPEAX0PEAU_PRINTER_DEFAULTSW@@@Z"}
 {"/rva":285504,"/size":0,"/vaddr":6442736448,"@id":"?ScriptCPtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
-{"/rva":788328,"/size":868,"/vaddr":6443239272,"@id":"?ShapeArabicText@ShapingLibraryInternal@@YAJPEAKGPEBUSHAPING_PROPERTIES@@PEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/rva":721312,"/size":176,"/vaddr":6443172256,"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"}
+{"/rva":788392,"/size":868,"/vaddr":6443239336,"@id":"?ShapeArabicText@ShapingLibraryInternal@@YAJPEAKGPEBUSHAPING_PROPERTIES@@PEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/rva":721376,"/size":176,"/vaddr":6443172320,"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"}
 {"/rva":611904,"/size":96,"/vaddr":6443062848,"@id":"?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":331696,"/size":0,"/vaddr":6442782640,"@id":"?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":81400,"/size":104,"/vaddr":6442532344,"@id":"?getCoverageTable@otlAlternateSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
@@ -27,5 +27,5 @@
 {"/rva":346032,"/size":16,"/vaddr":6442796976,"@id":"ZwQueryCompositionSurfaceStatistics"}
 {"/rva":346832,"/size":16,"/vaddr":6442797776,"@id":"ZwUserDestroyDCompositionHwndTarget"}
 {"/rva":336656,"/size":16,"/vaddr":6442787600,"@id":"ZwUserSetActiveWindow"}
-{"/rva":1446088,"/size":0,"/vaddr":6443897032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":1446104,"/size":0,"/vaddr":6443897048,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":832296,"/size":0,"/vaddr":6443283240,"@id":"__imp_SearchPathW"}

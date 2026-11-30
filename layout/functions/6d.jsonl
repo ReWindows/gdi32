@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":287552,"/size":288,"@id":"GdiGradientFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515152,"/size":112,"@id":"GetDCPenColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295216,"/size":192,"@id":"GetEnhMetaFileHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741728,"/size":256,"@id":"LpkUseGDIWidthCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741792,"/size":256,"@id":"LpkUseGDIWidthCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596972,"/size":304,"@id":"MF_CreateColorSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601068,"/size":184,"@id":"MF_GdiCommentBeginGroupEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350384,"/size":16,"@id":"NtUserSetThreadLayoutHandles"}

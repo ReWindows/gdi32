@@ -1,9 +1,9 @@
 {"/rva":874232,"/size":0,"/vaddr":6443325176,"@id":"??_C@_0BD@EBANGBLJ@GetSpoolFileHandle?$AA@"}
 {"/rva":877208,"/size":0,"/vaddr":6443328152,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":662880,"/size":156,"/vaddr":6443113824,"@id":"?GetDefaultGlyphs@ClientData@@UEAAJPEBVotlList@@PEAV2@@Z"}
+{"/rva":662944,"/size":156,"/vaddr":6443113888,"@id":"?GetDefaultGlyphs@ClientData@@UEAAJPEBVotlList@@PEAV2@@Z"}
 {"/rva":59844,"/size":0,"/vaddr":6442510788,"@id":"?InitReverseCmap@@YAJPEAUFACE_CACHE@@PEAUHangulFontProperties@@@Z"}
-{"/rva":663752,"/size":548,"/vaddr":6443114696,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
-{"/rva":823852,"/size":68,"/vaddr":6443274796,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
+{"/rva":663816,"/size":548,"/vaddr":6443114760,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
+{"/rva":823916,"/size":68,"/vaddr":6443274860,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
 {"/rva":612384,"/size":64,"/vaddr":6443063328,"@id":"?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1459760,"/size":0,"/vaddr":6443910704,"@id":"?ghHeap@@3PEAXEA"}
 {"/rva":1459744,"/size":0,"/vaddr":6443910688,"@id":"?guLockCreated@@3IA"}
@@ -19,7 +19,7 @@
 {"/rva":344304,"/size":0,"/vaddr":6442795248,"@id":"NtGdiGetMiterLimit"}
 {"/rva":334032,"/size":0,"/vaddr":6442784976,"@id":"NtGdiSaveDC"}
 {"/rva":348368,"/size":0,"/vaddr":6442799312,"@id":"NtUserGetWindowMinimizeRect"}
-{"/rva":642768,"/size":192,"/vaddr":6443093712,"@id":"ScriptLayout"}
+{"/rva":642832,"/size":192,"/vaddr":6443093776,"@id":"ScriptLayout"}
 {"/rva":338544,"/size":16,"/vaddr":6442789488,"@id":"ZwDCompositionSetVisualInputSink"}
 {"/rva":338848,"/size":16,"/vaddr":6442789792,"@id":"ZwGdiAddRemoteFontToDC"}
 {"/rva":337312,"/size":16,"/vaddr":6442788256,"@id":"ZwGdiBeginPath"}
@@ -29,5 +29,5 @@
 {"/rva":346736,"/size":16,"/vaddr":6442797680,"@id":"ZwUserCreateInputContext"}
 {"/rva":831904,"/size":0,"/vaddr":6443282848,"@id":"__imp_CloseHandle"}
 {"/rva":832704,"/size":0,"/vaddr":6443283648,"@id":"__imp_GetSidSubAuthority"}
-{"/procedure_size":248,"/rva":722624,"/size":248,"/vaddr":6443173568,"@id":"ag_action_3_er_proc"}
+{"/procedure_size":248,"/rva":722688,"/size":248,"/vaddr":6443173632,"@id":"ag_action_3_er_proc"}
 {"/rva":1454968,"/size":0,"/vaddr":6443905912,"@id":"fpQueryRemoteFonts"}

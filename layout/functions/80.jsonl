@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":324508,"/size":100,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621904,"/size":240,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517104,"/size":424,"@id":"CheckAndGetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638240,"/size":112,"@id":"FindDriverForCookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638304,"/size":112,"@id":"FindDriverForCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345744,"/size":16,"@id":"NtGdiWidenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348480,"/size":16,"@id":"NtUserHungWindowFromGhostWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348688,"/size":16,"@id":"NtUserInjectMouseInput"}

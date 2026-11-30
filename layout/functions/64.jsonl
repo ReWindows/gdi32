@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":333952,"/size":16,"@id":"NtUserDispatchMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334176,"/size":16,"@id":"NtUserGetAsyncKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275940,"/size":116,"@id":"SetEnhMetaFileBitsAlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743472,"/size":240,"@id":"ftsWordBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743536,"/size":240,"@id":"ftsWordBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558504,"/size":188,"@id":"pufihAddUFIEntry"}
