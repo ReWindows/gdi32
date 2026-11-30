@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21424,"/size":112,"@id":"SetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45378,"/size":18,"@id":"__imp_load_CreateFontA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31196,"/size":20,"@id":"__imp_load_GetEnhMetaFileHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36556,"/size":20,"@id":"__imp_load_NtGdiDdSetOverlayPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44256,"/size":12,"@id":"bInitSystemAndFontsDirectoriesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20176,"/size":272,"@id":"SetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62045,"/size":18,"@id":"__imp_load_GetEnhMetaFileHeader"}
