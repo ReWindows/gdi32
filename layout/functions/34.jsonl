@@ -1,11 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11904,"/size":160,"@id":"BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48672,"/size":16,"@id":"LineToImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55728,"/size":16,"@id":"NtGdiGetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58560,"/size":16,"@id":"NtGdiSetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31840,"/size":32,"@id":"__imp_load_AddFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22960,"/size":32,"@id":"__imp_load_CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39040,"/size":32,"@id":"__imp_load_EngGetPrinterDataFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20640,"/size":32,"@id":"__imp_load_GetCurrentObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46768,"/size":32,"@id":"__imp_load_GetFontLanguageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35728,"/size":32,"@id":"__imp_load_NtGdiDdGetDxHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36400,"/size":32,"@id":"__imp_load_NtGdiDdRenderMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7328,"/size":160,"@id":"BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35328,"/size":16,"@id":"CombineRgn#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27424,"/size":16,"@id":"GetMapMode#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27104,"/size":32,"@id":"__imp_load_CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25360,"/size":32,"@id":"__imp_load_GetCurrentObject"}

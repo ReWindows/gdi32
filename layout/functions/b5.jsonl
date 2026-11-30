@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29504,"/size":16,"@id":"D3DKMTOpenAdapterFromDeviceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53424,"/size":16,"@id":"NtGdiGetBitmapDimension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60384,"/size":16,"@id":"NtGdiUpdateColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24992,"/size":16,"@id":"SetTextCharacterExtra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20368,"/size":32,"@id":"__imp_load_GetObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50752,"/size":32,"@id":"__imp_load_NtGdiCreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":32,"@id":"__imp_load_NtGdiEngCreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53440,"/size":32,"@id":"__imp_load_NtGdiGetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58096,"/size":32,"@id":"__imp_load_NtGdiSaveDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26896,"/size":16,"@id":"CreateCompatibleBitmap#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31520,"/size":16,"@id":"ExtTextOutA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":16,"@id":"GetOutlineTextMetricsW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31616,"/size":16,"@id":"GetTextFaceA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17536,"/size":80,"@id":"SetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26128,"/size":32,"@id":"__imp_load_GetObjectW"}

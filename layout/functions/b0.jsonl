@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28960,"/size":16,"@id":"D3DKMTEvict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51264,"/size":16,"@id":"NtGdiDoPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58704,"/size":16,"@id":"NtGdiSetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59520,"/size":16,"@id":"NtGdiSetSizeDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35600,"/size":16,"@id":"CreateRoundRectRgn#1"}

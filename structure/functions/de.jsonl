@@ -1,9 +1,3 @@
-{"@id":"CLIPOBJ_ppoGetPath","symbol_ids":["CLIPOBJ_ppoGetPath","NtGdiCLIPOBJ_ppoGetPath"]}
-{"@id":"EngQueryEMFInfo","symbol_ids":["EngQueryEMFInfo"]}
-{"@id":"GetEnhMetaFileW","symbol_ids":["GetEnhMetaFileW"]}
-{"@id":"GetFontData","symbol_ids":["GetFontData"]}
-{"@id":"NtGdiAnyLinkedFonts","symbol_ids":["NtGdiAnyLinkedFonts"]}
-{"@id":"__imp_load_CreateColorSpaceW","symbol_ids":["__imp_load_CreateColorSpaceW"]}
-{"@id":"__imp_load_GdiFixUpHandle","symbol_ids":["__imp_load_GdiFixUpHandle"]}
-{"@id":"__imp_load_GetDCPenColor","symbol_ids":["__imp_load_GetDCPenColor"]}
-{"@id":"__imp_load_NtGdiGetTextExtentExW","symbol_ids":["__imp_load_NtGdiGetTextExtentExW"]}
+{"@id":"GetEnhMetaFileW","symbol_ids":["GetEnhMetaFileW","GetEnhMetaFileW_Forwarder"]}
+{"@id":"GetFontData","symbol_ids":["GetFontData","GetFontData_Forwarder"]}
+{"@id":"GetGlyphOutlineW#1","symbol_ids":["GetGlyphOutlineW"]}

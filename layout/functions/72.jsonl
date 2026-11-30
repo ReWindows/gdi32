@@ -1,13 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69072,"/size":160,"@id":"Arc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69984,"/size":64,"@id":"CreateFontIndirectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28288,"/size":16,"@id":"D3DKMTAbandonSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29072,"/size":16,"@id":"D3DKMTGetDWMVerticalBlankEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29440,"/size":16,"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36192,"/size":16,"@id":"DdEntry40"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43296,"/size":16,"@id":"GdiFixUpHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55488,"/size":16,"@id":"NtGdiGetSystemPaletteUse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61200,"/size":16,"@id":"PolyTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46384,"/size":32,"@id":"__imp_load_GetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47152,"/size":32,"@id":"__imp_load_GetICMProfileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40000,"/size":32,"@id":"__imp_load_NtGdiEngUnlockSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61264,"/size":32,"@id":"__imp_load_PtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34240,"/size":16,"@id":"CreateBitmapFromDxSurface2#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13568,"/size":64,"@id":"CreateFontIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25968,"/size":16,"@id":"GetLayout#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34352,"/size":32,"@id":"__imp_load_ExtEscape"}

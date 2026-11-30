@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35376,"/size":16,"@id":"DdEntry25"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42672,"/size":16,"@id":"GdiEntry11"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10320,"/size":272,"@id":"GetRgnBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57984,"/size":16,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60528,"/size":16,"@id":"NtGdiXFORMOBJ_bApplyXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18928,"/size":64,"@id":"RealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":32,"@id":"__imp_load_GetTextAlign"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49072,"/size":32,"@id":"__imp_load_NtGdiAddFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36544,"/size":32,"@id":"__imp_load_NtGdiDdSetExclusiveMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38752,"/size":32,"@id":"__imp_load_NtGdiEngEraseSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62752,"/size":32,"@id":"__imp_load_SetMapperFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21344,"/size":80,"@id":"GetRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6784,"/size":64,"@id":"RealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30624,"/size":32,"@id":"__imp_load_GetTextAlign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36000,"/size":32,"@id":"__imp_load_PtInRegion"}

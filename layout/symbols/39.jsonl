@@ -1,14 +1,1 @@
-{"/rva":34176,"/size":0,"/vaddr":6442485120,"@id":"DDCCIGetCapabilitiesStringLength"}
-{"/rva":27424,"/size":16,"/vaddr":6442478368,"@id":"DwmHLSurfCloseCompositorRef"}
-{"/rva":72320,"/size":80,"/vaddr":6442523264,"@id":"GetEnhMetaFileDescriptionAStub"}
-{"/rva":47376,"/size":16,"/vaddr":6442498320,"@id":"GetMetaFileW"}
-{"/rva":49728,"/size":16,"/vaddr":6442500672,"@id":"NtGdiCheckBitmapBits"}
-{"/rva":29152,"/size":16,"/vaddr":6442480096,"@id":"NtGdiDdDDIGetPresentHistory"}
-{"/rva":200088,"/size":0,"/vaddr":6442651032,"@id":"__imp_GetArcDirection"}
-{"/rva":79952,"/size":0,"/vaddr":6442530896,"@id":"__imp_MF_DeleteObject"}
-{"/rva":201560,"/size":0,"/vaddr":6442652504,"@id":"__imp_NtGdiGetEmbUFI"}
-{"/rva":201712,"/size":0,"/vaddr":6442652656,"@id":"__imp_NtGdiGetPerBandInfo"}
-{"/rva":202464,"/size":0,"/vaddr":6442653408,"@id":"__imp_NtGdiSetUMPDSandboxState"}
-{"/rva":80136,"/size":0,"/vaddr":6442531080,"@id":"__imp_SelectObjectImpl"}
-{"/rva":39568,"/size":32,"/vaddr":6442490512,"@id":"__imp_load_EngQueryLocalTime"}
-{"/rva":50560,"/size":32,"/vaddr":6442501504,"@id":"__imp_load_NtGdiCreateHatchBrushInternal"}
+{"/rva":11104,"/size":0,"/vaddr":6442462048,"@id":"Rectangle#1"}
