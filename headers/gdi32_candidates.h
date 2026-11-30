@@ -224,4 +224,5 @@
 #include "utilities/otlMkMkPosLookup.h"
 #include "utilities/otlReverseChainingLookup.h"
 #include "controls/otlScriptListTable.h"
+#include "utilities/otlTable.h"
 #include "utilities/otlTableCacheData.h"
