@@ -1,12 +1,5 @@
-{"/rva":59376,"/size":64,"/vaddr":6442510320,"@id":"CreateEllipticRgnIndirectStub"}
-{"/rva":46000,"/size":0,"/vaddr":6442496944,"@id":"DdEntry52"}
-{"/rva":153392,"/size":0,"/vaddr":6442604336,"@id":"Feature_Standalone_25_02_NonSec__private_reporting"}
-{"/rva":25776,"/size":32,"/vaddr":6442476720,"@id":"GdiSetLastError"}
-{"/rva":35024,"/size":0,"/vaddr":6442485968,"@id":"GetCOPPCompatibleOPMInformation"}
-{"/rva":40936,"/size":0,"/vaddr":6442491880,"@id":"IsCloseEnhMetaFilePresent"}
-{"/rva":139819,"/size":0,"/vaddr":6442590763,"@id":"ScriptStringGetLogicalWidths"}
-{"/rva":53776,"/size":12,"/vaddr":6442504720,"@id":"SetSystemPaletteUse"}
-{"/rva":33184,"/size":64,"/vaddr":6442484128,"@id":"StartPage"}
-{"/rva":163648,"/size":0,"/vaddr":6442614592,"@id":"__imp_UnloadNetworkFonts"}
-{"/rva":99528,"/size":0,"/vaddr":6442550472,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-6_NULL_THUNK_DATA_DLB"}
-{"/rva":164384,"/size":0,"/vaddr":6442615328,"@id":"ext-ms-win-gdi-wcs-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":81400,"/size":0,"/vaddr":6442532344,"@id":"??_C@_1CI@DLBIPCF@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAF?$AAo?$AAn?$AAt?$AAI?$AAn?$AAd?$AAi?$AAr@"}
+{"/rva":46064,"/size":272,"/vaddr":6442497008,"@id":"GetKerningPairsW_Forwarder"}
+{"/rva":11036,"/size":0,"/vaddr":6442461980,"@id":"IsCloseEnhMetaFilePresent"}
+{"/rva":66848,"/size":0,"/vaddr":6442517792,"@id":"SetDCPenColor_Stub"}
+{"/rva":66240,"/size":0,"/vaddr":6442517184,"@id":"StartPage"}

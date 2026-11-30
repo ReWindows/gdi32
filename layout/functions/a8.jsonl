@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47792,"/size":12,"@id":"GdiConvertAndCheckDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5712,"/size":304,"@id":"GdiReleaseDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52112,"/size":12,"@id":"GetPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46300,"/size":20,"@id":"__imp_load_DescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49884,"/size":20,"@id":"__imp_load_GdiLoadType1Fonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41296,"/size":18,"@id":"__imp_load_GetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53916,"/size":20,"@id":"__imp_load_StartFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11548,"/size":18,"@id":"__imp_load_GetMetaFileBitsEx"}
