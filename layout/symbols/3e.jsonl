@@ -1,5 +1,5 @@
 {"/rva":73688,"/size":0,"/vaddr":6442524632,"@id":"??_C@_1CO@FOKNBDCO@?$AAG?$AAe?$AAt?$AAF?$AAo?$AAn?$AAt?$AAR?$AAe?$AAa?$AAl?$AAi?$AAz?$AAa?$AAt?$AAi?$AAo?$AAn?$AAI?$AAn?$AAf?$AAo?$AA?$AA@"}
-{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsOffsetWindowOrgExPresent"}
+{"/rva":55644,"/size":0,"/vaddr":6442506588,"@id":"IsOffsetWindowOrgExPresent"}
 {"/rva":54080,"/size":78,"/vaddr":6442505024,"@id":"IsRectVisiblePresent"}
 {"/rva":110624,"/size":0,"/vaddr":6442561568,"@id":"__imp_CreateDCW"}
 {"/rva":112088,"/size":0,"/vaddr":6442563032,"@id":"__imp_DeleteObject"}

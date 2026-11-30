@@ -1,5 +1,5 @@
 {"/rva":38640,"/size":0,"/vaddr":6442489584,"@id":"GetProcessSessionFonts"}
-{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsLineToPresent"}
+{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsLineToPresent"}
 {"/rva":66280,"/size":0,"/vaddr":6442517224,"@id":"__imp_ResolveDelayLoadedAPI"}
 {"/rva":110768,"/size":0,"/vaddr":6442561712,"@id":"__imp_SelectPalette"}
 {"/rva":111168,"/size":0,"/vaddr":6442562112,"@id":"__imp_SetBkColor"}

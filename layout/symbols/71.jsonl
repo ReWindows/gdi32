@@ -1,5 +1,5 @@
 {"/rva":73016,"/size":0,"/vaddr":6442523960,"@id":"??_C@_1CC@DCFLHCOA@?$AAS?$AAe?$AAt?$AAD?$AAI?$AAB?$AAC?$AAo?$AAl?$AAo?$AAr?$AAT?$AAa?$AAb?$AAl?$AAe?$AA?$AA@"}
-{"/rva":57224,"/size":0,"/vaddr":6442508168,"@id":"IsGetFontUnicodeRangesPresent"}
+{"/rva":57144,"/size":0,"/vaddr":6442508088,"@id":"IsGetFontUnicodeRangesPresent"}
 {"/rva":42368,"/size":0,"/vaddr":6442493312,"@id":"PlayEnhMetaFile"}
 {"/rva":21664,"/size":256,"/vaddr":6442472608,"@id":"SetWorldTransform_Forwarder"}
 {"/rva":52656,"/size":32,"/vaddr":6442503600,"@id":"UnrealizeObject_Stub"}

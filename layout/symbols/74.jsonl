@@ -1,5 +1,5 @@
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetGlyphOutlineA_Stub"}
 {"/rva":59556,"/size":0,"/vaddr":6442510500,"@id":"IsBeginGdiRenderingPresent"}
-{"/rva":60564,"/size":0,"/vaddr":6442511508,"@id":"IsCreateRectRgnPresent"}
+{"/rva":60644,"/size":0,"/vaddr":6442511588,"@id":"IsCreateRectRgnPresent"}
 {"/procedure_size":34,"/rva":61558,"/size":34,"/vaddr":6442512502,"@id":"__DllMainCRTStartup$filt$2"}
 {"/rva":57118,"/size":12,"/vaddr":6442508062,"@id":"__imp_load_GetBkColor"}

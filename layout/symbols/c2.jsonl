@@ -1,6 +1,6 @@
 {"/rva":76448,"/size":0,"/vaddr":6442527392,"@id":"??_C@_1BE@DKHMMHPO@?$AAO?$AAf?$AAf?$AAs?$AAe?$AAt?$AAR?$AAg?$AAn?$AA?$AA@"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetCurrentPositionEx_Stub"}
-{"/rva":57224,"/size":0,"/vaddr":6442508168,"@id":"IsGetTextColorPresent"}
+{"/rva":57144,"/size":0,"/vaddr":6442508088,"@id":"IsGetTextColorPresent"}
 {"/rva":61204,"/size":0,"/vaddr":6442512148,"@id":"IsStartDocAPresent"}
 {"/rva":104696,"/size":0,"/vaddr":6442555640,"@id":"__hmod__ext_ms_win_gdi_clipping_l1_1_0_dll"}
 {"/rva":53636,"/size":60,"/vaddr":6442504580,"@id":"__raise_securityfailure"}

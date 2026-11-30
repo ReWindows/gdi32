@@ -1,4 +1,4 @@
-{"/rva":57224,"/size":0,"/vaddr":6442508168,"@id":"IsGetProcessSessionFontsPresent"}
+{"/rva":57144,"/size":0,"/vaddr":6442508088,"@id":"IsGetProcessSessionFontsPresent"}
 {"/rva":44576,"/size":240,"/vaddr":6442495520,"@id":"PathToRegion_Forwarder"}
 {"/rva":60939,"/size":12,"/vaddr":6442511883,"@id":"__imp_load_CreateRectRgn"}
 {"/rva":56373,"/size":133,"/vaddr":6442507317,"@id":"__imp_load_GetMapMode"}

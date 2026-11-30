@@ -1,7 +1,7 @@
 {"/rva":13328,"/size":0,"/vaddr":6442464272,"@id":"CreateCompatibleBitmap"}
 {"/rva":6160,"/size":0,"/vaddr":6442457104,"@id":"CreateDCA"}
 {"/rva":39632,"/size":240,"/vaddr":6442490576,"@id":"DeleteMetaFile_Forwarder"}
-{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsGdiGradientFillPresent"}
+{"/rva":55644,"/size":0,"/vaddr":6442506588,"@id":"IsGdiGradientFillPresent"}
 {"/rva":111584,"/size":0,"/vaddr":6442562528,"@id":"__imp_GetKerningPairsA"}
 {"/rva":53609,"/size":6,"/vaddr":6442504553,"@id":"_initterm_e"}
 {"/rva":66232,"/size":0,"/vaddr":6442517176,"@id":"api-ms-win-core-crt-l1-1-0_NULL_THUNK_DATA"}

@@ -2,7 +2,7 @@
 {"/rva":43360,"/size":256,"/vaddr":6442494304,"@id":"CreateEnhMetaFileW_Forwarder"}
 {"/rva":27696,"/size":240,"/vaddr":6442478640,"@id":"CreateFontIndirectW_Forwarder"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"Ellipse"}
-{"/rva":57144,"/size":0,"/vaddr":6442508088,"@id":"IsEnumFontFamiliesAPresent"}
-{"/rva":57144,"/size":0,"/vaddr":6442508088,"@id":"IsEnumFontFamiliesExAPresent"}
+{"/rva":57384,"/size":0,"/vaddr":6442508328,"@id":"IsEnumFontFamiliesAPresent"}
+{"/rva":57384,"/size":0,"/vaddr":6442508328,"@id":"IsEnumFontFamiliesExAPresent"}
 {"/rva":66512,"/size":0,"/vaddr":6442517456,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":93792,"/size":0,"/vaddr":6442544736,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-1_NULL_THUNK_DATA_DLB"}

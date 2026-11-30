@@ -1,4 +1,4 @@
 {"/rva":49136,"/size":272,"/vaddr":6442500080,"@id":"IntersectClipRect_Forwarder"}
-{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsSetMapModePresent"}
+{"/rva":55644,"/size":0,"/vaddr":6442506588,"@id":"IsSetMapModePresent"}
 {"/rva":110936,"/size":0,"/vaddr":6442561880,"@id":"__imp_CreateDIBSection"}
 {"/rva":58835,"/size":133,"/vaddr":6442509779,"@id":"__imp_load_GetMetaFileBitsEx"}

@@ -1,4 +1,4 @@
 {"/rva":74224,"/size":0,"/vaddr":6442525168,"@id":"??_C@_1BI@FLHFFGHH@?$AAE?$AAx?$AAt?$AAT?$AAe?$AAx?$AAt?$AAO?$AAu?$AAt?$AAA?$AA?$AA@"}
-{"/rva":55884,"/size":78,"/vaddr":6442506828,"@id":"IsSetWindowOrgExPresent"}
+{"/rva":55724,"/size":80,"/vaddr":6442506668,"@id":"IsSetWindowOrgExPresent"}
 {"/rva":21664,"/size":0,"/vaddr":6442472608,"@id":"SetWorldTransform"}
 {"/rva":111880,"/size":0,"/vaddr":6442562824,"@id":"__imp_CreateEnhMetaFileA"}

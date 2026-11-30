@@ -1,7 +1,7 @@
 {"/rva":8624,"/size":0,"/vaddr":6442459568,"@id":"GetPaletteEntries"}
 {"/rva":33232,"/size":0,"/vaddr":6442484176,"@id":"GetTextFaceA"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetViewportExtEx_Stub"}
-{"/rva":54980,"/size":0,"/vaddr":6442505924,"@id":"IsGetDCOrgExPresent"}
+{"/rva":55060,"/size":0,"/vaddr":6442506004,"@id":"IsGetDCOrgExPresent"}
 {"/rva":26464,"/size":0,"/vaddr":6442477408,"@id":"SetViewportOrgEx"}
 {"/rva":111112,"/size":0,"/vaddr":6442562056,"@id":"__imp_CreatePatternBrush"}
 {"/rva":112224,"/size":0,"/vaddr":6442563168,"@id":"__imp_RectInRegion"}

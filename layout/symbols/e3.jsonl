@@ -1,6 +1,6 @@
 {"/rva":73624,"/size":0,"/vaddr":6442524568,"@id":"??_C@_1CA@MNNEDEGC@?$AAG?$AAe?$AAt?$AAF?$AAo?$AAn?$AAt?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?$AA@"}
 {"/rva":76944,"/size":0,"/vaddr":6442527888,"@id":"??_C@_1FC@NKFEMAHM@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsCreateCompatibleBitmapPresent"}
+{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsCreateCompatibleBitmapPresent"}
 {"/rva":57304,"/size":0,"/vaddr":6442508248,"@id":"IsGetCharABCWidthsWPresent"}
 {"/rva":22208,"/size":256,"/vaddr":6442473152,"@id":"MoveToEx_Forwarder"}
 {"/rva":86940,"/size":0,"/vaddr":6442537884,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_2_dll"}

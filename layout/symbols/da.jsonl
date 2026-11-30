@@ -1,5 +1,5 @@
 {"/rva":33712,"/size":0,"/vaddr":6442484656,"@id":"GetKerningPairsA"}
-{"/rva":58464,"/size":0,"/vaddr":6442509408,"@id":"IsCreateEnhMetaFileAPresent"}
+{"/rva":58544,"/size":0,"/vaddr":6442509488,"@id":"IsCreateEnhMetaFileAPresent"}
 {"/rva":51440,"/size":240,"/vaddr":6442502384,"@id":"StartDocA_Forwarder"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"StrokePath_Stub"}
 {"/rva":99772,"/size":0,"/vaddr":6442550716,"@id":"__NULL_IMPORT_DESCRIPTOR"}

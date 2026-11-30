@@ -2,7 +2,7 @@
 {"/rva":13568,"/size":0,"/vaddr":6442464512,"@id":"CreatePen"}
 {"/rva":24544,"/size":272,"/vaddr":6442475488,"@id":"GdiGradientFill_Forwarder"}
 {"/rva":16016,"/size":0,"/vaddr":6442466960,"@id":"GetViewportOrgEx"}
-{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsGetMapModePresent"}
+{"/rva":55644,"/size":0,"/vaddr":6442506588,"@id":"IsGetMapModePresent"}
 {"/rva":42624,"/size":256,"/vaddr":6442493568,"@id":"PlayMetaFile_Forwarder"}
 {"/rva":104840,"/size":0,"/vaddr":6442555784,"@id":"__hmod__ext_ms_win_gdi_font_l1_1_1_dll"}
 {"/rva":110888,"/size":0,"/vaddr":6442561832,"@id":"__imp_GetDIBits"}

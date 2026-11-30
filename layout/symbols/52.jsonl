@@ -1,6 +1,6 @@
 {"/rva":69440,"/size":0,"/vaddr":6442520384,"@id":"??_C@_1EK@OKIGLHIA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAe?$AAv?$AAc?$AAa?$AAp?$AAs?$AA?9?$AAl?$AA1@"}
 {"/rva":58624,"/size":0,"/vaddr":6442509568,"@id":"IsDeleteMetaFilePresent"}
-{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsGetViewportOrgExPresent"}
+{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsGetViewportOrgExPresent"}
 {"/rva":19648,"/size":0,"/vaddr":6442470592,"@id":"SetPixel"}
 {"/rva":32400,"/size":256,"/vaddr":6442483344,"@id":"SetTextAlign_Forwarder"}
 {"/rva":99492,"/size":0,"/vaddr":6442550436,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}

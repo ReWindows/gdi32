@@ -1,6 +1,6 @@
 {"/rva":75664,"/size":0,"/vaddr":6442526608,"@id":"??_C@_1BK@OCJBMOFJ@?$AAP?$AAa?$AAt?$AAh?$AAT?$AAo?$AAR?$AAe?$AAg?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":28992,"/size":0,"/vaddr":6442479936,"@id":"GetCharWidthW"}
 {"/rva":33472,"/size":0,"/vaddr":6442484416,"@id":"GetTextFaceW"}
-{"/rva":60564,"/size":0,"/vaddr":6442511508,"@id":"IsSelectClipRgnPresent"}
+{"/rva":60644,"/size":0,"/vaddr":6442511588,"@id":"IsSelectClipRgnPresent"}
 {"/rva":99752,"/size":0,"/vaddr":6442550696,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":56842,"/size":12,"/vaddr":6442507786,"@id":"__imp_load_SetWindowExtEx"}

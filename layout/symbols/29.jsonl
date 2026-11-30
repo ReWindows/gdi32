@@ -1,5 +1,5 @@
 {"/rva":42128,"/size":240,"/vaddr":6442493072,"@id":"CreateMetaFileW_Forwarder"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetCharacterPlacementW"}
-{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsBitBltPresent"}
+{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsBitBltPresent"}
 {"/rva":57304,"/size":0,"/vaddr":6442508248,"@id":"IsGetKerningPairsAPresent"}
 {"/rva":87100,"/size":0,"/vaddr":6442538044,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_path_l1_1_0_dll"}

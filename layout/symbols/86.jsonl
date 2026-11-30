@@ -1,6 +1,6 @@
 {"/rva":71520,"/size":0,"/vaddr":6442522464,"@id":"??_C@_1CG@POFLPKDA@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAP?$AAa?$AAt?$AAt?$AAe?$AAr?$AAn?$AAB?$AAr?$AAu?$AAs?$AAh?$AA?$AA@"}
 {"/rva":14992,"/size":0,"/vaddr":6442465936,"@id":"GetDIBits"}
-{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsRectanglePresent"}
+{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsRectanglePresent"}
 {"/rva":104720,"/size":0,"/vaddr":6442555664,"@id":"__hmod__ext_ms_win_gdi_dc_create_l1_1_2_dll"}
 {"/rva":66328,"/size":0,"/vaddr":6442517272,"@id":"__imp_HeapFree"}
 {"/rva":112128,"/size":0,"/vaddr":6442563072,"@id":"__imp_SelectClipRgn"}

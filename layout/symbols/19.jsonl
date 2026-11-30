@@ -1,8 +1,8 @@
 {"/rva":43856,"/size":0,"/vaddr":6442494800,"@id":"CloseFigure"}
 {"/rva":6416,"/size":256,"/vaddr":6442457360,"@id":"GetCurrentObject_Forwarder"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetEnhMetaFileA_Stub"}
-{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsCreatePatternBrushPresent"}
-{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsSetBrushOrgExPresent"}
+{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsCreatePatternBrushPresent"}
+{"/rva":55644,"/size":0,"/vaddr":6442506588,"@id":"IsSetBrushOrgExPresent"}
 {"/rva":23232,"/size":256,"/vaddr":6442474176,"@id":"SetWindowExtEx_Forwarder"}
 {"/rva":67576,"/size":0,"/vaddr":6442518520,"@id":"__guard_iat_table"}
 {"/rva":104736,"/size":0,"/vaddr":6442555680,"@id":"__hmod__ext_ms_win_gdi_dc_create_l1_1_1_dll"}

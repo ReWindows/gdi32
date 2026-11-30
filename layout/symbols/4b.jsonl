@@ -2,5 +2,5 @@
 {"/rva":47888,"/size":0,"/vaddr":6442498832,"@id":"FillRgn"}
 {"/rva":25184,"/size":256,"/vaddr":6442476128,"@id":"GetBrushOrgEx_Forwarder"}
 {"/rva":16016,"/size":256,"/vaddr":6442466960,"@id":"GetViewportOrgEx_Forwarder"}
-{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsSetWindowExtExPresent"}
+{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsSetWindowExtExPresent"}
 {"/rva":57921,"/size":12,"/vaddr":6442508865,"@id":"__imp_load_CreateFontIndirectW"}

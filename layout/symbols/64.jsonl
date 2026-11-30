@@ -1,4 +1,4 @@
-{"/rva":58464,"/size":0,"/vaddr":6442509408,"@id":"IsCreateMetaFileWPresent"}
+{"/rva":58544,"/size":0,"/vaddr":6442509488,"@id":"IsCreateMetaFileWPresent"}
 {"/rva":51200,"/size":240,"/vaddr":6442502144,"@id":"StartDocW_Forwarder"}
 {"/rva":59113,"/size":12,"/vaddr":6442510057,"@id":"__imp_load_PlayMetaFile"}
 {"/rva":69392,"/size":0,"/vaddr":6442520336,"@id":"__sz_ext_ms_win_gdi_render_l1_1_0_dll"}

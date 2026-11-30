@@ -2,7 +2,7 @@
 {"/rva":70584,"/size":0,"/vaddr":6442521528,"@id":"??_C@_1BO@KJKGNPJO@?$AAG?$AAe?$AAt?$AAS?$AAt?$AAo?$AAc?$AAk?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AA?$AA@"}
 {"/rva":69872,"/size":0,"/vaddr":6442520816,"@id":"??_C@_1EC@CFNBFEHK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAr?$AAg?$AAn?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA0@"}
 {"/rva":46656,"/size":240,"/vaddr":6442497600,"@id":"CreateRectRgnIndirect_Forwarder"}
-{"/rva":55644,"/size":0,"/vaddr":6442506588,"@id":"IsSetPixelFormatPresent"}
+{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsSetPixelFormatPresent"}
 {"/rva":111384,"/size":0,"/vaddr":6442562328,"@id":"__imp_GetTextMetricsW"}
 {"/rva":60903,"/size":12,"/vaddr":6442511847,"@id":"__imp_load_RectInRegion"}
 {"/rva":87672,"/size":0,"/vaddr":6442538616,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLN"}

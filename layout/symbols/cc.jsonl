@@ -1,7 +1,7 @@
 {"/rva":75296,"/size":0,"/vaddr":6442526240,"@id":"??_C@_1CA@HNCCONJC@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAW?$AA?$AA@"}
 {"/rva":5408,"/size":256,"/vaddr":6442456352,"@id":"CreateDCW_Forwarder"}
 {"/rva":44336,"/size":0,"/vaddr":6442495280,"@id":"FillPath"}
-{"/rva":57384,"/size":78,"/vaddr":6442508328,"@id":"IsGetTextExtentExPointIPresent"}
+{"/rva":57224,"/size":80,"/vaddr":6442508168,"@id":"IsGetTextExtentExPointIPresent"}
 {"/rva":49408,"/size":0,"/vaddr":6442500352,"@id":"SelectClipRgn"}
 {"/rva":111016,"/size":0,"/vaddr":6442561960,"@id":"__imp_GetBitmapBits"}
 {"/rva":56626,"/size":12,"/vaddr":6442507570,"@id":"__imp_load_SetViewportOrgEx"}

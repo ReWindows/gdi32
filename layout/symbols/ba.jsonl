@@ -1,6 +1,6 @@
-{"/rva":57144,"/size":0,"/vaddr":6442508088,"@id":"IsCreateFontIndirectAPresent"}
-{"/rva":54980,"/size":0,"/vaddr":6442505924,"@id":"IsGetCurrentObjectPresent"}
-{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsPatBltPresent"}
+{"/rva":57384,"/size":0,"/vaddr":6442508328,"@id":"IsCreateFontIndirectAPresent"}
+{"/rva":55060,"/size":0,"/vaddr":6442506004,"@id":"IsGetCurrentObjectPresent"}
+{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsPatBltPresent"}
 {"/rva":19648,"/size":256,"/vaddr":6442470592,"@id":"SetPixel_Forwarder"}
 {"/rva":110600,"/size":0,"/vaddr":6442561544,"@id":"__imp_GetClipRgn"}
 {"/rva":111736,"/size":0,"/vaddr":6442562680,"@id":"__imp_GetTextExtentExPointI"}

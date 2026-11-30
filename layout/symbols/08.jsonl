@@ -1,6 +1,6 @@
 {"/rva":72976,"/size":0,"/vaddr":6442523920,"@id":"??_C@_1CC@IFOECPJL@?$AAG?$AAe?$AAt?$AAD?$AAI?$AAB?$AAC?$AAo?$AAl?$AAo?$AAr?$AAT?$AAa?$AAb?$AAl?$AAe?$AA?$AA@"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"CreateBrushIndirect"}
 {"/rva":60352,"/size":78,"/vaddr":6442511296,"@id":"IsDeleteObjectPresent"}
-{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsGdiFlushPresent"}
+{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsGdiFlushPresent"}
 {"/rva":59634,"/size":133,"/vaddr":6442510578,"@id":"__imp_load_EndGdiRendering"}
 {"/rva":68880,"/size":0,"/vaddr":6442519824,"@id":"__sz_ext_ms_win_gdi_font_l1_1_3_dll"}

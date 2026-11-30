@@ -1,5 +1,5 @@
-{"/rva":54980,"/size":0,"/vaddr":6442505924,"@id":"IsGetStockObjectPresent"}
-{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsSetDIBitsPresent"}
+{"/rva":55060,"/size":0,"/vaddr":6442506004,"@id":"IsGetStockObjectPresent"}
+{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsSetDIBitsPresent"}
 {"/rva":87068,"/size":0,"/vaddr":6442538012,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_metafile_l1_1_1_dll"}
 {"/rva":57945,"/size":12,"/vaddr":6442508889,"@id":"__imp_load_GetGlyphOutlineW"}
 {"/rva":57969,"/size":12,"/vaddr":6442508913,"@id":"__imp_load_GetTextColor"}

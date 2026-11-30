@@ -1,5 +1,5 @@
 {"/rva":76776,"/size":0,"/vaddr":6442527720,"@id":"??_C@_1DA@EHGFAJCF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAp?$AAr?$AAi?$AAn?$AAt?$AA?9?$AAl?$AA1?$AA?$AA@"}
-{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsGetBkModePresent"}
-{"/rva":54980,"/size":0,"/vaddr":6442505924,"@id":"IsGetObjectAPresent"}
+{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsGetBkModePresent"}
+{"/rva":55060,"/size":0,"/vaddr":6442506004,"@id":"IsGetObjectAPresent"}
 {"/rva":7152,"/size":240,"/vaddr":6442458096,"@id":"SaveDC_Forwarder"}
 {"/rva":111960,"/size":0,"/vaddr":6442562904,"@id":"__imp_BeginPath"}

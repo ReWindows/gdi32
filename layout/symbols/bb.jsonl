@@ -1,5 +1,5 @@
 {"/rva":14272,"/size":0,"/vaddr":6442465216,"@id":"GetBkColor"}
 {"/rva":40128,"/size":240,"/vaddr":6442491072,"@id":"GetEnhMetaFileHeader_Forwarder"}
-{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsGetDIBColorTablePresent"}
-{"/rva":55060,"/size":78,"/vaddr":6442506004,"@id":"IsSelectClipPathPresent"}
+{"/rva":55644,"/size":0,"/vaddr":6442506588,"@id":"IsGetDIBColorTablePresent"}
+{"/rva":54980,"/size":80,"/vaddr":6442505924,"@id":"IsSelectClipPathPresent"}
 {"/rva":111104,"/size":0,"/vaddr":6442562048,"@id":"__imp_GetPixel"}
