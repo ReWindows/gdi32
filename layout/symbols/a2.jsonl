@@ -1,11 +1,3 @@
-{"/rva":124906,"/size":0,"/vaddr":6442575850,"@id":"D3DKMTShareObjects"}
-{"/rva":48704,"/size":12,"/vaddr":6442499648,"@id":"GdiEntry14"}
-{"/rva":23728,"/size":96,"/vaddr":6442474672,"@id":"SetBitmapBitsStub"}
-{"/rva":26368,"/size":64,"/vaddr":6442477312,"@id":"UnrealizeObjectStub"}
-{"/rva":78056,"/size":0,"/vaddr":6442529000,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_1_dll"}
-{"/rva":157888,"/size":0,"/vaddr":6442608832,"@id":"__imp_EngUnicodeToMultiByteN"}
-{"/rva":158008,"/size":0,"/vaddr":6442608952,"@id":"__imp_GdiAddGlsBounds"}
-{"/rva":156416,"/size":0,"/vaddr":6442607360,"@id":"__imp_GetOutlineTextMetricsW"}
-{"/rva":159520,"/size":0,"/vaddr":6442610464,"@id":"__imp_SetVirtualResolution"}
-{"/rva":48588,"/size":20,"/vaddr":6442499532,"@id":"__imp_load_GdiEntry1"}
-{"/rva":82952,"/size":0,"/vaddr":6442533896,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-6_NULL_THUNK_DATA_DLN"}
+{"/rva":9440,"/size":0,"/vaddr":6442460384,"@id":"IsAddFontMemResourceExPresent"}
+{"/rva":95568,"/size":0,"/vaddr":6442546512,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_1_dll"}
+{"/rva":119680,"/size":0,"/vaddr":6442570624,"@id":"__imp_GetOutlineTextMetricsW"}
