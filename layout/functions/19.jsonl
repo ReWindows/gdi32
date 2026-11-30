@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":43856,"/size":240,"@id":"CloseFigure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58222,"/size":12,"@id":"__imp_load_GetCharWidth32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20032,"/size":64,"@id":"CloseFigure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30928,"/size":16,"@id":"D3DKMTPresentRedirected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31408,"/size":16,"@id":"D3DKMTSetDodIndirectSwapchain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36448,"/size":12,"@id":"EngAcquireSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40416,"/size":12,"@id":"GdiGetPageHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25237,"/size":27,"@id":"__imp_load_GetCharWidth32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37708,"/size":20,"@id":"__imp_load_NtGdiEngStrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46654,"/size":18,"@id":"__imp_load_SelectClipPathImpl"}

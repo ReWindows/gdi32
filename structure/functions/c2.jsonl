@@ -1,1 +1,8 @@
-{"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}
+{"@id":"BRUSHOBJ_pvGetRbrush","symbol_ids":["BRUSHOBJ_pvGetRbrush","NtGdiBRUSHOBJ_pvGetRbrush"]}
+{"@id":"D3DKMTSubmitCommandToHwQueue","symbol_ids":["D3DKMTSubmitCommandToHwQueue","NtGdiDdDDISubmitCommandToHwQueue"]}
+{"@id":"EngGetCurrentCodePage","symbol_ids":["EngGetCurrentCodePage"]}
+{"@id":"GdiEntry8","symbol_ids":["GdiEntry8"]}
+{"@id":"GetFontAssocStatus","symbol_ids":["GetFontAssocStatus"]}
+{"@id":"IsStartDocAPresent","symbol_ids":["IsStartDocAPresent"]}
+{"@id":"__imp_load_NtGdiDestroyPhysicalMonitor","symbol_ids":["__imp_load_NtGdiDestroyPhysicalMonitor"]}
+{"@id":"__imp_load_NtGdiPATHOBJ_bEnum","symbol_ids":["__imp_load_NtGdiPATHOBJ_bEnum"]}

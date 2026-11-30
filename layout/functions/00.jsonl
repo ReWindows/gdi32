@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20144,"/size":400,"@id":"StretchDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4256,"/size":128,"@id":"_TlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56818,"/size":12,"@id":"__imp_load_CreateDIBPatternBrushPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35040,"/size":12,"@id":"DdEntry3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12976,"/size":224,"@id":"StretchDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22869,"/size":27,"@id":"__imp_load_CreateDIBPatternBrushPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43916,"/size":20,"@id":"__imp_load_NtGdiPATHOBJ_vEnumStart"}

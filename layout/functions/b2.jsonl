@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31984,"/size":16,"@id":"D3DKMTUpdateOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49776,"/size":160,"@id":"D3DKMTWaitForSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42668,"/size":20,"@id":"__imp_load_GetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43788,"/size":20,"@id":"__imp_load_NamedEscape"}

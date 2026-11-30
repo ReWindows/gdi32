@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55060,"/size":78,"@id":"IsCreatePalettePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55488,"/size":12,"@id":"__imp_load_CreateHalftonePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30272,"/size":16,"@id":"D3DKMTInvalidateActiveVidPn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31104,"/size":16,"@id":"D3DKMTQueryStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31184,"/size":16,"@id":"D3DKMTRegisterVailProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22140,"/size":84,"@id":"IsCreatePalettePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25808,"/size":84,"@id":"IsGetCharWidthAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43872,"/size":12,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44992,"/size":12,"@id":"SetColorAdjustment"}

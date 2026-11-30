@@ -1,3 +1,13 @@
-{"/rva":52344,"/size":280,"/vaddr":6442503288,"@id":"DllMain"}
-{"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetMetaFileA_Stub"}
-{"/rva":111176,"/size":0,"/vaddr":6442562120,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLA"}
+{"/rva":30448,"/size":0,"/vaddr":6442481392,"@id":"D3DKMTNetDispStopMiracastDisplayDevice"}
+{"/rva":36768,"/size":0,"/vaddr":6442487712,"@id":"EngCreateDeviceSurface"}
+{"/rva":42720,"/size":12,"/vaddr":6442493664,"@id":"GetHFONT"}
+{"/rva":28944,"/size":16,"/vaddr":6442479888,"@id":"NtGdiDdDDICacheHybridQueryValue"}
+{"/rva":44736,"/size":12,"/vaddr":6442495680,"@id":"SelectBrushLocal"}
+{"/rva":156112,"/size":0,"/vaddr":6442607056,"@id":"__imp_NtGdiCreateHalftonePalette"}
+{"/rva":62912,"/size":0,"/vaddr":6442513856,"@id":"__imp_NtGdiDdDDIGetMemoryBudgetTarget"}
+{"/rva":33388,"/size":20,"/vaddr":6442484332,"@id":"__imp_load_CopyMetaFileW"}
+{"/rva":28172,"/size":20,"/vaddr":6442479116,"@id":"__imp_load_DwmHLSurfGetDirtyRgn"}
+{"/rva":38220,"/size":20,"/vaddr":6442489164,"@id":"__imp_load_NtGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/rva":46762,"/size":18,"/vaddr":6442497706,"@id":"__imp_load_SetStretchBltModeImpl"}
+{"/rva":45888,"/size":12,"/vaddr":6442496832,"@id":"bMakePathNameW"}
+{"/rva":151976,"/size":0,"/vaddr":6442602920,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLA"}

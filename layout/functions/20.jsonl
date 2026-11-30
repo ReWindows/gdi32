@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36656,"/size":240,"@id":"GetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58414,"/size":12,"@id":"__imp_load_GetFontFileInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29632,"/size":16,"@id":"D3DKMTDestroyTrackedWorkload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34400,"/size":12,"@id":"DdEntry11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39040,"/size":12,"@id":"GdiConvertPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18784,"/size":64,"@id":"GetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39916,"/size":20,"@id":"__imp_load_GdiEntry7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25340,"/size":20,"@id":"__imp_load_GetFontFileInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43756,"/size":20,"@id":"__imp_load_ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34444,"/size":20,"@id":"__imp_load_NtGdiDdCanCreateD3DBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34924,"/size":20,"@id":"__imp_load_NtGdiDdFlipToGDISurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36844,"/size":20,"@id":"__imp_load_NtGdiEngDeleteClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46834,"/size":18,"@id":"__imp_load_StretchDIBitsImpl"}

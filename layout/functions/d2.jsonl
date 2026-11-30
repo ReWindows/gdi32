@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35680,"/size":256,"@id":"AddFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23744,"/size":256,"@id":"OffsetViewportOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56746,"/size":12,"@id":"__imp_load_CreatePatternBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56950,"/size":12,"@id":"__imp_load_SetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24720,"/size":133,"@id":"AddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29264,"/size":16,"@id":"D3DKMTCreateKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37216,"/size":12,"@id":"EngGetPrinterDataFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32368,"/size":16,"@id":"ModerncoreGdiInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23664,"/size":12,"@id":"OffsetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24324,"/size":18,"@id":"__imp_load_CreatePatternBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36812,"/size":20,"@id":"__imp_load_EngCreateSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43244,"/size":20,"@id":"__imp_load_GetStretchBltMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47266,"/size":18,"@id":"__imp_load_GetTextExtentPointA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35692,"/size":20,"@id":"__imp_load_NtGdiDdSetGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23836,"/size":20,"@id":"__imp_load_SetGraphicsMode"}

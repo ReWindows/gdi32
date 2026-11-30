@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":33248,"/size":12,"@id":"ColorMatchToTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38176,"/size":12,"@id":"FONTOBJ_cGetAllGlyphHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46168,"/size":18,"@id":"__imp_load_AddFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41676,"/size":20,"@id":"__imp_load_NtGdiGetBitmapDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41068,"/size":20,"@id":"__imp_load_NtGdiQueryFonts"}

@@ -1,1 +1,8 @@
-{"@id":"__imp_load_CloseFigure","symbol_ids":["__imp_load_CloseFigure"]}
+{"@id":"D3DKMTCreateContext","symbol_ids":["D3DKMTCreateContext","NtGdiDdDDICreateContext"]}
+{"@id":"D3DKMTGetDisplayModeList","symbol_ids":["D3DKMTGetDisplayModeList","NtGdiDdDDIGetDisplayModeList"]}
+{"@id":"D3DKMTSetAllocationPriority","symbol_ids":["D3DKMTSetAllocationPriority","NtGdiDdDDISetAllocationPriority"]}
+{"@id":"GdiSetAttrs","symbol_ids":["GdiSetAttrs"]}
+{"@id":"NtGdiPATHOBJ_vEnumStartClipLines","symbol_ids":["NtGdiPATHOBJ_vEnumStartClipLines","PATHOBJ_vEnumStartClipLines"]}
+{"@id":"StrokePath","symbol_ids":["StrokePath"]}
+{"@id":"__imp_load_GdiSetServerAttr","symbol_ids":["__imp_load_GdiSetServerAttr"]}
+{"@id":"__imp_load_GetAspectRatioFilterEx","symbol_ids":["__imp_load_GetAspectRatioFilterEx"]}

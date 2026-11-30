@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8144,"/size":240,"@id":"GetObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56710,"/size":12,"@id":"__imp_load_ChoosePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30144,"/size":16,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38240,"/size":12,"@id":"FONTOBJ_pQueryGlyphAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42336,"/size":12,"@id":"GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22096,"/size":12,"@id":"GetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22711,"/size":25,"@id":"__imp_load_ChoosePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37868,"/size":20,"@id":"__imp_load_EngWideCharToMultiByte"}

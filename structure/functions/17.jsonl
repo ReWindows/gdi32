@@ -1,1 +1,4 @@
-{"@id":"__imp_load_GetTextCharsetInfo","symbol_ids":["__imp_load_GetTextCharsetInfo"]}
+{"@id":"D3DKMTOpenResource2","symbol_ids":["D3DKMTOpenResource2","NtGdiDdDDIOpenResource"]}
+{"@id":"EndFormPage","symbol_ids":["EndFormPage"]}
+{"@id":"EngUnlockSurface","symbol_ids":["EngUnlockSurface","NtGdiEngUnlockSurface"]}
+{"@id":"__imp_load_NtGdiDdCreateFullscreenSprite","symbol_ids":["__imp_load_NtGdiDdCreateFullscreenSprite"]}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":33152,"/size":12,"@id":"ClearBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43680,"/size":12,"@id":"LineDDA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56320,"/size":64,"@id":"RemoveFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32748,"/size":20,"@id":"__imp_load_ArcTo"}

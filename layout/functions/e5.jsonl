@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54396,"/size":80,"@id":"IsCreateCompatibleDCPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31376,"/size":16,"@id":"D3DKMTSetDisplayMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38336,"/size":12,"@id":"FONTOBJ_pvTrueTypeFontFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22488,"/size":84,"@id":"IsCreateCompatibleDCPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36748,"/size":20,"@id":"__imp_load_NtGdiEngCreateDeviceSurface"}

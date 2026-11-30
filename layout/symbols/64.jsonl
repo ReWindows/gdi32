@@ -1,4 +1,8 @@
-{"/rva":58544,"/size":0,"/vaddr":6442509488,"@id":"IsCreateMetaFileWPresent"}
-{"/rva":51200,"/size":240,"/vaddr":6442502144,"@id":"StartDocW_Forwarder"}
-{"/rva":59113,"/size":12,"/vaddr":6442510057,"@id":"__imp_load_PlayMetaFile"}
-{"/rva":69392,"/size":0,"/vaddr":6442520336,"@id":"__sz_ext_ms_win_gdi_render_l1_1_0_dll"}
+{"/rva":30944,"/size":16,"/vaddr":6442481888,"@id":"NtGdiDdDDIQueryAdapterInfo"}
+{"/rva":43104,"/size":12,"/vaddr":6442494048,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/rva":154376,"/size":0,"/vaddr":6442605320,"@id":"__imp_GdiConvertEnhMetaFile"}
+{"/rva":155320,"/size":0,"/vaddr":6442606264,"@id":"__imp_GetLogColorSpaceA"}
+{"/rva":63816,"/size":0,"/vaddr":6442514760,"@id":"__imp_NtGdiDdDDISubmitCommand"}
+{"/rva":27514,"/size":18,"/vaddr":6442478458,"@id":"__imp_load_PlayMetaFile"}
+{"/rva":64480,"/size":0,"/vaddr":6442515424,"@id":"__imp_memcpy"}
+{"/rva":128821,"/size":0,"/vaddr":6442579765,"@id":"ftsWordBreak"}

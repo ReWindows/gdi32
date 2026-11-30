@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":58246,"/size":12,"@id":"__imp_load_GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30640,"/size":16,"@id":"D3DKMTOpenResource2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36384,"/size":12,"@id":"EndFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37856,"/size":12,"@id":"EngUnlockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34220,"/size":20,"@id":"__imp_load_NtGdiDdCreateFullscreenSprite"}
