@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28256,"/size":16,"@id":"ConfigureOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18192,"/size":16,"@id":"LpkGetEditControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50464,"/size":16,"@id":"NtGdiCreateDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54928,"/size":16,"@id":"NtGdiGetNearestColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25568,"/size":32,"@id":"__imp_load_CreateEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27552,"/size":32,"@id":"__imp_load_DwmHLSurfSetSignalOnDirty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39632,"/size":32,"@id":"__imp_load_EngReleaseSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34448,"/size":32,"@id":"__imp_load_NtGdiDdDestroyFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32896,"/size":32,"@id":"__imp_load_CreateEnhMetaFileW"}

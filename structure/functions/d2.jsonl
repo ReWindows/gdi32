@@ -1,11 +1,7 @@
-{"@id":"AddFontMemResourceEx","symbol_ids":["AddFontMemResourceEx"]}
-{"@id":"D3DKMTCreateKeyedMutex","symbol_ids":["D3DKMTCreateKeyedMutex","NtGdiDdDDICreateKeyedMutex"]}
-{"@id":"EngGetPrinterDataFileName","symbol_ids":["EngGetPrinterDataFileName"]}
-{"@id":"ModerncoreGdiInit","symbol_ids":["ModerncoreGdiInit"]}
-{"@id":"OffsetViewportOrgEx","symbol_ids":["OffsetViewportOrgEx"]}
+{"@id":"AddFontMemResourceEx","symbol_ids":["AddFontMemResourceEx","AddFontMemResourceEx_Forwarder"]}
+{"@id":"GetProcessSessionFonts#1","symbol_ids":["GetProcessSessionFonts"]}
+{"@id":"GetTextExtentExPointW#1","symbol_ids":["GetTextExtentExPointW"]}
+{"@id":"OffsetViewportOrgEx","symbol_ids":["OffsetViewportOrgEx","OffsetViewportOrgEx_Forwarder"]}
+{"@id":"TextOutW#1","symbol_ids":["TextOutW"]}
 {"@id":"__imp_load_CreatePatternBrush","symbol_ids":["__imp_load_CreatePatternBrush"]}
-{"@id":"__imp_load_EngCreateSemaphore","symbol_ids":["__imp_load_EngCreateSemaphore"]}
-{"@id":"__imp_load_GetStretchBltMode","symbol_ids":["__imp_load_GetStretchBltMode"]}
-{"@id":"__imp_load_GetTextExtentPointA","symbol_ids":["__imp_load_GetTextExtentPointA"]}
-{"@id":"__imp_load_NtGdiDdSetGammaRamp","symbol_ids":["__imp_load_NtGdiDdSetGammaRamp"]}
 {"@id":"__imp_load_SetGraphicsMode","symbol_ids":["__imp_load_SetGraphicsMode"]}

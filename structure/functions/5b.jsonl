@@ -1,4 +1,2 @@
-{"@id":"ExtEscape","symbol_ids":["ExtEscape"]}
-{"@id":"NtGdiRemoveFontResourceW","symbol_ids":["NtGdiRemoveFontResourceW"]}
-{"@id":"__imp_load_GdiArtificialDecrementDriver","symbol_ids":["__imp_load_GdiArtificialDecrementDriver"]}
-{"@id":"__imp_load_NtGdiFONTOBJ_vGetInfo","symbol_ids":["__imp_load_NtGdiFONTOBJ_vGetInfo"]}
+{"@id":"ExtEscape","symbol_ids":["ExtEscape","ExtEscape_Forwarder"]}
+{"@id":"SetEnhMetaFileBits#1","symbol_ids":["SetEnhMetaFileBits"]}
