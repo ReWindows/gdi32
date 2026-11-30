@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59173,"/size":12,"@id":"__imp_load_CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58968,"/size":12,"@id":"__imp_load_DeleteMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56902,"/size":12,"@id":"__imp_load_PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32400,"/size":6,"@id":"AnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50592,"/size":64,"@id":"CreatePenIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27366,"/size":12,"@id":"__imp_load_CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27390,"/size":12,"@id":"__imp_load_DeleteMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45206,"/size":26,"@id":"__imp_load_NtGdiXFORMOBJ_iGetXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24038,"/size":26,"@id":"__imp_load_PlgBlt"}

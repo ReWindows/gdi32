@@ -1,8 +1,8 @@
-{"/rva":72088,"/size":0,"/vaddr":6442523032,"@id":"??_C@_1BG@CEOHMGOH@?$AAS?$AAe?$AAt?$AAM?$AAa?$AAp?$AAM?$AAo?$AAd?$AAe?$AA?$AA@"}
-{"/rva":59556,"/size":0,"/vaddr":6442510500,"@id":"IsCreateBitmapFromDxSurface2Present"}
-{"/rva":57384,"/size":0,"/vaddr":6442508328,"@id":"IsExtTextOutWPresent"}
-{"/rva":54980,"/size":0,"/vaddr":6442505924,"@id":"IsSelectPalettePresent"}
-{"/rva":49408,"/size":256,"/vaddr":6442500352,"@id":"SelectClipRgn_Forwarder"}
-{"/rva":111064,"/size":0,"/vaddr":6442562008,"@id":"__imp_CreatePen"}
-{"/rva":55476,"/size":12,"/vaddr":6442506420,"@id":"__imp_load_SelectPalette"}
-{"/rva":89080,"/size":0,"/vaddr":6442540024,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":45576,"/size":0,"/vaddr":6442496520,"@id":"IsRestoreDCImplPresent"}
+{"/rva":22632,"/size":78,"/vaddr":6442473576,"@id":"IsSelectPalettePresent"}
+{"/rva":30176,"/size":16,"/vaddr":6442481120,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
+{"/rva":31584,"/size":16,"/vaddr":6442482528,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/rva":147864,"/size":0,"/vaddr":6442598808,"@id":"__imp_CreatePen"}
+{"/rva":58784,"/size":0,"/vaddr":6442509728,"@id":"__imp_NtGdiDdDDIGetPostCompositionCaps"}
+{"/rva":151544,"/size":0,"/vaddr":6442602488,"@id":"__imp_PolyTextOutA"}
+{"/rva":22806,"/size":12,"/vaddr":6442473750,"@id":"__imp_load_SelectPalette"}

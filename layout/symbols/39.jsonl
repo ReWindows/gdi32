@@ -1,2 +1,10 @@
-{"/rva":72504,"/size":0,"/vaddr":6442523448,"@id":"??_C@_1BK@MJMKEAAA@?$AAP?$AAo?$AAl?$AAy?$AAB?$AAe?$AAz?$AAi?$AAe?$AAr?$AAT?$AAo?$AA?$AA@"}
-{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"GetMetaFileW"}
+{"/rva":33744,"/size":0,"/vaddr":6442484688,"@id":"DDCCIGetCapabilitiesStringLength"}
+{"/rva":28096,"/size":6,"/vaddr":6442479040,"@id":"DwmHLSurfCloseCompositorRef"}
+{"/rva":38320,"/size":6,"/vaddr":6442489264,"@id":"GdiAddInitialFonts"}
+{"/rva":52576,"/size":80,"/vaddr":6442503520,"@id":"GetEnhMetaFileDescriptionAStub"}
+{"/rva":42416,"/size":6,"/vaddr":6442493360,"@id":"GetMetaFileW"}
+{"/rva":29904,"/size":16,"/vaddr":6442480848,"@id":"NtGdiDdDDIGetPresentHistory"}
+{"/rva":150888,"/size":0,"/vaddr":6442601832,"@id":"__imp_GetArcDirection"}
+{"/rva":59992,"/size":0,"/vaddr":6442510936,"@id":"__imp_MF_DeleteObject"}
+{"/rva":58168,"/size":0,"/vaddr":6442509112,"@id":"__imp_SelectObjectImpl"}
+{"/rva":37206,"/size":26,"/vaddr":6442488150,"@id":"__imp_load_EngQueryLocalTime"}

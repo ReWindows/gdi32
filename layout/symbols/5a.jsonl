@@ -1,2 +1,9 @@
-{"/rva":72880,"/size":0,"/vaddr":6442523824,"@id":"??_C@_1BM@FNEBHIFF@?$AAS?$AAe?$AAt?$AAB?$AAr?$AAu?$AAs?$AAh?$AAO?$AAr?$AAg?$AAE?$AAx?$AA?$AA@"}
-{"/rva":99688,"/size":0,"/vaddr":6442550632,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
+{"/rva":14032,"/size":112,"/vaddr":6442464976,"@id":"PatBltStub"}
+{"/rva":43568,"/size":6,"/vaddr":6442494512,"@id":"PlayEnhMetaFileRecord"}
+{"/rva":55024,"/size":0,"/vaddr":6442505968,"@id":"RoundRect"}
+{"/rva":149632,"/size":0,"/vaddr":6442600576,"@id":"__imp_EndFormPage"}
+{"/rva":150464,"/size":0,"/vaddr":6442601408,"@id":"__imp_GdiEntry5"}
+{"/rva":58360,"/size":0,"/vaddr":6442509304,"@id":"__imp_NtGdiDdDDIConfigureSharedResource"}
+{"/rva":58472,"/size":0,"/vaddr":6442509416,"@id":"__imp_NtGdiDdDDICreateProtectedSession"}
+{"/rva":151584,"/size":0,"/vaddr":6442602528,"@id":"__imp_RemoveFontResourceExW"}
+{"/rva":40342,"/size":26,"/vaddr":6442491286,"@id":"__imp_load_GdiPlayEMF"}

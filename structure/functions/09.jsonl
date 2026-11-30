@@ -1,1 +1,3 @@
-{"@id":"StartDocA","symbol_ids":["StartDocA","StartDocA_Forwarder"]}
+{"@id":"CreateBitmapFromDxSurface","symbol_ids":["CreateBitmapFromDxSurface","NtGdiCreateBitmapFromDxSurface"]}
+{"@id":"StartDocA","symbol_ids":["StartDocA","StartDocAStub"]}
+{"@id":"__imp_load_DwmHLSurfCloseCompositorRef","symbol_ids":["__imp_load_DwmHLSurfCloseCompositorRef"]}

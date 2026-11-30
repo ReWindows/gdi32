@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41120,"/size":256,"@id":"SetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58342,"/size":12,"@id":"__imp_load_GetTextExtentPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34224,"/size":6,"@id":"DdEntry16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40944,"/size":6,"@id":"GdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55168,"/size":64,"@id":"SetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45750,"/size":12,"@id":"__imp_load_EndPageImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26487,"/size":12,"@id":"__imp_load_GetTextExtentPointW"}

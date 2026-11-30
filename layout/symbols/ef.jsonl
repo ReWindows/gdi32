@@ -1,7 +1,9 @@
-{"/rva":71744,"/size":0,"/vaddr":6442522688,"@id":"??_C@_1BC@DEGJAPLI@?$AAG?$AAe?$AAt?$AAP?$AAi?$AAx?$AAe?$AAl?$AA?$AA@"}
-{"/rva":74464,"/size":0,"/vaddr":6442525408,"@id":"??_C@_1CM@MHKNEBAF@?$AAG?$AAe?$AAt?$AAT?$AAe?$AAx?$AAt?$AAE?$AAx?$AAt?$AAe?$AAn?$AAt?$AAP?$AAo?$AAi?$AAn?$AAt?$AA3?$AA2?$AAW?$AA?$AA@"}
-{"/rva":16272,"/size":256,"/vaddr":6442467216,"@id":"GetWindowExtEx_Forwarder"}
-{"/rva":86572,"/size":0,"/vaddr":6442537516,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_clipping_l1_1_0_dll"}
-{"/rva":58366,"/size":12,"/vaddr":6442509310,"@id":"__imp_load_EnumFontFamiliesExW"}
-{"/rva":61035,"/size":12,"/vaddr":6442511979,"@id":"__imp_load_SetMetaRgn"}
-{"/rva":66552,"/size":0,"/vaddr":6442517496,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":30048,"/size":0,"/vaddr":6442480992,"@id":"D3DKMTGetSharedPrimaryHandle"}
+{"/rva":38128,"/size":6,"/vaddr":6442489072,"@id":"FlattenPath"}
+{"/rva":41392,"/size":6,"/vaddr":6442492336,"@id":"GetCharABCWidthsFloatW"}
+{"/rva":44976,"/size":6,"/vaddr":6442495920,"@id":"SetWinMetaFileBits"}
+{"/rva":70292,"/size":0,"/vaddr":6442521236,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_clipping_l1_1_0_dll"}
+{"/rva":140896,"/size":0,"/vaddr":6442591840,"@id":"__hmod__ext_ms_win_gdi_private_l1_1_0_dll"}
+{"/rva":59184,"/size":0,"/vaddr":6442510128,"@id":"__imp_NtGdiDdDDIPresentMultiPlaneOverlay2"}
+{"/rva":25046,"/size":26,"/vaddr":6442475990,"@id":"__imp_load_EnumFontFamiliesExW"}
+{"/rva":46554,"/size":12,"/vaddr":6442497498,"@id":"__imp_load_SetROP2"}

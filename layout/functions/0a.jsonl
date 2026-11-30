@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54687,"/size":133,"@id":"__imp_load_DeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29856,"/size":16,"@id":"D3DKMTGetMultisampleMethodList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30960,"/size":16,"@id":"D3DKMTReclaimAllocations2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44752,"/size":6,"@id":"NtGdiSetMagicColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28038,"/size":26,"@id":"__imp_load_DwmGetSurfaceData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37270,"/size":26,"@id":"__imp_load_NtGdiEngStretchBlt"}

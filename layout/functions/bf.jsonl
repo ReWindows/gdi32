@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38912,"/size":240,"@id":"CloseMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49936,"/size":64,"@id":"CloseMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33296,"/size":127,"@id":"CreateDPIScaledDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41424,"/size":6,"@id":"GetCharABCWidthsI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41456,"/size":6,"@id":"GetCharWidth32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43344,"/size":6,"@id":"OffsetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41398,"/size":26,"@id":"__imp_load_GetCharABCWidthsI"}

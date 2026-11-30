@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59767,"/size":12,"@id":"__imp_load_CreateBitmapFromDxSurface2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55464,"/size":12,"@id":"__imp_load_CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28256,"/size":6,"@id":"#ordinal1002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30400,"/size":16,"@id":"D3DKMTOpenNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31328,"/size":16,"@id":"D3DKMTSetStablePowerState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20384,"/size":96,"@id":"PolylineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22782,"/size":12,"@id":"__imp_load_CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46458,"/size":12,"@id":"__imp_load_PolyBezier"}

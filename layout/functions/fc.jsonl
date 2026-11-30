@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46896,"/size":240,"@id":"CreatePolygonRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60564,"/size":80,"@id":"IsCombineRgnPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55524,"/size":12,"@id":"__imp_load_GetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60758,"/size":133,"@id":"__imp_load_GetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21280,"/size":96,"@id":"CreatePolygonRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28896,"/size":16,"@id":"D3DKMTCheckExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37776,"/size":6,"@id":"ExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36598,"/size":26,"@id":"__imp_load_EngDeleteSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22255,"/size":33,"@id":"__imp_load_GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34134,"/size":26,"@id":"__imp_load_NtGdiDdColorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34230,"/size":26,"@id":"__imp_load_NtGdiDdCreateD3DBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35286,"/size":26,"@id":"__imp_load_NtGdiDdSetColorKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42870,"/size":26,"@id":"__imp_load_NtGdiGetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44246,"/size":26,"@id":"__imp_load_SelectFontLocal"}

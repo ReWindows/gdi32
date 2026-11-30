@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56228,"/size":133,"@id":"__imp_load_SetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32848,"/size":6,"@id":"ClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28928,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46278,"/size":12,"@id":"__imp_load_EnumEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44278,"/size":26,"@id":"__imp_load_SetAbortProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24230,"/size":26,"@id":"__imp_load_SetPixelFormat"}

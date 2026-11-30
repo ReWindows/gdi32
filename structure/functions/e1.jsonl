@@ -1,1 +1,6 @@
-{"@id":"GetClipBox","symbol_ids":["GetClipBox","GetClipBox_Forwarder"]}
+{"@id":"D3DKMTSharedPrimaryLockNotification","symbol_ids":["D3DKMTSharedPrimaryLockNotification","NtGdiDdDDISharedPrimaryLockNotification"]}
+{"@id":"DdEntry41","symbol_ids":["DdEntry41","NtGdiDdQueryDirectDrawObject"]}
+{"@id":"GetClipBox","symbol_ids":["GetClipBox"]}
+{"@id":"GetTextMetricsA","symbol_ids":["GetTextMetricsA"]}
+{"@id":"__imp_load_NtGdiSetMagicColors","symbol_ids":["__imp_load_NtGdiSetMagicColors"]}
+{"@id":"__imp_load_StartPageImpl","symbol_ids":["__imp_load_StartPageImpl"]}

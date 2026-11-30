@@ -1,5 +1,10 @@
-{"/rva":15536,"/size":0,"/vaddr":6442466480,"@id":"GetPixel"}
-{"/rva":66368,"/size":0,"/vaddr":6442517312,"@id":"__imp_GetCurrentProcessId"}
-{"/rva":111264,"/size":0,"/vaddr":6442562208,"@id":"__imp_LPtoDP"}
-{"/rva":58438,"/size":12,"/vaddr":6442509382,"@id":"__imp_load_GetFontUnicodeRanges"}
-{"/rva":61294,"/size":12,"/vaddr":6442512238,"@id":"__imp_load_StartDocA"}
+{"/rva":32112,"/size":127,"/vaddr":6442483056,"@id":"AbortPath"}
+{"/rva":31104,"/size":0,"/vaddr":6442482048,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
+{"/rva":35280,"/size":0,"/vaddr":6442486224,"@id":"DdEntry46"}
+{"/rva":18800,"/size":0,"/vaddr":6442469744,"@id":"GetPixel"}
+{"/rva":123319,"/size":0,"/vaddr":6442574263,"@id":"UspAllocCache"}
+{"/rva":58064,"/size":0,"/vaddr":6442509008,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":148016,"/size":0,"/vaddr":6442598960,"@id":"__imp_LPtoDP"}
+{"/rva":58968,"/size":0,"/vaddr":6442509912,"@id":"__imp_NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/rva":33814,"/size":26,"/vaddr":6442484758,"@id":"__imp_load_NtGdiDDCCISaveCurrentSettings"}
+{"/rva":27710,"/size":133,"/vaddr":6442478654,"@id":"__imp_load_StartDocA"}

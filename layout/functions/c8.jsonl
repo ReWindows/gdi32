@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48640,"/size":240,"@id":"OffsetRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61336,"/size":32,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30288,"/size":16,"@id":"D3DKMTNetDispStopSessions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41616,"/size":6,"@id":"GetCharacterPlacementA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6752,"/size":416,"@id":"OffsetRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43888,"/size":6,"@id":"RemoveFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46640,"/size":32,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39606,"/size":26,"@id":"__imp_load_GdiGetBitmapBitsSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35574,"/size":26,"@id":"__imp_load_NtGdiDdUpdateOverlay"}

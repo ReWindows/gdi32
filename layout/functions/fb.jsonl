@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59296,"/size":78,"@id":"IsBeginPathPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60216,"/size":136,"@id":"__imp_load_DeleteObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37680,"/size":6,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41008,"/size":6,"@id":"GdiTrackHDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41136,"/size":6,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32239,"/size":33,"@id":"__imp_load_AddFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41622,"/size":26,"@id":"__imp_load_GetCharacterPlacementW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43094,"/size":26,"@id":"__imp_load_IsValidEnhMetaRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45894,"/size":12,"@id":"__imp_load_MoveToExImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43318,"/size":26,"@id":"__imp_load_OffsetClipRgn"}

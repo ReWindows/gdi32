@@ -1,7 +1,9 @@
-{"/rva":39872,"/size":256,"/vaddr":6442490816,"@id":"EnumMetaFile_Forwarder"}
-{"/rva":7904,"/size":240,"/vaddr":6442458848,"@id":"GetObjectA_Forwarder"}
-{"/rva":36896,"/size":0,"/vaddr":6442487840,"@id":"GetTextExtentPointW"}
-{"/rva":55884,"/size":78,"/vaddr":6442506828,"@id":"IsStretchDIBitsPresent"}
-{"/rva":19904,"/size":0,"/vaddr":6442470848,"@id":"SetPixelFormat"}
-{"/rva":61318,"/size":10,"/vaddr":6442512262,"@id":"__C_specific_handler"}
-{"/rva":56698,"/size":12,"/vaddr":6442507642,"@id":"__imp_load_SetBkMode"}
+{"/rva":29872,"/size":0,"/vaddr":6442480816,"@id":"D3DKMTGetOverlayState"}
+{"/rva":39024,"/size":6,"/vaddr":6442489968,"@id":"GdiEndPageEMF"}
+{"/rva":40496,"/size":6,"/vaddr":6442491440,"@id":"GdiPlayScript"}
+{"/rva":53712,"/size":112,"/vaddr":6442504656,"@id":"GetTextExtentPointAStub"}
+{"/rva":17680,"/size":0,"/vaddr":6442468624,"@id":"GetTextExtentPointW"}
+{"/rva":43056,"/size":6,"/vaddr":6442494000,"@id":"NtGdiHT_Get8BPPFormatPalette"}
+{"/rva":121575,"/size":0,"/vaddr":6442572519,"@id":"ScriptStringValidate"}
+{"/rva":24256,"/size":6,"/vaddr":6442475200,"@id":"SetPixelFormat"}
+{"/rva":58800,"/size":0,"/vaddr":6442509744,"@id":"__imp_NtGdiDdDDIGetPresentQueueEvent"}

@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10864,"/size":240,"@id":"GetLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60963,"/size":12,"@id":"__imp_load_ExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53626,"/size":6,"@id":"_initterm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22480,"/size":6,"@id":"GetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32598,"/size":26,"@id":"__imp_load_NtGdiCLIPOBJ_bEnum"}

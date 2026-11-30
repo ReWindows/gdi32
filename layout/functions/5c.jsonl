@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":60903,"/size":12,"@id":"__imp_load_RectInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31248,"/size":16,"@id":"D3DKMTSetMemoryBudgetTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36688,"/size":6,"@id":"EngEraseSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54096,"/size":160,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36118,"/size":26,"@id":"__imp_load_NtGdiEngAlphaBlend"}

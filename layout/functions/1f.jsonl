@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15536,"/size":240,"@id":"GetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58438,"/size":12,"@id":"__imp_load_GetFontUnicodeRanges"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61294,"/size":12,"@id":"__imp_load_StartDocA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":127,"@id":"AbortPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31104,"/size":16,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35280,"/size":6,"@id":"DdEntry46"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18800,"/size":80,"@id":"GetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33814,"/size":26,"@id":"__imp_load_NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27710,"/size":133,"@id":"__imp_load_StartDocA"}

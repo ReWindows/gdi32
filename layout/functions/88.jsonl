@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8384,"/size":240,"@id":"GetObjectType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28064,"/size":6,"@id":"#ordinal1003"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31312,"/size":16,"@id":"D3DKMTSetQueuedLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35024,"/size":6,"@id":"DdEntry39"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38384,"/size":6,"@id":"GdiCleanCacheDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13632,"/size":64,"@id":"GetObjectType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41526,"/size":26,"@id":"__imp_load_GetCharWidthI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36150,"/size":26,"@id":"__imp_load_NtGdiEngAssociateSurface"}

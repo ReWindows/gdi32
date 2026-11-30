@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55644,"/size":80,"@id":"IsCreateDIBPatternBrushPtPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17056,"/size":272,"@id":"Rectangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57130,"/size":14,"@id":"__imp_load_SetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34480,"/size":6,"@id":"DdEntry23"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51760,"/size":112,"@id":"Escape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37936,"/size":6,"@id":"FONTOBJ_pfdg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19760,"/size":112,"@id":"Rectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41334,"/size":26,"@id":"__imp_load_GetCharABCWidthsFloatI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45858,"/size":12,"@id":"__imp_load_GetTextMetricsAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35734,"/size":26,"@id":"__imp_load_NtGdiDdAttachSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24070,"/size":26,"@id":"__imp_load_SetBrushOrgEx"}
