@@ -1,4 +1,9 @@
-{"@id":"CreateMetaFileW#1","symbol_ids":["CreateMetaFileW"]}
-{"@id":"EndPage#1","symbol_ids":["EndPage"]}
-{"@id":"__imp_load_CreateBitmapFromDxSurface2","symbol_ids":["__imp_load_CreateBitmapFromDxSurface2"]}
+{"@id":"#ordinal1002","symbol_ids":["#ordinal1002","DwmHLsurfSetUpdatedId"]}
+{"@id":"D3DKMTOpenNtHandleFromName","symbol_ids":["D3DKMTOpenNtHandleFromName","NtGdiDdDDIOpenNtHandleFromName"]}
+{"@id":"D3DKMTSetStablePowerState","symbol_ids":["D3DKMTSetStablePowerState","NtGdiDdDDISetStablePowerState"]}
+{"@id":"PolylineTo","symbol_ids":["PolylineTo"]}
+{"@id":"RestoreDCImpl","symbol_ids":["RestoreDCImpl"]}
 {"@id":"__imp_load_CreatePalette","symbol_ids":["__imp_load_CreatePalette"]}
+{"@id":"__imp_load_NtGdiCreateColorTransform","symbol_ids":["__imp_load_NtGdiCreateColorTransform"]}
+{"@id":"__imp_load_NtGdiSetPUMPDOBJ","symbol_ids":["__imp_load_NtGdiSetPUMPDOBJ"]}
+{"@id":"__imp_load_PolyBezier","symbol_ids":["__imp_load_PolyBezier"]}

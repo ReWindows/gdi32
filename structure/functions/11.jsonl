@@ -1,1 +1,5 @@
-{"@id":"SetTextCharacterExtra#1","symbol_ids":["SetTextCharacterExtra"]}
+{"@id":"EudcUnloadLinkW","symbol_ids":["EudcUnloadLinkW"]}
+{"@id":"FloodFill","symbol_ids":["FloodFill"]}
+{"@id":"NtGdiGetDCObject","symbol_ids":["NtGdiGetDCObject"]}
+{"@id":"__imp_load_NtGdiSTROBJ_bGetAdvanceWidths","symbol_ids":["__imp_load_NtGdiSTROBJ_bGetAdvanceWidths"]}
+{"@id":"__imp_load_PolyDrawImpl","symbol_ids":["__imp_load_PolyDrawImpl"]}

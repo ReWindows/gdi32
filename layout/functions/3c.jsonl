@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24064,"/size":16,"@id":"GetClipRgn#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25680,"/size":16,"@id":"RestoreDC#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27856,"/size":16,"@id":"SetBkColor#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34016,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_render_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34928,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52768,"/size":16,"@id":"NtGdiExtEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47456,"/size":32,"@id":"__imp_load_GetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36272,"/size":32,"@id":"__imp_load_NtGdiDdQueryMoCompStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58496,"/size":32,"@id":"__imp_load_NtGdiSetBitmapAttributes"}

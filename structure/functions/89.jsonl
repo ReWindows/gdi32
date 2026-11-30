@@ -1,1 +1,6 @@
+{"@id":"D3DKMTCheckSharedResourceAccess","symbol_ids":["D3DKMTCheckSharedResourceAccess","NtGdiDdDDICheckSharedResourceAccess"]}
+{"@id":"FillPathImpl","symbol_ids":["FillPathImpl"]}
 {"@id":"__imp_load_GetTextCharset","symbol_ids":["__imp_load_GetTextCharset"]}
+{"@id":"__imp_load_NtGdiDdBeginMoCompFrame","symbol_ids":["__imp_load_NtGdiDdBeginMoCompFrame"]}
+{"@id":"__imp_load_NtGdiWidenPath","symbol_ids":["__imp_load_NtGdiWidenPath"]}
+{"@id":"__imp_load_UnrealizeObject","symbol_ids":["__imp_load_UnrealizeObject"]}

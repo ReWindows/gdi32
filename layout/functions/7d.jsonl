@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27184,"/size":16,"@id":"GetBkColor#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35888,"/size":16,"@id":"GetRgnBox#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33696,"/size":32,"@id":"__imp_load_CloseFigure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28592,"/size":16,"@id":"D3DKMTCreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29120,"/size":16,"@id":"D3DKMTGetDisplayModeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30208,"/size":16,"@id":"D3DKMTSetAllocationPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45040,"/size":16,"@id":"GdiSetAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51328,"/size":16,"@id":"NtGdiDrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56944,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75600,"/size":64,"@id":"StrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45152,"/size":32,"@id":"__imp_load_GdiSetServerAttr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45440,"/size":32,"@id":"__imp_load_GetAspectRatioFilterEx"}

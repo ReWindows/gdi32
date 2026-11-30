@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19696,"/size":64,"@id":"FillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21808,"/size":80,"@id":"SelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29072,"/size":32,"@id":"__imp_load_SetViewportOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26624,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_3_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71696,"/size":64,"@id":"FillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57520,"/size":16,"@id":"NtGdiRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14944,"/size":32,"@id":"SelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59600,"/size":32,"@id":"__imp_load_NtGdiSetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60608,"/size":32,"@id":"__imp_load_NtGdiXLATEOBJ_cGetPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23584,"/size":32,"@id":"__imp_load_SetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21248,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_3_dll"}

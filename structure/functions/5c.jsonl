@@ -1,2 +1,5 @@
-{"@id":"RectInRegion#1","symbol_ids":["RectInRegion"]}
-{"@id":"__imp_load_RectInRegion","symbol_ids":["__imp_load_RectInRegion"]}
+{"@id":"EngEraseSurface","symbol_ids":["EngEraseSurface","NtGdiEngEraseSurface"]}
+{"@id":"NtGdiDvpCreateVideoPort","symbol_ids":["NtGdiDvpCreateVideoPort"]}
+{"@id":"NtGdiSetColorSpace","symbol_ids":["NtGdiSetColorSpace"]}
+{"@id":"Pie","symbol_ids":["Pie","PieStub"]}
+{"@id":"__imp_load_NtGdiEngAlphaBlend","symbol_ids":["__imp_load_NtGdiEngAlphaBlend"]}

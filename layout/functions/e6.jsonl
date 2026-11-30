@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24704,"/size":16,"@id":"DeleteDC#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28208,"/size":32,"@id":"__imp_load_SetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32800,"/size":16,"@id":"ClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28448,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60352,"/size":16,"@id":"NtGdiUnrealizeObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64464,"/size":32,"@id":"__imp_load_EnumEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52016,"/size":32,"@id":"__imp_load_NtGdiDvpGetVideoSignalStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62048,"/size":32,"@id":"__imp_load_SetAbortProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22480,"/size":32,"@id":"__imp_load_SetPixelFormat"}
