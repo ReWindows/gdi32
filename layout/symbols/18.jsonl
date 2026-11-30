@@ -1,2 +1,9 @@
-{"/rva":72720,"/size":0,"/vaddr":6442523664,"@id":"??_C@_1CA@EMAKDOIA@?$AAG?$AAd?$AAi?$AAG?$AAr?$AAa?$AAd?$AAi?$AAe?$AAn?$AAt?$AAF?$AAi?$AAl?$AAl?$AA?$AA@"}
-{"/rva":92624,"/size":0,"/vaddr":6442543568,"@id":"ext-ms-win-gdi-draw-l1-1-3_NULL_THUNK_DATA_DLB"}
+{"/rva":38512,"/size":12,"/vaddr":6442489456,"@id":"FixBrushOrgEx"}
+{"/rva":30368,"/size":16,"/vaddr":6442481312,"@id":"NtGdiDdDDIInvalidateCache"}
+{"/rva":128958,"/size":0,"/vaddr":6442579902,"@id":"UspAllocTemp"}
+{"/rva":153704,"/size":0,"/vaddr":6442604648,"@id":"__imp_DeviceCapabilitiesExA"}
+{"/rva":154168,"/size":0,"/vaddr":6442605112,"@id":"__imp_ExtCreatePen"}
+{"/rva":62832,"/size":0,"/vaddr":6442513776,"@id":"__imp_NtGdiDdDDIExtractBundleObject"}
+{"/rva":63224,"/size":0,"/vaddr":6442514168,"@id":"__imp_NtGdiDdDDIOpenKeyedMutex"}
+{"/rva":47390,"/size":18,"/vaddr":6442498334,"@id":"__imp_load_FrameRgn"}
+{"/rva":93360,"/size":0,"/vaddr":6442544304,"@id":"ext-ms-win-gdi-draw-l1-1-3_NULL_THUNK_DATA_DLB"}

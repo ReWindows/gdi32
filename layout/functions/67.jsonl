@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":16,"@id":"D3DKMTAdjustFullscreenGamma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31024,"/size":16,"@id":"D3DKMTQueryAdapterInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53792,"/size":64,"@id":"GetEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41340,"/size":20,"@id":"__imp_load_GdiSetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35228,"/size":20,"@id":"__imp_load_NtGdiDdGetFlipStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37532,"/size":20,"@id":"__imp_load_NtGdiEngPaint"}

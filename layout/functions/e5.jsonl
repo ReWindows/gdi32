@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54428,"/size":84,"@id":"IsCreateCompatibleDCPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31456,"/size":16,"@id":"D3DKMTSetDisplayMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":12,"@id":"FONTOBJ_pvTrueTypeFontFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22568,"/size":84,"@id":"IsCreateCompatibleDCPresent"}

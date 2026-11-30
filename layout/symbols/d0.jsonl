@@ -1,5 +1,9 @@
-{"/rva":71640,"/size":0,"/vaddr":6442522584,"@id":"??_C@_1BE@CIPFLLPO@?$AAG?$AAe?$AAt?$AAB?$AAk?$AAM?$AAo?$AAd?$AAe?$AA?$AA@"}
-{"/rva":50976,"/size":0,"/vaddr":6442501920,"@id":"GetRandomRgn"}
-{"/rva":51696,"/size":224,"/vaddr":6442502640,"@id":"StartPage_Forwarder"}
-{"/rva":62255,"/size":18,"/vaddr":6442513199,"@id":"__imp_load_CreatePolygonRgn"}
-{"/rva":57502,"/size":18,"/vaddr":6442508446,"@id":"__imp_load_StretchBlt"}
+{"/rva":18784,"/size":32,"/vaddr":6442469728,"@id":"CreateRoundRectRgnStub"}
+{"/rva":31616,"/size":0,"/vaddr":6442482560,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
+{"/rva":40464,"/size":12,"/vaddr":6442491408,"@id":"GdiGetPageCount"}
+{"/rva":32416,"/size":16,"/vaddr":6442483360,"@id":"GetRandomRgn"}
+{"/rva":54544,"/size":64,"/vaddr":6442505488,"@id":"GetRasterizerCapsStub"}
+{"/rva":46096,"/size":12,"/vaddr":6442497040,"@id":"XLATEOBJ_iXlate"}
+{"/rva":154568,"/size":0,"/vaddr":6442605512,"@id":"__imp_GdiEntry3"}
+{"/rva":153568,"/size":0,"/vaddr":6442604512,"@id":"__imp_NtGdiDdSetGammaRamp"}
+{"/rva":24314,"/size":18,"/vaddr":6442475258,"@id":"__imp_load_StretchBlt"}

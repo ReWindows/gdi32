@@ -1,5 +1,9 @@
-{"/rva":73704,"/size":0,"/vaddr":6442524648,"@id":"??_C@_1CO@FOKNBDCO@?$AAG?$AAe?$AAt?$AAF?$AAo?$AAn?$AAt?$AAR?$AAe?$AAa?$AAl?$AAi?$AAz?$AAa?$AAt?$AAi?$AAo?$AAn?$AAI?$AAn?$AAf?$AAo?$AA?$AA@"}
-{"/rva":56196,"/size":0,"/vaddr":6442507140,"@id":"IsOffsetWindowOrgExPresent"}
-{"/rva":54168,"/size":84,"/vaddr":6442505112,"@id":"IsRectVisiblePresent"}
-{"/rva":110624,"/size":0,"/vaddr":6442561568,"@id":"__imp_CreateDCW"}
-{"/rva":112088,"/size":0,"/vaddr":6442563032,"@id":"__imp_DeleteObject"}
+{"/rva":14144,"/size":112,"/vaddr":6442465088,"@id":"CreateBitmapStub"}
+{"/rva":37520,"/size":12,"/vaddr":6442488464,"@id":"EngMultiByteToWideChar"}
+{"/rva":42768,"/size":12,"/vaddr":6442493712,"@id":"GetEnhMetaFilePixelFormat"}
+{"/rva":28760,"/size":84,"/vaddr":6442479704,"@id":"IsRectVisiblePresent"}
+{"/rva":154400,"/size":0,"/vaddr":6442605344,"@id":"__imp_GdiConvertPalette"}
+{"/rva":154696,"/size":0,"/vaddr":6442605640,"@id":"__imp_GdiGetLocalDC"}
+{"/rva":37596,"/size":20,"/vaddr":6442488540,"@id":"__imp_load_EngQueryEMFInfo"}
+{"/rva":39164,"/size":20,"/vaddr":6442490108,"@id":"__imp_load_GdiConvertToDevmodeW"}
+{"/rva":36636,"/size":20,"/vaddr":6442487580,"@id":"__imp_load_NtGdiEngCheckAbort"}

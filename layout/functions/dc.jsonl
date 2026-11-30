@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29472,"/size":16,"@id":"D3DKMTCreateTrackedWorkload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29632,"/size":16,"@id":"D3DKMTDestroyOutputDupl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30848,"/size":16,"@id":"D3DKMTOutputDuplGetMetaData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":16,"@id":"D3DKMTQueryClockCalibration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39664,"/size":12,"@id":"GdiEntry10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41500,"/size":20,"@id":"__imp_load_GdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43452,"/size":20,"@id":"__imp_load_GetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10304,"/size":192,"@id":"pldcGet"}

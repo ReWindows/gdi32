@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29760,"/size":16,"@id":"D3DKMTDispMgrTargetOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":16,"@id":"D3DKMTVailDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43260,"/size":20,"@id":"__imp_load_GetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35548,"/size":20,"@id":"__imp_load_NtGdiDdQueryMoCompStatus"}
