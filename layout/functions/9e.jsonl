@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54368,"/size":112,"@id":"EnumFontFamiliesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31990,"/size":18,"@id":"__imp_load_CreateEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40460,"/size":20,"@id":"__imp_load_GdiPlayScript"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45276,"/size":18,"@id":"__imp_load_PolyBezierToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":272,"@id":"EnumFontFamiliesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61901,"/size":18,"@id":"__imp_load_CreateEnhMetaFileA"}
