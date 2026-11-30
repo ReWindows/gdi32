@@ -1,7 +1,7 @@
-{"/rva":37280,"/size":0,"/vaddr":6442488224,"@id":"DdEntry53"}
-{"/rva":26416,"/size":0,"/vaddr":6442477360,"@id":"GetOPMRandomNumber"}
-{"/rva":26496,"/size":0,"/vaddr":6442477440,"@id":"GetTextCharsetInfo"}
-{"/rva":36256,"/size":12,"/vaddr":6442487200,"@id":"NtGdiDdDestroyD3DBuffer"}
-{"/rva":44992,"/size":12,"/vaddr":6442495936,"@id":"SetRelAbs"}
+{"/rva":36000,"/size":0,"/vaddr":6442486944,"@id":"DdEntry53"}
+{"/rva":25136,"/size":0,"/vaddr":6442476080,"@id":"GetOPMRandomNumber"}
+{"/rva":25216,"/size":0,"/vaddr":6442476160,"@id":"GetTextCharsetInfo"}
+{"/rva":34976,"/size":12,"/vaddr":6442485920,"@id":"NtGdiDdDestroyD3DBuffer"}
+{"/rva":43712,"/size":12,"/vaddr":6442494656,"@id":"SetRelAbs"}
 {"/rva":156016,"/size":0,"/vaddr":6442606960,"@id":"__imp_PlayEnhMetaFile"}
-{"/rva":28038,"/size":0,"/vaddr":6442478982,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_2_dll"}
+{"/rva":26758,"/size":0,"/vaddr":6442477702,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_2_dll"}

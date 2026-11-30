@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25344,"/size":16,"@id":"CLIPOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22672,"/size":80,"@id":"CreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13648,"/size":992,"@id":"GetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26512,"/size":16,"@id":"HT_Get8BPPFormatPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46744,"/size":18,"@id":"__imp_load_GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21504,"/size":64,"@id":"wil_details_GetNtDllModuleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24064,"/size":16,"@id":"CLIPOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21392,"/size":80,"@id":"CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13488,"/size":992,"@id":"GetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25232,"/size":16,"@id":"HT_Get8BPPFormatPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45464,"/size":18,"@id":"__imp_load_GdiComment"}
