@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37216,"/size":12,"@id":"DeviceCapabilitiesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19856,"/size":96,"@id":"LineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37232,"/size":12,"@id":"DeviceCapabilitiesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19968,"/size":96,"@id":"LineTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4176,"/size":80,"@id":"SetROP2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28236,"/size":20,"@id":"__imp_load_GetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30252,"/size":20,"@id":"__imp_load_GetProcessSessionFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36332,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28252,"/size":20,"@id":"__imp_load_GetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30268,"/size":20,"@id":"__imp_load_GetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36348,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompFormats"}

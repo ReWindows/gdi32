@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24000,"/size":80,"@id":"EndDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39045,"/size":27,"@id":"__imp_load_GdiDeleteLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40684,"/size":20,"@id":"__imp_load_GdiQueryTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42572,"/size":20,"@id":"__imp_load_GetMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24112,"/size":80,"@id":"EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39253,"/size":27,"@id":"__imp_load_GdiDeleteLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40924,"/size":20,"@id":"__imp_load_GdiQueryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42812,"/size":20,"@id":"__imp_load_GetMetaFileA"}

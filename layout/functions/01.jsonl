@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36000,"/size":12,"@id":"DdEntry27"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36012,"/size":20,"@id":"__imp_load_NtGdiDdGetAvailDriverMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35340,"/size":20,"@id":"__imp_load_NtGdiDxgGenericThunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43500,"/size":20,"@id":"__imp_load_PolyTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28556,"/size":20,"@id":"__imp_load_SetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36016,"/size":12,"@id":"DdEntry27"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36028,"/size":20,"@id":"__imp_load_NtGdiDdGetAvailDriverMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35356,"/size":20,"@id":"__imp_load_NtGdiDxgGenericThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43740,"/size":20,"@id":"__imp_load_PolyTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28572,"/size":20,"@id":"__imp_load_SetDIBColorTable"}

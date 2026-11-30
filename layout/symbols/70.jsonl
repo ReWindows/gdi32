@@ -1,5 +1,5 @@
-{"/rva":35648,"/size":0,"/vaddr":6442486592,"@id":"DdEntry17"}
-{"/rva":8720,"/size":96,"/vaddr":6442459664,"@id":"GdiGetEntry"}
-{"/rva":133939,"/size":0,"/vaddr":6442584883,"@id":"UspFreeMem"}
-{"/rva":154456,"/size":0,"/vaddr":6442605400,"@id":"__imp_GdiReleaseLocalDC"}
-{"/rva":62208,"/size":0,"/vaddr":6442513152,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":35664,"/size":0,"/vaddr":6442486608,"@id":"DdEntry17"}
+{"/rva":8832,"/size":96,"/vaddr":6442459776,"@id":"GdiGetEntry"}
+{"/rva":138303,"/size":0,"/vaddr":6442589247,"@id":"UspFreeMem"}
+{"/rva":158608,"/size":0,"/vaddr":6442609552,"@id":"__imp_GdiReleaseLocalDC"}
+{"/rva":66304,"/size":0,"/vaddr":6442517248,"@id":"__imp_UnhandledExceptionFilter"}
