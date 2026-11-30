@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":270608,"/size":32,"@id":"#ordinal1004"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488128,"/size":32,"@id":"DdSetColorKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321344,"/size":16,"@id":"NtBindCompositionSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318800,"/size":16,"@id":"NtGdiGetTextFaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317568,"/size":16,"@id":"NtUserCreateCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271248,"/size":32,"@id":"#ordinal1004"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488288,"/size":32,"@id":"DdSetColorKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323360,"/size":16,"@id":"NtBindCompositionSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320816,"/size":16,"@id":"NtGdiGetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319584,"/size":16,"@id":"NtUserCreateCaret"}

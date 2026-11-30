@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":281852,"/size":100,"@id":"?getCoverageTable@otlMultiSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282172,"/size":100,"@id":"?getCoverageTable@otlMultiSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46008,"/size":260,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47388,"/size":211,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322128,"/size":16,"@id":"NtDCompositionSetResourceDeletedNotificationTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140560,"/size":624,"@id":"ScriptStringOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47384,"/size":211,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324144,"/size":16,"@id":"NtDCompositionSetResourceDeletedNotificationTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140208,"/size":624,"@id":"ScriptStringOut"}
