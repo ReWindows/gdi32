@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":663208,"/size":64,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663224,"/size":64,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82664,"/size":429,"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72488,"/size":99,"@id":"?Release@?$MemoryBuffer@K@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324000,"/size":508,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
