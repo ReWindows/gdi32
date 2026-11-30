@@ -1,4 +1,5 @@
-{"@id":"CreatePalette","symbol_ids":["CreatePalette","CreatePalette_Forwarder"]}
-{"@id":"GetDeviceCaps","symbol_ids":["GetDeviceCaps","GetDeviceCaps_Forwarder"]}
-{"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
-{"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}
+{"@id":"CLIPOBJ_bEnum","symbol_ids":["CLIPOBJ_bEnum","NtGdiCLIPOBJ_bEnum"]}
+{"@id":"CreatePalette","symbol_ids":["CreatePalette","CreatePaletteStub"]}
+{"@id":"GetDeviceCaps","symbol_ids":["GetDeviceCaps"]}
+{"@id":"HT_Get8BPPFormatPalette","symbol_ids":["HT_Get8BPPFormatPalette","NtGdiHT_Get8BPPFormatPalette"]}
+{"@id":"__imp_load_GdiComment","symbol_ids":["__imp_load_GdiComment"]}
