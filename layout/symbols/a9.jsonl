@@ -1,8 +1,8 @@
-{"/rva":140201,"/size":0,"/vaddr":6442591145,"@id":"D3DKMTCheckMonitorPowerState"}
-{"/rva":47552,"/size":12,"/vaddr":6442498496,"@id":"NtGdiDdQueryDirectDrawObject"}
-{"/rva":91248,"/size":0,"/vaddr":6442542192,"@id":"__imp_GetCurrentProcess"}
-{"/rva":195848,"/size":0,"/vaddr":6442646792,"@id":"__imp_GetGlyphIndicesA"}
-{"/rva":193048,"/size":0,"/vaddr":6442643992,"@id":"__imp_OffsetWindowOrgEx"}
-{"/rva":196104,"/size":0,"/vaddr":6442647048,"@id":"__imp_PaintRgn"}
-{"/rva":91504,"/size":0,"/vaddr":6442542448,"@id":"__imp_SetThreadpoolTimer"}
-{"/rva":35718,"/size":12,"/vaddr":6442486662,"@id":"_o__initialize_narrow_environment"}
+{"/rva":134905,"/size":0,"/vaddr":6442585849,"@id":"D3DKMTCheckMonitorPowerState"}
+{"/rva":47152,"/size":12,"/vaddr":6442498096,"@id":"NtGdiDdQueryDirectDrawObject"}
+{"/rva":87120,"/size":0,"/vaddr":6442538064,"@id":"__imp_GetCurrentProcess"}
+{"/rva":191752,"/size":0,"/vaddr":6442642696,"@id":"__imp_GetGlyphIndicesA"}
+{"/rva":188952,"/size":0,"/vaddr":6442639896,"@id":"__imp_OffsetWindowOrgEx"}
+{"/rva":192008,"/size":0,"/vaddr":6442642952,"@id":"__imp_PaintRgn"}
+{"/rva":87328,"/size":0,"/vaddr":6442538272,"@id":"__imp_SetThreadpoolTimer"}
+{"/rva":35350,"/size":12,"/vaddr":6442486294,"@id":"_o__initialize_narrow_environment"}

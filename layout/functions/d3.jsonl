@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59932,"/size":44,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27968,"/size":64,"@id":"CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15504,"/size":80,"@id":"SetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81868,"/size":116,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55308,"/size":20,"@id":"__imp_load_SetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59436,"/size":44,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26784,"/size":64,"@id":"CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15280,"/size":80,"@id":"SetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79144,"/size":152,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54908,"/size":20,"@id":"__imp_load_SetBitmapDimensionEx"}

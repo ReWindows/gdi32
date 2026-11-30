@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62180,"/size":48,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76488,"/size":76,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51456,"/size":12,"@id":"GdiGetPageCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44896,"/size":16,"@id":"GetRandomRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40100,"/size":18,"@id":"__imp_load_StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61556,"/size":48,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73984,"/size":100,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51056,"/size":12,"@id":"GdiGetPageCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44496,"/size":16,"@id":"GetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39700,"/size":18,"@id":"__imp_load_StretchBlt"}

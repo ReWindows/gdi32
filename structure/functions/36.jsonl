@@ -3,4 +3,3 @@
 {"@id":"FONTOBJ_cGetAllGlyphHandles","symbol_ids":["FONTOBJ_cGetAllGlyphHandles","NtGdiFONTOBJ_cGetAllGlyphHandles"]}
 {"@id":"__imp_load_AddFontResourceWImpl","symbol_ids":["__imp_load_AddFontResourceWImpl"]}
 {"@id":"__scrt_uninitialize_crt","symbol_ids":["__scrt_uninitialize_crt"]}
-{"@id":"capture_previous_context","symbol_ids":["capture_previous_context"]}

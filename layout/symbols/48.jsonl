@@ -1,23 +1,23 @@
-{"/rva":140977,"/size":0,"/vaddr":6442591921,"@id":"D3DKMTCreateAllocation"}
-{"/rva":141985,"/size":0,"/vaddr":6442592929,"@id":"D3DKMTCreatePagingQueue"}
-{"/rva":148884,"/size":0,"/vaddr":6442599828,"@id":"D3DKMTOpenSyncObjectFromNtHandle"}
-{"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsPolygonPresent"}
-{"/rva":43040,"/size":84,"/vaddr":6442493984,"@id":"IsSetMetaFileBitsExPresent"}
-{"/rva":56192,"/size":84,"/vaddr":6442507136,"@id":"IsUpdateColorsPresent"}
-{"/rva":48064,"/size":12,"/vaddr":6442499008,"@id":"NtGdiDdWaitForVerticalBlank"}
-{"/rva":36528,"/size":16,"/vaddr":6442487472,"@id":"NtGdiEngFillPath"}
-{"/rva":55040,"/size":12,"/vaddr":6442505984,"@id":"ResetDCA"}
-{"/rva":106376,"/size":0,"/vaddr":6442557320,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
-{"/rva":193056,"/size":0,"/vaddr":6442644000,"@id":"__imp_GdiGradientFill"}
-{"/rva":92568,"/size":0,"/vaddr":6442543512,"@id":"__imp_NtGdiSetRectRgn"}
-{"/rva":192528,"/size":0,"/vaddr":6442643472,"@id":"__imp_RectVisible"}
-{"/rva":91544,"/size":0,"/vaddr":6442542488,"@id":"__imp__o__cexit"}
-{"/rva":52492,"/size":20,"/vaddr":6442503436,"@id":"__imp_load_GdiTrackHDelete"}
-{"/rva":46636,"/size":20,"/vaddr":6442497580,"@id":"__imp_load_NtGdiDdCreateDirectDrawObject"}
-{"/rva":47340,"/size":20,"/vaddr":6442498284,"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo"}
-{"/rva":54988,"/size":20,"/vaddr":6442505932,"@id":"__imp_load_RemoveFontResourceExW"}
-{"/rva":55884,"/size":20,"/vaddr":6442506828,"@id":"__imp_load_StrokeAndFillPath"}
-{"/rva":32960,"/size":56,"/vaddr":6442483904,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/rva":182656,"/size":0,"/vaddr":6442633600,"@id":"g_wil_details_featureProcessUsageHook"}
-{"/procedure_size":52,"/rva":82448,"/size":52,"/vaddr":6442533392,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":27,"/rva":82400,"/size":27,"/vaddr":6442533344,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":135681,"/size":0,"/vaddr":6442586625,"@id":"D3DKMTCreateAllocation"}
+{"/rva":136689,"/size":0,"/vaddr":6442587633,"@id":"D3DKMTCreatePagingQueue"}
+{"/rva":143588,"/size":0,"/vaddr":6442594532,"@id":"D3DKMTOpenSyncObjectFromNtHandle"}
+{"/rva":55792,"/size":0,"/vaddr":6442506736,"@id":"IsPolygonPresent"}
+{"/rva":42640,"/size":84,"/vaddr":6442493584,"@id":"IsSetMetaFileBitsExPresent"}
+{"/rva":55792,"/size":84,"/vaddr":6442506736,"@id":"IsUpdateColorsPresent"}
+{"/rva":47664,"/size":12,"/vaddr":6442498608,"@id":"NtGdiDdWaitForVerticalBlank"}
+{"/rva":36128,"/size":16,"/vaddr":6442487072,"@id":"NtGdiEngFillPath"}
+{"/rva":54640,"/size":12,"/vaddr":6442505584,"@id":"ResetDCA"}
+{"/rva":101080,"/size":0,"/vaddr":6442552024,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/rva":188960,"/size":0,"/vaddr":6442639904,"@id":"__imp_GdiGradientFill"}
+{"/rva":88392,"/size":0,"/vaddr":6442539336,"@id":"__imp_NtGdiSetRectRgn"}
+{"/rva":188432,"/size":0,"/vaddr":6442639376,"@id":"__imp_RectVisible"}
+{"/rva":87368,"/size":0,"/vaddr":6442538312,"@id":"__imp__o__cexit"}
+{"/rva":52092,"/size":20,"/vaddr":6442503036,"@id":"__imp_load_GdiTrackHDelete"}
+{"/rva":46236,"/size":20,"/vaddr":6442497180,"@id":"__imp_load_NtGdiDdCreateDirectDrawObject"}
+{"/rva":46940,"/size":20,"/vaddr":6442497884,"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo"}
+{"/rva":54588,"/size":20,"/vaddr":6442505532,"@id":"__imp_load_RemoveFontResourceExW"}
+{"/rva":55484,"/size":20,"/vaddr":6442506428,"@id":"__imp_load_StrokeAndFillPath"}
+{"/rva":33388,"/size":56,"/vaddr":6442484332,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/rva":177152,"/size":0,"/vaddr":6442628096,"@id":"g_wil_details_featureProcessUsageHook"}
+{"/procedure_size":52,"/rva":79760,"/size":52,"/vaddr":6442530704,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":27,"/rva":79712,"/size":27,"/vaddr":6442530656,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

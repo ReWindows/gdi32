@@ -4,4 +4,5 @@
 {"@id":"GetWinMetaFileBits","symbol_ids":["GetWinMetaFileBits"]}
 {"@id":"__imp_load_ExtCreatePen","symbol_ids":["__imp_load_ExtCreatePen"]}
 {"@id":"__imp_load_UpdateICMRegKeyA","symbol_ids":["__imp_load_UpdateICMRegKeyA"]}
+{"@id":"`anonymous namespace'::__GSGetV3FrameOffset","symbol_ids":["`anonymous namespace'::__GSGetV3FrameOffset"]}
 {"@id":"initialize_legacy_wide_specifiers","symbol_ids":["initialize_legacy_wide_specifiers"]}

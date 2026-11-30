@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48480,"/size":12,"@id":"EngCreateDeviceBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25328,"/size":128,"@id":"EnumEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34884,"/size":668,"@id":"__isa_available_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48080,"/size":12,"@id":"EngCreateDeviceBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24080,"/size":96,"@id":"EnumEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34512,"/size":664,"@id":"__isa_available_init"}

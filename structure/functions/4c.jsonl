@@ -3,5 +3,5 @@
 {"@id":"QueryFontAssocStatus","symbol_ids":["QueryFontAssocStatus"]}
 {"@id":"__imp_load_GetWindowOrgEx","symbol_ids":["__imp_load_GetWindowOrgEx"]}
 {"@id":"__imp_load_SetMiterLimitImpl","symbol_ids":["__imp_load_SetMiterLimitImpl"]}
-{"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
+{"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure","`anonymous namespace'::_GsFailureOnError::_HandleError"]}
 {"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"]}

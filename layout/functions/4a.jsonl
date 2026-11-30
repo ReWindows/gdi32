@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36656,"/size":16,"@id":"EngStretchBltROP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51680,"/size":12,"@id":"GdiIsMetaPrintDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52896,"/size":12,"@id":"GetCharABCWidthsFloatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16864,"/size":80,"@id":"SetStretchBltMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48812,"/size":20,"@id":"__imp_load_EngGetDriverName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41966,"/size":18,"@id":"__imp_load_TranslateCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":16,"@id":"EngStretchBltROP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51280,"/size":12,"@id":"GdiIsMetaPrintDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52496,"/size":12,"@id":"GetCharABCWidthsFloatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16768,"/size":80,"@id":"SetStretchBltMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48412,"/size":20,"@id":"__imp_load_EngGetDriverName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41566,"/size":18,"@id":"__imp_load_TranslateCharsetInfo"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21552,"/size":64,"@id":"CreateBrushIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51200,"/size":12,"@id":"GdiGetBitmapBitsSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29024,"/size":80,"@id":"ResizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35832,"/size":120,"@id":"_vsnwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20944,"/size":64,"@id":"CreateBrushIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50800,"/size":12,"@id":"GdiGetBitmapBitsSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27616,"/size":80,"@id":"ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35464,"/size":88,"@id":"_vsnwprintf"}
