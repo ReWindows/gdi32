@@ -1,2 +1,11 @@
-{"@id":"AbortDoc","symbol_ids":["AbortDoc","AbortDoc_Stub","Arc","Arc_Stub","CreateBrushIndirect","CreateBrushIndirect_Stub","CreateColorSpaceW","CreateColorSpaceW_Stub","CreateFontA","CreateFontA_Stub","CreateHatchBrush","CreateHatchBrush_Stub","DeleteColorSpace","DeleteColorSpace_Stub","Ellipse","Ellipse_Stub","EnumFontFamiliesW","EnumFontFamiliesW_Stub","ExtCreatePen","ExtCreatePen_Stub","ExtSelectClipRgn","ExtSelectClipRgn_Stub","GetCharacterPlacementA","GetCharacterPlacementA_Stub","GetCharacterPlacementW","GetCharacterPlacementW_Stub","GetCurrentPositionEx","GetCurrentPositionEx_Stub","GetEnhMetaFileA","GetEnhMetaFileA_Stub","GetFontLanguageInfo","GetFontLanguageInfo_Stub","GetGlyphIndicesA","GetGlyphIndicesA_Stub","GetGlyphOutlineA","GetGlyphOutlineA_Stub","GetMetaFileA","GetMetaFileA_Stub","GetMetaFileW","GetMetaFileW_Stub","GetROP2","GetROP2_Stub","GetTextExtentPointA","GetTextExtentPointA_Stub","GetTextMetricsA","GetTextMetricsA_Stub","GetViewportExtEx","GetViewportExtEx_Stub","MaskBlt","MaskBlt_Stub","Polygon","Polygon_Stub","SetColorSpace","SetColorSpace_Stub","SetDCPenColor","SetDCPenColor_Stub","SetICMMode","SetICMMode_Stub","SetROP2","SetROP2_Stub","StrokeAndFillPath","StrokeAndFillPath_Stub","StrokePath","StrokePath_Stub","TextOutA","TextOutA_Stub","UnrealizeObject","UnrealizeObject_Stub"]}
+{"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"]}
+{"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"]}
+{"@id":"AbortDoc","symbol_ids":["AbortDoc"]}
+{"@id":"DdEntry15","symbol_ids":["DdEntry15","NtGdiDdCreateDirectDrawObject"]}
+{"@id":"GetAspectRatioFilterEx","symbol_ids":["GetAspectRatioFilterEx"]}
+{"@id":"GetCertificateByHandle","symbol_ids":["GetCertificateByHandle","NtGdiGetCertificateByHandle"]}
+{"@id":"__imp_load_EnumICMProfilesA","symbol_ids":["__imp_load_EnumICMProfilesA"]}
+{"@id":"__imp_load_GdiConvertBrush","symbol_ids":["__imp_load_GdiConvertBrush"]}
+{"@id":"__imp_load_GdiEntry14","symbol_ids":["__imp_load_GdiEntry14"]}
+{"@id":"__imp_load_GetRasterizerCaps","symbol_ids":["__imp_load_GetRasterizerCaps"]}
 {"@id":"__imp_load_SetEnhMetaFileBits","symbol_ids":["__imp_load_SetEnhMetaFileBits"]}

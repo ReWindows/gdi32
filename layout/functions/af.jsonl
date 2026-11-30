@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25440,"/size":144,"@id":"GetGlyphOutlineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51552,"/size":12,"@id":"GdiGetVariationStoreDelta"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20368,"/size":144,"@id":"GetGlyphOutlineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53964,"/size":20,"@id":"__imp_load_GetMetaRgn"}
