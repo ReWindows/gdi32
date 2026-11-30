@@ -12,4 +12,5 @@
 {"@id":"NtGdiGetCharABCWidthsW","symbol_ids":["NtGdiGetCharABCWidthsW","ZwGdiGetCharABCWidthsW"]}
 {"@id":"NtUserIsWindowBroadcastingDpiToChildren","symbol_ids":["NtUserIsWindowBroadcastingDpiToChildren","ZwUserIsWindowBroadcastingDpiToChildren"]}
 {"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}
+{"@id":"StringLengthWorkerA","symbol_ids":["StringLengthWorkerA"]}
 {"@id":"bGetCharABCWidthsA","symbol_ids":["bGetCharABCWidthsA"]}

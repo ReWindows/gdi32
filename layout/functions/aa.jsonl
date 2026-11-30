@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17608,"/size":64,"@id":"?CopySyllableIntoCharBuffer@UniversalEngineShaper@@IEAAXAEAVCShapingString@@GGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16260,"/size":556,"@id":"?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205360,"/size":5344,"@id":"?apply@otlChainingLookup@@QEAAJJPEAVotlList@@0AEAVotlResourceMgr@@GGJGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325600,"/size":64,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529920,"/size":48,"@id":"CreateDIBPatternBrushPt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338272,"/size":16,"@id":"NtDCompositionReleaseResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338512,"/size":16,"@id":"NtDCompositionSetResourceReferenceArrayProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348768,"/size":16,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350656,"/size":16,"@id":"NtUserSwitchDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333000,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325568,"/size":64,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529840,"/size":48,"@id":"CreateDIBPatternBrushPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338240,"/size":16,"@id":"NtDCompositionReleaseResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338480,"/size":16,"@id":"NtDCompositionSetResourceReferenceArrayProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348736,"/size":16,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350624,"/size":16,"@id":"NtUserSwitchDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332968,"/size":12,"@id":"memcpy"}
