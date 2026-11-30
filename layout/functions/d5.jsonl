@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37408,"/size":6,"@id":"GdiAddGlsRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54624,"/size":96,"@id":"SetWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40966,"/size":26,"@id":"__imp_load_GetEUDCTimeStamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37456,"/size":6,"@id":"GdiAddGlsRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54656,"/size":96,"@id":"SetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41014,"/size":26,"@id":"__imp_load_GetEUDCTimeStamp"}

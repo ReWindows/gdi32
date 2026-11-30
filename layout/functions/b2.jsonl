@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30960,"/size":16,"@id":"D3DKMTUpdateOverlay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48224,"/size":140,"@id":"D3DKMTWaitForSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41286,"/size":26,"@id":"__imp_load_GetGraphicsMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42406,"/size":26,"@id":"__imp_load_NamedEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31008,"/size":16,"@id":"D3DKMTUpdateOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48256,"/size":140,"@id":"D3DKMTWaitForSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41334,"/size":26,"@id":"__imp_load_GetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42454,"/size":26,"@id":"__imp_load_NamedEscape"}

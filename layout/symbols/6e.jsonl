@@ -1,8 +1,8 @@
-{"/rva":19040,"/size":64,"/vaddr":6442469984,"@id":"GetBkColorStub"}
-{"/rva":26776,"/size":0,"/vaddr":6442477720,"@id":"IsEnumMetaFilePresent"}
-{"/rva":44584,"/size":0,"/vaddr":6442495528,"@id":"IsExtTextOutAImplPresent"}
-{"/rva":30304,"/size":16,"/vaddr":6442481248,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
-{"/rva":53392,"/size":0,"/vaddr":6442504336,"@id":"PlayMetaFile"}
+{"/rva":19088,"/size":64,"/vaddr":6442470032,"@id":"GetBkColorStub"}
+{"/rva":26824,"/size":0,"/vaddr":6442477768,"@id":"IsEnumMetaFilePresent"}
+{"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsExtTextOutAImplPresent"}
+{"/rva":30352,"/size":16,"/vaddr":6442481296,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
+{"/rva":53424,"/size":0,"/vaddr":6442504368,"@id":"PlayMetaFile"}
 {"/rva":148248,"/size":0,"/vaddr":6442599192,"@id":"__imp_CreateMetaFileA"}
 {"/rva":145544,"/size":0,"/vaddr":6442596488,"@id":"__imp_EngComputeGlyphSet"}
 {"/rva":144648,"/size":0,"/vaddr":6442595592,"@id":"__imp_NtGdiBRUSHOBJ_ulGetBrushColor"}

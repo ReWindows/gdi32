@@ -1,8 +1,8 @@
-{"/rva":49728,"/size":0,"/vaddr":6442500672,"@id":"CreateMetaFileA"}
-{"/rva":28800,"/size":16,"/vaddr":6442479744,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/rva":43136,"/size":6,"/vaddr":6442494080,"@id":"STROBJ_bGetAdvanceWidths"}
-{"/rva":12944,"/size":80,"/vaddr":6442463888,"@id":"SetTextColor"}
-{"/rva":45680,"/size":90,"/vaddr":6442496624,"@id":"__GSHandlerCheckCommon"}
+{"/rva":49760,"/size":0,"/vaddr":6442500704,"@id":"CreateMetaFileA"}
+{"/rva":28848,"/size":16,"/vaddr":6442479792,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/rva":43184,"/size":6,"/vaddr":6442494128,"@id":"STROBJ_bGetAdvanceWidths"}
+{"/rva":12992,"/size":80,"/vaddr":6442463936,"@id":"SetTextColor"}
+{"/rva":45728,"/size":90,"/vaddr":6442496672,"@id":"__GSHandlerCheckCommon"}
 {"/rva":144104,"/size":0,"/vaddr":6442595048,"@id":"__imp_CreateFontIndirectA"}
 {"/rva":147912,"/size":0,"/vaddr":6442598856,"@id":"__imp_EndPageImpl"}
 {"/rva":148208,"/size":0,"/vaddr":6442599152,"@id":"__imp_GetEnhMetaFileHeader"}
@@ -11,4 +11,4 @@
 {"/rva":59216,"/size":0,"/vaddr":6442510160,"@id":"__imp_NtGdiDdDDISetQueuedLimit"}
 {"/rva":145168,"/size":0,"/vaddr":6442596112,"@id":"__imp_NtGdiDdGetDriverInfo"}
 {"/rva":147640,"/size":0,"/vaddr":6442598584,"@id":"__imp_SetICMProfileW"}
-{"/rva":43494,"/size":26,"/vaddr":6442494438,"@id":"__imp_load_SetBitmapDimensionEx"}
+{"/rva":43542,"/size":26,"/vaddr":6442494486,"@id":"__imp_load_SetBitmapDimensionEx"}

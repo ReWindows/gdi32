@@ -1,9 +1,9 @@
-{"/rva":33824,"/size":0,"/vaddr":6442484768,"@id":"DdEntry3"}
-{"/rva":33952,"/size":6,"/vaddr":6442484896,"@id":"NtGdiDdGetFlipStatus"}
-{"/rva":13600,"/size":224,"/vaddr":6442464544,"@id":"StretchDIBits"}
+{"/rva":33872,"/size":0,"/vaddr":6442484816,"@id":"DdEntry3"}
+{"/rva":34000,"/size":6,"/vaddr":6442484944,"@id":"NtGdiDdGetFlipStatus"}
+{"/rva":13648,"/size":224,"/vaddr":6442464592,"@id":"StretchDIBits"}
 {"/rva":59992,"/size":0,"/vaddr":6442510936,"@id":"__guard_ss_verify_sp_fptr"}
 {"/rva":143704,"/size":0,"/vaddr":6442594648,"@id":"__imp_CreateSolidBrush"}
 {"/rva":147928,"/size":0,"/vaddr":6442598872,"@id":"__imp_EscapeImpl"}
 {"/rva":146272,"/size":0,"/vaddr":6442597216,"@id":"__imp_GdiEntry14"}
-{"/rva":23670,"/size":26,"/vaddr":6442474614,"@id":"__imp_load_CreateDIBPatternBrushPt"}
-{"/rva":42534,"/size":26,"/vaddr":6442493478,"@id":"__imp_load_NtGdiPATHOBJ_vEnumStart"}
+{"/rva":23718,"/size":26,"/vaddr":6442474662,"@id":"__imp_load_CreateDIBPatternBrushPt"}
+{"/rva":42582,"/size":26,"/vaddr":6442493526,"@id":"__imp_load_NtGdiPATHOBJ_vEnumStart"}

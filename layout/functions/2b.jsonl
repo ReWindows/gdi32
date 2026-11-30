@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29856,"/size":16,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30944,"/size":16,"@id":"D3DKMTUpdateGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36352,"/size":6,"@id":"EngQueryLocalTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24080,"/size":6,"@id":"GetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13424,"/size":32,"@id":"GetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44842,"/size":12,"@id":"__imp_load_FillPathImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38470,"/size":26,"@id":"__imp_load_GdiEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29904,"/size":16,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30992,"/size":16,"@id":"D3DKMTUpdateGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36400,"/size":6,"@id":"EngQueryLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24128,"/size":6,"@id":"GetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13472,"/size":32,"@id":"GetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44890,"/size":12,"@id":"__imp_load_FillPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38518,"/size":26,"@id":"__imp_load_GdiEntry5"}

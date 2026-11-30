@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28800,"/size":16,"@id":"D3DKMTDestroyAllocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30528,"/size":16,"@id":"D3DKMTSetProcessSchedulingPriorityBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36448,"/size":6,"@id":"EngStretchBltROP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39264,"/size":6,"@id":"GdiIsMetaPrintDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40448,"/size":6,"@id":"GetCharABCWidthsFloatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14096,"/size":64,"@id":"SetStretchBltMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35942,"/size":26,"@id":"__imp_load_EngGetDriverName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26110,"/size":12,"@id":"__imp_load_TranslateCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28848,"/size":16,"@id":"D3DKMTDestroyAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30576,"/size":16,"@id":"D3DKMTSetProcessSchedulingPriorityBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":6,"@id":"EngStretchBltROP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39312,"/size":6,"@id":"GdiIsMetaPrintDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40496,"/size":6,"@id":"GetCharABCWidthsFloatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14144,"/size":64,"@id":"SetStretchBltMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35990,"/size":26,"@id":"__imp_load_EngGetDriverName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26158,"/size":12,"@id":"__imp_load_TranslateCharsetInfo"}

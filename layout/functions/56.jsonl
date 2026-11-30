@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23952,"/size":6,"@id":"GdiTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42368,"/size":6,"@id":"MirrorRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24962,"/size":12,"@id":"__imp_load_SetViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45808,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24000,"/size":6,"@id":"GdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42416,"/size":6,"@id":"MirrorRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25010,"/size":12,"@id":"__imp_load_SetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45856,"/size":32,"@id":"_guard_dispatch_icall_nop"}

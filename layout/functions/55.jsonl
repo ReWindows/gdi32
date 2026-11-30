@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31008,"/size":16,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42086,"/size":26,"@id":"__imp_load_GetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43078,"/size":26,"@id":"__imp_load_NtGdiSTROBJ_bEnumPositionsOnly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":16,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42134,"/size":26,"@id":"__imp_load_GetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43126,"/size":26,"@id":"__imp_load_NtGdiSTROBJ_bEnumPositionsOnly"}

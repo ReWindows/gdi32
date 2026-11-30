@@ -1,6 +1,6 @@
 {"/rva":64608,"/size":0,"/vaddr":6442515552,"@id":"??_C@_1EA@HIBBHGED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAc?$AAr?$AAe?$AAa?$AAt?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
-{"/rva":29520,"/size":0,"/vaddr":6442480464,"@id":"D3DKMTMakeResident"}
-{"/rva":52496,"/size":144,"/vaddr":6442503440,"@id":"GetTextExtentExPointIStub"}
+{"/rva":29568,"/size":0,"/vaddr":6442480512,"@id":"D3DKMTMakeResident"}
+{"/rva":52528,"/size":144,"/vaddr":6442503472,"@id":"GetTextExtentExPointIStub"}
 {"/rva":144808,"/size":0,"/vaddr":6442595752,"@id":"__imp_CreateColorSpaceW"}
 {"/rva":143392,"/size":0,"/vaddr":6442594336,"@id":"__imp_CreateCompatibleDC"}
 {"/rva":144392,"/size":0,"/vaddr":6442595336,"@id":"__imp_GetEnhMetaFileDescriptionA"}
@@ -8,4 +8,4 @@
 {"/rva":145040,"/size":0,"/vaddr":6442595984,"@id":"__imp_NtGdiDdCreateD3DBuffer"}
 {"/rva":58768,"/size":0,"/vaddr":6442509712,"@id":"__imp_NtGdiDdDDIOfferAllocations"}
 {"/rva":147248,"/size":0,"/vaddr":6442598192,"@id":"__imp_NtGdiHT_Get8BPPMaskPalette"}
-{"/rva":36070,"/size":26,"/vaddr":6442487014,"@id":"__imp_load_EngLoadModule"}
+{"/rva":36118,"/size":26,"/vaddr":6442487062,"@id":"__imp_load_EngLoadModule"}

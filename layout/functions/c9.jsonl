@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29072,"/size":16,"@id":"D3DKMTFlushHeapTransitions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13120,"/size":64,"@id":"SetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23024,"/size":8,"@id":"SetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37414,"/size":26,"@id":"__imp_load_GdiAddInitialFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25526,"/size":26,"@id":"__imp_load_GetFontRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43718,"/size":26,"@id":"__imp_load_SetICMProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29120,"/size":16,"@id":"D3DKMTFlushHeapTransitions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13168,"/size":64,"@id":"SetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23072,"/size":8,"@id":"SetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37462,"/size":26,"@id":"__imp_load_GdiAddInitialFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25574,"/size":26,"@id":"__imp_load_GetFontRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43766,"/size":26,"@id":"__imp_load_SetICMProfileA"}

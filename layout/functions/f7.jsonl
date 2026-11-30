@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34304,"/size":6,"@id":"DdEntry43"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10384,"/size":144,"@id":"ExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38496,"/size":6,"@id":"GdiEntry5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38720,"/size":6,"@id":"GdiGetBatchLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39360,"/size":6,"@id":"GdiIsTrackingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24400,"/size":6,"@id":"SetGraphicsMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45346,"/size":12,"@id":"__imp_load_GetEnhMetaFileDescriptionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45034,"/size":12,"@id":"__imp_load_SetTextAlignImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34352,"/size":6,"@id":"DdEntry43"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10384,"/size":192,"@id":"ExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38544,"/size":6,"@id":"GdiEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38768,"/size":6,"@id":"GdiGetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39408,"/size":6,"@id":"GdiIsTrackingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24448,"/size":6,"@id":"SetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45394,"/size":12,"@id":"__imp_load_GetEnhMetaFileDescriptionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45082,"/size":12,"@id":"__imp_load_SetTextAlignImpl"}
