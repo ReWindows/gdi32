@@ -1,5 +1,1 @@
-{"@id":"D3DKMTOpenAdapterFromHdc","symbol_ids":["D3DKMTOpenAdapterFromHdc","NtGdiDdDDIOpenAdapterFromHdc"]}
-{"@id":"NtGdiCreateSolidBrush","symbol_ids":["NtGdiCreateSolidBrush"]}
-{"@id":"__imp_load_EngUnicodeToMultiByteN","symbol_ids":["__imp_load_EngUnicodeToMultiByteN"]}
-{"@id":"__imp_load_NtGdiGetPerBandInfo","symbol_ids":["__imp_load_NtGdiGetPerBandInfo"]}
 {"@id":"__imp_load_RemoveFontMemResourceEx","symbol_ids":["__imp_load_RemoveFontMemResourceEx"]}

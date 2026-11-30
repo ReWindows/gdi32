@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4464,"/size":160,"@id":"ExtTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49168,"/size":16,"@id":"NtGdiAddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21440,"/size":32,"@id":"__imp_load_GdiAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52928,"/size":32,"@id":"__imp_load_NtGdiExtTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63008,"/size":32,"@id":"__imp_load_SetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32368,"/size":16,"@id":"CreateMetaFileA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14368,"/size":144,"@id":"ExtTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28624,"/size":16,"@id":"SetWorldTransform#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28400,"/size":32,"@id":"__imp_load_GdiAlphaBlend"}

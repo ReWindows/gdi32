@@ -1,5 +1,4 @@
-{"@id":"ExtTextOutA","symbol_ids":["ExtTextOutA"]}
-{"@id":"NtGdiAddFontResourceW","symbol_ids":["NtGdiAddFontResourceW"]}
+{"@id":"CreateMetaFileA#1","symbol_ids":["CreateMetaFileA"]}
+{"@id":"ExtTextOutA","symbol_ids":["ExtTextOutA","ExtTextOutA_Forwarder"]}
+{"@id":"SetWorldTransform#1","symbol_ids":["SetWorldTransform"]}
 {"@id":"__imp_load_GdiAlphaBlend","symbol_ids":["__imp_load_GdiAlphaBlend"]}
-{"@id":"__imp_load_NtGdiExtTextOutW","symbol_ids":["__imp_load_NtGdiExtTextOutW"]}
-{"@id":"__imp_load_SetSystemPaletteUse","symbol_ids":["__imp_load_SetSystemPaletteUse"]}
