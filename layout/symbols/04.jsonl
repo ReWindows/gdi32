@@ -1,0 +1,6 @@
+{"/rva":34368,"/size":0,"/vaddr":6442485312,"@id":"DdCreateFullscreenSprite"}
+{"/rva":47872,"/size":12,"/vaddr":6442498816,"@id":"GdiConvertBitmap"}
+{"/rva":37972,"/size":0,"/vaddr":6442488916,"@id":"IsGetBkColorPresent"}
+{"/rva":135479,"/size":0,"/vaddr":6442586423,"@id":"LpkTabbedTextOut"}
+{"/rva":35552,"/size":16,"/vaddr":6442486496,"@id":"SetMagicColors"}
+{"/rva":160944,"/size":0,"/vaddr":6442611888,"@id":"__imp_CreateFontIndirectWImpl"}

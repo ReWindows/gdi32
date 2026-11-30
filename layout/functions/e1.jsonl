@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":45664,"/size":12,"@id":"DdEntry41"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22960,"/size":80,"@id":"GetClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25568,"/size":96,"@id":"GetTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50668,"/size":20,"@id":"__imp_load_GdiWaitForTextReady"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55481,"/size":18,"@id":"__imp_load_StartPageImpl"}

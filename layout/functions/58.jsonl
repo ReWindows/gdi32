@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":33168,"/size":64,"@id":"EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48428,"/size":20,"@id":"__imp_load_GdiDeleteLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50220,"/size":20,"@id":"__imp_load_GdiQueryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52012,"/size":20,"@id":"__imp_load_GetMetaFileA"}

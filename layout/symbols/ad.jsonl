@@ -1,0 +1,9 @@
+{"/rva":43232,"/size":12,"/vaddr":6442494176,"@id":"AddFontResourceExA"}
+{"/rva":28736,"/size":0,"/vaddr":6442479680,"@id":"GetTextExtentExPointI"}
+{"/rva":40984,"/size":0,"/vaddr":6442491928,"@id":"IsPlayEnhMetaFilePresent"}
+{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsResizePalettePresent"}
+{"/rva":34576,"/size":16,"/vaddr":6442485520,"@id":"NtGdiEngCreateClip"}
+{"/rva":18736,"/size":80,"/vaddr":6442469680,"@id":"SetBkMode"}
+{"/rva":162208,"/size":0,"/vaddr":6442613152,"@id":"__imp_GdiConvertMetaFilePict"}
+{"/rva":47788,"/size":20,"/vaddr":6442498732,"@id":"__imp_load_GdiCleanCacheDC"}
+{"/rva":51500,"/size":20,"/vaddr":6442502444,"@id":"__imp_load_GetETM"}

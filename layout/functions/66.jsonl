@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":42192,"/size":12,"@id":"#ordinal1001"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48672,"/size":12,"@id":"GdiDrawStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48960,"/size":12,"@id":"GdiEntry16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50976,"/size":12,"@id":"GetCharABCWidthsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39264,"/size":12,"@id":"GetFontFileInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30848,"/size":96,"@id":"GetOutlineTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52416,"/size":12,"@id":"GetTextFaceAliasW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15072,"/size":560,"@id":"SetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48236,"/size":20,"@id":"__imp_load_GdiCreateLocalMetaFilePict"}

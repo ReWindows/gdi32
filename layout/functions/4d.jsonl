@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":19808,"/size":128,"@id":"CreateCompatibleDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44672,"/size":12,"@id":"DdEntry13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34784,"/size":16,"@id":"EngStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39296,"/size":12,"@id":"GetFontRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35600,"/size":16,"@id":"NtGdiXFORMOBJ_iGetXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54977,"/size":18,"@id":"__imp_load_EscapeImpl"}

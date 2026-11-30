@@ -1,0 +1,5 @@
+{"@id":"IsCreatePalettePresent","symbol_ids":["IsCreatePalettePresent","IsGetCurrentObjectPresent","IsGetObjectAPresent","IsGetObjectTypePresent","IsGetPaletteEntriesPresent","IsGetStockObjectPresent","IsGetSystemPaletteEntriesPresent","IsRealizePalettePresent","IsSelectPalettePresent"]}
+{"@id":"IsGetCharWidthAPresent","symbol_ids":["IsGetCharWidthAPresent","IsGetGlyphOutlineWPresent","IsGetKerningPairsAPresent","IsGetOutlineTextMetricsAPresent","IsGetTextExtentExPointWPresent"]}
+{"@id":"NtGdiPATHOBJ_bEnum","symbol_ids":["NtGdiPATHOBJ_bEnum","PATHOBJ_bEnum"]}
+{"@id":"SetColorAdjustment","symbol_ids":["SetColorAdjustment"]}
+{"@id":"__imp_load_GdiDllInitialize","symbol_ids":["__imp_load_GdiDllInitialize"]}

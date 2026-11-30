@@ -1,0 +1,6 @@
+{"/rva":115544,"/size":0,"/vaddr":6442566488,"@id":"D3DKMTDisplayMuxSwitchExecute"}
+{"/rva":35232,"/size":16,"/vaddr":6442486176,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/rva":162192,"/size":0,"/vaddr":6442613136,"@id":"__imp_GdiConvertEnhMetaFile"}
+{"/rva":163128,"/size":0,"/vaddr":6442614072,"@id":"__imp_GetLogColorSpaceA"}
+{"/rva":41434,"/size":22,"/vaddr":6442492378,"@id":"__imp_load_PlayMetaFile"}
+{"/rva":141173,"/size":0,"/vaddr":6442592117,"@id":"ftsWordBreak"}

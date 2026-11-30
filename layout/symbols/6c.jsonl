@@ -1,0 +1,10 @@
+{"/rva":119957,"/size":0,"/vaddr":6442570901,"@id":"D3DKMTOpenBundleObjectNtHandleFromName"}
+{"/rva":44704,"/size":12,"/vaddr":6442495648,"@id":"NtGdiDdColorControl"}
+{"/rva":162200,"/size":0,"/vaddr":6442613144,"@id":"__imp_GdiConvertFont"}
+{"/rva":162224,"/size":0,"/vaddr":6442613168,"@id":"__imp_GdiConvertRegion"}
+{"/rva":164024,"/size":0,"/vaddr":6442614968,"@id":"__imp_TraceLoggingGdiBatchInProcessing"}
+{"/rva":53132,"/size":20,"/vaddr":6442504076,"@id":"__imp_load_RemoveFontResourceTracking"}
+{"/rva":38446,"/size":18,"/vaddr":6442489390,"@id":"__imp_load_SetBkColor"}
+{"/rva":73248,"/size":0,"/vaddr":6442524192,"@id":"__sz_ext_ms_win_gdi_internal_desktop_l1_1_1_dll"}
+{"/rva":66472,"/size":0,"/vaddr":6442517416,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":79904,"/size":0,"/vaddr":6442530848,"@id":"ext-ms-win-gdi-font-l1-1-2_NULL_THUNK_DATA_DLN"}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":42992,"/size":16,"@id":"GdiSupportsFontChangeEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52128,"/size":12,"@id":"GetNearestColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50348,"/size":20,"@id":"__imp_load_GdiSetAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40812,"/size":20,"@id":"__imp_load_GetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36060,"/size":20,"@id":"__imp_load_SetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57926,"/size":26,"@id":"memset"}

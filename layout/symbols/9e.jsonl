@@ -1,0 +1,10 @@
+{"/rva":56720,"/size":112,"/vaddr":6442507664,"@id":"AnimatePaletteStub"}
+{"/rva":31168,"/size":0,"/vaddr":6442482112,"@id":"EnumFontFamiliesA"}
+{"/rva":34352,"/size":16,"/vaddr":6442485296,"@id":"NtGdiDDCCISetVCPFeature"}
+{"/rva":152976,"/size":0,"/vaddr":6442603920,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_1_dll"}
+{"/rva":162760,"/size":0,"/vaddr":6442613704,"@id":"__imp_GdiStartDocEMF"}
+{"/rva":160176,"/size":0,"/vaddr":6442611120,"@id":"__imp_SetMapMode"}
+{"/rva":41398,"/size":18,"/vaddr":6442492342,"@id":"__imp_load_CreateEnhMetaFileA"}
+{"/rva":50124,"/size":20,"/vaddr":6442501068,"@id":"__imp_load_GdiPlayScript"}
+{"/rva":55175,"/size":18,"/vaddr":6442506119,"@id":"__imp_load_PolyBezierToImpl"}
+{"/rva":95632,"/size":0,"/vaddr":6442546576,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-0_NULL_THUNK_DATA_DLB"}

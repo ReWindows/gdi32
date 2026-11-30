@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":25808,"/size":144,"@id":"GetTextExtentExPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46828,"/size":20,"@id":"__imp_load_EngFindResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50028,"/size":20,"@id":"__imp_load_GdiPlayJournal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54284,"/size":20,"@id":"__imp_load_gdiPlaySpoolStream"}

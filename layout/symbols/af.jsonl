@@ -1,0 +1,9 @@
+{"/rva":49664,"/size":12,"/vaddr":6442500608,"@id":"GdiGetVariationStoreDelta"}
+{"/rva":20016,"/size":144,"/vaddr":6442470960,"@id":"GetDIBitsStub"}
+{"/rva":23440,"/size":0,"/vaddr":6442474384,"@id":"GetGlyphOutlineW"}
+{"/rva":26736,"/size":64,"/vaddr":6442477680,"@id":"GetROP2Stub"}
+{"/rva":66664,"/size":0,"/vaddr":6442517608,"@id":"__imp_IcmDeleteLocalDC"}
+{"/rva":66944,"/size":0,"/vaddr":6442517888,"@id":"__imp_NtGdiFONTOBJ_cGetGlyphs"}
+{"/rva":162560,"/size":0,"/vaddr":6442613504,"@id":"__imp_RemoveFontResourceWImpl"}
+{"/rva":161000,"/size":0,"/vaddr":6442611944,"@id":"__imp_StretchDIBitsImpl"}
+{"/rva":52076,"/size":20,"/vaddr":6442503020,"@id":"__imp_load_GetMetaRgn"}

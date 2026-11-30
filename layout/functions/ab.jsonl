@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":45760,"/size":12,"@id":"DdEntry44"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30304,"/size":64,"@id":"DeleteMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46560,"/size":12,"@id":"EngCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47616,"/size":12,"@id":"GdiAddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39008,"/size":133,"@id":"GetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51276,"/size":20,"@id":"__imp_load_GetCharacterPlacementA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45644,"/size":20,"@id":"__imp_load_NtGdiDdLockD3D"}

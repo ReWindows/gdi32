@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":41840,"/size":133,"@id":"#ordinal1013"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40544,"/size":12,"@id":"CreateMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37504,"/size":12,"@id":"GetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30192,"/size":112,"@id":"PolyPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49036,"/size":20,"@id":"__imp_load_GdiEntry3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45100,"/size":20,"@id":"__imp_load_NtGdiDdEndMoCompFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52780,"/size":20,"@id":"__imp_load_PaintRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54240,"/size":12,"@id":"cGetTTFFromFOT"}

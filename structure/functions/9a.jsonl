@@ -1,0 +1,5 @@
+{"@id":"DdEntry53","symbol_ids":["DdEntry53","NtGdiDdUnlock"]}
+{"@id":"GetOPMRandomNumber","symbol_ids":["GetOPMRandomNumber","NtGdiGetOPMRandomNumber"]}
+{"@id":"GetPhysicalMonitorFromTargetInternal","symbol_ids":["GetPhysicalMonitorFromTargetInternal","NtGdiGetPhysicalMonitorFromTarget"]}
+{"@id":"GetTextCharsetInfo","symbol_ids":["GetTextCharsetInfo","NtGdiGetTextCharsetInfo"]}
+{"@id":"SetRelAbs","symbol_ids":["SetRelAbs"]}

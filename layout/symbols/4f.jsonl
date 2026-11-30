@@ -1,0 +1,9 @@
+{"/rva":56592,"/size":0,"/vaddr":6442507536,"@id":"AddFontResourceA"}
+{"/rva":39424,"/size":12,"/vaddr":6442490368,"@id":"GetProcessSessionFonts"}
+{"/rva":161584,"/size":0,"/vaddr":6442612528,"@id":"__imp_NtGdiDdLock"}
+{"/rva":66328,"/size":0,"/vaddr":6442517272,"@id":"__imp_ResolveDelayLoadedAPI"}
+{"/rva":159864,"/size":0,"/vaddr":6442610808,"@id":"__imp_SelectPalette"}
+{"/rva":160072,"/size":0,"/vaddr":6442611016,"@id":"__imp_SetBkColor"}
+{"/rva":49740,"/size":20,"/vaddr":6442500684,"@id":"__imp_load_GdiInitializeLanguagePack"}
+{"/rva":55967,"/size":18,"/vaddr":6442506911,"@id":"__imp_load_InvertRgn"}
+{"/rva":163960,"/size":0,"/vaddr":6442614904,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-3_NULL_THUNK_DATA_DLA"}

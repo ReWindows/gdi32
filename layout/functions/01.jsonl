@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":45152,"/size":12,"@id":"DdEntry27"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45196,"/size":20,"@id":"__imp_load_NtGdiDdGetAvailDriverMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44524,"/size":20,"@id":"__imp_load_NtGdiDxgGenericThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52940,"/size":20,"@id":"__imp_load_PolyTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37740,"/size":20,"@id":"__imp_load_SetDIBColorTable"}

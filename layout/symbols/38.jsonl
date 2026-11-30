@@ -1,0 +1,8 @@
+{"/rva":127772,"/size":0,"/vaddr":6442578716,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
+{"/rva":49632,"/size":12,"/vaddr":6442500576,"@id":"GdiGetSpoolFileHandle"}
+{"/rva":39700,"/size":0,"/vaddr":6442490644,"@id":"IsGetOutlineTextMetricsAPresent"}
+{"/rva":161160,"/size":0,"/vaddr":6442612104,"@id":"__imp_CopyEnhMetaFileA"}
+{"/rva":162184,"/size":0,"/vaddr":6442613128,"@id":"__imp_GdiConvertDC"}
+{"/rva":160640,"/size":0,"/vaddr":6442611584,"@id":"__imp_GetTextCharset"}
+{"/rva":66848,"/size":0,"/vaddr":6442517792,"@id":"__imp_NtGdiEngLockSurface"}
+{"/rva":153464,"/size":0,"/vaddr":6442604408,"@id":"pGdiSharedMemory"}

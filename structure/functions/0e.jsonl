@@ -1,0 +1,4 @@
+{"@id":"CreateICW","symbol_ids":["CreateICW"]}
+{"@id":"GetPixelFormat","symbol_ids":["GetPixelFormat"]}
+{"@id":"Polygon","symbol_ids":["Polygon","PolygonStub"]}
+{"@id":"SetPolyFillMode","symbol_ids":["SetPolyFillMode"]}

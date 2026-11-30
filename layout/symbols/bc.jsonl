@@ -1,0 +1,9 @@
+{"/rva":112986,"/size":0,"/vaddr":6442563930,"@id":"D3DKMTCreateBundleObject"}
+{"/rva":125117,"/size":0,"/vaddr":6442576061,"@id":"D3DKMTSetVidPnSourceOwner"}
+{"/rva":47968,"/size":12,"/vaddr":6442498912,"@id":"GdiConvertDC"}
+{"/rva":16080,"/size":640,"/vaddr":6442467024,"@id":"RectInRegion"}
+{"/rva":139231,"/size":0,"/vaddr":6442590175,"@id":"ScriptString_pSize"}
+{"/rva":164040,"/size":0,"/vaddr":6442614984,"@id":"__imp_ModerncoreDeleteDC"}
+{"/rva":66720,"/size":0,"/vaddr":6442517664,"@id":"__imp_RtlFreeHeap"}
+{"/rva":65968,"/size":0,"/vaddr":6442516912,"@id":"_load_config_used"}
+{"/rva":160688,"/size":0,"/vaddr":6442611632,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLA"}

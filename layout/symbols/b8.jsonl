@@ -1,0 +1,11 @@
+{"/rva":43744,"/size":12,"/vaddr":6442494688,"@id":"CopyMetaFileA"}
+{"/rva":51552,"/size":12,"/vaddr":6442502496,"@id":"GetEUDCTimeStampExW"}
+{"/rva":51872,"/size":12,"/vaddr":6442502816,"@id":"GetICMProfileA"}
+{"/rva":52480,"/size":12,"/vaddr":6442503424,"@id":"GetViewportExtEx"}
+{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsGetGlyphOutlineAPresent"}
+{"/rva":35392,"/size":0,"/vaddr":6442486336,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/rva":26288,"/size":112,"/vaddr":6442477232,"@id":"PolygonStub"}
+{"/rva":137664,"/size":0,"/vaddr":6442588608,"@id":"ScriptGetLogicalWidths"}
+{"/rva":53856,"/size":12,"/vaddr":6442504800,"@id":"SetTextJustification"}
+{"/rva":47244,"/size":20,"/vaddr":6442498188,"@id":"__imp_load_EnumFontFamiliesW"}
+{"/rva":36320,"/size":18,"/vaddr":6442487264,"@id":"__imp_load_GetPaletteEntries"}

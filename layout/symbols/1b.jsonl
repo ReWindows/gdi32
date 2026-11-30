@@ -1,0 +1,12 @@
+{"/rva":46976,"/size":12,"/vaddr":6442497920,"@id":"EngLoadModule"}
+{"/rva":50464,"/size":12,"/vaddr":6442501408,"@id":"GdiStartDocEMF"}
+{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsEndPathImplPresent"}
+{"/rva":45440,"/size":12,"/vaddr":6442496384,"@id":"NtGdiDdGetMoCompBuffInfo"}
+{"/rva":53376,"/size":12,"/vaddr":6442504320,"@id":"SetBitmapAttributes"}
+{"/rva":160888,"/size":0,"/vaddr":6442611832,"@id":"__imp_CreatePenIndirect"}
+{"/rva":163952,"/size":0,"/vaddr":6442614896,"@id":"__imp_CreateScaledCompatibleBitmap"}
+{"/rva":164352,"/size":0,"/vaddr":6442615296,"@id":"__imp_DwmQueryCompositionId"}
+{"/rva":161024,"/size":0,"/vaddr":6442611968,"@id":"__imp_SetWorldTransformImpl"}
+{"/rva":49580,"/size":20,"/vaddr":6442500524,"@id":"__imp_load_GdiGetPageCount"}
+{"/rva":40114,"/size":18,"/vaddr":6442491058,"@id":"__imp_load_GetKerningPairsA"}
+{"/rva":164016,"/size":0,"/vaddr":6442614960,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-4_NULL_THUNK_DATA_DLA"}

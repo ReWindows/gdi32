@@ -1,0 +1,8 @@
+{"/rva":46080,"/size":0,"/vaddr":6442497024,"@id":"DdEntry53"}
+{"/rva":35216,"/size":0,"/vaddr":6442486160,"@id":"GetOPMRandomNumber"}
+{"/rva":35248,"/size":0,"/vaddr":6442486192,"@id":"GetPhysicalMonitorFromTargetInternal"}
+{"/rva":35312,"/size":0,"/vaddr":6442486256,"@id":"GetTextCharsetInfo"}
+{"/rva":45056,"/size":12,"/vaddr":6442496000,"@id":"NtGdiDdDestroyD3DBuffer"}
+{"/rva":53792,"/size":12,"/vaddr":6442504736,"@id":"SetRelAbs"}
+{"/rva":164216,"/size":0,"/vaddr":6442615160,"@id":"__imp_PlayEnhMetaFile"}
+{"/rva":36838,"/size":0,"/vaddr":6442487782,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_2_dll"}

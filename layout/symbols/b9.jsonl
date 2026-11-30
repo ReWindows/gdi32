@@ -1,0 +1,7 @@
+{"/rva":20896,"/size":128,"/vaddr":6442471840,"@id":"CreateFontIndirectW"}
+{"/rva":34336,"/size":0,"/vaddr":6442485280,"@id":"DDCCISaveCurrentSettings"}
+{"/rva":35264,"/size":0,"/vaddr":6442486208,"@id":"GetPhysicalMonitors"}
+{"/rva":164008,"/size":0,"/vaddr":6442614952,"@id":"__imp_DeleteFont"}
+{"/rva":162504,"/size":0,"/vaddr":6442613448,"@id":"__imp_GdiGetDevmodeForPage"}
+{"/rva":160456,"/size":0,"/vaddr":6442611400,"@id":"__imp_GetTextFaceA"}
+{"/rva":55787,"/size":18,"/vaddr":6442506731,"@id":"__imp_load_GetCurrentPositionEx"}

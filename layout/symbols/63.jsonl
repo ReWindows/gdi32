@@ -1,0 +1,11 @@
+{"/rva":39328,"/size":12,"/vaddr":6442490272,"@id":"GetGlyphIndicesW"}
+{"/rva":34240,"/size":16,"/vaddr":6442485184,"@id":"NtGdiCreateOPMProtectedOutput"}
+{"/rva":35408,"/size":16,"/vaddr":6442486352,"@id":"PATHOBJ_vEnumStartClipLines"}
+{"/rva":53600,"/size":12,"/vaddr":6442504544,"@id":"SetFontEnumeration"}
+{"/rva":24640,"/size":0,"/vaddr":6442475584,"@id":"TranslateCharsetInfo"}
+{"/rva":161752,"/size":0,"/vaddr":6442612696,"@id":"__imp_NtGdiDdAddAttachedSurface"}
+{"/rva":161512,"/size":0,"/vaddr":6442612456,"@id":"__imp_NtGdiDdGetDC"}
+{"/rva":160712,"/size":0,"/vaddr":6442611656,"@id":"__imp_ResizePalette"}
+{"/rva":50636,"/size":20,"/vaddr":6442501580,"@id":"__imp_load_GdiValidateHandle"}
+{"/rva":55877,"/size":18,"/vaddr":6442506821,"@id":"__imp_load_GetTextCharacterExtra"}
+{"/rva":72496,"/size":0,"/vaddr":6442523440,"@id":"__sz_ext_ms_win_gdi_metafile_l1_1_2_dll"}

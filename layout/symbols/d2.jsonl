@@ -1,0 +1,14 @@
+{"/rva":38656,"/size":133,"/vaddr":6442489600,"@id":"AddFontMemResourceEx"}
+{"/rva":113477,"/size":0,"/vaddr":6442564421,"@id":"D3DKMTCreateKeyedMutex"}
+{"/rva":46944,"/size":12,"/vaddr":6442497888,"@id":"EngGetPrinterDataFileName"}
+{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsRemoveFontResourceAPresent"}
+{"/rva":42944,"/size":12,"/vaddr":6442493888,"@id":"ModerncoreGdiInit"}
+{"/rva":37600,"/size":12,"/vaddr":6442488544,"@id":"OffsetViewportOrgEx"}
+{"/rva":161616,"/size":0,"/vaddr":6442612560,"@id":"__imp_NtGdiDdQueryMoCompStatus"}
+{"/rva":163544,"/size":0,"/vaddr":6442614488,"@id":"__imp_SetFontEnumeration"}
+{"/rva":38302,"/size":18,"/vaddr":6442489246,"@id":"__imp_load_CreatePatternBrush"}
+{"/rva":46700,"/size":20,"/vaddr":6442497644,"@id":"__imp_load_EngCreateSemaphore"}
+{"/rva":52300,"/size":20,"/vaddr":6442503244,"@id":"__imp_load_GetStretchBltMode"}
+{"/rva":55931,"/size":18,"/vaddr":6442506875,"@id":"__imp_load_GetTextExtentPointA"}
+{"/rva":45932,"/size":20,"/vaddr":6442496876,"@id":"__imp_load_NtGdiDdSetGammaRamp"}
+{"/rva":37772,"/size":20,"/vaddr":6442488716,"@id":"__imp_load_SetGraphicsMode"}

@@ -1,0 +1,15 @@
+{"/rva":34144,"/size":0,"/vaddr":6442485088,"@id":"CLIPOBJ_bEnum"}
+{"/rva":25952,"/size":64,"/vaddr":6442476896,"@id":"CreateFontIndirectAStub"}
+{"/rva":29600,"/size":0,"/vaddr":6442480544,"@id":"CreatePalette"}
+{"/rva":123239,"/size":0,"/vaddr":6442574183,"@id":"D3DKMTReleaseKeyedMutex2"}
+{"/rva":6128,"/size":1408,"/vaddr":6442457072,"@id":"GetDeviceCaps"}
+{"/rva":35328,"/size":0,"/vaddr":6442486272,"@id":"HT_Get8BPPFormatPalette"}
+{"/rva":135281,"/size":0,"/vaddr":6442586225,"@id":"LpkInitialize"}
+{"/rva":34528,"/size":16,"/vaddr":6442485472,"@id":"NtGdiEngBitBlt"}
+{"/rva":35200,"/size":16,"/vaddr":6442486144,"@id":"NtGdiGetOPMInformation"}
+{"/rva":139404,"/size":0,"/vaddr":6442590348,"@id":"ScriptSubstituteSingleGlyph"}
+{"/rva":160216,"/size":0,"/vaddr":6442611160,"@id":"__imp_SetViewportOrgEx"}
+{"/rva":163640,"/size":0,"/vaddr":6442614584,"@id":"__imp_StrokeAndFillPath"}
+{"/rva":55769,"/size":18,"/vaddr":6442506713,"@id":"__imp_load_GdiComment"}
+{"/rva":153512,"/size":0,"/vaddr":6442604456,"@id":"pGdiSharedHandleTable"}
+{"/rva":163872,"/size":0,"/vaddr":6442614816,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-0_NULL_THUNK_DATA_DLA"}

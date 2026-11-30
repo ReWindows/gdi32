@@ -1,0 +1,16 @@
+{"/rva":114507,"/size":0,"/vaddr":6442565451,"@id":"D3DKMTDestroyDCFromMemory"}
+{"/rva":4208,"/size":128,"/vaddr":6442455152,"@id":"DeleteObject"}
+{"/rva":48992,"/size":12,"/vaddr":6442499936,"@id":"GdiEntry2"}
+{"/rva":51392,"/size":12,"/vaddr":6442502336,"@id":"GetDCDpiScaleValue"}
+{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsExtSelectClipRgnImplPresent"}
+{"/rva":36164,"/size":84,"/vaddr":6442487108,"@id":"IsGetNearestPaletteIndexPresent"}
+{"/rva":135204,"/size":0,"/vaddr":6442586148,"@id":"LpkGetTextExtentExPoint"}
+{"/rva":35520,"/size":0,"/vaddr":6442486464,"@id":"NtGdiScaleRgn"}
+{"/rva":138361,"/size":0,"/vaddr":6442589305,"@id":"ScriptRecordDigitSubstitution"}
+{"/rva":164064,"/size":0,"/vaddr":6442615008,"@id":"__imp_GdiDllInitialize"}
+{"/rva":164096,"/size":0,"/vaddr":6442615040,"@id":"__imp_GetEnhMetaFileBits"}
+{"/rva":55625,"/size":18,"/vaddr":6442506569,"@id":"__imp_load_CreateBrushIndirect"}
+{"/rva":49004,"/size":20,"/vaddr":6442499948,"@id":"__imp_load_GdiEntry2"}
+{"/rva":49132,"/size":20,"/vaddr":6442500076,"@id":"__imp_load_GdiEntry6"}
+{"/rva":49356,"/size":20,"/vaddr":6442500300,"@id":"__imp_load_GdiGetCharDimensions"}
+{"/rva":160360,"/size":0,"/vaddr":6442611304,"@id":"ext-ms-win-gdi-draw-l1-1-3_NULL_THUNK_DATA_DLA"}
