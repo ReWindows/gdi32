@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65652,"/size":220,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50368,"/size":12,"@id":"GdiDescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54496,"/size":12,"@id":"MaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45612,"/size":20,"@id":"__imp_load_CopyEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48268,"/size":20,"@id":"__imp_load_DeviceCapabilitiesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53772,"/size":20,"@id":"__imp_load_GetICMProfileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54028,"/size":20,"@id":"__imp_load_GetNearestColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47500,"/size":20,"@id":"__imp_load_NtGdiD3dValidateTextureStageState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35730,"/size":12,"@id":"_initialize_onexit_table"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35742,"/size":18,"@id":"_invalid_parameter_noinfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82265,"/size":25,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13015,"/size":18,"@id":"__imp_load_OffsetRgn"}

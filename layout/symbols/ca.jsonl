@@ -1,11 +1,6 @@
-{"/rva":72876,"/size":32,"/vaddr":6442523820,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/rva":31400,"/size":44,"/vaddr":6442482344,"@id":"?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z"}
-{"/rva":46848,"/size":0,"/vaddr":6442497792,"@id":"DdEntry21"}
-{"/rva":51424,"/size":12,"/vaddr":6442502368,"@id":"GdiGetLocalFont"}
-{"/rva":26976,"/size":144,"/vaddr":6442477920,"@id":"GetGlyphOutlineAStub"}
-{"/rva":182304,"/size":0,"/vaddr":6442633248,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
-{"/rva":195384,"/size":0,"/vaddr":6442646328,"@id":"__imp_GdiIsUMPDSandboxingEnabled"}
-{"/rva":196072,"/size":0,"/vaddr":6442647016,"@id":"__imp_MirrorRgn"}
-{"/rva":55756,"/size":20,"/vaddr":6442506700,"@id":"__imp_load_SetTextJustification"}
-{"/rva":182680,"/size":0,"/vaddr":6442633624,"@id":"g_wil_details_pfnNtQueryWnfStateData"}
-{"/rva":92864,"/size":0,"/vaddr":6442543808,"@id":"win32u_NULL_THUNK_DATA"}
+{"/rva":12648,"/size":84,"/vaddr":6442463592,"@id":"IsPtInRegionPresent"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsSetMetaRgnPresent"}
+{"/rva":47964,"/size":0,"/vaddr":6442498908,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/procedure_size":18,"/rva":33412,"/size":18,"/vaddr":6442484356,"@id":"__DllMainCRTStartup$filt$4"}
+{"/rva":67152,"/size":0,"/vaddr":6442518096,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":75240,"/size":0,"/vaddr":6442526184,"@id":"__imp_GetRgnBox"}

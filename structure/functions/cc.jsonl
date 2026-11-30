@@ -1,5 +1,4 @@
-{"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ","symbol_ids":["?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"]}
-{"@id":"FillPath","symbol_ids":["FillPath"]}
+{"@id":"FillPath","symbol_ids":["FillPath","FillPath_Forwarder"]}
 {"@id":"IsGetTextExtentExPointIPresent","symbol_ids":["IsGetTextExtentExPointIPresent"]}
-{"@id":"SelectClipRgn","symbol_ids":["SelectClipRgn"]}
+{"@id":"SelectClipRgn","symbol_ids":["SelectClipRgn","SelectClipRgn_Forwarder"]}
 {"@id":"__imp_load_SetViewportOrgEx","symbol_ids":["__imp_load_SetViewportOrgEx"]}

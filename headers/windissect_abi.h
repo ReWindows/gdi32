@@ -29,22 +29,10 @@ inline constexpr BaseLayout bases[] = {
 };
 inline constexpr std::size_t base_count = (sizeof(bases) / sizeof(bases[0])) - 1;
 inline constexpr VTableLayout vtables[] = {
-    {"const wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::`vftable'", 0x161A0U, 5U, "msvc-??_7-plus-pe-rdata", "likely"},
-    {"const wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)>::`vftable'", 0x161C8U, 5U, "msvc-??_7-plus-pe-rdata", "likely"},
     {nullptr, 0, 0, nullptr, nullptr},
 };
 inline constexpr std::size_t vtable_count = (sizeof(vtables) / sizeof(vtables[0])) - 1;
 inline constexpr VTableSlotLayout vtable_slots[] = {
-    {0x161A0U, 0U, 0xF6E0U, nullptr, nullptr, true, 0},
-    {0x161A0U, 1U, 0x135E0U, nullptr, nullptr, true, 0},
-    {0x161A0U, 2U, 0x135E0U, nullptr, nullptr, true, 0},
-    {0x161A0U, 3U, 0x136D0U, "?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ", "public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::destroy(void)", false, 0},
-    {0x161A0U, 4U, 0xF630U, "??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z", "public: virtual bool __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::operator()(void * &&, uint64_t &&, void * &&, uint64_t &&, unsigned int &&)", false, 0},
-    {0x161C8U, 0U, 0xF6A0U, nullptr, nullptr, true, 0},
-    {0x161C8U, 1U, 0x8BB0U, nullptr, nullptr, true, 0},
-    {0x161C8U, 2U, 0x8BB0U, nullptr, nullptr, true, 0},
-    {0x161C8U, 3U, 0x8BB0U, nullptr, nullptr, true, 0},
-    {0x161C8U, 4U, 0x8BB0U, nullptr, nullptr, true, 0},
     {0, 0, 0, nullptr, nullptr, true, 0},
 };
 inline constexpr std::size_t vtable_slot_count = (sizeof(vtable_slots) / sizeof(vtable_slots[0])) - 1;

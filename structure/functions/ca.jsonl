@@ -1,5 +1,1 @@
-{"@id":"?RecordReturn@details@wil@@YAHJ@Z","symbol_ids":["?RecordReturn@details@wil@@YAHJ@Z"]}
-{"@id":"?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z","symbol_ids":["?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z"]}
-{"@id":"DdEntry21","symbol_ids":["DdEntry21","NtGdiDdDeleteSurfaceObject"]}
-{"@id":"GdiGetLocalFont","symbol_ids":["GdiGetLocalFont"]}
-{"@id":"__imp_load_SetTextJustification","symbol_ids":["__imp_load_SetTextJustification"]}
+{"@id":"__DllMainCRTStartup$filt$4","symbol_ids":["__DllMainCRTStartup$filt$4"]}
