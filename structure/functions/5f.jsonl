@@ -1,0 +1,7 @@
+{"@id":"CreateRectRgn","symbol_ids":["CreateRectRgn"]}
+{"@id":"DDCCIGetTimingReport","symbol_ids":["DDCCIGetTimingReport","NtGdiDDCCIGetTimingReport"]}
+{"@id":"DescribePixelFormat","symbol_ids":["DescribePixelFormat"]}
+{"@id":"ExtFloodFill","symbol_ids":["ExtFloodFill"]}
+{"@id":"__imp_load_CreateICA","symbol_ids":["__imp_load_CreateICA"]}
+{"@id":"__imp_load_GetWindowExtEx","symbol_ids":["__imp_load_GetWindowExtEx"]}
+{"@id":"__imp_load_LPtoDP","symbol_ids":["__imp_load_LPtoDP"]}

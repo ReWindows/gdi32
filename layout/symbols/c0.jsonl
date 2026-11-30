@@ -1,0 +1,16 @@
+{"/rva":107595,"/size":0,"/vaddr":6442558539,"@id":"D3DKMTConfigureSharedResource"}
+{"/rva":112337,"/size":0,"/vaddr":6442563281,"@id":"D3DKMTGetProcessSchedulingPriorityClass"}
+{"/rva":113449,"/size":0,"/vaddr":6442564393,"@id":"D3DKMTMarkDeviceAsError"}
+{"/rva":114884,"/size":0,"/vaddr":6442565828,"@id":"D3DKMTOpenResource"}
+{"/rva":120732,"/size":0,"/vaddr":6442571676,"@id":"D3DKMTSubmitWaitForSyncObjectsToHwQueue"}
+{"/rva":36192,"/size":12,"/vaddr":6442487136,"@id":"EngComputeGlyphSet"}
+{"/rva":24208,"/size":0,"/vaddr":6442475152,"@id":"EngCreatePalette"}
+{"/rva":38400,"/size":12,"/vaddr":6442489344,"@id":"GdiEntry15"}
+{"/rva":41216,"/size":12,"/vaddr":6442492160,"@id":"GetGlyphIndicesA"}
+{"/rva":50208,"/size":160,"/vaddr":6442501152,"@id":"GetTextExtentExPointWStub"}
+{"/rva":25724,"/size":0,"/vaddr":6442476668,"@id":"IsGetSystemPaletteEntriesPresent"}
+{"/rva":24384,"/size":16,"/vaddr":6442475328,"@id":"NtGdiEngPaint"}
+{"/rva":62880,"/size":0,"/vaddr":6442513824,"@id":"__imp_NtGdiEnableEudc"}
+{"/rva":37964,"/size":20,"/vaddr":6442488908,"@id":"__imp_load_GdiDisableUMPDSandboxing"}
+{"/rva":28018,"/size":18,"/vaddr":6442478962,"@id":"__imp_load_GetDIBits"}
+{"/rva":45310,"/size":18,"/vaddr":6442496254,"@id":"__imp_load_TextOutA"}

@@ -1,0 +1,17 @@
+{"/rva":8880,"/size":0,"/vaddr":6442459824,"@id":"CreateDIBSection"}
+{"/rva":115574,"/size":0,"/vaddr":6442566518,"@id":"D3DKMTOutputDuplGetPointerShapeData"}
+{"/rva":118400,"/size":0,"/vaddr":6442569344,"@id":"D3DKMTSetDisplayPrivateDriverFormat"}
+{"/rva":34560,"/size":0,"/vaddr":6442485504,"@id":"DdEntry2"}
+{"/rva":35808,"/size":0,"/vaddr":6442486752,"@id":"DdEntry55"}
+{"/rva":43756,"/size":0,"/vaddr":6442494700,"@id":"IsGetTextExtentPointIPresent"}
+{"/rva":24688,"/size":16,"/vaddr":6442475632,"@id":"NtGdiInitSpool"}
+{"/rva":155496,"/size":0,"/vaddr":6442606440,"@id":"__imp_DwmGetDirtyRgnImpl"}
+{"/rva":63456,"/size":0,"/vaddr":6442514400,"@id":"__imp_NtGdiDDCCISaveCurrentSettings"}
+{"/rva":62640,"/size":0,"/vaddr":6442513584,"@id":"__imp_NtGdiEngBitBlt"}
+{"/rva":63144,"/size":0,"/vaddr":6442514088,"@id":"__imp_NtGdiSTROBJ_bEnumPositionsOnly"}
+{"/rva":62568,"/size":0,"/vaddr":6442513512,"@id":"__imp_RtlCaptureContext"}
+{"/rva":36044,"/size":20,"/vaddr":6442486988,"@id":"__imp_load_DrawEscape"}
+{"/rva":41804,"/size":20,"/vaddr":6442492748,"@id":"__imp_load_GetSystemPaletteUse"}
+{"/rva":29596,"/size":18,"/vaddr":6442480540,"@id":"__imp_load_GetTextExtentPoint32W"}
+{"/rva":27500,"/size":20,"/vaddr":6442478444,"@id":"__imp_load_SwapBuffers"}
+{"/rva":69778,"/size":0,"/vaddr":6442520722,"@id":"_fltused"}

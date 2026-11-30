@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":39488,"/size":12,"@id":"GdiPlayJournal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55696,"/size":96,"@id":"GetEnhMetaFileDescriptionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42464,"/size":12,"@id":"PtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28972,"/size":20,"@id":"__imp_load_GetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43340,"/size":20,"@id":"__imp_load_SetVirtualResolution"}

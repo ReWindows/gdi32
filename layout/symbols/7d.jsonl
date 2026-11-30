@@ -1,0 +1,15 @@
+{"/rva":69424,"/size":0,"/vaddr":6442520368,"@id":"??_C@_1EO@HCPNJFFA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":107904,"/size":0,"/vaddr":6442558848,"@id":"D3DKMTCreateContext"}
+{"/rva":111573,"/size":0,"/vaddr":6442562517,"@id":"D3DKMTGetDisplayModeList"}
+{"/rva":115905,"/size":0,"/vaddr":6442566849,"@id":"D3DKMTPinResources"}
+{"/rva":118107,"/size":0,"/vaddr":6442569051,"@id":"D3DKMTSetAllocationPriority"}
+{"/rva":39808,"/size":12,"/vaddr":6442490752,"@id":"GdiSetAttrs"}
+{"/rva":29344,"/size":0,"/vaddr":6442480288,"@id":"IsGetGlyphOutlineWPresent"}
+{"/rva":25056,"/size":0,"/vaddr":6442476000,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/rva":57504,"/size":80,"/vaddr":6442508448,"@id":"StrokePath"}
+{"/rva":62464,"/size":0,"/vaddr":6442513408,"@id":"__imp_CreateRoundRectRgn"}
+{"/rva":153232,"/size":0,"/vaddr":6442604176,"@id":"__imp_NtGdiDdDeleteDirectDrawObject"}
+{"/rva":153384,"/size":0,"/vaddr":6442604328,"@id":"__imp_NtGdiDdGetScanLine"}
+{"/rva":156000,"/size":0,"/vaddr":6442606944,"@id":"__imp_PathToRegion"}
+{"/rva":39884,"/size":20,"/vaddr":6442490828,"@id":"__imp_load_GdiSetServerAttr"}
+{"/rva":40268,"/size":20,"/vaddr":6442491212,"@id":"__imp_load_GetAspectRatioFilterEx"}

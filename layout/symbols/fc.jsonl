@@ -1,0 +1,15 @@
+{"/rva":46576,"/size":176,"/vaddr":6442497520,"@id":"CreatePolygonRgn"}
+{"/rva":106875,"/size":0,"/vaddr":6442557819,"@id":"D3DKMTCheckExclusiveOwnership"}
+{"/rva":36896,"/size":12,"/vaddr":6442487840,"@id":"ExtCreatePen"}
+{"/rva":43756,"/size":0,"/vaddr":6442494700,"@id":"IsSetTextAlignImplPresent"}
+{"/rva":154112,"/size":0,"/vaddr":6442605056,"@id":"__imp_GdiEntry11"}
+{"/rva":154736,"/size":0,"/vaddr":6442605680,"@id":"__imp_GetColorAdjustment"}
+{"/rva":152624,"/size":0,"/vaddr":6442603568,"@id":"__imp_GetROP2"}
+{"/rva":154968,"/size":0,"/vaddr":6442605912,"@id":"__imp_GetRelAbs"}
+{"/rva":63008,"/size":0,"/vaddr":6442513952,"@id":"__imp_NtGdiGetFontUnicodeRanges"}
+{"/rva":36236,"/size":20,"/vaddr":6442487180,"@id":"__imp_load_EngDeleteSemaphore"}
+{"/rva":25461,"/size":27,"/vaddr":6442476405,"@id":"__imp_load_GetDCBrushColor"}
+{"/rva":34348,"/size":20,"/vaddr":6442485292,"@id":"__imp_load_NtGdiDdColorControl"}
+{"/rva":34444,"/size":20,"/vaddr":6442485388,"@id":"__imp_load_NtGdiDdCreateD3DBuffer"}
+{"/rva":35500,"/size":20,"/vaddr":6442486444,"@id":"__imp_load_NtGdiDdSetColorKey"}
+{"/rva":42732,"/size":20,"/vaddr":6442493676,"@id":"__imp_load_SelectFontLocal"}

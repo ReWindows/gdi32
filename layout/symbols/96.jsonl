@@ -1,0 +1,9 @@
+{"/rva":9728,"/size":896,"/vaddr":6442460672,"@id":"CombineRgn"}
+{"/rva":121254,"/size":0,"/vaddr":6442572198,"@id":"D3DKMTUpdateAllocationProperty"}
+{"/rva":24112,"/size":0,"/vaddr":6442475056,"@id":"EngCheckAbort"}
+{"/rva":23824,"/size":16,"/vaddr":6442474768,"@id":"NtGdiCreateOPMProtectedOutputs"}
+{"/rva":17264,"/size":80,"/vaddr":6442468208,"@id":"RectVisibleStub"}
+{"/rva":152600,"/size":0,"/vaddr":6442603544,"@id":"__imp_GetTextExtentExPointA"}
+{"/rva":155480,"/size":0,"/vaddr":6442606424,"@id":"__imp_MF_DeleteObjectHelper"}
+{"/rva":62552,"/size":0,"/vaddr":6442513496,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":39596,"/size":20,"/vaddr":6442490540,"@id":"__imp_load_GdiPrinterThunk"}

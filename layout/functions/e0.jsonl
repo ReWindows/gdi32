@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31824,"/size":12,"@id":"#ordinal1000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38912,"/size":12,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27616,"/size":84,"@id":"IsCreateBitmapIndirectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27360,"/size":12,"@id":"SetBrushOrgEx"}

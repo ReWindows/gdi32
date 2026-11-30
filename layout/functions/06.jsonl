@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":47104,"/size":112,"@id":"CloseEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23920,"/size":16,"@id":"DDCCISetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39520,"/size":12,"@id":"GdiPlayPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39680,"/size":12,"@id":"GdiQueryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28000,"/size":18,"@id":"__imp_load_GetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44284,"/size":18,"@id":"__imp_load_LineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44536,"/size":18,"@id":"__imp_load_SetICMModeImpl"}

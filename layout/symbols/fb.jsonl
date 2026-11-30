@@ -1,0 +1,14 @@
+{"/rva":36800,"/size":12,"/vaddr":6442487744,"@id":"EnumICMProfilesW"}
+{"/rva":40064,"/size":12,"/vaddr":6442491008,"@id":"GdiTrackHDelete"}
+{"/rva":40320,"/size":12,"/vaddr":6442491264,"@id":"GetBitmapAttributes"}
+{"/rva":43756,"/size":0,"/vaddr":6442494700,"@id":"IsGetClipBoxImplPresent"}
+{"/rva":43756,"/size":0,"/vaddr":6442494700,"@id":"IsSelectClipPathImplPresent"}
+{"/rva":70864,"/size":0,"/vaddr":6442521808,"@id":"LpkpEditControlSize"}
+{"/rva":153776,"/size":0,"/vaddr":6442604720,"@id":"__imp_EnumICMProfilesA"}
+{"/rva":151704,"/size":0,"/vaddr":6442602648,"@id":"__imp_GetLayout"}
+{"/rva":62784,"/size":0,"/vaddr":6442513728,"@id":"__imp_NtGdiEngPaint"}
+{"/rva":32869,"/size":27,"/vaddr":6442483813,"@id":"__imp_load_AddFontResourceExA"}
+{"/rva":40748,"/size":20,"/vaddr":6442491692,"@id":"__imp_load_GetCharacterPlacementW"}
+{"/rva":41964,"/size":20,"/vaddr":6442492908,"@id":"__imp_load_IsValidEnhMetaRecord"}
+{"/rva":44302,"/size":18,"/vaddr":6442495246,"@id":"__imp_load_MoveToExImpl"}
+{"/rva":42188,"/size":20,"/vaddr":6442493132,"@id":"__imp_load_OffsetClipRgn"}

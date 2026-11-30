@@ -1,0 +1,13 @@
+{"/rva":68600,"/size":0,"/vaddr":6442519544,"@id":"??_C@_1DO@DOPCEKIK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":110520,"/size":0,"/vaddr":6442561464,"@id":"D3DKMTEnumAdapters2"}
+{"/rva":37536,"/size":12,"/vaddr":6442488480,"@id":"GdiConvertMetaFilePict"}
+{"/rva":38592,"/size":12,"/vaddr":6442489536,"@id":"GdiEntry6"}
+{"/rva":24848,"/size":0,"/vaddr":6442475792,"@id":"GetNumberOfPhysicalMonitors"}
+{"/rva":43756,"/size":0,"/vaddr":6442494700,"@id":"IsGetCurrentPositionExPresent"}
+{"/rva":23952,"/size":16,"/vaddr":6442474896,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/rva":154040,"/size":0,"/vaddr":6442604984,"@id":"__imp_GdiDeleteSpoolFileHandle"}
+{"/rva":154200,"/size":0,"/vaddr":6442605144,"@id":"__imp_GdiEntry8"}
+{"/rva":154800,"/size":0,"/vaddr":6442605744,"@id":"__imp_GetEnhMetaFileDescriptionW"}
+{"/rva":62432,"/size":0,"/vaddr":6442513376,"@id":"__imp_hdcCreateDCW"}
+{"/rva":36172,"/size":20,"/vaddr":6442487116,"@id":"__imp_load_EngComputeGlyphSet"}
+{"/rva":27020,"/size":20,"/vaddr":6442477964,"@id":"__imp_load_GetBkMode"}

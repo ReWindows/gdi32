@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":34240,"/size":12,"@id":"DdEntry10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26976,"/size":12,"@id":"GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40896,"/size":12,"@id":"GetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30240,"/size":133,"@id":"GetEnhMetaFileHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43756,"/size":84,"@id":"IsAddFontResourceAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31932,"/size":20,"@id":"__imp_load_SetDeviceGammaRamp"}

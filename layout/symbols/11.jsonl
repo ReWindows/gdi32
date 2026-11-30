@@ -1,0 +1,11 @@
+{"/rva":36864,"/size":12,"/vaddr":6442487808,"@id":"EudcUnloadLinkW"}
+{"/rva":37024,"/size":12,"/vaddr":6442487968,"@id":"FloodFill"}
+{"/rva":5840,"/size":128,"/vaddr":6442456784,"@id":"GetTextExtentPoint32WStub"}
+{"/rva":34304,"/size":12,"/vaddr":6442485248,"@id":"NtGdiDdCanCreateSurface"}
+{"/rva":152248,"/size":0,"/vaddr":6442603192,"@id":"__imp_EnumFontFamiliesExW"}
+{"/rva":154408,"/size":0,"/vaddr":6442605352,"@id":"__imp_GdiPlayJournal"}
+{"/rva":152032,"/size":0,"/vaddr":6442602976,"@id":"__imp_SetDIBitsToDevice"}
+{"/rva":44338,"/size":18,"/vaddr":6442495282,"@id":"__imp_load_PolyDrawImpl"}
+{"/rva":68736,"/size":0,"/vaddr":6442519680,"@id":"__sz_ext_ms_win_gdi_path_l1_1_0_dll"}
+{"/rva":69912,"/size":0,"/vaddr":6442520856,"@id":"gHandleCacheSize"}
+{"/rva":90704,"/size":0,"/vaddr":6442541648,"@id":"ext-ms-win-gdi-font-l1-1-1_NULL_THUNK_DATA_DLB"}

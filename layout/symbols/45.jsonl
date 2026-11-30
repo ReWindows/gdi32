@@ -1,0 +1,10 @@
+{"/rva":33152,"/size":12,"/vaddr":6442484096,"@id":"Chord"}
+{"/rva":47104,"/size":112,"/vaddr":6442498048,"@id":"CloseEnhMetaFileStub"}
+{"/rva":111002,"/size":0,"/vaddr":6442561946,"@id":"D3DKMTFreeGpuVirtualAddress"}
+{"/rva":43756,"/size":0,"/vaddr":6442494700,"@id":"IsExtTextOutWImplPresent"}
+{"/rva":24192,"/size":16,"/vaddr":6442475136,"@id":"NtGdiEngCreateDeviceSurface"}
+{"/rva":153168,"/size":0,"/vaddr":6442604112,"@id":"__imp_NtGdiDdCanCreateD3DBuffer"}
+{"/rva":153280,"/size":0,"/vaddr":6442604224,"@id":"__imp_NtGdiDdFlip"}
+{"/rva":37644,"/size":20,"/vaddr":6442488588,"@id":"__imp_load_GdiCreateLocalEnhMetaFile"}
+{"/rva":41164,"/size":20,"/vaddr":6442492108,"@id":"__imp_load_GetFontResourceInfoW"}
+{"/rva":42348,"/size":20,"/vaddr":6442493292,"@id":"__imp_load_PolyPolyline"}

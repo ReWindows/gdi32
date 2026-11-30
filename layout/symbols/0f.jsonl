@@ -1,0 +1,10 @@
+{"/rva":45504,"/size":32,"/vaddr":6442496448,"@id":"ApiSetQueryApiSetPresence"}
+{"/rva":50800,"/size":144,"/vaddr":6442501744,"@id":"RoundRectStub"}
+{"/rva":43520,"/size":12,"/vaddr":6442494464,"@id":"UpdateICMRegKeyA"}
+{"/rva":152000,"/size":0,"/vaddr":6442602944,"@id":"__imp_GetDIBColorTable"}
+{"/rva":151680,"/size":0,"/vaddr":6442602624,"@id":"__imp_GetObjectW"}
+{"/rva":36076,"/size":20,"/vaddr":6442487020,"@id":"__imp_load_DwmCreatedBitmapRemotingOutput"}
+{"/rva":37708,"/size":20,"/vaddr":6442488652,"@id":"__imp_load_GdiCurrentProcessSplWow64"}
+{"/rva":40460,"/size":20,"/vaddr":6442491404,"@id":"__imp_load_GetCharABCWidthsFloatA"}
+{"/rva":44374,"/size":18,"/vaddr":6442495318,"@id":"__imp_load_RectangleImpl"}
+{"/rva":69896,"/size":0,"/vaddr":6442520840,"@id":"gCacheHandleOffsets"}

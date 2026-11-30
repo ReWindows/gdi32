@@ -1,0 +1,12 @@
+{"/rva":113096,"/size":0,"/vaddr":6442564040,"@id":"D3DKMTInvalidateActiveVidPn"}
+{"/rva":117091,"/size":0,"/vaddr":6442568035,"@id":"D3DKMTQueryStatistics"}
+{"/rva":117499,"/size":0,"/vaddr":6442568443,"@id":"D3DKMTRegisterVailProcess"}
+{"/rva":25724,"/size":0,"/vaddr":6442476668,"@id":"IsCreatePalettePresent"}
+{"/rva":29344,"/size":0,"/vaddr":6442480288,"@id":"IsGetCharWidthAPresent"}
+{"/rva":27532,"/size":0,"/vaddr":6442478476,"@id":"IsGetDIBitsPresent"}
+{"/rva":25008,"/size":0,"/vaddr":6442475952,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/rva":42976,"/size":12,"/vaddr":6442493920,"@id":"SetColorAdjustment"}
+{"/rva":153520,"/size":0,"/vaddr":6442604464,"@id":"__imp_NtGdiDdUnlock"}
+{"/rva":152800,"/size":0,"/vaddr":6442603744,"@id":"__imp_StrokePathImpl"}
+{"/rva":152304,"/size":0,"/vaddr":6442603248,"@id":"__imp_TextOutW"}
+{"/rva":32368,"/size":32,"/vaddr":6442483312,"@id":"__imp_load_GdiDllInitialize"}

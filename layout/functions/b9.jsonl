@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":5968,"/size":80,"@id":"CreateFontIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23904,"/size":16,"@id":"DDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24912,"/size":16,"@id":"GetPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44932,"/size":18,"@id":"__imp_load_GetCurrentPositionEx"}

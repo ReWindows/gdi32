@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":42624,"/size":12,"@id":"ResetDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40044,"/size":20,"@id":"__imp_load_GdiTrackHDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34380,"/size":20,"@id":"__imp_load_NtGdiDdCreateDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35084,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42540,"/size":20,"@id":"__imp_load_RemoveFontResourceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43436,"/size":20,"@id":"__imp_load_StrokeAndFillPath"}

@@ -1,0 +1,16 @@
+{"/rva":109362,"/size":0,"/vaddr":6442560306,"@id":"D3DKMTDestroyDevice"}
+{"/rva":112117,"/size":0,"/vaddr":6442563061,"@id":"D3DKMTGetProcessDeviceRemovalSupport"}
+{"/rva":24320,"/size":0,"/vaddr":6442475264,"@id":"EngGradientFill"}
+{"/rva":38240,"/size":12,"/vaddr":6442489184,"@id":"GdiEntry1"}
+{"/rva":38336,"/size":12,"/vaddr":6442489280,"@id":"GdiEntry12"}
+{"/rva":15184,"/size":0,"/vaddr":6442466128,"@id":"GetStockObject"}
+{"/rva":41792,"/size":12,"/vaddr":6442492736,"@id":"GetStringBitmapA"}
+{"/rva":50368,"/size":0,"/vaddr":6442501312,"@id":"GetTextExtentPoint32A"}
+{"/rva":151840,"/size":0,"/vaddr":6442602784,"@id":"__imp_GetWorldTransform"}
+{"/rva":62648,"/size":0,"/vaddr":6442513592,"@id":"__imp_NtGdiEngCheckAbort"}
+{"/rva":33196,"/size":20,"/vaddr":6442484140,"@id":"__imp_load_ClearBrushAttributes"}
+{"/rva":38860,"/size":20,"/vaddr":6442489804,"@id":"__imp_load_GdiGetDC"}
+{"/rva":41196,"/size":20,"/vaddr":6442492140,"@id":"__imp_load_GetGlyphIndicesA"}
+{"/rva":44680,"/size":18,"/vaddr":6442495624,"@id":"__imp_load_GetGlyphOutlineA"}
+{"/rva":43372,"/size":20,"/vaddr":6442494316,"@id":"__imp_load_SetWinMetaFileBits"}
+{"/rva":30502,"/size":0,"/vaddr":6442481446,"@id":"__tailMerge_ext_ms_win_gdi_metafile_l1_1_0_dll"}

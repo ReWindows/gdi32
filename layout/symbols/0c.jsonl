@@ -1,0 +1,10 @@
+{"/rva":113318,"/size":0,"/vaddr":6442564262,"@id":"D3DKMTMakeResident"}
+{"/rva":50048,"/size":160,"/vaddr":6442500992,"@id":"GetTextExtentExPointIStub"}
+{"/rva":145032,"/size":0,"/vaddr":6442595976,"@id":"__hmod__ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
+{"/rva":153008,"/size":0,"/vaddr":6442603952,"@id":"__imp_CreateColorSpaceW"}
+{"/rva":151584,"/size":0,"/vaddr":6442602528,"@id":"__imp_CreateCompatibleDC"}
+{"/rva":152632,"/size":0,"/vaddr":6442603576,"@id":"__imp_GetEnhMetaFileDescriptionA"}
+{"/rva":153152,"/size":0,"/vaddr":6442604096,"@id":"__imp_NtGdiDdBlt"}
+{"/rva":153200,"/size":0,"/vaddr":6442604144,"@id":"__imp_NtGdiDdCreateD3DBuffer"}
+{"/rva":63088,"/size":0,"/vaddr":6442514032,"@id":"__imp_NtGdiHT_Get8BPPMaskPalette"}
+{"/rva":36428,"/size":20,"/vaddr":6442487372,"@id":"__imp_load_EngLoadModule"}

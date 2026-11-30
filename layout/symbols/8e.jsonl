@@ -1,0 +1,10 @@
+{"/rva":47840,"/size":0,"/vaddr":6442498784,"@id":"DeleteEnhMetaFile"}
+{"/rva":5840,"/size":0,"/vaddr":6442456784,"@id":"GetTextExtentPoint32W"}
+{"/rva":34880,"/size":12,"/vaddr":6442485824,"@id":"NtGdiDdGetBltStatus"}
+{"/rva":57584,"/size":57,"/vaddr":6442508528,"@id":"UpdateColorsStub"}
+{"/rva":135780,"/size":0,"/vaddr":6442586724,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":154024,"/size":0,"/vaddr":6442604968,"@id":"__imp_SaveDCImpl"}
+{"/rva":155312,"/size":0,"/vaddr":6442606256,"@id":"__imp_SetICMProfileA"}
+{"/rva":155344,"/size":0,"/vaddr":6442606288,"@id":"__imp_SetPixelV"}
+{"/rva":39084,"/size":20,"/vaddr":6442490028,"@id":"__imp_load_GdiGetSpoolFileHandle"}
+{"/rva":45130,"/size":18,"/vaddr":6442496074,"@id":"__imp_load_Pie"}

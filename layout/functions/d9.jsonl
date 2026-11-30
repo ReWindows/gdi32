@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":27910,"/size":18,"@id":"__imp_load_CreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38412,"/size":20,"@id":"__imp_load_GdiEntry16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35212,"/size":20,"@id":"__imp_load_NtGdiDdLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42508,"/size":20,"@id":"__imp_load_RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42988,"/size":20,"@id":"__imp_load_SetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43744,"/size":12,"@id":"gdiPlaySpoolStream"}

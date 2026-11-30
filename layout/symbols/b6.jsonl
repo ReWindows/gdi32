@@ -1,0 +1,11 @@
+{"/rva":6048,"/size":80,"/vaddr":6442456992,"@id":"D3DKMTOpenAdapterFromHdc"}
+{"/rva":116788,"/size":0,"/vaddr":6442567732,"@id":"D3DKMTQueryProtectedSessionStatus"}
+{"/rva":24704,"/size":16,"/vaddr":6442475648,"@id":"NtGdiQueryFonts"}
+{"/rva":4816,"/size":96,"/vaddr":6442455760,"@id":"SetMapModeStub"}
+{"/rva":144920,"/size":0,"/vaddr":6442595864,"@id":"__hmod__ext_ms_win_gdi_font_l1_1_3_dll"}
+{"/rva":154448,"/size":0,"/vaddr":6442605392,"@id":"__imp_GdiProcessSetup"}
+{"/rva":152344,"/size":0,"/vaddr":6442603288,"@id":"__imp_GetCharWidthA"}
+{"/rva":154768,"/size":0,"/vaddr":6442605712,"@id":"__imp_GetDeviceGammaRamp"}
+{"/rva":152224,"/size":0,"/vaddr":6442603168,"@id":"__imp_GetFontFileInfo"}
+{"/rva":36620,"/size":20,"/vaddr":6442487564,"@id":"__imp_load_EngUnicodeToMultiByteN"}
+{"/rva":29164,"/size":20,"/vaddr":6442480108,"@id":"__imp_load_RemoveFontMemResourceEx"}

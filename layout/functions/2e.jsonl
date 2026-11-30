@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":36032,"/size":12,"@id":"DeviceCapabilitiesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19168,"/size":96,"@id":"LineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4544,"/size":80,"@id":"SetROP2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27052,"/size":20,"@id":"__imp_load_GetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29068,"/size":20,"@id":"__imp_load_GetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35148,"/size":20,"@id":"__imp_load_NtGdiDdGetMoCompFormats"}

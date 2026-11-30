@@ -1,0 +1,12 @@
+{"/rva":19456,"/size":0,"/vaddr":6442470400,"@id":"CreateSolidBrush"}
+{"/rva":120573,"/size":0,"/vaddr":6442571517,"@id":"D3DKMTSubmitPresentToHwQueue"}
+{"/rva":40832,"/size":12,"/vaddr":6442491776,"@id":"GetColorSpace"}
+{"/rva":4272,"/size":0,"/vaddr":6442455216,"@id":"GetObjectA"}
+{"/rva":30800,"/size":0,"/vaddr":6442481744,"@id":"IsDeleteEnhMetaFilePresent"}
+{"/rva":23904,"/size":16,"/vaddr":6442474848,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/rva":42528,"/size":12,"/vaddr":6442493472,"@id":"RemoveFontResourceExA"}
+{"/rva":152744,"/size":0,"/vaddr":6442603688,"@id":"__imp_AddFontResourceA"}
+{"/rva":62760,"/size":0,"/vaddr":6442513704,"@id":"__imp_NtGdiEngLineTo"}
+{"/rva":63216,"/size":0,"/vaddr":6442514160,"@id":"__imp_NtGdiXFORMOBJ_iGetXform"}
+{"/rva":153104,"/size":0,"/vaddr":6442604048,"@id":"__imp_SetTextColorImpl"}
+{"/rva":35692,"/size":20,"/vaddr":6442486636,"@id":"__imp_load_NtGdiDdUnattachSurface"}

@@ -1,0 +1,5 @@
+{"/rva":34464,"/size":0,"/vaddr":6442485408,"@id":"DdEntry17"}
+{"/rva":11760,"/size":96,"/vaddr":6442462704,"@id":"GdiGetEntry"}
+{"/rva":135208,"/size":0,"/vaddr":6442586152,"@id":"UspFreeMem"}
+{"/rva":154472,"/size":0,"/vaddr":6442605416,"@id":"__imp_GdiReleaseLocalDC"}
+{"/rva":62216,"/size":0,"/vaddr":6442513160,"@id":"__imp_UnhandledExceptionFilter"}

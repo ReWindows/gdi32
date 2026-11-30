@@ -1,0 +1,9 @@
+{"/rva":67880,"/size":0,"/vaddr":6442518824,"@id":"??_C@_1DG@JCFKCJND@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":111843,"/size":0,"/vaddr":6442562787,"@id":"D3DKMTGetOverlayState"}
+{"/rva":38208,"/size":12,"/vaddr":6442489152,"@id":"GdiEndPageEMF"}
+{"/rva":39584,"/size":12,"/vaddr":6442490528,"@id":"GdiPlayScript"}
+{"/rva":50480,"/size":112,"/vaddr":6442501424,"@id":"GetTextExtentPointAStub"}
+{"/rva":18656,"/size":0,"/vaddr":6442469600,"@id":"GetTextExtentPointW"}
+{"/rva":24976,"/size":16,"/vaddr":6442475920,"@id":"NtGdiHT_Get8BPPFormatPalette"}
+{"/rva":133354,"/size":0,"/vaddr":6442584298,"@id":"ScriptStringValidate"}
+{"/rva":27488,"/size":12,"/vaddr":6442478432,"@id":"SetPixelFormat"}

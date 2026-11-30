@@ -1,0 +1,15 @@
+{"/rva":106534,"/size":0,"/vaddr":6442557478,"@id":"D3DKMTAddSurfaceToSwapChain"}
+{"/rva":114137,"/size":0,"/vaddr":6442565081,"@id":"D3DKMTOfferAllocations"}
+{"/rva":123210,"/size":0,"/vaddr":6442574154,"@id":"DeviceCapabilitiesExW"}
+{"/rva":15984,"/size":96,"/vaddr":6442466928,"@id":"ExtSelectClipRgn"}
+{"/rva":37984,"/size":133,"/vaddr":6442488928,"@id":"GdiDisableUMPDSandboxing"}
+{"/rva":25488,"/size":12,"/vaddr":6442476432,"@id":"GetDCBrushColor"}
+{"/rva":43756,"/size":0,"/vaddr":6442494700,"@id":"IsEscapeImplPresent"}
+{"/rva":43756,"/size":0,"/vaddr":6442494700,"@id":"IsFillPathImplPresent"}
+{"/rva":56624,"/size":96,"/vaddr":6442507568,"@id":"PolyBezierStub"}
+{"/rva":152416,"/size":0,"/vaddr":6442603360,"@id":"__imp_EnumFontsW"}
+{"/rva":155032,"/size":0,"/vaddr":6442605976,"@id":"__imp_IsValidEnhMetaRecord"}
+{"/rva":62624,"/size":0,"/vaddr":6442513568,"@id":"__imp_NtGdiEngAlphaBlend"}
+{"/rva":153040,"/size":0,"/vaddr":6442603984,"@id":"__imp_SetICMModeImpl"}
+{"/rva":30412,"/size":20,"/vaddr":6442481356,"@id":"__imp_load_GetEnhMetaFileW"}
+{"/rva":155816,"/size":0,"/vaddr":6442606760,"@id":"ext-ms-win-gdi-internal-uap-init-l1-1-0_NULL_THUNK_DATA_DLA"}

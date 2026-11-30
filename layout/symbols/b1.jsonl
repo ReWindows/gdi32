@@ -1,0 +1,13 @@
+{"/rva":108851,"/size":0,"/vaddr":6442559795,"@id":"D3DKMTCreateSynchronizationObject"}
+{"/rva":41440,"/size":12,"/vaddr":6442492384,"@id":"GetLogColorSpaceW"}
+{"/rva":49536,"/size":96,"/vaddr":6442500480,"@id":"GetMetaFileBitsExStub"}
+{"/rva":56000,"/size":0,"/vaddr":6442506944,"@id":"GetRasterizerCaps"}
+{"/rva":24256,"/size":16,"/vaddr":6442475200,"@id":"NtGdiEngDeletePath"}
+{"/rva":21472,"/size":80,"/vaddr":6442472416,"@id":"SelectClipPath"}
+{"/rva":144840,"/size":0,"/vaddr":6442595784,"@id":"__hmod__ext_ms_win_gdi_draw_l1_1_2_dll"}
+{"/rva":63560,"/size":0,"/vaddr":6442514504,"@id":"__imp_NtGdiBeginGdiRendering"}
+{"/rva":153184,"/size":0,"/vaddr":6442604128,"@id":"__imp_NtGdiDdCreateDirectDrawObject"}
+{"/rva":153272,"/size":0,"/vaddr":6442604216,"@id":"__imp_NtGdiDdEndMoCompFrame"}
+{"/rva":33804,"/size":20,"/vaddr":6442484748,"@id":"__imp_load_CreateFontIndirectExA"}
+{"/rva":44176,"/size":18,"/vaddr":6442495120,"@id":"__imp_load_ExtTextOutAImpl"}
+{"/rva":145296,"/size":0,"/vaddr":6442596240,"@id":"gW32PID"}

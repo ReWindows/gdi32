@@ -1,0 +1,12 @@
+{"/rva":112888,"/size":0,"/vaddr":6442563832,"@id":"D3DKMTGetSwapChainSurfacePhysicalAddress"}
+{"/rva":34656,"/size":0,"/vaddr":6442485600,"@id":"DdEntry22"}
+{"/rva":39296,"/size":12,"/vaddr":6442490240,"@id":"GdiIsScreenDC"}
+{"/rva":41280,"/size":12,"/vaddr":6442492224,"@id":"GetGraphicsMode"}
+{"/rva":29184,"/size":12,"/vaddr":6442480128,"@id":"RemoveFontMemResourceEx"}
+{"/rva":74904,"/size":0,"/vaddr":6442525848,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":154192,"/size":0,"/vaddr":6442605136,"@id":"__imp_GdiEntry7"}
+{"/rva":154488,"/size":0,"/vaddr":6442605432,"@id":"__imp_GdiSetAttrs"}
+{"/rva":153880,"/size":0,"/vaddr":6442604824,"@id":"__imp_SetBkModeImpl"}
+{"/rva":155448,"/size":0,"/vaddr":6442606392,"@id":"__imp_bInitSystemAndFontsDirectoriesW"}
+{"/rva":27212,"/size":20,"/vaddr":6442478156,"@id":"__imp_load_GetWorldTransform"}
+{"/rva":35756,"/size":20,"/vaddr":6442486700,"@id":"__imp_load_NtGdiDdUnlockD3D"}

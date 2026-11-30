@@ -1,0 +1,12 @@
+{"/rva":24640,"/size":0,"/vaddr":6442475584,"@id":"FONTOBJ_vGetInfo"}
+{"/rva":39904,"/size":12,"/vaddr":6442490848,"@id":"GdiSetServerAttr"}
+{"/rva":27616,"/size":0,"/vaddr":6442478560,"@id":"IsGetPixelPresent"}
+{"/rva":43756,"/size":0,"/vaddr":6442494700,"@id":"IsGetRasterizerCapsPresent"}
+{"/rva":43756,"/size":0,"/vaddr":6442494700,"@id":"IsInvertRgnPresent"}
+{"/rva":42144,"/size":12,"/vaddr":6442493088,"@id":"ModifyWorldTransform"}
+{"/rva":35008,"/size":12,"/vaddr":6442485952,"@id":"NtGdiDdGetDxHandle"}
+{"/rva":152672,"/size":0,"/vaddr":6442603616,"@id":"__imp_EnumEnhMetaFile"}
+{"/rva":63432,"/size":0,"/vaddr":6442514376,"@id":"__imp_NtGdiDdDestroyFullscreenSprite"}
+{"/rva":63040,"/size":0,"/vaddr":6442513984,"@id":"__imp_NtGdiGetPhysicalMonitorDescription"}
+{"/rva":155168,"/size":0,"/vaddr":6442606112,"@id":"__imp_RemoveFontResourceExA"}
+{"/rva":75656,"/size":0,"/vaddr":6442526600,"@id":"ext-ms-win-gdi-font-l1-1-0_NULL_THUNK_DATA_DLN"}

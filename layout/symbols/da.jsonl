@@ -1,0 +1,15 @@
+{"/rva":116024,"/size":0,"/vaddr":6442566968,"@id":"D3DKMTPresent"}
+{"/rva":55824,"/size":0,"/vaddr":6442506768,"@id":"GetKerningPairsA"}
+{"/rva":41920,"/size":12,"/vaddr":6442492864,"@id":"GetTransform"}
+{"/rva":30632,"/size":0,"/vaddr":6442481576,"@id":"IsCreateEnhMetaFileAPresent"}
+{"/rva":16208,"/size":80,"/vaddr":6442467152,"@id":"SetBkColorStub"}
+{"/rva":135720,"/size":0,"/vaddr":6442586664,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":136000,"/size":0,"/vaddr":6442586944,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":154464,"/size":0,"/vaddr":6442605408,"@id":"__imp_GdiRealizationInfo"}
+{"/rva":154248,"/size":0,"/vaddr":6442605192,"@id":"__imp_GetCodePage"}
+{"/rva":63296,"/size":0,"/vaddr":6442514240,"@id":"__imp_NtGdiFlush"}
+{"/rva":154568,"/size":0,"/vaddr":6442605512,"@id":"__imp_PolyBezierToImpl"}
+{"/rva":62488,"/size":0,"/vaddr":6442513432,"@id":"__imp_SelectClipRgnImpl"}
+{"/rva":155296,"/size":0,"/vaddr":6442606240,"@id":"__imp_SetDCPenColor"}
+{"/rva":31637,"/size":27,"/vaddr":6442482581,"@id":"__imp_load_DwmGetRedirectionStyle"}
+{"/rva":44266,"/size":18,"/vaddr":6442495210,"@id":"__imp_load_GetFontDataImpl"}

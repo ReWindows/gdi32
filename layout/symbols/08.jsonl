@@ -1,0 +1,8 @@
+{"/rva":4464,"/size":0,"/vaddr":6442455408,"@id":"CreateBrushIndirect"}
+{"/rva":48256,"/size":112,"/vaddr":6442499200,"@id":"EnumMetaFileStub"}
+{"/rva":38784,"/size":12,"/vaddr":6442489728,"@id":"GdiGetBitmapBitsSize"}
+{"/rva":57152,"/size":0,"/vaddr":6442508096,"@id":"ResizePalette"}
+{"/rva":153760,"/size":0,"/vaddr":6442604704,"@id":"__imp_EnumFontFamiliesW"}
+{"/rva":154576,"/size":0,"/vaddr":6442605520,"@id":"__imp_MoveToExImpl"}
+{"/rva":152640,"/size":0,"/vaddr":6442603584,"@id":"__imp_SetPaletteEntries"}
+{"/rva":68368,"/size":0,"/vaddr":6442519312,"@id":"__sz_ext_ms_win_gdi_font_l1_1_3_dll"}

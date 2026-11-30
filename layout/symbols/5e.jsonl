@@ -1,0 +1,6 @@
+{"/rva":24176,"/size":0,"/vaddr":6442475120,"@id":"EngCreateDeviceBitmap"}
+{"/rva":48128,"/size":0,"/vaddr":6442499072,"@id":"EnumEnhMetaFile"}
+{"/rva":152920,"/size":0,"/vaddr":6442603864,"@id":"__imp_Chord"}
+{"/rva":153768,"/size":0,"/vaddr":6442604712,"@id":"__imp_EnumFontsA"}
+{"/rva":32742,"/size":0,"/vaddr":6442483686,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
+{"/rva":31958,"/size":0,"/vaddr":6442482902,"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"}

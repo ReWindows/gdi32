@@ -1,0 +1,8 @@
+{"/rva":112396,"/size":0,"/vaddr":6442563340,"@id":"D3DKMTGetProperties"}
+{"/rva":21984,"/size":80,"/vaddr":6442472928,"@id":"FillPath"}
+{"/rva":29512,"/size":84,"/vaddr":6442480456,"@id":"IsGetTextExtentExPointIPresent"}
+{"/rva":9104,"/size":80,"/vaddr":6442460048,"@id":"SelectClipRgn"}
+{"/rva":154312,"/size":0,"/vaddr":6442605256,"@id":"__imp_GdiGetSpoolFileHandle"}
+{"/rva":151752,"/size":0,"/vaddr":6442602696,"@id":"__imp_GetBitmapBits"}
+{"/rva":28252,"/size":18,"/vaddr":6442479196,"@id":"__imp_load_SetViewportOrgEx"}
+{"/rva":26342,"/size":0,"/vaddr":6442477286,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_3_dll"}

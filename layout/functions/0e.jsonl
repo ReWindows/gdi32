@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":22272,"/size":144,"@id":"CreateICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41664,"/size":12,"@id":"GetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4624,"/size":96,"@id":"Polygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21440,"/size":32,"@id":"SetPolyFillMode"}

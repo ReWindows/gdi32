@@ -1,0 +1,13 @@
+{"/rva":23664,"/size":0,"/vaddr":6442474608,"@id":"BRUSHOBJ_pvGetRbrush"}
+{"/rva":120432,"/size":0,"/vaddr":6442571376,"@id":"D3DKMTSubmitCommandToHwQueue"}
+{"/rva":36352,"/size":12,"/vaddr":6442487296,"@id":"EngGetCurrentCodePage"}
+{"/rva":38656,"/size":12,"/vaddr":6442489600,"@id":"GdiEntry8"}
+{"/rva":41120,"/size":12,"/vaddr":6442492064,"@id":"GetFontAssocStatus"}
+{"/rva":29428,"/size":0,"/vaddr":6442480372,"@id":"IsGetTextColorPresent"}
+{"/rva":31256,"/size":84,"/vaddr":6442482200,"@id":"IsStartDocAPresent"}
+{"/rva":35488,"/size":12,"/vaddr":6442486432,"@id":"NtGdiDdResetVisrgn"}
+{"/rva":131647,"/size":0,"/vaddr":6442582591,"@id":"ScriptGetFontLanguageTags"}
+{"/rva":145008,"/size":0,"/vaddr":6442595952,"@id":"__hmod__ext_ms_win_gdi_clipping_l1_1_0_dll"}
+{"/rva":155536,"/size":0,"/vaddr":6442606480,"@id":"__imp_CreateScalableFontResourceWImpl"}
+{"/rva":154656,"/size":0,"/vaddr":6442605600,"@id":"__imp_GetCharABCWidthsFloatA"}
+{"/rva":91000,"/size":0,"/vaddr":6442541944,"@id":"ext-ms-win-gdi-metafile-l1-1-1_NULL_THUNK_DATA_DLB"}

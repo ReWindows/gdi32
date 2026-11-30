@@ -1,0 +1,8 @@
+{"/rva":110868,"/size":0,"/vaddr":6442561812,"@id":"D3DKMTFlipOverlay"}
+{"/rva":38848,"/size":0,"/vaddr":6442489792,"@id":"GdiGetCodePage"}
+{"/rva":35616,"/size":12,"/vaddr":6442486560,"@id":"NtGdiD3dDrawPrimitives2"}
+{"/rva":35168,"/size":12,"/vaddr":6442486112,"@id":"NtGdiDdGetMoCompFormats"}
+{"/rva":25296,"/size":0,"/vaddr":6442476240,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/rva":62392,"/size":0,"/vaddr":6442513336,"@id":"__imp_GdiSupportsFontChangeEvent"}
+{"/rva":145276,"/size":0,"/vaddr":6442596220,"@id":"gCookie"}
+{"/rva":62312,"/size":0,"/vaddr":6442513256,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}

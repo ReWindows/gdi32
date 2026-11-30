@@ -1,0 +1,8 @@
+{"/rva":32928,"/size":12,"/vaddr":6442483872,"@id":"AddFontResourceExW"}
+{"/rva":26336,"/size":133,"/vaddr":6442477280,"@id":"ChoosePixelFormat"}
+{"/rva":121049,"/size":0,"/vaddr":6442571993,"@id":"D3DKMTUnpinDirectFlipResources"}
+{"/rva":49808,"/size":80,"/vaddr":6442500752,"@id":"GetTextCharacterExtraStub"}
+{"/rva":24064,"/size":16,"/vaddr":6442475008,"@id":"NtGdiEngAlphaBlend"}
+{"/rva":24368,"/size":16,"/vaddr":6442475312,"@id":"NtGdiEngMarkBandingSurface"}
+{"/rva":4816,"/size":0,"/vaddr":6442455760,"@id":"SetMapMode"}
+{"/rva":29740,"/size":18,"/vaddr":6442480684,"@id":"__imp_load_GetTextFaceA"}

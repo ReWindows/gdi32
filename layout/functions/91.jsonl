@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31120,"/size":136,"@id":"PathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17264,"/size":80,"@id":"RectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43360,"/size":12,"@id":"SetVirtualResolution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57584,"/size":57,"@id":"UpdateColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36812,"/size":20,"@id":"__imp_load_EudcLoadLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25500,"/size":20,"@id":"__imp_load_GetDCOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44482,"/size":18,"@id":"__imp_load_SetBkModeImpl"}

@@ -1,0 +1,12 @@
+{"/rva":54208,"/size":32,"/vaddr":6442505152,"@id":"AbortDoc"}
+{"/rva":34400,"/size":0,"/vaddr":6442485344,"@id":"DdEntry15"}
+{"/rva":40288,"/size":12,"/vaddr":6442491232,"@id":"GetAspectRatioFilterEx"}
+{"/rva":20096,"/size":96,"/vaddr":6442471040,"@id":"GetBitmapBitsStub"}
+{"/rva":24768,"/size":0,"/vaddr":6442475712,"@id":"GetCertificateByHandle"}
+{"/rva":35360,"/size":12,"/vaddr":6442486304,"@id":"NtGdiDdQueryMoCompStatus"}
+{"/rva":36748,"/size":20,"/vaddr":6442487692,"@id":"__imp_load_EnumICMProfilesA"}
+{"/rva":37388,"/size":20,"/vaddr":6442488332,"@id":"__imp_load_GdiConvertBrush"}
+{"/rva":38348,"/size":20,"/vaddr":6442489292,"@id":"__imp_load_GdiEntry14"}
+{"/rva":45004,"/size":18,"/vaddr":6442495948,"@id":"__imp_load_GetRasterizerCaps"}
+{"/rva":30476,"/size":20,"/vaddr":6442481420,"@id":"__imp_load_SetEnhMetaFileBits"}
+{"/rva":145272,"/size":0,"/vaddr":6442596216,"@id":"gMaxGdiHandleCount"}

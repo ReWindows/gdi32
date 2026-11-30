@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":23760,"/size":16,"@id":"ConfigureOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20592,"/size":32,"@id":"LpkGetEditControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30023,"/size":25,"@id":"__imp_load_CreateEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31804,"/size":20,"@id":"__imp_load_DwmHLSurfSetSignalOnDirty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36588,"/size":20,"@id":"__imp_load_EngReleaseSemaphore"}

@@ -1,0 +1,11 @@
+{"/rva":33760,"/size":12,"/vaddr":6442484704,"@id":"CreateDiscardableBitmap"}
+{"/rva":20960,"/size":80,"/vaddr":6442471904,"@id":"CreatePatternBrushStub"}
+{"/rva":33952,"/size":12,"/vaddr":6442484896,"@id":"CreateScalableFontResourceA"}
+{"/rva":35264,"/size":0,"/vaddr":6442486208,"@id":"DdEntry4"}
+{"/rva":35616,"/size":0,"/vaddr":6442486560,"@id":"DdEntry5"}
+{"/rva":37056,"/size":12,"/vaddr":6442488000,"@id":"FontIsLinked"}
+{"/rva":40128,"/size":12,"/vaddr":6442491072,"@id":"GdiWaitForTextReady"}
+{"/rva":24800,"/size":0,"/vaddr":6442475744,"@id":"GetCertificateSizeByHandle"}
+{"/rva":25072,"/size":16,"/vaddr":6442476016,"@id":"PATHOBJ_vGetBounds"}
+{"/rva":74776,"/size":0,"/vaddr":6442525720,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_3_dll"}
+{"/rva":63240,"/size":0,"/vaddr":6442514184,"@id":"__imp_NtGdiXLATEOBJ_iXlate"}
