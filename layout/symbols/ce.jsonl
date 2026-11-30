@@ -1,13 +1,4 @@
-{"/rva":24832,"/size":64,"/vaddr":6442475776,"@id":"CreateBrushIndirectStub"}
-{"/rva":27504,"/size":64,"/vaddr":6442478448,"@id":"CreatePenIndirectStub"}
-{"/rva":25184,"/size":0,"/vaddr":6442476128,"@id":"DPtoLP"}
-{"/rva":46384,"/size":12,"/vaddr":6442497328,"@id":"DwmCreatedBitmapRemotingOutput"}
-{"/rva":53168,"/size":12,"/vaddr":6442504112,"@id":"ScaleWindowExtEx"}
-{"/rva":66640,"/size":0,"/vaddr":6442517584,"@id":"__imp_DeleteEMFSpoolData"}
-{"/rva":163400,"/size":0,"/vaddr":6442614344,"@id":"__imp_QueryFontAssocStatus"}
-{"/rva":43612,"/size":20,"/vaddr":6442494556,"@id":"__imp_load_CombineTransform"}
-{"/rva":47004,"/size":20,"/vaddr":6442497948,"@id":"__imp_load_EngMultiByteToWideChar"}
-{"/rva":45084,"/size":20,"/vaddr":6442496028,"@id":"__imp_load_NtGdiDdFlip"}
-{"/rva":54204,"/size":20,"/vaddr":6442505148,"@id":"__imp_load_cGetTTFFromFOT"}
-{"/rva":66840,"/size":0,"/vaddr":6442517784,"@id":"__imp_memset"}
-{"/rva":159888,"/size":0,"/vaddr":6442610832,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLA"}
+{"/rva":83960,"/size":0,"/vaddr":6442534904,"@id":"??_C@_1BC@IICLPGNF@?$AAF?$AAi?$AAl?$AAl?$AAP?$AAa?$AAt?$AAh@"}
+{"/rva":81256,"/size":0,"/vaddr":6442532200,"@id":"??_C@_1CC@NOOPMOC@?$AAS?$AAe?$AAt?$AAV?$AAi?$AAe?$AAw?$AAp?$AAo?$AAr?$AAt?$AAO?$AAr?$AAg?$AAE@"}
+{"/rva":25568,"/size":0,"/vaddr":6442476512,"@id":"DPtoLP"}
+{"/rva":119008,"/size":0,"/vaddr":6442569952,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLA"}

@@ -1,11 +1,1 @@
-{"/rva":121660,"/size":0,"/vaddr":6442572604,"@id":"D3DKMTOpenSynchronizationObject"}
-{"/rva":123327,"/size":0,"/vaddr":6442574271,"@id":"D3DKMTQueryResourceInfoFromNtHandle"}
-{"/rva":31440,"/size":32,"/vaddr":6442482384,"@id":"FillRgnStub"}
-{"/rva":54256,"/size":0,"/vaddr":6442505200,"@id":"IsPolylineToImplPresent"}
-{"/rva":34096,"/size":16,"/vaddr":6442485040,"@id":"NtGdiCLIPOBJ_bEnum"}
-{"/rva":45712,"/size":12,"/vaddr":6442496656,"@id":"NtGdiDdReleaseDC"}
-{"/rva":139397,"/size":0,"/vaddr":6442590341,"@id":"ScriptStringFree"}
-{"/rva":161240,"/size":0,"/vaddr":6442612184,"@id":"__imp_CreateDiscardableBitmap"}
-{"/rva":163000,"/size":0,"/vaddr":6442613944,"@id":"__imp_GetDCPenColor"}
-{"/rva":46428,"/size":20,"/vaddr":6442497372,"@id":"__imp_load_EndFormPage"}
-{"/rva":53628,"/size":20,"/vaddr":6442504572,"@id":"__imp_load_SetICMProfileW"}
+{"/rva":84368,"/size":0,"/vaddr":6442535312,"@id":"??_C@_1EA@OGOIFNDF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}

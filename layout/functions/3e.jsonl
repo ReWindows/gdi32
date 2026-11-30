@@ -1,4 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46992,"/size":12,"@id":"EngMultiByteToWideChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51568,"/size":12,"@id":"GetEnhMetaFilePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47036,"/size":20,"@id":"__imp_load_EngQueryEMFInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48124,"/size":20,"@id":"__imp_load_GdiConvertToDevmodeW"}
