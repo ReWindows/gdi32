@@ -1,9 +1,5 @@
-{"/rva":115641,"/size":0,"/vaddr":6442566585,"@id":"D3DKMTGetMultiPlaneOverlayCaps"}
-{"/rva":16736,"/size":112,"/vaddr":6442467680,"@id":"SetViewportOrgExStub"}
-{"/rva":161624,"/size":0,"/vaddr":6442612568,"@id":"__imp_NtGdiDdRenderMoComp"}
-{"/rva":67656,"/size":0,"/vaddr":6442518600,"@id":"__imp_NtGdiEngCreateClip"}
-{"/rva":66976,"/size":0,"/vaddr":6442517920,"@id":"__imp_NtGdiFONTOBJ_pvTrueTypeFontFile"}
-{"/rva":162760,"/size":0,"/vaddr":6442613704,"@id":"__imp_ResetDCWImpl"}
-{"/rva":40108,"/size":20,"/vaddr":6442491052,"@id":"__imp_load_GdiIsMetaFileDC"}
-{"/rva":29980,"/size":20,"/vaddr":6442480924,"@id":"__imp_load_GetOutlineTextMetricsW"}
-{"/rva":95056,"/size":0,"/vaddr":6442546000,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":56304,"/size":84,"/vaddr":6442507248,"@id":"IsCreateDCAPresent"}
+{"/rva":59684,"/size":0,"/vaddr":6442510628,"@id":"IsGetFontRealizationInfoPresent"}
+{"/rva":60425,"/size":18,"/vaddr":6442511369,"@id":"__imp_load_GetOutlineTextMetricsW"}
+{"/rva":55220,"/size":16,"/vaddr":6442506164,"@id":"_encoded_null"}
+{"/rva":92736,"/size":0,"/vaddr":6442543680,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLB"}

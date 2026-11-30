@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59632,"/size":280,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U1@U?$_tlgWrapSz@D@@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@333AEBU?$_tlgWrapSz@D@@3333@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35296,"/size":12,"@id":"DdEntry16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40896,"/size":12,"@id":"GdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58752,"/size":80,"@id":"SetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45042,"/size":18,"@id":"__imp_load_EndPageImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30913,"/size":18,"@id":"__imp_load_GetTextExtentPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42512,"/size":256,"@id":"SetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61014,"/size":18,"@id":"__imp_load_GetTextExtentPointW"}

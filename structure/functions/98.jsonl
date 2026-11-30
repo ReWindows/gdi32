@@ -1,8 +1,3 @@
-{"@id":"DdEntry12","symbol_ids":["DdEntry12","NtGdiDdCanCreateSurface"]}
-{"@id":"DrawEscape","symbol_ids":["DrawEscape"]}
-{"@id":"PolyPatBlt","symbol_ids":["PolyPatBlt"]}
-{"@id":"PtInRegion","symbol_ids":["PtInRegion"]}
-{"@id":"__imp_load_GdiGetBatchLimit","symbol_ids":["__imp_load_GdiGetBatchLimit"]}
+{"@id":"PtInRegion","symbol_ids":["PtInRegion","PtInRegion_Forwarder"]}
+{"@id":"__imp_load_GetDeviceCaps","symbol_ids":["__imp_load_GetDeviceCaps"]}
 {"@id":"__imp_load_GetTextExtentExPointI","symbol_ids":["__imp_load_GetTextExtentExPointI"]}
-{"@id":"__imp_load_NtGdiD3dDrawPrimitives2","symbol_ids":["__imp_load_NtGdiD3dDrawPrimitives2"]}
-{"@id":"__imp_load_SetBitmapAttributes","symbol_ids":["__imp_load_SetBitmapAttributes"]}

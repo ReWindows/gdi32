@@ -1,2 +1,2 @@
-{"@id":"OffsetWindowOrgEx","symbol_ids":["OffsetWindowOrgEx"]}
-{"@id":"__imp_load_GdiConvertBitmap","symbol_ids":["__imp_load_GdiConvertBitmap"]}
+{"@id":"OffsetWindowOrgEx","symbol_ids":["OffsetWindowOrgEx","OffsetWindowOrgEx_Forwarder"]}
+{"@id":"__imp_load_Rectangle","symbol_ids":["__imp_load_Rectangle"]}

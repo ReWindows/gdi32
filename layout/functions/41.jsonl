@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36448,"/size":12,"@id":"DdEntry49"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37888,"/size":12,"@id":"EudcLoadLinkW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30630,"/size":18,"@id":"__imp_load_GetGlyphOutlineW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30738,"/size":18,"@id":"__imp_load_GetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42860,"/size":20,"@id":"__imp_load_GetTextFaceAliasW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60479,"/size":18,"@id":"__imp_load_GetGlyphOutlineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60515,"/size":18,"@id":"__imp_load_GetTextColor"}
