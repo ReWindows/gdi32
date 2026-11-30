@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28464,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28624,"/size":16,"@id":"D3DKMTCreateDCFromMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55600,"/size":16,"@id":"NtGdiGetTextExtentExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74096,"/size":112,"@id":"PolyDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62368,"/size":16,"@id":"SetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63664,"/size":16,"@id":"UnloadNetworkFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53744,"/size":32,"@id":"__imp_load_NtGdiGetColorSpaceforBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54128,"/size":32,"@id":"__imp_load_NtGdiGetDhpdev"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56096,"/size":32,"@id":"__imp_load_NtGdiIcmBrushInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61856,"/size":32,"@id":"__imp_load_ScaleWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36736,"/size":16,"@id":"StartDocW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35200,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}

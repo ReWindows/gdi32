@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14144,"/size":112,"@id":"CreateBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50080,"/size":16,"@id":"NtGdiConvertMetafileRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51472,"/size":16,"@id":"NtGdiDvpCanCreateVideoPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58192,"/size":16,"@id":"NtGdiScaleViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60256,"/size":16,"@id":"NtGdiUnloadPrinterDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25968,"/size":32,"@id":"__imp_load_GetEnhMetaFilePaletteEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58832,"/size":32,"@id":"__imp_load_NtGdiSetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64944,"/size":32,"@id":"__imp_load_PolyPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7632,"/size":112,"@id":"CreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33136,"/size":32,"@id":"__imp_load_GetEnhMetaFilePaletteEntries"}
