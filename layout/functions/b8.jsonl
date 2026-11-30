@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":332240,"/size":16,"@id":"NtUserGetGUIThreadInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344464,"/size":16,"@id":"NtUserRegisterBSDRWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345328,"/size":16,"@id":"NtUserSetPrecisionTouchPadConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634160,"/size":360,"@id":"ScriptGetLogicalWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634112,"/size":360,"@id":"ScriptGetLogicalWidths"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106976,"/size":192,"@id":"SetTextJustification"}

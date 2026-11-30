@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265120,"/size":128,"@id":"D3DKMTCreateSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727960,"/size":644,"@id":"EditCreateCaretFromFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727288,"/size":644,"@id":"EditCreateCaretFromFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501488,"/size":204,"@id":"GetLogColorSpaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491152,"/size":16,"@id":"GetRasterizerCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343408,"/size":16,"@id":"NtUserGetWindowCompositionInfo"}

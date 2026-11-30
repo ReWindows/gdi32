@@ -1,7 +1,7 @@
-{"/rva":702684,"/size":5160,"/vaddr":6443153628,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/rva":702636,"/size":5160,"/vaddr":6443153580,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":234176,"/size":112,"/vaddr":6442685120,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
 {"/rva":16456,"/size":0,"/vaddr":6442467400,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
-{"/rva":652192,"/size":464,"/vaddr":6443103136,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":652144,"/size":464,"/vaddr":6443103088,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":54144,"/size":160,"/vaddr":6442505088,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":55440,"/size":56,"/vaddr":6442506384,"@id":"?featureTable@otlFeatureRecord@@QEBA?AVotlFeatureTable@@PEBE@Z"}
 {"/rva":335312,"/size":0,"/vaddr":6442786256,"@id":"D3DKMTDestroyOutputDupl"}
@@ -21,6 +21,6 @@
 {"/rva":337840,"/size":16,"/vaddr":6442788784,"@id":"ZwGdiDvpCanCreateVideoPort"}
 {"/rva":332320,"/size":16,"/vaddr":6442783264,"@id":"ZwUserSetWinEventHook"}
 {"/rva":331152,"/size":16,"/vaddr":6442782096,"@id":"ZwUserUnregisterClass"}
-{"/procedure_size":409,"/rva":718952,"/size":409,"/vaddr":6443169896,"@id":"ag_error_resynch"}
+{"/procedure_size":409,"/rva":718280,"/size":409,"/vaddr":6443169224,"@id":"ag_error_resynch"}
 {"/rva":1252960,"/size":0,"/vaddr":6443703904,"@id":"fs"}
 {"/rva":156516,"/size":84,"/vaddr":6442607460,"@id":"pldcGet"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":111012,"/size":29,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585404,"/size":236,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337664,"/size":16,"@id":"DdEntry52"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730032,"/size":1072,"@id":"EditMoveSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729360,"/size":1072,"@id":"EditMoveSelection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542112,"/size":32,"@id":"GdiSetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338976,"/size":16,"@id":"GetCOPPCompatibleOPMInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332864,"/size":16,"@id":"NtDCompositionBeginFrame"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":330816,"/size":16,"@id":"NtUserCloseDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341872,"/size":16,"@id":"NtUserDeferWindowPosAndBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344608,"/size":16,"@id":"NtUserRegisterServicesProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637712,"/size":352,"@id":"ScriptStringGetLogicalWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637664,"/size":352,"@id":"ScriptStringGetLogicalWidths"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469104,"/size":16,"@id":"SetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298992,"/size":256,"@id":"StartPage"}

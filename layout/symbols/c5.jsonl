@@ -9,7 +9,7 @@
 {"/rva":338560,"/size":0,"/vaddr":6442789504,"@id":"EngPlgBlt"}
 {"/rva":547920,"/size":32,"/vaddr":6442998864,"@id":"GdiConsoleTextOut"}
 {"/rva":486192,"/size":244,"/vaddr":6442937136,"@id":"GdiEntry9"}
-{"/rva":604400,"/size":620,"/vaddr":6443055344,"@id":"InternalCreateLocalMetaFile"}
+{"/rva":604352,"/size":620,"/vaddr":6443055296,"@id":"InternalCreateLocalMetaFile"}
 {"/rva":330352,"/size":0,"/vaddr":6442781296,"@id":"NtUserFillWindow"}
 {"/rva":343392,"/size":0,"/vaddr":6442794336,"@id":"NtUserGetWindowCompositionAttribute"}
 {"/rva":343472,"/size":0,"/vaddr":6442794416,"@id":"NtUserGetWindowRgnEx"}

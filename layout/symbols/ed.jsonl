@@ -1,10 +1,10 @@
-{"/rva":797692,"/size":380,"/vaddr":6443248636,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":797640,"/size":380,"/vaddr":6443248584,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/rva":75128,"/size":0,"/vaddr":6442526072,"@id":"?Release@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":187316,"/size":0,"/vaddr":6442638260,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
 {"/rva":577280,"/size":208,"/vaddr":6443028224,"@id":"CopyEnhMetaFileA"}
 {"/rva":263136,"/size":336,"/vaddr":6442714080,"@id":"CreateRectRgnIndirect"}
 {"/rva":544700,"/size":308,"/vaddr":6442995644,"@id":"DoReverseMap"}
-{"/rva":603920,"/size":128,"/vaddr":6443054864,"@id":"GdiConvertEnhMetaFile"}
+{"/rva":603872,"/size":128,"/vaddr":6443054816,"@id":"GdiConvertEnhMetaFile"}
 {"/rva":296480,"/size":100,"/vaddr":6442747424,"@id":"GdiEndDocEMF"}
 {"/rva":322256,"/size":32,"/vaddr":6442773200,"@id":"GdiGetDC"}
 {"/rva":527616,"/size":0,"/vaddr":6442978560,"@id":"GdiGetLocalDC"}

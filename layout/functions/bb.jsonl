@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":482736,"/size":32,"@id":"DvpDestroyVideoPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559504,"/size":124,"@id":"GdiResetDCEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280864,"/size":96,"@id":"GetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719368,"/size":129,"@id":"ag_prot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718696,"/size":129,"@id":"ag_prot"}

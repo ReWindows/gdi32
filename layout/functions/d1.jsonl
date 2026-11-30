@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26812,"/size":52,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187352,"/size":320,"@id":"?GetScriptFeatureLookupLists@@YAJJAEAVotlResourceMgr@@PEAVotlScriptListTable@@PEAVotlFeatureListTable@@PEAVotlLookupListTable@@PEAPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816176,"/size":924,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816124,"/size":924,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162404,"/size":52,"@id":"CheckUpdateNLSScriptSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335744,"/size":16,"@id":"D3DKMTInvalidateActiveVidPn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336448,"/size":16,"@id":"D3DKMTQueryStatistics"}
