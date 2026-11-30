@@ -1,2 +1,3 @@
-{"@id":"__DllMainCRTStartup$filt$0","symbol_ids":["__DllMainCRTStartup$filt$0"]}
-{"@id":"__imp_load_DeleteDC","symbol_ids":["__imp_load_DeleteDC"]}
+{"@id":"ModerncoreDeleteDC","symbol_ids":["ModerncoreDeleteDC","ModerncoreDeleteDC_Forwarder"]}
+{"@id":"NtGdiSetMagicColors","symbol_ids":["NtGdiSetMagicColors","SetMagicColors"]}
+{"@id":"__imp_load_DwmGetSurfaceData","symbol_ids":["__imp_load_DwmGetSurfaceData"]}

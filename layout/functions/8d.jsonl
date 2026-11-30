@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56304,"/size":84,"@id":"IsCreateDCAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60425,"/size":18,"@id":"__imp_load_GetOutlineTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55220,"/size":16,"@id":"_encoded_null"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40108,"/size":20,"@id":"__imp_load_GdiIsMetaFileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29980,"/size":20,"@id":"__imp_load_GetOutlineTextMetricsW"}
