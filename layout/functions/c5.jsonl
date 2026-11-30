@@ -1,9 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28080,"/size":6,"@id":"#ordinal1007"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30976,"/size":16,"@id":"D3DKMTReleaseSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31584,"/size":16,"@id":"D3DKMTUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37120,"/size":6,"@id":"EngPlgBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38368,"/size":6,"@id":"GdiConsoleTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39456,"/size":6,"@id":"GdiEntry9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33222,"/size":26,"@id":"__imp_load_CreateDPIScaledDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45738,"/size":12,"@id":"__imp_load_ExtEscapeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38950,"/size":26,"@id":"__imp_load_GdiEndPageEMF"}

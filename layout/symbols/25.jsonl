@@ -1,8 +1,2 @@
-{"/rva":32640,"/size":6,"/vaddr":6442483584,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
-{"/rva":150152,"/size":0,"/vaddr":6442601096,"@id":"__imp_FlattenPath"}
-{"/rva":150176,"/size":0,"/vaddr":6442601120,"@id":"__imp_GdiAddFontResourceW"}
-{"/rva":148480,"/size":0,"/vaddr":6442599424,"@id":"__imp_GetTextExtentPoint32A"}
-{"/rva":148760,"/size":0,"/vaddr":6442599704,"@id":"__imp_NtGdiBRUSHOBJ_hGetColorTransform"}
-{"/rva":59008,"/size":0,"/vaddr":6442509952,"@id":"__imp_NtGdiDdDDIOpenAdapterFromHdc"}
-{"/rva":59072,"/size":0,"/vaddr":6442510016,"@id":"__imp_NtGdiDdDDIOpenSwapChain"}
-{"/rva":40998,"/size":26,"/vaddr":6442491942,"@id":"__imp_load_GetArcDirection"}
+{"/rva":41632,"/size":240,"/vaddr":6442492576,"@id":"CloseEnhMetaFile_Forwarder"}
+{"/rva":21920,"/size":288,"/vaddr":6442472864,"@id":"CreateDIBSection_Forwarder"}

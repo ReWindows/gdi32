@@ -1,7 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37824,"/size":6,"@id":"FONTOBJ_cGetGlyphs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42400,"/size":6,"@id":"GetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43264,"/size":6,"@id":"NamedEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32710,"/size":26,"@id":"__imp_load_Chord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35654,"/size":26,"@id":"__imp_load_NtGdiDdAlphaBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35558,"/size":26,"@id":"__imp_load_NtGdiDdWaitForVerticalBlank"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44518,"/size":26,"@id":"__imp_load_SetDCPenColor"}

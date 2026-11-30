@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29152,"/size":16,"@id":"D3DKMTCreateKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29856,"/size":16,"@id":"D3DKMTGetPresentHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24534,"/size":12,"@id":"__imp_load_CreateCompatibleBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39174,"/size":26,"@id":"__imp_load_GdiEntry16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34950,"/size":26,"@id":"__imp_load_NtGdiDdLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43750,"/size":26,"@id":"__imp_load_RemoveFontResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44454,"/size":26,"@id":"__imp_load_SetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45440,"/size":8,"@id":"gdiPlaySpoolStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57094,"/size":12,"@id":"__imp_load_CreateCompatibleBitmap"}

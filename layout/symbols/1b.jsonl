@@ -1,10 +1,1 @@
-{"/rva":36928,"/size":6,"/vaddr":6442487872,"@id":"EngLoadModule"}
-{"/rva":40832,"/size":6,"/vaddr":6442491776,"@id":"GdiStartDocEMF"}
-{"/rva":45448,"/size":0,"/vaddr":6442496392,"@id":"IsEndPathImplPresent"}
-{"/rva":34848,"/size":6,"/vaddr":6442485792,"@id":"NtGdiDdGetMoCompBuffInfo"}
-{"/rva":44320,"/size":6,"/vaddr":6442495264,"@id":"SetBitmapAttributes"}
-{"/rva":148584,"/size":0,"/vaddr":6442599528,"@id":"__imp_CreatePenIndirect"}
-{"/rva":152576,"/size":0,"/vaddr":6442603520,"@id":"__imp_DwmQueryCompositionId"}
-{"/rva":150200,"/size":0,"/vaddr":6442601144,"@id":"__imp_SetWorldTransformImpl"}
-{"/rva":39814,"/size":26,"/vaddr":6442490758,"@id":"__imp_load_GdiGetPageCount"}
-{"/rva":26246,"/size":12,"/vaddr":6442477190,"@id":"__imp_load_GetKerningPairsA"}
+{"/rva":58270,"/size":12,"/vaddr":6442509214,"@id":"__imp_load_GetKerningPairsA"}

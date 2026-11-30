@@ -1,11 +1,3 @@
-{"@id":"AddFontResourceW","symbol_ids":["AddFontResourceW"]}
-{"@id":"CreateCompatibleBitmap","symbol_ids":["CreateCompatibleBitmap","CreateCompatibleBitmapStub"]}
-{"@id":"CreateDCA","symbol_ids":["CreateDCA"]}
-{"@id":"D3DKMTCreateSynchronizationObject2","symbol_ids":["D3DKMTCreateSynchronizationObject2","NtGdiDdDDICreateSynchronizationObject"]}
-{"@id":"D3DKMTMapGpuVirtualAddress","symbol_ids":["D3DKMTMapGpuVirtualAddress","NtGdiDdDDIMapGpuVirtualAddress"]}
-{"@id":"DdEntry34","symbol_ids":["DdEntry34","NtGdiDdGetInternalMoCompInfo"]}
-{"@id":"EngCreateClip","symbol_ids":["EngCreateClip","NtGdiEngCreateClip"]}
-{"@id":"InternalDeleteDC","symbol_ids":["InternalDeleteDC"]}
-{"@id":"__imp_load_EndDocImpl","symbol_ids":["__imp_load_EndDocImpl"]}
-{"@id":"__imp_load_ExtFloodFill","symbol_ids":["__imp_load_ExtFloodFill"]}
-{"@id":"__imp_load_GdiEntry11","symbol_ids":["__imp_load_GdiEntry11"]}
+{"@id":"CreateCompatibleBitmap","symbol_ids":["CreateCompatibleBitmap","CreateCompatibleBitmap_Forwarder"]}
+{"@id":"CreateDCA","symbol_ids":["CreateDCA","CreateDCA_Forwarder"]}
+{"@id":"_initterm_e","symbol_ids":["_initterm_e"]}

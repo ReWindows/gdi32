@@ -1,9 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31152,"/size":16,"@id":"D3DKMTSetFSEBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33888,"/size":6,"@id":"DdDestroyFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51184,"/size":112,"@id":"Ellipse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36448,"/size":6,"@id":"EngCreateSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39014,"/size":26,"@id":"__imp_load_GdiEntry10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40262,"/size":26,"@id":"__imp_load_GdiPlayDCScript"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39622,"/size":26,"@id":"__imp_load_GetCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34246,"/size":26,"@id":"__imp_load_NtGdiDdCreateSurfaceObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46470,"/size":12,"@id":"__imp_load_RoundRect"}

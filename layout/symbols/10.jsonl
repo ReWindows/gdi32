@@ -1,10 +1,5 @@
-{"/rva":34848,"/size":0,"/vaddr":6442485792,"@id":"DdEntry35"}
-{"/rva":51008,"/size":64,"/vaddr":6442501952,"@id":"DeleteMetaFileStub"}
-{"/rva":32608,"/size":6,"/vaddr":6442483552,"@id":"NtGdiCLIPOBJ_cEnumStart"}
-{"/rva":35392,"/size":6,"/vaddr":6442486336,"@id":"NtGdiDdCreateSurfaceEx"}
-{"/rva":18912,"/size":96,"/vaddr":6442469856,"@id":"SelectPaletteStub"}
-{"/rva":152344,"/size":0,"/vaddr":6442603288,"@id":"__imp_DeleteMetaFile"}
-{"/rva":38918,"/size":26,"/vaddr":6442489862,"@id":"__imp_load_GdiEndDocEMF"}
-{"/rva":34630,"/size":26,"/vaddr":6442485574,"@id":"__imp_load_NtGdiD3dContextDestroyAll"}
-{"/rva":34374,"/size":26,"/vaddr":6442485318,"@id":"__imp_load_NtGdiDdDestroyMoComp"}
-{"/rva":66984,"/size":0,"/vaddr":6442517928,"@id":"__pfnDliFailureHook2"}
+{"/rva":73376,"/size":0,"/vaddr":6442524320,"@id":"??_C@_1BM@PKPIMIBI@?$AAG?$AAe?$AAt?$AAC?$AAh?$AAa?$AAr?$AAW?$AAi?$AAd?$AAt?$AAh?$AAW?$AA?$AA@"}
+{"/rva":52760,"/size":232,"/vaddr":6442503704,"@id":"_CRT_INIT"}
+{"/rva":111776,"/size":0,"/vaddr":6442562720,"@id":"__imp_DeleteMetaFile"}
+{"/rva":110880,"/size":0,"/vaddr":6442561824,"@id":"__imp_SetWorldTransform"}
+{"/rva":77048,"/size":0,"/vaddr":6442527992,"@id":"__pfnDliFailureHook2"}

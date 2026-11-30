@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33440,"/size":6,"@id":"CreateEllipticRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34720,"/size":6,"@id":"DdEntry31"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36992,"/size":6,"@id":"EngMarkBandingSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37344,"/size":6,"@id":"EngStrokePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39520,"/size":6,"@id":"GdiFullscreenControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14944,"/size":144,"@id":"GetDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41670,"/size":26,"@id":"__imp_load_GetDCDpiScaleValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42630,"/size":26,"@id":"__imp_load_GetPolyFillMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14992,"/size":304,"@id":"GetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59779,"/size":13,"@id":"__imp_load_BeginGdiRendering"}

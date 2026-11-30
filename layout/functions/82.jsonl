@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19568,"/size":64,"@id":"CreateHalftonePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29296,"/size":16,"@id":"D3DKMTDestroyAllocation2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35424,"/size":6,"@id":"DdEntry51"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35680,"/size":6,"@id":"DdEntry8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46218,"/size":12,"@id":"__imp_load_Ellipse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42854,"/size":26,"@id":"__imp_load_GetTextExtentExPointWPri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10384,"/size":240,"@id":"CreateHalftonePalette"}

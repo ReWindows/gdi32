@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30736,"/size":16,"@id":"D3DKMTQueryFSEBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44992,"/size":6,"@id":"StrokeAndFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45120,"/size":6,"@id":"WidenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41606,"/size":26,"@id":"__imp_load_GetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56686,"/size":12,"@id":"__imp_load_LineTo"}

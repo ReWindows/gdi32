@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34464,"/size":6,"@id":"DdEntry24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34752,"/size":6,"@id":"DdEntry32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8144,"/size":64,"@id":"DeleteDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44224,"/size":6,"@id":"SelectFontLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43078,"/size":26,"@id":"__imp_load_IsValidEnhMetaRecordOffExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5920,"/size":240,"@id":"DeleteDC"}

@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29824,"/size":16,"@id":"D3DKMTGetOverlayState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38976,"/size":6,"@id":"GdiEndPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40448,"/size":6,"@id":"GdiPlayScript"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17632,"/size":112,"@id":"GetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24208,"/size":6,"@id":"SetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36896,"/size":256,"@id":"GetTextExtentPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19904,"/size":240,"@id":"SetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61318,"/size":10,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56698,"/size":12,"@id":"__imp_load_SetBkMode"}

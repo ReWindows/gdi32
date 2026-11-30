@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31552,"/size":16,"@id":"D3DKMTTrimProcessCommitment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33760,"/size":6,"@id":"DDCCIGetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42272,"/size":6,"@id":"GetLogColorSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44352,"/size":6,"@id":"SetBitmapDimensionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17456,"/size":176,"@id":"StretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39686,"/size":26,"@id":"__imp_load_GdiGetDevmodeForPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36134,"/size":26,"@id":"__imp_load_NtGdiEngBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12192,"/size":368,"@id":"StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58150,"/size":12,"@id":"__imp_load_GetFontData"}

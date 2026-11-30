@@ -1,11 +1,6 @@
-{"/rva":32608,"/size":0,"/vaddr":6442483552,"@id":"CLIPOBJ_cEnumStart"}
-{"/rva":26480,"/size":127,"/vaddr":6442477424,"@id":"CreateEnhMetaFileW"}
-{"/rva":28832,"/size":0,"/vaddr":6442479776,"@id":"D3DKMTChangeVideoMemoryReservation"}
-{"/rva":29712,"/size":0,"/vaddr":6442480656,"@id":"D3DKMTGetContextSchedulingPriority"}
-{"/rva":33952,"/size":6,"/vaddr":6442484896,"@id":"NtGdiD3dContextCreate"}
-{"/rva":148608,"/size":0,"/vaddr":6442599552,"@id":"__imp_CreateBrushIndirect"}
-{"/rva":149480,"/size":0,"/vaddr":6442600424,"@id":"__imp_NtGdiDdCreateSurfaceEx"}
-{"/rva":150080,"/size":0,"/vaddr":6442601024,"@id":"__imp_NtGdiFONTOBJ_cGetAllGlyphHandles"}
-{"/rva":148064,"/size":0,"/vaddr":6442599008,"@id":"__imp_PlgBlt"}
-{"/rva":35110,"/size":26,"/vaddr":6442486054,"@id":"__imp_load_NtGdiDdReenableDirectDrawObject"}
-{"/rva":21136,"/size":96,"/vaddr":6442472080,"@id":"bDeleteLDC"}
+{"/rva":73672,"/size":0,"/vaddr":6442524616,"@id":"??_C@_1CA@EPMLHJNN@?$AAG?$AAe?$AAt?$AAF?$AAo?$AAn?$AAt?$AAF?$AAi?$AAl?$AAe?$AAD?$AAa?$AAt?$AAa?$AA?$AA@"}
+{"/rva":74048,"/size":0,"/vaddr":6442524992,"@id":"??_C@_1CC@GHBKJADH@?$AAG?$AAe?$AAt?$AAK?$AAe?$AAr?$AAn?$AAi?$AAn?$AAg?$AAP?$AAa?$AAi?$AAr?$AAs?$AAA?$AA?$AA@"}
+{"/rva":74512,"/size":0,"/vaddr":6442525456,"@id":"??_C@_1DA@DCBHMHPO@?$AAR?$AAe?$AAm?$AAo?$AAv?$AAe?$AAF?$AAo?$AAn?$AAt?$AAM?$AAe?$AAm?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAE?$AAx?$AA?$AA@"}
+{"/rva":43360,"/size":0,"/vaddr":6442494304,"@id":"CreateEnhMetaFileW"}
+{"/rva":58544,"/size":0,"/vaddr":6442509488,"@id":"IsGetEnhMetaFilePaletteEntriesPresent"}
+{"/rva":111336,"/size":0,"/vaddr":6442562280,"@id":"__imp_PlgBlt"}

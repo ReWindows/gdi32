@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28912,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37024,"/size":6,"@id":"EngMultiByteToUnicodeN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38592,"/size":6,"@id":"GdiConvertFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":80,"@id":"GetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53696,"/size":112,"@id":"GetTextExtentPointA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14752,"/size":240,"@id":"GetBitmapBits"}
