@@ -1,4 +1,4 @@
-{"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","symbol_ids":["?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"]}
+{"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","symbol_ids":["?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","ThaiLaoEngineGetGlyphs"]}
 {"@id":"D3DKMTEnumAdapters2","symbol_ids":["D3DKMTEnumAdapters2","NtGdiDdDDIEnumAdapters2","ZwGdiDdDDIEnumAdapters2"]}
 {"@id":"DdGetDriverInfo","symbol_ids":["DdGetDriverInfo"]}
 {"@id":"EnumFontsInternalW","symbol_ids":["EnumFontsInternalW"]}
@@ -9,5 +9,4 @@
 {"@id":"NtDCompositionGetFrameLegacyTokens","symbol_ids":["NtDCompositionGetFrameLegacyTokens","ZwDCompositionGetFrameLegacyTokens"]}
 {"@id":"NtDuplicateCompositionInputSink","symbol_ids":["NtDuplicateCompositionInputSink","ZwDuplicateCompositionInputSink"]}
 {"@id":"NtUserNotifyWinEvent","symbol_ids":["NtUserNotifyWinEvent","ZwUserNotifyWinEvent"]}
-{"@id":"UShortMult","symbol_ids":["UShortMult"]}
 {"@id":"vDeleteLOCALFONT","symbol_ids":["vDeleteLOCALFONT"]}

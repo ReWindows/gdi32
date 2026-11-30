@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32.dll by Windissect. 18 member(s).
+// Reconstructed from gdi32.dll by Windissect. 17 member(s).
 class PROXYPORT {
 public:
     // Category: Method | Source: PDB Internal
@@ -23,11 +23,8 @@ public:
     // Symbol: ?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z
     unsigned char * HeapAlloc(unsigned long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?HeapAllocOffset@PROXYPORT@@QEAAPEAEKPEAE@Z
-    unsigned char * HeapAllocOffset(unsigned long, unsigned char *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LoadDriver@PROXYPORT@@QEAAPEAXPEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z
-    void * LoadDriver(unsigned short *, _PRINTER_DEFAULTSW *, void *, int);
+    // Symbol: ?LoadDriver@PROXYPORT@@QEAAPEAXPEAU_DRIVER_INFO_5W@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z
+    void * LoadDriver(_DRIVER_INFO_5W *, unsigned short *, _PRINTER_DEFAULTSW *, void *, int);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0PROXYPORT@@QEAA@_K@Z
     PROXYPORT(uint64_t);
@@ -38,11 +35,11 @@ public:
     // Symbol: ?ResetPrinterW@PROXYPORT@@QEAAHPEAX0PEAU_PRINTER_DEFAULTSW@@@Z
     int ResetPrinterW(void *, void *, _PRINTER_DEFAULTSW *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?SendRequest@PROXYPORT@@QEAAJPEAE0K_N@Z
-    long SendRequest(unsigned char *, unsigned char *, unsigned long, bool);
+    // Symbol: ?SendRequest@PROXYPORT@@QEAAJPEAEK0K_N@Z
+    long SendRequest(unsigned char *, unsigned long, unsigned char *, unsigned long, bool);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z
-    unsigned char * ServerToClientOffsetPtr(_OffsetPointer, unsigned char *);
+    // Symbol: ?ServerToClientPtr@PROXYPORT@@QEAAPEAEPEAE@Z
+    unsigned char * ServerToClientPtr(unsigned char *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?StartDocPrinterW@PROXYPORT@@QEAAKPEAX0KPEAE@Z
     unsigned long StartDocPrinterW(void *, void *, unsigned long, unsigned char *);
@@ -50,11 +47,11 @@ public:
     // Symbol: ?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z
     int StartPagePrinter(void *, void *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z
-    int ThunkMemBlock(_OffsetPointer *, unsigned long, unsigned char *);
+    // Symbol: ?ThunkMemBlock@PROXYPORT@@QEAAHPEAPEAEK@Z
+    int ThunkMemBlock(unsigned char * *, unsigned long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ThunkStr@PROXYPORT@@QEAAHPEAU_OffsetPointer@@PEAE@Z
-    int ThunkStr(_OffsetPointer *, unsigned char *);
+    // Symbol: ?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z
+    int ThunkStr(unsigned short * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z
     void UnloadDriver(void *, void *, int);

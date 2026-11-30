@@ -1,7 +1,7 @@
 {"@id":"??1UniversalEngineShaper@@QEAA@XZ","symbol_ids":["??1UniversalEngineShaper@@QEAA@XZ","UniversalEngineShaper::~UniversalEngineShaper"]}
 {"@id":"?CanMerge@@YA_NPEAUtag_SCRIPT_ITEM@@0@Z","symbol_ids":["?CanMerge@@YA_NPEAUtag_SCRIPT_ITEM@@0@Z"]}
 {"@id":"?HandleOldArabicTTFFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z","symbol_ids":["?HandleOldArabicTTFFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z","HandleOldArabicTTFFont"]}
-{"@id":"?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z","symbol_ids":["?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z"]}
+{"@id":"?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z","symbol_ids":["?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z","LoadGlyphMetricsWithGetCharWidthA"]}
 {"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z","symbol_ids":["?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"]}
 {"@id":"BRUSHOBJ_hGetColorTransform","symbol_ids":["BRUSHOBJ_hGetColorTransform","NtGdiBRUSHOBJ_hGetColorTransform","ZwGdiBRUSHOBJ_hGetColorTransform"]}
 {"@id":"ColorMatchToTargetInternal","symbol_ids":["ColorMatchToTargetInternal"]}

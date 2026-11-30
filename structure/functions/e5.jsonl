@@ -4,6 +4,7 @@
 {"@id":"?ValidateArabicString@@YAHPEA_WK@Z","symbol_ids":["?ValidateArabicString@@YAHPEA_WK@Z","?ValidateArabicString@ShapingLibraryInternal@@YAHPEB_WK@Z"]}
 {"@id":"?WriteDataToCache@@YAJPEAVIShapingCacheWriterBuffer@@PEAXJPEAJ@Z","symbol_ids":["?WriteDataToCache@@YAJPEAVIShapingCacheWriterBuffer@@PEAXJPEAJ@Z"]}
 {"@id":"?bPlay@MRSETMAPMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMAPMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSETMAPMODE::bPlay"]}
+{"@id":"?coverage@otlContextCoverageSubTable@@QEBA?AVotlCoverage@@GPEBE@Z","symbol_ids":["?coverage@otlContextCoverageSubTable@@QEBA?AVotlCoverage@@GPEBE@Z"]}
 {"@id":"D3DKMTSetDisplayMode","symbol_ids":["D3DKMTSetDisplayMode","NtGdiDdDDISetDisplayMode","ZwGdiDdDDISetDisplayMode"]}
 {"@id":"FONTOBJ_pvTrueTypeFontFile","symbol_ids":["FONTOBJ_pvTrueTypeFontFile","NtGdiFONTOBJ_pvTrueTypeFontFile","ZwGdiFONTOBJ_pvTrueTypeFontFile"]}
 {"@id":"NtGdiCreateServerMetaFile","symbol_ids":["NtGdiCreateServerMetaFile","ZwGdiCreateServerMetaFile"]}

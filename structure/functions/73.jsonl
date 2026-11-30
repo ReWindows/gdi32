@@ -1,5 +1,4 @@
 {"@id":"?ArabicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","symbol_ids":["?ArabicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"]}
-{"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ","symbol_ids":["?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"]}
 {"@id":"CreateFontW","symbol_ids":["CreateFontW"]}
 {"@id":"DdGetBltStatus","symbol_ids":["DdGetBltStatus"]}
 {"@id":"MF_EOF","symbol_ids":["MF_EOF"]}

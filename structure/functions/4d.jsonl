@@ -6,6 +6,5 @@
 {"@id":"GetDCDWord","symbol_ids":["GetDCDWord"]}
 {"@id":"GetFontRealizationInfo","symbol_ids":["GetFontRealizationInfo"]}
 {"@id":"InternalGdiPlayPageEMF","symbol_ids":["InternalGdiPlayPageEMF"]}
-{"@id":"NtDCompositionSignalGpuFence","symbol_ids":["NtDCompositionSignalGpuFence","ZwDCompositionSignalGpuFence"]}
 {"@id":"NtGdiXFORMOBJ_iGetXform","symbol_ids":["NtGdiXFORMOBJ_iGetXform","XFORMOBJ_iGetXform","ZwGdiXFORMOBJ_iGetXform"]}
 {"@id":"NtUserGetMenuBarInfo","symbol_ids":["NtUserGetMenuBarInfo","ZwUserGetMenuBarInfo"]}

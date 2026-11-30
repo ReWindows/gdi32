@@ -1,7 +1,7 @@
 {"@id":"?RecordAppendVPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z","symbol_ids":["?RecordAppendVPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"]}
 {"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z","symbol_ids":["?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z","ShapingLibraryInternal::ReorderGlyphBackward"]}
 {"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"?imheAllocMHE@@YAKPEAX0@Z","symbol_ids":["?imheAllocMHE@@YAKPEAX0@Z"]}
+{"@id":"?imheAllocMHE@@YAKPEAX0@Z","symbol_ids":["?imheAllocMHE@@YAKPEAX0@Z","imheAllocMHE"]}
 {"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z","symbol_ids":["?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"]}
 {"@id":"DdEntry27","symbol_ids":["DdEntry27","NtGdiDdFlipToGDISurface","ZwGdiDdFlipToGDISurface"]}
 {"@id":"IcmGetBitmapColorSpace","symbol_ids":["IcmGetBitmapColorSpace"]}

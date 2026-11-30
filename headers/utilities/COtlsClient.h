@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32.dll by Windissect. 14 member(s).
+// Reconstructed from gdi32.dll by Windissect. 13 member(s).
 class COtlsClient {
 public:
     // Category: Method | Source: PDB Internal
@@ -43,7 +43,4 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseOtlTable@COtlsClient@@UEAAXJPEBXJ@Z
     virtual void ReleaseOtlTable(long, void const *, long);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1COtlsClient@@QEAA@XZ
-    ~COtlsClient();
 };

@@ -7,5 +7,4 @@
 {"@id":"MF_InternalCreateColorSpace","symbol_ids":["MF_InternalCreateColorSpace"]}
 {"@id":"NtGdiSetMetaRgn","symbol_ids":["NtGdiSetMetaRgn","ZwGdiSetMetaRgn"]}
 {"@id":"SetPixelV","symbol_ids":["SetPixelV"]}
-{"@id":"UMPDStringPointerFromOffset_Patched","symbol_ids":["UMPDStringPointerFromOffset_Patched"]}
 {"@id":"ag_action_5_proc","symbol_ids":["ag_action_5_proc"]}

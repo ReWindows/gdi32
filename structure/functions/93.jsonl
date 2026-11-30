@@ -4,7 +4,6 @@
 {"@id":"ClearBitmapAttributes","symbol_ids":["ClearBitmapAttributes"]}
 {"@id":"LineDDA","symbol_ids":["LineDDA"]}
 {"@id":"NtGdiFillRgn","symbol_ids":["NtGdiFillRgn","ZwGdiFillRgn"]}
-{"@id":"NtSetCompositionSurfaceBufferCompositionMode","symbol_ids":["NtSetCompositionSurfaceBufferCompositionMode","ZwSetCompositionSurfaceBufferCompositionMode"]}
 {"@id":"NtUserBitBltSysBmp","symbol_ids":["NtUserBitBltSysBmp","ZwUserBitBltSysBmp"]}
 {"@id":"NtUserGetDManipHookInitFunction","symbol_ids":["NtUserGetDManipHookInitFunction","ZwUserGetDManipHookInitFunction"]}
 {"@id":"NtUserGetWindowDC","symbol_ids":["NtUserGetWindowDC","ZwUserGetWindowDC"]}

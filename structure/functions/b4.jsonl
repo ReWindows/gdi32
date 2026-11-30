@@ -1,4 +1,3 @@
-{"@id":"??1?$MemoryBuffer@G@@QEAA@XZ","symbol_ids":["??1?$MemoryBuffer@G@@QEAA@XZ","??1?$MemoryBuffer@UotlFeatureDesc@@@@QEAA@XZ","??1?$MemoryBuffer@UotlGlyphInfo@@@@QEAA@XZ"]}
 {"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z","symbol_ids":["?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"]}
 {"@id":"?GetSyllable@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAVCShapingString@@GAEAUSylAttributes@1@@Z","symbol_ids":["?GetSyllable@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAVCShapingString@@GAEAUSylAttributes@1@@Z","ShapingLibraryInternal::GetSyllable"]}
 {"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z","symbol_ids":["?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"]}
@@ -10,5 +9,4 @@
 {"@id":"MF_CreateColorSpaceW","symbol_ids":["MF_CreateColorSpaceW"]}
 {"@id":"NtGdiGetUFI","symbol_ids":["NtGdiGetUFI","ZwGdiGetUFI"]}
 {"@id":"NtUserRegisterDManipHook","symbol_ids":["NtUserRegisterDManipHook","ZwUserRegisterDManipHook"]}
-{"@id":"UMPDOffsetFromPointer","symbol_ids":["UMPDOffsetFromPointer"]}
 {"@id":"bAddGlyphIndices","symbol_ids":["bAddGlyphIndices"]}

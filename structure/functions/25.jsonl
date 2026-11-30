@@ -1,4 +1,4 @@
-{"@id":"??0otlCoverage@@QEAA@PEBE0@Z","symbol_ids":["??0otlCoverage@@QEAA@PEBE0@Z"]}
+{"@id":"??0otlCoverage@@QEAA@PEBE0@Z","symbol_ids":["??0otlCoverage@@QEAA@PEBE0@Z","??0otlLookupFormat@@QEAA@PEBE0@Z"]}
 {"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z","symbol_ids":["??ADoubleWideCharMappedString@@QEAAHH@Z"]}
 {"@id":"?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z","symbol_ids":["?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z","CUspShapingClient::AllocMem"]}
 {"@id":"?GetKhmerCharClass@ShapingLibraryInternal@@YAGK@Z","symbol_ids":["?GetKhmerCharClass@ShapingLibraryInternal@@YAGK@Z"]}

@@ -8,6 +8,5 @@
 {"@id":"NtGdiDeleteColorSpace","symbol_ids":["NtGdiDeleteColorSpace","ZwGdiDeleteColorSpace"]}
 {"@id":"NtUserResolveDesktopForWOW","symbol_ids":["NtUserResolveDesktopForWOW","ZwUserResolveDesktopForWOW"]}
 {"@id":"ScriptStringGetOrder","symbol_ids":["ScriptStringGetOrder"]}
-{"@id":"UMPDPointerFromOffset_Patched","symbol_ids":["UMPDPointerFromOffset_Patched"]}
 {"@id":"ag_action_4_r_proc","symbol_ids":["ag_action_4_r_proc"]}
 {"@id":"bDeleteLink","symbol_ids":["bDeleteLink"]}

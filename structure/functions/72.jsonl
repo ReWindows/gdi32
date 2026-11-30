@@ -6,7 +6,7 @@
 {"@id":"CreateFontIndirectA","symbol_ids":["CreateFontIndirectA"]}
 {"@id":"D3DKMTAbandonSwapChain","symbol_ids":["D3DKMTAbandonSwapChain","NtGdiDdDDIAbandonSwapChain","ZwGdiDdDDIAbandonSwapChain"]}
 {"@id":"D3DKMTGetDWMVerticalBlankEvent","symbol_ids":["D3DKMTGetDWMVerticalBlankEvent","NtGdiDdDDIGetDWMVerticalBlankEvent","ZwGdiDdDDIGetDWMVerticalBlankEvent"]}
-{"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx","symbol_ids":["D3DKMTNetDispStartMiracastDisplayDeviceEx","NtGdiDdDDINetDispStartMiracastDisplayDeviceEx","ZwGdiDdDDINetDispStartMiracastDisplayDeviceEx"]}
+{"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx","symbol_ids":["D3DKMTNetDispStartMiracastDisplayDeviceEx","NtGdiDdDDINetDispStartMiracastDisplayDevice","ZwGdiDdDDINetDispStartMiracastDisplayDevice"]}
 {"@id":"DdEntry40","symbol_ids":["DdEntry40","NtGdiDdLockD3D","ZwGdiDdLockD3D"]}
 {"@id":"GdiFixUpHandle","symbol_ids":["GdiFixUpHandle"]}
 {"@id":"MFP_StartPage","symbol_ids":["MFP_StartPage"]}

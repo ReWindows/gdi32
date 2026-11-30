@@ -7,6 +7,7 @@
 {"@id":"GetHFONT","symbol_ids":["GetHFONT"]}
 {"@id":"LpkGetNextWord","symbol_ids":["LpkGetNextWord"]}
 {"@id":"LpkInternalPSMTextOut","symbol_ids":["LpkInternalPSMTextOut"]}
+{"@id":"NtCompositionSetDropTarget","symbol_ids":["NtCompositionSetDropTarget","ZwCompositionSetDropTarget"]}
 {"@id":"NtGdiDvpGetVideoPortInputFormats","symbol_ids":["NtGdiDvpGetVideoPortInputFormats","ZwGdiDvpGetVideoPortInputFormats"]}
 {"@id":"NtGdiEnumFonts","symbol_ids":["NtGdiEnumFonts","ZwGdiEnumFonts"]}
 {"@id":"NtUserBuildPropList","symbol_ids":["NtUserBuildPropList","ZwUserBuildPropList"]}

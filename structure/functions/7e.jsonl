@@ -4,7 +4,7 @@
 {"@id":"?perclMetaBoundsGet@MDC@@QEAAPEAVERECTL@@XZ","symbol_ids":["?perclMetaBoundsGet@MDC@@QEAAPEAVERECTL@@XZ","MDC::perclMetaBoundsGet"]}
 {"@id":"CopyMetaFileW","symbol_ids":["CopyMetaFileW"]}
 {"@id":"D3DKMTAcquireKeyedMutex2","symbol_ids":["D3DKMTAcquireKeyedMutex2","NtGdiDdDDIAcquireKeyedMutex2","ZwGdiDdDDIAcquireKeyedMutex2"]}
-{"@id":"D3DKMTNetDispStartMiracastDisplayDevice2","symbol_ids":["D3DKMTNetDispStartMiracastDisplayDevice2","NtGdiDdDDINetDispStartMiracastDisplayDevice","ZwGdiDdDDINetDispStartMiracastDisplayDevice"]}
+{"@id":"D3DKMTNetDispStartMiracastDisplayDevice2","symbol_ids":["D3DKMTNetDispStartMiracastDisplayDevice2"]}
 {"@id":"GdiConvertToDevmodeW","symbol_ids":["GdiConvertToDevmodeW"]}
 {"@id":"GetMiterLimit","symbol_ids":["GetMiterLimit"]}
 {"@id":"NtGdiBitBlt","symbol_ids":["NtGdiBitBlt","ZwGdiBitBlt"]}

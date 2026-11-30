@@ -7,6 +7,7 @@
 {"@id":"DdEntry4","symbol_ids":["DdEntry4","NtGdiD3dValidateTextureStageState","ZwGdiD3dValidateTextureStageState"]}
 {"@id":"DdEntry5","symbol_ids":["DdEntry5","NtGdiD3dDrawPrimitives2","ZwGdiD3dDrawPrimitives2"]}
 {"@id":"FontIsLinked","symbol_ids":["FontIsLinked"]}
+{"@id":"GetCertificateSizeByHandle","symbol_ids":["GetCertificateSizeByHandle","NtGdiGetCertificateSizeByHandle","ZwGdiGetCertificateSizeByHandle"]}
 {"@id":"GetRandomRgnBounds","symbol_ids":["GetRandomRgnBounds"]}
 {"@id":"MF16_RecordParmsWWDW","symbol_ids":["MF16_RecordParmsWWDW"]}
 {"@id":"NtGdiSetIcmMode","symbol_ids":["NtGdiSetIcmMode","ZwGdiSetIcmMode"]}

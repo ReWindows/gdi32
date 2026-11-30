@@ -1,7 +1,7 @@
 {"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z","symbol_ids":["??$ShiftMembersForwardInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"]}
-{"@id":"?FreeOtlResources@@YAJPEBUotlRunProp@@PEAVotlList@@@Z","symbol_ids":["?FreeOtlResources@@YAJPEBUotlRunProp@@PEAVotlList@@@Z","FreeOtlResources"]}
+{"@id":"?FreeOtlResources@@YAJPEBUotlRunProp@@PEAVotlList@@@Z","symbol_ids":["?FreeOtlResources@@YAJPEBUotlRunProp@@PEAVotlList@@@Z"]}
 {"@id":"?GetNextChar@@YAXPEB_WJPEAK1PEAJ@Z","symbol_ids":["?GetNextChar@@YAXPEB_WJPEAK1PEAJ@Z","GetNextChar"]}
-{"@id":"?IsCombinableGenericTextOut@@YAHPEAUHDC__@@PEAPEAXH@Z","symbol_ids":["?IsCombinableGenericTextOut@@YAHPEAUHDC__@@PEAPEAXH@Z","IsCombinableGenericTextOut"]}
+{"@id":"?IsCombinableGenericTextOut@@YAHPEAUHDC__@@PEAPEAXH@Z","symbol_ids":["?IsCombinableGenericTextOut@@YAHPEAUHDC__@@PEAPEAXH@Z"]}
 {"@id":"?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ","symbol_ids":["?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ"]}
 {"@id":"?ReallocOtlList@ClientData@@UEAAJPEAVotlList@@GGW4otlReallocOptions@@@Z","symbol_ids":["?ReallocOtlList@ClientData@@UEAAJPEAVotlList@@GGW4otlReallocOptions@@@Z"]}
 {"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@JK@Z","symbol_ids":["?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@JK@Z","ShapingLibraryInternal::UpdateFontClassificationTable"]}

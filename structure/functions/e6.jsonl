@@ -3,7 +3,7 @@
 {"@id":"?LoadOpenTypeSupportedScripts@ShapingLibraryInternal@@YAXPEBEKKPEAK@Z","symbol_ids":["?LoadOpenTypeSupportedScripts@ShapingLibraryInternal@@YAXPEBEKKPEAK@Z"]}
 {"@id":"?Resize@?$MemoryBuffer@UotlFeatureDef@@@@QEAAHJ@Z","symbol_ids":["?Resize@?$MemoryBuffer@UotlFeatureDef@@@@QEAAHJ@Z","MemoryBuffer<otlFeatureDef>::Resize"]}
 {"@id":"?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z","?bCheckRecord@MRCREATEBRUSHINDIRECT@@QEAAHPEAUtagHANDLETABLE@@@Z","?bCheckRecord@MRDDDD@@QEAAHPEAUtagHANDLETABLE@@@Z","?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
-{"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z","?bCheckRecord@MRFORCEUFIMAPPING@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z","symbol_ids":["?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"]}
 {"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z","symbol_ids":["?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"]}
 {"@id":"ClearBrushAttributes","symbol_ids":["ClearBrushAttributes"]}

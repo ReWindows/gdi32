@@ -1,6 +1,6 @@
 {"@id":"#ordinal1014","symbol_ids":["#ordinal1014","DwmCreatedBitmapRemotingOutput"]}
 {"@id":"?ApplyFeatureToSingleGlyph@@YAJJAEAVotlResourceMgr@@JJJJAEBUotlMetrics@@PEAGPEAJPEAUotlPlacement@@@Z","symbol_ids":["?ApplyFeatureToSingleGlyph@@YAJJAEAVotlResourceMgr@@JJJJAEBUotlMetrics@@PEAGPEAJPEAUotlPlacement@@@Z"]}
-{"@id":"?GetCharClassification@@YAJPEAVIShapingClient@@AEAVCShapingString@@PEAUSHAPING_CHAR_FLAGS@@@Z","symbol_ids":["?GetCharClassification@@YAJPEAVIShapingClient@@AEAVCShapingString@@PEAUSHAPING_CHAR_FLAGS@@@Z","GetCharClassification"]}
+{"@id":"?GetCharClassification@@YAJPEAVIShapingClient@@AEAVCShapingString@@PEAUSHAPING_CHAR_FLAGS@@@Z","symbol_ids":["?GetCharClassification@@YAJPEAVIShapingClient@@AEAVCShapingString@@PEAUSHAPING_CHAR_FLAGS@@@Z"]}
 {"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z","symbol_ids":["?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"]}
 {"@id":"DdEntry21","symbol_ids":["DdEntry21","NtGdiDdDeleteSurfaceObject","ZwGdiDdDeleteSurfaceObject"]}

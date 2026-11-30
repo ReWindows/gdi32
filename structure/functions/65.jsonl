@@ -1,7 +1,6 @@
 {"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z","symbol_ids":["?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"]}
 {"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z","symbol_ids":["?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z","ShapingLibraryInternal::ReorderGlyphForward"]}
 {"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z","symbol_ids":["?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z","AutoBuffer<unsigned char,160>::SetSize"]}
-{"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z","symbol_ids":["?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z"]}
 {"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z","symbol_ids":["?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"]}
 {"@id":"D3DKMTAcquireSwapChain","symbol_ids":["D3DKMTAcquireSwapChain","NtGdiDdDDIAcquireSwapChain","ZwGdiDdDDIAcquireSwapChain"]}
 {"@id":"DDCCIGetCapabilitiesString","symbol_ids":["DDCCIGetCapabilitiesString","NtGdiDDCCIGetCapabilitiesString","ZwGdiDDCCIGetCapabilitiesString"]}

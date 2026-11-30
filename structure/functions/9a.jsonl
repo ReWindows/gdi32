@@ -1,4 +1,4 @@
-{"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","symbol_ids":["?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"]}
+{"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","symbol_ids":["?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","LoadFont"]}
 {"@id":"?PositionStretchGlyphs@StretchGlyphPositioner@ShapingLibraryInternal@@QEAAXXZ","symbol_ids":["?PositionStretchGlyphs@StretchGlyphPositioner@ShapingLibraryInternal@@QEAAXXZ","ShapingLibraryInternal::StretchGlyphPositioner::PositionStretchGlyphs"]}
 {"@id":"?ReverseCopyArabicString@ShapingLibraryInternal@@YAXAEBVCShapingString@@PEAK@Z","symbol_ids":["?ReverseCopyArabicString@ShapingLibraryInternal@@YAXAEBVCShapingString@@PEAK@Z"]}
 {"@id":"?exitAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z","symbol_ids":["?exitAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"]}

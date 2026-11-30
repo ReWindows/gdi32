@@ -1,6 +1,5 @@
 {"@id":"?LoadHebrewShapingTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_HEBREW_SHAPE_Structtag@@@Z","symbol_ids":["?LoadHebrewShapingTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_HEBREW_SHAPE_Structtag@@@Z","LoadHebrewShapingTables"]}
 {"@id":"?MergeCharClass@@YAFFPEAF@Z","symbol_ids":["?MergeCharClass@@YAFFPEAF@Z","MergeCharClass"]}
-{"@id":"?isValid@otlTable@@QEBA_NXZ","symbol_ids":["?isValid@otlTable@@QEBA_NXZ"]}
 {"@id":"ConvertOpenAllocationInfoToV2","symbol_ids":["ConvertOpenAllocationInfoToV2"]}
 {"@id":"GdiConvertAndCheckDC","symbol_ids":["GdiConvertAndCheckDC"]}
 {"@id":"GdiReleaseDC","symbol_ids":["GdiReleaseDC"]}

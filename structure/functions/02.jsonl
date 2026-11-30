@@ -13,7 +13,6 @@
 {"@id":"NtUserUpdateDefaultDesktopThumbnail","symbol_ids":["NtUserUpdateDefaultDesktopThumbnail","ZwUserUpdateDefaultDesktopThumbnail"]}
 {"@id":"SetAbortProc","symbol_ids":["SetAbortProc"]}
 {"@id":"SetICMMode","symbol_ids":["SetICMMode"]}
-{"@id":"UMPDStringPointerFromOffset","symbol_ids":["UMPDStringPointerFromOffset"]}
 {"@id":"__GSHandlerCheck_SEH","symbol_ids":["__GSHandlerCheck_SEH"]}
 {"@id":"ag_action_2_r_proc","symbol_ids":["ag_action_2_r_proc"]}
 {"@id":"plfCreateLOCALFONT","symbol_ids":["plfCreateLOCALFONT"]}

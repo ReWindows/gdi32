@@ -1,7 +1,6 @@
-{"@id":"??1?$AutoLocalAlloc@G@@QEAA@XZ","symbol_ids":["??1?$AutoLocalAlloc@G@@QEAA@XZ","??1?$AutoLocalAlloc@U_DRIVER_INFO_8W@@@@QEAA@XZ"]}
 {"@id":"?AnsiDup@@YAXPEAGPEADH@Z","symbol_ids":["?AnsiDup@@YAXPEAGPEADH@Z","AnsiDup"]}
-{"@id":"?CopyString@CShapingString@@QEAAXPEAK@Z","symbol_ids":["?CopyString@CShapingString@@QEAAXPEAK@Z","CShapingString::CopyString"]}
-{"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z","symbol_ids":["?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z","ReleaseSizeCache"]}
+{"@id":"?CopyString@CShapingString@@QEAAXPEAK@Z","symbol_ids":["?CopyString@CShapingString@@QEAAXPEAK@Z"]}
+{"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z","symbol_ids":["?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z"]}
 {"@id":"?UnicodeCmp@@YAHPEA_W0@Z","symbol_ids":["?UnicodeCmp@@YAHPEA_W0@Z"]}
 {"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z","symbol_ids":["?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"]}
 {"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSELECTOBJECT::bPlay"]}

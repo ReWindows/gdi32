@@ -10,4 +10,5 @@
 {"@id":"IsVietnameseSequenceValid","symbol_ids":["IsVietnameseSequenceValid"]}
 {"@id":"NtDCompositionGetDeletedResources","symbol_ids":["NtDCompositionGetDeletedResources","ZwDCompositionGetDeletedResources"]}
 {"@id":"NtUserIsMouseInputEnabled","symbol_ids":["NtUserIsMouseInputEnabled","ZwUserIsMouseInputEnabled"]}
+{"@id":"NtUserUpdateWindowTrackingInfo","symbol_ids":["NtUserUpdateWindowTrackingInfo","ZwUserUpdateWindowTrackingInfo"]}
 {"@id":"pmetalink16Resize","symbol_ids":["pmetalink16Resize"]}
