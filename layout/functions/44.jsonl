@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":34400,"/size":12,"@id":"CreateDCExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25184,"/size":16,"@id":"EngDeletePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39232,"/size":12,"@id":"GdiEntry4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37164,"/size":20,"@id":"__imp_load_EngFreeModule"}

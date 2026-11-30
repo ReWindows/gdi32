@@ -1,3 +1,10 @@
-{"/rva":61919,"/size":18,"/vaddr":6442512863,"@id":"__imp_load_SetMetaFileBitsEx"}
-{"/rva":68848,"/size":0,"/vaddr":6442519792,"@id":"__sz_ext_ms_win_gdi_font_l1_1_0_dll"}
-{"/rva":60087,"/size":0,"/vaddr":6442511031,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_1_dll"}
+{"/rva":25376,"/size":16,"/vaddr":6442476320,"@id":"NtGdiEngStretchBltROP"}
+{"/rva":43488,"/size":12,"/vaddr":6442494432,"@id":"SetBoundsRect"}
+{"/rva":159752,"/size":0,"/vaddr":6442610696,"@id":"__imp_GdiIsTrackingEnabled"}
+{"/rva":158808,"/size":0,"/vaddr":6442609752,"@id":"__imp_GetETM"}
+{"/rva":63840,"/size":0,"/vaddr":6442514784,"@id":"__imp_NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/rva":63152,"/size":0,"/vaddr":6442514096,"@id":"__imp_NtGdiSTROBJ_bEnum"}
+{"/rva":37196,"/size":20,"/vaddr":6442488140,"@id":"__imp_load_EngGetCurrentCodePage"}
+{"/rva":31972,"/size":18,"/vaddr":6442482916,"@id":"__imp_load_SetMetaFileBitsEx"}
+{"/rva":68352,"/size":0,"/vaddr":6442519296,"@id":"__sz_ext_ms_win_gdi_font_l1_1_0_dll"}
+{"/rva":29622,"/size":0,"/vaddr":6442480566,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_1_dll"}

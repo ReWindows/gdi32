@@ -1,1 +1,2 @@
-{"@id":"__imp_load_GetRegionData","symbol_ids":["__imp_load_GetRegionData"]}
+{"@id":"EngCreateDeviceBitmap","symbol_ids":["EngCreateDeviceBitmap","NtGdiEngCreateDeviceBitmap"]}
+{"@id":"EnumEnhMetaFile","symbol_ids":["EnumEnhMetaFile","EnumEnhMetaFileStub"]}

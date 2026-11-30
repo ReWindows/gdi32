@@ -1,1 +1,16 @@
-{"/rva":87372,"/size":0,"/vaddr":6442538316,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
+{"/rva":108434,"/size":0,"/vaddr":6442559378,"@id":"D3DKMTCreateTrackedWorkload"}
+{"/rva":108998,"/size":0,"/vaddr":6442559942,"@id":"D3DKMTDestroyOutputDupl"}
+{"/rva":114297,"/size":0,"/vaddr":6442565241,"@id":"D3DKMTOutputDuplGetMetaData"}
+{"/rva":115236,"/size":0,"/vaddr":6442566180,"@id":"D3DKMTQueryClockCalibration"}
+{"/rva":32704,"/size":12,"/vaddr":6442483648,"@id":"DwmHLSurfGetDirtyRgn"}
+{"/rva":38976,"/size":12,"/vaddr":6442489920,"@id":"GdiEntry10"}
+{"/rva":17264,"/size":32,"/vaddr":6442468208,"@id":"GdiEntry13"}
+{"/rva":44332,"/size":0,"/vaddr":6442495276,"@id":"IsPolyDrawImplPresent"}
+{"/rva":44332,"/size":0,"/vaddr":6442495276,"@id":"IsSetPaletteEntriesPresent"}
+{"/rva":36160,"/size":12,"/vaddr":6442487104,"@id":"NtGdiDdLockD3D"}
+{"/rva":157144,"/size":0,"/vaddr":6442608088,"@id":"__imp_CreateFontIndirectExA"}
+{"/rva":156760,"/size":0,"/vaddr":6442607704,"@id":"__imp_Ellipse"}
+{"/rva":159448,"/size":0,"/vaddr":6442610392,"@id":"__imp_UpdateICMRegKeyA"}
+{"/rva":40684,"/size":20,"/vaddr":6442491628,"@id":"__imp_load_GdiSwapBuffers"}
+{"/rva":42220,"/size":20,"/vaddr":6442493164,"@id":"__imp_load_GetPixelFormat"}
+{"/rva":21984,"/size":192,"/vaddr":6442472928,"@id":"pldcGet"}

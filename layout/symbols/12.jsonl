@@ -1,2 +1,7 @@
-{"/rva":57904,"/size":0,"/vaddr":6442508848,"@id":"IsCreatePenPresent"}
-{"/rva":60852,"/size":18,"/vaddr":6442511796,"@id":"__imp_load_GetTextMetricsW"}
+{"/rva":32672,"/size":0,"/vaddr":6442483616,"@id":"#ordinal1010"}
+{"/rva":34848,"/size":133,"/vaddr":6442485792,"@id":"CreateScaledCompatibleBitmap"}
+{"/rva":28592,"/size":0,"/vaddr":6442479536,"@id":"IsCreatePenPresent"}
+{"/rva":127669,"/size":0,"/vaddr":6442578613,"@id":"LpkExtTextOut"}
+{"/rva":158104,"/size":0,"/vaddr":6442609048,"@id":"__imp_SetTextAlignImpl"}
+{"/rva":159464,"/size":0,"/vaddr":6442610408,"@id":"__imp_WidenPath"}
+{"/rva":30949,"/size":18,"/vaddr":6442481893,"@id":"__imp_load_GetTextMetricsW"}

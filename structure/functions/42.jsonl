@@ -1,2 +1,6 @@
-{"@id":"IsCloseEnhMetaFilePresent","symbol_ids":["IsCloseEnhMetaFilePresent","IsCreateEnhMetaFileAPresent","IsCreateEnhMetaFileWPresent","IsCreateMetaFileWPresent","IsGetEnhMetaFilePaletteEntriesPresent","IsGetEnhMetaFileWPresent","IsPlayEnhMetaFilePresent","IsPlayMetaFilePresent"]}
-{"@id":"StartPage","symbol_ids":["StartPage","StartPage_Forwarder"]}
+{"@id":"DdEntry52","symbol_ids":["DdEntry52","NtGdiDdUnattachSurface"]}
+{"@id":"GdiSetLastError","symbol_ids":["GdiSetLastError"]}
+{"@id":"GetCOPPCompatibleOPMInformation","symbol_ids":["GetCOPPCompatibleOPMInformation","NtGdiGetCOPPCompatibleOPMInformation"]}
+{"@id":"IsCloseEnhMetaFilePresent","symbol_ids":["IsCloseEnhMetaFilePresent","IsCreateEnhMetaFileAPresent","IsPlayEnhMetaFilePresent","IsPlayMetaFilePresent"]}
+{"@id":"SetSystemPaletteUse","symbol_ids":["SetSystemPaletteUse"]}
+{"@id":"StartPage","symbol_ids":["StartPage"]}

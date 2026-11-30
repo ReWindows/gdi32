@@ -1,2 +1,13 @@
-{"/rva":9568,"/size":0,"/vaddr":6442460512,"@id":"GetClipBox"}
-{"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"GetTextMetricsA"}
+{"/rva":118366,"/size":0,"/vaddr":6442569310,"@id":"D3DKMTSharedPrimaryLockNotification"}
+{"/rva":36192,"/size":0,"/vaddr":6442487136,"@id":"DdEntry41"}
+{"/rva":18944,"/size":80,"/vaddr":6442469888,"@id":"GetClipBox"}
+{"/rva":15632,"/size":112,"/vaddr":6442466576,"@id":"GetObjectTypeStub"}
+{"/rva":4192,"/size":80,"/vaddr":6442455136,"@id":"GetTextMetricsA"}
+{"/rva":24592,"/size":16,"/vaddr":6442475536,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/rva":24784,"/size":16,"/vaddr":6442475728,"@id":"NtGdiDDCCIGetCapabilitiesString"}
+{"/rva":157032,"/size":0,"/vaddr":6442607976,"@id":"__imp_ColorMatchToTarget"}
+{"/rva":158152,"/size":0,"/vaddr":6442609096,"@id":"__imp_GdiEndPageEMF"}
+{"/rva":158928,"/size":0,"/vaddr":6442609872,"@id":"__imp_GetLogColorSpaceW"}
+{"/rva":63064,"/size":0,"/vaddr":6442514008,"@id":"__imp_NtGdiGetPhysicalMonitors"}
+{"/rva":157184,"/size":0,"/vaddr":6442608128,"@id":"__imp_SetStretchBltModeImpl"}
+{"/rva":45166,"/size":18,"/vaddr":6442496110,"@id":"__imp_load_StartPageImpl"}
