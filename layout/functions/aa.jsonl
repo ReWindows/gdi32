@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27568,"/size":133,"@id":"CreateDIBPatternBrushPt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50605,"/size":12,"@id":"memcpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47352,"/size":232,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27440,"/size":133,"@id":"CreateDIBPatternBrushPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46493,"/size":12,"@id":"memcpy"}

@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24880,"/size":16,"@id":"CLIPOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21440,"/size":64,"@id":"CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24752,"/size":16,"@id":"CLIPOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21344,"/size":64,"@id":"CreatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12944,"/size":976,"@id":"GetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26048,"/size":16,"@id":"HT_Get8BPPFormatPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45998,"/size":18,"@id":"__imp_load_GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65520,"/size":128,"@id":"_tlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48840,"/size":56,"@id":"wil_details_GetNtDllModuleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25920,"/size":16,"@id":"HT_Get8BPPFormatPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45870,"/size":18,"@id":"__imp_load_GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61312,"/size":128,"@id":"_tlgEnableCallback"}

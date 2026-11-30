@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20880,"/size":144,"@id":"D3DKMTUnregisterTrimNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61008,"/size":144,"@id":"GetTextExtentExPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37452,"/size":20,"@id":"__imp_load_EngFindResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40492,"/size":20,"@id":"__imp_load_GdiPlayJournal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44844,"/size":20,"@id":"__imp_load_gdiPlaySpoolStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20784,"/size":144,"@id":"D3DKMTUnregisterTrimNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56800,"/size":144,"@id":"GetTextExtentExPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37324,"/size":20,"@id":"__imp_load_EngFindResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40364,"/size":20,"@id":"__imp_load_GdiPlayJournal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44716,"/size":20,"@id":"__imp_load_gdiPlaySpoolStream"}

@@ -1,8 +1,7 @@
-{"/rva":119364,"/size":0,"/vaddr":6442570308,"@id":"D3DKMTFlipOverlay"}
-{"/rva":39872,"/size":0,"/vaddr":6442490816,"@id":"GdiGetCodePage"}
-{"/rva":36608,"/size":12,"/vaddr":6442487552,"@id":"NtGdiD3dDrawPrimitives2"}
-{"/rva":36160,"/size":12,"/vaddr":6442487104,"@id":"NtGdiDdGetMoCompFormats"}
-{"/rva":26368,"/size":0,"/vaddr":6442477312,"@id":"NtGdiXLATEOBJ_iXlate"}
-{"/rva":70736,"/size":0,"/vaddr":6442521680,"@id":"__imp_GdiSupportsFontChangeEvent"}
-{"/rva":153832,"/size":0,"/vaddr":6442604776,"@id":"g_wil_details_ntdllModuleHandle"}
-{"/rva":70536,"/size":0,"/vaddr":6442521480,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":114788,"/size":0,"/vaddr":6442565732,"@id":"D3DKMTFlipOverlay"}
+{"/rva":39744,"/size":0,"/vaddr":6442490688,"@id":"GdiGetCodePage"}
+{"/rva":36480,"/size":12,"/vaddr":6442487424,"@id":"NtGdiD3dDrawPrimitives2"}
+{"/rva":36032,"/size":12,"/vaddr":6442486976,"@id":"NtGdiDdGetMoCompFormats"}
+{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/rva":66600,"/size":0,"/vaddr":6442517544,"@id":"__imp_GdiSupportsFontChangeEvent"}
+{"/rva":66400,"/size":0,"/vaddr":6442517344,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}

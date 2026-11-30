@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41824,"/size":12,"@id":"GetCharWidthI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42976,"/size":12,"@id":"GetTextExtentExPointWPri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26336,"/size":16,"@id":"NtGdiXLATEOBJ_cGetPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28540,"/size":20,"@id":"__imp_load_SetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41696,"/size":12,"@id":"GetCharWidthI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42848,"/size":12,"@id":"GetTextExtentExPointWPri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26208,"/size":16,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28412,"/size":20,"@id":"__imp_load_SetLayout"}

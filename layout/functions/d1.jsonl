@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26796,"/size":84,"@id":"IsCreatePalettePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30416,"/size":84,"@id":"IsGetCharWidthAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26080,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44096,"/size":12,"@id":"SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26668,"/size":84,"@id":"IsCreatePalettePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30288,"/size":84,"@id":"IsGetCharWidthAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25952,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43968,"/size":12,"@id":"SetColorAdjustment"}

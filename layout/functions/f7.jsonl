@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36384,"/size":12,"@id":"DdEntry43"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":12,"@id":"DdEntry43"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10080,"/size":192,"@id":"ExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39584,"/size":12,"@id":"GdiEntry5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39776,"/size":12,"@id":"GdiGetBatchLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28528,"/size":12,"@id":"SetGraphicsMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46052,"/size":18,"@id":"__imp_load_GetEnhMetaFileDescriptionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45584,"/size":18,"@id":"__imp_load_SetTextAlignImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39456,"/size":12,"@id":"GdiEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39648,"/size":12,"@id":"GdiGetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28400,"/size":12,"@id":"SetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45924,"/size":18,"@id":"__imp_load_GetEnhMetaFileDescriptionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45456,"/size":18,"@id":"__imp_load_SetTextAlignImpl"}

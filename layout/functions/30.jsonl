@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20784,"/size":80,"@id":"GetCurrentDpiInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15280,"/size":80,"@id":"SetTextAlign"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40940,"/size":20,"@id":"__imp_load_GdiStartDocEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27018,"/size":18,"@id":"__imp_load_GetObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20688,"/size":80,"@id":"GetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15184,"/size":80,"@id":"SetTextAlign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40812,"/size":20,"@id":"__imp_load_GdiStartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26890,"/size":18,"@id":"__imp_load_GetObjectA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8000,"/size":144,"@id":"iRectRelation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47124,"/size":228,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}
