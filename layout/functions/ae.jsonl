@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29824,"/size":16,"@id":"D3DKMTPollDisplayChildren"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36304,"/size":16,"@id":"DdEntry42"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49024,"/size":16,"@id":"NtGdiAbortPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52960,"/size":16,"@id":"NtGdiExtTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75056,"/size":96,"@id":"SetPaletteEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13872,"/size":96,"@id":"SetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42704,"/size":32,"@id":"__imp_load_GdiEntry12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64592,"/size":32,"@id":"__imp_load_GetEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34064,"/size":32,"@id":"__imp_load_NtGdiDdDDIGetScanLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22096,"/size":32,"@id":"__imp_load_OffsetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33728,"/size":16,"@id":"CloseFigure#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12800,"/size":112,"@id":"SetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29216,"/size":32,"@id":"__imp_load_OffsetViewportOrgEx"}
