@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19824,"/size":64,"@id":"CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53248,"/size":12,"@id":"GetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19520,"/size":96,"@id":"GetObjectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43040,"/size":84,"@id":"IsDeleteEnhMetaFilePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54944,"/size":12,"@id":"RemoveFontResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47948,"/size":20,"@id":"__imp_load_NtGdiDdUnattachSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4176,"/size":95,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19824,"/size":55,"@id":"CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53248,"/size":6,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19520,"/size":81,"@id":"GetObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54944,"/size":6,"@id":"RemoveFontResourceExA"}

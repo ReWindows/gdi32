@@ -1,9 +1,6 @@
-{"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"]}
-{"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"]}
-{"@id":"EngStretchBlt","symbol_ids":["EngStretchBlt","NtGdiEngStretchBlt"]}
-{"@id":"FrameRgn","symbol_ids":["FrameRgn","FrameRgnStub"]}
-{"@id":"GetBitmapDpiScaleValue","symbol_ids":["GetBitmapDpiScaleValue","NtGdiGetBitmapDpiScaleValue"]}
-{"@id":"GetPhysicalMonitorDescription","symbol_ids":["GetPhysicalMonitorDescription","NtGdiGetPhysicalMonitorDescription"]}
-{"@id":"IsPseudoDesktopDcForFilteredProcess","symbol_ids":["IsPseudoDesktopDcForFilteredProcess"]}
-{"@id":"__imp_load_GetLayout","symbol_ids":["__imp_load_GetLayout"]}
-{"@id":"__imp_load_StartDocWImpl","symbol_ids":["__imp_load_StartDocWImpl"]}
+{"@id":"EngStretchBlt","symbol_ids":["EngStretchBlt"]}
+{"@id":"FrameRgn","symbol_ids":["FrameRgn"]}
+{"@id":"GetBitmapDpiScaleValue","symbol_ids":["GetBitmapDpiScaleValue"]}
+{"@id":"GetPhysicalMonitorDescription","symbol_ids":["GetPhysicalMonitorDescription"]}
+{"@id":"sub_00008B92","symbol_ids":["sub_00008B92"]}
+{"@id":"sub_0000E9CC","symbol_ids":["sub_0000E9CC"]}

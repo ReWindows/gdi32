@@ -1,11 +1,5 @@
-{"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"]}
-{"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"]}
 {"@id":"AbortDoc","symbol_ids":["AbortDoc"]}
-{"@id":"DdEntry15","symbol_ids":["DdEntry15","NtGdiDdCreateDirectDrawObject"]}
+{"@id":"DdEntry15","symbol_ids":["DdEntry15"]}
 {"@id":"GetAspectRatioFilterEx","symbol_ids":["GetAspectRatioFilterEx"]}
-{"@id":"GetCertificateByHandle","symbol_ids":["GetCertificateByHandle","NtGdiGetCertificateByHandle"]}
-{"@id":"__imp_load_EnumICMProfilesA","symbol_ids":["__imp_load_EnumICMProfilesA"]}
-{"@id":"__imp_load_GdiConvertBrush","symbol_ids":["__imp_load_GdiConvertBrush"]}
-{"@id":"__imp_load_GdiEntry14","symbol_ids":["__imp_load_GdiEntry14"]}
-{"@id":"__imp_load_GetRasterizerCaps","symbol_ids":["__imp_load_GetRasterizerCaps"]}
-{"@id":"__imp_load_SetEnhMetaFileBits","symbol_ids":["__imp_load_SetEnhMetaFileBits"]}
+{"@id":"GetCertificateByHandle","symbol_ids":["GetCertificateByHandle"]}
+{"@id":"sub_00012468","symbol_ids":["sub_00012468"]}

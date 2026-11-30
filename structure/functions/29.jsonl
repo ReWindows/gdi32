@@ -2,5 +2,4 @@
 {"@id":"EngUnicodeToMultiByteN","symbol_ids":["EngUnicodeToMultiByteN"]}
 {"@id":"GetCharacterPlacementW","symbol_ids":["GetCharacterPlacementW"]}
 {"@id":"GetRelAbs","symbol_ids":["GetRelAbs"]}
-{"@id":"IsBitBltPresent","symbol_ids":["IsBitBltPresent","IsCreateBitmapPresent","IsCreateCompatibleBitmapPresent","IsCreateDIBSectionPresent","IsCreateSolidBrushPresent","IsGetBitmapBitsPresent","IsGetDIBitsPresent","IsSetDIBitsPresent","IsStretchBltPresent"]}
-{"@id":"_configure_narrow_argv","symbol_ids":["_configure_narrow_argv","_o__configure_narrow_argv"]}
+{"@id":"sub_00015010","symbol_ids":["sub_00015010"]}

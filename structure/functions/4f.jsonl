@@ -1,5 +1,3 @@
-{"@id":"AddFontResourceA","symbol_ids":["AddFontResourceA","AddFontResourceAStub"]}
+{"@id":"AddFontResourceA","symbol_ids":["AddFontResourceA"]}
 {"@id":"GetProcessSessionFonts","symbol_ids":["GetProcessSessionFonts"]}
-{"@id":"__imp_load_GdiInitializeLanguagePack","symbol_ids":["__imp_load_GdiInitializeLanguagePack"]}
-{"@id":"__imp_load_InvertRgn","symbol_ids":["__imp_load_InvertRgn"]}
-{"@id":"__scrt_fastfail","symbol_ids":["__scrt_fastfail"]}
+{"@id":"sub_00008288","symbol_ids":["sub_00008288"]}

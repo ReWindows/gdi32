@@ -1,1 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51520,"/size":12,"@id":"GdiGetSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51520,"/size":6,"@id":"GdiGetSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62532,"/size":31,"@id":"sub_0000F444"}

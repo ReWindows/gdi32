@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47008,"/size":12,"@id":"DdEntry26"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36304,"/size":16,"@id":"DdQueryVisRgnUniqueness"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25712,"/size":112,"@id":"GetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39944,"/size":84,"@id":"IsCreateDIBitmapPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44469,"/size":19,"@id":"__imp_load_ExcludeClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55692,"/size":20,"@id":"__imp_load_SetRelAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47008,"/size":6,"@id":"DdEntry26"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36304,"/size":6,"@id":"DdQueryVisRgnUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25712,"/size":94,"@id":"GetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30976,"/size":23,"@id":"sub_00007900"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32752,"/size":21,"@id":"sub_00007FF0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35670,"/size":6,"@id":"sub_00008B56"}

@@ -1,5 +1,4 @@
-{"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"]}
-{"@id":"CreateMetaFileA","symbol_ids":["CreateMetaFileA","CreateMetaFileAStub"]}
+{"@id":"CreateMetaFileA","symbol_ids":["CreateMetaFileA"]}
+{"@id":"STROBJ_bGetAdvanceWidths","symbol_ids":["STROBJ_bGetAdvanceWidths"]}
 {"@id":"SetTextColor","symbol_ids":["SetTextColor"]}
-{"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
-{"@id":"__imp_load_SetBitmapDimensionEx","symbol_ids":["__imp_load_SetBitmapDimensionEx"]}
+{"@id":"sub_00014149","symbol_ids":["sub_00014149"]}

@@ -1,6 +1,8 @@
-{"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ","symbol_ids":["?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"]}
 {"@id":"CreateColorSpaceA","symbol_ids":["CreateColorSpaceA"]}
-{"@id":"DdEntry20","symbol_ids":["DdEntry20","NtGdiDdDeleteDirectDrawObject"]}
-{"@id":"EngLineTo","symbol_ids":["EngLineTo","NtGdiEngLineTo"]}
+{"@id":"DdEntry20","symbol_ids":["DdEntry20"]}
+{"@id":"EngLineTo","symbol_ids":["EngLineTo"]}
 {"@id":"GdiPrinterThunk","symbol_ids":["GdiPrinterThunk"]}
 {"@id":"SetMapperFlags","symbol_ids":["SetMapperFlags"]}
+{"@id":"sub_0000B306","symbol_ids":["sub_0000B306"]}
+{"@id":"sub_00012378","symbol_ids":["sub_00012378"]}
+{"@id":"sub_0001298C","symbol_ids":["sub_0001298C"]}

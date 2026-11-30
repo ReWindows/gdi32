@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61672,"/size":120,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36080,"/size":16,"@id":"ConfigureOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24192,"/size":16,"@id":"LpkGetEditControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42405,"/size":27,"@id":"__imp_load_CreateEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44060,"/size":20,"@id":"__imp_load_DwmHLSurfSetSignalOnDirty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49036,"/size":20,"@id":"__imp_load_EngReleaseSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36080,"/size":6,"@id":"ConfigureOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24192,"/size":8,"@id":"LpkGetEditControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12672,"/size":58,"@id":"sub_00003180"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43040,"/size":78,"@id":"sub_0000A820"}

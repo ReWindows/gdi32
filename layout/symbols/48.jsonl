@@ -1,22 +1,8 @@
-{"/rva":140855,"/size":0,"/vaddr":6442591799,"@id":"D3DKMTCreateAllocation"}
-{"/rva":141863,"/size":0,"/vaddr":6442592807,"@id":"D3DKMTCreatePagingQueue"}
-{"/rva":148762,"/size":0,"/vaddr":6442599706,"@id":"D3DKMTOpenSyncObjectFromNtHandle"}
-{"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsPolygonPresent"}
-{"/rva":43040,"/size":84,"/vaddr":6442493984,"@id":"IsSetMetaFileBitsExPresent"}
-{"/rva":56192,"/size":84,"/vaddr":6442507136,"@id":"IsUpdateColorsPresent"}
-{"/rva":48064,"/size":12,"/vaddr":6442499008,"@id":"NtGdiDdWaitForVerticalBlank"}
-{"/rva":36528,"/size":16,"/vaddr":6442487472,"@id":"NtGdiEngFillPath"}
-{"/rva":55040,"/size":12,"/vaddr":6442505984,"@id":"ResetDCA"}
-{"/rva":106256,"/size":0,"/vaddr":6442557200,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
-{"/rva":193056,"/size":0,"/vaddr":6442644000,"@id":"__imp_GdiGradientFill"}
-{"/rva":92568,"/size":0,"/vaddr":6442543512,"@id":"__imp_NtGdiSetRectRgn"}
-{"/rva":192528,"/size":0,"/vaddr":6442643472,"@id":"__imp_RectVisible"}
-{"/rva":91544,"/size":0,"/vaddr":6442542488,"@id":"__imp__o__cexit"}
-{"/rva":52492,"/size":20,"/vaddr":6442503436,"@id":"__imp_load_GdiTrackHDelete"}
-{"/rva":46636,"/size":20,"/vaddr":6442497580,"@id":"__imp_load_NtGdiDdCreateDirectDrawObject"}
-{"/rva":47340,"/size":20,"/vaddr":6442498284,"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo"}
-{"/rva":54988,"/size":20,"/vaddr":6442505932,"@id":"__imp_load_RemoveFontResourceExW"}
-{"/rva":55884,"/size":20,"/vaddr":6442506828,"@id":"__imp_load_StrokeAndFillPath"}
-{"/rva":32960,"/size":56,"/vaddr":6442483904,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/procedure_size":52,"/rva":82400,"/size":52,"/vaddr":6442533344,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":27,"/rva":82352,"/size":27,"/vaddr":6442533296,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":140961,"/size":0,"/vaddr":6442591905,"@id":"D3DKMTCreateAllocation"}
+{"/rva":141969,"/size":0,"/vaddr":6442592913,"@id":"D3DKMTCreatePagingQueue"}
+{"/rva":148868,"/size":0,"/vaddr":6442599812,"@id":"D3DKMTOpenSyncObjectFromNtHandle"}
+{"/rva":55040,"/size":6,"/vaddr":6442505984,"@id":"ResetDCA"}
+{"/procedure_size":54,"/rva":12608,"/size":54,"/vaddr":6442463552,"@id":"sub_00003140"}
+{"/procedure_size":41,"/rva":33460,"/size":41,"/vaddr":6442484404,"@id":"sub_000082B4"}
+{"/procedure_size":113,"/rva":61672,"/size":113,"/vaddr":6442512616,"@id":"sub_0000F0E8"}
+{"/procedure_size":60,"/rva":75072,"/size":60,"/vaddr":6442526016,"@id":"sub_00012540"}

@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62532,"/size":40,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63024,"/size":112,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74428,"/size":140,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29328,"/size":112,"@id":"PlayEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41100,"/size":20,"@id":"__imp_load_GetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29328,"/size":96,"@id":"PlayEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80756,"/size":150,"@id":"sub_00013B74"}

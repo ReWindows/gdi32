@@ -4,5 +4,3 @@
 {"@id":"GdiEndDocEMF","symbol_ids":["GdiEndDocEMF"]}
 {"@id":"GdiGetDC","symbol_ids":["GdiGetDC"]}
 {"@id":"GdiGetLocalDC","symbol_ids":["GdiGetLocalDC"]}
-{"@id":"__imp_load_FontIsLinked","symbol_ids":["__imp_load_FontIsLinked"]}
-{"@id":"__imp_load_NtGdiDdAddAttachedSurface","symbol_ids":["__imp_load_NtGdiDdAddAttachedSurface"]}

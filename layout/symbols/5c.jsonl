@@ -1,10 +1,4 @@
-{"/rva":182864,"/size":0,"/vaddr":6442633808,"@id":"?g_moduleFailureReportFlags@wil@@3W4WilFailureReportFlags@@A"}
-{"/rva":152413,"/size":0,"/vaddr":6442603357,"@id":"D3DKMTSetMemoryBudgetTarget"}
-{"/rva":36512,"/size":0,"/vaddr":6442487456,"@id":"EngEraseSurface"}
-{"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsUnrealizeObjectPresent"}
-{"/rva":47136,"/size":12,"/vaddr":6442498080,"@id":"NtGdiD3dContextDestroyAll"}
-{"/rva":29936,"/size":0,"/vaddr":6442480880,"@id":"Pie"}
-{"/rva":193216,"/size":0,"/vaddr":6442644160,"@id":"__imp_GetTextMetricsW"}
-{"/rva":194368,"/size":0,"/vaddr":6442645312,"@id":"__imp_NtGdiDdLockD3D"}
-{"/rva":107144,"/size":0,"/vaddr":6442558088,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLN"}
-{"/rva":111160,"/size":0,"/vaddr":6442562104,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":152587,"/size":0,"/vaddr":6442603531,"@id":"D3DKMTSetMemoryBudgetTarget"}
+{"/rva":36512,"/size":6,"/vaddr":6442487456,"@id":"EngEraseSurface"}
+{"/procedure_size":155,"/rva":29936,"/size":155,"/vaddr":6442480880,"@id":"Pie"}
+{"/procedure_size":240,"/rva":79068,"/size":240,"/vaddr":6442530012,"@id":"sub_000134DC"}

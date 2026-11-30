@@ -1,4 +1,3 @@
-{"@id":"DeleteEnhMetaFile","symbol_ids":["DeleteEnhMetaFile","DeleteEnhMetaFileStub"]}
-{"@id":"GetTextExtentPoint32W","symbol_ids":["GetTextExtentPoint32W","GetTextExtentPoint32WStub"]}
-{"@id":"__imp_load_GdiGetSpoolFileHandle","symbol_ids":["__imp_load_GdiGetSpoolFileHandle"]}
-{"@id":"__imp_load_Pie","symbol_ids":["__imp_load_Pie"]}
+{"@id":"DeleteEnhMetaFile","symbol_ids":["DeleteEnhMetaFile"]}
+{"@id":"GetTextExtentPoint32W","symbol_ids":["GetTextExtentPoint32W"]}
+{"@id":"sub_0000F9FC","symbol_ids":["sub_0000F9FC"]}

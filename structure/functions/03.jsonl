@@ -1,8 +1,6 @@
-{"@id":"DdEntry23","symbol_ids":["DdEntry23","NtGdiDdDestroySurface"]}
+{"@id":"DdEntry23","symbol_ids":["DdEntry23"]}
 {"@id":"Escape","symbol_ids":["Escape"]}
-{"@id":"FONTOBJ_pfdg","symbol_ids":["FONTOBJ_pfdg","NtGdiFONTOBJ_pfdg"]}
+{"@id":"FONTOBJ_pfdg","symbol_ids":["FONTOBJ_pfdg"]}
 {"@id":"Rectangle","symbol_ids":["Rectangle"]}
-{"@id":"__imp_load_GetCharABCWidthsFloatI","symbol_ids":["__imp_load_GetCharABCWidthsFloatI"]}
-{"@id":"__imp_load_GetTextMetricsAImpl","symbol_ids":["__imp_load_GetTextMetricsAImpl"]}
-{"@id":"__imp_load_NtGdiDdAttachSurface","symbol_ids":["__imp_load_NtGdiDdAttachSurface"]}
-{"@id":"__imp_load_SetBrushOrgEx","symbol_ids":["__imp_load_SetBrushOrgEx"]}
+{"@id":"sub_00009F06","symbol_ids":["sub_00009F06"]}
+{"@id":"sub_0000AD36","symbol_ids":["sub_0000AD36"]}

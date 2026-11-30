@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45376,"/size":12,"@id":"Chord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50092,"/size":20,"@id":"__imp_load_GdiCreateLocalEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53612,"/size":20,"@id":"__imp_load_GetFontResourceInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54796,"/size":20,"@id":"__imp_load_PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45376,"/size":6,"@id":"Chord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79024,"/size":36,"@id":"sub_000134B0"}

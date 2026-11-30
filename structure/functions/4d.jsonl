@@ -1,6 +1,8 @@
-{"@id":"CreateCompatibleDC","symbol_ids":["CreateCompatibleDC","CreateCompatibleDCStub"]}
-{"@id":"DdEntry13","symbol_ids":["DdEntry13","NtGdiDdCanCreateD3DBuffer"]}
-{"@id":"EngStrokeAndFillPath","symbol_ids":["EngStrokeAndFillPath","NtGdiEngStrokeAndFillPath"]}
+{"@id":"CreateCompatibleDC","symbol_ids":["CreateCompatibleDC"]}
+{"@id":"DdEntry13","symbol_ids":["DdEntry13"]}
+{"@id":"EngStrokeAndFillPath","symbol_ids":["EngStrokeAndFillPath"]}
 {"@id":"GetFontRealizationInfo","symbol_ids":["GetFontRealizationInfo"]}
-{"@id":"NtGdiXFORMOBJ_iGetXform","symbol_ids":["NtGdiXFORMOBJ_iGetXform","XFORMOBJ_iGetXform"]}
-{"@id":"__imp_load_EscapeImpl","symbol_ids":["__imp_load_EscapeImpl"]}
+{"@id":"sub_000086D0","symbol_ids":["sub_000086D0"]}
+{"@id":"sub_0000ADC8","symbol_ids":["sub_0000ADC8"]}
+{"@id":"sub_0000FC90","symbol_ids":["sub_0000FC90"]}
+{"@id":"sub_0000FDCC","symbol_ids":["sub_0000FDCC"]}

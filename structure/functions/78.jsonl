@@ -1,7 +1,3 @@
-{"@id":"??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z","symbol_ids":["??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z","??_G?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"]}
 {"@id":"RemoveFontResourceExW","symbol_ids":["RemoveFontResourceExW"]}
-{"@id":"UnrealizeObject","symbol_ids":["UnrealizeObject","UnrealizeObjectStub"]}
-{"@id":"__imp_load_GdiConvertPalette","symbol_ids":["__imp_load_GdiConvertPalette"]}
-{"@id":"__imp_load_PolylineToImpl","symbol_ids":["__imp_load_PolylineToImpl"]}
-{"@id":"__imp_load_SetArcDirection","symbol_ids":["__imp_load_SetArcDirection"]}
-{"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}
+{"@id":"UnrealizeObject","symbol_ids":["UnrealizeObject"]}
+{"@id":"sub_00003900","symbol_ids":["sub_00003900"]}

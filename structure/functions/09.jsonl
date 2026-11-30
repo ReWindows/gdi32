@@ -1,6 +1,4 @@
-{"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z","symbol_ids":["?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"]}
-{"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z","symbol_ids":["?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"]}
-{"@id":"CreateBitmapFromDxSurface","symbol_ids":["CreateBitmapFromDxSurface","NtGdiCreateBitmapFromDxSurface"]}
+{"@id":"CreateBitmapFromDxSurface","symbol_ids":["CreateBitmapFromDxSurface"]}
 {"@id":"GdiCurrentProcessSplWow64","symbol_ids":["GdiCurrentProcessSplWow64"]}
-{"@id":"StartDocA","symbol_ids":["StartDocA","StartDocAStub"]}
-{"@id":"__imp_load_DwmHLSurfCloseCompositorRef","symbol_ids":["__imp_load_DwmHLSurfCloseCompositorRef"]}
+{"@id":"StartDocA","symbol_ids":["StartDocA"]}
+{"@id":"sub_00013C88","symbol_ids":["sub_00013C88"]}

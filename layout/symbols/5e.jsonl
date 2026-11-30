@@ -1,7 +1,3 @@
-{"/rva":48480,"/size":12,"/vaddr":6442499424,"@id":"EngCreateDeviceBitmap"}
-{"/rva":25328,"/size":0,"/vaddr":6442476272,"@id":"EnumEnhMetaFile"}
-{"/rva":193880,"/size":0,"/vaddr":6442644824,"@id":"__imp_Chord"}
-{"/rva":194776,"/size":0,"/vaddr":6442645720,"@id":"__imp_EnumFontsA"}
-{"/rva":34884,"/size":668,"/vaddr":6442485828,"@id":"__isa_available_init"}
-{"/rva":44966,"/size":0,"/vaddr":6442495910,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
-{"/rva":44182,"/size":0,"/vaddr":6442495126,"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"}
+{"/rva":48480,"/size":6,"/vaddr":6442499424,"@id":"EngCreateDeviceBitmap"}
+{"/procedure_size":109,"/rva":25328,"/size":109,"/vaddr":6442476272,"@id":"EnumEnhMetaFile"}
+{"/procedure_size":59,"/rva":34292,"/size":59,"/vaddr":6442485236,"@id":"sub_000085F4"}

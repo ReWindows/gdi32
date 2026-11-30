@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":72828,"/size":32,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31400,"/size":44,"@id":"?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46848,"/size":12,"@id":"DdEntry21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51424,"/size":12,"@id":"GdiGetLocalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55756,"/size":20,"@id":"__imp_load_SetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46848,"/size":6,"@id":"DdEntry21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51424,"/size":6,"@id":"GdiGetLocalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33828,"/size":12,"@id":"sub_00008424"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42726,"/size":119,"@id":"sub_0000A6E6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62964,"/size":45,"@id":"sub_0000F5F4"}

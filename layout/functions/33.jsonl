@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":49152,"/size":12,"@id":"EnumFontsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51968,"/size":12,"@id":"GdiPlayPrivatePageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28336,"/size":96,"@id":"GetEnhMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23088,"/size":112,"@id":"TextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21280,"/size":80,"@id":"__delayLoadHelper2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40677,"/size":27,"@id":"__imp_load_AddFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53452,"/size":20,"@id":"__imp_load_GetEUDCTimeStampExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49152,"/size":6,"@id":"EnumFontsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51968,"/size":6,"@id":"GdiPlayPrivatePageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28336,"/size":81,"@id":"GetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23088,"/size":105,"@id":"TextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38052,"/size":78,"@id":"sub_000094A4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63252,"/size":364,"@id":"sub_0000F714"}

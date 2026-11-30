@@ -1,2 +1,3 @@
-{"@id":"EngEraseSurface","symbol_ids":["EngEraseSurface","NtGdiEngEraseSurface"]}
-{"@id":"Pie","symbol_ids":["Pie","PieStub"]}
+{"@id":"EngEraseSurface","symbol_ids":["EngEraseSurface"]}
+{"@id":"Pie","symbol_ids":["Pie"]}
+{"@id":"sub_000134DC","symbol_ids":["sub_000134DC"]}

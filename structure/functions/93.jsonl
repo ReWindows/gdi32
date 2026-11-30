@@ -1,4 +1,7 @@
 {"@id":"ClearBitmapAttributes","symbol_ids":["ClearBitmapAttributes"]}
 {"@id":"LineDDA","symbol_ids":["LineDDA"]}
 {"@id":"RemoveFontResourceW","symbol_ids":["RemoveFontResourceW"]}
-{"@id":"__imp_load_ArcTo","symbol_ids":["__imp_load_ArcTo"]}
+{"@id":"XLATEOBJ_cGetPalette","symbol_ids":["XLATEOBJ_cGetPalette"]}
+{"@id":"sub_00007C28","symbol_ids":["sub_00007C28"]}
+{"@id":"sub_0000800C","symbol_ids":["sub_0000800C"]}
+{"@id":"sub_0000F344","symbol_ids":["sub_0000F344"]}

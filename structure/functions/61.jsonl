@@ -1,11 +1,4 @@
-{"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"]}
 {"@id":"GdiDescribePixelFormat","symbol_ids":["GdiDescribePixelFormat"]}
 {"@id":"MaskBlt","symbol_ids":["MaskBlt"]}
-{"@id":"__imp_load_CopyEnhMetaFileW","symbol_ids":["__imp_load_CopyEnhMetaFileW"]}
-{"@id":"__imp_load_DeviceCapabilitiesExA","symbol_ids":["__imp_load_DeviceCapabilitiesExA"]}
-{"@id":"__imp_load_GetICMProfileA","symbol_ids":["__imp_load_GetICMProfileA"]}
-{"@id":"__imp_load_GetNearestColor","symbol_ids":["__imp_load_GetNearestColor"]}
-{"@id":"__imp_load_NtGdiD3dValidateTextureStageState","symbol_ids":["__imp_load_NtGdiD3dValidateTextureStageState"]}
-{"@id":"_initialize_onexit_table","symbol_ids":["_initialize_onexit_table","_o__initialize_onexit_table"]}
-{"@id":"_invalid_parameter_noinfo","symbol_ids":["_invalid_parameter_noinfo","_o__invalid_parameter_noinfo"]}
-{"@id":"`dllmain_crt_process_detach'::`1'::fin$0","symbol_ids":["`dllmain_crt_process_detach'::`1'::fin$0"]}
+{"@id":"sub_00008B4A","symbol_ids":["sub_00008B4A"]}
+{"@id":"sub_00010074","symbol_ids":["sub_00010074"]}

@@ -1,6 +1,5 @@
-{"@id":"??1last_error_context@wil@@QEAA@XZ","symbol_ids":["??1last_error_context@wil@@QEAA@XZ"]}
-{"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"]}
 {"@id":"AbortPath","symbol_ids":["AbortPath"]}
-{"@id":"DdEntry46","symbol_ids":["DdEntry46","NtGdiDdResetVisrgn"]}
-{"@id":"GetPixel","symbol_ids":["GetPixel","GetPixelStub"]}
-{"@id":"__imp_load_StartDocA","symbol_ids":["__imp_load_StartDocA"]}
+{"@id":"DdEntry46","symbol_ids":["DdEntry46"]}
+{"@id":"GetPixel","symbol_ids":["GetPixel"]}
+{"@id":"sub_0000960E","symbol_ids":["sub_0000960E"]}
+{"@id":"sub_00011C8C","symbol_ids":["sub_00011C8C"]}

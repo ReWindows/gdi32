@@ -1,10 +1,3 @@
-{"/rva":141741,"/size":0,"/vaddr":6442592685,"@id":"D3DKMTCreateOutputDupl"}
-{"/rva":37744,"/size":133,"/vaddr":6442488688,"@id":"GetDCOrgEx"}
-{"/rva":41472,"/size":12,"/vaddr":6442492416,"@id":"TextOutW"}
-{"/rva":196000,"/size":0,"/vaddr":6442646944,"@id":"__imp_GetSystemPaletteUse"}
-{"/rva":196216,"/size":0,"/vaddr":6442647160,"@id":"__imp_ScaleWindowExtEx"}
-{"/rva":192560,"/size":0,"/vaddr":6442643504,"@id":"__imp_SetDCBrushColor"}
-{"/rva":193736,"/size":0,"/vaddr":6442644680,"@id":"__imp_UpdateColors"}
-{"/rva":43214,"/size":18,"/vaddr":6442494158,"@id":"__imp_load_EnumMetaFile"}
-{"/rva":57554,"/size":18,"/vaddr":6442508498,"@id":"__imp_load_GetROP2"}
-{"/rva":122504,"/size":0,"/vaddr":6442573448,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLB"}
+{"/rva":141847,"/size":0,"/vaddr":6442592791,"@id":"D3DKMTCreateOutputDupl"}
+{"/rva":37744,"/size":6,"/vaddr":6442488688,"@id":"GetDCOrgEx"}
+{"/rva":41472,"/size":6,"/vaddr":6442492416,"@id":"TextOutW"}

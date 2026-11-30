@@ -1,8 +1,5 @@
-{"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
-{"@id":"DdEntry43","symbol_ids":["DdEntry43","NtGdiDdReenableDirectDrawObject"]}
+{"@id":"DdEntry43","symbol_ids":["DdEntry43"]}
 {"@id":"ExtCreateRegion","symbol_ids":["ExtCreateRegion"]}
 {"@id":"GdiEntry5","symbol_ids":["GdiEntry5"]}
 {"@id":"GdiGetBatchLimit","symbol_ids":["GdiGetBatchLimit"]}
 {"@id":"SetGraphicsMode","symbol_ids":["SetGraphicsMode"]}
-{"@id":"__imp_load_GetEnhMetaFileDescriptionA","symbol_ids":["__imp_load_GetEnhMetaFileDescriptionA"]}
-{"@id":"__imp_load_SetTextAlignImpl","symbol_ids":["__imp_load_SetTextAlignImpl"]}

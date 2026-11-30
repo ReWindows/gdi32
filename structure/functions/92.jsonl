@@ -1,7 +1,4 @@
-{"@id":"DdEntry1","symbol_ids":["DdEntry1","NtGdiD3dContextCreate"]}
+{"@id":"DdEntry1","symbol_ids":["DdEntry1"]}
 {"@id":"GetWindowOrgEx","symbol_ids":["GetWindowOrgEx"]}
-{"@id":"InvertRgn","symbol_ids":["InvertRgn","InvertRgnStub"]}
-{"@id":"_RTC_Terminate","symbol_ids":["_RTC_Terminate"]}
-{"@id":"__imp_load_GdiConvertEnhMetaFile","symbol_ids":["__imp_load_GdiConvertEnhMetaFile"]}
-{"@id":"__imp_load_MirrorRgn","symbol_ids":["__imp_load_MirrorRgn"]}
-{"@id":"wil::details::`dynamic initializer for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic initializer for 'g_processLocalData''"]}
+{"@id":"InvertRgn","symbol_ids":["InvertRgn"]}
+{"@id":"sub_0000F5D0","symbol_ids":["sub_0000F5D0"]}

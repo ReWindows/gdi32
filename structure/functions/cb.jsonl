@@ -1,10 +1,3 @@
-{"@id":"?HrToNtStatus@details@wil@@YAJJ@Z","symbol_ids":["?HrToNtStatus@details@wil@@YAJJ@Z"]}
-{"@id":"DdDestroyFullscreenSprite","symbol_ids":["DdDestroyFullscreenSprite","NtGdiDdDestroyFullscreenSprite"]}
-{"@id":"Ellipse","symbol_ids":["Ellipse","EllipseStub"]}
+{"@id":"DdDestroyFullscreenSprite","symbol_ids":["DdDestroyFullscreenSprite"]}
+{"@id":"Ellipse","symbol_ids":["Ellipse"]}
 {"@id":"EngCreateSemaphore","symbol_ids":["EngCreateSemaphore"]}
-{"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}
-{"@id":"__imp_load_GdiEntry10","symbol_ids":["__imp_load_GdiEntry10"]}
-{"@id":"__imp_load_GdiPlayDCScript","symbol_ids":["__imp_load_GdiPlayDCScript"]}
-{"@id":"__imp_load_GetCodePage","symbol_ids":["__imp_load_GetCodePage"]}
-{"@id":"__imp_load_NtGdiDdCreateSurfaceObject","symbol_ids":["__imp_load_NtGdiDdCreateSurfaceObject"]}
-{"@id":"__imp_load_RoundRect","symbol_ids":["__imp_load_RoundRect"]}

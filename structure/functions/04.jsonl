@@ -1,4 +1,5 @@
-{"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"]}
-{"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
-{"@id":"DdCreateFullscreenSprite","symbol_ids":["DdCreateFullscreenSprite","NtGdiDdCreateFullscreenSprite"]}
+{"@id":"DdCreateFullscreenSprite","symbol_ids":["DdCreateFullscreenSprite"]}
 {"@id":"GdiConvertBitmap","symbol_ids":["GdiConvertBitmap"]}
+{"@id":"SetMagicColors","symbol_ids":["SetMagicColors"]}
+{"@id":"sub_0000AC96","symbol_ids":["sub_0000AC96"]}
+{"@id":"sub_0000F18C","symbol_ids":["sub_0000F18C"]}

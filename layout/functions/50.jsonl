@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55872,"/size":12,"@id":"StrokeAndFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56000,"/size":12,"@id":"WidenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53228,"/size":20,"@id":"__imp_load_GetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55872,"/size":6,"@id":"StrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56000,"/size":6,"@id":"WidenPath"}

@@ -1,10 +1,4 @@
-{"/rva":144354,"/size":0,"/vaddr":6442595298,"@id":"D3DKMTFlipOverlay"}
-{"/rva":145337,"/size":0,"/vaddr":6442596281,"@id":"D3DKMTGetNativeFenceLogDetail"}
-{"/rva":51264,"/size":0,"/vaddr":6442502208,"@id":"GdiGetCodePage"}
-{"/rva":47840,"/size":12,"/vaddr":6442498784,"@id":"NtGdiD3dDrawPrimitives2"}
-{"/rva":47392,"/size":12,"/vaddr":6442498336,"@id":"NtGdiDdGetMoCompFormats"}
-{"/rva":37536,"/size":0,"/vaddr":6442488480,"@id":"NtGdiXLATEOBJ_iXlate"}
-{"/rva":91752,"/size":0,"/vaddr":6442542696,"@id":"__imp_GdiSupportsFontChangeEvent"}
+{"/rva":144460,"/size":0,"/vaddr":6442595404,"@id":"D3DKMTFlipOverlay"}
+{"/rva":145443,"/size":0,"/vaddr":6442596387,"@id":"D3DKMTGetNativeFenceLogDetail"}
+{"/rva":51264,"/size":6,"/vaddr":6442502208,"@id":"GdiGetCodePage"}
 {"/rva":183232,"/size":0,"/vaddr":6442634176,"@id":"gCookie"}
-{"/rva":180664,"/size":0,"/vaddr":6442631608,"@id":"g_header_init_WilInitialize_ResultMacros_DesktopOrSystem"}
-{"/rva":91264,"/size":0,"/vaddr":6442542208,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}

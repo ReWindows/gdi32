@@ -1,10 +1,5 @@
-{"/rva":154865,"/size":0,"/vaddr":6442605809,"@id":"D3DKMTUnregisterTrimNotification"}
-{"/rva":22496,"/size":0,"/vaddr":6442473440,"@id":"GetTextExtentExPointW"}
-{"/rva":167540,"/size":0,"/vaddr":6442618484,"@id":"ScriptTextOut"}
-{"/rva":169680,"/size":0,"/vaddr":6442620624,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
-{"/rva":195536,"/size":0,"/vaddr":6442646480,"@id":"__imp_GdiStartPageEMF"}
-{"/rva":193248,"/size":0,"/vaddr":6442644192,"@id":"__imp_GetKerningPairsW"}
-{"/rva":48716,"/size":20,"/vaddr":6442499660,"@id":"__imp_load_EngFindResource"}
-{"/rva":51916,"/size":20,"/vaddr":6442502860,"@id":"__imp_load_GdiPlayJournal"}
-{"/rva":56172,"/size":20,"/vaddr":6442507116,"@id":"__imp_load_gdiPlaySpoolStream"}
-{"/rva":96896,"/size":0,"/vaddr":6442547840,"@id":"__sz_ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":155039,"/size":0,"/vaddr":6442605983,"@id":"D3DKMTUnregisterTrimNotification"}
+{"/procedure_size":138,"/rva":22496,"/size":138,"/vaddr":6442473440,"@id":"GetTextExtentExPointW"}
+{"/rva":167714,"/size":0,"/vaddr":6442618658,"@id":"ScriptTextOut"}
+{"/procedure_size":679,"/rva":60688,"/size":679,"/vaddr":6442511632,"@id":"sub_0000ED10"}
+{"/procedure_size":30,"/rva":62608,"/size":30,"/vaddr":6442513552,"@id":"sub_0000F490"}

@@ -1,7 +1,1 @@
-{"/rva":65608,"/size":44,"/vaddr":6442516552,"@id":"?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z"}
-{"/rva":20144,"/size":224,"/vaddr":6442471088,"@id":"ExtTextOutA"}
-{"/rva":26640,"/size":112,"/vaddr":6442477584,"@id":"PolyPolygonStub"}
-{"/rva":192736,"/size":0,"/vaddr":6442643680,"@id":"__imp_CreateCompatibleBitmap"}
-{"/rva":193792,"/size":0,"/vaddr":6442644736,"@id":"__imp_StartDocWImpl"}
-{"/rva":39013,"/size":27,"/vaddr":6442489957,"@id":"__imp_load_GdiAlphaBlend"}
-{"/rva":55724,"/size":20,"/vaddr":6442506668,"@id":"__imp_load_SetSystemPaletteUse"}
+{"/procedure_size":204,"/rva":20144,"/size":204,"/vaddr":6442471088,"@id":"ExtTextOutA"}

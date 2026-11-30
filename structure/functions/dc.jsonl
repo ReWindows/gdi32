@@ -1,4 +1,3 @@
 {"@id":"GdiEntry10","symbol_ids":["GdiEntry10"]}
-{"@id":"__imp_load_GdiSwapBuffers","symbol_ids":["__imp_load_GdiSwapBuffers"]}
-{"@id":"__imp_load_GetPixelFormat","symbol_ids":["__imp_load_GetPixelFormat"]}
+{"@id":"GdiEntry13","symbol_ids":["GdiEntry13"]}
 {"@id":"pldcGet","symbol_ids":["pldcGet"]}

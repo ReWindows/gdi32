@@ -1,4 +1,2 @@
 {"@id":"EngMultiByteToWideChar","symbol_ids":["EngMultiByteToWideChar"]}
 {"@id":"GetEnhMetaFilePixelFormat","symbol_ids":["GetEnhMetaFilePixelFormat"]}
-{"@id":"__imp_load_EngQueryEMFInfo","symbol_ids":["__imp_load_EngQueryEMFInfo"]}
-{"@id":"__imp_load_GdiConvertToDevmodeW","symbol_ids":["__imp_load_GdiConvertToDevmodeW"]}

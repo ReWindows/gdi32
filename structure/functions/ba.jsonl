@@ -1,7 +1,1 @@
-{"@id":"DdQueryDisplaySettingsUniqueness","symbol_ids":["DdQueryDisplaySettingsUniqueness","GdiEntry13"]}
-{"@id":"DeleteRegion","symbol_ids":["DeleteRegion"]}
-{"@id":"IsCreateFontIndirectAPresent","symbol_ids":["IsCreateFontIndirectAPresent","IsEnumFontFamiliesAPresent","IsEnumFontFamiliesExAPresent","IsGetTextFaceAPresent","IsTranslateCharsetInfoPresent"]}
-{"@id":"__imp_load_CreatePolyPolygonRgn","symbol_ids":["__imp_load_CreatePolyPolygonRgn"]}
-{"@id":"__imp_load_EnumFontsA","symbol_ids":["__imp_load_EnumFontsA"]}
-{"@id":"__imp_load_GetObjectType","symbol_ids":["__imp_load_GetObjectType"]}
-{"@id":"__imp_load_PatBlt","symbol_ids":["__imp_load_PatBlt"]}
+{"@id":"sub_00009B60","symbol_ids":["sub_00009B60"]}

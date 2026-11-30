@@ -1,11 +1,7 @@
-{"@id":"DdEntry18","symbol_ids":["DdEntry18","NtGdiDdCreateMoComp"]}
-{"@id":"EngAssociateSurface","symbol_ids":["EngAssociateSurface","NtGdiEngAssociateSurface"]}
+{"@id":"DdEntry18","symbol_ids":["DdEntry18"]}
+{"@id":"EngAssociateSurface","symbol_ids":["EngAssociateSurface"]}
 {"@id":"GdiAlphaBlend","symbol_ids":["GdiAlphaBlend"]}
 {"@id":"GdiDeleteLocalDC","symbol_ids":["GdiDeleteLocalDC"]}
 {"@id":"MoveToEx","symbol_ids":["MoveToEx"]}
-{"@id":"__imp_load_DwmGetDirtyRgnImpl","symbol_ids":["__imp_load_DwmGetDirtyRgnImpl"]}
-{"@id":"__imp_load_GdiFlush","symbol_ids":["__imp_load_GdiFlush"]}
-{"@id":"__imp_load_GdiGetVariationStoreDelta","symbol_ids":["__imp_load_GdiGetVariationStoreDelta"]}
-{"@id":"__imp_load_NtGdiDdCreateSurfaceEx","symbol_ids":["__imp_load_NtGdiDdCreateSurfaceEx"]}
-{"@id":"__imp_load_SetBrushAttributes","symbol_ids":["__imp_load_SetBrushAttributes"]}
-{"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"]}
+{"@id":"sub_00012BD0","symbol_ids":["sub_00012BD0"]}
+{"@id":"sub_0001417C","symbol_ids":["sub_0001417C"]}

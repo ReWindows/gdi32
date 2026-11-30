@@ -1,3 +1,5 @@
-{"@id":"GetCharWidthInfo","symbol_ids":["GetCharWidthInfo","NtGdiGetCharWidthInfo"]}
-{"@id":"SetBitmapBits","symbol_ids":["SetBitmapBits","SetBitmapBitsStub"]}
-{"@id":"__imp_load_GetViewportOrgEx","symbol_ids":["__imp_load_GetViewportOrgEx"]}
+{"@id":"GetCharWidthInfo","symbol_ids":["GetCharWidthInfo"]}
+{"@id":"SetBitmapBits","symbol_ids":["SetBitmapBits"]}
+{"@id":"sub_00007B10","symbol_ids":["sub_00007B10"]}
+{"@id":"sub_0000A31C","symbol_ids":["sub_0000A31C"]}
+{"@id":"sub_0000FABC","symbol_ids":["sub_0000FABC"]}
