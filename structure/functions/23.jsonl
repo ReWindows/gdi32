@@ -3,7 +3,7 @@
 {"@id":"?FindDataInStaticFile@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z","symbol_ids":["?FindDataInStaticFile@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"]}
 {"@id":"?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z","symbol_ids":["?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z"]}
 {"@id":"?ShapeKhmerText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z","symbol_ids":["?ShapeKhmerText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z","ShapingLibraryInternal::ShapeKhmerText"]}
-{"@id":"?ULongAdd@@YAJKKPEAK@Z","symbol_ids":["?ULongAdd@@YAJKKPEAK@Z"]}
+{"@id":"?ULongAdd@@YAJKKPEAK@Z","symbol_ids":["?ULongAdd@@YAJKKPEAK@Z","ULongAdd"]}
 {"@id":"?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z","symbol_ids":["?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"]}
 {"@id":"D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName","symbol_ids":["D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName","NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName","ZwGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"]}
