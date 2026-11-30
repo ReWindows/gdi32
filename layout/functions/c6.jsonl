@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24112,"/size":16,"@id":"ConfigureOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20944,"/size":32,"@id":"LpkGetEditControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30279,"/size":25,"@id":"__imp_load_CreateEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32060,"/size":20,"@id":"__imp_load_DwmHLSurfSetSignalOnDirty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37036,"/size":20,"@id":"__imp_load_EngReleaseSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":16,"@id":"ConfigureOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27568,"/size":16,"@id":"LpkGetEditControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40325,"/size":27,"@id":"__imp_load_CreateEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41980,"/size":20,"@id":"__imp_load_DwmHLSurfSetSignalOnDirty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46956,"/size":20,"@id":"__imp_load_EngReleaseSemaphore"}

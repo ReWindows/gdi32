@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24128,"/size":16,"@id":"CreateBitmapFromDxSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38176,"/size":133,"@id":"GdiCurrentProcessSplWow64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57584,"/size":80,"@id":"StartDocA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31964,"/size":20,"@id":"__imp_load_DwmHLSurfCloseCompositorRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34016,"/size":16,"@id":"CreateBitmapFromDxSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48064,"/size":133,"@id":"GdiCurrentProcessSplWow64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57376,"/size":80,"@id":"StartDocA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41884,"/size":20,"@id":"__imp_load_DwmHLSurfCloseCompositorRef"}

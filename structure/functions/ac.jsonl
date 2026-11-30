@@ -1,4 +1,5 @@
 {"@id":"CLIPOBJ_cEnumStart","symbol_ids":["CLIPOBJ_cEnumStart","NtGdiCLIPOBJ_cEnumStart"]}
 {"@id":"CreateEnhMetaFileW","symbol_ids":["CreateEnhMetaFileW"]}
 {"@id":"__imp_load_NtGdiDdReenableDirectDrawObject","symbol_ids":["__imp_load_NtGdiDdReenableDirectDrawObject"]}
+{"@id":"_guard_dispatch_icall","symbol_ids":["_guard_dispatch_icall"]}
 {"@id":"bDeleteLDC","symbol_ids":["bDeleteLDC"]}

@@ -1,5 +1,6 @@
 {"@id":"BRUSHOBJ_hGetColorTransform","symbol_ids":["BRUSHOBJ_hGetColorTransform","NtGdiBRUSHOBJ_hGetColorTransform"]}
 {"@id":"EngAlphaBlend","symbol_ids":["EngAlphaBlend","NtGdiEngAlphaBlend"]}
+{"@id":"GdipIsAssertEnabled","symbol_ids":["GdipIsAssertEnabled"]}
 {"@id":"NtGdiPATHOBJ_bEnumClipLines","symbol_ids":["NtGdiPATHOBJ_bEnumClipLines","PATHOBJ_bEnumClipLines"]}
 {"@id":"PolyBezierTo","symbol_ids":["PolyBezierTo"]}
 {"@id":"__imp_load_EngAcquireSemaphore","symbol_ids":["__imp_load_EngAcquireSemaphore"]}

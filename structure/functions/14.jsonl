@@ -4,3 +4,4 @@
 {"@id":"PolyPolyline","symbol_ids":["PolyPolyline"]}
 {"@id":"__imp_load_CreateColorSpaceA","symbol_ids":["__imp_load_CreateColorSpaceA"]}
 {"@id":"__imp_load_GetCharWidthA","symbol_ids":["__imp_load_GetCharWidthA"]}
+{"@id":"_guard_check_icall_$fo_default$","symbol_ids":["_guard_check_icall_$fo_default$"]}

@@ -2,5 +2,6 @@
 {"@id":"FrameRgn","symbol_ids":["FrameRgn","FrameRgnStub"]}
 {"@id":"GetBitmapDpiScaleValue","symbol_ids":["GetBitmapDpiScaleValue","NtGdiGetBitmapDpiScaleValue"]}
 {"@id":"GetPhysicalMonitorDescription","symbol_ids":["GetPhysicalMonitorDescription","NtGdiGetPhysicalMonitorDescription"]}
+{"@id":"IsPseudoDesktopDcForFilteredProcess","symbol_ids":["IsPseudoDesktopDcForFilteredProcess"]}
 {"@id":"__imp_load_GetLayout","symbol_ids":["__imp_load_GetLayout"]}
 {"@id":"__imp_load_StartDocWImpl","symbol_ids":["__imp_load_StartDocWImpl"]}

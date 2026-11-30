@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25120,"/size":16,"@id":"GetOPMInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33516,"/size":20,"@id":"__imp_load_ColorMatchToTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36460,"/size":20,"@id":"__imp_load_EngCreateBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36524,"/size":20,"@id":"__imp_load_EngCreateDeviceSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41676,"/size":20,"@id":"__imp_load_GetGlyphOutlineWow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45590,"/size":18,"@id":"__imp_load_GetTextExtentExPointA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5504,"/size":336,"@id":"bCreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35008,"/size":16,"@id":"GetOPMInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43436,"/size":20,"@id":"__imp_load_ColorMatchToTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46380,"/size":20,"@id":"__imp_load_EngCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46444,"/size":20,"@id":"__imp_load_EngCreateDeviceSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51596,"/size":20,"@id":"__imp_load_GetGlyphOutlineWow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55703,"/size":18,"@id":"__imp_load_GetTextExtentExPointA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13824,"/size":368,"@id":"bCreateDCW"}

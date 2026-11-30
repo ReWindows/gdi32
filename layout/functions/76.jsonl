@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18784,"/size":107,"@id":"CheckIsEdgeGdiProcessOnce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18208,"/size":192,"@id":"Gdi32DllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40160,"/size":12,"@id":"GdiRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32588,"/size":18,"@id":"__imp_load_GetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27024,"/size":110,"@id":"CheckIsEdgeGdiProcessOnce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24128,"/size":208,"@id":"Gdi32DllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50048,"/size":12,"@id":"GdiRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42492,"/size":18,"@id":"__imp_load_GetClipRgn"}

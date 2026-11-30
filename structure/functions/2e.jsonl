@@ -1,4 +1,5 @@
 {"@id":"DeviceCapabilitiesExA","symbol_ids":["DeviceCapabilitiesExA"]}
+{"@id":"IsTraceLoggingGdiBatchInProcessingPresent","symbol_ids":["IsTraceLoggingGdiBatchInProcessingPresent"]}
 {"@id":"LineTo","symbol_ids":["LineTo"]}
 {"@id":"SetROP2","symbol_ids":["SetROP2","SetROP2Stub"]}
 {"@id":"__imp_load_GetBrushOrgEx","symbol_ids":["__imp_load_GetBrushOrgEx"]}
