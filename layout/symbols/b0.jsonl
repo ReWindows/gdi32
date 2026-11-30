@@ -1,3 +1,3 @@
-{"/rva":70672,"/size":0,"/vaddr":6442521616,"@id":"??_C@_1BK@LOPFGALK@?$AAS?$AAe?$AAl?$AAe?$AAc?$AAt?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AA?$AA@"}
-{"/rva":46912,"/size":240,"/vaddr":6442497856,"@id":"CreatePolygonRgn_Forwarder"}
-{"/rva":56196,"/size":84,"/vaddr":6442507140,"@id":"IsSetViewportOrgExPresent"}
+{"/rva":29840,"/size":0,"/vaddr":6442480784,"@id":"D3DKMTEvict"}
+{"/rva":24212,"/size":84,"/vaddr":6442475156,"@id":"IsSetViewportOrgExPresent"}
+{"/rva":63648,"/size":0,"/vaddr":6442514592,"@id":"__imp_NtGdiDdDDISetDodIndirectSwapchain"}

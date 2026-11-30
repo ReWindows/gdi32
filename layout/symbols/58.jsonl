@@ -1,3 +1,10 @@
-{"/rva":75472,"/size":0,"/vaddr":6442526416,"@id":"??_C@_1CA@PAFKDGGM@?$AAG?$AAe?$AAt?$AAE?$AAn?$AAh?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAW?$AA?$AA@"}
-{"/rva":52144,"/size":0,"/vaddr":6442503088,"@id":"EndDoc"}
-{"/rva":25456,"/size":256,"/vaddr":6442476400,"@id":"LPtoDP_Forwarder"}
+{"/rva":29600,"/size":0,"/vaddr":6442480544,"@id":"D3DKMTDestroyHwQueue"}
+{"/rva":20960,"/size":64,"/vaddr":6442471904,"@id":"EndDoc"}
+{"/rva":35472,"/size":12,"/vaddr":6442486416,"@id":"NtGdiD3dValidateTextureStageState"}
+{"/rva":155184,"/size":0,"/vaddr":6442606128,"@id":"__imp_GetCharacterPlacementW"}
+{"/rva":153296,"/size":0,"/vaddr":6442604240,"@id":"__imp_NtGdiDdCreateMoComp"}
+{"/rva":63256,"/size":0,"/vaddr":6442514200,"@id":"__imp_NtGdiDdDDIOpenProtectedSessionFromNtHandle"}
+{"/rva":153336,"/size":0,"/vaddr":6442604280,"@id":"__imp_NtGdiDdDestroyMoComp"}
+{"/rva":39413,"/size":27,"/vaddr":6442490357,"@id":"__imp_load_GdiDeleteLocalDC"}
+{"/rva":41180,"/size":20,"/vaddr":6442492124,"@id":"__imp_load_GdiQueryTable"}
+{"/rva":43164,"/size":20,"/vaddr":6442494108,"@id":"__imp_load_GetMetaFileA"}
