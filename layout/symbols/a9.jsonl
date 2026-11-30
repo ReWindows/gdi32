@@ -1,7 +1,4 @@
-{"/rva":112561,"/size":0,"/vaddr":6442563505,"@id":"D3DKMTCheckMonitorPowerState"}
-{"/rva":45664,"/size":12,"/vaddr":6442496608,"@id":"NtGdiDdQueryDirectDrawObject"}
-{"/rva":66464,"/size":0,"/vaddr":6442517408,"@id":"__imp_GetCurrentProcess"}
-{"/rva":163080,"/size":0,"/vaddr":6442614024,"@id":"__imp_GetGlyphIndicesA"}
-{"/rva":160280,"/size":0,"/vaddr":6442611224,"@id":"__imp_OffsetWindowOrgEx"}
-{"/rva":163336,"/size":0,"/vaddr":6442614280,"@id":"__imp_PaintRgn"}
-{"/rva":57792,"/size":124,"/vaddr":6442508736,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsEqualRgnPresent"}
+{"/rva":10320,"/size":84,"/vaddr":6442461264,"@id":"IsGetWinMetaFileBitsPresent"}
+{"/rva":74144,"/size":0,"/vaddr":6442525088,"@id":"__imp_MoveToEx"}
+{"/rva":74376,"/size":0,"/vaddr":6442525320,"@id":"__imp_OffsetWindowOrgEx"}

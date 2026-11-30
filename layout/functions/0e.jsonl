@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7984,"/size":176,"@id":"CreateICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52192,"/size":12,"@id":"GetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26288,"/size":112,"@id":"Polygon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29824,"/size":32,"@id":"SetPolyFillMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14160,"/size":128,"@id":"CreateICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32432,"/size":80,"@id":"SetPolyFillMode"}
