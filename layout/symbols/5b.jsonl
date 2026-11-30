@@ -1,16 +1,16 @@
 {"/rva":1353040,"/size":0,"/vaddr":6443803984,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
-{"/rva":471872,"/size":48,"/vaddr":6442922816,"@id":"DvpGetVideoPortConnectInfo"}
-{"/rva":327264,"/size":1296,"/vaddr":6442778208,"@id":"ExtEscape"}
-{"/rva":492384,"/size":212,"/vaddr":6442943328,"@id":"IcmCreateColorSpaceByName"}
-{"/rva":340336,"/size":0,"/vaddr":6442791280,"@id":"NtGdiDdDDIEvict"}
-{"/rva":342128,"/size":0,"/vaddr":6442793072,"@id":"NtGdiDdDestroyMoComp"}
-{"/rva":345056,"/size":0,"/vaddr":6442796000,"@id":"NtGdiRemoveFontResourceW"}
-{"/rva":335632,"/size":0,"/vaddr":6442786576,"@id":"NtUserOpenWindowStation"}
-{"/rva":350352,"/size":0,"/vaddr":6442801296,"@id":"NtUserSetSystemTimer"}
+{"/rva":471824,"/size":48,"/vaddr":6442922768,"@id":"DvpGetVideoPortConnectInfo"}
+{"/rva":327232,"/size":1296,"/vaddr":6442778176,"@id":"ExtEscape"}
+{"/rva":492336,"/size":212,"/vaddr":6442943280,"@id":"IcmCreateColorSpaceByName"}
+{"/rva":340304,"/size":0,"/vaddr":6442791248,"@id":"NtGdiDdDDIEvict"}
+{"/rva":342096,"/size":0,"/vaddr":6442793040,"@id":"NtGdiDdDestroyMoComp"}
+{"/rva":345024,"/size":0,"/vaddr":6442795968,"@id":"NtGdiRemoveFontResourceW"}
+{"/rva":335600,"/size":0,"/vaddr":6442786544,"@id":"NtUserOpenWindowStation"}
+{"/rva":350320,"/size":0,"/vaddr":6442801264,"@id":"NtUserSetSystemTimer"}
 {"/procedure_size":444,"/rva":169012,"/size":444,"/vaddr":6442619956,"@id":"ShapingDrawGlyphs"}
 {"/procedure_size":128,"/rva":173020,"/size":128,"/vaddr":6442623964,"@id":"ShapingGetCombiningOptions"}
 {"/procedure_size":290,"/rva":11232,"/size":290,"/vaddr":6442462176,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned short>"}
-{"/rva":339712,"/size":16,"/vaddr":6442790656,"@id":"ZwGdiDdDDIAcquireKeyedMutex2"}
-{"/rva":333600,"/size":16,"/vaddr":6442784544,"@id":"ZwGdiIntersectClipRect"}
-{"/rva":347808,"/size":16,"/vaddr":6442798752,"@id":"ZwUserGetMenuIndex"}
+{"/rva":339680,"/size":16,"/vaddr":6442790624,"@id":"ZwGdiDdDDIAcquireKeyedMutex2"}
+{"/rva":333568,"/size":16,"/vaddr":6442784512,"@id":"ZwGdiIntersectClipRect"}
+{"/rva":347776,"/size":16,"/vaddr":6442798720,"@id":"ZwUserGetMenuIndex"}
 {"/rva":831944,"/size":0,"/vaddr":6443282888,"@id":"__imp_HeapSize"}
