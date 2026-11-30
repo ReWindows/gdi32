@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34528,"/size":416,"@id":"SetDIBitsToDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57520,"/size":192,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12800,"/size":320,"@id":"SetDIBitsToDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48268,"/size":20,"@id":"__imp_load_GdiDeleteSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54448,"/size":18,"@id":"__imp_load_MF_DeleteObjectHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55253,"/size":18,"@id":"__imp_load_SetWorldTransformImpl"}

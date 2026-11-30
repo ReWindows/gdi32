@@ -1,1 +1,11 @@
-{"/rva":10944,"/size":18,"/vaddr":6442461888,"@id":"__imp_load_GetKerningPairsW"}
+{"/rva":73664,"/size":0,"/vaddr":6442524608,"@id":"??_C@_1EO@NIPEFNNL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":112035,"/size":0,"/vaddr":6442562979,"@id":"D3DKMTCheckOcclusion"}
+{"/rva":46656,"/size":12,"/vaddr":6442497600,"@id":"EngFreeModule"}
+{"/rva":54112,"/size":0,"/vaddr":6442505056,"@id":"IsPolyBezierToImplPresent"}
+{"/rva":54112,"/size":0,"/vaddr":6442505056,"@id":"IsSetICMModeImplPresent"}
+{"/rva":44768,"/size":12,"/vaddr":6442495712,"@id":"NtGdiDdDeleteSurfaceObject"}
+{"/rva":45920,"/size":12,"/vaddr":6442496864,"@id":"NtGdiDdUnlockD3D"}
+{"/rva":67248,"/size":0,"/vaddr":6442518192,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
+{"/rva":156608,"/size":0,"/vaddr":6442607552,"@id":"__imp_RoundRect"}
+{"/rva":39180,"/size":20,"/vaddr":6442490124,"@id":"__imp_load_GetKerningPairsW"}
+{"/rva":51756,"/size":20,"/vaddr":6442502700,"@id":"__imp_load_GetLogColorSpaceA"}

@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24464,"/size":320,"@id":"CreateDIBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5776,"/size":24,"@id":"_guard_check_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21440,"/size":128,"@id":"CreateDIBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50688,"/size":12,"@id":"GetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53120,"/size":12,"@id":"SetAbortProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25344,"/size":80,"@id":"SetICMMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57712,"/size":22,"@id":"_guard_check_icall_nop"}

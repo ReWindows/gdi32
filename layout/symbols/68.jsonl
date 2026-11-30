@@ -1,6 +1,6 @@
-{"/rva":66848,"/size":0,"/vaddr":6442517792,"@id":"GetFontLanguageInfo"}
-{"/rva":6228,"/size":205,"/vaddr":6442457172,"@id":"IsCreateICWPresent"}
-{"/rva":13364,"/size":0,"/vaddr":6442464308,"@id":"IsSetPolyFillModePresent"}
-{"/rva":66848,"/size":0,"/vaddr":6442517792,"@id":"Polygon_Stub"}
-{"/rva":66848,"/size":0,"/vaddr":6442517792,"@id":"SetColorSpace_Stub"}
-{"/rva":39168,"/size":0,"/vaddr":6442490112,"@id":"SwapBuffers"}
+{"/rva":51488,"/size":12,"/vaddr":6442502432,"@id":"GetFontLanguageInfo"}
+{"/rva":34480,"/size":16,"/vaddr":6442485424,"@id":"NtGdiEngLineTo"}
+{"/rva":137798,"/size":0,"/vaddr":6442588742,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":37664,"/size":12,"/vaddr":6442488608,"@id":"SwapBuffers"}
+{"/rva":160248,"/size":0,"/vaddr":6442611192,"@id":"__imp_DwmHLsurfSetUpdatedId"}
+{"/rva":96544,"/size":0,"/vaddr":6442547488,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-2_NULL_THUNK_DATA_DLB"}
