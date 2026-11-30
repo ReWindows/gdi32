@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":640384,"/size":60,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640336,"/size":60,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40460,"/size":128,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619456,"/size":96,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329184,"/size":96,"@id":"CancelDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303684,"/size":156,"@id":"DeletePrinterHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347040,"/size":16,"@id":"NtGdiPATHOBJ_vGetBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347952,"/size":16,"@id":"NtHWCursorUpdatePointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336176,"/size":16,"@id":"NtUserShowScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304368,"/size":32,"@id":"ScriptString_pcOutChars"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619312,"/size":96,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329248,"/size":96,"@id":"CancelDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303748,"/size":156,"@id":"DeletePrinterHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347104,"/size":16,"@id":"NtGdiPATHOBJ_vGetBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348016,"/size":16,"@id":"NtHWCursorUpdatePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336240,"/size":16,"@id":"NtUserShowScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304432,"/size":32,"@id":"ScriptString_pcOutChars"}

@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118352,"/size":976,"@id":"GdiProcessSetup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528456,"/size":588,"@id":"MF16_ExtTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45484,"/size":212,"@id":"MF_ExtSelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347600,"/size":16,"@id":"NtGdiSetRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339488,"/size":16,"@id":"NtUserDdeInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348992,"/size":16,"@id":"NtUserDisableProcessWindowFiltering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351424,"/size":16,"@id":"NtUserQueryInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347664,"/size":16,"@id":"NtGdiSetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339552,"/size":16,"@id":"NtUserDdeInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349056,"/size":16,"@id":"NtUserDisableProcessWindowFiltering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351488,"/size":16,"@id":"NtUserQueryInputContext"}

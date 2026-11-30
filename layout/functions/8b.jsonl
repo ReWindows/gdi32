@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":760484,"/size":208,"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760692,"/size":208,"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184560,"/size":1456,"@id":"?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159744,"/size":227,"@id":"?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105712,"/size":368,"@id":"?UspAcquireTempAlloc@@YAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823412,"/size":212,"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817472,"/size":36,"@id":"?isValidTableAndNoWrap@@YA_NPEBE_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823360,"/size":212,"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817420,"/size":36,"@id":"?isValidTableAndNoWrap@@YA_NPEBE_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472096,"/size":48,"@id":"DdBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337792,"/size":16,"@id":"DdEntry16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337856,"/size":16,"@id":"DdEntry16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548944,"/size":12,"@id":"GdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349168,"/size":16,"@id":"NtUserDrawCaptionTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349232,"/size":16,"@id":"NtUserDrawCaptionTemp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78288,"/size":128,"@id":"SetMetaFileBitsEx"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":80464,"/size":353,"@id":"?LoadHebrewShapingTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_HEBREW_SHAPE_Structtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267360,"/size":332,"@id":"?MergeCharClass@@YAFFPEAF@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196032,"/size":16,"@id":"?isValid@otlTable@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289816,"/size":120,"@id":"ConvertOpenAllocationInfoToV2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296112,"/size":64,"@id":"GdiConvertAndCheckDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289880,"/size":120,"@id":"ConvertOpenAllocationInfoToV2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296176,"/size":64,"@id":"GdiConvertAndCheckDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273280,"/size":224,"@id":"GdiReleaseDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547968,"/size":48,"@id":"GetPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352784,"/size":16,"@id":"NtUserTestForInteractiveUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352848,"/size":16,"@id":"NtUserTestForInteractiveUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102464,"/size":48,"@id":"cwcCutOffStrLen"}
