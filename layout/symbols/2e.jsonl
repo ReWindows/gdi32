@@ -1,7 +1,7 @@
 {"/rva":48688,"/size":64,"/vaddr":6442499632,"@id":"AddFontResourceAStub"}
 {"/rva":35088,"/size":6,"/vaddr":6442486032,"@id":"DeviceCapabilitiesExA"}
-{"/rva":24632,"/size":0,"/vaddr":6442475576,"@id":"IsPolylinePresent"}
-{"/rva":24552,"/size":0,"/vaddr":6442475496,"@id":"IsSetPixelPresent"}
+{"/rva":24552,"/size":0,"/vaddr":6442475496,"@id":"IsPolylinePresent"}
+{"/rva":24632,"/size":0,"/vaddr":6442475576,"@id":"IsSetPixelPresent"}
 {"/rva":18416,"/size":80,"/vaddr":6442469360,"@id":"LineTo"}
 {"/rva":53824,"/size":96,"/vaddr":6442504768,"@id":"PolylineStub"}
 {"/rva":4336,"/size":0,"/vaddr":6442455280,"@id":"SetROP2"}

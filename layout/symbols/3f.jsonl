@@ -1,5 +1,5 @@
 {"/rva":31264,"/size":0,"/vaddr":6442482208,"@id":"GetOPMInformation"}
-{"/rva":26008,"/size":0,"/vaddr":6442476952,"@id":"IsGetTextExtentPoint32WPresent"}
+{"/rva":25928,"/size":0,"/vaddr":6442476872,"@id":"IsGetTextExtentPoint32WPresent"}
 {"/rva":28544,"/size":16,"/vaddr":6442479488,"@id":"NtGdiDdDDICheckOcclusion"}
 {"/rva":29232,"/size":16,"/vaddr":6442480176,"@id":"NtGdiDdDDIGetDeviceState"}
 {"/rva":29360,"/size":16,"/vaddr":6442480304,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
