@@ -1,5 +1,5 @@
 {"/rva":34160,"/size":0,"/vaddr":6442485104,"@id":"DdEntry38"}
-{"/rva":24632,"/size":0,"/vaddr":6442475576,"@id":"IsCreateCompatibleBitmapPresent"}
+{"/rva":24552,"/size":0,"/vaddr":6442475496,"@id":"IsCreateCompatibleBitmapPresent"}
 {"/rva":145000,"/size":0,"/vaddr":6442595944,"@id":"__imp_NtGdiDdCanCreateSurface"}
 {"/rva":146776,"/size":0,"/vaddr":6442597720,"@id":"__imp_NtGdiGetBitmapDpiScaleValue"}
 {"/rva":146872,"/size":0,"/vaddr":6442597816,"@id":"__imp_NtGdiGetCharWidthInfo"}

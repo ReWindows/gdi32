@@ -1,5 +1,5 @@
 {"/rva":20880,"/size":64,"/vaddr":6442471824,"@id":"FillPath"}
-{"/rva":26008,"/size":0,"/vaddr":6442476952,"@id":"IsGetTextExtentExPointIPresent"}
+{"/rva":25928,"/size":0,"/vaddr":6442476872,"@id":"IsGetTextExtentExPointIPresent"}
 {"/rva":28720,"/size":16,"/vaddr":6442479664,"@id":"NtGdiDdDDICreateHwQueue"}
 {"/rva":29408,"/size":16,"/vaddr":6442480352,"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData"}
 {"/rva":15632,"/size":32,"/vaddr":6442466576,"@id":"SelectClipRgn"}

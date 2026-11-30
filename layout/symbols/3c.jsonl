@@ -1,5 +1,5 @@
 {"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsCreateScalableFontResourceWImplPresent"}
-{"/rva":26008,"/size":78,"/vaddr":6442476952,"@id":"IsGetTextExtentPointWPresent"}
+{"/rva":25928,"/size":80,"/vaddr":6442476872,"@id":"IsGetTextExtentPointWPresent"}
 {"/rva":37040,"/size":6,"/vaddr":6442487984,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
 {"/rva":144576,"/size":0,"/vaddr":6442595520,"@id":"__imp_AddFontResourceExA"}
 {"/rva":58552,"/size":0,"/vaddr":6442509496,"@id":"__imp_NtGdiDdDDIGetMultiPlaneOverlayCaps"}

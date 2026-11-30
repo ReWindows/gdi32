@@ -3,7 +3,7 @@
 {"/rva":25408,"/size":6,"/vaddr":6442476352,"@id":"EnumFontsW"}
 {"/rva":40976,"/size":6,"/vaddr":6442491920,"@id":"GetDeviceGammaRamp"}
 {"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsGetFontDataImplPresent"}
-{"/rva":26008,"/size":0,"/vaddr":6442476952,"@id":"IsGetTextAlignPresent"}
+{"/rva":25928,"/size":0,"/vaddr":6442476872,"@id":"IsGetTextAlignPresent"}
 {"/rva":34160,"/size":6,"/vaddr":6442485104,"@id":"NtGdiDdGetScanLine"}
 {"/rva":36464,"/size":6,"/vaddr":6442487408,"@id":"NtGdiEngStretchBlt"}
 {"/rva":39286,"/size":26,"/vaddr":6442490230,"@id":"__imp_load_GdiIsMetaPrintDC"}

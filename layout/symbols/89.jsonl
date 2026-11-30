@@ -1,5 +1,5 @@
 {"/rva":28560,"/size":0,"/vaddr":6442479504,"@id":"D3DKMTCheckSharedResourceAccess"}
-{"/rva":25928,"/size":0,"/vaddr":6442476872,"@id":"IsGetTextFaceAPresent"}
+{"/rva":26008,"/size":0,"/vaddr":6442476952,"@id":"IsGetTextFaceAPresent"}
 {"/rva":30032,"/size":16,"/vaddr":6442480976,"@id":"NtGdiDdDDIPollDisplayChildren"}
 {"/rva":30512,"/size":16,"/vaddr":6442481456,"@id":"NtGdiDdDDISetFSEBlock"}
 {"/rva":43312,"/size":6,"/vaddr":6442494256,"@id":"ScaleValues"}
