@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56960,"/size":64,"@id":"CloseMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34592,"/size":133,"@id":"CreateDPIScaledDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41696,"/size":12,"@id":"GetCharABCWidthsI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41728,"/size":12,"@id":"GetCharWidth32W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64332,"/size":992,"@id":"MicrosoftTelemetryAssertTriggeredWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43328,"/size":12,"@id":"OffsetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41676,"/size":20,"@id":"__imp_load_GetCharABCWidthsI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40224,"/size":240,"@id":"CloseMetaFile"}

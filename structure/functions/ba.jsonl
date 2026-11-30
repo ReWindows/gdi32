@@ -1,7 +1,4 @@
-{"@id":"DdQueryDisplaySettingsUniqueness","symbol_ids":["DdQueryDisplaySettingsUniqueness","GdiEntry13"]}
-{"@id":"DeleteRegion","symbol_ids":["DeleteRegion"]}
-{"@id":"IsCreateFontIndirectAPresent","symbol_ids":["IsCreateFontIndirectAPresent","IsEnumFontFamiliesAPresent","IsEnumFontFamiliesExAPresent","IsGetTextFaceAPresent","IsTranslateCharsetInfoPresent"]}
-{"@id":"__imp_load_CreatePolyPolygonRgn","symbol_ids":["__imp_load_CreatePolyPolygonRgn"]}
-{"@id":"__imp_load_EnumFontsA","symbol_ids":["__imp_load_EnumFontsA"]}
+{"@id":"IsCreateFontIndirectAPresent","symbol_ids":["IsCreateFontIndirectAPresent","IsCreateFontIndirectWPresent","IsEnumFontFamiliesAPresent","IsEnumFontFamiliesExAPresent","IsEnumFontFamiliesExWPresent","IsGetFontDataPresent","IsGetFontFileDataPresent","IsGetFontFileInfoPresent","IsGetFontRealizationInfoPresent","IsGetTextFaceAPresent","IsGetTextMetricsWPresent","IsTranslateCharsetInfoPresent"]}
+{"@id":"__imp_load_CreateRoundRectRgn","symbol_ids":["__imp_load_CreateRoundRectRgn"]}
 {"@id":"__imp_load_GetObjectType","symbol_ids":["__imp_load_GetObjectType"]}
 {"@id":"__imp_load_PatBlt","symbol_ids":["__imp_load_PatBlt"]}

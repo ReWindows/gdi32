@@ -1,11 +1,5 @@
-{"/rva":118912,"/size":0,"/vaddr":6442569856,"@id":"D3DKMTDispMgrTargetOperation"}
-{"/rva":129330,"/size":0,"/vaddr":6442580274,"@id":"D3DKMTVailDisconnect"}
-{"/rva":44876,"/size":0,"/vaddr":6442495820,"@id":"IsCreateScalableFontResourceWImplPresent"}
-{"/rva":30500,"/size":84,"/vaddr":6442481444,"@id":"IsGetTextExtentPointWPresent"}
-{"/rva":25616,"/size":16,"/vaddr":6442476560,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
-{"/rva":165128,"/size":0,"/vaddr":6442616072,"@id":"__imp_AddFontResourceExA"}
-{"/rva":165800,"/size":0,"/vaddr":6442616744,"@id":"__imp_NtGdiDdUnlockD3D"}
-{"/rva":167656,"/size":0,"/vaddr":6442618600,"@id":"__imp_SetRelAbs"}
-{"/rva":167688,"/size":0,"/vaddr":6442618632,"@id":"__imp_SetWinMetaFileBits"}
-{"/rva":42668,"/size":20,"/vaddr":6442493612,"@id":"__imp_load_GetMiterLimit"}
-{"/rva":36332,"/size":20,"/vaddr":6442487276,"@id":"__imp_load_NtGdiDdQueryMoCompStatus"}
+{"/rva":73920,"/size":0,"/vaddr":6442524864,"@id":"??_C@_1BK@ONIHEFGK@?$AAS?$AAe?$AAt?$AAT?$AAe?$AAx?$AAt?$AAA?$AAl?$AAi?$AAg?$AAn@"}
+{"/rva":28336,"/size":240,"/vaddr":6442479280,"@id":"CreateFontIndirectA_Forwarder"}
+{"/rva":59600,"/size":0,"/vaddr":6442510544,"@id":"IsGetTextExtentPointWPresent"}
+{"/rva":62548,"/size":0,"/vaddr":6442513492,"@id":"__tailMerge_ext_ms_win_gdi_render_l1_1_0_dll"}
+{"/rva":63170,"/size":0,"/vaddr":6442514114,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
