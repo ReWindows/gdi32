@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50064,"/size":96,"@id":"DPtoLP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35104,"/size":6,"@id":"DwmCreatedBitmapRemotingOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43328,"/size":6,"@id":"ScaleWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32166,"/size":26,"@id":"__imp_load_CombineTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36198,"/size":26,"@id":"__imp_load_EngMultiByteToWideChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33670,"/size":26,"@id":"__imp_load_NtGdiDdFlip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44518,"/size":26,"@id":"__imp_load_cGetTTFFromFOT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50096,"/size":96,"@id":"DPtoLP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35152,"/size":6,"@id":"DwmCreatedBitmapRemotingOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43376,"/size":6,"@id":"ScaleWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32214,"/size":26,"@id":"__imp_load_CombineTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36246,"/size":26,"@id":"__imp_load_EngMultiByteToWideChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33718,"/size":26,"@id":"__imp_load_NtGdiDdFlip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44566,"/size":26,"@id":"__imp_load_cGetTTFFromFOT"}

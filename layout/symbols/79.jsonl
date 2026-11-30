@@ -1,11 +1,11 @@
-{"/rva":34080,"/size":0,"/vaddr":6442485024,"@id":"DdEntry37"}
-{"/rva":35328,"/size":0,"/vaddr":6442486272,"@id":"EngBitBlt"}
-{"/rva":44584,"/size":0,"/vaddr":6442495528,"@id":"IsGdiTrackHCreatePresent"}
-{"/rva":54080,"/size":80,"/vaddr":6442505024,"@id":"ResetDCW"}
+{"/rva":34128,"/size":0,"/vaddr":6442485072,"@id":"DdEntry37"}
+{"/rva":35376,"/size":0,"/vaddr":6442486320,"@id":"EngBitBlt"}
+{"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"IsGdiTrackHCreatePresent"}
+{"/rva":54112,"/size":80,"/vaddr":6442505056,"@id":"ResetDCW"}
 {"/rva":148200,"/size":0,"/vaddr":6442599144,"@id":"__imp_EnumMetaFile"}
 {"/rva":146656,"/size":0,"/vaddr":6442597600,"@id":"__imp_GdiResetDCEMF"}
 {"/rva":143992,"/size":0,"/vaddr":6442594936,"@id":"__imp_GetCharWidthW"}
 {"/rva":59168,"/size":0,"/vaddr":6442510112,"@id":"__imp_NtGdiDdDDISetFSEBlock"}
 {"/rva":59280,"/size":0,"/vaddr":6442510224,"@id":"__imp_NtGdiDdDDIShareObjects"}
 {"/rva":147664,"/size":0,"/vaddr":6442598608,"@id":"__imp_SetMapperFlags"}
-{"/rva":40326,"/size":26,"/vaddr":6442491270,"@id":"__imp_load_GetBoundsRect"}
+{"/rva":40374,"/size":26,"/vaddr":6442491318,"@id":"__imp_load_GetBoundsRect"}

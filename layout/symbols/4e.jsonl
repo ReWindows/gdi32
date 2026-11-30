@@ -1,7 +1,7 @@
-{"/rva":29936,"/size":0,"/vaddr":6442480880,"@id":"D3DKMTOutputDuplPresent"}
-{"/rva":27776,"/size":6,"/vaddr":6442478720,"@id":"DwmHLsurfSetUpdatedId"}
-{"/rva":19120,"/size":80,"/vaddr":6442470064,"@id":"GetPixelStub"}
-{"/rva":14480,"/size":32,"/vaddr":6442465424,"@id":"IntersectClipRect"}
+{"/rva":29984,"/size":0,"/vaddr":6442480928,"@id":"D3DKMTOutputDuplPresent"}
+{"/rva":27824,"/size":6,"/vaddr":6442478768,"@id":"DwmHLsurfSetUpdatedId"}
+{"/rva":19168,"/size":80,"/vaddr":6442470112,"@id":"GetPixelStub"}
+{"/rva":14528,"/size":32,"/vaddr":6442465472,"@id":"IntersectClipRect"}
 {"/rva":136680,"/size":0,"/vaddr":6442587624,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_2_dll"}
 {"/rva":146080,"/size":0,"/vaddr":6442597024,"@id":"__imp_GdiConsoleTextOut"}
 {"/rva":146352,"/size":0,"/vaddr":6442597296,"@id":"__imp_GdiEntry9"}

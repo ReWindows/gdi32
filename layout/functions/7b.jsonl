@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":16,"@id":"D3DKMTEnumAdapters2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37792,"/size":6,"@id":"GdiConvertMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38528,"/size":6,"@id":"GdiEntry6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41664,"/size":6,"@id":"GetNumberOfPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35366,"/size":26,"@id":"__imp_load_EngComputeGlyphSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23958,"/size":26,"@id":"__imp_load_GetBkMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29056,"/size":16,"@id":"D3DKMTEnumAdapters2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37840,"/size":6,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38576,"/size":6,"@id":"GdiEntry6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41712,"/size":6,"@id":"GetNumberOfPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35414,"/size":26,"@id":"__imp_load_EngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24006,"/size":26,"@id":"__imp_load_GetBkMode"}

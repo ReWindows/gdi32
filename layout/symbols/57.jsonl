@@ -1,7 +1,7 @@
-{"/rva":30608,"/size":0,"/vaddr":6442481552,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
-{"/rva":31024,"/size":0,"/vaddr":6442481968,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}
-{"/rva":37632,"/size":6,"/vaddr":6442488576,"@id":"GdiConvertBitmapV5"}
-{"/rva":24272,"/size":6,"/vaddr":6442475216,"@id":"PlgBlt"}
+{"/rva":30656,"/size":0,"/vaddr":6442481600,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
+{"/rva":31072,"/size":0,"/vaddr":6442482016,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}
+{"/rva":37680,"/size":6,"/vaddr":6442488624,"@id":"GdiConvertBitmapV5"}
+{"/rva":24320,"/size":6,"/vaddr":6442475264,"@id":"PlgBlt"}
 {"/rva":146016,"/size":0,"/vaddr":6442596960,"@id":"__imp_FloodFill"}
-{"/rva":21392,"/size":128,"/vaddr":6442472336,"@id":"vSetPldc"}
-{"/rva":74120,"/size":0,"/vaddr":6442525064,"@id":"ext-ms-win-gdi-metafile-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":21440,"/size":128,"/vaddr":6442472384,"@id":"vSetPldc"}
+{"/rva":74088,"/size":0,"/vaddr":6442525032,"@id":"ext-ms-win-gdi-metafile-l1-1-1_NULL_THUNK_DATA_DLN"}

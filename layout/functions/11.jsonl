@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36864,"/size":6,"@id":"EudcUnloadLinkW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37280,"/size":6,"@id":"FloodFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43110,"/size":26,"@id":"__imp_load_NtGdiSTROBJ_bGetAdvanceWidths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44926,"/size":12,"@id":"__imp_load_PolyDrawImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36912,"/size":6,"@id":"EudcUnloadLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37328,"/size":6,"@id":"FloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43158,"/size":26,"@id":"__imp_load_NtGdiSTROBJ_bGetAdvanceWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44974,"/size":12,"@id":"__imp_load_PolyDrawImpl"}

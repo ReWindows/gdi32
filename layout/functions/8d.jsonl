@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29232,"/size":16,"@id":"D3DKMTGetMultiPlaneOverlayCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39206,"/size":26,"@id":"__imp_load_GdiIsMetaFileDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25622,"/size":26,"@id":"__imp_load_GetOutlineTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29280,"/size":16,"@id":"D3DKMTGetMultiPlaneOverlayCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39254,"/size":26,"@id":"__imp_load_GdiIsMetaFileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25670,"/size":26,"@id":"__imp_load_GetOutlineTextMetricsW"}

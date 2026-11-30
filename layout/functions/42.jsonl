@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34624,"/size":6,"@id":"DdEntry52"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21136,"/size":32,"@id":"GdiSetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31136,"/size":16,"@id":"GetCOPPCompatibleOPMInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26696,"/size":80,"@id":"IsCloseEnhMetaFilePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43968,"/size":6,"@id":"SetSystemPaletteUse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20896,"/size":64,"@id":"StartPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34672,"/size":6,"@id":"DdEntry52"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21184,"/size":32,"@id":"GdiSetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31184,"/size":16,"@id":"GetCOPPCompatibleOPMInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26744,"/size":80,"@id":"IsCloseEnhMetaFilePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44016,"/size":6,"@id":"SetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20944,"/size":64,"@id":"StartPage"}

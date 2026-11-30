@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30832,"/size":16,"@id":"D3DKMTSubmitSignalSyncObjectsToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39680,"/size":6,"@id":"GdiProcessSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37030,"/size":26,"@id":"__imp_load_NtGdiFONTOBJ_pfdg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30880,"/size":16,"@id":"D3DKMTSubmitSignalSyncObjectsToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39728,"/size":6,"@id":"GdiProcessSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37078,"/size":26,"@id":"__imp_load_NtGdiFONTOBJ_pfdg"}

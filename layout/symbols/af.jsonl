@@ -1,11 +1,11 @@
-{"/rva":39136,"/size":6,"/vaddr":6442490080,"@id":"GdiGetVariationStoreDelta"}
-{"/rva":15152,"/size":144,"/vaddr":6442466096,"@id":"GetDIBitsStub"}
-{"/rva":19856,"/size":0,"/vaddr":6442470800,"@id":"GetGlyphOutlineW"}
-{"/rva":52160,"/size":64,"/vaddr":6442503104,"@id":"GetROP2Stub"}
+{"/rva":39184,"/size":6,"/vaddr":6442490128,"@id":"GdiGetVariationStoreDelta"}
+{"/rva":15200,"/size":144,"/vaddr":6442466144,"@id":"GetDIBitsStub"}
+{"/rva":19904,"/size":0,"/vaddr":6442470848,"@id":"GetGlyphOutlineW"}
+{"/rva":52192,"/size":64,"/vaddr":6442503136,"@id":"GetROP2Stub"}
 {"/rva":59632,"/size":0,"/vaddr":6442510576,"@id":"__imp_GdiDllInitializeWrapper"}
 {"/rva":59680,"/size":0,"/vaddr":6442510624,"@id":"__imp_IcmDeleteLocalDC"}
 {"/rva":58104,"/size":0,"/vaddr":6442509048,"@id":"__imp_NtGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":145944,"/size":0,"/vaddr":6442596888,"@id":"__imp_NtGdiFONTOBJ_cGetGlyphs"}
 {"/rva":148048,"/size":0,"/vaddr":6442598992,"@id":"__imp_RemoveFontResourceWImpl"}
 {"/rva":148160,"/size":0,"/vaddr":6442599104,"@id":"__imp_StretchDIBitsImpl"}
-{"/rva":41542,"/size":26,"/vaddr":6442492486,"@id":"__imp_load_GetMetaRgn"}
+{"/rva":41590,"/size":26,"/vaddr":6442492534,"@id":"__imp_load_GetMetaRgn"}

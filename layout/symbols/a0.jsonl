@@ -1,8 +1,8 @@
-{"/rva":32416,"/size":6,"/vaddr":6442483360,"@id":"CreateColorSpaceA"}
-{"/rva":33504,"/size":0,"/vaddr":6442484448,"@id":"DdEntry20"}
-{"/rva":36064,"/size":0,"/vaddr":6442487008,"@id":"EngLineTo"}
-{"/rva":39648,"/size":6,"/vaddr":6442490592,"@id":"GdiPrinterThunk"}
-{"/rva":43872,"/size":6,"/vaddr":6442494816,"@id":"SetMapperFlags"}
+{"/rva":32464,"/size":6,"/vaddr":6442483408,"@id":"CreateColorSpaceA"}
+{"/rva":33552,"/size":0,"/vaddr":6442484496,"@id":"DdEntry20"}
+{"/rva":36112,"/size":0,"/vaddr":6442487056,"@id":"EngLineTo"}
+{"/rva":39696,"/size":6,"/vaddr":6442490640,"@id":"GdiPrinterThunk"}
+{"/rva":43920,"/size":6,"/vaddr":6442494864,"@id":"SetMapperFlags"}
 {"/rva":143456,"/size":0,"/vaddr":6442594400,"@id":"__imp_GetPaletteEntries"}
 {"/rva":147264,"/size":0,"/vaddr":6442598208,"@id":"__imp_IsValidEnhMetaRecordOffExt"}
 {"/rva":144640,"/size":0,"/vaddr":6442595584,"@id":"__imp_NtGdiBRUSHOBJ_pvGetRbrush"}

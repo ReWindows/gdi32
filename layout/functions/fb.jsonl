@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36800,"/size":6,"@id":"EnumICMProfilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40128,"/size":6,"@id":"GdiTrackHDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40256,"/size":6,"@id":"GetBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31494,"/size":26,"@id":"__imp_load_AddFontResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40742,"/size":26,"@id":"__imp_load_GetCharacterPlacementW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42214,"/size":26,"@id":"__imp_load_IsValidEnhMetaRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44902,"/size":12,"@id":"__imp_load_MoveToExImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42438,"/size":26,"@id":"__imp_load_OffsetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36848,"/size":6,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40176,"/size":6,"@id":"GdiTrackHDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40304,"/size":6,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31542,"/size":26,"@id":"__imp_load_AddFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40790,"/size":26,"@id":"__imp_load_GetCharacterPlacementW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42262,"/size":26,"@id":"__imp_load_IsValidEnhMetaRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44950,"/size":12,"@id":"__imp_load_MoveToExImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42486,"/size":26,"@id":"__imp_load_OffsetClipRgn"}

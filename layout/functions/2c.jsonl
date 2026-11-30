@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19760,"/size":96,"@id":"GetPaletteEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41984,"/size":6,"@id":"GetSystemPaletteUse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52976,"/size":80,"@id":"GetTextFaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13824,"/size":96,"@id":"SetViewportOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44448,"/size":6,"@id":"XLATEOBJ_piVector"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24938,"/size":12,"@id":"__imp_load_CreateDIBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40582,"/size":26,"@id":"__imp_load_GetCharWidthFloatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19808,"/size":96,"@id":"GetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42032,"/size":6,"@id":"GetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53008,"/size":80,"@id":"GetTextFaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13872,"/size":96,"@id":"SetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44496,"/size":6,"@id":"XLATEOBJ_piVector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24986,"/size":12,"@id":"__imp_load_CreateDIBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40630,"/size":26,"@id":"__imp_load_GetCharWidthFloatA"}

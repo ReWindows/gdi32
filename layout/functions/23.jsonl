@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30144,"/size":16,"@id":"D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41888,"/size":6,"@id":"GetStretchBltMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45888,"/size":80,"@id":"__guard_ss_verify_failure_default"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30192,"/size":16,"@id":"D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41936,"/size":6,"@id":"GetStretchBltMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45936,"/size":80,"@id":"__guard_ss_verify_failure_default"}

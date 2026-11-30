@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32096,"/size":6,"@id":"ClearBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28448,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45286,"/size":12,"@id":"__imp_load_EnumEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43398,"/size":26,"@id":"__imp_load_SetAbortProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24438,"/size":26,"@id":"__imp_load_SetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32144,"/size":6,"@id":"ClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45334,"/size":12,"@id":"__imp_load_EnumEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43446,"/size":26,"@id":"__imp_load_SetAbortProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24486,"/size":26,"@id":"__imp_load_SetPixelFormat"}

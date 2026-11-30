@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30512,"/size":16,"@id":"D3DKMTSetMemoryBudgetTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35808,"/size":6,"@id":"EngEraseSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53136,"/size":160,"@id":"Pie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35238,"/size":26,"@id":"__imp_load_NtGdiEngAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30560,"/size":16,"@id":"D3DKMTSetMemoryBudgetTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35856,"/size":6,"@id":"EngEraseSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53168,"/size":160,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35286,"/size":26,"@id":"__imp_load_NtGdiEngAlphaBlend"}

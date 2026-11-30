@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28896,"/size":16,"@id":"D3DKMTDestroyHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21520,"/size":64,"@id":"EndDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37958,"/size":26,"@id":"__imp_load_GdiDeleteLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39718,"/size":26,"@id":"__imp_load_GdiQueryTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41478,"/size":26,"@id":"__imp_load_GetMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28944,"/size":16,"@id":"D3DKMTDestroyHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21568,"/size":64,"@id":"EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38006,"/size":26,"@id":"__imp_load_GdiDeleteLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39766,"/size":26,"@id":"__imp_load_GdiQueryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41526,"/size":26,"@id":"__imp_load_GetMetaFileA"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29664,"/size":16,"@id":"D3DKMTOfferAllocations"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13248,"/size":96,"@id":"ExtSelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22768,"/size":6,"@id":"GetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45840,"/size":48,"@id":"__guard_ss_verify_failure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26598,"/size":26,"@id":"__imp_load_GetEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29712,"/size":16,"@id":"D3DKMTOfferAllocations"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13296,"/size":96,"@id":"ExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22816,"/size":6,"@id":"GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45888,"/size":48,"@id":"__guard_ss_verify_failure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26646,"/size":26,"@id":"__imp_load_GetEnhMetaFileW"}
