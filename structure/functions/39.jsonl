@@ -1,0 +1,4 @@
+{"@id":"DDCCIGetCapabilitiesStringLength","symbol_ids":["DDCCIGetCapabilitiesStringLength","NtGdiDDCCIGetCapabilitiesStringLength"]}
+{"@id":"GdiAddInitialFonts","symbol_ids":["GdiAddInitialFonts"]}
+{"@id":"GetMetaFileW","symbol_ids":["GetMetaFileW"]}
+{"@id":"__imp_load_EngQueryLocalTime","symbol_ids":["__imp_load_EngQueryLocalTime"]}

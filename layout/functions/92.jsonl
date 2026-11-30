@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16976,"/size":272,"@id":"GetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35168,"/size":12,"@id":"DdEntry1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28240,"/size":12,"@id":"GetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61056,"/size":80,"@id":"InvertRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38412,"/size":20,"@id":"__imp_load_GdiConvertEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42764,"/size":20,"@id":"__imp_load_MirrorRgn"}

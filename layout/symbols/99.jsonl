@@ -1,4 +1,7 @@
-{"/rva":57012,"/size":0,"/vaddr":6442507956,"@id":"IsGetClipBoxPresent"}
-{"/rva":60924,"/size":18,"/vaddr":6442511868,"@id":"__imp_load_CreateFontW"}
-{"/rva":58970,"/size":18,"/vaddr":6442509914,"@id":"__imp_load_GdiTransparentBlt"}
-{"/rva":94064,"/size":0,"/vaddr":6442545008,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":20000,"/size":0,"/vaddr":6442470944,"@id":"#ordinal1004"}
+{"/rva":71616,"/size":0,"/vaddr":6442522560,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
+{"/rva":33964,"/size":20,"/vaddr":6442484908,"@id":"__imp_load_AnyLinkedFonts"}
+{"/rva":31027,"/size":18,"/vaddr":6442481971,"@id":"__imp_load_CreateFontW"}
+{"/rva":28028,"/size":20,"/vaddr":6442478972,"@id":"__imp_load_GdiTransparentBlt"}
+{"/rva":66720,"/size":0,"/vaddr":6442517664,"@id":"__imp_vDeleteLOCALFONT"}
+{"/rva":95896,"/size":0,"/vaddr":6442546840,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLB"}
