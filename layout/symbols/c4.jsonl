@@ -1,3 +1,10 @@
-{"/rva":80704,"/size":0,"/vaddr":6442531648,"@id":"??_C@_1CC@PKHIHILD@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAD?$AAI?$AAB?$AAS?$AAe?$AAc?$AAt?$AAi?$AAo@"}
-{"/rva":80904,"/size":0,"/vaddr":6442531848,"@id":"??_C@_1CI@HIGHHIDI@?$AAO?$AAf?$AAf?$AAs?$AAe?$AAt?$AAV?$AAi?$AAe?$AAw?$AAp?$AAo?$AAr?$AAt?$AAO@"}
-{"/rva":9608,"/size":0,"/vaddr":6442460552,"@id":"IsGetTextCharsetInfoPresent"}
+{"/rva":31008,"/size":112,"/vaddr":6442481952,"@id":"CreateEnhMetaFileAStub"}
+{"/rva":115913,"/size":0,"/vaddr":6442566857,"@id":"D3DKMTDispMgrCreate"}
+{"/rva":126836,"/size":0,"/vaddr":6442577780,"@id":"D3DKMTSubmitSignalSyncObjectsToHwQueue"}
+{"/rva":42112,"/size":12,"/vaddr":6442493056,"@id":"DwmHLSurfSetSignalOnDirty"}
+{"/rva":50128,"/size":12,"/vaddr":6442501072,"@id":"GdiProcessSetup"}
+{"/rva":29808,"/size":112,"/vaddr":6442480752,"@id":"GetCharWidthAStub"}
+{"/rva":45136,"/size":12,"/vaddr":6442496080,"@id":"NtGdiDdGetAvailDriverMemory"}
+{"/rva":34544,"/size":16,"/vaddr":6442485488,"@id":"NtGdiEngDeleteClip"}
+{"/rva":163144,"/size":0,"/vaddr":6442614088,"@id":"__imp_GetMetaFileA"}
+{"/rva":153584,"/size":0,"/vaddr":6442604528,"@id":"fpClosePrinter"}

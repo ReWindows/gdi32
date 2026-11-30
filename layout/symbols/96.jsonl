@@ -1,4 +1,9 @@
-{"/rva":83576,"/size":0,"/vaddr":6442534520,"@id":"??_C@_1CG@IGAKMEBD@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAE?$AAn?$AAh?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi@"}
-{"/rva":58304,"/size":272,"/vaddr":6442509248,"@id":"BeginGdiRendering_Forwarder"}
-{"/rva":60016,"/size":0,"/vaddr":6442510960,"@id":"CombineRgn"}
-{"/rva":95856,"/size":0,"/vaddr":6442546800,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":11952,"/size":2400,"/vaddr":6442462896,"@id":"CombineRgn"}
+{"/rva":127438,"/size":0,"/vaddr":6442578382,"@id":"D3DKMTUpdateAllocationProperty"}
+{"/rva":34496,"/size":0,"/vaddr":6442485440,"@id":"EngCheckAbort"}
+{"/rva":34208,"/size":16,"/vaddr":6442485152,"@id":"NtGdiCreateOPMProtectedOutputs"}
+{"/rva":24480,"/size":80,"/vaddr":6442475424,"@id":"RectVisibleStub"}
+{"/rva":160792,"/size":0,"/vaddr":6442611736,"@id":"__imp_GetTextExtentExPointA"}
+{"/rva":163720,"/size":0,"/vaddr":6442614664,"@id":"__imp_MF_DeleteObjectHelper"}
+{"/rva":66768,"/size":0,"/vaddr":6442517712,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":50108,"/size":20,"/vaddr":6442501052,"@id":"__imp_load_GdiPrinterThunk"}

@@ -1,3 +1,6 @@
-{"@id":"BeginPath","symbol_ids":["BeginPath","BeginPath_Forwarder"]}
-{"@id":"SaveDC","symbol_ids":["SaveDC","SaveDC_Forwarder"]}
-{"@id":"SetMetaRgn","symbol_ids":["SetMetaRgn","SetMetaRgn_Forwarder"]}
+{"@id":"BeginPath","symbol_ids":["BeginPath"]}
+{"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers","symbol_ids":["NtGdiSetOPMSigningKeyAndSequenceNumbers","SetOPMSigningKeyAndSequenceNumbers"]}
+{"@id":"SaveDC","symbol_ids":["SaveDC"]}
+{"@id":"SetMetaRgn","symbol_ids":["SetMetaRgn"]}
+{"@id":"__imp_load_ColorCorrectPalette","symbol_ids":["__imp_load_ColorCorrectPalette"]}
+{"@id":"__imp_load_EndPathImpl","symbol_ids":["__imp_load_EndPathImpl"]}

@@ -1,5 +1,10 @@
-{"/rva":80192,"/size":0,"/vaddr":6442531136,"@id":"??_C@_1O@LFMJHFFK@?$AAP?$AAa?$AAt?$AAB?$AAl?$AAt@"}
-{"/rva":66848,"/size":0,"/vaddr":6442517792,"@id":"Arc_Stub"}
-{"/rva":49728,"/size":272,"/vaddr":6442500672,"@id":"GetTextFaceW_Forwarder"}
-{"/rva":14136,"/size":0,"/vaddr":6442465080,"@id":"IsStartDocWPresent"}
-{"/rva":64432,"/size":256,"/vaddr":6442515376,"@id":"SetMetaRgn_Forwarder"}
+{"/rva":43440,"/size":12,"/vaddr":6442494384,"@id":"Chord"}
+{"/rva":6016,"/size":112,"/vaddr":6442456960,"@id":"CloseEnhMetaFileStub"}
+{"/rva":117053,"/size":0,"/vaddr":6442567997,"@id":"D3DKMTFreeGpuVirtualAddress"}
+{"/rva":54256,"/size":0,"/vaddr":6442505200,"@id":"IsExtTextOutWImplPresent"}
+{"/rva":161360,"/size":0,"/vaddr":6442612304,"@id":"__imp_NtGdiDdCanCreateD3DBuffer"}
+{"/rva":161472,"/size":0,"/vaddr":6442612416,"@id":"__imp_NtGdiDdFlip"}
+{"/rva":48156,"/size":20,"/vaddr":6442499100,"@id":"__imp_load_GdiCreateLocalEnhMetaFile"}
+{"/rva":51676,"/size":20,"/vaddr":6442502620,"@id":"__imp_load_GetFontResourceInfoW"}
+{"/rva":52860,"/size":20,"/vaddr":6442503804,"@id":"__imp_load_PolyPolyline"}
+{"/rva":153384,"/size":0,"/vaddr":6442604328,"@id":"g_wil_details_pfnFeatureLoggingHook"}

@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34944,"/size":336,"@id":"SetDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":184,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9616,"/size":240,"@id":"SetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43644,"/size":20,"@id":"__imp_load_CopyEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52796,"/size":20,"@id":"__imp_load_PlayMetaFileRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54044,"/size":20,"@id":"__imp_load_UpdateICMRegKeyW"}

@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19424,"/size":272,"@id":"GetObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8792,"/size":18,"@id":"__imp_load_ChoosePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34848,"/size":16,"@id":"FONTOBJ_pQueryGlyphAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50640,"/size":12,"@id":"GditGetCallerTLStorage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51440,"/size":12,"@id":"GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19328,"/size":128,"@id":"GetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36757,"/size":27,"@id":"__imp_load_ChoosePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47164,"/size":20,"@id":"__imp_load_EngWideCharToMultiByte"}
