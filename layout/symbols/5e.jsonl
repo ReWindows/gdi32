@@ -1,7 +1,5 @@
-{"/rva":37280,"/size":12,"/vaddr":6442488224,"@id":"EngCreateDeviceBitmap"}
-{"/rva":58240,"/size":0,"/vaddr":6442509184,"@id":"EnumEnhMetaFile"}
-{"/rva":165192,"/size":0,"/vaddr":6442616136,"@id":"__imp_Chord"}
-{"/rva":166088,"/size":0,"/vaddr":6442617032,"@id":"__imp_EnumFontsA"}
-{"/rva":33766,"/size":0,"/vaddr":6442484710,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
-{"/rva":33062,"/size":0,"/vaddr":6442484006,"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"}
-{"/rva":153904,"/size":0,"/vaddr":6442604848,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
+{"/rva":71768,"/size":0,"/vaddr":6442522712,"@id":"??_C@_1BG@NBLBBPKG@?$AAG?$AAe?$AAt?$AAM?$AAa?$AAp?$AAM?$AAo?$AAd?$AAe@"}
+{"/rva":72928,"/size":0,"/vaddr":6442523872,"@id":"??_C@_1BM@FNEBHIFF@?$AAS?$AAe?$AAt?$AAB?$AAr?$AAu?$AAs?$AAh?$AAO?$AAr?$AAg?$AAE?$AAx@"}
+{"/rva":75080,"/size":0,"/vaddr":6442526024,"@id":"??_C@_1CG@DCDLGLAC@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAB@"}
+{"/rva":57988,"/size":0,"/vaddr":6442508932,"@id":"IsSetDIBitsToDevicePresent"}
+{"/rva":63939,"/size":18,"/vaddr":6442514883,"@id":"__imp_load_GetRegionData"}

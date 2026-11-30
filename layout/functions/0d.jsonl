@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24992,"/size":16,"@id":"CreateBitmapFromDxSurface2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35168,"/size":12,"@id":"CreateSessionMappedDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22080,"/size":80,"@id":"D3DKMTSetVidPnSourceOwner1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40620,"/size":20,"@id":"__imp_load_GdiPlayPrivatePageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44844,"/size":20,"@id":"__imp_load_bMakePathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46784,"/size":320,"@id":"CreateBitmapFromDxSurface2"}
