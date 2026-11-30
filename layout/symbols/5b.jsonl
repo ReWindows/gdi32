@@ -1,16 +1,16 @@
-{"/rva":1356944,"/size":0,"/vaddr":6443807888,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
-{"/rva":472000,"/size":48,"/vaddr":6442922944,"@id":"DvpGetVideoPortConnectInfo"}
-{"/rva":327744,"/size":1296,"/vaddr":6442778688,"@id":"ExtEscape"}
-{"/rva":492512,"/size":212,"/vaddr":6442943456,"@id":"IcmCreateColorSpaceByName"}
-{"/rva":340816,"/size":0,"/vaddr":6442791760,"@id":"NtGdiDdDDIEvict"}
-{"/rva":342608,"/size":0,"/vaddr":6442793552,"@id":"NtGdiDdDestroyMoComp"}
-{"/rva":345536,"/size":0,"/vaddr":6442796480,"@id":"NtGdiRemoveFontResourceW"}
-{"/rva":336112,"/size":0,"/vaddr":6442787056,"@id":"NtUserOpenWindowStation"}
-{"/rva":350832,"/size":0,"/vaddr":6442801776,"@id":"NtUserSetSystemTimer"}
-{"/procedure_size":444,"/rva":169012,"/size":444,"/vaddr":6442619956,"@id":"ShapingDrawGlyphs"}
-{"/procedure_size":128,"/rva":173020,"/size":128,"/vaddr":6442623964,"@id":"ShapingGetCombiningOptions"}
-{"/procedure_size":290,"/rva":11232,"/size":290,"/vaddr":6442462176,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned short>"}
-{"/rva":340192,"/size":16,"/vaddr":6442791136,"@id":"ZwGdiDdDDIAcquireKeyedMutex2"}
-{"/rva":334080,"/size":16,"/vaddr":6442785024,"@id":"ZwGdiIntersectClipRect"}
-{"/rva":348288,"/size":16,"/vaddr":6442799232,"@id":"ZwUserGetMenuIndex"}
-{"/rva":836016,"/size":0,"/vaddr":6443286960,"@id":"__imp_HeapSize"}
+{"/rva":1352688,"/size":0,"/vaddr":6443803632,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
+{"/rva":469360,"/size":48,"/vaddr":6442920304,"@id":"DvpGetVideoPortConnectInfo"}
+{"/rva":325296,"/size":1296,"/vaddr":6442776240,"@id":"ExtEscape"}
+{"/rva":489872,"/size":212,"/vaddr":6442940816,"@id":"IcmCreateColorSpaceByName"}
+{"/rva":338368,"/size":0,"/vaddr":6442789312,"@id":"NtGdiDdDDIEvict"}
+{"/rva":340160,"/size":0,"/vaddr":6442791104,"@id":"NtGdiDdDestroyMoComp"}
+{"/rva":343088,"/size":0,"/vaddr":6442794032,"@id":"NtGdiRemoveFontResourceW"}
+{"/rva":333664,"/size":0,"/vaddr":6442784608,"@id":"NtUserOpenWindowStation"}
+{"/rva":348384,"/size":0,"/vaddr":6442799328,"@id":"NtUserSetSystemTimer"}
+{"/procedure_size":444,"/rva":169092,"/size":444,"/vaddr":6442620036,"@id":"ShapingDrawGlyphs"}
+{"/procedure_size":128,"/rva":173100,"/size":128,"/vaddr":6442624044,"@id":"ShapingGetCombiningOptions"}
+{"/procedure_size":290,"/rva":12240,"/size":290,"/vaddr":6442463184,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned short>"}
+{"/rva":337744,"/size":16,"/vaddr":6442788688,"@id":"ZwGdiDdDDIAcquireKeyedMutex2"}
+{"/rva":331632,"/size":16,"/vaddr":6442782576,"@id":"ZwGdiIntersectClipRect"}
+{"/rva":345840,"/size":16,"/vaddr":6442796784,"@id":"ZwUserGetMenuIndex"}
+{"/rva":831920,"/size":0,"/vaddr":6443282864,"@id":"__imp_HeapSize"}
