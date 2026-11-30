@@ -1,3 +1,4 @@
-{"@id":"GdiSupportsFontChangeEvent","symbol_ids":["GdiSupportsFontChangeEvent"]}
-{"@id":"GetNearestColor","symbol_ids":["GetNearestColor"]}
-{"@id":"sub_00009376","symbol_ids":["sub_00009376"]}
+{"@id":"IsGetDeviceCapsPresent","symbol_ids":["IsGetDeviceCapsPresent"]}
+{"@id":"__imp_load_GetWinMetaFileBits","symbol_ids":["__imp_load_GetWinMetaFileBits"]}
+{"@id":"__imp_load_SelectClipPath","symbol_ids":["__imp_load_SelectClipPath"]}
+{"@id":"__imp_load_SetDCBrushColor","symbol_ids":["__imp_load_SetDCBrushColor"]}

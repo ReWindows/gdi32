@@ -1,7 +1,3 @@
-{"@id":"DdEntry18","symbol_ids":["DdEntry18"]}
-{"@id":"EngAssociateSurface","symbol_ids":["EngAssociateSurface"]}
-{"@id":"GdiAlphaBlend","symbol_ids":["GdiAlphaBlend"]}
-{"@id":"GdiDeleteLocalDC","symbol_ids":["GdiDeleteLocalDC"]}
-{"@id":"MoveToEx","symbol_ids":["MoveToEx"]}
-{"@id":"sub_00012BD0","symbol_ids":["sub_00012BD0"]}
-{"@id":"sub_0001417C","symbol_ids":["sub_0001417C"]}
+{"@id":"GdiAlphaBlend","symbol_ids":["GdiAlphaBlend","GdiAlphaBlend_Forwarder"]}
+{"@id":"MoveToEx","symbol_ids":["MoveToEx","MoveToEx_Forwarder"]}
+{"@id":"__imp_load_GdiFlush","symbol_ids":["__imp_load_GdiFlush"]}

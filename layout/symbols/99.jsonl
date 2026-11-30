@@ -1,4 +1,4 @@
-{"/rva":20512,"/size":14,"/vaddr":6442471456,"@id":"#ordinal1004"}
-{"/rva":33884,"/size":8,"/vaddr":6442484828,"@id":"sub_0000845C"}
-{"/procedure_size":44,"/rva":63200,"/size":44,"/vaddr":6442514144,"@id":"sub_0000F6E0"}
-{"/procedure_size":192,"/rva":67668,"/size":192,"/vaddr":6442518612,"@id":"sub_00010854"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsGetClipBoxPresent"}
+{"/rva":9964,"/size":18,"/vaddr":6442460908,"@id":"__imp_load_CreateFontW"}
+{"/rva":8010,"/size":18,"/vaddr":6442458954,"@id":"__imp_load_GdiTransparentBlt"}
+{"/rva":54624,"/size":0,"/vaddr":6442505568,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLB"}

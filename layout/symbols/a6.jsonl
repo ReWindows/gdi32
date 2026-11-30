@@ -1,7 +1,5 @@
-{"/rva":154159,"/size":0,"/vaddr":6442605103,"@id":"D3DKMTSignalSynchronizationObjectFromGpu2"}
-{"/rva":48128,"/size":6,"/vaddr":6442499072,"@id":"DdEntry7"}
-{"/rva":51712,"/size":6,"/vaddr":6442502656,"@id":"GdiIsPlayMetafileDC"}
-{"/rva":52448,"/size":6,"/vaddr":6442503392,"@id":"GdiTrackHCreate"}
-{"/rva":39264,"/size":6,"/vaddr":6442490208,"@id":"GetBkMode"}
-{"/rva":52800,"/size":6,"/vaddr":6442503744,"@id":"GetBoundsRect"}
-{"/procedure_size":23,"/rva":62680,"/size":23,"/vaddr":6442513624,"@id":"sub_0000F4D8"}
+{"/rva":18400,"/size":0,"/vaddr":6442469344,"@id":"GetBkMode"}
+{"/rva":10404,"/size":0,"/vaddr":6442461348,"@id":"IsGetMetaFileBitsExPresent"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsSetStretchBltModePresent"}
+{"/rva":47548,"/size":0,"/vaddr":6442498492,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_2_dll"}
+{"/rva":75400,"/size":0,"/vaddr":6442526344,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-1_NULL_THUNK_DATA_DLA"}

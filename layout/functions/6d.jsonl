@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46464,"/size":6,"@id":"DdEntry10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39200,"/size":6,"@id":"GdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53312,"/size":6,"@id":"GetDCPenColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42464,"/size":6,"@id":"GetEnhMetaFileHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35552,"/size":6,"@id":"sub_00008AE0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43350,"/size":119,"@id":"sub_0000A956"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56444,"/size":78,"@id":"sub_0000DC7C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17888,"/size":144,"@id":"GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28816,"/size":96,"@id":"GetEnhMetaFileHeader"}

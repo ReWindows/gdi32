@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":58416,"/size":55,"@id":"AddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18784,"/size":94,"@id":"CreateCompatibleBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21088,"/size":99,"@id":"CreateDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47296,"/size":6,"@id":"DdEntry34"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36464,"/size":6,"@id":"EngCreateClip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44912,"/size":6,"@id":"InternalDeleteDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72344,"/size":22,"@id":"sub_00011A98"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16800,"/size":96,"@id":"CreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13904,"/size":128,"@id":"CreateDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4941,"/size":12,"@id":"_initterm_e"}

@@ -1,3 +1,2 @@
-{"@id":"EnumICMProfilesW","symbol_ids":["EnumICMProfilesW"]}
-{"@id":"GdiTrackHDelete","symbol_ids":["GdiTrackHDelete"]}
-{"@id":"GetBitmapAttributes","symbol_ids":["GetBitmapAttributes"]}
+{"@id":"IsBeginPathPresent","symbol_ids":["IsBeginPathPresent","IsCloseFigurePresent","IsEndPathPresent","IsFillPathPresent","IsPathToRegionPresent"]}
+{"@id":"__imp_load_DeleteObject","symbol_ids":["__imp_load_DeleteObject"]}

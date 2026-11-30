@@ -1,7 +1,2 @@
-{"/rva":147799,"/size":0,"/vaddr":6442598743,"@id":"D3DKMTNotifyWorkSubmission"}
-{"/rva":153692,"/size":0,"/vaddr":6442604636,"@id":"D3DKMTSharedPrimaryLockNotification"}
-{"/rva":47552,"/size":6,"/vaddr":6442498496,"@id":"DdEntry41"}
-{"/procedure_size":67,"/rva":19888,"/size":67,"/vaddr":6442470832,"@id":"GetClipBox"}
-{"/procedure_size":75,"/rva":22288,"/size":75,"/vaddr":6442473232,"@id":"GetTextMetricsA"}
-{"/procedure_size":78,"/rva":39860,"/size":78,"/vaddr":6442490804,"@id":"sub_00009BB4"}
-{"/procedure_size":262,"/rva":72076,"/size":262,"/vaddr":6442523020,"@id":"sub_0001198C"}
+{"/rva":14640,"/size":0,"/vaddr":6442465584,"@id":"GetClipBox"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetTextMetricsA"}

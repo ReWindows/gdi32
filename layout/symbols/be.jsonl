@@ -1,6 +1,9 @@
-{"/rva":51616,"/size":6,"/vaddr":6442502560,"@id":"GdiInitializeLanguagePack"}
-{"/procedure_size":81,"/rva":28496,"/size":81,"/vaddr":6442479440,"@id":"GetKerningPairs"}
-{"/procedure_size":57,"/rva":25120,"/size":57,"/vaddr":6442476064,"@id":"GetTextCharacterExtra"}
-{"/procedure_size":113,"/rva":18144,"/size":113,"/vaddr":6442469088,"@id":"PatBlt"}
-{"/procedure_size":119,"/rva":39046,"/size":119,"/vaddr":6442489990,"@id":"sub_00009886"}
-{"/procedure_size":27,"/rva":82400,"/size":27,"/vaddr":6442533344,"@id":"sub_000141E0"}
+{"/rva":31440,"/size":112,"/vaddr":6442482384,"@id":"FillRgn_Forwarder"}
+{"/rva":19952,"/size":0,"/vaddr":6442470896,"@id":"PatBlt"}
+{"/rva":47868,"/size":0,"/vaddr":6442498812,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_1_dll"}
+{"/rva":74184,"/size":0,"/vaddr":6442525128,"@id":"__imp_CreateBitmapIndirect"}
+{"/rva":74736,"/size":0,"/vaddr":6442525680,"@id":"__imp_GetOutlineTextMetricsA"}
+{"/rva":5947,"/size":21,"/vaddr":6442456891,"@id":"__imp_load_CreateCompatibleDC"}
+{"/rva":41864,"/size":0,"/vaddr":6442492808,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":73800,"/size":0,"/vaddr":6442524744,"@id":"ext-ms-win-gdi-dc-create-l1-1-1_NULL_THUNK_DATA_DLA"}
+{"/rva":54328,"/size":0,"/vaddr":6442505272,"@id":"ext-ms-win-gdi-path-l1-1-0_NULL_THUNK_DATA_DLB"}

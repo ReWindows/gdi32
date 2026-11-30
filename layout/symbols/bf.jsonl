@@ -1,5 +1,3 @@
-{"/procedure_size":52,"/rva":28800,"/size":52,"/vaddr":6442479744,"@id":"CloseMetaFile"}
-{"/rva":45824,"/size":6,"/vaddr":6442496768,"@id":"CreateDPIScaledDIBSection"}
-{"/rva":52992,"/size":6,"/vaddr":6442503936,"@id":"GetCharABCWidthsI"}
-{"/rva":53024,"/size":6,"/vaddr":6442503968,"@id":"GetCharWidth32W"}
-{"/rva":54624,"/size":6,"/vaddr":6442505568,"@id":"OffsetClipRgn"}
+{"/rva":27936,"/size":0,"/vaddr":6442478880,"@id":"CloseMetaFile"}
+{"/rva":73944,"/size":0,"/vaddr":6442524888,"@id":"__imp_SaveDC"}
+{"/rva":45488,"/size":0,"/vaddr":6442496432,"@id":"__sz_ext_ms_win_gdi_print_l1_1_0_dll"}

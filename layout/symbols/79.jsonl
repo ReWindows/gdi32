@@ -1,3 +1,5 @@
-{"/rva":47392,"/size":6,"/vaddr":6442498336,"@id":"DdEntry37"}
-{"/rva":36416,"/size":6,"/vaddr":6442487360,"@id":"EngBitBlt"}
-{"/procedure_size":67,"/rva":28864,"/size":67,"/vaddr":6442479808,"@id":"ResetDCW"}
+{"/rva":11196,"/size":205,"/vaddr":6442462140,"@id":"IsPathToRegionPresent"}
+{"/rva":67248,"/size":0,"/vaddr":6442518192,"@id":"__hmod__ext_ms_win_gdi_font_l1_1_2_dll"}
+{"/rva":74968,"/size":0,"/vaddr":6442525912,"@id":"__imp_EnumMetaFile"}
+{"/rva":74712,"/size":0,"/vaddr":6442525656,"@id":"__imp_GetCharWidthW"}
+{"/rva":45440,"/size":0,"/vaddr":6442496384,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_1_dll"}

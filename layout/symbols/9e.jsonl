@@ -1,5 +1,5 @@
-{"/procedure_size":99,"/rva":27616,"/size":99,"/vaddr":6442478560,"@id":"EnumFontFamiliesA"}
-{"/rva":31604,"/size":8,"/vaddr":6442482548,"@id":"sub_00007B74"}
-{"/procedure_size":98,"/rva":69824,"/size":98,"/vaddr":6442520768,"@id":"sub_000110C0"}
-{"/procedure_size":169,"/rva":71332,"/size":169,"/vaddr":6442522276,"@id":"sub_000116A4"}
-{"/procedure_size":32,"/rva":79360,"/size":32,"/vaddr":6442530304,"@id":"sub_00013600"}
+{"/rva":23456,"/size":0,"/vaddr":6442474400,"@id":"EnumFontFamiliesA"}
+{"/rva":67160,"/size":0,"/vaddr":6442518104,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_1_dll"}
+{"/rva":75272,"/size":0,"/vaddr":6442526216,"@id":"__imp_GetRegionData"}
+{"/rva":74432,"/size":0,"/vaddr":6442525376,"@id":"__imp_SetMapMode"}
+{"/rva":10941,"/size":18,"/vaddr":6442461885,"@id":"__imp_load_CreateEnhMetaFileA"}

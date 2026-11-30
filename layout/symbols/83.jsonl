@@ -1,8 +1,5 @@
-{"/rva":153559,"/size":0,"/vaddr":6442604503,"@id":"D3DKMTSetYieldPercentage"}
-{"/rva":36480,"/size":6,"/vaddr":6442487424,"@id":"EngDeleteClip"}
-{"/rva":166104,"/size":0,"/vaddr":6442617048,"@id":"ScriptItemize"}
-{"/rva":166164,"/size":0,"/vaddr":6442617108,"@id":"ScriptItemizeOpenType"}
-{"/rva":55584,"/size":6,"/vaddr":6442506528,"@id":"SetLayoutWidth"}
-{"/rva":37456,"/size":6,"/vaddr":6442488400,"@id":"SetOPMSigningKeyAndSequenceNumbers"}
-{"/procedure_size":67,"/rva":28944,"/size":67,"/vaddr":6442479888,"@id":"StartDocW"}
-{"/rva":55840,"/size":6,"/vaddr":6442506784,"@id":"StartFormPage"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"EnumFontFamiliesW_Stub"}
+{"/rva":25216,"/size":96,"/vaddr":6442476160,"@id":"GetFontUnicodeRanges_Forwarder"}
+{"/rva":32848,"/size":0,"/vaddr":6442483792,"@id":"StartDocW"}
+{"/rva":74960,"/size":0,"/vaddr":6442525904,"@id":"__imp_CloseMetaFile"}
+{"/rva":5802,"/size":0,"/vaddr":6442456746,"@id":"__tailMerge_ext_ms_win_gdi_dc_create_l1_1_1_dll"}

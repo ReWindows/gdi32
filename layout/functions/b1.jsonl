@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53856,"/size":6,"@id":"GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59072,"/size":65,"@id":"GetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26816,"/size":65,"@id":"SelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33604,"/size":5,"@id":"sub_00008344"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15952,"/size":80,"@id":"SelectClipPath"}

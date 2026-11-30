@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27968,"/size":57,"@id":"CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37360,"/size":6,"@id":"STROBJ_bGetAdvanceWidths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15504,"/size":68,"@id":"SetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82249,"/size":25,"@id":"sub_00014149"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28272,"/size":80,"@id":"CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27536,"/size":80,"@id":"SetTextColor"}

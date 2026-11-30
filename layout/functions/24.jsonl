@@ -1,6 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45536,"/size":6,"@id":"CombineTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46112,"/size":6,"@id":"CreateHatchBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52160,"/size":6,"@id":"GdiReleaseLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59040,"/size":7,"@id":"GetGlyphOutline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55232,"/size":6,"@id":"SetArcDirection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82274,"/size":20,"@id":"sub_00014162"}

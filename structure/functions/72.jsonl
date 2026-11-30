@@ -1,9 +1,2 @@
-{"@id":"Arc","symbol_ids":["Arc"]}
-{"@id":"CreateFontIndirectA","symbol_ids":["CreateFontIndirectA"]}
-{"@id":"DdEntry40","symbol_ids":["DdEntry40"]}
-{"@id":"GdiFixUpHandle","symbol_ids":["GdiFixUpHandle"]}
-{"@id":"PolyTextOutW","symbol_ids":["PolyTextOutW"]}
-{"@id":"sub_00001010","symbol_ids":["sub_00001010"]}
-{"@id":"sub_0000E850","symbol_ids":["sub_0000E850"]}
-{"@id":"sub_0000FDF4","symbol_ids":["sub_0000FDF4"]}
-{"@id":"sub_000138D4","symbol_ids":["sub_000138D4"]}
+{"@id":"CreateFontIndirectA","symbol_ids":["CreateFontIndirectA","CreateFontIndirectA_Forwarder"]}
+{"@id":"__imp_load_ExtEscape","symbol_ids":["__imp_load_ExtEscape"]}

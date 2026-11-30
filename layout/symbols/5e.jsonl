@@ -1,3 +1,2 @@
-{"/rva":48480,"/size":6,"/vaddr":6442499424,"@id":"EngCreateDeviceBitmap"}
-{"/procedure_size":109,"/rva":25328,"/size":109,"/vaddr":6442476272,"@id":"EnumEnhMetaFile"}
-{"/procedure_size":59,"/rva":34292,"/size":59,"/vaddr":6442485236,"@id":"sub_000085F4"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsSetDIBitsToDevicePresent"}
+{"/rva":12979,"/size":18,"/vaddr":6442463923,"@id":"__imp_load_GetRegionData"}

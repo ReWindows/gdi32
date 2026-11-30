@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48992,"/size":6,"@id":"EngQueryLocalTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39360,"/size":6,"@id":"GetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14992,"/size":127,"@id":"GetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72384,"/size":12,"@id":"sub_00011AC0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18848,"/size":80,"@id":"GetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31648,"/size":96,"@id":"GetRegionData"}

@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48416,"/size":6,"@id":"EngComputeGlyphSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48544,"/size":6,"@id":"EngCreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50816,"/size":6,"@id":"GdiEntry15"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53632,"/size":6,"@id":"GetGlyphIndicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8100,"/size":18,"@id":"__imp_load_GetDIBits"}

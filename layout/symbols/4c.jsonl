@@ -1,5 +1,4 @@
-{"/rva":36720,"/size":6,"/vaddr":6442487664,"@id":"EngTransparentBlt"}
-{"/rva":51840,"/size":6,"/vaddr":6442502784,"@id":"GdiPlayDCScript"}
-{"/rva":183104,"/size":0,"/vaddr":6442634048,"@id":"LpkEditControl"}
-{"/rva":54912,"/size":6,"/vaddr":6442505856,"@id":"QueryFontAssocStatus"}
-{"/procedure_size":47,"/rva":72908,"/size":47,"/vaddr":6442523852,"@id":"sub_00011CCC"}
+{"/rva":74752,"/size":0,"/vaddr":6442525696,"@id":"__imp_ExtTextOutA"}
+{"/rva":41720,"/size":0,"/vaddr":6442492664,"@id":"__imp__initterm_e"}
+{"/rva":8082,"/size":18,"/vaddr":6442459026,"@id":"__imp_load_GetWindowOrgEx"}
+{"/rva":41976,"/size":0,"/vaddr":6442492920,"@id":"__xc_z"}

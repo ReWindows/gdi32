@@ -1,5 +1,2 @@
-{"@id":"DdEntry44","symbol_ids":["DdEntry44"]}
-{"@id":"DeleteMetaFile","symbol_ids":["DeleteMetaFile"]}
-{"@id":"EngCreateBitmap","symbol_ids":["EngCreateBitmap"]}
-{"@id":"GdiAddFontResourceW","symbol_ids":["GdiAddFontResourceW"]}
-{"@id":"GetCharABCWidthsW","symbol_ids":["GetCharABCWidthsW"]}
+{"@id":"DeleteMetaFile","symbol_ids":["DeleteMetaFile","DeleteMetaFile_Forwarder"]}
+{"@id":"GetCharABCWidthsW","symbol_ids":["GetCharABCWidthsW","GetCharABCWidthsW_Forwarder"]}

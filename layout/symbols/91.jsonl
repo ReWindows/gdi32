@@ -1,6 +1,6 @@
-{"/rva":43344,"/size":6,"/vaddr":6442494288,"@id":"PathToRegion"}
-{"/procedure_size":67,"/rva":21200,"/size":67,"/vaddr":6442472144,"@id":"RectVisible"}
-{"/rva":55776,"/size":6,"/vaddr":6442506720,"@id":"SetVirtualResolution"}
-{"/procedure_size":55,"/rva":59408,"/size":55,"/vaddr":6442510352,"@id":"UpdateColors"}
-{"/rva":58260,"/size":3,"/vaddr":6442509204,"@id":"sub_0000E394"}
-{"/procedure_size":233,"/rva":72604,"/size":233,"/vaddr":6442523548,"@id":"sub_00011B9C"}
+{"/rva":18576,"/size":112,"/vaddr":6442469520,"@id":"GetDIBColorTable_Forwarder"}
+{"/rva":24864,"/size":128,"/vaddr":6442475808,"@id":"GetFontFileData_Forwarder"}
+{"/rva":29984,"/size":0,"/vaddr":6442480928,"@id":"PathToRegion"}
+{"/rva":13728,"/size":0,"/vaddr":6442464672,"@id":"RectVisible"}
+{"/rva":6720,"/size":18,"/vaddr":6442457664,"@id":"__imp_load_GetDCOrgEx"}
+{"/rva":5506,"/size":0,"/vaddr":6442456450,"@id":"__tailMerge_ext_ms_win_gdi_dc_create_l1_1_2_dll"}

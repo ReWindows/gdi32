@@ -1,4 +1,1 @@
-{"/rva":46688,"/size":6,"/vaddr":6442497632,"@id":"DdEntry17"}
-{"/rva":12752,"/size":48,"/vaddr":6442463696,"@id":"GdiGetEntry"}
-{"/rva":169122,"/size":0,"/vaddr":6442620066,"@id":"UspFreeMem"}
-{"/procedure_size":48,"/rva":31444,"/size":48,"/vaddr":6442482388,"@id":"sub_00007AD4"}
+{"/rva":73768,"/size":0,"/vaddr":6442524712,"@id":"__imp_DeleteDC"}

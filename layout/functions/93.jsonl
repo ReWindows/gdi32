@@ -1,7 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45408,"/size":6,"@id":"ClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54464,"/size":6,"@id":"LineDDA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29440,"/size":52,"@id":"RemoveFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37504,"/size":6,"@id":"XLATEOBJ_cGetPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31784,"/size":273,"@id":"sub_00007C28"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32780,"/size":40,"@id":"sub_0000800C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62276,"/size":115,"@id":"sub_0000F344"}

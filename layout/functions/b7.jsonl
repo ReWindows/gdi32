@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48704,"/size":6,"@id":"EngFindResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27728,"/size":107,"@id":"EnumFontFamiliesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40864,"/size":6,"@id":"EnumFontsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53344,"/size":6,"@id":"GetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76656,"/size":87,"@id":"sub_00012B70"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23584,"/size":128,"@id":"EnumFontFamiliesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23840,"/size":128,"@id":"EnumFontsW"}

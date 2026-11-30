@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46976,"/size":6,"@id":"DdEntry25"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50720,"/size":6,"@id":"GdiEntry11"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7008,"/size":314,"@id":"GetRgnBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24560,"/size":55,"@id":"RealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31744,"/size":96,"@id":"GetRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15712,"/size":80,"@id":"RealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9856,"/size":18,"@id":"__imp_load_GetTextAlign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12925,"/size":18,"@id":"__imp_load_PtInRegion"}

@@ -1,2 +1,2 @@
-{"/rva":144336,"/size":0,"/vaddr":6442595280,"@id":"D3DKMTEvict"}
-{"/procedure_size":244,"/rva":67416,"/size":244,"/vaddr":6442518360,"@id":"sub_00010758"}
+{"/rva":30832,"/size":96,"/vaddr":6442481776,"@id":"CreatePolygonRgn_Forwarder"}
+{"/rva":7028,"/size":205,"/vaddr":6442457972,"@id":"IsSetViewportOrgExPresent"}

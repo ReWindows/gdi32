@@ -1,3 +1,4 @@
-{"/rva":155790,"/size":0,"/vaddr":6442606734,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
-{"/rva":164894,"/size":0,"/vaddr":6442615838,"@id":"ScriptApplyDigitSubstitution"}
-{"/procedure_size":248,"/rva":71076,"/size":248,"/vaddr":6442522020,"@id":"sub_000115A4"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsGetBkModePresent"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsGetObjectAPresent"}
+{"/rva":15872,"/size":80,"/vaddr":6442466816,"@id":"SaveDC_Forwarder"}
+{"/rva":75096,"/size":0,"/vaddr":6442526040,"@id":"__imp_BeginPath"}

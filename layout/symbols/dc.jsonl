@@ -1,8 +1,1 @@
-{"/rva":140898,"/size":0,"/vaddr":6442591842,"@id":"D3DKMTConnectDoorbell"}
-{"/rva":142315,"/size":0,"/vaddr":6442593259,"@id":"D3DKMTCreateTrackedWorkload"}
-{"/rva":143057,"/size":0,"/vaddr":6442594001,"@id":"D3DKMTDestroyOutputDupl"}
-{"/rva":149224,"/size":0,"/vaddr":6442600168,"@id":"D3DKMTOutputDuplGetMetaData"}
-{"/rva":150227,"/size":0,"/vaddr":6442601171,"@id":"D3DKMTQueryClockCalibration"}
-{"/rva":50688,"/size":6,"/vaddr":6442501632,"@id":"GdiEntry10"}
-{"/rva":15136,"/size":14,"/vaddr":6442466080,"@id":"GdiEntry13"}
-{"/procedure_size":163,"/rva":6368,"/size":163,"/vaddr":6442457312,"@id":"pldcGet"}
+{"/rva":47932,"/size":0,"/vaddr":6442498876,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}

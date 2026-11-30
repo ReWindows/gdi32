@@ -1,6 +1,1 @@
-{"/rva":45568,"/size":6,"/vaddr":6442496512,"@id":"CopyEnhMetaFileA"}
-{"/procedure_size":461,"/rva":11232,"/size":461,"/vaddr":6442462176,"@id":"CreateRectRgnIndirect"}
-{"/rva":49888,"/size":6,"/vaddr":6442500832,"@id":"GdiConvertEnhMetaFile"}
-{"/rva":50592,"/size":6,"/vaddr":6442501536,"@id":"GdiEndDocEMF"}
-{"/rva":51296,"/size":6,"/vaddr":6442502240,"@id":"GdiGetDC"}
-{"/rva":51392,"/size":6,"/vaddr":6442502336,"@id":"GdiGetLocalDC"}
+{"/rva":30928,"/size":0,"/vaddr":6442481872,"@id":"CreateRectRgnIndirect"}

@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37328,"/size":6,"@id":"STROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10784,"/size":304,"@id":"SetDIBitsToDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56276,"/size":78,"@id":"sub_0000DBD4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65388,"/size":62,"@id":"sub_0000FF6C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21008,"/size":208,"@id":"SetDIBitsToDevice"}

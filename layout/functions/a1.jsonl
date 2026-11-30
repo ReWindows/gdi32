@@ -1,3 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51360,"/size":6,"@id":"GdiGetLocalBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41120,"/size":6,"@id":"GetFontFileData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69020,"/size":798,"@id":"sub_00010D9C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24864,"/size":128,"@id":"GetFontFileData"}

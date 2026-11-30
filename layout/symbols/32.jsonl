@@ -1,5 +1,4 @@
-{"/rva":154360,"/size":0,"/vaddr":6442605304,"@id":"D3DKMTSubmitPresentBltToHwQueue"}
-{"/rva":52512,"/size":6,"/vaddr":6442503456,"@id":"GdiValidateHandle"}
-{"/rva":37392,"/size":6,"/vaddr":6442488336,"@id":"STROBJ_vEnumStart"}
-{"/rva":166239,"/size":0,"/vaddr":6442617183,"@id":"ScriptJustify"}
-{"/procedure_size":61,"/rva":32512,"/size":61,"/vaddr":6442483456,"@id":"sub_00007F00"}
+{"/rva":10236,"/size":84,"/vaddr":6442461180,"@id":"IsPlayMetaFilePresent"}
+{"/rva":47740,"/size":0,"/vaddr":6442498684,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_metafile_l1_1_0_dll"}
+{"/rva":10126,"/size":18,"/vaddr":6442461070,"@id":"__imp_load_GetOutlineTextMetricsA"}
+{"/rva":52992,"/size":0,"/vaddr":6442503936,"@id":"ext-ms-win-gdi-clipping-l1-1-0_NULL_THUNK_DATA_DLB"}

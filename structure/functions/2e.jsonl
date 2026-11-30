@@ -1,4 +1,4 @@
-{"@id":"DeviceCapabilitiesExA","symbol_ids":["DeviceCapabilitiesExA"]}
-{"@id":"LineTo","symbol_ids":["LineTo"]}
-{"@id":"SetROP2","symbol_ids":["SetROP2"]}
-{"@id":"sub_000140AC","symbol_ids":["sub_000140AC"]}
+{"@id":"LineTo","symbol_ids":["LineTo","LineTo_Forwarder"]}
+{"@id":"__imp_load_GetBrushOrgEx","symbol_ids":["__imp_load_GetBrushOrgEx"]}
+{"@id":"__imp_load_GetProcessSessionFonts","symbol_ids":["__imp_load_GetProcessSessionFonts"]}
+{"@id":"__imp_load_SaveDC","symbol_ids":["__imp_load_SaveDC"]}

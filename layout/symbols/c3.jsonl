@@ -1,5 +1,10 @@
-{"/rva":145573,"/size":0,"/vaddr":6442596517,"@id":"D3DKMTGetPostCompositionCaps"}
-{"/rva":48640,"/size":6,"/vaddr":6442499584,"@id":"EngDeleteSemaphore"}
-{"/rva":40704,"/size":6,"/vaddr":6442491648,"@id":"EnumFontFamiliesExW"}
-{"/procedure_size":118,"/rva":14656,"/size":118,"/vaddr":6442465600,"@id":"SelectObject"}
-{"/procedure_size":78,"/rva":39944,"/size":78,"/vaddr":6442490888,"@id":"sub_00009C08"}
+{"/rva":14368,"/size":80,"/vaddr":6442465312,"@id":"CreateHalftonePalette_Forwarder"}
+{"/rva":23712,"/size":0,"/vaddr":6442474656,"@id":"EnumFontFamiliesExW"}
+{"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"IsRemoveFontMemResourceExPresent"}
+{"/rva":16032,"/size":0,"/vaddr":6442466976,"@id":"SelectObject"}
+{"/rva":41936,"/size":0,"/vaddr":6442492880,"@id":"__guard_xfg_check_icall_fptr"}
+{"/rva":74560,"/size":0,"/vaddr":6442525504,"@id":"__imp_GetFontData"}
+{"/rva":75256,"/size":0,"/vaddr":6442526200,"@id":"__imp_IntersectClipRect"}
+{"/rva":73912,"/size":0,"/vaddr":6442524856,"@id":"__imp_RealizePalette"}
+{"/rva":13420,"/size":18,"/vaddr":6442464364,"@id":"__imp_load_EndDoc"}
+{"/rva":4680,"/size":16,"/vaddr":6442455624,"@id":"_decode_pointer"}

@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":43888,"/size":6,"@id":"#ordinal1006"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45344,"/size":6,"@id":"CheckColorsInGamut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50016,"/size":6,"@id":"GdiConvertRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51872,"/size":6,"@id":"GdiPlayEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41056,"/size":6,"@id":"GetCharWidth32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24400,"/size":112,"@id":"GetCharWidth32A"}

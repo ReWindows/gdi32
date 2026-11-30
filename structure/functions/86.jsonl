@@ -1,6 +1,2 @@
-{"@id":"CreateEllipticRgn","symbol_ids":["CreateEllipticRgn"]}
-{"@id":"DdEntry31","symbol_ids":["DdEntry31"]}
-{"@id":"EngMarkBandingSurface","symbol_ids":["EngMarkBandingSurface"]}
-{"@id":"EngStrokePath","symbol_ids":["EngStrokePath"]}
-{"@id":"GdiFullscreenControl","symbol_ids":["GdiFullscreenControl"]}
-{"@id":"GetDIBits","symbol_ids":["GetDIBits"]}
+{"@id":"GetDIBits","symbol_ids":["GetDIBits","GetDIBits_Forwarder"]}
+{"@id":"__imp_load_BeginGdiRendering","symbol_ids":["__imp_load_BeginGdiRendering"]}

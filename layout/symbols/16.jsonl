@@ -1,3 +1,3 @@
-{"/rva":141454,"/size":0,"/vaddr":6442592398,"@id":"D3DKMTCreateHwContext"}
-{"/rva":36448,"/size":6,"/vaddr":6442487392,"@id":"EngCopyBits"}
-{"/rva":49824,"/size":6,"/vaddr":6442500768,"@id":"GdiConvertBrush"}
+{"/rva":74800,"/size":0,"/vaddr":6442525744,"@id":"__imp_AddFontMemResourceEx"}
+{"/rva":74840,"/size":0,"/vaddr":6442525784,"@id":"__imp_RemoveFontMemResourceEx"}
+{"/rva":74440,"/size":0,"/vaddr":6442525384,"@id":"__imp_SetDIBColorTable"}

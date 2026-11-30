@@ -1,4 +1,5 @@
-{"/rva":30176,"/size":6,"/vaddr":6442481120,"@id":"Gdi32DllInitialize"}
-{"/rva":52128,"/size":6,"/vaddr":6442503072,"@id":"GdiRealizationInfo"}
-{"/rva":35564,"/size":12,"/vaddr":6442486508,"@id":"sub_00008AEC"}
-{"/procedure_size":42,"/rva":74772,"/size":42,"/vaddr":6442525716,"@id":"sub_00012414"}
+{"/rva":18400,"/size":80,"/vaddr":6442469344,"@id":"GetBkMode_Forwarder"}
+{"/rva":14816,"/size":80,"/vaddr":6442465760,"@id":"GetDCBrushColor_Forwarder"}
+{"/rva":26176,"/size":112,"/vaddr":6442477120,"@id":"GetTextCharsetInfo_Forwarder"}
+{"/rva":75000,"/size":0,"/vaddr":6442525944,"@id":"__imp_GetEnhMetaFilePaletteEntries"}
+{"/rva":5223,"/size":18,"/vaddr":6442456167,"@id":"__imp_load_GetClipRgn"}

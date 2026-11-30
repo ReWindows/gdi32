@@ -1,9 +1,5 @@
-{"/rva":141784,"/size":0,"/vaddr":6442592728,"@id":"D3DKMTCreateNativeFence"}
-{"/rva":144172,"/size":0,"/vaddr":6442595116,"@id":"D3DKMTEnumAdapters3"}
-{"/rva":145840,"/size":0,"/vaddr":6442596784,"@id":"D3DKMTGetProcessList"}
-{"/rva":145919,"/size":0,"/vaddr":6442596863,"@id":"D3DKMTGetProcessSchedulingPriorityBand"}
-{"/rva":48064,"/size":6,"/vaddr":6442499008,"@id":"DdEntry56"}
-{"/rva":52288,"/size":6,"/vaddr":6442503232,"@id":"GdiSetPixelFormat"}
-{"/rva":166035,"/size":0,"/vaddr":6442616979,"@id":"ScriptIsComplex"}
-{"/rva":37520,"/size":6,"/vaddr":6442488464,"@id":"XLATEOBJ_hGetColorTransform"}
-{"/procedure_size":52,"/rva":32692,"/size":52,"/vaddr":6442483636,"@id":"sub_00007FB4"}
+{"/rva":15072,"/size":64,"/vaddr":6442466016,"@id":"GetNearestPaletteIndex_Forwarder"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsGdiTransparentBltPresent"}
+{"/rva":67128,"/size":0,"/vaddr":6442518072,"@id":"__hmod__ext_ms_win_gdi_dc_create_l1_1_0_dll"}
+{"/rva":73936,"/size":0,"/vaddr":6442524880,"@id":"__imp_GetClipBox"}
+{"/rva":6612,"/size":18,"/vaddr":6442457556,"@id":"__imp_load_GetClipBox"}

@@ -1,4 +1,1 @@
-{"@id":"CreateFontIndirectW","symbol_ids":["CreateFontIndirectW"]}
-{"@id":"DDCCISaveCurrentSettings","symbol_ids":["DDCCISaveCurrentSettings"]}
-{"@id":"GetPhysicalMonitors","symbol_ids":["GetPhysicalMonitors"]}
-{"@id":"sub_000124FC","symbol_ids":["sub_000124FC"]}
+{"@id":"CreateFontIndirectW","symbol_ids":["CreateFontIndirectW","CreateFontIndirectW_Forwarder"]}

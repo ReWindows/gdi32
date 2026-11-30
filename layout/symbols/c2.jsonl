@@ -1,7 +1,6 @@
-{"/rva":35984,"/size":6,"/vaddr":6442486928,"@id":"BRUSHOBJ_pvGetRbrush"}
-{"/rva":154288,"/size":0,"/vaddr":6442605232,"@id":"D3DKMTSubmitCommandToHwQueue"}
-{"/rva":48768,"/size":6,"/vaddr":6442499712,"@id":"EngGetCurrentCodePage"}
-{"/rva":51072,"/size":6,"/vaddr":6442502016,"@id":"GdiEntry8"}
-{"/rva":53536,"/size":6,"/vaddr":6442504480,"@id":"GetFontAssocStatus"}
-{"/rva":165561,"/size":0,"/vaddr":6442616505,"@id":"ScriptGetFontLanguageTags"}
-{"/rva":82080,"/size":6,"/vaddr":6442533024,"@id":"sub_000140A0"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetCurrentPositionEx_Stub"}
+{"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"IsGetTextColorPresent"}
+{"/rva":13336,"/size":0,"/vaddr":6442464280,"@id":"IsStartDocAPresent"}
+{"/rva":67096,"/size":0,"/vaddr":6442518040,"@id":"__hmod__ext_ms_win_gdi_clipping_l1_1_0_dll"}
+{"/rva":45008,"/size":0,"/vaddr":6442495952,"@id":"__sz_ext_ms_win_rtcore_gdi_devcaps_l1_1_1_dll"}
+{"/rva":54192,"/size":0,"/vaddr":6442505136,"@id":"ext-ms-win-gdi-metafile-l1-1-1_NULL_THUNK_DATA_DLB"}

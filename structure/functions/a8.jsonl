@@ -1,7 +1,1 @@
-{"@id":"GdiConvertAndCheckDC","symbol_ids":["GdiConvertAndCheckDC"]}
-{"@id":"GdiReleaseDC","symbol_ids":["GdiReleaseDC"]}
-{"@id":"GetPath","symbol_ids":["GetPath"]}
-{"@id":"XFORMOBJ_iGetXform","symbol_ids":["XFORMOBJ_iGetXform"]}
-{"@id":"sub_0000F2E4","symbol_ids":["sub_0000F2E4"]}
-{"@id":"sub_00012CA4","symbol_ids":["sub_00012CA4"]}
-{"@id":"sub_000131AC","symbol_ids":["sub_000131AC"]}
+{"@id":"__imp_load_GetMetaFileBitsEx","symbol_ids":["__imp_load_GetMetaFileBitsEx"]}

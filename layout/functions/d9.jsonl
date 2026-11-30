@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56160,"/size":6,"@id":"gdiPlaySpoolStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32204,"/size":295,"@id":"sub_00007DCC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33616,"/size":183,"@id":"sub_00008350"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65556,"/size":46,"@id":"sub_00010014"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79444,"/size":82,"@id":"sub_00013654"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33394,"/size":18,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8568,"/size":18,"@id":"__imp_load_CreateCompatibleBitmap"}

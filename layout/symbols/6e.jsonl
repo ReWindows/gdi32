@@ -1,1 +1,7 @@
-{"/procedure_size":67,"/rva":27120,"/size":67,"/vaddr":6442478064,"@id":"PlayMetaFile"}
+{"/rva":42992,"/size":0,"/vaddr":6442493936,"@id":"??_C@_1DO@HEJCAOFB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetFontLanguageInfo_Stub"}
+{"/rva":5260,"/size":0,"/vaddr":6442456204,"@id":"IsCreateDCWPresent"}
+{"/rva":10320,"/size":0,"/vaddr":6442461264,"@id":"IsEnumMetaFilePresent"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsGetObjectWPresent"}
+{"/rva":29408,"/size":0,"/vaddr":6442480352,"@id":"PlayMetaFile"}
+{"/rva":74976,"/size":0,"/vaddr":6442525920,"@id":"__imp_CreateMetaFileA"}

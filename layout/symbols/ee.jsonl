@@ -1,8 +1,4 @@
-{"/rva":146140,"/size":0,"/vaddr":6442597084,"@id":"D3DKMTGetResourcePresentPrivateDriverData"}
-{"/rva":36784,"/size":6,"/vaddr":6442487728,"@id":"FONTOBJ_pQueryGlyphAttrs"}
-{"/rva":52576,"/size":6,"/vaddr":6442503520,"@id":"GditGetCallerTLStorage"}
-{"/rva":53376,"/size":6,"/vaddr":6442504320,"@id":"GetETM"}
-{"/procedure_size":115,"/rva":16256,"/size":115,"/vaddr":6442467200,"@id":"GetObjectW"}
-{"/procedure_size":57,"/rva":32628,"/size":57,"/vaddr":6442483572,"@id":"sub_00007F74"}
-{"/procedure_size":119,"/rva":50150,"/size":119,"/vaddr":6442501094,"@id":"sub_0000C3E6"}
-{"/procedure_size":264,"/rva":73128,"/size":264,"/vaddr":6442524072,"@id":"sub_00011DA8"}
+{"/rva":18032,"/size":192,"/vaddr":6442468976,"@id":"GdiTransparentBlt_Forwarder"}
+{"/rva":15312,"/size":0,"/vaddr":6442466256,"@id":"GetObjectW"}
+{"/rva":7992,"/size":18,"/vaddr":6442458936,"@id":"__imp_load_ChoosePixelFormat"}
+{"/rva":75056,"/size":0,"/vaddr":6442526000,"@id":"ext-ms-win-gdi-metafile-l1-1-2_NULL_THUNK_DATA_DLA"}

@@ -1,7 +1,4 @@
-{"/rva":148550,"/size":0,"/vaddr":6442599494,"@id":"D3DKMTOpenProtectedSessionFromNtHandle"}
-{"/rva":36640,"/size":6,"/vaddr":6442487584,"@id":"EngStretchBlt"}
-{"/procedure_size":107,"/rva":28032,"/size":107,"/vaddr":6442478976,"@id":"FrameRgn"}
-{"/rva":36944,"/size":6,"/vaddr":6442487888,"@id":"GetBitmapDpiScaleValue"}
-{"/rva":37120,"/size":6,"/vaddr":6442488064,"@id":"GetPhysicalMonitorDescription"}
-{"/rva":35730,"/size":6,"/vaddr":6442486674,"@id":"sub_00008B92"}
-{"/procedure_size":73,"/rva":59852,"/size":73,"/vaddr":6442510796,"@id":"sub_0000E9CC"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsCreateSolidBrushPresent"}
+{"/rva":20704,"/size":80,"/vaddr":6442471648,"@id":"SetBkMode_Forwarder"}
+{"/rva":75024,"/size":0,"/vaddr":6442525968,"@id":"__imp_CreateMetaFileW"}
+{"/rva":6702,"/size":18,"/vaddr":6442457646,"@id":"__imp_load_GetLayout"}

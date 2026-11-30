@@ -1,6 +1,6 @@
-{"/procedure_size":117,"/rva":18544,"/size":117,"/vaddr":6442469488,"@id":"CreateDIBitmap"}
-{"/rva":152958,"/size":0,"/vaddr":6442603902,"@id":"D3DKMTSetProperties"}
-{"/rva":52768,"/size":6,"/vaddr":6442503712,"@id":"GetBitmapDimensionEx"}
-{"/rva":55200,"/size":6,"/vaddr":6442506144,"@id":"SetAbortProc"}
-{"/procedure_size":65,"/rva":22208,"/size":65,"/vaddr":6442473152,"@id":"SetICMMode"}
-{"/procedure_size":252,"/rva":71580,"/size":252,"/vaddr":6442522524,"@id":"sub_0001179C"}
+{"/rva":43104,"/size":0,"/vaddr":6442494048,"@id":"??_C@_1EA@MAKNBBCG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":17120,"/size":0,"/vaddr":6442468064,"@id":"CreateDIBitmap"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsCreatePolygonRgnPresent"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"SetICMMode"}
+{"/rva":74416,"/size":0,"/vaddr":6442525360,"@id":"__imp_SetPixel"}
+{"/rva":4976,"/size":24,"/vaddr":6442455920,"@id":"_guard_check_icall_nop"}

@@ -1,4 +1,2 @@
-{"@id":"DdEntry22","symbol_ids":["DdEntry22"]}
-{"@id":"GdiIsScreenDC","symbol_ids":["GdiIsScreenDC"]}
-{"@id":"GetGraphicsMode","symbol_ids":["GetGraphicsMode"]}
-{"@id":"RemoveFontMemResourceEx","symbol_ids":["RemoveFontMemResourceEx"]}
+{"@id":"RemoveFontMemResourceEx","symbol_ids":["RemoveFontMemResourceEx","RemoveFontMemResourceEx_Forwarder"]}
+{"@id":"__imp_load_GetWorldTransform","symbol_ids":["__imp_load_GetWorldTransform"]}

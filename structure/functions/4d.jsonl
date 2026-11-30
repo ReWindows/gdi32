@@ -1,8 +1,2 @@
-{"@id":"CreateCompatibleDC","symbol_ids":["CreateCompatibleDC"]}
-{"@id":"DdEntry13","symbol_ids":["DdEntry13"]}
-{"@id":"EngStrokeAndFillPath","symbol_ids":["EngStrokeAndFillPath"]}
-{"@id":"GetFontRealizationInfo","symbol_ids":["GetFontRealizationInfo"]}
-{"@id":"sub_000086D0","symbol_ids":["sub_000086D0"]}
-{"@id":"sub_0000ADC8","symbol_ids":["sub_0000ADC8"]}
-{"@id":"sub_0000FC90","symbol_ids":["sub_0000FC90"]}
-{"@id":"sub_0000FDCC","symbol_ids":["sub_0000FDCC"]}
+{"@id":"CreateCompatibleDC","symbol_ids":["CreateCompatibleDC","CreateCompatibleDC_Forwarder"]}
+{"@id":"GetFontRealizationInfo","symbol_ids":["GetFontRealizationInfo","GetFontRealizationInfo_Forwarder"]}

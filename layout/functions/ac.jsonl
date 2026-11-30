@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":6,"@id":"CLIPOBJ_cEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42272,"/size":6,"@id":"CreateEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24912,"/size":191,"@id":"bDeleteLDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41588,"/size":78,"@id":"sub_0000A274"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64236,"/size":45,"@id":"sub_0000FAEC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28144,"/size":128,"@id":"CreateEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33232,"/size":48,"@id":"_guard_dispatch_icall"}

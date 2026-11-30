@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45568,"/size":6,"@id":"CopyEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11232,"/size":461,"@id":"CreateRectRgnIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49888,"/size":6,"@id":"GdiConvertEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50592,"/size":6,"@id":"GdiEndDocEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51296,"/size":6,"@id":"GdiGetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51392,"/size":6,"@id":"GdiGetLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30928,"/size":80,"@id":"CreateRectRgnIndirect"}

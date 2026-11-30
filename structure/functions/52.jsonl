@@ -1,4 +1,2 @@
-{"@id":"SetPixel","symbol_ids":["SetPixel"]}
-{"@id":"bInitSystemAndFontsDirectoriesW","symbol_ids":["bInitSystemAndFontsDirectoriesW"]}
-{"@id":"sub_0000FCB8","symbol_ids":["sub_0000FCB8"]}
-{"@id":"sub_000120F0","symbol_ids":["sub_000120F0"]}
+{"@id":"SetPixel","symbol_ids":["SetPixel","SetPixel_Forwarder"]}
+{"@id":"__imp_load_GetEnhMetaFileHeader","symbol_ids":["__imp_load_GetEnhMetaFileHeader"]}

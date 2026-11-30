@@ -1,3 +1,4 @@
-{"@id":"FillPath","symbol_ids":["FillPath"]}
-{"@id":"SelectClipRgn","symbol_ids":["SelectClipRgn"]}
-{"@id":"sub_0000E3A0","symbol_ids":["sub_0000E3A0"]}
+{"@id":"FillPath","symbol_ids":["FillPath","FillPath_Forwarder"]}
+{"@id":"IsGetTextExtentExPointIPresent","symbol_ids":["IsGetTextExtentExPointIPresent"]}
+{"@id":"SelectClipRgn","symbol_ids":["SelectClipRgn","SelectClipRgn_Forwarder"]}
+{"@id":"__imp_load_SetViewportOrgEx","symbol_ids":["__imp_load_SetViewportOrgEx"]}

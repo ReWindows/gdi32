@@ -1,8 +1,4 @@
-{"@id":"CreateFontIndirectExW","symbol_ids":["CreateFontIndirectExW"]}
-{"@id":"EnumICMProfilesA","symbol_ids":["EnumICMProfilesA"]}
-{"@id":"GdiDllInitialize","symbol_ids":["GdiDllInitialize"]}
-{"@id":"GetCharWidthA","symbol_ids":["GetCharWidthA"]}
-{"@id":"GetDIBColorTable","symbol_ids":["GetDIBColorTable"]}
-{"@id":"STROBJ_bEnumPositionsOnly","symbol_ids":["STROBJ_bEnumPositionsOnly"]}
-{"@id":"SetDCPenColor","symbol_ids":["SetDCPenColor"]}
-{"@id":"sub_0001375C","symbol_ids":["sub_0001375C"]}
+{"@id":"GetCharWidthA","symbol_ids":["GetCharWidthA","GetCharWidthA_Forwarder"]}
+{"@id":"GetDIBColorTable","symbol_ids":["GetDIBColorTable","GetDIBColorTable_Forwarder"]}
+{"@id":"__imp_load_GetStockObject","symbol_ids":["__imp_load_GetStockObject"]}
+{"@id":"__imp_load_IntersectClipRect","symbol_ids":["__imp_load_IntersectClipRect"]}

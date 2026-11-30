@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48512,"/size":6,"@id":"EngCreateDeviceSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53728,"/size":6,"@id":"GetHFONT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55136,"/size":6,"@id":"SelectBrushLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56096,"/size":6,"@id":"bMakePathNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62832,"/size":88,"@id":"sub_0000F570"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81648,"/size":175,"@id":"sub_00013EF0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32984,"/size":40,"@id":"DllMain"}

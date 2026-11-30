@@ -1,6 +1,7 @@
-{"/rva":140414,"/size":0,"/vaddr":6442591358,"@id":"D3DKMTCheckMultiPlaneOverlaySupport3"}
-{"/rva":48896,"/size":6,"/vaddr":6442499840,"@id":"EngMultiByteToUnicodeN"}
-{"/rva":49920,"/size":6,"/vaddr":6442500864,"@id":"GdiConvertFont"}
-{"/procedure_size":81,"/rva":23328,"/size":81,"/vaddr":6442474272,"@id":"GetBitmapBits"}
-{"/procedure_size":99,"/rva":26416,"/size":99,"/vaddr":6442477360,"@id":"GetTextExtentPointA"}
-{"/rva":165311,"/size":0,"/vaddr":6442616255,"@id":"ScriptGetCMap"}
+{"/rva":28016,"/size":128,"/vaddr":6442478960,"@id":"CreateEnhMetaFileA_Forwarder"}
+{"/rva":18224,"/size":0,"/vaddr":6442469168,"@id":"GetBitmapBits"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetTextExtentPointA"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsStretchBltPresent"}
+{"/rva":67312,"/size":0,"/vaddr":6442518256,"@id":"__hmod__ext_ms_win_gdi_path_l1_1_0_dll"}
+{"/rva":75376,"/size":0,"/vaddr":6442526320,"@id":"__imp_GetRandomRgn"}
+{"/rva":75144,"/size":0,"/vaddr":6442526088,"@id":"__imp_StartPage"}

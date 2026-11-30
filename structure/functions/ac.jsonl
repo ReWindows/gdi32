@@ -1,5 +1,2 @@
-{"@id":"CLIPOBJ_cEnumStart","symbol_ids":["CLIPOBJ_cEnumStart"]}
-{"@id":"CreateEnhMetaFileW","symbol_ids":["CreateEnhMetaFileW"]}
-{"@id":"bDeleteLDC","symbol_ids":["bDeleteLDC"]}
-{"@id":"sub_0000A274","symbol_ids":["sub_0000A274"]}
-{"@id":"sub_0000FAEC","symbol_ids":["sub_0000FAEC"]}
+{"@id":"CreateEnhMetaFileW","symbol_ids":["CreateEnhMetaFileW","CreateEnhMetaFileW_Forwarder"]}
+{"@id":"_guard_dispatch_icall","symbol_ids":["_guard_dispatch_icall"]}

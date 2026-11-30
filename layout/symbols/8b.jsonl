@@ -1,6 +1,4 @@
-{"/rva":46656,"/size":6,"/vaddr":6442497600,"@id":"DdEntry16"}
-{"/rva":52416,"/size":6,"/vaddr":6442503360,"@id":"GdiSwapBuffers"}
-{"/procedure_size":73,"/rva":26896,"/size":73,"/vaddr":6442477840,"@id":"SetMetaFileBitsEx"}
-{"/procedure_size":29,"/rva":31568,"/size":29,"/vaddr":6442482512,"@id":"sub_00007B50"}
-{"/procedure_size":137,"/rva":60096,"/size":137,"/vaddr":6442511040,"@id":"sub_0000EAC0"}
-{"/procedure_size":111,"/rva":77536,"/size":111,"/vaddr":6442528480,"@id":"sub_00012EE0"}
+{"/rva":24992,"/size":128,"/vaddr":6442475936,"@id":"GetFontFileInfo_Forwarder"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsRealizePalettePresent"}
+{"/rva":29584,"/size":0,"/vaddr":6442480528,"@id":"SetMetaFileBitsEx"}
+{"/rva":10054,"/size":18,"/vaddr":6442460998,"@id":"__imp_load_GetTextExtentPointW"}

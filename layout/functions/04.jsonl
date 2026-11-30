@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":6,"@id":"DdCreateFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49760,"/size":6,"@id":"GdiConvertBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37440,"/size":6,"@id":"SetMagicColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44182,"/size":119,"@id":"sub_0000AC96"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61836,"/size":126,"@id":"sub_0000F18C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33358,"/size":18,"@id":"__DllMainCRTStartup$filt$1"}

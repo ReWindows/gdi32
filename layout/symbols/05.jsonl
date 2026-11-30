@@ -1,7 +1,3 @@
-{"/rva":147733,"/size":0,"/vaddr":6442598677,"@id":"D3DKMTNetDispStopMiracastDisplayDevice"}
-{"/rva":48512,"/size":6,"/vaddr":6442499456,"@id":"EngCreateDeviceSurface"}
-{"/rva":53728,"/size":6,"/vaddr":6442504672,"@id":"GetHFONT"}
-{"/rva":55136,"/size":6,"/vaddr":6442506080,"@id":"SelectBrushLocal"}
-{"/rva":56096,"/size":6,"/vaddr":6442507040,"@id":"bMakePathNameW"}
-{"/procedure_size":88,"/rva":62832,"/size":88,"/vaddr":6442513776,"@id":"sub_0000F570"}
-{"/procedure_size":175,"/rva":81648,"/size":175,"/vaddr":6442532592,"@id":"sub_00013EF0"}
+{"/rva":32984,"/size":40,"/vaddr":6442483928,"@id":"DllMain"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetMetaFileA_Stub"}
+{"/rva":74312,"/size":0,"/vaddr":6442525256,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLA"}

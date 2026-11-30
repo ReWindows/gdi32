@@ -1,5 +1,1 @@
-{"@id":"#ordinal1006","symbol_ids":["#ordinal1006"]}
-{"@id":"CheckColorsInGamut","symbol_ids":["CheckColorsInGamut"]}
-{"@id":"GdiConvertRegion","symbol_ids":["GdiConvertRegion"]}
-{"@id":"GdiPlayEMF","symbol_ids":["GdiPlayEMF"]}
-{"@id":"GetCharWidth32A","symbol_ids":["GetCharWidth32A"]}
+{"@id":"GetCharWidth32A","symbol_ids":["GetCharWidth32A","GetCharWidth32A_Forwarder"]}

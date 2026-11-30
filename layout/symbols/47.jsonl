@@ -1,6 +1,3 @@
-{"/rva":47776,"/size":6,"/vaddr":6442498720,"@id":"DdEntry48"}
-{"/procedure_size":81,"/rva":23856,"/size":81,"/vaddr":6442474800,"@id":"GdiComment"}
-{"/rva":55968,"/size":6,"/vaddr":6442506912,"@id":"UpdateICMRegKeyW"}
-{"/rva":4288,"/size":99,"/vaddr":6442455232,"@id":"sub_000010C0"}
-{"/procedure_size":54,"/rva":31288,"/size":54,"/vaddr":6442482232,"@id":"sub_00007A38"}
-{"/procedure_size":29,"/rva":31648,"/size":29,"/vaddr":6442482592,"@id":"sub_00007BA0"}
+{"/rva":28272,"/size":80,"/vaddr":6442479216,"@id":"CreateMetaFileA_Forwarder"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetOutlineTextMetricsWPresent"}
+{"/rva":8586,"/size":18,"/vaddr":6442459530,"@id":"__imp_load_BitBlt"}

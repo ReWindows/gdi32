@@ -1,4 +1,3 @@
-{"@id":"BRUSHOBJ_hGetColorTransform","symbol_ids":["BRUSHOBJ_hGetColorTransform"]}
-{"@id":"EngAlphaBlend","symbol_ids":["EngAlphaBlend"]}
-{"@id":"GdipIsAssertEnabled","symbol_ids":["GdipIsAssertEnabled"]}
-{"@id":"PolyBezierTo","symbol_ids":["PolyBezierTo"]}
+{"@id":"PolyBezierTo","symbol_ids":["PolyBezierTo","PolyBezierTo_Forwarder"]}
+{"@id":"__imp_load_GetEnhMetaFileBits","symbol_ids":["__imp_load_GetEnhMetaFileBits"]}
+{"@id":"__imp_load_PathToRegion","symbol_ids":["__imp_load_PathToRegion"]}

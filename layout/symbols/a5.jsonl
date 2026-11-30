@@ -1,6 +1,5 @@
-{"/rva":43888,"/size":6,"/vaddr":6442494832,"@id":"#ordinal1006"}
-{"/rva":45344,"/size":6,"/vaddr":6442496288,"@id":"CheckColorsInGamut"}
-{"/rva":141906,"/size":0,"/vaddr":6442592850,"@id":"D3DKMTCreateOverlay"}
-{"/rva":50016,"/size":6,"/vaddr":6442500960,"@id":"GdiConvertRegion"}
-{"/rva":51872,"/size":6,"/vaddr":6442502816,"@id":"GdiPlayEMF"}
-{"/rva":41056,"/size":6,"/vaddr":6442492000,"@id":"GetCharWidth32A"}
+{"/rva":45280,"/size":0,"/vaddr":6442496224,"@id":"??_C@_1EC@CFNBFEHK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":24400,"/size":0,"/vaddr":6442475344,"@id":"GetCharWidth32A"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetKerningPairsWPresent"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsSetTextColorPresent"}
+{"/rva":74944,"/size":0,"/vaddr":6442525888,"@id":"__imp_GetWinMetaFileBits"}

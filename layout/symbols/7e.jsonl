@@ -1,6 +1,2 @@
-{"/rva":45664,"/size":6,"/vaddr":6442496608,"@id":"CopyMetaFileW"}
-{"/rva":139646,"/size":0,"/vaddr":6442590590,"@id":"D3DKMTAcquireKeyedMutex2"}
-{"/rva":147574,"/size":0,"/vaddr":6442598518,"@id":"D3DKMTNetDispStartMiracastDisplayDevice2"}
-{"/rva":50048,"/size":6,"/vaddr":6442500992,"@id":"GdiConvertToDevmodeW"}
-{"/rva":53984,"/size":6,"/vaddr":6442504928,"@id":"GetMiterLimit"}
-{"/procedure_size":78,"/rva":56360,"/size":78,"/vaddr":6442507304,"@id":"sub_0000DC28"}
+{"/rva":73896,"/size":0,"/vaddr":6442524840,"@id":"__imp_CreatePalette"}
+{"/rva":8028,"/size":18,"/vaddr":6442458972,"@id":"__imp_load_GetPixel"}

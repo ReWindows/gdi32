@@ -1,4 +1,2 @@
-{"@id":"ExtSelectClipRgn","symbol_ids":["ExtSelectClipRgn"]}
-{"@id":"GdiDisableUMPDSandboxing","symbol_ids":["GdiDisableUMPDSandboxing"]}
-{"@id":"GetDCBrushColor","symbol_ids":["GetDCBrushColor"]}
-{"@id":"sub_0000F46C","symbol_ids":["sub_0000F46C"]}
+{"@id":"GetDCBrushColor","symbol_ids":["GetDCBrushColor","GetDCBrushColor_Forwarder"]}
+{"@id":"__imp_load_GetEnhMetaFileW","symbol_ids":["__imp_load_GetEnhMetaFileW"]}

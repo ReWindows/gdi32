@@ -1,4 +1,2 @@
-{"/rva":36080,"/size":6,"/vaddr":6442487024,"@id":"ConfigureOPMProtectedOutput"}
-{"/rva":24192,"/size":8,"/vaddr":6442475136,"@id":"LpkGetEditControl"}
-{"/rva":12672,"/size":58,"/vaddr":6442463616,"@id":"sub_00003180"}
-{"/procedure_size":78,"/rva":43040,"/size":78,"/vaddr":6442493984,"@id":"sub_0000A820"}
+{"/rva":32064,"/size":96,"/vaddr":6442483008,"@id":"PtInRegion_Forwarder"}
+{"/rva":11067,"/size":18,"/vaddr":6442462011,"@id":"__imp_load_CreateEnhMetaFileW"}

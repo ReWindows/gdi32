@@ -1,4 +1,1 @@
-{"@id":"CreateBitmapFromDxSurface2","symbol_ids":["CreateBitmapFromDxSurface2"]}
-{"@id":"CreateSessionMappedDIBSection","symbol_ids":["CreateSessionMappedDIBSection"]}
-{"@id":"sub_00011EB8","symbol_ids":["sub_00011EB8"]}
-{"@id":"sub_00013630","symbol_ids":["sub_00013630"]}
+{"@id":"CreateBitmapFromDxSurface2","symbol_ids":["CreateBitmapFromDxSurface2","CreateBitmapFromDxSurface2_Forwarder"]}

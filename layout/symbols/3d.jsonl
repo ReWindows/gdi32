@@ -1,5 +1,7 @@
-{"/rva":141392,"/size":0,"/vaddr":6442592336,"@id":"D3DKMTCreateDoorbell"}
-{"/rva":46976,"/size":6,"/vaddr":6442497920,"@id":"DdEntry25"}
-{"/rva":50720,"/size":6,"/vaddr":6442501664,"@id":"GdiEntry11"}
-{"/procedure_size":314,"/rva":7008,"/size":314,"/vaddr":6442457952,"@id":"GetRgnBox"}
-{"/procedure_size":55,"/rva":24560,"/size":55,"/vaddr":6442475504,"@id":"RealizePalette"}
+{"/rva":31744,"/size":0,"/vaddr":6442482688,"@id":"GetRgnBox"}
+{"/rva":6776,"/size":0,"/vaddr":6442457720,"@id":"IsSetGraphicsModePresent"}
+{"/rva":15712,"/size":0,"/vaddr":6442466656,"@id":"RealizePalette"}
+{"/rva":60692,"/size":0,"/vaddr":6442511636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":9856,"/size":18,"/vaddr":6442460800,"@id":"__imp_load_GetTextAlign"}
+{"/rva":12925,"/size":18,"/vaddr":6442463869,"@id":"__imp_load_PtInRegion"}
+{"/rva":44560,"/size":0,"/vaddr":6442495504,"@id":"__sz_ext_ms_win_gdi_metafile_l1_1_0_dll"}

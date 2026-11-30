@@ -1,4 +1,4 @@
-{"/procedure_size":283,"/rva":15952,"/size":283,"/vaddr":6442466896,"@id":"BitBlt"}
-{"/procedure_size":119,"/rva":50406,"/size":119,"/vaddr":6442501350,"@id":"sub_0000C4E6"}
-{"/procedure_size":210,"/rva":70768,"/size":210,"/vaddr":6442521712,"@id":"sub_00011470"}
-{"/procedure_size":184,"/rva":79808,"/size":184,"/vaddr":6442530752,"@id":"sub_000137C0"}
+{"/rva":16320,"/size":0,"/vaddr":6442467264,"@id":"BitBlt"}
+{"/rva":23840,"/size":128,"/vaddr":6442474784,"@id":"EnumFontsW_Forwarder"}
+{"/rva":7758,"/size":18,"/vaddr":6442458702,"@id":"__imp_load_CreateSolidBrush"}
+{"/rva":6293,"/size":139,"/vaddr":6442457237,"@id":"__imp_load_GetCurrentObject"}

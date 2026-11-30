@@ -1,8 +1,6 @@
-{"/rva":144232,"/size":0,"/vaddr":6442595176,"@id":"D3DKMTEnumProcesses"}
-{"/rva":147415,"/size":0,"/vaddr":6442598359,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceSupport"}
-{"/rva":49152,"/size":6,"/vaddr":6442500096,"@id":"EnumFontsA"}
-{"/rva":51968,"/size":6,"/vaddr":6442502912,"@id":"GdiPlayPrivatePageEMF"}
-{"/procedure_size":81,"/rva":28336,"/size":81,"/vaddr":6442479280,"@id":"GetEnhMetaFileBits"}
-{"/procedure_size":105,"/rva":23088,"/size":105,"/vaddr":6442474032,"@id":"TextOutA"}
-{"/procedure_size":78,"/rva":38052,"/size":78,"/vaddr":6442488996,"@id":"sub_000094A4"}
-{"/procedure_size":364,"/rva":63252,"/size":364,"/vaddr":6442514196,"@id":"sub_0000F714"}
+{"/rva":28720,"/size":0,"/vaddr":6442479664,"@id":"GetEnhMetaFileBits"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"TextOutA"}
+{"/rva":33120,"/size":112,"/vaddr":6442484064,"@id":"__delayLoadHelper2"}
+{"/rva":74088,"/size":0,"/vaddr":6442525032,"@id":"__imp_CreateBitmap"}
+{"/rva":10216,"/size":20,"/vaddr":6442461160,"@id":"__imp_load_AddFontMemResourceEx"}
+{"/rva":12732,"/size":18,"/vaddr":6442463676,"@id":"__imp_load_GetRgnBox"}

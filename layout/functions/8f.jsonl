@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36544,"/size":6,"@id":"EngGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50656,"/size":6,"@id":"GdiEntry1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50752,"/size":6,"@id":"GdiEntry12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15744,"/size":112,"@id":"GetStockObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54208,"/size":6,"@id":"GetStringBitmapA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23744,"/size":99,"@id":"GetTextExtentPoint32A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35694,"/size":6,"@id":"sub_00008B6E"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70132,"/size":308,"@id":"sub_000111F4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15520,"/size":80,"@id":"GetStockObject"}

@@ -1,7 +1,3 @@
-{"@id":"AddFontResourceW","symbol_ids":["AddFontResourceW"]}
-{"@id":"CreateCompatibleBitmap","symbol_ids":["CreateCompatibleBitmap"]}
-{"@id":"CreateDCA","symbol_ids":["CreateDCA"]}
-{"@id":"DdEntry34","symbol_ids":["DdEntry34"]}
-{"@id":"EngCreateClip","symbol_ids":["EngCreateClip"]}
-{"@id":"InternalDeleteDC","symbol_ids":["InternalDeleteDC"]}
-{"@id":"sub_00011A98","symbol_ids":["sub_00011A98"]}
+{"@id":"CreateCompatibleBitmap","symbol_ids":["CreateCompatibleBitmap","CreateCompatibleBitmap_Forwarder"]}
+{"@id":"CreateDCA","symbol_ids":["CreateDCA","CreateDCA_Forwarder"]}
+{"@id":"_initterm_e","symbol_ids":["_initterm_e"]}

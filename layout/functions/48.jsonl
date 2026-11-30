@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55040,"/size":6,"@id":"ResetDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12608,"/size":54,"@id":"sub_00003140"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33460,"/size":41,"@id":"sub_000082B4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61672,"/size":113,"@id":"sub_0000F0E8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75072,"/size":60,"@id":"sub_00012540"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5000,"/size":205,"@id":"IsExcludeClipRectPresent"}

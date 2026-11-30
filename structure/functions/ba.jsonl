@@ -1,1 +1,4 @@
-{"@id":"sub_00009B60","symbol_ids":["sub_00009B60"]}
+{"@id":"IsCreateFontIndirectAPresent","symbol_ids":["IsCreateFontIndirectAPresent","IsCreateFontIndirectWPresent","IsEnumFontFamiliesAPresent","IsEnumFontFamiliesExAPresent","IsEnumFontFamiliesExWPresent","IsGetFontDataPresent","IsGetFontFileDataPresent","IsGetFontFileInfoPresent","IsGetFontRealizationInfoPresent","IsGetTextFaceAPresent","IsGetTextMetricsWPresent","IsTranslateCharsetInfoPresent"]}
+{"@id":"__imp_load_CreateRoundRectRgn","symbol_ids":["__imp_load_CreateRoundRectRgn"]}
+{"@id":"__imp_load_GetObjectType","symbol_ids":["__imp_load_GetObjectType"]}
+{"@id":"__imp_load_PatBlt","symbol_ids":["__imp_load_PatBlt"]}

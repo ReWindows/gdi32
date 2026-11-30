@@ -1,2 +1,4 @@
-{"/rva":48928,"/size":6,"/vaddr":6442499872,"@id":"EngMultiByteToWideChar"}
-{"/rva":53504,"/size":6,"/vaddr":6442504448,"@id":"GetEnhMetaFilePixelFormat"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsOffsetWindowOrgExPresent"}
+{"/rva":5000,"/size":205,"/vaddr":6442455944,"@id":"IsRectVisiblePresent"}
+{"/rva":73760,"/size":0,"/vaddr":6442524704,"@id":"__imp_CreateDCW"}
+{"/rva":75224,"/size":0,"/vaddr":6442526168,"@id":"__imp_DeleteObject"}

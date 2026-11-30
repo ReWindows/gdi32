@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45632,"/size":6,"@id":"CopyMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53440,"/size":6,"@id":"GetEUDCTimeStampExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53760,"/size":6,"@id":"GetICMProfileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54368,"/size":6,"@id":"GetViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55744,"/size":6,"@id":"SetTextJustification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40550,"/size":119,"@id":"sub_00009E66"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11473,"/size":19,"@id":"__imp_load_FillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6684,"/size":18,"@id":"__imp_load_GetPaletteEntries"}

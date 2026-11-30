@@ -1,6 +1,1 @@
-{"@id":"EngStretchBlt","symbol_ids":["EngStretchBlt"]}
-{"@id":"FrameRgn","symbol_ids":["FrameRgn"]}
-{"@id":"GetBitmapDpiScaleValue","symbol_ids":["GetBitmapDpiScaleValue"]}
-{"@id":"GetPhysicalMonitorDescription","symbol_ids":["GetPhysicalMonitorDescription"]}
-{"@id":"sub_00008B92","symbol_ids":["sub_00008B92"]}
-{"@id":"sub_0000E9CC","symbol_ids":["sub_0000E9CC"]}
+{"@id":"__imp_load_GetLayout","symbol_ids":["__imp_load_GetLayout"]}

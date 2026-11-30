@@ -1,5 +1,7 @@
-{"/rva":45440,"/size":6,"/vaddr":6442496384,"@id":"ClearBrushAttributes"}
-{"/rva":140260,"/size":0,"/vaddr":6442591204,"@id":"D3DKMTCheckMultiPlaneOverlaySupport"}
-{"/procedure_size":95,"/rva":4176,"/size":95,"/vaddr":6442455120,"@id":"sub_00001050"}
-{"/procedure_size":65,"/rva":31152,"/size":65,"/vaddr":6442482096,"@id":"sub_000079B0"}
-{"/procedure_size":93,"/rva":60320,"/size":93,"/vaddr":6442511264,"@id":"sub_0000EBA0"}
+{"/rva":44928,"/size":0,"/vaddr":6442495872,"@id":"??_C@_1EK@FCDKNAOF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":13824,"/size":80,"/vaddr":6442464768,"@id":"CreateCompatibleDC_Forwarder"}
+{"/rva":13632,"/size":96,"/vaddr":6442464576,"@id":"GetClipRgn_Forwarder"}
+{"/rva":7028,"/size":0,"/vaddr":6442457972,"@id":"IsGetWindowOrgExPresent"}
+{"/rva":32512,"/size":128,"/vaddr":6442483456,"@id":"SetRectRgn_Forwarder"}
+{"/rva":22016,"/size":112,"/vaddr":6442472960,"@id":"SetViewportOrgEx_Forwarder"}
+{"/rva":7511,"/size":18,"/vaddr":6442458455,"@id":"__imp_load_SetPixelFormat"}

@@ -1,2 +1,2 @@
-{"/procedure_size":118,"/rva":24208,"/size":118,"/vaddr":6442475152,"@id":"ExtEscape"}
-{"/rva":4496,"/size":12,"/vaddr":6442455440,"@id":"sub_00001190"}
+{"/rva":30416,"/size":0,"/vaddr":6442481360,"@id":"ExtEscape"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsGetRegionDataPresent"}

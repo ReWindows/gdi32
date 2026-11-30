@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35968,"/size":6,"@id":"BRUSHOBJ_pvAllocRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48800,"/size":6,"@id":"EngGetDriverName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36976,"/size":6,"@id":"GetCertificate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39456,"/size":6,"@id":"GetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28704,"/size":83,"@id":"PolyBezier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24336,"/size":96,"@id":"SetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13216,"/size":410,"@id":"sub_000033A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38726,"/size":119,"@id":"sub_00009746"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63624,"/size":364,"@id":"sub_0000F888"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75152,"/size":73,"@id":"sub_00012590"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19312,"/size":96,"@id":"GetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8226,"/size":18,"@id":"__imp_load_SetWindowOrgEx"}

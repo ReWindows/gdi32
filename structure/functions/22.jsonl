@@ -1,6 +1,2 @@
-{"@id":"DdEntry26","symbol_ids":["DdEntry26"]}
-{"@id":"DdQueryVisRgnUniqueness","symbol_ids":["DdQueryVisRgnUniqueness"]}
-{"@id":"GetMetaFileBitsEx","symbol_ids":["GetMetaFileBitsEx"]}
-{"@id":"sub_00007900","symbol_ids":["sub_00007900"]}
-{"@id":"sub_00007FF0","symbol_ids":["sub_00007FF0"]}
-{"@id":"sub_00008B56","symbol_ids":["sub_00008B56"]}
+{"@id":"GetMetaFileBitsEx","symbol_ids":["GetMetaFileBitsEx","GetMetaFileBitsEx_Forwarder"]}
+{"@id":"__imp_load_ExcludeClipRect","symbol_ids":["__imp_load_ExcludeClipRect"]}

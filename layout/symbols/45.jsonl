@@ -1,3 +1,4 @@
-{"/rva":45376,"/size":6,"/vaddr":6442496320,"@id":"Chord"}
-{"/rva":144594,"/size":0,"/vaddr":6442595538,"@id":"D3DKMTFreeGpuVirtualAddress"}
-{"/procedure_size":36,"/rva":79024,"/size":36,"/vaddr":6442529968,"@id":"sub_000134B0"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"Arc_Stub"}
+{"/rva":27104,"/size":96,"/vaddr":6442478048,"@id":"GetTextFaceW_Forwarder"}
+{"/rva":13336,"/size":0,"/vaddr":6442464280,"@id":"IsStartDocWPresent"}
+{"/rva":32352,"/size":80,"/vaddr":6442483296,"@id":"SetMetaRgn_Forwarder"}

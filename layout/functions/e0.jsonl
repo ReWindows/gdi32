@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44048,"/size":6,"@id":"#ordinal1000"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51328,"/size":6,"@id":"GdiGetDevmodeForPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39584,"/size":6,"@id":"SetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32064,"/size":131,"@id":"sub_00007D40"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38336,"/size":78,"@id":"sub_000095C0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6944,"/size":84,"@id":"IsCreateBitmapIndirectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20784,"/size":112,"@id":"SetBrushOrgEx"}

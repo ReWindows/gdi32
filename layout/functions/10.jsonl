@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47328,"/size":6,"@id":"DdEntry35"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52640,"/size":6,"@id":"GditPushCallerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":232,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33430,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}

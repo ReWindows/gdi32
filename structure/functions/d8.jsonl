@@ -1,4 +1,3 @@
-{"@id":"AddFontResourceExW","symbol_ids":["AddFontResourceExW"]}
-{"@id":"ChoosePixelFormat","symbol_ids":["ChoosePixelFormat"]}
-{"@id":"SetMapMode","symbol_ids":["SetMapMode"]}
-{"@id":"sub_0000FB20","symbol_ids":["sub_0000FB20"]}
+{"@id":"ChoosePixelFormat","symbol_ids":["ChoosePixelFormat","ChoosePixelFormat_Forwarder"]}
+{"@id":"SetMapMode","symbol_ids":["SetMapMode","SetMapMode_Forwarder"]}
+{"@id":"__imp_load_GetTextFaceA","symbol_ids":["__imp_load_GetTextFaceA"]}

@@ -1,9 +1,3 @@
-{"/procedure_size":101,"/rva":58768,"/size":101,"/vaddr":6442509712,"@id":"#ordinal1008"}
-{"/rva":142994,"/size":0,"/vaddr":6442593938,"@id":"D3DKMTDestroyKeyedMutex"}
-{"/rva":146819,"/size":0,"/vaddr":6442597763,"@id":"D3DKMTInvalidateCache"}
-{"/rva":146984,"/size":0,"/vaddr":6442597928,"@id":"D3DKMTLock2"}
-{"/rva":36704,"/size":6,"/vaddr":6442487648,"@id":"EngTextOut"}
-{"/rva":36896,"/size":6,"/vaddr":6442487840,"@id":"GdiGetSpoolMessage"}
-{"/rva":39296,"/size":6,"/vaddr":6442490240,"@id":"GetBrushOrgEx"}
-{"/rva":53664,"/size":6,"/vaddr":6442504608,"@id":"GetGlyphOutlineWow"}
-{"/rva":58246,"/size":6,"/vaddr":6442509190,"@id":"sub_0000E386"}
+{"/rva":18480,"/size":0,"/vaddr":6442469424,"@id":"GetBrushOrgEx"}
+{"/rva":74856,"/size":0,"/vaddr":6442525800,"@id":"__imp_GetTextAlign"}
+{"/rva":74112,"/size":0,"/vaddr":6442525056,"@id":"__imp_StretchBlt"}

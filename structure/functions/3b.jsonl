@@ -1,10 +1,2 @@
-{"@id":"BRUSHOBJ_pvAllocRbrush","symbol_ids":["BRUSHOBJ_pvAllocRbrush"]}
-{"@id":"EngGetDriverName","symbol_ids":["EngGetDriverName"]}
-{"@id":"GetCertificate","symbol_ids":["GetCertificate"]}
-{"@id":"GetWorldTransform","symbol_ids":["GetWorldTransform"]}
-{"@id":"PolyBezier","symbol_ids":["PolyBezier"]}
-{"@id":"SetMiterLimit","symbol_ids":["SetMiterLimit"]}
-{"@id":"sub_000033A0","symbol_ids":["sub_000033A0"]}
-{"@id":"sub_00009746","symbol_ids":["sub_00009746"]}
-{"@id":"sub_0000F888","symbol_ids":["sub_0000F888"]}
-{"@id":"sub_00012590","symbol_ids":["sub_00012590"]}
+{"@id":"GetWorldTransform","symbol_ids":["GetWorldTransform","GetWorldTransform_Forwarder"]}
+{"@id":"__imp_load_SetWindowOrgEx","symbol_ids":["__imp_load_SetWindowOrgEx"]}

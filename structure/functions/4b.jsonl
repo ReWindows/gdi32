@@ -1,3 +1,2 @@
-{"@id":"EngPaint","symbol_ids":["EngPaint"]}
-{"@id":"FillRgn","symbol_ids":["FillRgn"]}
-{"@id":"sub_000104DC","symbol_ids":["sub_000104DC"]}
+{"@id":"FillRgn","symbol_ids":["FillRgn","FillRgn_Forwarder"]}
+{"@id":"__imp_load_CreateFontIndirectW","symbol_ids":["__imp_load_CreateFontIndirectW"]}

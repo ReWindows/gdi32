@@ -1,9 +1,4 @@
-{"/rva":52672,"/size":6,"/vaddr":6442503616,"@id":"GetArcDirection"}
-{"/rva":53888,"/size":6,"/vaddr":6442504832,"@id":"GetMetaFileA"}
-{"/procedure_size":934,"/rva":7456,"/size":934,"/vaddr":6442458400,"@id":"InternalDeleteObject"}
-{"/rva":54432,"/size":6,"/vaddr":6442505376,"@id":"IsValidEnhMetaRecordOffExt"}
-{"/rva":54816,"/size":6,"/vaddr":6442505760,"@id":"PolyTextOutA"}
-{"/rva":39680,"/size":6,"/vaddr":6442490624,"@id":"SetLayout"}
-{"/procedure_size":20,"/rva":33016,"/size":20,"/vaddr":6442483960,"@id":"sub_000080F8"}
-{"/procedure_size":106,"/rva":59568,"/size":106,"/vaddr":6442510512,"@id":"sub_0000E8B0"}
-{"/rva":76564,"/size":82,"/vaddr":6442527508,"@id":"sub_00012B14"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"ExtCreatePen_Stub"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetMetaFileA"}
+{"/rva":21456,"/size":0,"/vaddr":6442472400,"@id":"SetLayout"}
+{"/rva":74688,"/size":0,"/vaddr":6442525632,"@id":"__imp_SetTextColor"}

@@ -1,5 +1,2 @@
-{"@id":"DDCCIGetVCPFeature","symbol_ids":["DDCCIGetVCPFeature"]}
-{"@id":"GetLogColorSpaceA","symbol_ids":["GetLogColorSpaceA"]}
-{"@id":"SetBitmapDimensionEx","symbol_ids":["SetBitmapDimensionEx"]}
-{"@id":"StretchBlt","symbol_ids":["StretchBlt"]}
-{"@id":"sub_00008438","symbol_ids":["sub_00008438"]}
+{"@id":"StretchBlt","symbol_ids":["StretchBlt","StretchBlt_Forwarder"]}
+{"@id":"__imp_load_GetFontData","symbol_ids":["__imp_load_GetFontData"]}

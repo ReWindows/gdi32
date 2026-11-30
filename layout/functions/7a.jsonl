@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45184,"/size":6,"@id":"AddFontResourceTracking"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45728,"/size":6,"@id":"CreateColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27504,"/size":99,"@id":"CreateEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37184,"/size":6,"@id":"GetSuggestedOPMProtectedOutputArraySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55072,"/size":6,"@id":"ScaleViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68252,"/size":444,"@id":"sub_00010A9C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28016,"/size":128,"@id":"CreateEnhMetaFileA"}

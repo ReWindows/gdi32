@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44800,"/size":6,"@id":"ModerncoreDeleteDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":43,"@id":"sub_00001130"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33340,"/size":18,"@id":"__DllMainCRTStartup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5772,"/size":18,"@id":"__imp_load_DeleteDC"}

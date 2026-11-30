@@ -1,4 +1,6 @@
-{"/rva":156016,"/size":0,"/vaddr":6442606960,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
-{"/rva":51520,"/size":6,"/vaddr":6442502464,"@id":"GdiGetSpoolFileHandle"}
-{"/rva":183280,"/size":0,"/vaddr":6442634224,"@id":"pGdiSharedMemory"}
-{"/procedure_size":31,"/rva":62532,"/size":31,"/vaddr":6442513476,"@id":"sub_0000F444"}
+{"/rva":24512,"/size":112,"/vaddr":6442475456,"@id":"GetCharWidthA_Forwarder"}
+{"/rva":25872,"/size":96,"/vaddr":6442476816,"@id":"GetOutlineTextMetricsW_Forwarder"}
+{"/rva":26352,"/size":80,"/vaddr":6442477296,"@id":"GetTextColor_Forwarder"}
+{"/rva":27200,"/size":96,"/vaddr":6442478144,"@id":"GetTextMetricsW_Forwarder"}
+{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetOutlineTextMetricsAPresent"}
+{"/rva":74776,"/size":0,"/vaddr":6442525720,"@id":"__imp_GetTextCharset"}

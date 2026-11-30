@@ -1,0 +1,4 @@
+{"/rva":13504,"/size":128,"/vaddr":6442464448,"@id":"ExcludeClipRect_Forwarder"}
+{"/rva":17824,"/size":64,"/vaddr":6442468768,"@id":"GdiFlush_Forwarder"}
+{"/rva":9820,"/size":18,"/vaddr":6442460764,"@id":"__imp_load_TextOutW"}
+{"/rva":65536,"/size":0,"/vaddr":6442516480,"@id":"__security_cookie"}

@@ -1,6 +1,7 @@
-{"/rva":58320,"/size":15,"/vaddr":6442509264,"@id":"AbortDoc"}
-{"/rva":46624,"/size":6,"/vaddr":6442497568,"@id":"DdEntry15"}
-{"/rva":52704,"/size":6,"/vaddr":6442503648,"@id":"GetAspectRatioFilterEx"}
-{"/rva":36992,"/size":6,"/vaddr":6442487936,"@id":"GetCertificateByHandle"}
-{"/rva":183224,"/size":0,"/vaddr":6442634168,"@id":"gMaxGdiHandleCount"}
-{"/rva":74856,"/size":11,"/vaddr":6442525800,"@id":"sub_00012468"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"AbortDoc"}
+{"/rva":31248,"/size":96,"/vaddr":6442482192,"@id":"EqualRgn_Forwarder"}
+{"/rva":11196,"/size":0,"/vaddr":6442462140,"@id":"IsEndPathPresent"}
+{"/rva":22640,"/size":224,"/vaddr":6442473584,"@id":"StretchDIBits_Forwarder"}
+{"/rva":47292,"/size":0,"/vaddr":6442498236,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_create_l1_1_2_dll"}
+{"/rva":11103,"/size":18,"/vaddr":6442462047,"@id":"__imp_load_SetEnhMetaFileBits"}
+{"/rva":11914,"/size":0,"/vaddr":6442462858,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_1_dll"}

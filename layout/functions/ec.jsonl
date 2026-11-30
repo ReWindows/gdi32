@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15408,"/size":83,"@id":"ExtSelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50400,"/size":6,"@id":"GdiDisableUMPDSandboxing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37712,"/size":6,"@id":"GetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62572,"/size":30,"@id":"sub_0000F46C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14816,"/size":80,"@id":"GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11139,"/size":18,"@id":"__imp_load_GetEnhMetaFileW"}

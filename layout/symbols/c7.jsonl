@@ -1,8 +1,5 @@
-{"/procedure_size":97,"/rva":58480,"/size":97,"/vaddr":6442509424,"@id":"AnimatePalette"}
-{"/rva":45472,"/size":6,"/vaddr":6442496416,"@id":"ColorCorrectPalette"}
-{"/rva":47872,"/size":6,"/vaddr":6442498816,"@id":"DdEntry50"}
-{"/rva":52256,"/size":6,"/vaddr":6442503200,"@id":"GdiSetBatchLimit"}
-{"/rva":53408,"/size":6,"/vaddr":6442504352,"@id":"GetEUDCTimeStamp"}
-{"/procedure_size":65,"/rva":27856,"/size":65,"/vaddr":6442478800,"@id":"GetNearestPaletteIndex"}
-{"/procedure_size":97,"/rva":27392,"/size":97,"/vaddr":6442478336,"@id":"GetSystemPaletteEntries"}
-{"/procedure_size":119,"/rva":42470,"/size":119,"/vaddr":6442493414,"@id":"sub_0000A5E6"}
+{"/rva":15072,"/size":0,"/vaddr":6442466016,"@id":"GetNearestPaletteIndex"}
+{"/rva":15600,"/size":0,"/vaddr":6442466544,"@id":"GetSystemPaletteEntries"}
+{"/rva":10320,"/size":0,"/vaddr":6442461264,"@id":"IsCloseMetaFilePresent"}
+{"/rva":74408,"/size":0,"/vaddr":6442525352,"@id":"__imp_GetBrushOrgEx"}
+{"/rva":8424,"/size":18,"/vaddr":6442459368,"@id":"__imp_load_SetPixel"}

@@ -1,4 +1,2 @@
-{"@id":"GetGlyphIndicesW","symbol_ids":["GetGlyphIndicesW"]}
-{"@id":"PATHOBJ_vEnumStartClipLines","symbol_ids":["PATHOBJ_vEnumStartClipLines"]}
-{"@id":"SetFontEnumeration","symbol_ids":["SetFontEnumeration"]}
-{"@id":"TranslateCharsetInfo","symbol_ids":["TranslateCharsetInfo"]}
+{"@id":"GetGlyphIndicesW","symbol_ids":["GetGlyphIndicesW","GetGlyphIndicesW_Forwarder"]}
+{"@id":"TranslateCharsetInfo","symbol_ids":["TranslateCharsetInfo","TranslateCharsetInfo_Forwarder"]}

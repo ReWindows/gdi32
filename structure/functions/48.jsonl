@@ -1,5 +1,1 @@
-{"@id":"ResetDCA","symbol_ids":["ResetDCA"]}
-{"@id":"sub_00003140","symbol_ids":["sub_00003140"]}
-{"@id":"sub_000082B4","symbol_ids":["sub_000082B4"]}
-{"@id":"sub_0000F0E8","symbol_ids":["sub_0000F0E8"]}
-{"@id":"sub_00012540","symbol_ids":["sub_00012540"]}
+{"@id":"IsExcludeClipRectPresent","symbol_ids":["IsExcludeClipRectPresent","IsGetClipRgnPresent","IsRectVisiblePresent"]}

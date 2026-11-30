@@ -1,6 +1,0 @@
-{"@id":"CombineTransform","symbol_ids":["CombineTransform"]}
-{"@id":"CreateHatchBrush","symbol_ids":["CreateHatchBrush"]}
-{"@id":"GdiReleaseLocalDC","symbol_ids":["GdiReleaseLocalDC"]}
-{"@id":"GetGlyphOutline","symbol_ids":["GetGlyphOutline"]}
-{"@id":"SetArcDirection","symbol_ids":["SetArcDirection"]}
-{"@id":"sub_00014162","symbol_ids":["sub_00014162"]}

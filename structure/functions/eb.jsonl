@@ -1,5 +1,3 @@
-{"@id":"CreateDIBSection","symbol_ids":["CreateDIBSection"]}
-{"@id":"DdEntry2","symbol_ids":["DdEntry2"]}
-{"@id":"DdEntry55","symbol_ids":["DdEntry55"]}
-{"@id":"sub_000079F8","symbol_ids":["sub_000079F8"]}
-{"@id":"sub_00009450","symbol_ids":["sub_00009450"]}
+{"@id":"CreateDIBSection","symbol_ids":["CreateDIBSection","CreateDIBSection_Forwarder"]}
+{"@id":"__imp_load_GetTextExtentPoint32W","symbol_ids":["__imp_load_GetTextExtentPoint32W"]}
+{"@id":"__imp_load_SwapBuffers","symbol_ids":["__imp_load_SwapBuffers"]}

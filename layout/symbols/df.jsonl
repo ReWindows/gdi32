@@ -1,3 +1,9 @@
-{"/rva":141847,"/size":0,"/vaddr":6442592791,"@id":"D3DKMTCreateOutputDupl"}
-{"/rva":37744,"/size":6,"/vaddr":6442488688,"@id":"GetDCOrgEx"}
-{"/rva":41472,"/size":6,"/vaddr":6442492416,"@id":"TextOutW"}
+{"/rva":14896,"/size":0,"/vaddr":6442465840,"@id":"GetDCOrgEx"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetROP2_Stub"}
+{"/rva":11492,"/size":205,"/vaddr":6442462436,"@id":"IsEndGdiRenderingPresent"}
+{"/rva":11752,"/size":84,"/vaddr":6442462696,"@id":"IsExtEscapePresent"}
+{"/rva":27616,"/size":0,"/vaddr":6442478560,"@id":"TextOutW"}
+{"/rva":73880,"/size":0,"/vaddr":6442524824,"@id":"__imp_SetDCBrushColor"}
+{"/rva":10905,"/size":18,"/vaddr":6442461849,"@id":"__imp_load_EnumMetaFile"}
+{"/rva":6738,"/size":18,"/vaddr":6442457682,"@id":"__imp_load_SelectObject"}
+{"/rva":53336,"/size":0,"/vaddr":6442504280,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLB"}

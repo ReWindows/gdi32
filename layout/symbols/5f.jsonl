@@ -1,7 +1,6 @@
-{"/procedure_size":470,"/rva":4528,"/size":470,"/vaddr":6442455472,"@id":"CreateRectRgn"}
-{"/rva":36192,"/size":6,"/vaddr":6442487136,"@id":"DDCCIGetTimingReport"}
-{"/rva":48224,"/size":6,"/vaddr":6442499168,"@id":"DescribePixelFormat"}
-{"/rva":49344,"/size":6,"/vaddr":6442500288,"@id":"ExtFloodFill"}
-{"/rva":183272,"/size":0,"/vaddr":6442634216,"@id":"g_systemCallFilterId"}
-{"/rva":35584,"/size":5,"/vaddr":6442486528,"@id":"sub_00008B00"}
-{"/procedure_size":192,"/rva":72404,"/size":192,"/vaddr":6442523348,"@id":"sub_00011AD4"}
+{"/rva":31008,"/size":0,"/vaddr":6442481952,"@id":"CreateRectRgn"}
+{"/rva":12648,"/size":0,"/vaddr":6442463592,"@id":"IsCreateRoundRectRgnPresent"}
+{"/rva":74632,"/size":0,"/vaddr":6442525576,"@id":"__imp_GetTextExtentExPointW"}
+{"/rva":8550,"/size":18,"/vaddr":6442459494,"@id":"__imp_load_GetWindowExtEx"}
+{"/rva":7776,"/size":18,"/vaddr":6442458720,"@id":"__imp_load_LPtoDP"}
+{"/rva":7245,"/size":0,"/vaddr":6442458189,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_1_dll"}

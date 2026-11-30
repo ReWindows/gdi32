@@ -1,5 +1,3 @@
-{"@id":"PATHOBJ_vEnumStart","symbol_ids":["PATHOBJ_vEnumStart"]}
-{"@id":"SetBkColor","symbol_ids":["SetBkColor"]}
-{"@id":"SetDCBrushColor","symbol_ids":["SetDCBrushColor"]}
-{"@id":"sub_0000AFA6","symbol_ids":["sub_0000AFA6"]}
-{"@id":"sub_0001398C","symbol_ids":["sub_0001398C"]}
+{"@id":"SetBkColor","symbol_ids":["SetBkColor","SetBkColor_Forwarder"]}
+{"@id":"SetDCBrushColor","symbol_ids":["SetDCBrushColor","SetDCBrushColor_Forwarder"]}
+{"@id":"__imp_load_GetFontRealizationInfo","symbol_ids":["__imp_load_GetFontRealizationInfo"]}

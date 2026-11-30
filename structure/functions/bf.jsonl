@@ -1,5 +1,1 @@
-{"@id":"CloseMetaFile","symbol_ids":["CloseMetaFile"]}
-{"@id":"CreateDPIScaledDIBSection","symbol_ids":["CreateDPIScaledDIBSection"]}
-{"@id":"GetCharABCWidthsI","symbol_ids":["GetCharABCWidthsI"]}
-{"@id":"GetCharWidth32W","symbol_ids":["GetCharWidth32W"]}
-{"@id":"OffsetClipRgn","symbol_ids":["OffsetClipRgn"]}
+{"@id":"CloseMetaFile","symbol_ids":["CloseMetaFile","CloseMetaFile_Forwarder"]}

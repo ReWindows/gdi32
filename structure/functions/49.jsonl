@@ -1,6 +1,3 @@
-{"@id":"EngFillPath","symbol_ids":["EngFillPath"]}
-{"@id":"FONTOBJ_pxoGetXform","symbol_ids":["FONTOBJ_pxoGetXform"]}
-{"@id":"GetClipRgn","symbol_ids":["GetClipRgn"]}
-{"@id":"GetFontUnicodeRanges","symbol_ids":["GetFontUnicodeRanges"]}
-{"@id":"sub_00008480","symbol_ids":["sub_00008480"]}
-{"@id":"sub_00013720","symbol_ids":["sub_00013720"]}
+{"@id":"GetClipRgn","symbol_ids":["GetClipRgn","GetClipRgn_Forwarder"]}
+{"@id":"GetFontUnicodeRanges","symbol_ids":["GetFontUnicodeRanges","GetFontUnicodeRanges_Forwarder"]}
+{"@id":"__imp_load_EnumObjects","symbol_ids":["__imp_load_EnumObjects"]}

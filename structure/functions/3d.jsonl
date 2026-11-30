@@ -1,4 +1,4 @@
-{"@id":"DdEntry25","symbol_ids":["DdEntry25"]}
-{"@id":"GdiEntry11","symbol_ids":["GdiEntry11"]}
-{"@id":"GetRgnBox","symbol_ids":["GetRgnBox"]}
-{"@id":"RealizePalette","symbol_ids":["RealizePalette"]}
+{"@id":"GetRgnBox","symbol_ids":["GetRgnBox","GetRgnBox_Forwarder"]}
+{"@id":"RealizePalette","symbol_ids":["RealizePalette","RealizePalette_Forwarder"]}
+{"@id":"__imp_load_GetTextAlign","symbol_ids":["__imp_load_GetTextAlign"]}
+{"@id":"__imp_load_PtInRegion","symbol_ids":["__imp_load_PtInRegion"]}

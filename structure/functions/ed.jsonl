@@ -1,6 +1,1 @@
-{"@id":"CopyEnhMetaFileA","symbol_ids":["CopyEnhMetaFileA"]}
-{"@id":"CreateRectRgnIndirect","symbol_ids":["CreateRectRgnIndirect"]}
-{"@id":"GdiConvertEnhMetaFile","symbol_ids":["GdiConvertEnhMetaFile"]}
-{"@id":"GdiEndDocEMF","symbol_ids":["GdiEndDocEMF"]}
-{"@id":"GdiGetDC","symbol_ids":["GdiGetDC"]}
-{"@id":"GdiGetLocalDC","symbol_ids":["GdiGetLocalDC"]}
+{"@id":"CreateRectRgnIndirect","symbol_ids":["CreateRectRgnIndirect","CreateRectRgnIndirect_Forwarder"]}

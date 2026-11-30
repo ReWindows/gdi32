@@ -1,8 +1,1 @@
-{"@id":"EngGradientFill","symbol_ids":["EngGradientFill"]}
-{"@id":"GdiEntry1","symbol_ids":["GdiEntry1"]}
-{"@id":"GdiEntry12","symbol_ids":["GdiEntry12"]}
-{"@id":"GetStockObject","symbol_ids":["GetStockObject"]}
-{"@id":"GetStringBitmapA","symbol_ids":["GetStringBitmapA"]}
-{"@id":"GetTextExtentPoint32A","symbol_ids":["GetTextExtentPoint32A"]}
-{"@id":"sub_00008B6E","symbol_ids":["sub_00008B6E"]}
-{"@id":"sub_000111F4","symbol_ids":["sub_000111F4"]}
+{"@id":"GetStockObject","symbol_ids":["GetStockObject","GetStockObject_Forwarder"]}

@@ -1,6 +1,10 @@
-{"/procedure_size":97,"/rva":24800,"/size":97,"/vaddr":6442475744,"@id":"GetPaletteEntries"}
-{"/rva":54240,"/size":6,"/vaddr":6442505184,"@id":"GetSystemPaletteUse"}
-{"/procedure_size":81,"/rva":27200,"/size":81,"/vaddr":6442478144,"@id":"GetTextFaceA"}
-{"/rva":167410,"/size":0,"/vaddr":6442618354,"@id":"ScriptString_pLogAttr"}
-{"/procedure_size":97,"/rva":17456,"/size":97,"/vaddr":6442468400,"@id":"SetViewportOrgEx"}
-{"/rva":56032,"/size":6,"/vaddr":6442506976,"@id":"XLATEOBJ_piVector"}
+{"/rva":15408,"/size":0,"/vaddr":6442466352,"@id":"GetPaletteEntries"}
+{"/rva":27008,"/size":0,"/vaddr":6442477952,"@id":"GetTextFaceA"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetViewportExtEx_Stub"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsGetDCOrgExPresent"}
+{"/rva":22016,"/size":0,"/vaddr":6442472960,"@id":"SetViewportOrgEx"}
+{"/rva":74248,"/size":0,"/vaddr":6442525192,"@id":"__imp_CreatePatternBrush"}
+{"/rva":75360,"/size":0,"/vaddr":6442526304,"@id":"__imp_RectInRegion"}
+{"/rva":8316,"/size":18,"/vaddr":6442459260,"@id":"__imp_load_CreateDIBitmap"}
+{"/rva":13051,"/size":18,"/vaddr":6442463995,"@id":"__imp_load_SetPolyFillMode"}
+{"/rva":44256,"/size":0,"/vaddr":6442495200,"@id":"__sz_ext_ms_win_gdi_font_l1_1_2_dll"}

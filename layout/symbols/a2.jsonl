@@ -1,3 +1,3 @@
-{"/rva":153618,"/size":0,"/vaddr":6442604562,"@id":"D3DKMTShareObjects"}
-{"/rva":50784,"/size":6,"/vaddr":6442501728,"@id":"GdiEntry14"}
-{"/rva":35600,"/size":3,"/vaddr":6442486544,"@id":"sub_00008B10"}
+{"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"IsAddFontMemResourceExPresent"}
+{"/rva":47612,"/size":0,"/vaddr":6442498556,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_1_dll"}
+{"/rva":74624,"/size":0,"/vaddr":6442525568,"@id":"__imp_GetOutlineTextMetricsW"}

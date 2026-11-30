@@ -1,5 +1,8 @@
-{"/rva":45216,"/size":6,"/vaddr":6442496160,"@id":"AngleArc"}
-{"/rva":150160,"/size":0,"/vaddr":6442601104,"@id":"D3DKMTQueryAllocationResidency"}
-{"/rva":50112,"/size":6,"/vaddr":6442501056,"@id":"GdiCreateLocalMetaFilePict"}
-{"/rva":44176,"/size":6,"/vaddr":6442495120,"@id":"SetDeviceGammaRamp"}
-{"/procedure_size":158,"/rva":30812,"/size":158,"/vaddr":6442481756,"@id":"sub_0000785C"}
+{"/rva":18848,"/size":80,"/vaddr":6442469792,"@id":"GetMapMode_Forwarder"}
+{"/rva":10320,"/size":0,"/vaddr":6442461264,"@id":"IsCreateMetaFileAPresent"}
+{"/rva":41744,"/size":0,"/vaddr":6442492688,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":75208,"/size":0,"/vaddr":6442526152,"@id":"__imp_ExtEscape"}
+{"/rva":9730,"/size":18,"/vaddr":6442460674,"@id":"__imp_load_EnumFontFamiliesA"}
+{"/rva":6666,"/size":18,"/vaddr":6442457610,"@id":"__imp_load_RealizePalette"}
+{"/rva":45232,"/size":0,"/vaddr":6442496176,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":49128,"/size":0,"/vaddr":6442500072,"@id":"ext-ms-win-gdi-font-l1-1-1_NULL_THUNK_DATA_DLN"}

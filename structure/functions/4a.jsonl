@@ -1,4 +1,2 @@
-{"@id":"EngStretchBltROP","symbol_ids":["EngStretchBltROP"]}
-{"@id":"GdiIsMetaPrintDC","symbol_ids":["GdiIsMetaPrintDC"]}
-{"@id":"GetCharABCWidthsFloatA","symbol_ids":["GetCharABCWidthsFloatA"]}
-{"@id":"SetStretchBltMode","symbol_ids":["SetStretchBltMode"]}
+{"@id":"SetStretchBltMode","symbol_ids":["SetStretchBltMode","SetStretchBltMode_Forwarder"]}
+{"@id":"__imp_load_TranslateCharsetInfo","symbol_ids":["__imp_load_TranslateCharsetInfo"]}

@@ -1,3 +1,9 @@
-{"/rva":152442,"/size":0,"/vaddr":6442603386,"@id":"D3DKMTSetGammaRamp"}
-{"/rva":153295,"/size":0,"/vaddr":6442604239,"@id":"D3DKMTSetVidPnSourceHwProtection"}
-{"/procedure_size":78,"/rva":39776,"/size":78,"/vaddr":6442490720,"@id":"sub_00009B60"}
+{"/rva":8724,"/size":0,"/vaddr":6442459668,"@id":"IsCreateFontIndirectAPresent"}
+{"/rva":6052,"/size":0,"/vaddr":6442456996,"@id":"IsGetCurrentObjectPresent"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsPatBltPresent"}
+{"/rva":21712,"/size":112,"/vaddr":6442472656,"@id":"SetPixel_Forwarder"}
+{"/rva":73736,"/size":0,"/vaddr":6442524680,"@id":"__imp_GetClipRgn"}
+{"/rva":74872,"/size":0,"/vaddr":6442525816,"@id":"__imp_GetTextExtentExPointI"}
+{"/rva":13105,"/size":18,"/vaddr":6442464049,"@id":"__imp_load_CreateRoundRectRgn"}
+{"/rva":6275,"/size":18,"/vaddr":6442457219,"@id":"__imp_load_GetObjectType"}
+{"/rva":8370,"/size":18,"/vaddr":6442459314,"@id":"__imp_load_PatBlt"}

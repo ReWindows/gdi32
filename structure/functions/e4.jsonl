@@ -1,4 +1,4 @@
-{"@id":"DdEntry14","symbol_ids":["DdEntry14"]}
-{"@id":"GetTextAlign","symbol_ids":["GetTextAlign"]}
-{"@id":"GetTextExtentPointI","symbol_ids":["GetTextExtentPointI"]}
-{"@id":"SetICMProfileW","symbol_ids":["SetICMProfileW"]}
+{"@id":"GetTextAlign","symbol_ids":["GetTextAlign","GetTextAlign_Forwarder"]}
+{"@id":"__imp_load_CreateBitmapIndirect","symbol_ids":["__imp_load_CreateBitmapIndirect"]}
+{"@id":"__imp_load_DPtoLP","symbol_ids":["__imp_load_DPtoLP"]}
+{"@id":"__imp_load_GetSystemPaletteEntries","symbol_ids":["__imp_load_GetSystemPaletteEntries"]}

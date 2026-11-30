@@ -1,3 +1,1 @@
-{"@id":"GdiResetDCEMF","symbol_ids":["GdiResetDCEMF"]}
-{"@id":"GetBkColor","symbol_ids":["GetBkColor"]}
-{"@id":"sub_000092B6","symbol_ids":["sub_000092B6"]}
+{"@id":"GetBkColor","symbol_ids":["GetBkColor","GetBkColor_Forwarder"]}

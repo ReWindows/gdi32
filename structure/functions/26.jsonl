@@ -1,6 +1,2 @@
-{"@id":"BRUSHOBJ_ulGetBrushColor","symbol_ids":["BRUSHOBJ_ulGetBrushColor"]}
-{"@id":"GdiInitSpool","symbol_ids":["GdiInitSpool"]}
-{"@id":"GdiIsUMPDSandboxingEnabled","symbol_ids":["GdiIsUMPDSandboxingEnabled"]}
-{"@id":"sub_0000DB80","symbol_ids":["sub_0000DB80"]}
-{"@id":"sub_000135E4","symbol_ids":["sub_000135E4"]}
-{"@id":"sub_00013FA8","symbol_ids":["sub_00013FA8"]}
+{"@id":"__imp_load_CreateDIBSection","symbol_ids":["__imp_load_CreateDIBSection"]}
+{"@id":"__imp_load_SetDIBitsToDevice","symbol_ids":["__imp_load_SetDIBitsToDevice"]}

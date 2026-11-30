@@ -1,7 +1,4 @@
-{"/rva":36048,"/size":6,"/vaddr":6442486992,"@id":"CLIPOBJ_cEnumStart"}
-{"/rva":42272,"/size":6,"/vaddr":6442493216,"@id":"CreateEnhMetaFileW"}
-{"/rva":140047,"/size":0,"/vaddr":6442590991,"@id":"D3DKMTChangeVideoMemoryReservation"}
-{"/rva":144970,"/size":0,"/vaddr":6442595914,"@id":"D3DKMTGetContextSchedulingPriority"}
-{"/procedure_size":191,"/rva":24912,"/size":191,"/vaddr":6442475856,"@id":"bDeleteLDC"}
-{"/procedure_size":78,"/rva":41588,"/size":78,"/vaddr":6442492532,"@id":"sub_0000A274"}
-{"/procedure_size":45,"/rva":64236,"/size":45,"/vaddr":6442515180,"@id":"sub_0000FAEC"}
+{"/rva":28144,"/size":0,"/vaddr":6442479088,"@id":"CreateEnhMetaFileW"}
+{"/rva":10236,"/size":0,"/vaddr":6442461180,"@id":"IsGetEnhMetaFilePaletteEntriesPresent"}
+{"/rva":74472,"/size":0,"/vaddr":6442525416,"@id":"__imp_PlgBlt"}
+{"/rva":33232,"/size":48,"/vaddr":6442484176,"@id":"_guard_dispatch_icall"}

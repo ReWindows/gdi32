@@ -1,4 +1,2 @@
-{"@id":"CreateMetaFileA","symbol_ids":["CreateMetaFileA"]}
-{"@id":"STROBJ_bGetAdvanceWidths","symbol_ids":["STROBJ_bGetAdvanceWidths"]}
-{"@id":"SetTextColor","symbol_ids":["SetTextColor"]}
-{"@id":"sub_00014149","symbol_ids":["sub_00014149"]}
+{"@id":"CreateMetaFileA","symbol_ids":["CreateMetaFileA","CreateMetaFileA_Forwarder"]}
+{"@id":"SetTextColor","symbol_ids":["SetTextColor","SetTextColor_Forwarder"]}

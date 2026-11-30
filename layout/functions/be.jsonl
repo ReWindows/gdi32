@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51616,"/size":6,"@id":"GdiInitializeLanguagePack"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":81,"@id":"GetKerningPairs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25120,"/size":57,"@id":"GetTextCharacterExtra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18144,"/size":113,"@id":"PatBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39046,"/size":119,"@id":"sub_00009886"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82400,"/size":27,"@id":"sub_000141E0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19952,"/size":128,"@id":"PatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5947,"/size":21,"@id":"__imp_load_CreateCompatibleDC"}
