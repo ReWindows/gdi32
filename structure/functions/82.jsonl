@@ -1,5 +1,1 @@
-{"@id":"CreateHalftonePalette","symbol_ids":["CreateHalftonePalette"]}
-{"@id":"DdEntry51","symbol_ids":["DdEntry51","NtGdiDdSetOverlayPosition"]}
-{"@id":"DdEntry8","symbol_ids":["DdEntry8","NtGdiDdAlphaBlt"]}
-{"@id":"__imp_load_Ellipse","symbol_ids":["__imp_load_Ellipse"]}
-{"@id":"__imp_load_GetTextExtentExPointWPri","symbol_ids":["__imp_load_GetTextExtentExPointWPri"]}
+{"@id":"CreateHalftonePalette","symbol_ids":["CreateHalftonePalette","CreateHalftonePalette_Forwarder"]}

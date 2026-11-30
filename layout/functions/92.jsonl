@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46432,"/size":12,"@id":"DdEntry1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39424,"/size":12,"@id":"GetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29104,"/size":96,"@id":"InvertRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34360,"/size":80,"@id":"_RTC_Terminate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49900,"/size":20,"@id":"__imp_load_GdiConvertEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54540,"/size":20,"@id":"__imp_load_MirrorRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4464,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19216,"/size":96,"@id":"GetWindowOrgEx"}

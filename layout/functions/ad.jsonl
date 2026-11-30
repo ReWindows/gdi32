@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45120,"/size":12,"@id":"AddFontResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25184,"/size":144,"@id":"GetTextExtentExPointI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15664,"/size":80,"@id":"SetBkMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49676,"/size":20,"@id":"__imp_load_GdiCleanCacheDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53388,"/size":20,"@id":"__imp_load_GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26432,"/size":160,"@id":"GetTextExtentExPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20704,"/size":80,"@id":"SetBkMode"}

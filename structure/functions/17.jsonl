@@ -1,4 +1,1 @@
-{"@id":"EndFormPage","symbol_ids":["EndFormPage"]}
-{"@id":"EngUnlockSurface","symbol_ids":["EngUnlockSurface","NtGdiEngUnlockSurface"]}
-{"@id":"__imp_load_EngCreateDeviceBitmap","symbol_ids":["__imp_load_EngCreateDeviceBitmap"]}
-{"@id":"__scrt_dllmain_before_initialize_c","symbol_ids":["__scrt_dllmain_before_initialize_c"]}
+{"@id":"__imp_load_GetTextCharsetInfo","symbol_ids":["__imp_load_GetTextCharsetInfo"]}

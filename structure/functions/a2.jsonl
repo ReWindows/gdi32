@@ -1,3 +1,1 @@
-{"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"]}
-{"@id":"GdiEntry14","symbol_ids":["GdiEntry14"]}
-{"@id":"__imp_load_GdiEntry1","symbol_ids":["__imp_load_GdiEntry1"]}
+{"@id":"IsAddFontMemResourceExPresent","symbol_ids":["IsAddFontMemResourceExPresent","IsCreateFontWPresent","IsEnumFontsWPresent","IsGetFontUnicodeRangesPresent","IsGetProcessSessionFontsPresent","IsGetTextAlignPresent","IsGetTextCharsetPresent","IsGetTextColorPresent","IsGetTextExtentPoint32WPresent","IsGetTextExtentPointWPresent","IsRemoveFontMemResourceExPresent","IsSetTextCharacterExtraPresent"]}
