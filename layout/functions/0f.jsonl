@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56310,"/size":26,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54000,"/size":12,"@id":"UpdateICMRegKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46396,"/size":20,"@id":"__imp_load_DwmCreatedBitmapRemotingOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48341,"/size":27,"@id":"__imp_load_GdiCurrentProcessSplWow64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50972,"/size":20,"@id":"__imp_load_GetCharABCWidthsFloatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55181,"/size":18,"@id":"__imp_load_RectangleImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14286,"/size":18,"@id":"ApiSetQueryApiSetPresence"}
