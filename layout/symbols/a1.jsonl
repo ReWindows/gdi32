@@ -1,5 +1,4 @@
-{"/rva":117406,"/size":0,"/vaddr":6442568350,"@id":"D3DKMTGetDeviceState"}
-{"/rva":153384,"/size":0,"/vaddr":6442604328,"@id":"Feature_Servicing_LockHandleCache_TVS__private_reporting"}
-{"/rva":49472,"/size":12,"/vaddr":6442500416,"@id":"GdiGetLocalBrush"}
-{"/rva":39232,"/size":12,"/vaddr":6442490176,"@id":"GetFontFileData"}
-{"/rva":160920,"/size":0,"/vaddr":6442611864,"@id":"__imp_Arc"}
+{"/rva":30544,"/size":80,"/vaddr":6442481488,"@id":"GetDeviceCaps_Forwarder"}
+{"/rva":24864,"/size":0,"/vaddr":6442475808,"@id":"GetFontFileData"}
+{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsSetBkModePresent"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"SetROP2_Stub"}

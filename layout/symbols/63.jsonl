@@ -1,11 +1,6 @@
-{"/rva":39328,"/size":12,"/vaddr":6442490272,"@id":"GetGlyphIndicesW"}
-{"/rva":34240,"/size":16,"/vaddr":6442485184,"@id":"NtGdiCreateOPMProtectedOutput"}
-{"/rva":35408,"/size":16,"/vaddr":6442486352,"@id":"PATHOBJ_vEnumStartClipLines"}
-{"/rva":53600,"/size":12,"/vaddr":6442504544,"@id":"SetFontEnumeration"}
-{"/rva":24640,"/size":0,"/vaddr":6442475584,"@id":"TranslateCharsetInfo"}
-{"/rva":161752,"/size":0,"/vaddr":6442612696,"@id":"__imp_NtGdiDdAddAttachedSurface"}
-{"/rva":161512,"/size":0,"/vaddr":6442612456,"@id":"__imp_NtGdiDdGetDC"}
-{"/rva":160712,"/size":0,"/vaddr":6442611656,"@id":"__imp_ResizePalette"}
-{"/rva":50636,"/size":20,"/vaddr":6442501580,"@id":"__imp_load_GdiValidateHandle"}
-{"/rva":55877,"/size":18,"/vaddr":6442506821,"@id":"__imp_load_GetTextCharacterExtra"}
-{"/rva":72512,"/size":0,"/vaddr":6442523456,"@id":"__sz_ext_ms_win_gdi_metafile_l1_1_2_dll"}
+{"/rva":14528,"/size":112,"/vaddr":6442465472,"@id":"EnumObjects_Forwarder"}
+{"/rva":17632,"/size":192,"/vaddr":6442468576,"@id":"GdiAlphaBlend_Forwarder"}
+{"/rva":25312,"/size":0,"/vaddr":6442476256,"@id":"GetGlyphIndicesW"}
+{"/rva":12564,"/size":0,"/vaddr":6442463508,"@id":"IsIntersectClipRectPresent"}
+{"/rva":27744,"/size":0,"/vaddr":6442478688,"@id":"TranslateCharsetInfo"}
+{"/rva":44512,"/size":0,"/vaddr":6442495456,"@id":"__sz_ext_ms_win_gdi_metafile_l1_1_2_dll"}

@@ -1,10 +1,3 @@
-{"/rva":74200,"/size":0,"/vaddr":6442525144,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":113472,"/size":0,"/vaddr":6442564416,"@id":"D3DKMTCreateBundleObject"}
-{"/rva":125535,"/size":0,"/vaddr":6442576479,"@id":"D3DKMTSetVidPnSourceOwner"}
-{"/rva":47968,"/size":12,"/vaddr":6442498912,"@id":"GdiConvertDC"}
-{"/rva":16080,"/size":640,"/vaddr":6442467024,"@id":"RectInRegion"}
-{"/rva":139649,"/size":0,"/vaddr":6442590593,"@id":"ScriptString_pSize"}
-{"/rva":164040,"/size":0,"/vaddr":6442614984,"@id":"__imp_ModerncoreDeleteDC"}
-{"/rva":66744,"/size":0,"/vaddr":6442517688,"@id":"__imp_RtlFreeHeap"}
-{"/rva":65984,"/size":0,"/vaddr":6442516928,"@id":"_load_config_used"}
-{"/rva":160688,"/size":0,"/vaddr":6442611632,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLA"}
+{"/rva":32160,"/size":0,"/vaddr":6442483104,"@id":"RectInRegion"}
+{"/rva":41360,"/size":0,"/vaddr":6442492304,"@id":"_load_config_used"}
+{"/rva":74880,"/size":0,"/vaddr":6442525824,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLA"}

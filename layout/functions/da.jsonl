@@ -1,3 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":52448,"/size":12,"@id":"GetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42012,"/size":20,"@id":"__imp_load_DwmGetRedirectionStyle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55121,"/size":18,"@id":"__imp_load_GetFontDataImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25584,"/size":96,"@id":"GetKerningPairsA"}
