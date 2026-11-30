@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":793032,"/size":340,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39500,"/size":276,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590560,"/size":160,"@id":"EngFindResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95760,"/size":72,"@id":"EnumFontFamiliesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319136,"/size":48,"@id":"EnumFontsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519008,"/size":52,"@id":"GetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302064,"/size":140,"@id":"IcmCleanupIcmInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578832,"/size":156,"@id":"MFP_ResetBanding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338816,"/size":32,"@id":"NtDCompositionDiscardFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340224,"/size":32,"@id":"NtDCompositionTelemetryTouchInteractionUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332288,"/size":32,"@id":"NtGdiMaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359072,"/size":32,"@id":"NtUserGetProcessUIContextInformation"}

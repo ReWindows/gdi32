@@ -1,0 +1,9 @@
+{"@id":"?CheckHeaderIntegrity@@YAHPEAU_UNISTOR_FILE_HEADER@@T_LARGE_INTEGER@@@Z","symbol_ids":["?CheckHeaderIntegrity@@YAHPEAU_UNISTOR_FILE_HEADER@@T_LARGE_INTEGER@@@Z"]}
+{"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z","symbol_ids":["?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"]}
+{"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z","symbol_ids":["?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"]}
+{"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z","symbol_ids":["?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"]}
+{"@id":"GetOPMInformation","symbol_ids":["GetOPMInformation","NtGdiGetOPMInformation","ZwGdiGetOPMInformation"]}
+{"@id":"MF_WriteEscape","symbol_ids":["MF_WriteEscape"]}
+{"@id":"NtUserGetPointerType","symbol_ids":["NtUserGetPointerType","ZwUserGetPointerType"]}
+{"@id":"ScriptApplyLogicalWidth","symbol_ids":["ScriptApplyLogicalWidth"]}
+{"@id":"bCreateDCW","symbol_ids":["bCreateDCW"]}

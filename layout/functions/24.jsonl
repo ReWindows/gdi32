@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":319312,"/size":48,"@id":"#ordinal2000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675804,"/size":1192,"@id":"?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624560,"/size":64,"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314624,"/size":112,"@id":"?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637680,"/size":528,"@id":"?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489296,"/size":16,"@id":"CombineTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558400,"/size":32,"@id":"CreateHatchBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344928,"/size":32,"@id":"D3DKMTOpenSyncObjectFromNtHandle2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594076,"/size":108,"@id":"FlushEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492784,"/size":56,"@id":"GetGlyphOutline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295804,"/size":92,"@id":"IsMetafileWithGl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348992,"/size":32,"@id":"NtGdiEndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352864,"/size":32,"@id":"NtGdiPolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353056,"/size":32,"@id":"NtGdiRemoveMergeFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355776,"/size":32,"@id":"NtUserAutoRotateScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333280,"/size":32,"@id":"NtUserGetIconSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104128,"/size":44,"@id":"SetArcDirection"}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":725768,"/size":60,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627328,"/size":92,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270032,"/size":36,"@id":"CreateICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277952,"/size":256,"@id":"D3DKMTRegisterTrimNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61328,"/size":56,"@id":"GetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554988,"/size":264,"@id":"MF16_TextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333888,"/size":32,"@id":"NtGdiGetDCforBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358304,"/size":32,"@id":"NtUserGetImeInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360672,"/size":32,"@id":"NtUserLinkDpiCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151184,"/size":176,"@id":"Polygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148752,"/size":272,"@id":"SetPolyFillMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118744,"/size":104,"@id":"hrBitmapScanSize"}

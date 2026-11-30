@@ -1,0 +1,12 @@
+{"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z","symbol_ids":["?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"]}
+{"@id":"?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z","symbol_ids":["?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z"]}
+{"@id":"?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z","symbol_ids":["?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z"]}
+{"@id":"CreateColorSpaceA","symbol_ids":["CreateColorSpaceA"]}
+{"@id":"DdEntry20","symbol_ids":["DdEntry20","NtGdiDdDeleteDirectDrawObject","ZwGdiDdDeleteDirectDrawObject"]}
+{"@id":"EngLineTo","symbol_ids":["EngLineTo","NtGdiEngLineTo","ZwGdiEngLineTo"]}
+{"@id":"GdiPrinterThunk","symbol_ids":["GdiPrinterThunk"]}
+{"@id":"NtGdiGetFontData","symbol_ids":["NtGdiGetFontData","ZwGdiGetFontData"]}
+{"@id":"NtUserGetOpenClipboardWindow","symbol_ids":["NtUserGetOpenClipboardWindow","ZwUserGetOpenClipboardWindow"]}
+{"@id":"NtUserSetClassLongPtr","symbol_ids":["NtUserSetClassLongPtr","ZwUserSetClassLongPtr"]}
+{"@id":"SetFontXform","symbol_ids":["SetFontXform"]}
+{"@id":"SetMapperFlags","symbol_ids":["SetMapperFlags"]}

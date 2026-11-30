@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":183488,"/size":466,"@id":"??0otlChainCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737608,"/size":152,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823240,"/size":2060,"@id":"?apply@otlContextLookup@@QEAAJJPEAVotlList@@0AEAVotlResourceMgr@@GGJGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487760,"/size":60,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344416,"/size":32,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346496,"/size":32,"@id":"D3DKMTSignalSynchronizationObject2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348192,"/size":32,"@id":"DestroyOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348224,"/size":32,"@id":"DestroyPhysicalMonitorInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738864,"/size":12,"@id":"LpkPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336960,"/size":32,"@id":"NtGdiSetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356896,"/size":32,"@id":"NtUserDragDetect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329280,"/size":32,"@id":"NtUserGetDC"}

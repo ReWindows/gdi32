@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":664628,"/size":876,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87408,"/size":76,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289744,"/size":80,"@id":"BeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345280,"/size":32,"@id":"D3DKMTPresentMultiPlaneOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346624,"/size":32,"@id":"D3DKMTSubmitCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350944,"/size":32,"@id":"NtGdiGetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332320,"/size":32,"@id":"NtGdiGetWidthTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329312,"/size":32,"@id":"NtGdiSelectBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353792,"/size":32,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357536,"/size":32,"@id":"NtUserGetAppImeLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335744,"/size":32,"@id":"NtUserGetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146272,"/size":224,"@id":"SaveDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148384,"/size":96,"@id":"SetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85428,"/size":76,"@id":"bSetUpUnicodeString"}

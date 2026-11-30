@@ -1,0 +1,14 @@
+{"@id":"?AllocMem@ClientData@@UEAAJHPEAPEAX@Z","symbol_ids":["?AllocMem@ClientData@@UEAAJHPEAPEAX@Z"]}
+{"@id":"?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z","symbol_ids":["?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z"]}
+{"@id":"?bSetTransform@MF@@QEAAHPEAX@Z","symbol_ids":["?bSetTransform@MF@@QEAAHPEAX@Z"]}
+{"@id":"DdEntry38","symbol_ids":["DdEntry38","NtGdiDdGetScanLine","ZwGdiDdGetScanLine"]}
+{"@id":"EditNextWord","symbol_ids":["EditNextWord"]}
+{"@id":"IcmCreateTemporaryColorProfile","symbol_ids":["IcmCreateTemporaryColorProfile"]}
+{"@id":"NtDCompositionReplaceVisualChildren","symbol_ids":["NtDCompositionReplaceVisualChildren","ZwDCompositionReplaceVisualChildren"]}
+{"@id":"NtGdiAddRemoteMMInstanceToDC","symbol_ids":["NtGdiAddRemoteMMInstanceToDC","ZwGdiAddRemoteMMInstanceToDC"]}
+{"@id":"NtUserDisableImmersiveOwner","symbol_ids":["NtUserDisableImmersiveOwner","ZwUserDisableImmersiveOwner"]}
+{"@id":"NtUserGetClipboardSequenceNumber","symbol_ids":["NtUserGetClipboardSequenceNumber","ZwUserGetClipboardSequenceNumber"]}
+{"@id":"NtUserRemoteStopScreenUpdates","symbol_ids":["NtUserRemoteStopScreenUpdates","ZwUserRemoteStopScreenUpdates"]}
+{"@id":"NtUserSetChildWindowNoActivate","symbol_ids":["NtUserSetChildWindowNoActivate","ZwUserSetChildWindowNoActivate"]}
+{"@id":"NtUserSetWindowWord","symbol_ids":["NtUserSetWindowWord","ZwUserSetWindowWord"]}
+{"@id":"NtUserShutdownBlockReasonQuery","symbol_ids":["NtUserShutdownBlockReasonQuery","ZwUserShutdownBlockReasonQuery"]}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":5884,"/size":68,"@id":"??0?$CCacheSlot@UARABIC_FONT_CACHE_DATA@@$0BBG@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796200,"/size":276,"@id":"?AddToPutOutList@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@PEBGKKPEBEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218080,"/size":170,"@id":"?FreeMem@CUspShapingClient@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624928,"/size":96,"@id":"?bCheckRecord@MRFILLRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340800,"/size":32,"@id":"BRUSHOBJ_ulGetBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497200,"/size":176,"@id":"D3DKMTSignalSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502416,"/size":96,"@id":"DdUpdateOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281216,"/size":384,"@id":"DxTrimWnfCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352352,"/size":32,"@id":"GdiInitSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296368,"/size":352,"@id":"GdiIsUMPDSandboxingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336704,"/size":32,"@id":"NtUserGetAltTabInfo"}

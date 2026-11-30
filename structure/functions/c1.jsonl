@@ -1,0 +1,15 @@
+{"@id":"?BuildExtenderGlyphTable@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGK@Z","symbol_ids":["?BuildExtenderGlyphTable@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGK@Z","ShapingLibraryInternal::BuildExtenderGlyphTable"]}
+{"@id":"?PositionOtlGlyphs@@YAJPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111@Z","symbol_ids":["?PositionOtlGlyphs@@YAJPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111@Z","PositionOtlGlyphs"]}
+{"@id":"?ShlShapeOT@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAPEAUtextrange_properties@@HPEAG6PEAUtag_SCRIPT_VISATTR@@4@Z","symbol_ids":["?ShlShapeOT@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAPEAUtextrange_properties@@HPEAG6PEAUtag_SCRIPT_VISATTR@@4@Z","ShlShapeOT"]}
+{"@id":"?SubstituteOtlGlyphs@@YAJPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111@Z","symbol_ids":["?SubstituteOtlGlyphs@@YAJPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111@Z"]}
+{"@id":"CreateColorSpaceInternalW","symbol_ids":["CreateColorSpaceInternalW"]}
+{"@id":"D3DKMTOpenSynchronizationObject","symbol_ids":["D3DKMTOpenSynchronizationObject","NtGdiDdDDIOpenSynchronizationObject","ZwGdiDdDDIOpenSynchronizationObject"]}
+{"@id":"D3DKMTQueryResourceInfoFromNtHandle","symbol_ids":["D3DKMTQueryResourceInfoFromNtHandle","NtGdiDdDDIQueryResourceInfoFromNtHandle","ZwGdiDdDDIQueryResourceInfoFromNtHandle"]}
+{"@id":"MF16_PolyTextOut","symbol_ids":["MF16_PolyTextOut"]}
+{"@id":"NtGdiEndPage","symbol_ids":["NtGdiEndPage","ZwGdiEndPage"]}
+{"@id":"NtGdiSetBitmapAttributes","symbol_ids":["NtGdiSetBitmapAttributes","ZwGdiSetBitmapAttributes"]}
+{"@id":"NtUserConvertMemHandle","symbol_ids":["NtUserConvertMemHandle","ZwUserConvertMemHandle"]}
+{"@id":"NtUserRedrawWindow","symbol_ids":["NtUserRedrawWindow","ZwUserRedrawWindow"]}
+{"@id":"NtUserSetProcessWindowStation","symbol_ids":["NtUserSetProcessWindowStation","ZwUserSetProcessWindowStation"]}
+{"@id":"ScriptStringFree","symbol_ids":["ScriptStringFree"]}
+{"@id":"bGetDistGlyphIndices","symbol_ids":["bGetDistGlyphIndices"]}

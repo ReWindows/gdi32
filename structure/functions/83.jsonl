@@ -1,0 +1,16 @@
+{"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z","symbol_ids":["?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"]}
+{"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z","symbol_ids":["?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"]}
+{"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z","symbol_ids":["?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"]}
+{"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z","symbol_ids":["?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"]}
+{"@id":"EngDeleteClip","symbol_ids":["EngDeleteClip","NtGdiEngDeleteClip","ZwGdiEngDeleteClip"]}
+{"@id":"IcmCreateColorSpaceByColorSpace","symbol_ids":["IcmCreateColorSpaceByColorSpace"]}
+{"@id":"NtGdiClearBitmapAttributes","symbol_ids":["NtGdiClearBitmapAttributes","ZwGdiClearBitmapAttributes"]}
+{"@id":"NtGdiCreateColorTransform","symbol_ids":["NtGdiCreateColorTransform","ZwGdiCreateColorTransform"]}
+{"@id":"NtUserGetControlBrush","symbol_ids":["NtUserGetControlBrush","ZwUserGetControlBrush"]}
+{"@id":"NtUserSetSysColors","symbol_ids":["NtUserSetSysColors","ZwUserSetSysColors"]}
+{"@id":"ScriptItemize","symbol_ids":["ScriptItemize"]}
+{"@id":"ScriptItemizeOpenType","symbol_ids":["ScriptItemizeOpenType"]}
+{"@id":"SetLayoutWidth","symbol_ids":["SetLayoutWidth"]}
+{"@id":"StartDocW","symbol_ids":["StartDocW"]}
+{"@id":"StartFormPage","symbol_ids":["StartFormPage"]}
+{"@id":"bWriteUFItoDC","symbol_ids":["bWriteUFItoDC"]}

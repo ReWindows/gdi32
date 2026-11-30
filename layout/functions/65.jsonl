@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":793888,"/size":184,"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81664,"/size":530,"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89440,"/size":89,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817140,"/size":92,"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342272,"/size":32,"@id":"D3DKMTAcquireSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341664,"/size":32,"@id":"DDCCIGetCapabilitiesString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516496,"/size":16,"@id":"DeleteColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350304,"/size":32,"@id":"FONTOBJ_pifi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596640,"/size":496,"@id":"GetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550216,"/size":256,"@id":"MF16_BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619908,"/size":152,"@id":"MF_SetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348736,"/size":32,"@id":"NtGdiDvpGetVideoSignalStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329888,"/size":32,"@id":"NtUserSelectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363424,"/size":32,"@id":"NtUserSetProcessDpiAwareness"}

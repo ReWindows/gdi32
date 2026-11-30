@@ -1,0 +1,336 @@
+{
+  "binaries": [
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.0",
+      "key": "1436498209-97823C0E074B4BFDBC75B2B728094050-1",
+      "sha256": "fe538998d6936b280e434626e1c7968d57b334ce9231cf28041f1b6354c6f5cd"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.17071",
+      "key": "1464407072-3792040F5E7E4E74AA00FBDEDD05BF1B-1",
+      "sha256": "a854d8a94691ae33df1c84500f831fea7e0746a4ac6548d6caebad008dec4fdf"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.17202",
+      "key": "1479537636-75AF80EE63584CD49AC477E4401E1A18-1",
+      "sha256": "f6749577eb5d558cdaeb40812e064c72a6f6a570da248b95dfc079358fa70c67"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.17236",
+      "key": "1482301251-4E8A277DA3634EEA87A0A063A0ED25F2-1",
+      "sha256": "34535a0a10f6a4cf2755d4030b5f5ee5d0a661941696b18407362581f9f6eada"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.17319",
+      "key": "1488600456-B35FB7F5B02646B18873871796C84DE7-1",
+      "sha256": "532925b0bcab93842f47549041025ad9596a49fe21ed4869ddcbe61f49dc316b"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.17354",
+      "key": "1490682556-56F0FEFAF0004FCCB4AE5753D5DA23EF-1",
+      "sha256": "82dc01d1d40dd047b0ad89dc2589a72e037abf33327615a8705cea29a011e1fe"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.17394",
+      "key": "1493338536-9B83C954EC6F466E916A8C8FE4C0AD7E-1",
+      "sha256": "839509f6a9f10618b304aafe8ec83f3f5b61e9cabc1625dd0187b20096af1323"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.17443",
+      "key": "1496484239-09202188F5564C578F3D09F5A80243DA-1",
+      "sha256": "af40f3c9ae7b129e2dfec528586585f8f2808de4536c4295bde26feb4bb8ac32"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.17609",
+      "key": "1504585148-2F5CF94A742348C1BC10BC71D510C7BC-1",
+      "sha256": "42cdf7e155274ba9615a91a14ed61d80ad6b623f03a9d299130b7e0a62c28eaa"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.17643",
+      "key": "1505796153-4558141309D84E79998D4ED7A499152E-1",
+      "sha256": "8600f9e0423d266789471868e50f0985158415b5092c1c26bc05493605200dcc"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.17976",
+      "key": "1536183712-E877C39DB11C47FA9B6B969040E2E385-1",
+      "sha256": "58428ed07c0d4259e2c4bbd93a5585ebc5f28bb0c90a1b32ceecf221e9b7fa73"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18005",
+      "key": "1537848839-C12B6971AE6D45B0874BE31DF603271C-1",
+      "sha256": "57ad0292e2fc0197419355be9f6e4d3482e1b72df6b85c108c6111c80b97b61f"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18063",
+      "key": "1543901476-EA084C6DF84D4890A648425DB2349A2A-1",
+      "sha256": "1245d54902c726b25acb0bb7bf0877185662075f351c5494739a8a2da9131ad7"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18132",
+      "key": "1549420641-4DF19AE31D1F46A1BC336548883AABF0-1",
+      "sha256": "426c91ec0371e3e1b8842f76054bc084a044dec75da130220763e79742a9ab72"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18186",
+      "key": "1554181128-D08BCF087D2A4CB5BA1D91B28ED5D637-1",
+      "sha256": "8753f1a7ab5db5f6815f1159644299fd010234ad1c3c7bc7127c6d79c43a938a"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18275",
+      "key": "1562215788-D880F502DA4E44DC889CC7603B2B8820-1",
+      "sha256": "32c371eb3eeca21a0db40a0e45dd9a07246af2ae48f20135678271aa59b3db42"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18305",
+      "key": "1564465943-005DA8EF52FC456BBC51CB7F7F9487D0-1",
+      "sha256": "a0aaf02d20630a594225a5f02c54afabc01720f39d3e5a85060575c6ea8dcfb2"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18333",
+      "key": "1567050191-DC8FB9554072469BB9BD1D551EE478F7-1",
+      "sha256": "b38a98d04820067e4f67459a69da4f6ee971189f351e9fafb2e7329729c0f7fd"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18395",
+      "key": "1571888626-056FDD89DDE34B1FBC6DE3375CBF5CF3-1",
+      "sha256": "274c19064dc840de29ecfc3f314c7f2d912d83024cb2501e6a92ea0e9448edcd"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18427",
+      "key": "1575458201-B6D7CA9619374132B75C888BD8822D3A-1",
+      "sha256": "5bbaf91d076c4e9f56b75457b648a18ebc455ed9a7a2e35979dc1400c962773e"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18519",
+      "key": "1583310974-93712182984E49A3ABCA8A30D107CBC7-1",
+      "sha256": "990bcd900872b915c66a29d967b9e0bd1128ff67fb084bc36f3367b7e2070976"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18545",
+      "key": "1585633515-DA956A09F7624AA7AA8FFBAE452E836B-1",
+      "sha256": "f5a75d2b31edde6cdce8dab3bbc736dc62ce42093df8c4aba953511f2f9f4966"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18575",
+      "key": "1588646937-74C65C7B8AC246A5B76233C99E7A67ED-1",
+      "sha256": "7faccf9c611506b9bd9c3531ccfeaf11a48f33b214315ff8818c6e32c4bf43d9"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18608",
+      "key": "1591081607-2F53EA2AE6814EC4B712CC1FAE61F20E-1",
+      "sha256": "f732e2509b38abc8c8fc77a1cc74f0981a6f3b2b20d1ccc5a17ba82136bb0e1a"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18609",
+      "key": "1592044194-6A08CE5FB92949DBA9E21BBE8FCACE66-1",
+      "sha256": "beb7c69b7bc4516bfbb780a8d5ed4be6a6f58cd347577e89a608d7113605bb2f"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18638",
+      "key": "1594193425-A380BDE37AE344D192CD45A631FBCEFB-1",
+      "sha256": "88bd6d59d5c349b439e4a6bedde9abea839cee499cad351c1a6e830d11e56143"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18666",
+      "key": "1596672084-97C4084A7AE141FF865DC99F00939CE0-1",
+      "sha256": "daa2f1bdb654225b757bf15b2c324235f652d151452fd845e15854f1680cad93"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18696",
+      "key": "1599028131-7BFF39D0F09243EA8E87DC4D33021463-1",
+      "sha256": "d74e395ed43c57da12b4d3d1fbde77674baf2179a07783da0c511c4058e98356"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18725",
+      "key": "1601439556-22CB314596294E59957801EC32397B6B-1",
+      "sha256": "868ad30671d864afb5b5c94583c150174653846336f894601a4f427505da091c"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18782",
+      "key": "1606988153-75FC28895030469DAEB730D415637AF8-1",
+      "sha256": "f3f990209c27aa757288a45fdf452a5f83fcd8064e107f1c275ca04d903488ea"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18818",
+      "key": "1610067400-B993D65F79BB4D609918E1B5C6FD6D7C-1",
+      "sha256": "c36ff9cac1dd2a599cda4bf49e512969248159ee69e2a86618f69f08029985e5"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18906",
+      "key": "1617872930-279687A611B143B9A076547AAA7189D5-1",
+      "sha256": "e9c58c5de1a7f5ee31f4528cb57b92e30e7b7dd45717f15093c909224f764246"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.19003",
+      "key": "1625490478-A7249DFAE1FC4FE3BC164EA9261E3776-1",
+      "sha256": "6519c64b3b662d6b47dc1534ec78065793c9ebc422e95df8d0d161d68b4c8343"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.19086",
+      "key": "1633413729-8F24DF16A9394BC7B641AAAF02585CE9-1",
+      "sha256": "3c26f5c6599a454e2b6954d484ddb5db9087887a3baca51e610269857b1feea2"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.19177",
+      "key": "1641361057-98D62DB7CD7A41CE8D79031167376584-1",
+      "sha256": "5f830e60563a435edb79d66d838e1da9a204df5f529b501aaedb253c81502f36"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.19297",
+      "key": "1651536449-71033EBB56DC4C3FA6359F053A73B6C3-1",
+      "sha256": "1e3f7cb2312e71e9ef656091bebf72e434d9dc6eb3c533e36f56f06540bfb968"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.19444",
+      "key": "1662521676-47DDD0DF37DA4E71B72B6A5B8CE2800A-1",
+      "sha256": "834067537f6981863fa22f7b7e724c5db7f4e8770c781bd72ca793cf5b5f38d6"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.19507",
+      "key": "1664806301-246C6F23F44642838C543C255812A71A-1",
+      "sha256": "46eeeae34413e41cc012a2a65b1925d02f79ff0265eb816d75cc44c5e408c751"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.19624",
+      "key": "1669870319-E3915CAE53E64DB4931CE470B1F804D2-1",
+      "sha256": "64705f3362f1958ee0a43ac2df3338b9851054ef5127492901f3f793c48e7b36"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.19747",
+      "key": "1675143610-FBB3A5F527A84428847DCE0942B8DF7C-1",
+      "sha256": "5c64fa29374514cc3181f5698ddb2b10735fda192bd5ae02805cff4ee8859c66"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.19869",
+      "key": "1680159156-70A78CDD9A0043CF90AD60545A777D1C-1",
+      "sha256": "19477a60df07bef7b1ac6e08481f69f3bb6236f3c18f22413dc5ffd3e3b9c660"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20107",
+      "key": "1691008572-B8F35F4F456142E88AAB4BD523EB6049-1",
+      "sha256": "0c53b73a62bb1ea4252d700c7af02f7ad0d3248249d2294e3bd95e31e0150a52"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20710",
+      "key": "1719470376-78C01BB55CDA476EAB1EE93D72A5B5F4-1",
+      "sha256": "c33e4bd9cb2239a492ff1150255044efb68f04fabf7ba55bc1ff6886c22fad56"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20796",
+      "key": "1726721499-D34B03271996421FB0A630554DB54622-1",
+      "sha256": "dc7a0c29af058ff86847801f8cb1023274eded037b5b2aeb7742d30787f947ab"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20826",
+      "key": "1729574345-E44ED847C8DD46ABA0F29990C132B013-1",
+      "sha256": "91489189d3ef027a45457dd9fccec883004a4d1217fea9406248021238747130"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20857",
+      "key": "1731737110-0752696ECC1F4A938B7DB8BDF8532187-1",
+      "sha256": "1394e3b44eb89a9f81c94224eba1e27142ecadf12d5580e0a301ce71026b995d"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20915",
+      "key": "1738045072-BF281991F79D4218840B72C0EE7E0C0F-1",
+      "sha256": "1c464d02334ab3cd26de0803f0cb4f361ec88d49e5208af105dd3f7ece2d8fe9"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20947",
+      "key": "1739255614-CAEED04572D745928B07DFEB67AC7149-1",
+      "sha256": "b5dd1958d787d2b301e83000a8bdb7474c3e8be3a06d4feb2d3653f1a48c1d8e"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20979",
+      "key": "1742617248-867AB605E1C943868DC1280D61A4F16A-1",
+      "sha256": "dccb54545ea75f9d1255956b3b10ae27f94d7c178bd7c0b4de2faa2f3f40315d"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.21034",
+      "key": "1747715703-EC758BA2DF5440B7BD218F3FE184135E-1",
+      "sha256": "73f7959fcbc625689668fc081f8b0697110ac8bc6b31b88cf6191ee3f10fff36"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.21073",
+      "key": "1751349794-7F00E9CB02AA4FBB89BE883F44DAA562-1",
+      "sha256": "5054e1cf63ddaa3af14e6a772829e408ba80f310a89aa6f0bca1e17b3f1dfa2b"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.21100",
+      "key": "1754111774-B503CE602B3D4D5180B3623334D7ABA5-1",
+      "sha256": "69a7e28f41c8fd6bde3ba5d7b1b0b9e6a6e7b950496ff2b51e64d6ea19716a67"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.21128",
+      "key": "1756438741-D48A67FD278C41AAA1F13B2342201B28-1",
+      "sha256": "bd0be3aa616db5ed8c61d274bb4cb83d28226efaec3e6fe8d084ebb0f0ef73dd"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.21161",
+      "key": "1759931920-0162C593C7DD4B039082254404D064D0-1",
+      "sha256": "8f80efb527d33eeee33c9aa610293194cf6213f2ba1c8262dbcc5961c5063bbe"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10586.0",
+      "key": "1446172161-560A8B2A96244541AAD28DD05A85590E-1",
+      "sha256": "816e96a19364cae5240ce88a7c6297e3c159c58adc7a1522db79c9caf2dca04b"
+    }
+  ],
+  "format": 2,
+  "module": "gdi32"
+}

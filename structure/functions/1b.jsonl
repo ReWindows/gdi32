@@ -1,0 +1,10 @@
+{"@id":"?DisplayItem@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z","symbol_ids":["?DisplayItem@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z","DisplayItem"]}
+{"@id":"?attachClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z","symbol_ids":["?attachClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"]}
+{"@id":"EngLoadModule","symbol_ids":["EngLoadModule"]}
+{"@id":"GdiStartDocEMF","symbol_ids":["GdiStartDocEMF"]}
+{"@id":"IsValidDBCSRange","symbol_ids":["IsValidDBCSRange"]}
+{"@id":"NtGdiAngleArc","symbol_ids":["NtGdiAngleArc","ZwGdiAngleArc"]}
+{"@id":"NtGdiDvpGetVideoPortField","symbol_ids":["NtGdiDvpGetVideoPortField","ZwGdiDvpGetVideoPortField"]}
+{"@id":"NtUserGetProp","symbol_ids":["NtUserGetProp","ZwUserGetProp"]}
+{"@id":"NtUserLockWindowStation","symbol_ids":["NtUserLockWindowStation","ZwUserLockWindowStation"]}
+{"@id":"SetBitmapAttributes","symbol_ids":["SetBitmapAttributes"]}

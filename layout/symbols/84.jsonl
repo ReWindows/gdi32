@@ -1,0 +1,17 @@
+{"/rva":175688,"/size":0,"/vaddr":6442626632,"@id":"??0MkLigaPosSubTable@@QEAA@PEBE0@Z"}
+{"/rva":724720,"/size":0,"/vaddr":6443175664,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/rva":101672,"/size":0,"/vaddr":6442552616,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/rva":629584,"/size":192,"/vaddr":6443080528,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":270944,"/size":32,"/vaddr":6442721888,"@id":"CreateICA"}
+{"/rva":322144,"/size":128,"/vaddr":6442773088,"@id":"GdiLoadType1Fonts"}
+{"/rva":157376,"/size":48,"/vaddr":6442608320,"@id":"MBCPtoWCCP"}
+{"/procedure_size":255,"/rva":306080,"/size":255,"/vaddr":6442757024,"@id":"MRBPP16::bPlay"}
+{"/rva":345600,"/size":0,"/vaddr":6442796544,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
+{"/rva":330304,"/size":0,"/vaddr":6442781248,"@id":"NtUserCallTwoParam"}
+{"/rva":342368,"/size":32,"/vaddr":6442793312,"@id":"ZwGdiDdDDIChangeVideoMemoryReservation"}
+{"/rva":344960,"/size":32,"/vaddr":6442795904,"@id":"ZwGdiDdDDIOpenSyncObjectNtHandleFromName"}
+{"/rva":336256,"/size":32,"/vaddr":6442787200,"@id":"ZwGdiSetMiterLimit"}
+{"/rva":329792,"/size":32,"/vaddr":6442780736,"@id":"ZwUserSetCursor"}
+{"/rva":831968,"/size":0,"/vaddr":6443282912,"@id":"__imp_GlobalFree"}
+{"/rva":122380,"/size":480,"/vaddr":6442573324,"@id":"bComputeTextExtent"}
+{"/rva":832392,"/size":0,"/vaddr":6443283336,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}

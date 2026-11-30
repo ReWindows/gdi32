@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":795504,"/size":128,"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627200,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731408,"/size":264,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283156,"/size":172,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263152,"/size":48,"@id":"CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518896,"/size":112,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98464,"/size":244,"@id":"GetObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348800,"/size":32,"@id":"NtGdiDvpUpdateVideoPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350080,"/size":32,"@id":"NtGdiEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335584,"/size":32,"@id":"NtGdiGetStockObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337984,"/size":32,"@id":"NtUserShowWindowAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510464,"/size":352,"@id":"RemoveFontResourceExA"}

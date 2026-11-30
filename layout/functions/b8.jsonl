@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":507312,"/size":128,"@id":"AddType1Font"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548464,"/size":208,"@id":"CopyMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574656,"/size":48,"@id":"GetEUDCTimeStampExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519136,"/size":288,"@id":"GetICMProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99344,"/size":128,"@id":"GetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352704,"/size":32,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337088,"/size":32,"@id":"NtUserGetGUIThreadInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361664,"/size":32,"@id":"NtUserRegisterBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363392,"/size":32,"@id":"NtUserSetPrecisionTouchPadConfiguration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651088,"/size":360,"@id":"ScriptGetLogicalWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103936,"/size":192,"@id":"SetTextJustification"}

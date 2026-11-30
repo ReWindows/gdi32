@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":794884,"/size":232,"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634928,"/size":64,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342304,"/size":32,"@id":"D3DKMTAdjustFullscreenGamma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345344,"/size":32,"@id":"D3DKMTQueryAdapterInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502272,"/size":48,"@id":"DdSetExclusiveMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595584,"/size":176,"@id":"GetEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338272,"/size":32,"@id":"NtCreateImplicitCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338048,"/size":32,"@id":"NtGdiDeleteColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362432,"/size":32,"@id":"NtUserResolveDesktopForWOW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317296,"/size":464,"@id":"ScriptStringGetOrder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729136,"/size":66,"@id":"ag_action_4_r_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285140,"/size":188,"@id":"bDeleteLink"}

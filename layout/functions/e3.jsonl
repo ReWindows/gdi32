@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":667696,"/size":48,"@id":"?AllocMem@ClientData@@UEAAJHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794072,"/size":144,"@id":"?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130580,"/size":140,"@id":"?bSetTransform@MF@@QEAAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347584,"/size":32,"@id":"DdEntry38"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742256,"/size":64,"@id":"EditNextWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522968,"/size":436,"@id":"IcmCreateTemporaryColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339488,"/size":32,"@id":"NtDCompositionReplaceVisualChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340544,"/size":32,"@id":"NtGdiAddRemoteMMInstanceToDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356640,"/size":32,"@id":"NtUserDisableImmersiveOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331680,"/size":32,"@id":"NtUserGetClipboardSequenceNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362304,"/size":32,"@id":"NtUserRemoteStopScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362688,"/size":32,"@id":"NtUserSetChildWindowNoActivate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336352,"/size":32,"@id":"NtUserSetWindowWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364064,"/size":32,"@id":"NtUserShutdownBlockReasonQuery"}

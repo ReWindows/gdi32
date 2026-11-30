@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":9664,"/size":280,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590880,"/size":64,"@id":"EngMultiByteToWideChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596272,"/size":256,"@id":"GetEnhMetaFilePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337440,"/size":32,"@id":"NtGdiEndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337472,"/size":32,"@id":"NtGdiFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338080,"/size":32,"@id":"NtUserActivateKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355744,"/size":32,"@id":"NtUserAutoPromoteMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361824,"/size":32,"@id":"NtUserRegisterManipulationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361856,"/size":32,"@id":"NtUserRegisterPointerDeviceNotifications"}

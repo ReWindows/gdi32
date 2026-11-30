@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":93748,"/size":85,"@id":"?AnsiDup@@YAXPEAGPEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53520,"/size":96,"@id":"?CopyString@CShapingString@@QEAAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76780,"/size":224,"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673688,"/size":76,"@id":"?UnicodeCmp@@YAHPEA_W0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599368,"/size":448,"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129568,"/size":219,"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341696,"/size":32,"@id":"DDCCIGetCapabilitiesStringLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546528,"/size":96,"@id":"GetMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552356,"/size":152,"@id":"MF16_RealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614560,"/size":192,"@id":"MF_InvertPaintRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341024,"/size":32,"@id":"NtGdiCheckBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355296,"/size":32,"@id":"NtSetCompositionSurfaceStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331200,"/size":32,"@id":"NtUserRemoveProp"}

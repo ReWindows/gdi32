@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":276656,"/size":32,"@id":"#ordinal1004"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502240,"/size":32,"@id":"DdSetColorKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338112,"/size":32,"@id":"NtBindCompositionSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333024,"/size":32,"@id":"NtGdiGetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330560,"/size":32,"@id":"NtUserCreateCaret"}

@@ -1,0 +1,9 @@
+{"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z","symbol_ids":["?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"]}
+{"@id":"CreateBitmapFromDxSurface","symbol_ids":["CreateBitmapFromDxSurface","NtGdiCreateBitmapFromDxSurface","ZwGdiCreateBitmapFromDxSurface"]}
+{"@id":"GetDeviceCapsP","symbol_ids":["GetDeviceCapsP"]}
+{"@id":"NtDCompositionConfirmFrame","symbol_ids":["NtDCompositionConfirmFrame","ZwDCompositionConfirmFrame"]}
+{"@id":"NtRIMRemoveInputObserver","symbol_ids":["NtRIMRemoveInputObserver","ZwRIMRemoveInputObserver"]}
+{"@id":"NtUserAssociateInputContext","symbol_ids":["NtUserAssociateInputContext","ZwUserAssociateInputContext"]}
+{"@id":"NtUserDiscardPointerFrameMessages","symbol_ids":["NtUserDiscardPointerFrameMessages","ZwUserDiscardPointerFrameMessages"]}
+{"@id":"NtUserWaitMessage","symbol_ids":["NtUserWaitMessage","ZwUserWaitMessage"]}
+{"@id":"StartDocA","symbol_ids":["StartDocA"]}

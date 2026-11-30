@@ -1,0 +1,14 @@
+{"/rva":1356976,"/size":0,"/vaddr":6443807920,"@id":"??_C@_0BB@OGAIJNNO@wglDeleteContext?$AA@"}
+{"/rva":39196,"/size":0,"/vaddr":6442490140,"@id":"?NextGlyphInLookup@@YAFPEBVotlList@@GGAEBVotlGDefHeader@@PEBEFW4otlDirection@@@Z"}
+{"/rva":637216,"/size":112,"/vaddr":6443088160,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":32708,"/size":96,"/vaddr":6442483652,"@id":"?deleteAt@otlList@@QEAAXGG@Z"}
+{"/rva":345472,"/size":0,"/vaddr":6442796416,"@id":"D3DKMTQueryResourceInfo"}
+{"/rva":340000,"/size":0,"/vaddr":6442790944,"@id":"NtDCompositionSynchronize"}
+{"/rva":332928,"/size":0,"/vaddr":6442783872,"@id":"NtGdiDdBlt"}
+{"/rva":342848,"/size":0,"/vaddr":6442793792,"@id":"NtGdiDdDDICreateKeyedMutex"}
+{"/rva":333120,"/size":0,"/vaddr":6442784064,"@id":"NtUserGetThreadDesktop"}
+{"/rva":336800,"/size":0,"/vaddr":6442787744,"@id":"NtUserProcessConnect"}
+{"/procedure_size":491,"/rva":29420,"/size":491,"/vaddr":6442480364,"@id":"RePositionOtlGlyphs"}
+{"/rva":361184,"/size":32,"/vaddr":6442812128,"@id":"ZwUserOpenInputDesktop"}
+{"/rva":334176,"/size":32,"/vaddr":6442785120,"@id":"ZwUserSetCursorIconData"}
+{"/rva":1468976,"/size":0,"/vaddr":6443919920,"@id":"cHighTrailByteSet2"}

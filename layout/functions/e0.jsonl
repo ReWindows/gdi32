@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":284528,"/size":64,"@id":"#ordinal1000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43364,"/size":429,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201920,"/size":214,"@id":"?Release@COtlsClient@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151904,"/size":546,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116944,"/size":172,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344672,"/size":32,"@id":"D3DKMTOpenAdapterFromLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308272,"/size":136,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572012,"/size":84,"@id":"GetAPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338144,"/size":32,"@id":"NtCompositionInputThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338592,"/size":32,"@id":"NtDCompositionCreateChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337792,"/size":32,"@id":"NtUserPaintDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149616,"/size":504,"@id":"SetBrushOrgEx"}

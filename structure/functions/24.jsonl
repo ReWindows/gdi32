@@ -1,0 +1,17 @@
+{"@id":"#ordinal2000","symbol_ids":["#ordinal2000","CreateDCExW"]}
+{"@id":"?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z","symbol_ids":["?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z"]}
+{"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"CombineTransform","symbol_ids":["CombineTransform"]}
+{"@id":"CreateHatchBrush","symbol_ids":["CreateHatchBrush"]}
+{"@id":"D3DKMTOpenSyncObjectFromNtHandle2","symbol_ids":["D3DKMTOpenSyncObjectFromNtHandle2","NtGdiDdDDIOpenSyncObjectFromNtHandle2","ZwGdiDdDDIOpenSyncObjectFromNtHandle2"]}
+{"@id":"FlushEMFSpoolData","symbol_ids":["FlushEMFSpoolData"]}
+{"@id":"GetGlyphOutline","symbol_ids":["GetGlyphOutline","GetGlyphOutlineA"]}
+{"@id":"IsMetafileWithGl","symbol_ids":["IsMetafileWithGl"]}
+{"@id":"NtGdiEndDoc","symbol_ids":["NtGdiEndDoc","ZwGdiEndDoc"]}
+{"@id":"NtGdiPolyDraw","symbol_ids":["NtGdiPolyDraw","ZwGdiPolyDraw"]}
+{"@id":"NtGdiRemoveMergeFont","symbol_ids":["NtGdiRemoveMergeFont","ZwGdiRemoveMergeFont"]}
+{"@id":"NtUserAutoRotateScreen","symbol_ids":["NtUserAutoRotateScreen","ZwUserAutoRotateScreen"]}
+{"@id":"NtUserGetIconSize","symbol_ids":["NtUserGetIconSize","ZwUserGetIconSize"]}
+{"@id":"SetArcDirection","symbol_ids":["SetArcDirection"]}

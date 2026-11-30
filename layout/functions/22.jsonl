@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":345568,"/size":32,"@id":"D3DKMTQueryVidPnExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347168,"/size":32,"@id":"DdEntry26"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347744,"/size":32,"@id":"DdQueryVisRgnUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62368,"/size":132,"@id":"GetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527780,"/size":124,"@id":"IcmGetProfileSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614752,"/size":180,"@id":"MF_ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336064,"/size":32,"@id":"NtUserConsoleControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328960,"/size":32,"@id":"NtUserGetThreadState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332352,"/size":32,"@id":"NtUserScrollDC"}

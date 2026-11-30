@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":23616,"/size":80,"@id":"?FillRpTags@@YAXAEAUotlRunProp@@PEBUSHAPING_PROPERTIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487880,"/size":268,"@id":"?Resize@?$MemoryBuffer@USHAPING_GLYPHPROP@@@@QEAAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130304,"/size":229,"@id":"?bPlay@MREXTTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632800,"/size":176,"@id":"?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37104,"/size":128,"@id":"?baseArray@MkBasePosSubTable@@QEAA?AVotlBaseArray@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138848,"/size":200,"@id":"DPtoLP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333664,"/size":32,"@id":"NtGdiGetTextExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357408,"/size":32,"@id":"NtUserEndMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329792,"/size":32,"@id":"NtUserSetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489664,"/size":336,"@id":"ScaleWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107580,"/size":132,"@id":"UspProcessDetach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88688,"/size":400,"@id":"pmf16AllocMF16"}

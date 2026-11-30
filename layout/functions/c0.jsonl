@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":488408,"/size":164,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228288,"/size":653,"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71764,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813560,"/size":168,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77580,"/size":136,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342656,"/size":32,"@id":"D3DKMTConfigureSharedResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343936,"/size":32,"@id":"D3DKMTGetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344352,"/size":32,"@id":"D3DKMTMarkDeviceAsError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277568,"/size":260,"@id":"D3DKMTOpenResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502352,"/size":32,"@id":"DdUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590320,"/size":112,"@id":"EngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349408,"/size":32,"@id":"EngCreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503872,"/size":48,"@id":"GdiEntry15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492272,"/size":496,"@id":"GetGlyphIndicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339584,"/size":32,"@id":"NtDCompositionSetChannelCommitCompletionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333440,"/size":32,"@id":"NtUserNotifyProcessCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362496,"/size":32,"@id":"NtUserSetActivationFilter"}

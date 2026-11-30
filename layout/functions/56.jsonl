@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":825872,"/size":280,"@id":"??0otlChainRuleTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176112,"/size":692,"@id":"?SubstituteOtlChars@@YAJPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@PEBV2@111@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89152,"/size":288,"@id":"GdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573408,"/size":84,"@id":"MirrorRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339712,"/size":32,"@id":"NtDCompositionSetResourceCallbackId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335296,"/size":32,"@id":"NtGdiGetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358656,"/size":32,"@id":"NtUserGetPointerCursorId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365200,"/size":16,"@id":"_guard_dispatch_icall_nop"}

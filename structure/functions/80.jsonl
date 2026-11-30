@@ -1,0 +1,10 @@
+{"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z","symbol_ids":["?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z","FillOldFontUnicodePages"]}
+{"@id":"?GetIndicCacheSlotIndex@@YAHK@Z","symbol_ids":["?GetIndicCacheSlotIndex@@YAHK@Z"]}
+{"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z","symbol_ids":["?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"]}
+{"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z","symbol_ids":["?bClipped@MF@@QEAAHAEAVERECTL@@@Z"]}
+{"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"CheckAndGetBitmapBits","symbol_ids":["CheckAndGetBitmapBits"]}
+{"@id":"NtGdiWidenPath","symbol_ids":["NtGdiWidenPath","ZwGdiWidenPath"]}
+{"@id":"NtUserHungWindowFromGhostWindow","symbol_ids":["NtUserHungWindowFromGhostWindow","ZwUserHungWindowFromGhostWindow"]}
+{"@id":"NtUserInjectMouseInput","symbol_ids":["NtUserInjectMouseInput","ZwUserInjectMouseInput"]}
+{"@id":"NtUserUnregisterHotKey","symbol_ids":["NtUserUnregisterHotKey","ZwUserUnregisterHotKey"]}

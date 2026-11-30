@@ -1,0 +1,12 @@
+{"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z","symbol_ids":["??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"]}
+{"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z","symbol_ids":["?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"]}
+{"@id":"EngFindResource","symbol_ids":["EngFindResource"]}
+{"@id":"EnumFontFamiliesExA","symbol_ids":["EnumFontFamiliesExA"]}
+{"@id":"EnumFontsW","symbol_ids":["EnumFontsW"]}
+{"@id":"GetDeviceGammaRamp","symbol_ids":["GetDeviceGammaRamp"]}
+{"@id":"IcmCleanupIcmInfo","symbol_ids":["IcmCleanupIcmInfo"]}
+{"@id":"MFP_ResetBanding","symbol_ids":["MFP_ResetBanding"]}
+{"@id":"NtDCompositionDiscardFrame","symbol_ids":["NtDCompositionDiscardFrame","ZwDCompositionDiscardFrame"]}
+{"@id":"NtDCompositionTelemetryTouchInteractionUpdate","symbol_ids":["NtDCompositionTelemetryTouchInteractionUpdate","ZwDCompositionTelemetryTouchInteractionUpdate"]}
+{"@id":"NtGdiMaskBlt","symbol_ids":["NtGdiMaskBlt","ZwGdiMaskBlt"]}
+{"@id":"NtUserGetProcessUIContextInformation","symbol_ids":["NtUserGetProcessUIContextInformation","ZwUserGetProcessUIContextInformation"]}

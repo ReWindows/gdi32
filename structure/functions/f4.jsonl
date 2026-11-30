@@ -1,0 +1,13 @@
+{"@id":"?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z","symbol_ids":["?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z","CacheSurrogateFontData"]}
+{"@id":"?GlyphsSubstituted@otlCacheManager@@QEAAXPEAVotlList@@GGGAEAVotlResourceMgr@@@Z","symbol_ids":["?GlyphsSubstituted@otlCacheManager@@QEAAXPEAVotlList@@GGGAEAVotlResourceMgr@@@Z"]}
+{"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"DDCCIGetVCPFeature","symbol_ids":["DDCCIGetVCPFeature","NtGdiDDCCIGetVCPFeature","ZwGdiDDCCIGetVCPFeature"]}
+{"@id":"DvpGetVideoSignalStatus","symbol_ids":["DvpGetVideoSignalStatus"]}
+{"@id":"GetLogColorSpaceA","symbol_ids":["GetLogColorSpaceA"]}
+{"@id":"IcmGetTranslateInfo","symbol_ids":["IcmGetTranslateInfo"]}
+{"@id":"NtGdiGetTextMetricsW","symbol_ids":["NtGdiGetTextMetricsW","ZwGdiGetTextMetricsW"]}
+{"@id":"NtGdiMakeFontDir","symbol_ids":["NtGdiMakeFontDir","ZwGdiMakeFontDir"]}
+{"@id":"SetBitmapDimensionEx","symbol_ids":["SetBitmapDimensionEx"]}
+{"@id":"StartDocEMF","symbol_ids":["StartDocEMF"]}
+{"@id":"StretchBlt","symbol_ids":["StretchBlt"]}
+{"@id":"pvClientObjGet","symbol_ids":["pvClientObjGet"]}

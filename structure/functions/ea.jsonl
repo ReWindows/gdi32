@@ -1,0 +1,13 @@
+{"@id":"?GetNext@DoubleWideCharMappedString@@QEAAHH@Z","symbol_ids":["?GetNext@DoubleWideCharMappedString@@QEAAHH@Z"]}
+{"@id":"?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z","symbol_ids":["?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z"]}
+{"@id":"?ShapeArabicText@ShapingLibraryInternal@@YAXPEAKGPEBUSHAPING_PROPERTIES@@PEAUtag_OtlShapeInfo@1@PEAG@Z","symbol_ids":["?ShapeArabicText@ShapingLibraryInternal@@YAXPEAKGPEBUSHAPING_PROPERTIES@@PEAUtag_OtlShapeInfo@1@PEAG@Z"]}
+{"@id":"?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRBPP16::bPlay"]}
+{"@id":"CreateBitmapIndirect","symbol_ids":["CreateBitmapIndirect"]}
+{"@id":"D3DKMTCheckVidPnExclusiveOwnership","symbol_ids":["D3DKMTCheckVidPnExclusiveOwnership","NtGdiDdDDICheckVidPnExclusiveOwnership","ZwGdiDdDDICheckVidPnExclusiveOwnership"]}
+{"@id":"GdiIsMetaFileDC","symbol_ids":["GdiIsMetaFileDC"]}
+{"@id":"NtGdiCreatePatternBrushInternal","symbol_ids":["NtGdiCreatePatternBrushInternal","ZwGdiCreatePatternBrushInternal"]}
+{"@id":"NtGdiSTROBJ_bEnumPositionsOnly","symbol_ids":["NtGdiSTROBJ_bEnumPositionsOnly","STROBJ_bEnumPositionsOnly","ZwGdiSTROBJ_bEnumPositionsOnly"]}
+{"@id":"NtUserLogicalToPhysicalPoint","symbol_ids":["NtUserLogicalToPhysicalPoint","ZwUserLogicalToPhysicalPoint"]}
+{"@id":"NtUserSetProp","symbol_ids":["NtUserSetProp","ZwUserSetProp"]}
+{"@id":"SetColorSpace","symbol_ids":["SetColorSpace"]}
+{"@id":"bGetRealizationInfoInternal","symbol_ids":["bGetRealizationInfoInternal"]}

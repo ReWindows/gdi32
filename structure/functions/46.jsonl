@@ -1,0 +1,11 @@
+{"@id":"?glyphClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z","symbol_ids":["?glyphClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"]}
+{"@id":"AnyLinkedFonts","symbol_ids":["AnyLinkedFonts"]}
+{"@id":"CreatePenIndirect","symbol_ids":["CreatePenIndirect"]}
+{"@id":"IcmInitialize","symbol_ids":["IcmInitialize"]}
+{"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel","symbol_ids":["NtDCompositionReferenceSharedResourceOnDwmChannel","ZwDCompositionReferenceSharedResourceOnDwmChannel"]}
+{"@id":"NtGdiGetOutlineTextMetricsInternalW","symbol_ids":["NtGdiGetOutlineTextMetricsInternalW","ZwGdiGetOutlineTextMetricsInternalW"]}
+{"@id":"PlayIntoAMetafile","symbol_ids":["PlayIntoAMetafile"]}
+{"@id":"ScriptGetFontProperties","symbol_ids":["ScriptGetFontProperties"]}
+{"@id":"bCreateDCA","symbol_ids":["bCreateDCA"]}
+{"@id":"bEnumFonts","symbol_ids":["bEnumFonts"]}
+{"@id":"pcfLocateCFONT","symbol_ids":["pcfLocateCFONT"]}

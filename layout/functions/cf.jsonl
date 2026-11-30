@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":793372,"/size":296,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37620,"/size":180,"@id":"?FreeOtlResources@@YAJPEBUotlRunProp@@PEAVotlList@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78556,"/size":147,"@id":"?GetNextChar@@YAXPEB_WJPEAK1PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138456,"/size":392,"@id":"?IsCombinableGenericTextOut@@YAHPEAUHDC__@@PEAPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760732,"/size":496,"@id":"?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365248,"/size":16,"@id":"?ReallocOtlList@ClientData@@UEAAJPEAVotlList@@GGW4otlReallocOptions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53880,"/size":693,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344736,"/size":32,"@id":"D3DKMTOpenKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345856,"/size":32,"@id":"D3DKMTReserveGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497744,"/size":48,"@id":"DdCanCreateD3DBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743008,"/size":516,"@id":"EditSetMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493904,"/size":48,"@id":"GetKerningPairsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350496,"/size":32,"@id":"NtGdiForceUFIMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361472,"/size":32,"@id":"NtUserQueryDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364192,"/size":32,"@id":"NtUserSoundSentry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557636,"/size":96,"@id":"SetMetaFileBitsAlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727680,"/size":29,"@id":"ag_action_1_proc"}

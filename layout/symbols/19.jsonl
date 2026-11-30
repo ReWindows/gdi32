@@ -1,0 +1,15 @@
+{"/rva":750004,"/size":112,"/vaddr":6443200948,"@id":"?OtlErrorToSherr@@YAJJ@Z"}
+{"/rva":1153072,"/size":0,"/vaddr":6443604016,"@id":"?ScriptProperties@@3QBUSCRIPT_PROPERTIES@@B"}
+{"/rva":289616,"/size":80,"/vaddr":6442740560,"@id":"CloseFigure"}
+{"/rva":346048,"/size":0,"/vaddr":6442796992,"@id":"D3DKMTSetDodIndirectSwapchain"}
+{"/rva":590304,"/size":16,"/vaddr":6443041248,"@id":"EngAcquireSemaphore"}
+{"/rva":308048,"/size":224,"/vaddr":6442758992,"@id":"GdiGetPageHandle"}
+{"/rva":305888,"/size":80,"/vaddr":6442756832,"@id":"IcmDeleteColorTransform"}
+{"/rva":166272,"/size":492,"/vaddr":6442617216,"@id":"ScriptShape"}
+{"/rva":344416,"/size":32,"/vaddr":6442795360,"@id":"ZwGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":355200,"/size":32,"/vaddr":6442806144,"@id":"ZwSetCompositionSurfaceBufferCompositionModeAndOrientation"}
+{"/rva":337536,"/size":32,"/vaddr":6442788480,"@id":"ZwUserDdeInitialize"}
+{"/rva":360096,"/size":32,"/vaddr":6442811040,"@id":"ZwUserInitializeInputDeviceInjection"}
+{"/rva":360320,"/size":32,"/vaddr":6442811264,"@id":"ZwUserInjectPointerInput"}
+{"/rva":360448,"/size":32,"/vaddr":6442811392,"@id":"ZwUserIsChildWindowDpiMessageEnabled"}
+{"/rva":831704,"/size":0,"/vaddr":6443282648,"@id":"__imp_GetWindowRect"}

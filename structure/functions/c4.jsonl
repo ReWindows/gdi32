@@ -1,0 +1,12 @@
+{"@id":"?FreeMem@COtlsClient@@UEAAJPEAX@Z","symbol_ids":["?FreeMem@COtlsClient@@UEAAJPEAX@Z","COtlsClient::FreeMem"]}
+{"@id":"?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ","symbol_ids":["?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ","UniversalEngineShaper::GetPreviousClusterStart"]}
+{"@id":"?apply@otlMultiSubstLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z","symbol_ids":["?apply@otlMultiSubstLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"]}
+{"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z","symbol_ids":["?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"]}
+{"@id":"CopyFD_GLYPHSET","symbol_ids":["CopyFD_GLYPHSET"]}
+{"@id":"GdiProcessSetup","symbol_ids":["GdiProcessSetup"]}
+{"@id":"MF16_ExtTextOut","symbol_ids":["MF16_ExtTextOut"]}
+{"@id":"MF_ExtSelectClipRgn","symbol_ids":["MF_ExtSelectClipRgn"]}
+{"@id":"NtGdiSetRectRgn","symbol_ids":["NtGdiSetRectRgn","ZwGdiSetRectRgn"]}
+{"@id":"NtUserDdeInitialize","symbol_ids":["NtUserDdeInitialize","ZwUserDdeInitialize"]}
+{"@id":"NtUserDisableProcessWindowFiltering","symbol_ids":["NtUserDisableProcessWindowFiltering","ZwUserDisableProcessWindowFiltering"]}
+{"@id":"NtUserQueryInputContext","symbol_ids":["NtUserQueryInputContext","ZwUserQueryInputContext"]}

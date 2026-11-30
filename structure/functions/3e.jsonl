@@ -1,0 +1,9 @@
+{"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z","symbol_ids":["?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z","ShapingLibraryInternal::GetHangulCharClass"]}
+{"@id":"EngMultiByteToWideChar","symbol_ids":["EngMultiByteToWideChar"]}
+{"@id":"GetEnhMetaFilePixelFormat","symbol_ids":["GetEnhMetaFilePixelFormat"]}
+{"@id":"NtGdiEndPath","symbol_ids":["NtGdiEndPath","ZwGdiEndPath"]}
+{"@id":"NtGdiFillPath","symbol_ids":["NtGdiFillPath","ZwGdiFillPath"]}
+{"@id":"NtUserActivateKeyboardLayout","symbol_ids":["NtUserActivateKeyboardLayout","ZwUserActivateKeyboardLayout"]}
+{"@id":"NtUserAutoPromoteMouseInPointer","symbol_ids":["NtUserAutoPromoteMouseInPointer","ZwUserAutoPromoteMouseInPointer"]}
+{"@id":"NtUserRegisterManipulationThread","symbol_ids":["NtUserRegisterManipulationThread","ZwUserRegisterManipulationThread"]}
+{"@id":"NtUserRegisterPointerDeviceNotifications","symbol_ids":["NtUserRegisterPointerDeviceNotifications","ZwUserRegisterPointerDeviceNotifications"]}

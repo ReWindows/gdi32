@@ -1,0 +1,14 @@
+{"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z","symbol_ids":["??$ShiftMembersBackwardsInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z","ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned long>"]}
+{"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z","symbol_ids":["?CreateIndexTable@@YAPEAXPEFAGK@Z"]}
+{"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z","symbol_ids":["?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z","HandleArabicBitmapFont"]}
+{"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ","symbol_ids":["?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"]}
+{"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z","symbol_ids":["?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"]}
+{"@id":"DvpGetVideoPortBandwidth","symbol_ids":["DvpGetVideoPortBandwidth"]}
+{"@id":"EndDoc","symbol_ids":["EndDoc"]}
+{"@id":"NtGdiDvpGetVideoPortLine","symbol_ids":["NtGdiDvpGetVideoPortLine","ZwGdiDvpGetVideoPortLine"]}
+{"@id":"NtGdiExtSelectClipRgn","symbol_ids":["NtGdiExtSelectClipRgn","ZwGdiExtSelectClipRgn"]}
+{"@id":"NtGdiFontIsLinked","symbol_ids":["NtGdiFontIsLinked","ZwGdiFontIsLinked"]}
+{"@id":"NtUserGetGuiResources","symbol_ids":["NtUserGetGuiResources","ZwUserGetGuiResources"]}
+{"@id":"NtUserGetPointerInputTransform","symbol_ids":["NtUserGetPointerInputTransform","ZwUserGetPointerInputTransform"]}
+{"@id":"NtUserGetRawPointerDeviceData","symbol_ids":["NtUserGetRawPointerDeviceData","ZwUserGetRawPointerDeviceData"]}
+{"@id":"UnlistObjects","symbol_ids":["UnlistObjects"]}

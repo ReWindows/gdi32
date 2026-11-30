@@ -1,0 +1,13 @@
+{"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlGlyphSetTable@@QEAA@PEBE0@Z"]}
+{"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z","symbol_ids":["?CharToComponent@@YAGPEBVotlList@@0G@Z"]}
+{"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z","symbol_ids":["?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"]}
+{"@id":"CreateFontIndirectW","symbol_ids":["CreateFontIndirectW"]}
+{"@id":"DDCCISaveCurrentSettings","symbol_ids":["DDCCISaveCurrentSettings","NtGdiDDCCISaveCurrentSettings","ZwGdiDDCCISaveCurrentSettings"]}
+{"@id":"GetPhysicalMonitors","symbol_ids":["GetPhysicalMonitors","NtGdiGetPhysicalMonitors","ZwGdiGetPhysicalMonitors"]}
+{"@id":"MF_ColorCorrectPalette","symbol_ids":["MF_ColorCorrectPalette"]}
+{"@id":"NtGdiAddEmbFontToDC","symbol_ids":["NtGdiAddEmbFontToDC","ZwGdiAddEmbFontToDC"]}
+{"@id":"NtGdiSetColorAdjustment","symbol_ids":["NtGdiSetColorAdjustment","ZwGdiSetColorAdjustment"]}
+{"@id":"NtGdiSetUMPDSandboxState","symbol_ids":["NtGdiSetUMPDSandboxState","ZwGdiSetUMPDSandboxState"]}
+{"@id":"NtQueryCompositionInputSink","symbol_ids":["NtQueryCompositionInputSink","ZwQueryCompositionInputSink"]}
+{"@id":"NtUserIsMouseInPointerEnabled","symbol_ids":["NtUserIsMouseInPointerEnabled","ZwUserIsMouseInPointerEnabled"]}
+{"@id":"vConvertLogicalFont","symbol_ids":["vConvertLogicalFont"]}

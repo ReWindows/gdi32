@@ -1,0 +1,11 @@
+{"/rva":874696,"/size":0,"/vaddr":6443325640,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv?$AA?$AA@"}
+{"/rva":804020,"/size":620,"/vaddr":6443254964,"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":156508,"/size":0,"/vaddr":6442607452,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/rva":345696,"/size":0,"/vaddr":6442796640,"@id":"D3DKMTReleaseKeyedMutex"}
+{"/rva":341536,"/size":0,"/vaddr":6442792480,"@id":"DdEntry1"}
+{"/rva":284400,"/size":112,"/vaddr":6442735344,"@id":"GetWindowOrgEx"}
+{"/rva":565616,"/size":240,"/vaddr":6443016560,"@id":"InvertRgn"}
+{"/procedure_size":348,"/rva":219152,"/size":348,"/vaddr":6442670096,"@id":"ScaleAndReorderOtlPlaceGlyphs"}
+{"/rva":354944,"/size":32,"/vaddr":6442805888,"@id":"ZwQueryCompositionSurfaceRenderingRealization"}
+{"/rva":355392,"/size":32,"/vaddr":6442806336,"@id":"ZwTokenManagerDeleteOutstandingDirectFlipTokens"}
+{"/rva":320564,"/size":128,"/vaddr":6442771508,"@id":"bFileIsOnTheHardDrive"}

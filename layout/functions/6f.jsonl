@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":117116,"/size":837,"@id":"?CacheFontLinkingData@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81296,"/size":359,"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624096,"/size":64,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113808,"/size":156,"@id":"CreateFontIndirectExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344032,"/size":32,"@id":"D3DKMTGetScanLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516512,"/size":160,"@id":"EnumICMProfilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116224,"/size":112,"@id":"GdiDllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490992,"/size":32,"@id":"GetCharWidthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95664,"/size":48,"@id":"GetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339040,"/size":32,"@id":"NtDCompositionGetConnectionBatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339904,"/size":32,"@id":"NtDCompositionSetResourceReferenceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348864,"/size":32,"@id":"NtGdiDwmCreatedBitmapRemotingOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350976,"/size":32,"@id":"NtGdiGetDeviceCapsAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352832,"/size":32,"@id":"NtGdiPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292180,"/size":1080,"@id":"ResetDCWInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326720,"/size":432,"@id":"SetDCPenColor"}

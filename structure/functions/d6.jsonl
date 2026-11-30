@@ -1,0 +1,14 @@
+{"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z","symbol_ids":["?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"]}
+{"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z","symbol_ids":["?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z","ThaiSimpleLoadTbl"]}
+{"@id":"BeginPath","symbol_ids":["BeginPath"]}
+{"@id":"D3DKMTPresentMultiPlaneOverlay","symbol_ids":["D3DKMTPresentMultiPlaneOverlay","NtGdiDdDDIPresentMultiPlaneOverlay","ZwGdiDdDDIPresentMultiPlaneOverlay"]}
+{"@id":"D3DKMTSubmitCommand","symbol_ids":["D3DKMTSubmitCommand","NtGdiDdDDISubmitCommand","ZwGdiDdDDISubmitCommand"]}
+{"@id":"NtGdiGetDeviceCaps","symbol_ids":["NtGdiGetDeviceCaps","ZwGdiGetDeviceCaps"]}
+{"@id":"NtGdiGetWidthTable","symbol_ids":["NtGdiGetWidthTable","ZwGdiGetWidthTable"]}
+{"@id":"NtGdiSelectBitmap","symbol_ids":["NtGdiSelectBitmap","ZwGdiSelectBitmap"]}
+{"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers","symbol_ids":["NtGdiSetOPMSigningKeyAndSequenceNumbers","SetOPMSigningKeyAndSequenceNumbers","ZwGdiSetOPMSigningKeyAndSequenceNumbers"]}
+{"@id":"NtUserGetAppImeLevel","symbol_ids":["NtUserGetAppImeLevel","ZwUserGetAppImeLevel"]}
+{"@id":"NtUserGetWindowPlacement","symbol_ids":["NtUserGetWindowPlacement","ZwUserGetWindowPlacement"]}
+{"@id":"SaveDC","symbol_ids":["SaveDC"]}
+{"@id":"SetMetaRgn","symbol_ids":["SetMetaRgn"]}
+{"@id":"bSetUpUnicodeString","symbol_ids":["bSetUpUnicodeString"]}

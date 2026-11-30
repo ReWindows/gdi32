@@ -1,0 +1,20 @@
+{"/rva":174368,"/size":352,"/vaddr":6442625312,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
+{"/rva":591868,"/size":264,"/vaddr":6443042812,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/rva":9272,"/size":0,"/vaddr":6442460216,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
+{"/rva":1375296,"/size":0,"/vaddr":6443826240,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
+{"/rva":286064,"/size":16,"/vaddr":6442737008,"@id":"CreatePatternBrush"}
+{"/rva":284512,"/size":16,"/vaddr":6442735456,"@id":"CreateRoundRectRgn"}
+{"/procedure_size":177,"/rva":89768,"/size":177,"/vaddr":6442540712,"@id":"FindLangSys"}
+{"/rva":565372,"/size":244,"/vaddr":6443016316,"@id":"GetPairKernTable"}
+{"/procedure_size":206,"/rva":27440,"/size":206,"/vaddr":6442478384,"@id":"MemoryBuffer<unsigned short>::Resize"}
+{"/rva":346496,"/size":0,"/vaddr":6442797440,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/rva":353632,"/size":0,"/vaddr":6442804576,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/rva":359392,"/size":0,"/vaddr":6442810336,"@id":"NtUserGetTouchValidationStatus"}
+{"/rva":360000,"/size":0,"/vaddr":6442810944,"@id":"NtUserInitTask"}
+{"/rva":125568,"/size":132,"/vaddr":6442576512,"@id":"SelectPalette"}
+{"/rva":346048,"/size":32,"/vaddr":6442796992,"@id":"ZwGdiDdDDISetDodIndirectSwapchain"}
+{"/rva":346880,"/size":32,"/vaddr":6442797824,"@id":"ZwGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":349440,"/size":32,"/vaddr":6442800384,"@id":"ZwGdiEngDeleteClip"}
+{"/rva":350144,"/size":32,"/vaddr":6442801088,"@id":"ZwGdiExtFloodFill"}
+{"/rva":351616,"/size":32,"/vaddr":6442802560,"@id":"ZwGdiGetOPMInformation"}
+{"/rva":353664,"/size":32,"/vaddr":6442804608,"@id":"ZwGdiSetFontXform"}

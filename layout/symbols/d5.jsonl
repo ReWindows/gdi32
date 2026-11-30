@@ -1,0 +1,17 @@
+{"/rva":327568,"/size":0,"/vaddr":6442778512,"@id":"?ReleaseCache@ClientData@@UEAAJKPEBXJ@Z"}
+{"/rva":312400,"/size":0,"/vaddr":6442763344,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":499824,"/size":48,"/vaddr":6442950768,"@id":"DdGetAvailDriverMemory"}
+{"/rva":603520,"/size":292,"/vaddr":6443054464,"@id":"GdiAddGlsRecord"}
+{"/rva":339520,"/size":0,"/vaddr":6442790464,"@id":"NtDCompositionRetireFrame"}
+{"/rva":345824,"/size":0,"/vaddr":6442796768,"@id":"NtGdiDdDDIRender"}
+{"/rva":355424,"/size":0,"/vaddr":6442806368,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
+{"/rva":362464,"/size":0,"/vaddr":6442813408,"@id":"NtUserSendEventMessage"}
+{"/rva":364384,"/size":0,"/vaddr":6442815328,"@id":"NtUserUndelegateInput"}
+{"/rva":70736,"/size":416,"/vaddr":6442521680,"@id":"SetWindowExtEx"}
+{"/rva":342080,"/size":32,"/vaddr":6442793024,"@id":"ZwGdiDdCreateDirectDrawObject"}
+{"/rva":343200,"/size":32,"/vaddr":6442794144,"@id":"ZwGdiDdDDIDestroyDevice"}
+{"/rva":354048,"/size":32,"/vaddr":6442804992,"@id":"ZwGdiStartDoc"}
+{"/rva":355328,"/size":32,"/vaddr":6442806272,"@id":"ZwTokenManagerConfirmOutstandingAnalogToken"}
+{"/rva":358112,"/size":32,"/vaddr":6442809056,"@id":"ZwUserGetGestureConfig"}
+{"/rva":831488,"/size":0,"/vaddr":6443282432,"@id":"__imp_SetProcessDefaultLayout"}
+{"/procedure_size":343,"/rva":177512,"/size":343,"/vaddr":6442628456,"@id":"otlResourceMgr::detach"}

@@ -1,0 +1,12 @@
+{"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z","symbol_ids":["?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z","CUspShapingClient::ReallocMem"]}
+{"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"D3DKMTGetRuntimeData","symbol_ids":["D3DKMTGetRuntimeData","NtGdiDdDDIGetRuntimeData","ZwGdiDdDDIGetRuntimeData"]}
+{"@id":"D3DKMTGetSharedResourceAdapterLuid","symbol_ids":["D3DKMTGetSharedResourceAdapterLuid","NtGdiDdDDIGetSharedResourceAdapterLuid","ZwGdiDdDDIGetSharedResourceAdapterLuid"]}
+{"@id":"DdGetMoCompBuffInfo","symbol_ids":["DdGetMoCompBuffInfo"]}
+{"@id":"FindPrinterHandle","symbol_ids":["FindPrinterHandle"]}
+{"@id":"NtDesktopCaptureBits","symbol_ids":["NtDesktopCaptureBits","ZwDesktopCaptureBits"]}
+{"@id":"NtGdiEudcLoadUnloadLink","symbol_ids":["NtGdiEudcLoadUnloadLink","ZwGdiEudcLoadUnloadLink"]}
+{"@id":"NtGdiGetColorSpaceforBitmap","symbol_ids":["NtGdiGetColorSpaceforBitmap","ZwGdiGetColorSpaceforBitmap"]}
+{"@id":"NtTokenManagerCreateCompositionTokenHandle","symbol_ids":["NtTokenManagerCreateCompositionTokenHandle","ZwTokenManagerCreateCompositionTokenHandle"]}
+{"@id":"NtUserDwmValidateWindow","symbol_ids":["NtUserDwmValidateWindow","ZwUserDwmValidateWindow"]}
+{"@id":"PlayEnhMetaFile","symbol_ids":["PlayEnhMetaFile"]}

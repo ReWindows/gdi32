@@ -1,0 +1,12 @@
+{"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z","symbol_ids":["?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"]}
+{"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z","?bCheckRecord@MRSTRETCHBLT@@QEAAHPEAUtagHANDLETABLE@@@Z","?bCheckRecord@MRTRANSPARENTBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"CreateICW","symbol_ids":["CreateICW"]}
+{"@id":"D3DKMTRegisterTrimNotification","symbol_ids":["D3DKMTRegisterTrimNotification"]}
+{"@id":"GetPixelFormat","symbol_ids":["GetPixelFormat"]}
+{"@id":"MF16_TextOut","symbol_ids":["MF16_TextOut"]}
+{"@id":"NtGdiGetDCforBitmap","symbol_ids":["NtGdiGetDCforBitmap","ZwGdiGetDCforBitmap"]}
+{"@id":"NtUserGetImeInfoEx","symbol_ids":["NtUserGetImeInfoEx","ZwUserGetImeInfoEx"]}
+{"@id":"NtUserLinkDpiCursor","symbol_ids":["NtUserLinkDpiCursor","ZwUserLinkDpiCursor"]}
+{"@id":"Polygon","symbol_ids":["Polygon"]}
+{"@id":"SetPolyFillMode","symbol_ids":["SetPolyFillMode"]}
+{"@id":"hrBitmapScanSize","symbol_ids":["hrBitmapScanSize"]}

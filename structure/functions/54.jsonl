@@ -1,0 +1,9 @@
+{"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z","symbol_ids":["?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"]}
+{"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRRESTOREDC::bPlay"]}
+{"@id":"?ligatureArray@MkLigaPosSubTable@@QEAA?AVotlLigatureArrayTable@@PEBE@Z","symbol_ids":["?ligatureArray@MkLigaPosSubTable@@QEAA?AVotlLigatureArrayTable@@PEBE@Z"]}
+{"@id":"MF16_DeleteRgn","symbol_ids":["MF16_DeleteRgn"]}
+{"@id":"NtGdiGetGlyphOutline","symbol_ids":["NtGdiGetGlyphOutline","ZwGdiGetGlyphOutline"]}
+{"@id":"NtUserDwmGetRemoteSessionOcclusionEvent","symbol_ids":["NtUserDwmGetRemoteSessionOcclusionEvent","ZwUserDwmGetRemoteSessionOcclusionEvent"]}
+{"@id":"NtUserGetGestureInfo","symbol_ids":["NtUserGetGestureInfo","ZwUserGetGestureInfo"]}
+{"@id":"NtUserModifyWindowTouchCapability","symbol_ids":["NtUserModifyWindowTouchCapability","ZwUserModifyWindowTouchCapability"]}
+{"@id":"NtUserRemoteRedrawScreen","symbol_ids":["NtUserRemoteRedrawScreen","ZwUserRemoteRedrawScreen"]}

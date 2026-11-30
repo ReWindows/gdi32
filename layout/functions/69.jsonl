@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":543456,"/size":32,"@id":"#ordinal1008"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56408,"/size":40,"@id":"?GetDefaultFeatureTags@IndicEngineGsubFontFeatures@@AEBAPEBUSHAPING_FEATURELIST@@PEBUSHAPING_PROPERTIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151440,"/size":444,"@id":"?ShapingDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WPEBGPEBUSHAPING_CHARPROP@@J4PEBUSHAPING_GLYPHPROP@@JPEBJ7PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59516,"/size":331,"@id":"?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343232,"/size":32,"@id":"D3DKMTDestroyKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344192,"/size":32,"@id":"D3DKMTInvalidateCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344256,"/size":32,"@id":"D3DKMTLock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501824,"/size":48,"@id":"DdGetMoCompFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349952,"/size":32,"@id":"EngTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351904,"/size":32,"@id":"GdiGetSpoolMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284144,"/size":128,"@id":"GetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493136,"/size":64,"@id":"GetGlyphOutlineWow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528956,"/size":204,"@id":"IcmGetUnusedIcmInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339200,"/size":32,"@id":"NtDCompositionOpenSharedResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354880,"/size":32,"@id":"NtQueryCompositionInputSinkViewId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358880,"/size":32,"@id":"NtUserGetPointerInfoList"}

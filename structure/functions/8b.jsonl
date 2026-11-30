@@ -1,0 +1,10 @@
+{"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ","symbol_ids":["?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"]}
+{"@id":"?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z","symbol_ids":["?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"]}
+{"@id":"?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z","symbol_ids":["?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z","GenericEngineDrawGlyphs"]}
+{"@id":"?UspAcquireTempAlloc@@YAHK@Z","symbol_ids":["?UspAcquireTempAlloc@@YAHK@Z","UspAcquireTempAlloc"]}
+{"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z","symbol_ids":["?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"]}
+{"@id":"DdBlt","symbol_ids":["DdBlt"]}
+{"@id":"DdEntry16","symbol_ids":["DdEntry16","NtGdiDdCreateSurface","ZwGdiDdCreateSurface"]}
+{"@id":"GdiSwapBuffers","symbol_ids":["GdiSwapBuffers"]}
+{"@id":"NtUserDrawCaptionTemp","symbol_ids":["NtUserDrawCaptionTemp","ZwUserDrawCaptionTemp"]}
+{"@id":"SetMetaFileBitsEx","symbol_ids":["SetMetaFileBitsEx"]}

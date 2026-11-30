@@ -1,0 +1,14 @@
+{"/rva":750180,"/size":64,"/vaddr":6443201124,"@id":"??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
+{"/rva":487288,"/size":344,"/vaddr":6442938232,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
+{"/rva":286024,"/size":40,"/vaddr":6442736968,"@id":"?vOrder@ERECTL@@QEAAXXZ"}
+{"/rva":543808,"/size":112,"/vaddr":6442994752,"@id":"GetFontLanguageInfo"}
+{"/rva":339648,"/size":0,"/vaddr":6442790592,"@id":"NtDCompositionSetResourceAnimationProperty"}
+{"/rva":340256,"/size":0,"/vaddr":6442791200,"@id":"NtDCompositionUpdatePointerCapture"}
+{"/rva":346464,"/size":0,"/vaddr":6442797408,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/rva":349664,"/size":0,"/vaddr":6442800608,"@id":"NtGdiEngLineTo"}
+{"/rva":355616,"/size":0,"/vaddr":6442806560,"@id":"NtUpdateInputSinkTransforms"}
+{"/rva":335328,"/size":0,"/vaddr":6442786272,"@id":"NtUserInvalidateRgn"}
+{"/rva":656384,"/size":544,"/vaddr":6443107328,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":572320,"/size":112,"/vaddr":6443023264,"@id":"SwapBuffers"}
+{"/rva":341056,"/size":32,"/vaddr":6442792000,"@id":"ZwGdiClearBitmapAttributes"}
+{"/rva":330720,"/size":32,"/vaddr":6442781664,"@id":"ZwUserRegisterWindowMessage"}

@@ -1,0 +1,10 @@
+{"@id":"??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z","symbol_ids":["??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"]}
+{"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z","symbol_ids":["?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"]}
+{"@id":"?vOrder@ERECTL@@QEAAXXZ","symbol_ids":["?vOrder@ERECTL@@QEAAXXZ"]}
+{"@id":"GetFontLanguageInfo","symbol_ids":["GetFontLanguageInfo"]}
+{"@id":"NtDCompositionSetResourceAnimationProperty","symbol_ids":["NtDCompositionSetResourceAnimationProperty","ZwDCompositionSetResourceAnimationProperty"]}
+{"@id":"NtDCompositionUpdatePointerCapture","symbol_ids":["NtDCompositionUpdatePointerCapture","ZwDCompositionUpdatePointerCapture"]}
+{"@id":"NtUpdateInputSinkTransforms","symbol_ids":["NtUpdateInputSinkTransforms","ZwUpdateInputSinkTransforms"]}
+{"@id":"NtUserInvalidateRgn","symbol_ids":["NtUserInvalidateRgn","ZwUserInvalidateRgn"]}
+{"@id":"ScriptPositionSingleGlyph","symbol_ids":["ScriptPositionSingleGlyph"]}
+{"@id":"SwapBuffers","symbol_ids":["SwapBuffers"]}

@@ -1,0 +1,10 @@
+{"@id":"?Layout@@YAHPEAUSCRIPT_LAYOUT@@HH@Z","symbol_ids":["?Layout@@YAHPEAUSCRIPT_LAYOUT@@HH@Z","Layout"]}
+{"@id":"?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z","symbol_ids":["?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z","CUspShapingCacheWriter::SubmitCacheSlot"]}
+{"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z","symbol_ids":["?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"]}
+{"@id":"D3DKMTGetDeviceState","symbol_ids":["D3DKMTGetDeviceState","NtGdiDdDDIGetDeviceState","ZwGdiDdDDIGetDeviceState"]}
+{"@id":"DdGetScanLine","symbol_ids":["DdGetScanLine"]}
+{"@id":"GetFontFileData","symbol_ids":["GetFontFileData"]}
+{"@id":"NtRIMAddInputObserver","symbol_ids":["NtRIMAddInputObserver","ZwRIMAddInputObserver"]}
+{"@id":"NtUserGhostWindowFromHungWindow","symbol_ids":["NtUserGhostWindowFromHungWindow","ZwUserGhostWindowFromHungWindow"]}
+{"@id":"NtUserSetThreadState","symbol_ids":["NtUserSetThreadState","ZwUserSetThreadState"]}

@@ -1,0 +1,12 @@
+{"@id":"?FillRpTags@@YAXAEAUotlRunProp@@PEBUSHAPING_PROPERTIES@@@Z","symbol_ids":["?FillRpTags@@YAXAEAUotlRunProp@@PEBUSHAPING_PROPERTIES@@@Z"]}
+{"@id":"?Resize@?$MemoryBuffer@USHAPING_GLYPHPROP@@@@QEAAHJ@Z","symbol_ids":["?Resize@?$MemoryBuffer@USHAPING_GLYPHPROP@@@@QEAAHJ@Z"]}
+{"@id":"?bPlay@MREXTTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MREXTTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MREXTTEXTOUT::bPlay"]}
+{"@id":"?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?baseArray@MkBasePosSubTable@@QEAA?AVotlBaseArray@@PEBE@Z","symbol_ids":["?baseArray@MkBasePosSubTable@@QEAA?AVotlBaseArray@@PEBE@Z"]}
+{"@id":"DPtoLP","symbol_ids":["DPtoLP"]}
+{"@id":"NtGdiGetTextExtent","symbol_ids":["NtGdiGetTextExtent","ZwGdiGetTextExtent"]}
+{"@id":"NtUserEndMenu","symbol_ids":["NtUserEndMenu","ZwUserEndMenu"]}
+{"@id":"NtUserSetCursor","symbol_ids":["NtUserSetCursor","ZwUserSetCursor"]}
+{"@id":"ScaleWindowExtEx","symbol_ids":["ScaleWindowExtEx"]}
+{"@id":"UspProcessDetach","symbol_ids":["UspProcessDetach"]}
+{"@id":"pmf16AllocMF16","symbol_ids":["pmf16AllocMF16"]}

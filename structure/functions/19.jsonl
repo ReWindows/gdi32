@@ -1,0 +1,7 @@
+{"@id":"?OtlErrorToSherr@@YAJJ@Z","symbol_ids":["?OtlErrorToSherr@@YAJJ@Z"]}
+{"@id":"CloseFigure","symbol_ids":["CloseFigure"]}
+{"@id":"D3DKMTSetDodIndirectSwapchain","symbol_ids":["D3DKMTSetDodIndirectSwapchain","NtGdiDdDDISetDodIndirectSwapchain","ZwGdiDdDDISetDodIndirectSwapchain"]}
+{"@id":"EngAcquireSemaphore","symbol_ids":["EngAcquireSemaphore"]}
+{"@id":"GdiGetPageHandle","symbol_ids":["GdiGetPageHandle"]}
+{"@id":"IcmDeleteColorTransform","symbol_ids":["IcmDeleteColorTransform"]}
+{"@id":"ScriptShape","symbol_ids":["ScriptShape"]}

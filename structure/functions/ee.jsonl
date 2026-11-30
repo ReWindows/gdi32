@@ -1,0 +1,12 @@
+{"@id":"?BuildTableCache@@YA_NJPEAXJAEAVotlResourceMgr@@PEAG@Z","symbol_ids":["?BuildTableCache@@YA_NJPEAXJAEAVotlResourceMgr@@PEAG@Z","BuildTableCache"]}
+{"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z","symbol_ids":["?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"]}
+{"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z","symbol_ids":["?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"]}
+{"@id":"D3DKMTGetResourcePresentPrivateDriverData","symbol_ids":["D3DKMTGetResourcePresentPrivateDriverData","NtGdiDdDDIGetResourcePresentPrivateDriverData","ZwGdiDdDDIGetResourcePresentPrivateDriverData"]}
+{"@id":"EditCreate","symbol_ids":["EditCreate"]}
+{"@id":"FONTOBJ_pQueryGlyphAttrs","symbol_ids":["FONTOBJ_pQueryGlyphAttrs","NtGdiFONTOBJ_pQueryGlyphAttrs","ZwGdiFONTOBJ_pQueryGlyphAttrs"]}
+{"@id":"GetETM","symbol_ids":["GetETM"]}
+{"@id":"GetObjectW","symbol_ids":["GetObjectW"]}
+{"@id":"NtGdiCombineTransform","symbol_ids":["NtGdiCombineTransform","ZwGdiCombineTransform"]}
+{"@id":"NtGdiGetGlyphIndicesW","symbol_ids":["NtGdiGetGlyphIndicesW","ZwGdiGetGlyphIndicesW"]}
+{"@id":"NtUserValidateRect","symbol_ids":["NtUserValidateRect","ZwUserValidateRect"]}
+{"@id":"bInternalPlayEMF","symbol_ids":["bInternalPlayEMF"]}

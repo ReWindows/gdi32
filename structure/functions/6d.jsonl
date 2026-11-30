@@ -1,0 +1,16 @@
+{"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z","symbol_ids":["?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z","CalcNextTabPosn"]}
+{"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z","symbol_ids":["?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"]}
+{"@id":"?apply@otlMkLigaPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z","symbol_ids":["?apply@otlMkLigaPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"]}
+{"@id":"D3DKMTDestroyOverlay","symbol_ids":["D3DKMTDestroyOverlay","NtGdiDdDDIDestroyOverlay","ZwGdiDdDDIDestroyOverlay"]}
+{"@id":"DdDestroySurface","symbol_ids":["DdDestroySurface"]}
+{"@id":"DdEntry10","symbol_ids":["DdEntry10","NtGdiDdBeginMoCompFrame","ZwGdiDdBeginMoCompFrame"]}
+{"@id":"GdiGradientFill","symbol_ids":["GdiGradientFill"]}
+{"@id":"GetDCPenColor","symbol_ids":["GetDCPenColor"]}
+{"@id":"GetEnhMetaFileHeader","symbol_ids":["GetEnhMetaFileHeader"]}
+{"@id":"LpkUseGDIWidthCache","symbol_ids":["LpkUseGDIWidthCache"]}
+{"@id":"MF_CreateColorSpaceA","symbol_ids":["MF_CreateColorSpaceA"]}
+{"@id":"MF_GdiCommentBeginGroupEMF","symbol_ids":["MF_GdiCommentBeginGroupEMF"]}
+{"@id":"NtUserSetThreadLayoutHandles","symbol_ids":["NtUserSetThreadLayoutHandles","ZwUserSetThreadLayoutHandles"]}
+{"@id":"NtUserSetWinEventHook","symbol_ids":["NtUserSetWinEventHook","ZwUserSetWinEventHook"]}
+{"@id":"NtUserSetWindowCompositionTransition","symbol_ids":["NtUserSetWindowCompositionTransition","ZwUserSetWindowCompositionTransition"]}
+{"@id":"NtUserUpdateWindowInputSinkHints","symbol_ids":["NtUserUpdateWindowInputSinkHints","ZwUserUpdateWindowInputSinkHints"]}

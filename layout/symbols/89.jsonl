@@ -1,0 +1,13 @@
+{"/rva":167568,"/size":0,"/vaddr":6442618512,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
+{"/rva":83100,"/size":0,"/vaddr":6442534044,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/rva":625584,"/size":112,"/vaddr":6443076528,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1367936,"/size":0,"/vaddr":6443818880,"@id":"?byHebrewCharAttribute@@3QBEB"}
+{"/rva":342560,"/size":0,"/vaddr":6442793504,"@id":"D3DKMTCheckSharedResourceAccess"}
+{"/rva":345216,"/size":0,"/vaddr":6442796160,"@id":"NtGdiDdDDIPollDisplayChildren"}
+{"/rva":362784,"/size":0,"/vaddr":6442813728,"@id":"NtUserSetCoreWindowPartner"}
+{"/rva":338624,"/size":32,"/vaddr":6442789568,"@id":"ZwDCompositionCreateConnection"}
+{"/rva":332928,"/size":32,"/vaddr":6442783872,"@id":"ZwGdiDdBlt"}
+{"/rva":359200,"/size":32,"/vaddr":6442810144,"@id":"ZwUserGetRawInputDeviceInfo"}
+{"/rva":1446088,"/size":0,"/vaddr":6443897032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
+{"/rva":832016,"/size":0,"/vaddr":6443282960,"@id":"__imp_GlobalLock"}
+{"/rva":831760,"/size":0,"/vaddr":6443282704,"@id":"__imp_SetLastError"}

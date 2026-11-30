@@ -1,0 +1,16 @@
+{"@id":"?CollectUniversalFontFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z","symbol_ids":["?CollectUniversalFontFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z","ShapingLibraryInternal::UniversalEngineGsubFontFeatures::CollectUniversalFontFeatures"]}
+{"@id":"?GetGlyphType@@YAJGAEBVotlClassDef@@PEAG@Z","symbol_ids":["?GetGlyphType@@YAJGAEBVotlClassDef@@PEAG@Z"]}
+{"@id":"?HandleSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z","symbol_ids":["?HandleSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"]}
+{"@id":"?IsFontCffOrMM@@YAEPEAUHDC__@@@Z","symbol_ids":["?IsFontCffOrMM@@YAEPEAUHDC__@@@Z"]}
+{"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?markArray@MkBasePosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z","symbol_ids":["?markArray@MkBasePosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"]}
+{"@id":"DdEntry43","symbol_ids":["DdEntry43","NtGdiDdReenableDirectDrawObject","ZwGdiDdReenableDirectDrawObject"]}
+{"@id":"ExtCreateRegion","symbol_ids":["ExtCreateRegion"]}
+{"@id":"GdiEntry5","symbol_ids":["GdiEntry5"]}
+{"@id":"GdiGetBatchLimit","symbol_ids":["GdiGetBatchLimit"]}
+{"@id":"NtDCompositionAddVisualChild","symbol_ids":["NtDCompositionAddVisualChild","ZwDCompositionAddVisualChild"]}
+{"@id":"NtGdiHfontCreate","symbol_ids":["NtGdiHfontCreate","ZwGdiHfontCreate"]}
+{"@id":"NtGdiSelectBrush","symbol_ids":["NtGdiSelectBrush","ZwGdiSelectBrush"]}
+{"@id":"NtGdiSetDIBitsToDeviceInternal","symbol_ids":["NtGdiSetDIBitsToDeviceInternal","ZwGdiSetDIBitsToDeviceInternal"]}
+{"@id":"NtTokenManagerDeleteOutstandingDirectFlipTokens","symbol_ids":["NtTokenManagerDeleteOutstandingDirectFlipTokens","ZwTokenManagerDeleteOutstandingDirectFlipTokens"]}
+{"@id":"SetGraphicsMode","symbol_ids":["SetGraphicsMode"]}

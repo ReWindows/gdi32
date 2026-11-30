@@ -1,0 +1,10 @@
+{"@id":"?CopySyllableIntoCharBuffer@UniversalEngineShaper@@IEAAXAEAVCShapingString@@GGPEAK@Z","symbol_ids":["?CopySyllableIntoCharBuffer@UniversalEngineShaper@@IEAAXAEAVCShapingString@@GGPEAK@Z"]}
+{"@id":"?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z","symbol_ids":["?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z","UniversalEngineShaper::PerformShaping"]}
+{"@id":"?apply@otlChainingLookup@@QEAAJJPEAVotlList@@0AEAVotlResourceMgr@@GGJGAEBUotlMetrics@@00GGPEAGPEBE@Z","symbol_ids":["?apply@otlChainingLookup@@QEAAJJPEAVotlList@@0AEAVotlResourceMgr@@GGJGAEBUotlMetrics@@00GGPEAGPEBE@Z"]}
+{"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"CreateDIBPatternBrushPt","symbol_ids":["CreateDIBPatternBrushPt"]}
+{"@id":"NtDCompositionReleaseResource","symbol_ids":["NtDCompositionReleaseResource","ZwDCompositionReleaseResource"]}
+{"@id":"NtDCompositionSetResourceReferenceArrayProperty","symbol_ids":["NtDCompositionSetResourceReferenceArrayProperty","ZwDCompositionSetResourceReferenceArrayProperty"]}
+{"@id":"NtUserIsChildWindowDpiMessageEnabled","symbol_ids":["NtUserIsChildWindowDpiMessageEnabled","ZwUserIsChildWindowDpiMessageEnabled"]}
+{"@id":"NtUserSwitchDesktop","symbol_ids":["NtUserSwitchDesktop","ZwUserSwitchDesktop"]}
+{"@id":"memcpy","symbol_ids":["memcpy"]}

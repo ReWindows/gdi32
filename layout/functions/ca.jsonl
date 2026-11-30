@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":319360,"/size":16,"@id":"#ordinal1014"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818008,"/size":760,"@id":"?ApplyFeatureToSingleGlyph@@YAJJAEAVotlResourceMgr@@JJJJAEBUotlMetrics@@PEAGPEAJPEAUotlPlacement@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17128,"/size":140,"@id":"?GetCharClassification@@YAJPEAVIShapingClient@@AEAVCShapingString@@PEAUSHAPING_CHAR_FLAGS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630128,"/size":96,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601996,"/size":112,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334080,"/size":32,"@id":"DdEntry21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338688,"/size":32,"@id":"NtDCompositionCreateResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348256,"/size":32,"@id":"NtGdiDoBanding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352192,"/size":32,"@id":"NtGdiHLSurfSetInformation"}

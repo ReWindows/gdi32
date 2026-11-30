@@ -1,0 +1,9 @@
+{"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z","symbol_ids":["?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z","ArabicLoadTbl"]}
+{"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","symbol_ids":["?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","FindOrCreateSizeCacheUsingRealizationID"]}
+{"@id":"?getClass@otlClassDef@@QEBAGG@Z","symbol_ids":["?getClass@otlClassDef@@QEBAGG@Z","otlClassDef::getClass"]}
+{"@id":"AllocEMFSpoolData","symbol_ids":["AllocEMFSpoolData"]}
+{"@id":"DdQueryMoCompStatus","symbol_ids":["DdQueryMoCompStatus"]}
+{"@id":"DvpDestroyVideoPort","symbol_ids":["DvpDestroyVideoPort"]}
+{"@id":"GdiResetDCEMF","symbol_ids":["GdiResetDCEMF"]}
+{"@id":"GetBkColor","symbol_ids":["GetBkColor"]}
+{"@id":"ag_prot","symbol_ids":["ag_prot"]}

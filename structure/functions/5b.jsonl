@@ -1,0 +1,7 @@
+{"@id":"DvpGetVideoPortConnectInfo","symbol_ids":["DvpGetVideoPortConnectInfo"]}
+{"@id":"ExtEscape","symbol_ids":["ExtEscape"]}
+{"@id":"IcmCreateColorSpaceByName","symbol_ids":["IcmCreateColorSpaceByName"]}
+{"@id":"NtGdiRemoveFontResourceW","symbol_ids":["NtGdiRemoveFontResourceW","ZwGdiRemoveFontResourceW"]}
+{"@id":"NtUserOpenWindowStation","symbol_ids":["NtUserOpenWindowStation","ZwUserOpenWindowStation"]}
+{"@id":"NtUserRemoveInjectionDevice","symbol_ids":["NtUserRemoveInjectionDevice","ZwUserRemoveInjectionDevice"]}
+{"@id":"NtUserSetSystemTimer","symbol_ids":["NtUserSetSystemTimer","ZwUserSetSystemTimer"]}

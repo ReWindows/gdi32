@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":174000,"/size":124,"@id":"?BuildOtlCache@@YAJPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316016,"/size":80,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305696,"/size":186,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310736,"/size":204,"@id":"CreateTempSpoolFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335168,"/size":32,"@id":"DdEntry19"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649392,"/size":204,"@id":"GdiArtificialDecrementDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316992,"/size":304,"@id":"GdiDeleteSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324796,"/size":864,"@id":"GetTextExtentPointAInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351552,"/size":32,"@id":"NtGdiGetMonitorID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355456,"/size":32,"@id":"NtTokenManagerGetAnalogExclusiveTokenEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355648,"/size":32,"@id":"NtUserAcquireIAMKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355936,"/size":32,"@id":"NtUserCallHwndOpt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358784,"/size":32,"@id":"NtUserGetPointerDeviceRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364704,"/size":32,"@id":"NtUserUpdatePerUserSystemParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146496,"/size":880,"@id":"RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70208,"/size":368,"@id":"SetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727520,"/size":151,"@id":"ag_action_11_proc"}

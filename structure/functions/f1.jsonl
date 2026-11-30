@@ -1,0 +1,11 @@
+{"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z","symbol_ids":["?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z","FindMatchingPair"]}
+{"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z","symbol_ids":["?IsValidPair@ShapingLibraryInternal@@YAHEE@Z","ShapingLibraryInternal::IsValidPair"]}
+{"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"D3DKMTDestroyPagingQueue","symbol_ids":["D3DKMTDestroyPagingQueue","NtGdiDdDDIDestroyPagingQueue","ZwGdiDdDDIDestroyPagingQueue"]}
+{"@id":"NtDCompositionTelemetryTouchInteractionEnd","symbol_ids":["NtDCompositionTelemetryTouchInteractionEnd","ZwDCompositionTelemetryTouchInteractionEnd"]}
+{"@id":"NtGdiPtVisible","symbol_ids":["NtGdiPtVisible","ZwGdiPtVisible"]}
+{"@id":"NtGdiSetLayout","symbol_ids":["NtGdiSetLayout","ZwGdiSetLayout"]}
+{"@id":"NtGdiSetPixelFormat","symbol_ids":["NtGdiSetPixelFormat","ZwGdiSetPixelFormat"]}
+{"@id":"StringCbCopyW","symbol_ids":["StringCbCopyW"]}
+{"@id":"pwszAllocNtMultiplePath","symbol_ids":["pwszAllocNtMultiplePath"]}

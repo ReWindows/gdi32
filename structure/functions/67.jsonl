@@ -1,0 +1,12 @@
+{"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z","symbol_ids":["?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"]}
+{"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"D3DKMTAdjustFullscreenGamma","symbol_ids":["D3DKMTAdjustFullscreenGamma","NtGdiDdDDIAdjustFullscreenGamma","ZwGdiDdDDIAdjustFullscreenGamma"]}
+{"@id":"D3DKMTQueryAdapterInfo","symbol_ids":["D3DKMTQueryAdapterInfo","NtGdiDdDDIQueryAdapterInfo","ZwGdiDdDDIQueryAdapterInfo"]}
+{"@id":"DdSetExclusiveMode","symbol_ids":["DdSetExclusiveMode"]}
+{"@id":"GetEnhMetaFileA","symbol_ids":["GetEnhMetaFileA"]}
+{"@id":"NtCreateImplicitCompositionInputSink","symbol_ids":["NtCreateImplicitCompositionInputSink","ZwCreateImplicitCompositionInputSink"]}
+{"@id":"NtGdiDeleteColorSpace","symbol_ids":["NtGdiDeleteColorSpace","ZwGdiDeleteColorSpace"]}
+{"@id":"NtUserResolveDesktopForWOW","symbol_ids":["NtUserResolveDesktopForWOW","ZwUserResolveDesktopForWOW"]}
+{"@id":"ScriptStringGetOrder","symbol_ids":["ScriptStringGetOrder"]}
+{"@id":"ag_action_4_r_proc","symbol_ids":["ag_action_4_r_proc"]}
+{"@id":"bDeleteLink","symbol_ids":["bDeleteLink"]}

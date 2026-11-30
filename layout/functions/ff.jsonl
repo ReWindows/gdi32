@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":45808,"/size":100,"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31388,"/size":272,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572432,"/size":48,"@id":"CreatePolyPolygonRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346112,"/size":32,"@id":"D3DKMTSetHwProtectionTeardownRecovery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347360,"/size":32,"@id":"DdEntry6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501696,"/size":32,"@id":"DdGetFlipStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349696,"/size":32,"@id":"EngLockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100080,"/size":420,"@id":"GdiGetCharDimensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302616,"/size":96,"@id":"IcmDeleteDCColorTransforms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523988,"/size":1404,"@id":"IcmEnumColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604000,"/size":2444,"@id":"MF_AnyBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333088,"/size":32,"@id":"NtUserSendInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331552,"/size":32,"@id":"NtUserSetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591376,"/size":128,"@id":"UMPDFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727808,"/size":116,"@id":"ag_action_2_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301076,"/size":160,"@id":"bAddPrinterHandle"}

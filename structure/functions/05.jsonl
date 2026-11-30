@@ -1,0 +1,17 @@
+{"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z","symbol_ids":["?MyGetPrinterDriver@@YAPEAXPEAXK@Z","MyGetPrinterDriver"]}
+{"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z","symbol_ids":["?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z","ShapingLibraryInternal::UniversalCluster::ReorderCharsBackward"]}
+{"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z","symbol_ids":["?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"]}
+{"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z","symbol_ids":["?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z","ValidateAndEncodeLogicalClusters"]}
+{"@id":"D3DKMTNetDispStopMiracastDisplayDevice","symbol_ids":["D3DKMTNetDispStopMiracastDisplayDevice","NtGdiDdDDINetDispStopMiracastDisplayDevice","ZwGdiDdDDINetDispStopMiracastDisplayDevice"]}
+{"@id":"EngCreateDeviceSurface","symbol_ids":["EngCreateDeviceSurface","NtGdiEngCreateDeviceSurface","ZwGdiEngCreateDeviceSurface"]}
+{"@id":"GetHFONT","symbol_ids":["GetHFONT"]}
+{"@id":"LpkGetNextWord","symbol_ids":["LpkGetNextWord"]}
+{"@id":"LpkInternalPSMTextOut","symbol_ids":["LpkInternalPSMTextOut"]}
+{"@id":"NtCompositionSetDropTarget","symbol_ids":["NtCompositionSetDropTarget","ZwCompositionSetDropTarget"]}
+{"@id":"NtGdiDvpGetVideoPortInputFormats","symbol_ids":["NtGdiDvpGetVideoPortInputFormats","ZwGdiDvpGetVideoPortInputFormats"]}
+{"@id":"NtGdiEnumFonts","symbol_ids":["NtGdiEnumFonts","ZwGdiEnumFonts"]}
+{"@id":"NtUserBuildPropList","symbol_ids":["NtUserBuildPropList","ZwUserBuildPropList"]}
+{"@id":"NtUserUnlockWindowStation","symbol_ids":["NtUserUnlockWindowStation","ZwUserUnlockWindowStation"]}
+{"@id":"SelectBrushLocal","symbol_ids":["SelectBrushLocal","SelectFontLocal"]}
+{"@id":"UnloadUserModePrinterDriver","symbol_ids":["UnloadUserModePrinterDriver"]}
+{"@id":"bMakePathNameW","symbol_ids":["bMakePathNameW"]}

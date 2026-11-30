@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":672192,"/size":80,"@id":"?NumFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109728,"/size":3001,"@id":"?UnicodeBidiAlgorithm@@YAJPEB_WPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUtag_SCRIPT_ITEM@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635760,"/size":80,"@id":"?bPlay@MRSETARCDIRECTION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341248,"/size":32,"@id":"CreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322064,"/size":48,"@id":"CreateSessionMappedDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342624,"/size":32,"@id":"D3DKMTCloseAdapter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346368,"/size":32,"@id":"D3DKMTSetVidPnSourceOwner1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346816,"/size":32,"@id":"D3DKMTWaitForIdle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338560,"/size":32,"@id":"NtDCompositionCreateAndBindSharedSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350592,"/size":32,"@id":"NtGdiGetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351264,"/size":32,"@id":"NtGdiGetFontFileInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331264,"/size":32,"@id":"NtGdiPolyPolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330944,"/size":32,"@id":"NtUserFindExistingCursorIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357664,"/size":32,"@id":"NtUserGetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296024,"/size":88,"@id":"StartPagePrinterEx"}

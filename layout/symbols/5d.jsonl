@@ -1,0 +1,9 @@
+{"/rva":82916,"/size":0,"/vaddr":6442533860,"@id":"?Clear@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXXZ"}
+{"/rva":287732,"/size":108,"/vaddr":6442738676,"@id":"?getCoverageTable@otlMultiSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/rva":68408,"/size":260,"/vaddr":6442519352,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
+{"/rva":69788,"/size":0,"/vaddr":6442520732,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
+{"/rva":339744,"/size":0,"/vaddr":6442790688,"@id":"NtDCompositionSetResourceDeletedNotificationTag"}
+{"/rva":133744,"/size":624,"/vaddr":6442584688,"@id":"ScriptStringOut"}
+{"/rva":356672,"/size":32,"/vaddr":6442807616,"@id":"ZwUserDisableProcessWindowFiltering"}
+{"/rva":358496,"/size":32,"/vaddr":6442809440,"@id":"ZwUserGetListBoxInfo"}
+{"/rva":329088,"/size":32,"/vaddr":6442780032,"@id":"ZwUserInvalidateRect"}

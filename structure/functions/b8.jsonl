@@ -1,0 +1,11 @@
+{"@id":"AddType1Font","symbol_ids":["AddType1Font"]}
+{"@id":"CopyMetaFileA","symbol_ids":["CopyMetaFileA"]}
+{"@id":"GetEUDCTimeStampExW","symbol_ids":["GetEUDCTimeStampExW"]}
+{"@id":"GetICMProfileA","symbol_ids":["GetICMProfileA"]}
+{"@id":"GetViewportExtEx","symbol_ids":["GetViewportExtEx"]}
+{"@id":"NtGdiPATHOBJ_vEnumStart","symbol_ids":["NtGdiPATHOBJ_vEnumStart","PATHOBJ_vEnumStart","ZwGdiPATHOBJ_vEnumStart"]}
+{"@id":"NtUserGetGUIThreadInfo","symbol_ids":["NtUserGetGUIThreadInfo","ZwUserGetGUIThreadInfo"]}
+{"@id":"NtUserRegisterBSDRWindow","symbol_ids":["NtUserRegisterBSDRWindow","ZwUserRegisterBSDRWindow"]}
+{"@id":"NtUserSetPrecisionTouchPadConfiguration","symbol_ids":["NtUserSetPrecisionTouchPadConfiguration","ZwUserSetPrecisionTouchPadConfiguration"]}
+{"@id":"ScriptGetLogicalWidths","symbol_ids":["ScriptGetLogicalWidths"]}
+{"@id":"SetTextJustification","symbol_ids":["SetTextJustification"]}

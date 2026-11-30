@@ -1,0 +1,12 @@
+{"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAKPEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z","symbol_ids":["?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAKPEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z","UniversalEngineShaper::ApplyPerClusterFeatures"]}
+{"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","symbol_ids":["?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"]}
+{"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"CreateHalftonePalette","symbol_ids":["CreateHalftonePalette","NtGdiCreateHalftonePalette","ZwGdiCreateHalftonePalette"]}
+{"@id":"D3DKMTDestroyAllocation2","symbol_ids":["D3DKMTDestroyAllocation2","NtGdiDdDDIDestroyAllocation2","ZwGdiDdDDIDestroyAllocation2"]}
+{"@id":"DdEntry51","symbol_ids":["DdEntry51","NtGdiDdSetOverlayPosition","ZwGdiDdSetOverlayPosition"]}
+{"@id":"DdEntry8","symbol_ids":["DdEntry8","NtGdiDdAlphaBlt","ZwGdiDdAlphaBlt"]}
+{"@id":"GetBrushBits","symbol_ids":["GetBrushBits"]}
+{"@id":"NtGdiDvpColorControl","symbol_ids":["NtGdiDvpColorControl","ZwGdiDvpColorControl"]}
+{"@id":"NtGdiFlattenPath","symbol_ids":["NtGdiFlattenPath","ZwGdiFlattenPath"]}
+{"@id":"NtGdiRestoreDC","symbol_ids":["NtGdiRestoreDC","ZwGdiRestoreDC"]}
+{"@id":"NtUserDrawMenuBarTemp","symbol_ids":["NtUserDrawMenuBarTemp","ZwUserDrawMenuBarTemp"]}

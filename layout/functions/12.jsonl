@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":285968,"/size":24,"@id":"#ordinal1010"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722700,"/size":448,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99068,"/size":164,"@id":"GetDCObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58672,"/size":84,"@id":"LpkExtTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620332,"/size":348,"@id":"MF_WriteNamedEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339776,"/size":32,"@id":"NtDCompositionSetResourceFloatProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356128,"/size":32,"@id":"NtUserCheckProcessSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333920,"/size":32,"@id":"NtUserDestroyCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357120,"/size":32,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359200,"/size":32,"@id":"NtUserGetRawInputDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329504,"/size":32,"@id":"NtUserTranslateAccelerator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729888,"/size":131,"@id":"ag_action_8_proc"}

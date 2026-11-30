@@ -1,0 +1,9 @@
+{"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAJGPEAPEAUotlPlacement@@@Z","symbol_ids":["?GetGlyphPointCoords@COtlsClient@@UEAAJGPEAPEAUotlPlacement@@@Z","?GetGlyphPointCoords@ClientData@@UEAAJGPEAPEAUotlPlacement@@@Z"]}
+{"@id":"?ReorderPrebaseTypes@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z","symbol_ids":["?ReorderPrebaseTypes@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z","ShapingLibraryInternal::UniversalCluster::ReorderPrebaseTypes"]}
+{"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRMODIFYWORLDTRANSFORM::bPlay"]}
+{"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z","symbol_ids":["?pvNewRecord@MDC@@QEAAPEAXK@Z","MDC::pvNewRecord"]}
+{"@id":"CalculateColorTableSize","symbol_ids":["CalculateColorTableSize"]}
+{"@id":"EngCopyBits","symbol_ids":["EngCopyBits","NtGdiEngCopyBits","ZwGdiEngCopyBits"]}
+{"@id":"ReadDisableMetaFilesRegKey","symbol_ids":["ReadDisableMetaFilesRegKey"]}
+{"@id":"UseStretchDIB","symbol_ids":["UseStretchDIB"]}
+{"@id":"ag_action_3_r_proc","symbol_ids":["ag_action_3_r_proc","ag_action_3_s_proc"]}
