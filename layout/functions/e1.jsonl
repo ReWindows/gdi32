@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9568,"/size":272,"@id":"GetClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36192,"/size":12,"@id":"DdEntry41"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18992,"/size":80,"@id":"GetClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4192,"/size":80,"@id":"GetTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45582,"/size":18,"@id":"__imp_load_StartPageImpl"}

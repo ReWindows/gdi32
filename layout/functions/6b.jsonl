@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9328,"/size":240,"@id":"CreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47104,"/size":256,"@id":"GetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54784,"/size":68,"@id":"_DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4272,"/size":128,"@id":"_tlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24752,"/size":16,"@id":"CLIPOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21344,"/size":64,"@id":"CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12944,"/size":976,"@id":"GetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25920,"/size":16,"@id":"HT_Get8BPPFormatPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45870,"/size":18,"@id":"__imp_load_GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61312,"/size":128,"@id":"_tlgEnableCallback"}

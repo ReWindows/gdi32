@@ -1,1 +1,6 @@
-{"@id":"GetBkColor","symbol_ids":["GetBkColor","GetBkColor_Forwarder"]}
+{"@id":"GdiResetDCEMF","symbol_ids":["GdiResetDCEMF"]}
+{"@id":"GetBkColor","symbol_ids":["GetBkColor","GetBkColorStub"]}
+{"@id":"__imp_load_GdiEntry8","symbol_ids":["__imp_load_GdiEntry8"]}
+{"@id":"__imp_load_GdiResetDCEMF","symbol_ids":["__imp_load_GdiResetDCEMF"]}
+{"@id":"__imp_load_PolyTextOutW","symbol_ids":["__imp_load_PolyTextOutW"]}
+{"@id":"__imp_load_StrokePathImpl","symbol_ids":["__imp_load_StrokePathImpl"]}
