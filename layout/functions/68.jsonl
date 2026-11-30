@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41760,"/size":12,"@id":"GetFontLanguageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28528,"/size":12,"@id":"SwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56388,"/size":84,"@id":"IsCreateICWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21376,"/size":240,"@id":"SwapBuffers"}

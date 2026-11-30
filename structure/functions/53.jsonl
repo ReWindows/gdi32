@@ -1,5 +1,1 @@
-{"@id":"D3DKMTUnregisterTrimNotification","symbol_ids":["D3DKMTUnregisterTrimNotification","DxGdiUnregisterTrimNotification"]}
-{"@id":"GetTextExtentExPointW","symbol_ids":["GetTextExtentExPointW","GetTextExtentExPointWStub"]}
-{"@id":"__imp_load_EngFindResource","symbol_ids":["__imp_load_EngFindResource"]}
-{"@id":"__imp_load_GdiPlayJournal","symbol_ids":["__imp_load_GdiPlayJournal"]}
-{"@id":"__imp_load_gdiPlaySpoolStream","symbol_ids":["__imp_load_gdiPlaySpoolStream"]}
+{"@id":"GetTextExtentExPointW","symbol_ids":["GetTextExtentExPointW","GetTextExtentExPointW_Forwarder"]}

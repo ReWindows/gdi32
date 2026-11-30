@@ -1,2 +1,1 @@
-{"@id":"IntersectClipRect","symbol_ids":["IntersectClipRect"]}
-{"@id":"memmove","symbol_ids":["memmove"]}
+{"@id":"IntersectClipRect","symbol_ids":["IntersectClipRect","IntersectClipRect_Forwarder"]}
