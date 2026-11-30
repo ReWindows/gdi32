@@ -1,5 +1,5 @@
 {"/rva":45376,"/size":16,"/vaddr":6442496320,"@id":"GdiValidateHandle"}
-{"/rva":26240,"/size":96,"/vaddr":6442477184,"@id":"IsPlayMetaFilePresent"}
+{"/rva":26156,"/size":84,"/vaddr":6442477100,"@id":"IsPlayMetaFilePresent"}
 {"/rva":51712,"/size":16,"/vaddr":6442502656,"@id":"NtGdiDvpGetVideoPortBandwidth"}
 {"/rva":51760,"/size":16,"/vaddr":6442502704,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
 {"/rva":58096,"/size":16,"/vaddr":6442509040,"@id":"STROBJ_vEnumStart"}

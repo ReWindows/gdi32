@@ -6,7 +6,7 @@
 {"/rva":72704,"/size":0,"/vaddr":6442523648,"@id":"GetNearestPaletteIndex"}
 {"/rva":72768,"/size":80,"/vaddr":6442523712,"@id":"GetOutlineTextMetricsAStub"}
 {"/rva":18304,"/size":0,"/vaddr":6442469248,"@id":"GetSystemPaletteEntries"}
-{"/rva":26156,"/size":0,"/vaddr":6442477100,"@id":"IsCloseMetaFilePresent"}
+{"/rva":26240,"/size":0,"/vaddr":6442477184,"@id":"IsCloseMetaFilePresent"}
 {"/rva":28560,"/size":16,"/vaddr":6442479504,"@id":"NtGdiDdDDIConfigureSharedResource"}
 {"/rva":38272,"/size":16,"/vaddr":6442489216,"@id":"NtGdiEngCreateBitmap"}
 {"/rva":56128,"/size":16,"/vaddr":6442507072,"@id":"NtGdiIcmBrushInfo"}
