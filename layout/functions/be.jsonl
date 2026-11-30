@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":224800,"/size":347,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26256,"/size":48,"@id":"?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116448,"/size":128,"@id":"GdiInitializeLanguagePack"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460608,"/size":704,"@id":"GetKerningPairs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460800,"/size":704,"@id":"GetKerningPairs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82464,"/size":92,"@id":"GetTextCharacterExtra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342896,"/size":16,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334880,"/size":16,"@id":"NtGdiGetDCPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333136,"/size":16,"@id":"NtUserCallNoParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336080,"/size":16,"@id":"NtUserScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343424,"/size":16,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335408,"/size":16,"@id":"NtGdiGetDCPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333664,"/size":16,"@id":"NtUserCallNoParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336608,"/size":16,"@id":"NtUserScrollWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273648,"/size":720,"@id":"PatBlt"}

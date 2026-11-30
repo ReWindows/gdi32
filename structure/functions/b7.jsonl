@@ -1,4 +1,5 @@
 {"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z","symbol_ids":["??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"]}
+{"@id":"?ApplyWatermarkShim@@YA_NPEAX@Z","symbol_ids":["?ApplyWatermarkShim@@YA_NPEAX@Z"]}
 {"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z","symbol_ids":["?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z","ShapingLibraryInternal::EncodeCharMap"]}
 {"@id":"EngFindResource","symbol_ids":["EngFindResource"]}
 {"@id":"EnumFontFamiliesExA","symbol_ids":["EnumFontFamiliesExA"]}

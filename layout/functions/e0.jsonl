@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":221248,"/size":214,"@id":"?Release@COtlsClient@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169776,"/size":546,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125024,"/size":176,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340896,"/size":16,"@id":"D3DKMTOpenAdapterFromLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315776,"/size":136,"@id":"GdiGetDevmodeForPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543516,"/size":84,"@id":"GetAPI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337648,"/size":16,"@id":"NtCompositionInputThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337840,"/size":16,"@id":"NtDCompositionCreateChannel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337472,"/size":16,"@id":"NtUserPaintDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341424,"/size":16,"@id":"D3DKMTOpenAdapterFromLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316304,"/size":136,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543676,"/size":84,"@id":"GetAPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338176,"/size":16,"@id":"NtCompositionInputThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338368,"/size":16,"@id":"NtDCompositionCreateChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338000,"/size":16,"@id":"NtUserPaintDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165168,"/size":508,"@id":"SetBrushOrgEx"}
