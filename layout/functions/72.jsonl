@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31712,"/size":176,"@id":"Arc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25952,"/size":64,"@id":"CreateFontIndirectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45632,"/size":12,"@id":"DdEntry40"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49248,"/size":12,"@id":"GdiFixUpHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52960,"/size":12,"@id":"PolyTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51468,"/size":20,"@id":"__imp_load_GetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51916,"/size":20,"@id":"__imp_load_GetICMProfileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53004,"/size":20,"@id":"__imp_load_PtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23056,"/size":80,"@id":"CreateFontIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12041,"/size":139,"@id":"__imp_load_ExtEscape"}

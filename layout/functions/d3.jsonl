@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31520,"/size":64,"@id":"CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18576,"/size":80,"@id":"SetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53420,"/size":20,"@id":"__imp_load_SetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28272,"/size":80,"@id":"CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27536,"/size":80,"@id":"SetTextColor"}

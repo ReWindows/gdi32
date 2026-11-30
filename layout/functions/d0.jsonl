@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":49568,"/size":12,"@id":"GdiGetPageCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43008,"/size":16,"@id":"GetRandomRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38212,"/size":18,"@id":"__imp_load_StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31552,"/size":96,"@id":"GetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13087,"/size":18,"@id":"__imp_load_CreatePolygonRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8334,"/size":18,"@id":"__imp_load_StretchBlt"}

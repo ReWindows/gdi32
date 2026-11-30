@@ -1,8 +1,3 @@
-{"@id":"BitBlt","symbol_ids":["BitBlt","BitBltStub"]}
-{"@id":"__imp_load_AddFontResourceExW","symbol_ids":["__imp_load_AddFontResourceExW"]}
+{"@id":"BitBlt","symbol_ids":["BitBlt","BitBlt_Forwarder"]}
 {"@id":"__imp_load_CreateSolidBrush","symbol_ids":["__imp_load_CreateSolidBrush"]}
-{"@id":"__imp_load_EngGetPrinterDataFileName","symbol_ids":["__imp_load_EngGetPrinterDataFileName"]}
 {"@id":"__imp_load_GetCurrentObject","symbol_ids":["__imp_load_GetCurrentObject"]}
-{"@id":"__imp_load_GetFontLanguageInfo","symbol_ids":["__imp_load_GetFontLanguageInfo"]}
-{"@id":"__imp_load_NtGdiDdGetDxHandle","symbol_ids":["__imp_load_NtGdiDdGetDxHandle"]}
-{"@id":"__imp_load_NtGdiDdRenderMoComp","symbol_ids":["__imp_load_NtGdiDdRenderMoComp"]}
