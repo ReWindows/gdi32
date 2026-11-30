@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26880,"/size":12,"@id":"PathToRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14768,"/size":80,"@id":"RectVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63232,"/size":16,"@id":"SetVirtualResolution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75840,"/size":51,"@id":"UpdateColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40352,"/size":32,"@id":"__imp_load_EudcLoadLinkW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20160,"/size":32,"@id":"__imp_load_GetDCOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49760,"/size":32,"@id":"__imp_load_NtGdiClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62240,"/size":32,"@id":"__imp_load_SetBkModeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19760,"/size":64,"@id":"PathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5024,"/size":80,"@id":"RectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26176,"/size":32,"@id":"__imp_load_GetDCOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24432,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_dc_create_l1_1_2_dll"}

@@ -1,5 +1,1 @@
-{"@id":"DDCCIGetCapabilitiesStringLength","symbol_ids":["DDCCIGetCapabilitiesStringLength","NtGdiDDCCIGetCapabilitiesStringLength"]}
-{"@id":"GetMetaFileW","symbol_ids":["GetMetaFileW"]}
-{"@id":"NtGdiCheckBitmapBits","symbol_ids":["NtGdiCheckBitmapBits"]}
-{"@id":"__imp_load_EngQueryLocalTime","symbol_ids":["__imp_load_EngQueryLocalTime"]}
-{"@id":"__imp_load_NtGdiCreateHatchBrushInternal","symbol_ids":["__imp_load_NtGdiCreateHatchBrushInternal"]}
+{"@id":"Rectangle#1","symbol_ids":["Rectangle"]}

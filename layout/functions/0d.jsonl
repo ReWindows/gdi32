@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33280,"/size":16,"@id":"CreateBitmapFromDxSurface2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34048,"/size":16,"@id":"CreateSessionMappedDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28544,"/size":16,"@id":"D3DKMTCloseAdapter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30464,"/size":16,"@id":"D3DKMTSetVidPnSourceOwner1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30720,"/size":16,"@id":"D3DKMTWaitForIdle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53488,"/size":16,"@id":"NtGdiGetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54496,"/size":16,"@id":"NtGdiGetFontFileInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31408,"/size":16,"@id":"NtGdiPolyPolyDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44576,"/size":32,"@id":"__imp_load_GdiPlayPrivatePageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50816,"/size":32,"@id":"__imp_load_NtGdiCreateRoundRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63920,"/size":32,"@id":"__imp_load_bMakePathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19920,"/size":128,"@id":"CreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24608,"/size":16,"@id":"CreateDCW#1"}

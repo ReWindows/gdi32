@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30896,"/size":16,"@id":"GdiDllInitializeWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46864,"/size":16,"@id":"GetFontResourceInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60160,"/size":16,"@id":"NtGdiTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60832,"/size":16,"@id":"PaintRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33440,"/size":32,"@id":"__imp_load_CreateDCExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40592,"/size":32,"@id":"__imp_load_ExtSelectClipRgnImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36848,"/size":32,"@id":"__imp_load_NtGdiDdUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53360,"/size":32,"@id":"__imp_load_NtGdiGetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62288,"/size":32,"@id":"__imp_load_SetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30560,"/size":16,"@id":"GetOutlineTextMetricsA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30800,"/size":16,"@id":"GetTextExtentPoint32W#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28784,"/size":32,"@id":"__imp_load_MoveToEx"}
