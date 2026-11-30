@@ -1,14 +1,14 @@
-{"/rva":790060,"/size":184,"/vaddr":6443241004,"@id":"?AllocIndex2LigMap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAU_INDEX2LIGINFO@1@PEBULigatureSubst@1@@Z"}
+{"/rva":789420,"/size":184,"/vaddr":6443240364,"@id":"?AllocIndex2LigMap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAU_INDEX2LIGINFO@1@PEBULigatureSubst@1@@Z"}
 {"/rva":280028,"/size":0,"/vaddr":6442730972,"@id":"?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z"}
 {"/rva":163096,"/size":0,"/vaddr":6442614040,"@id":"?ShapingGetCombiningOptions@@YA?AUSHAPING_COMBINING_OPTIONS@@JJ@Z"}
-{"/rva":533628,"/size":348,"/vaddr":6442984572,"@id":"AddObjectToDCTable"}
+{"/rva":533596,"/size":348,"/vaddr":6442984540,"@id":"AddObjectToDCTable"}
 {"/procedure_size":119,"/rva":61872,"/size":119,"/vaddr":6442512816,"@id":"CUspShapingClient::ReallocMem"}
 {"/rva":326640,"/size":0,"/vaddr":6442777584,"@id":"DdCreateFullscreenSprite"}
 {"/rva":483168,"/size":96,"/vaddr":6442934112,"@id":"DdCreateSurfaceEx"}
 {"/rva":292544,"/size":88,"/vaddr":6442743488,"@id":"EndPagePrinterEx"}
 {"/rva":531424,"/size":0,"/vaddr":6442982368,"@id":"GdiConvertBitmap"}
 {"/rva":512712,"/size":288,"/vaddr":6442963656,"@id":"IcmGetDefaultGmmp"}
-{"/rva":740208,"/size":1136,"/vaddr":6443191152,"@id":"LpkTabbedTextOut"}
+{"/rva":739568,"/size":1136,"/vaddr":6443190512,"@id":"LpkTabbedTextOut"}
 {"/rva":325024,"/size":0,"/vaddr":6442775968,"@id":"NtDCompositionEnableDDASupport"}
 {"/rva":326256,"/size":0,"/vaddr":6442777200,"@id":"NtGdiCreateHatchBrushInternal"}
 {"/rva":331936,"/size":0,"/vaddr":6442782880,"@id":"NtGdiPathToRegion"}
@@ -20,4 +20,4 @@
 {"/rva":334864,"/size":16,"/vaddr":6442785808,"@id":"ZwUserGetPointerCursorId"}
 {"/rva":320512,"/size":16,"/vaddr":6442771456,"@id":"ZwUserKillTimer"}
 {"/rva":336608,"/size":16,"/vaddr":6442787552,"@id":"ZwUserRegisterUserApiHook"}
-{"/procedure_size":279,"/rva":721408,"/size":279,"/vaddr":6443172352,"@id":"ag_action_4_proc"}
+{"/procedure_size":279,"/rva":720768,"/size":279,"/vaddr":6443171712,"@id":"ag_action_4_proc"}

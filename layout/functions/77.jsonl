@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":726348,"/size":128,"@id":"?FindUvsGlyph@@YAGPEATFONTUVSENTRY@@KKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725708,"/size":128,"@id":"?FindUvsGlyph@@YAGPEATFONTUVSENTRY@@KKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162960,"/size":136,"@id":"?ShlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815384,"/size":272,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAJPEBEPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815364,"/size":272,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAJPEBEPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311952,"/size":80,"@id":"?bPlay@MRSETSTRETCHBLTMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255696,"/size":240,"@id":"CreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327280,"/size":16,"@id":"D3DKMTEnumAdapters"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":336496,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336784,"/size":16,"@id":"NtUserSetActiveProcessForMonitor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336832,"/size":16,"@id":"NtUserSetBrokeredForeground"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723500,"/size":167,"@id":"ag_undo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722860,"/size":167,"@id":"ag_undo"}

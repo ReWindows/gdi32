@@ -2,7 +2,7 @@
 {"/rva":1333888,"/size":0,"/vaddr":6443784832,"@id":"??_C@_1BG@GFAPDGEH@?$AAm?$AAf?$AA3?$AA2?$AA1?$AA6?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":181328,"/size":0,"/vaddr":6442632272,"@id":"?AppendElement@@YA_NGGGPEAG0PEAPEAUCacheEntry@@AEAVotlResourceMgr@@@Z"}
 {"/rva":196752,"/size":0,"/vaddr":6442647696,"@id":"?ApplyLookup@@YAJJPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@JGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":719360,"/size":608,"/vaddr":6443170304,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/rva":718720,"/size":608,"/vaddr":6443169664,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
 {"/rva":481632,"/size":368,"/vaddr":6442932576,"@id":"DdCreateD3DBuffer"}
 {"/rva":330560,"/size":0,"/vaddr":6442781504,"@id":"EngTransparentBlt"}
 {"/rva":338288,"/size":0,"/vaddr":6442789232,"@id":"GdiPlayDCScript"}
@@ -18,5 +18,5 @@
 {"/rva":327520,"/size":16,"/vaddr":6442778464,"@id":"ZwGdiDdDDIGetPresentQueueEvent"}
 {"/rva":321440,"/size":16,"/vaddr":6442772384,"@id":"ZwUserGetClipboardSequenceNumber"}
 {"/rva":318896,"/size":332,"/vaddr":6442769840,"@id":"__report_gsfailure"}
-{"/procedure_size":128,"/rva":722592,"/size":128,"/vaddr":6443173536,"@id":"ag_action_9_proc"}
-{"/procedure_size":115,"/rva":723376,"/size":115,"/vaddr":6443174320,"@id":"ag_track"}
+{"/procedure_size":128,"/rva":721952,"/size":128,"/vaddr":6443172896,"@id":"ag_action_9_proc"}
+{"/procedure_size":115,"/rva":722736,"/size":115,"/vaddr":6443173680,"@id":"ag_track"}

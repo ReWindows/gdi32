@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":718336,"/size":60,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610288,"/size":96,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717684,"/size":60,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610256,"/size":96,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263280,"/size":36,"@id":"CreateICW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481008,"/size":288,"@id":"D3DKMTRegisterTrimNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38880,"/size":56,"@id":"GetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541360,"/size":272,"@id":"MF16_TextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541328,"/size":272,"@id":"MF16_TextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322544,"/size":16,"@id":"NtGdiGetDCforBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334688,"/size":16,"@id":"NtUserGetImeInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335872,"/size":16,"@id":"NtUserLinkDpiCursor"}

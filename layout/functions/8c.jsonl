@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":58176,"/size":140,"@id":"?GetHebrewCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21252,"/size":564,"@id":"?TryAddNextCharToCluster@UniversalCluster@ShapingLibraryInternal@@IEAA_NGKKPEAW4UNIVERSALFSM_STATE@2@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43968,"/size":80,"@id":"?bPlay@MRELLIPSE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725508,"/size":232,"@id":"?searchaddA@@YAXPEAUAC@@PEAUASTA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544640,"/size":144,"@id":"CreateFontIndirectExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608048,"/size":16,"@id":"GdiCreateLocalEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724868,"/size":232,"@id":"?searchaddA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544608,"/size":144,"@id":"CreateFontIndirectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608016,"/size":16,"@id":"GdiCreateLocalEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504480,"/size":416,"@id":"GetICMProfileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476976,"/size":752,"@id":"GetTextExtentExPointA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329728,"/size":16,"@id":"NtGdiDvpAcquireNotification"}

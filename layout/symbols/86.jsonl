@@ -2,12 +2,12 @@
 {"/rva":191264,"/size":88,"/vaddr":6442642208,"@id":"??0otlValueRecord@@QEAA@GPEBE00@Z"}
 {"/rva":470144,"/size":88,"/vaddr":6442921088,"@id":"?FindLookupList@otlTableCacheData@@QEAAPEAGG@Z"}
 {"/rva":209056,"/size":0,"/vaddr":6442660000,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
-{"/rva":730084,"/size":140,"/vaddr":6443181028,"@id":"?GetReorderClass@@YAE_W@Z"}
+{"/rva":729444,"/size":140,"/vaddr":6443180388,"@id":"?GetReorderClass@@YAE_W@Z"}
 {"/rva":15552,"/size":0,"/vaddr":6442466496,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
-{"/rva":610784,"/size":128,"/vaddr":6443061728,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":610752,"/size":128,"/vaddr":6443061696,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":137472,"/size":0,"/vaddr":6442588416,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
 {"/procedure_size":452,"/rva":210832,"/size":452,"/vaddr":6442661776,"@id":"CUspShapingClient::GetCharClassification#1"}
-{"/rva":544592,"/size":16,"/vaddr":6442995536,"@id":"CreateEllipticRgn"}
+{"/rva":544560,"/size":16,"/vaddr":6442995504,"@id":"CreateEllipticRgn"}
 {"/rva":329232,"/size":0,"/vaddr":6442780176,"@id":"DdEntry31"}
 {"/rva":330432,"/size":0,"/vaddr":6442781376,"@id":"EngMarkBandingSurface"}
 {"/rva":330528,"/size":0,"/vaddr":6442781472,"@id":"EngStrokePath"}
@@ -15,7 +15,7 @@
 {"/rva":256976,"/size":560,"/vaddr":6442707920,"@id":"GetDIBits"}
 {"/rva":513000,"/size":84,"/vaddr":6442963944,"@id":"IcmGetFirstNonUsedColorTransform"}
 {"/rva":140288,"/size":128,"/vaddr":6442591232,"@id":"LpkDrawTextEx"}
-{"/rva":563468,"/size":252,"/vaddr":6443014412,"@id":"MFP_EndDoc"}
+{"/rva":563436,"/size":252,"/vaddr":6443014380,"@id":"MFP_EndDoc"}
 {"/rva":330880,"/size":0,"/vaddr":6442781824,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
 {"/rva":331664,"/size":0,"/vaddr":6442782608,"@id":"NtGdiHT_Get8BPPMaskPalette"}
 {"/rva":321696,"/size":0,"/vaddr":6442772640,"@id":"NtGdiInvertRgn"}

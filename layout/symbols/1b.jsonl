@@ -2,9 +2,9 @@
 {"/rva":1337888,"/size":0,"/vaddr":6443788832,"@id":"??_C@_1M@ONJNOEAH@?$AAM?$AAA?$AAP?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":135860,"/size":0,"/vaddr":6442586804,"@id":"?DisplayItem@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
 {"/rva":184804,"/size":64,"/vaddr":6442635748,"@id":"?attachClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
-{"/rva":576928,"/size":32,"/vaddr":6443027872,"@id":"EngLoadModule"}
+{"/rva":576896,"/size":32,"/vaddr":6443027840,"@id":"EngLoadModule"}
 {"/rva":301888,"/size":148,"/vaddr":6442752832,"@id":"GdiStartDocEMF"}
-{"/rva":560916,"/size":64,"/vaddr":6443011860,"@id":"IsValidDBCSRange"}
+{"/rva":560884,"/size":64,"/vaddr":6443011828,"@id":"IsValidDBCSRange"}
 {"/rva":325872,"/size":0,"/vaddr":6442776816,"@id":"NtGdiAngleArc"}
 {"/rva":329312,"/size":0,"/vaddr":6442780256,"@id":"NtGdiDdGetMoCompBuffInfo"}
 {"/rva":329856,"/size":0,"/vaddr":6442780800,"@id":"NtGdiDvpGetVideoPortField"}

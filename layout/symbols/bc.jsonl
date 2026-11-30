@@ -1,8 +1,8 @@
 {"/rva":1265912,"/size":0,"/vaddr":6443716856,"@id":"??_C@_06KMDNKNPP@Shruti?$AA@"}
 {"/rva":190660,"/size":204,"/vaddr":6442641604,"@id":"?AssignGlyphTypes@@YAJPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/rva":758136,"/size":272,"/vaddr":6443209080,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":757496,"/size":272,"/vaddr":6443208440,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":20464,"/size":232,"/vaddr":6442471408,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/rva":659728,"/size":128,"/vaddr":6443110672,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
+{"/rva":659696,"/size":128,"/vaddr":6443110640,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/rva":311856,"/size":96,"/vaddr":6442762800,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1344640,"/size":0,"/vaddr":6443795584,"@id":"?s_ThaanaCharClass@@3QBEB"}
 {"/rva":328736,"/size":0,"/vaddr":6442779680,"@id":"D3DKMTSetVidPnSourceOwner"}
@@ -14,8 +14,8 @@
 {"/rva":329024,"/size":0,"/vaddr":6442779968,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
 {"/rva":334352,"/size":0,"/vaddr":6442785296,"@id":"NtUserGetCaretPos"}
 {"/rva":335664,"/size":0,"/vaddr":6442786608,"@id":"NtUserInjectKeyboardInput"}
-{"/rva":559984,"/size":208,"/vaddr":6443010928,"@id":"RectInRegion"}
-{"/rva":642224,"/size":32,"/vaddr":6443093168,"@id":"ScriptString_pSize"}
+{"/rva":559952,"/size":208,"/vaddr":6443010896,"@id":"RectInRegion"}
+{"/rva":642192,"/size":32,"/vaddr":6443093136,"@id":"ScriptString_pSize"}
 {"/rva":331904,"/size":16,"/vaddr":6442782848,"@id":"ZwGdiPATHOBJ_vEnumStartClipLines"}
 {"/rva":825000,"/size":0,"/vaddr":6443275944,"@id":"__imp_RtlFreeHeap"}
 {"/rva":824576,"/size":0,"/vaddr":6443275520,"@id":"__imp_TpCallbackSetEventOnCompletion"}

@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":329104,"/size":16,"@id":"DdDestroyFullscreenSprite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486400,"/size":32,"@id":"DvpColorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44048,"/size":236,"@id":"Ellipse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576528,"/size":64,"@id":"EngCreateSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597100,"/size":464,"@id":"MF_DoMaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559712,"/size":140,"@id":"MirrorRgnDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576496,"/size":64,"@id":"EngCreateSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597068,"/size":464,"@id":"MF_DoMaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559680,"/size":140,"@id":"MirrorRgnDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329952,"/size":16,"@id":"NtGdiDvpReleaseNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329984,"/size":16,"@id":"NtGdiDvpWaitForVideoPortSync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330928,"/size":16,"@id":"NtGdiGetCharABCWidthsW"}

@@ -1,7 +1,7 @@
 {"/rva":866544,"/size":0,"/vaddr":6443317488,"@id":"??_C@_1JG@FGNCOCGP@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
 {"/rva":209712,"/size":32,"/vaddr":6442660656,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
-{"/rva":717512,"/size":324,"/vaddr":6443168456,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
-{"/rva":754956,"/size":160,"/vaddr":6443205900,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
+{"/rva":716860,"/size":324,"/vaddr":6443167804,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
+{"/rva":754316,"/size":160,"/vaddr":6443205260,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
 {"/rva":1451616,"/size":0,"/vaddr":6443902560,"@id":"?grStaticBuffers@@3PAPEAXA"}
 {"/rva":71816,"/size":72,"/vaddr":6442522760,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/rva":330288,"/size":0,"/vaddr":6442781232,"@id":"EngDeleteClip"}
@@ -13,11 +13,11 @@
 {"/rva":322016,"/size":0,"/vaddr":6442772960,"@id":"NtUserGetControlBrush"}
 {"/rva":337312,"/size":0,"/vaddr":6442788256,"@id":"NtUserSetSysColors"}
 {"/rva":283648,"/size":112,"/vaddr":6442734592,"@id":"ScriptItemize"}
-{"/rva":643936,"/size":208,"/vaddr":6443094880,"@id":"ScriptItemizeOpenType"}
+{"/rva":643904,"/size":208,"/vaddr":6443094848,"@id":"ScriptItemizeOpenType"}
 {"/rva":472208,"/size":144,"/vaddr":6442923152,"@id":"SetLayoutWidth"}
 {"/rva":332432,"/size":0,"/vaddr":6442783376,"@id":"SetOPMSigningKeyAndSequenceNumbers"}
-{"/rva":555136,"/size":1408,"/vaddr":6443006080,"@id":"StartDocW"}
-{"/rva":556544,"/size":16,"/vaddr":6443007488,"@id":"StartFormPage"}
+{"/rva":555104,"/size":1408,"/vaddr":6443006048,"@id":"StartDocW"}
+{"/rva":556512,"/size":16,"/vaddr":6443007456,"@id":"StartFormPage"}
 {"/rva":326176,"/size":16,"/vaddr":6442777120,"@id":"ZwGdiConvertMetafileRect"}
 {"/rva":322768,"/size":16,"/vaddr":6442773712,"@id":"ZwUserGetAtomName"}
 {"/rva":334464,"/size":16,"/vaddr":6442785408,"@id":"ZwUserGetCursorInfo"}
@@ -25,4 +25,4 @@
 {"/rva":338080,"/size":16,"/vaddr":6442789024,"@id":"ZwUserSetClassLongPtr"}
 {"/rva":823664,"/size":0,"/vaddr":6443274608,"@id":"__imp_DeleteFileW"}
 {"/rva":823896,"/size":0,"/vaddr":6443274840,"@id":"__imp_GetProcAddress"}
-{"/rva":572936,"/size":176,"/vaddr":6443023880,"@id":"bWriteUFItoDC"}
+{"/rva":572904,"/size":176,"/vaddr":6443023848,"@id":"bWriteUFItoDC"}

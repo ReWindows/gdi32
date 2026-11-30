@@ -1,10 +1,10 @@
 {"/rva":1265904,"/size":0,"/vaddr":6443716848,"@id":"??_C@_05MMPAPNDH@Raavi?$AA@"}
 {"/rva":1337856,"/size":0,"/vaddr":6443788800,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS?$AA?$AA@"}
-{"/rva":609412,"/size":60,"/vaddr":6443060356,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/rva":609380,"/size":60,"/vaddr":6443060324,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
 {"/rva":328096,"/size":0,"/vaddr":6442779040,"@id":"D3DKMTOutputDuplGetFrameInfo"}
 {"/rva":328496,"/size":0,"/vaddr":6442779440,"@id":"D3DKMTRender"}
 {"/rva":330448,"/size":0,"/vaddr":6442781392,"@id":"EngPaint"}
-{"/rva":551184,"/size":256,"/vaddr":6443002128,"@id":"FillRgn"}
+{"/rva":551152,"/size":256,"/vaddr":6443002096,"@id":"FillRgn"}
 {"/rva":327904,"/size":0,"/vaddr":6442778848,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
 {"/rva":322800,"/size":0,"/vaddr":6442773744,"@id":"NtGdiExtCreatePen"}
 {"/rva":330736,"/size":0,"/vaddr":6442781680,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
@@ -20,5 +20,5 @@
 {"/rva":337776,"/size":16,"/vaddr":6442788720,"@id":"ZwUserUnregisterHotKey"}
 {"/rva":823416,"/size":0,"/vaddr":6443274360,"@id":"__imp_GetSysColor"}
 {"/rva":824840,"/size":0,"/vaddr":6443275784,"@id":"__imp_NtUnmapViewOfSection"}
-{"/rva":572004,"/size":580,"/vaddr":6443022948,"@id":"bMergeSubsetFont"}
+{"/rva":571972,"/size":580,"/vaddr":6443022916,"@id":"bMergeSubsetFont"}
 {"/rva":1446352,"/size":0,"/vaddr":6443897296,"@id":"w3rgnEmpty"}

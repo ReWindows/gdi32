@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12344,"/size":36,"@id":"?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32732,"/size":380,"@id":"?apply@otlMultiSubstLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191652,"/size":140,"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576280,"/size":120,"@id":"CopyFD_GLYPHSET"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576248,"/size":120,"@id":"CopyFD_GLYPHSET"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106464,"/size":976,"@id":"GdiProcessSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537664,"/size":592,"@id":"MF16_ExtTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537632,"/size":592,"@id":"MF16_ExtTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39500,"/size":212,"@id":"MF_ExtSelectClipRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332480,"/size":16,"@id":"NtGdiSetRectRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324368,"/size":16,"@id":"NtUserDdeInitialize"}

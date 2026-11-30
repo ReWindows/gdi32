@@ -1,14 +1,14 @@
-{"/rva":746128,"/size":864,"/vaddr":6443197072,"@id":"?ArabicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
-{"/rva":612000,"/size":96,"/vaddr":6443062944,"@id":"?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":621168,"/size":64,"/vaddr":6443072112,"@id":"?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":745488,"/size":864,"/vaddr":6443196432,"@id":"?ArabicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":611968,"/size":96,"/vaddr":6443062912,"@id":"?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":621136,"/size":64,"/vaddr":6443072080,"@id":"?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":113296,"/size":80,"/vaddr":6442564240,"@id":"?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1445952,"/size":0,"/vaddr":6443896896,"@id":"?gSurrogateLocalizedNameXlateTable@@3PEA_WEA"}
 {"/rva":1280976,"/size":0,"/vaddr":6443731920,"@id":"?s_HebrewCharClass@ShapingLibraryInternal@@3QBEB"}
-{"/rva":625924,"/size":108,"/vaddr":6443076868,"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
+{"/rva":625892,"/size":108,"/vaddr":6443076836,"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
 {"/rva":327712,"/size":0,"/vaddr":6442778656,"@id":"D3DKMTMakeResident"}
 {"/rva":481376,"/size":80,"/vaddr":6442932320,"@id":"DdBeginMoCompFrame"}
 {"/rva":486880,"/size":32,"/vaddr":6442937824,"@id":"DvpReleaseNotification"}
-{"/rva":603368,"/size":160,"/vaddr":6443054312,"@id":"MF_SetColorAdjustment"}
+{"/rva":603336,"/size":160,"/vaddr":6443054280,"@id":"MF_SetColorAdjustment"}
 {"/rva":333024,"/size":0,"/vaddr":6442783968,"@id":"NtQueryCompositionSurfaceStatistics"}
 {"/rva":333952,"/size":0,"/vaddr":6442784896,"@id":"NtUserDoSoundConnect"}
 {"/rva":336160,"/size":0,"/vaddr":6442787104,"@id":"NtUserPaintMonitor"}
@@ -17,4 +17,4 @@
 {"/rva":330176,"/size":16,"/vaddr":6442781120,"@id":"ZwGdiEngComputeGlyphSet"}
 {"/rva":322560,"/size":16,"/vaddr":6442773504,"@id":"ZwUserDestroyCursor"}
 {"/rva":337184,"/size":16,"/vaddr":6442788128,"@id":"ZwUserSetMenuFlagRtoL"}
-{"/rva":573300,"/size":100,"/vaddr":6443024244,"@id":"pufihFindUFIEntry"}
+{"/rva":573268,"/size":100,"/vaddr":6443024212,"@id":"pufihFindUFIEntry"}

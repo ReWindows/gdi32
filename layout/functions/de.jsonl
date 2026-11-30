@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":137644,"/size":116,"@id":"?Term@EMFContainer@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28732,"/size":836,"@id":"?apply@otlMkMkPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326048,"/size":16,"@id":"CLIPOBJ_ppoGetPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582624,"/size":112,"@id":"GetEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582592,"/size":112,"@id":"GetEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98240,"/size":192,"@id":"GetFontData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298920,"/size":116,"@id":"IcmRestoreDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325888,"/size":16,"@id":"NtGdiAnyLinkedFonts"}

@@ -1,6 +1,6 @@
 {"/rva":1333128,"/size":0,"/vaddr":6443784072,"@id":"??_C@_0BF@KOEIAGCE@wglChoosePixelFormat?$AA@"}
 {"/rva":1333096,"/size":0,"/vaddr":6443784040,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8?$AA?$AA@"}
-{"/rva":808092,"/size":396,"/vaddr":6443259036,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/rva":808072,"/size":396,"/vaddr":6443259016,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":208080,"/size":0,"/vaddr":6442659024,"@id":"?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z"}
 {"/rva":272784,"/size":96,"/vaddr":6442723728,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":315552,"/size":32,"/vaddr":6442766496,"@id":"ClearBitmapAttributes"}
@@ -13,7 +13,7 @@
 {"/rva":334480,"/size":0,"/vaddr":6442785424,"@id":"NtUserGetDManipHookInitFunction"}
 {"/rva":321664,"/size":0,"/vaddr":6442772608,"@id":"NtUserGetWindowDC"}
 {"/rva":496032,"/size":16,"/vaddr":6442946976,"@id":"RemoveFontResourceW"}
-{"/rva":645936,"/size":1232,"/vaddr":6443096880,"@id":"ScriptShapeOpenType"}
+{"/rva":645904,"/size":1232,"/vaddr":6443096848,"@id":"ScriptShapeOpenType"}
 {"/rva":332784,"/size":0,"/vaddr":6442783728,"@id":"XLATEOBJ_cGetPalette"}
 {"/rva":823528,"/size":0,"/vaddr":6443274472,"@id":"__imp_PeekMessageW"}
 {"/rva":824728,"/size":0,"/vaddr":6443275672,"@id":"__imp__strnicmp"}
