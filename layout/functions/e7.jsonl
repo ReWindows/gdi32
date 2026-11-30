@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17024,"/size":288,"@id":"EnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42240,"/size":352,"@id":"ExtTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":272,"@id":"GetCurrentObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50000,"/size":272,"@id":"GetTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8702,"/size":18,"@id":"__imp_load_OffsetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14256,"/size":18,"@id":"__imp_load_StartPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35472,"/size":133,"@id":"EnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17376,"/size":208,"@id":"ExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49504,"/size":12,"@id":"GdiHandleBeingTracked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20848,"/size":80,"@id":"GetCurrentObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20160,"/size":112,"@id":"GetTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55397,"/size":18,"@id":"__imp_load_AnimatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41781,"/size":27,"@id":"__imp_load_DwmGenerateMoveData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37452,"/size":20,"@id":"__imp_load_OffsetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55847,"/size":18,"@id":"__imp_load_Polygon"}

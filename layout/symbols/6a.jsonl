@@ -1,2 +1,11 @@
-{"/rva":34528,"/size":0,"/vaddr":6442485472,"@id":"SetDIBitsToDevice"}
-{"/rva":108584,"/size":0,"/vaddr":6442559528,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":127232,"/size":0,"/vaddr":6442578176,"@id":"D3DKMTWaitForVerticalBlankEvent"}
+{"/rva":57520,"/size":192,"/vaddr":6442508464,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
+{"/rva":35248,"/size":16,"/vaddr":6442486192,"@id":"STROBJ_bEnum"}
+{"/rva":12800,"/size":0,"/vaddr":6442463744,"@id":"SetDIBitsToDevice"}
+{"/rva":158264,"/size":0,"/vaddr":6442609208,"@id":"__imp_GdiEntry12"}
+{"/rva":67048,"/size":0,"/vaddr":6442517992,"@id":"__imp_NtGdiGetCertificateByHandle"}
+{"/rva":156912,"/size":0,"/vaddr":6442607856,"@id":"__imp_StartPageImpl"}
+{"/rva":48268,"/size":20,"/vaddr":6442499212,"@id":"__imp_load_GdiDeleteSpoolFileHandle"}
+{"/rva":54448,"/size":18,"/vaddr":6442505392,"@id":"__imp_load_MF_DeleteObjectHelper"}
+{"/rva":55253,"/size":18,"/vaddr":6442506197,"@id":"__imp_load_SetWorldTransformImpl"}
+{"/rva":54478,"/size":0,"/vaddr":6442505422,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_6_dll"}
