@@ -1,7 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42048,"/size":12,"@id":"#ordinal1007"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34688,"/size":16,"@id":"EngPlgBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47760,"/size":12,"@id":"GdiConsoleTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49168,"/size":12,"@id":"GdiEntry9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44021,"/size":27,"@id":"__imp_load_CreateDPIScaledDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54947,"/size":18,"@id":"__imp_load_ExtEscapeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48700,"/size":20,"@id":"__imp_load_GdiEndPageEMF"}

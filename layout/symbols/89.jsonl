@@ -1,9 +1,3 @@
-{"/rva":113258,"/size":0,"/vaddr":6442564202,"@id":"D3DKMTCheckSharedResourceAccess"}
-{"/rva":153360,"/size":0,"/vaddr":6442604304,"@id":"Feature_PerfImpTest__private_reporting"}
-{"/rva":39568,"/size":0,"/vaddr":6442490512,"@id":"IsGetTextFaceAPresent"}
-{"/rva":35488,"/size":16,"/vaddr":6442486432,"@id":"ScaleValues"}
-{"/rva":162088,"/size":0,"/vaddr":6442613032,"@id":"__imp_FontIsLinked"}
-{"/rva":67424,"/size":0,"/vaddr":6442518368,"@id":"__imp_NtGdiXLATEOBJ_hGetColorTransform"}
-{"/rva":39420,"/size":20,"/vaddr":6442490364,"@id":"__imp_load_GetTextCharset"}
-{"/rva":44540,"/size":20,"/vaddr":6442495484,"@id":"__imp_load_NtGdiDdBeginMoCompFrame"}
-{"/rva":56135,"/size":18,"/vaddr":6442507079,"@id":"__imp_load_UnrealizeObject"}
+{"/rva":9524,"/size":0,"/vaddr":6442460468,"@id":"IsGetTextFaceAPresent"}
+{"/rva":74576,"/size":0,"/vaddr":6442525520,"@id":"__imp_SetLastError"}
+{"/rva":10782,"/size":18,"/vaddr":6442461726,"@id":"__imp_load_GetTextCharset"}
