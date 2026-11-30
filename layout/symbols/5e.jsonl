@@ -1,6 +1,6 @@
 {"/rva":875496,"/size":0,"/vaddr":6443326440,"@id":"??_C@_0BK@LPDNODHO@GetColorProfileFromHandle?$AA@"}
-{"/rva":788508,"/size":192,"/vaddr":6443239452,"@id":"?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z"}
-{"/rva":739164,"/size":212,"/vaddr":6443190108,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
+{"/rva":788684,"/size":192,"/vaddr":6443239628,"@id":"?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z"}
+{"/rva":739340,"/size":212,"/vaddr":6443190284,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
 {"/rva":15256,"/size":0,"/vaddr":6442466200,"@id":"?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z"}
 {"/rva":624400,"/size":64,"/vaddr":6443075344,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":468816,"/size":32,"/vaddr":6442919760,"@id":"DdSetOverlayPosition"}

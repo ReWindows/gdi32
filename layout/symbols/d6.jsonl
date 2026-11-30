@@ -14,7 +14,7 @@
 {"/rva":146736,"/size":224,"/vaddr":6442597680,"@id":"SaveDC"}
 {"/rva":164336,"/size":96,"/vaddr":6442615280,"@id":"SetMetaRgn"}
 {"/rva":512364,"/size":36,"/vaddr":6442963308,"@id":"ULongLongAdd"}
-{"/rva":577232,"/size":64,"/vaddr":6443028176,"@id":"ValidateDevModeBuffer"}
+{"/rva":577200,"/size":64,"/vaddr":6443028144,"@id":"ValidateDevModeBuffer"}
 {"/rva":338336,"/size":16,"/vaddr":6442789280,"@id":"ZwGdiDdDDIEnumAdapters2"}
 {"/rva":333680,"/size":16,"/vaddr":6442784624,"@id":"ZwGdiDdDeleteSurfaceObject"}
 {"/rva":343632,"/size":16,"/vaddr":6442794576,"@id":"ZwGdiStrokeAndFillPath"}

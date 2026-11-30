@@ -3,13 +3,13 @@
 {"/rva":633884,"/size":204,"/vaddr":6443084828,"@id":"?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/rva":67236,"/size":0,"/vaddr":6442518180,"@id":"?FillReallocatedThaiLaoShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
 {"/rva":76788,"/size":164,"/vaddr":6442527732,"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z"}
-{"/rva":754316,"/size":300,"/vaddr":6443205260,"@id":"?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":754492,"/size":300,"/vaddr":6443205436,"@id":"?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/rva":675580,"/size":116,"/vaddr":6443126524,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
 {"/rva":622096,"/size":96,"/vaddr":6443073040,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1374496,"/size":0,"/vaddr":6443825440,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
+{"/rva":1352944,"/size":0,"/vaddr":6443803888,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
 {"/rva":151520,"/size":128,"/vaddr":6442602464,"@id":"GetLayout"}
 {"/procedure_size":973,"/rva":8784,"/size":973,"/vaddr":6442459728,"@id":"IndicEngineGetGlyphPositions"}
-{"/rva":521756,"/size":692,"/vaddr":6442972700,"@id":"MF16_RecordDIBits"}
+{"/rva":521724,"/size":692,"/vaddr":6442972668,"@id":"MF16_RecordDIBits"}
 {"/rva":337760,"/size":0,"/vaddr":6442788704,"@id":"NtGdiDdDDIAcquireSwapChain"}
 {"/rva":338496,"/size":0,"/vaddr":6442789440,"@id":"NtGdiDdDDIGetDisplayModeList"}
 {"/rva":341952,"/size":0,"/vaddr":6442792896,"@id":"NtGdiGetCertificateSize"}
@@ -20,6 +20,6 @@
 {"/rva":331584,"/size":16,"/vaddr":6442782528,"@id":"ZwUserSelectPalette"}
 {"/rva":348256,"/size":16,"/vaddr":6442799200,"@id":"ZwUserSetObjectInformation"}
 {"/rva":348688,"/size":16,"/vaddr":6442799632,"@id":"ZwUserSwitchDesktop"}
-{"/rva":1446348,"/size":0,"/vaddr":6443897292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
+{"/rva":1446220,"/size":0,"/vaddr":6443897164,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
 {"/rva":831856,"/size":0,"/vaddr":6443282800,"@id":"__imp_CreateFileW"}
-{"/rva":1147296,"/size":0,"/vaddr":6443598240,"@id":"__real@42c80000"}
+{"/rva":1147200,"/size":0,"/vaddr":6443598144,"@id":"__real@42c80000"}

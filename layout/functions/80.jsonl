@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":102656,"/size":64,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322540,"/size":100,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620832,"/size":240,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514592,"/size":424,"@id":"CheckAndGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514560,"/size":424,"@id":"CheckAndGetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637632,"/size":112,"@id":"FindDriverForCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343776,"/size":16,"@id":"NtGdiWidenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346512,"/size":16,"@id":"NtUserHungWindowFromGhostWindow"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11976,"/size":256,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716268,"/size":300,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716464,"/size":300,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75236,"/size":148,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827680,"/size":36,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826940,"/size":156,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827028,"/size":36,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826288,"/size":156,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469328,"/size":32,"@id":"DvpGetVideoPortBandwidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301360,"/size":276,"@id":"EndDoc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340944,"/size":16,"@id":"NtGdiDvpGetVideoPortLine"}
@@ -11,6 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":345680,"/size":16,"@id":"NtUserGetGuiResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346032,"/size":16,"@id":"NtUserGetPointerInputTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346208,"/size":16,"@id":"NtUserGetRawPointerDeviceData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822928,"/size":98,"@id":"StringVPrintfWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667448,"/size":32,"@id":"ULongToInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526984,"/size":344,"@id":"UnlistObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526952,"/size":344,"@id":"UnlistObjects"}

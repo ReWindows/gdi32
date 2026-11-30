@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":659896,"/size":56,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180508,"/size":388,"@id":"?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202092,"/size":294,"@id":"?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAJPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516360,"/size":156,"@id":"AddDCToObjectMetaList16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516328,"/size":156,"@id":"AddDCToObjectMetaList16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333104,"/size":16,"@id":"DdEntry11"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285648,"/size":88,"@id":"GetTextColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488400,"/size":424,"@id":"IcmAskDriverForColorProfile"}

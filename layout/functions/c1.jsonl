@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":483580,"/size":660,"@id":"CreateColorSpaceInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339120,"/size":16,"@id":"D3DKMTOpenSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339376,"/size":16,"@id":"D3DKMTQueryResourceInfoFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521432,"/size":172,"@id":"MF16_PolyTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521400,"/size":172,"@id":"MF16_PolyTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341136,"/size":16,"@id":"NtGdiEndPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343328,"/size":16,"@id":"NtGdiSetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335152,"/size":16,"@id":"NtUserConvertMemHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331424,"/size":16,"@id":"NtUserRedrawWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333792,"/size":16,"@id":"NtUserSetProcessWindowStation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177488,"/size":120,"@id":"ScriptStringFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554424,"/size":316,"@id":"bGetDistGlyphIndices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554392,"/size":316,"@id":"bGetDistGlyphIndices"}

@@ -20,5 +20,5 @@
 {"/rva":331680,"/size":16,"/vaddr":6442782624,"@id":"ZwGdiDeleteObjectApp"}
 {"/rva":346240,"/size":16,"/vaddr":6442797184,"@id":"ZwUserGetTopLevelWindow"}
 {"/rva":347120,"/size":16,"/vaddr":6442798064,"@id":"ZwUserModifyWindowTouchCapability"}
-{"/rva":1377808,"/size":0,"/vaddr":6443828752,"@id":"__xmm@00000001000000010000000400000007"}
-{"/rva":556280,"/size":156,"/vaddr":6443007224,"@id":"vRemoveUFIEntry"}
+{"/rva":1377712,"/size":0,"/vaddr":6443828656,"@id":"__xmm@00000001000000010000000400000007"}
+{"/rva":556248,"/size":156,"/vaddr":6443007192,"@id":"vRemoveUFIEntry"}

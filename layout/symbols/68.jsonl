@@ -1,7 +1,7 @@
-{"/rva":744772,"/size":60,"/vaddr":6443195716,"@id":"??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
+{"/rva":744948,"/size":60,"/vaddr":6443195892,"@id":"??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
 {"/rva":451096,"/size":336,"/vaddr":6442902040,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
 {"/rva":290824,"/size":40,"/vaddr":6442741768,"@id":"?vOrder@ERECTL@@QEAAXXZ"}
-{"/rva":512752,"/size":112,"/vaddr":6442963696,"@id":"GetFontLanguageInfo"}
+{"/rva":512720,"/size":112,"/vaddr":6442963664,"@id":"GetFontLanguageInfo"}
 {"/rva":336432,"/size":0,"/vaddr":6442787376,"@id":"NtDCompositionSetResourceAnimationProperty"}
 {"/rva":336752,"/size":0,"/vaddr":6442787696,"@id":"NtDCompositionUpdatePointerCapture"}
 {"/rva":339840,"/size":0,"/vaddr":6442790784,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
@@ -9,6 +9,6 @@
 {"/rva":344384,"/size":0,"/vaddr":6442795328,"@id":"NtUpdateInputSinkTransforms"}
 {"/rva":334304,"/size":0,"/vaddr":6442785248,"@id":"NtUserInvalidateRgn"}
 {"/rva":646832,"/size":544,"/vaddr":6443097776,"@id":"ScriptPositionSingleGlyph"}
-{"/rva":541360,"/size":112,"/vaddr":6442992304,"@id":"SwapBuffers"}
+{"/rva":541328,"/size":112,"/vaddr":6442992272,"@id":"SwapBuffers"}
 {"/rva":337152,"/size":16,"/vaddr":6442788096,"@id":"ZwGdiClearBitmapAttributes"}
 {"/rva":332000,"/size":16,"/vaddr":6442782944,"@id":"ZwUserRegisterWindowMessage"}

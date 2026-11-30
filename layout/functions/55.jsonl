@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":629824,"/size":864,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450976,"/size":24,"@id":"??1COtlsClient@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59176,"/size":96,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821468,"/size":368,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821292,"/size":368,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340048,"/size":16,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349312,"/size":16,"@id":"EditAdjustCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569136,"/size":7296,"@id":"GdiPrinterThunk_Unpatched"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349296,"/size":16,"@id":"EditAdjustCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569104,"/size":7296,"@id":"GdiPrinterThunk_Unpatched"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336640,"/size":16,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333088,"/size":16,"@id":"NtGdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346224,"/size":16,"@id":"NtUserGetRegisteredRawInputDevices"}

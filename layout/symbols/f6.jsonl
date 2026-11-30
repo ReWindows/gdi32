@@ -2,7 +2,7 @@
 {"/rva":293248,"/size":0,"/vaddr":6442744192,"@id":"#ordinal1009"}
 {"/rva":660960,"/size":48,"/vaddr":6443111904,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
 {"/rva":629376,"/size":60,"/vaddr":6443080320,"@id":"?IsBenignSpace@@YA_NG@Z"}
-{"/rva":527328,"/size":80,"/vaddr":6442978272,"@id":"CreateDIBPatternBrush"}
+{"/rva":527296,"/size":80,"/vaddr":6442978240,"@id":"CreateDIBPatternBrush"}
 {"/rva":84880,"/size":48,"/vaddr":6442535824,"@id":"EnumFontFamiliesW"}
 {"/rva":456000,"/size":32,"/vaddr":6442906944,"@id":"GetCharWidthFloatW"}
 {"/rva":336576,"/size":0,"/vaddr":6442787520,"@id":"NtDCompositionSetVisualInputSink"}
@@ -17,4 +17,4 @@
 {"/rva":344480,"/size":16,"/vaddr":6442795424,"@id":"ZwUserBlockInput"}
 {"/rva":344928,"/size":16,"/vaddr":6442795872,"@id":"ZwUserDisableThreadIme"}
 {"/rva":346400,"/size":16,"/vaddr":6442797344,"@id":"ZwUserGetWindowMinimizeRect"}
-{"/rva":1446288,"/size":0,"/vaddr":6443897232,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":1446160,"/size":0,"/vaddr":6443897104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}

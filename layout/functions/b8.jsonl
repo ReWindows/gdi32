@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":474192,"/size":128,"@id":"AddType1Font"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517696,"/size":208,"@id":"CopyMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543632,"/size":48,"@id":"GetEUDCTimeStampExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517664,"/size":208,"@id":"CopyMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543600,"/size":48,"@id":"GetEUDCTimeStampExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486944,"/size":288,"@id":"GetICMProfileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99968,"/size":128,"@id":"GetViewportExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342928,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStart"}

@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":335424,"/size":16,"@id":"NtUserModifyUserStartupInfoFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478912,"/size":16,"@id":"SetFontEnumeration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83184,"/size":440,"@id":"TranslateCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722608,"/size":233,"@id":"ag_action_4_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722784,"/size":233,"@id":"ag_action_4_er_proc"}

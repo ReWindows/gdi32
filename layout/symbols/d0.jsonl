@@ -1,4 +1,4 @@
-{"/rva":827096,"/size":268,"/vaddr":6443278040,"@id":"??0otlChainClassRuleTable@@QEAA@PEBE0@Z"}
+{"/rva":826444,"/size":268,"/vaddr":6443277388,"@id":"??0otlChainClassRuleTable@@QEAA@PEBE0@Z"}
 {"/rva":609540,"/size":64,"/vaddr":6443060484,"@id":"??4BitmapInfoPtr@@QEAAAEAV0@AEAV0@@Z"}
 {"/rva":656484,"/size":176,"/vaddr":6443107428,"@id":"?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/rva":636884,"/size":128,"/vaddr":6443087828,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
@@ -7,10 +7,10 @@
 {"/rva":589380,"/size":156,"/vaddr":6443040324,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
 {"/rva":45220,"/size":1096,"/vaddr":6442496164,"@id":"CommonEnumMetaFile"}
 {"/rva":339680,"/size":0,"/vaddr":6442790624,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
-{"/rva":545648,"/size":128,"/vaddr":6442996592,"@id":"GdiGetPageCount"}
+{"/rva":545616,"/size":128,"/vaddr":6442996560,"@id":"GdiGetPageCount"}
 {"/rva":46316,"/size":240,"/vaddr":6442497260,"@id":"GetEvent"}
 {"/rva":290528,"/size":12,"/vaddr":6442741472,"@id":"GetRandomRgn"}
-{"/rva":520120,"/size":228,"/vaddr":6442971064,"@id":"MF16_DrawRgn"}
+{"/rva":520088,"/size":228,"/vaddr":6442971032,"@id":"MF16_DrawRgn"}
 {"/rva":342848,"/size":0,"/vaddr":6442793792,"@id":"NtGdiMonoBitmap"}
 {"/rva":344368,"/size":0,"/vaddr":6442795312,"@id":"NtUnBindCompositionSurface"}
 {"/rva":346896,"/size":0,"/vaddr":6442797840,"@id":"NtUserLayoutCompleted"}

@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":661408,"/size":32,"@id":"?FreeMem@ClientData@@UEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172136,"/size":317,"@id":"?ShapingGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@PEB_WJPEAUSHAPING_BREAKINGPROP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":623472,"/size":672,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517184,"/size":512,"@id":"CloseMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517152,"/size":512,"@id":"CloseMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455792,"/size":48,"@id":"GetCharABCWidthsI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455904,"/size":32,"@id":"GetCharWidth32W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345936,"/size":16,"@id":"NtUserGetPointerDeviceCursors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347984,"/size":16,"@id":"NtUserSetDisplayAutoRotationPreferences"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305952,"/size":108,"@id":"OffsetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722192,"/size":294,"@id":"ag_action_3_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722368,"/size":294,"@id":"ag_action_3_proc"}

@@ -10,8 +10,8 @@
 {"/rva":344944,"/size":0,"/vaddr":6442795888,"@id":"NtUserDiscardPointerFrameMessages"}
 {"/rva":331312,"/size":0,"/vaddr":6442782256,"@id":"NtUserWaitMessage"}
 {"/procedure_size":1195,"/rva":238480,"/size":1195,"/vaddr":6442689424,"@id":"ShlShapeOT"}
-{"/rva":537600,"/size":416,"/vaddr":6442988544,"@id":"StartDocA"}
-{"/rva":577196,"/size":36,"/vaddr":6443028140,"@id":"UMPDValidateParameters"}
+{"/rva":537568,"/size":416,"/vaddr":6442988512,"@id":"StartDocA"}
+{"/rva":577164,"/size":36,"/vaddr":6443028108,"@id":"UMPDValidateParameters"}
 {"/rva":336704,"/size":16,"/vaddr":6442787648,"@id":"ZwDCompositionTelemetryTouchInteractionBegin"}
 {"/rva":340096,"/size":16,"/vaddr":6442791040,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent2"}
 {"/rva":335584,"/size":16,"/vaddr":6442786528,"@id":"ZwGdiSetFontEnumeration"}
@@ -21,4 +21,4 @@
 {"/rva":832688,"/size":0,"/vaddr":6443283632,"@id":"__imp_GetTickCount"}
 {"/rva":831640,"/size":0,"/vaddr":6443282584,"@id":"__imp_TranslateMessage"}
 {"/rva":833120,"/size":0,"/vaddr":6443284064,"@id":"__imp_memmove"}
-{"/rva":1377840,"/size":0,"/vaddr":6443828784,"@id":"__xmm@00000006000000080000000800000008"}
+{"/rva":1377744,"/size":0,"/vaddr":6443828688,"@id":"__xmm@00000006000000080000000800000008"}

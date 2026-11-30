@@ -1,10 +1,10 @@
-{"/rva":829152,"/size":144,"/vaddr":6443280096,"@id":"?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z"}
+{"/rva":828500,"/size":144,"/vaddr":6443279444,"@id":"?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z"}
 {"/rva":180036,"/size":44,"/vaddr":6442630980,"@id":"?GetOtlPlaceCharCount@ShapingLibraryInternal@@YAGGPEBUSHAPING_GLYPHPROP@@@Z"}
 {"/rva":11120,"/size":256,"/vaddr":6442462064,"@id":"?Refresh@otlEnablesCache@@AEAAXAEBVotlFeatureTable@@GPEAG1@Z"}
 {"/rva":257840,"/size":0,"/vaddr":6442708784,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
 {"/rva":36328,"/size":520,"/vaddr":6442487272,"@id":"?getAnchor@otlAnchor@@QEBA_NGGGPEAUotlPlacement@@0PEBE@Z"}
 {"/rva":1469160,"/size":0,"/vaddr":6443920104,"@id":"?pWord@@3PEAEEA"}
-{"/procedure_size":456,"/rva":237584,"/size":456,"/vaddr":6442688528,"@id":"CUspShapingClient::GetCharClassification"}
+{"/procedure_size":269,"/rva":64544,"/size":269,"/vaddr":6442515488,"@id":"CUspShapingClient::GetCharClassification"}
 {"/rva":464336,"/size":32,"/vaddr":6442915280,"@id":"DdColorControl"}
 {"/rva":477248,"/size":416,"/vaddr":6442928192,"@id":"GetFontResourceInfoW"}
 {"/rva":336032,"/size":0,"/vaddr":6442786976,"@id":"NtDCompositionDuplicateHandleToProcess"}
@@ -13,7 +13,7 @@
 {"/rva":335168,"/size":0,"/vaddr":6442786112,"@id":"NtUserDestroyAcceleratorTable"}
 {"/rva":335312,"/size":0,"/vaddr":6442786256,"@id":"NtUserSetSystemMenu"}
 {"/rva":348880,"/size":0,"/vaddr":6442799824,"@id":"NtUserUpdateInputContext"}
-{"/rva":535536,"/size":240,"/vaddr":6442986480,"@id":"PaintRgn"}
+{"/rva":535504,"/size":240,"/vaddr":6442986448,"@id":"PaintRgn"}
 {"/rva":301636,"/size":112,"/vaddr":6442752580,"@id":"ResetPrinterWEx"}
 {"/rva":337504,"/size":16,"/vaddr":6442788448,"@id":"ZwGdiDDCCIGetVCPFeature"}
 {"/rva":337952,"/size":16,"/vaddr":6442788896,"@id":"ZwGdiDdDDIConfigureSharedResource"}
@@ -23,5 +23,5 @@
 {"/rva":344816,"/size":16,"/vaddr":6442795760,"@id":"ZwUserDeferWindowPosAndBand"}
 {"/rva":344960,"/size":16,"/vaddr":6442795904,"@id":"ZwUserDisplayConfigGetDeviceInfo"}
 {"/rva":347184,"/size":16,"/vaddr":6442798128,"@id":"ZwUserOpenThreadDesktop"}
-{"/rva":1446528,"/size":0,"/vaddr":6443897472,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":1446400,"/size":0,"/vaddr":6443897344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":290072,"/size":40,"/vaddr":6442741016,"@id":"cchCutOffStrLen"}

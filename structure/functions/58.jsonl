@@ -11,6 +11,5 @@
 {"@id":"NtUserGetGuiResources","symbol_ids":["NtUserGetGuiResources","ZwUserGetGuiResources"]}
 {"@id":"NtUserGetPointerInputTransform","symbol_ids":["NtUserGetPointerInputTransform","ZwUserGetPointerInputTransform"]}
 {"@id":"NtUserGetRawPointerDeviceData","symbol_ids":["NtUserGetRawPointerDeviceData","ZwUserGetRawPointerDeviceData"]}
-{"@id":"StringVPrintfWorkerW","symbol_ids":["StringVPrintfWorkerW"]}
 {"@id":"ULongToInt","symbol_ids":["ULongToInt"]}
 {"@id":"UnlistObjects","symbol_ids":["UnlistObjects"]}

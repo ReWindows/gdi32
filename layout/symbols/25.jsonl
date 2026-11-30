@@ -2,7 +2,7 @@
 {"/rva":167200,"/size":48,"/vaddr":6442618144,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
 {"/rva":238048,"/size":0,"/vaddr":6442688992,"@id":"?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"}
 {"/rva":68028,"/size":84,"/vaddr":6442518972,"@id":"?GetKhmerCharClass@ShapingLibraryInternal@@YAGK@Z"}
-{"/rva":824024,"/size":296,"/vaddr":6443274968,"@id":"?apply@otlAlternateSubstLookup@@QEAAJPEAVotlList@@JGGPEAGPEBE@Z"}
+{"/rva":823372,"/size":296,"/vaddr":6443274316,"@id":"?apply@otlAlternateSubstLookup@@QEAAJPEAVotlList@@JGGPEAGPEBE@Z"}
 {"/rva":621424,"/size":80,"/vaddr":6443072368,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":336080,"/size":0,"/vaddr":6442787024,"@id":"NtDCompositionEnableMMCSS"}
 {"/rva":337088,"/size":0,"/vaddr":6442788032,"@id":"NtGdiCLIPOBJ_ppoGetPath"}

@@ -5,7 +5,7 @@
 {"/rva":318064,"/size":0,"/vaddr":6442769008,"@id":"?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":452944,"/size":380,"/vaddr":6442903888,"@id":"CreateBitmapIndirect"}
 {"/rva":337920,"/size":0,"/vaddr":6442788864,"@id":"D3DKMTCheckVidPnExclusiveOwnership"}
-{"/rva":514208,"/size":96,"/vaddr":6442965152,"@id":"GdiIsMetaFileDC"}
+{"/rva":514176,"/size":96,"/vaddr":6442965120,"@id":"GdiIsMetaFileDC"}
 {"/procedure_size":167,"/rva":91676,"/size":167,"/vaddr":6442542620,"@id":"GetFontKashidaInfo"}
 {"/rva":333936,"/size":0,"/vaddr":6442784880,"@id":"NtGdiCreatePatternBrushInternal"}
 {"/rva":339312,"/size":0,"/vaddr":6442790256,"@id":"NtGdiDdDDIQueryAllocationResidency"}

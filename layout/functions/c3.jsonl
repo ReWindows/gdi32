@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124896,"/size":92,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174080,"/size":115,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469408,"/size":32,"@id":"DvpGetVideoPortField"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559472,"/size":64,"@id":"EngDeleteSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559440,"/size":64,"@id":"EngDeleteSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95136,"/size":84,"@id":"EnumFontFamiliesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486868,"/size":76,"@id":"GetFileNameFromPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603560,"/size":92,"@id":"MF_SetFontXform"}

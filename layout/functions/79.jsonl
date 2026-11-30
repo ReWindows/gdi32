@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":340368,"/size":16,"@id":"DdEntry37"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341184,"/size":16,"@id":"EngBitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342832,"/size":16,"@id":"NtGdiMirrorWindowOrg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529024,"/size":16,"@id":"ResetDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528992,"/size":16,"@id":"ResetDCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512296,"/size":60,"@id":"StringLengthWorkerW"}

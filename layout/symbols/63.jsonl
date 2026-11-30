@@ -1,5 +1,5 @@
 {"/rva":179160,"/size":60,"/vaddr":6442630104,"@id":"??0?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/rva":1273552,"/size":0,"/vaddr":6443724496,"@id":"??_C@_0O@MBHPCOGK@Javanese?5Text?$AA@"}
+{"/rva":1273456,"/size":0,"/vaddr":6443724400,"@id":"??_C@_0O@MBHPCOGK@Javanese?5Text?$AA@"}
 {"/rva":294832,"/size":0,"/vaddr":6442745776,"@id":"?ArabicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":32232,"/size":0,"/vaddr":6442483176,"@id":"?ConsumeConsonant@ShapingLibraryInternal@@YA?AW4ConsonantState@1@AEAUSylAttributes@1@GGGW421@PEAG@Z"}
 {"/rva":452304,"/size":144,"/vaddr":6442903248,"@id":"?Detach@otlCacheManager@@QEAAXAEAVotlResourceMgr@@@Z"}
@@ -19,5 +19,5 @@
 {"/rva":334896,"/size":16,"/vaddr":6442785840,"@id":"ZwGdiCreateHalftonePalette"}
 {"/rva":343984,"/size":16,"/vaddr":6442794928,"@id":"ZwQueryCompositionInputSink"}
 {"/rva":346656,"/size":16,"/vaddr":6442797600,"@id":"ZwUserInitializeTouchInjection"}
-{"/rva":1329584,"/size":0,"/vaddr":6443780528,"@id":"__real@3f800000"}
-{"/procedure_size":233,"/rva":722608,"/size":233,"/vaddr":6443173552,"@id":"ag_action_4_er_proc"}
+{"/rva":1329488,"/size":0,"/vaddr":6443780432,"@id":"__real@3f800000"}
+{"/procedure_size":233,"/rva":722784,"/size":233,"/vaddr":6443173728,"@id":"ag_action_4_er_proc"}

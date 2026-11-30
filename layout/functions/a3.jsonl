@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":294528,"/size":48,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300080,"/size":972,"@id":"?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199848,"/size":268,"@id":"?getOtlTable@otlResourceMgr@@QEAAJJPEAPEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550416,"/size":32,"@id":"AllocCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550384,"/size":32,"@id":"AllocCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279904,"/size":28,"@id":"GdiFlush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512960,"/size":96,"@id":"GetROP2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556956,"/size":112,"@id":"GlmfInitPlayback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512928,"/size":96,"@id":"GetROP2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556924,"/size":112,"@id":"GlmfInitPlayback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334688,"/size":16,"@id":"NtUserSetActiveWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348000,"/size":16,"@id":"NtUserSetDisplayConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512216,"/size":74,"@id":"StringCopyWorkerW#1"}

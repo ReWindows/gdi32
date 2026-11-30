@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":827364,"/size":280,"@id":"??0otlChainRuleTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826712,"/size":280,"@id":"??0otlChainRuleTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180292,"/size":208,"@id":"?Resize@?$MemoryBuffer@UotlGlyphInfo@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191752,"/size":732,"@id":"?SubstituteOtlChars@@YAJPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@PEBV2@111@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312768,"/size":64,"@id":"?bCheckRecord@MRFORCEUFIMAPPING@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76432,"/size":288,"@id":"GdiTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542224,"/size":84,"@id":"MirrorRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542192,"/size":84,"@id":"MirrorRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336464,"/size":16,"@id":"NtDCompositionSetResourceCallbackId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334288,"/size":16,"@id":"NtGdiGetCharWidthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345904,"/size":16,"@id":"NtUserGetPointerCursorId"}

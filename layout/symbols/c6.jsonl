@@ -1,11 +1,11 @@
 {"/rva":157800,"/size":0,"/vaddr":6442608744,"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ"}
 {"/rva":578528,"/size":164,"/vaddr":6443029472,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
-{"/rva":789244,"/size":388,"/vaddr":6443240188,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
+{"/rva":789420,"/size":388,"/vaddr":6443240364,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
 {"/rva":278536,"/size":0,"/vaddr":6442729480,"@id":"?Resize@?$MemoryBuffer@USHAPING_CHAR_FLAGS@@@@QEAAHJ@Z"}
 {"/rva":34524,"/size":760,"/vaddr":6442485468,"@id":"?apply@otlMkBasePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":618352,"/size":112,"/vaddr":6443069296,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":621936,"/size":80,"/vaddr":6443072880,"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":884880,"/size":0,"/vaddr":6443335824,"@id":"?blockedSequencesTable@ShapingLibraryInternal@@3QBUUniversalBlockedSequence@1@B"}
+{"/rva":884784,"/size":0,"/vaddr":6443335728,"@id":"?blockedSequencesTable@ShapingLibraryInternal@@3QBUUniversalBlockedSequence@1@B"}
 {"/procedure_size":152,"/rva":81912,"/size":152,"/vaddr":6442532856,"@id":"CalcNextTabPosn"}
 {"/rva":337200,"/size":0,"/vaddr":6442788144,"@id":"ConfigureOPMProtectedOutput"}
 {"/rva":469488,"/size":32,"/vaddr":6442920432,"@id":"DvpGetVideoPortInputFormats"}
@@ -17,7 +17,7 @@
 {"/rva":332912,"/size":0,"/vaddr":6442783856,"@id":"NtGdiGetNearestColor"}
 {"/rva":344736,"/size":0,"/vaddr":6442795680,"@id":"NtUserCreateDCompositionHwndTarget"}
 {"/rva":349008,"/size":0,"/vaddr":6442799952,"@id":"NtUserWaitAvailableMessageEx"}
-{"/rva":576496,"/size":32,"/vaddr":6443027440,"@id":"UMPDAllocUserMem"}
+{"/rva":576464,"/size":32,"/vaddr":6443027408,"@id":"UMPDAllocUserMem"}
 {"/rva":335712,"/size":16,"/vaddr":6442786656,"@id":"ZwCompositionInputThread"}
 {"/rva":335760,"/size":16,"/vaddr":6442786704,"@id":"ZwCreateImplicitCompositionInputSink"}
 {"/rva":341728,"/size":16,"/vaddr":6442792672,"@id":"ZwGdiFONTOBJ_pQueryGlyphAttrs"}
