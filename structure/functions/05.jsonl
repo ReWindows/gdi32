@@ -1,1 +1,12 @@
+{"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"]}
+{"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"DllMain","symbol_ids":["DllMain"]}
+{"@id":"EngCreateDeviceSurface","symbol_ids":["EngCreateDeviceSurface"]}
+{"@id":"GetHFONT","symbol_ids":["GetHFONT"]}
+{"@id":"SelectBrushLocal","symbol_ids":["SelectBrushLocal"]}
+{"@id":"__imp_load_CopyMetaFileW","symbol_ids":["__imp_load_CopyMetaFileW"]}
+{"@id":"__imp_load_DwmHLSurfGetDirtyRgn","symbol_ids":["__imp_load_DwmHLSurfGetDirtyRgn"]}
+{"@id":"__imp_load_SetStretchBltModeImpl","symbol_ids":["__imp_load_SetStretchBltModeImpl"]}
+{"@id":"bMakePathNameW","symbol_ids":["bMakePathNameW"]}
+{"@id":"wil_details_NtUpdateWnfStateData","symbol_ids":["wil_details_NtUpdateWnfStateData"]}

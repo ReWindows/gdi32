@@ -1,8 +1,23 @@
-{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetGlyphIndicesA_Stub"}
-{"/rva":26432,"/size":160,"/vaddr":6442477376,"@id":"GetTextExtentExPointI_Forwarder"}
-{"/rva":5000,"/size":0,"/vaddr":6442455944,"@id":"IsExcludeClipRectPresent"}
-{"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"IsOffsetViewportOrgExPresent"}
-{"/rva":10404,"/size":205,"/vaddr":6442461348,"@id":"IsSetMetaFileBitsExPresent"}
-{"/rva":47452,"/size":0,"/vaddr":6442498396,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
-{"/rva":74424,"/size":0,"/vaddr":6442525368,"@id":"__imp_GdiGradientFill"}
-{"/rva":73728,"/size":0,"/vaddr":6442524672,"@id":"__imp_RectVisible"}
+{"/rva":140977,"/size":0,"/vaddr":6442591921,"@id":"D3DKMTCreateAllocation"}
+{"/rva":141985,"/size":0,"/vaddr":6442592929,"@id":"D3DKMTCreatePagingQueue"}
+{"/rva":148884,"/size":0,"/vaddr":6442599828,"@id":"D3DKMTOpenSyncObjectFromNtHandle"}
+{"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"IsPolygonPresent"}
+{"/rva":43040,"/size":84,"/vaddr":6442493984,"@id":"IsSetMetaFileBitsExPresent"}
+{"/rva":56192,"/size":84,"/vaddr":6442507136,"@id":"IsUpdateColorsPresent"}
+{"/rva":48064,"/size":12,"/vaddr":6442499008,"@id":"NtGdiDdWaitForVerticalBlank"}
+{"/rva":36528,"/size":16,"/vaddr":6442487472,"@id":"NtGdiEngFillPath"}
+{"/rva":55040,"/size":12,"/vaddr":6442505984,"@id":"ResetDCA"}
+{"/rva":106368,"/size":0,"/vaddr":6442557312,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/rva":193056,"/size":0,"/vaddr":6442644000,"@id":"__imp_GdiGradientFill"}
+{"/rva":92568,"/size":0,"/vaddr":6442543512,"@id":"__imp_NtGdiSetRectRgn"}
+{"/rva":192528,"/size":0,"/vaddr":6442643472,"@id":"__imp_RectVisible"}
+{"/rva":91544,"/size":0,"/vaddr":6442542488,"@id":"__imp__o__cexit"}
+{"/rva":52492,"/size":20,"/vaddr":6442503436,"@id":"__imp_load_GdiTrackHDelete"}
+{"/rva":46636,"/size":20,"/vaddr":6442497580,"@id":"__imp_load_NtGdiDdCreateDirectDrawObject"}
+{"/rva":47340,"/size":20,"/vaddr":6442498284,"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo"}
+{"/rva":54988,"/size":20,"/vaddr":6442505932,"@id":"__imp_load_RemoveFontResourceExW"}
+{"/rva":55884,"/size":20,"/vaddr":6442506828,"@id":"__imp_load_StrokeAndFillPath"}
+{"/rva":32960,"/size":56,"/vaddr":6442483904,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/rva":182656,"/size":0,"/vaddr":6442633600,"@id":"g_wil_details_featureProcessUsageHook"}
+{"/procedure_size":52,"/rva":82464,"/size":52,"/vaddr":6442533408,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":27,"/rva":82416,"/size":27,"/vaddr":6442533360,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

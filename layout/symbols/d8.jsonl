@@ -1,7 +1,10 @@
-{"/rva":16496,"/size":0,"/vaddr":6442467440,"@id":"ChoosePixelFormat"}
-{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsGetCharWidth32APresent"}
-{"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"IsGetTextCharsetPresent"}
-{"/rva":8808,"/size":0,"/vaddr":6442459752,"@id":"IsSetTextAlignPresent"}
-{"/rva":21536,"/size":0,"/vaddr":6442472480,"@id":"SetMapMode"}
-{"/rva":74032,"/size":0,"/vaddr":6442524976,"@id":"__imp_PolyBezierTo"}
-{"/rva":9838,"/size":18,"/vaddr":6442460782,"@id":"__imp_load_GetTextFaceA"}
+{"/rva":100344,"/size":0,"/vaddr":6442551288,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
+{"/rva":183032,"/size":0,"/vaddr":6442633976,"@id":"?wil_details_ntdllModuleHandle@?1??wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ@4PEAU2@EA"}
+{"/rva":45152,"/size":12,"/vaddr":6442496096,"@id":"AddFontResourceExW"}
+{"/rva":38560,"/size":133,"/vaddr":6442489504,"@id":"ChoosePixelFormat"}
+{"/rva":154921,"/size":0,"/vaddr":6442605865,"@id":"D3DKMTUnpinDirectFlipResources"}
+{"/rva":25120,"/size":64,"/vaddr":6442476064,"@id":"GetTextCharacterExtraStub"}
+{"/rva":36384,"/size":16,"/vaddr":6442487328,"@id":"NtGdiEngAlphaBlend"}
+{"/rva":36592,"/size":16,"/vaddr":6442487536,"@id":"NtGdiEngMarkBandingSurface"}
+{"/rva":11104,"/size":0,"/vaddr":6442462048,"@id":"SetMapMode"}
+{"/rva":41984,"/size":18,"/vaddr":6442492928,"@id":"__imp_load_GetTextFaceA"}
