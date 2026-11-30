@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40720,"/size":12,"@id":"NtGdiSetMagicColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26972,"/size":20,"@id":"__imp_load_DwmGetSurfaceData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33116,"/size":20,"@id":"__imp_load_NtGdiEngStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62824,"/size":34,"@id":"__DllMainCRTStartup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54819,"/size":139,"@id":"__imp_load_DeleteDC"}

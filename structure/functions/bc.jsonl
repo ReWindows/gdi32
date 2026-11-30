@@ -1,3 +1,1 @@
-{"@id":"GdiConvertDC","symbol_ids":["GdiConvertDC"]}
-{"@id":"RectInRegion","symbol_ids":["RectInRegion"]}
-{"@id":"__imp_load_NtGdiCreateHalftonePalette","symbol_ids":["__imp_load_NtGdiCreateHalftonePalette"]}
+{"@id":"RectInRegion","symbol_ids":["RectInRegion","RectInRegion_Forwarder"]}

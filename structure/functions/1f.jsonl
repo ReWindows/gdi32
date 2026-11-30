@@ -1,5 +1,3 @@
-{"@id":"AbortPath","symbol_ids":["AbortPath"]}
-{"@id":"DdEntry46","symbol_ids":["DdEntry46","NtGdiDdResetVisrgn"]}
-{"@id":"GetPixel","symbol_ids":["GetPixel","GetPixelStub"]}
-{"@id":"__imp_load_NtGdiDDCCISaveCurrentSettings","symbol_ids":["__imp_load_NtGdiDDCCISaveCurrentSettings"]}
+{"@id":"GetPixel","symbol_ids":["GetPixel","GetPixel_Forwarder"]}
+{"@id":"__imp_load_GetFontUnicodeRanges","symbol_ids":["__imp_load_GetFontUnicodeRanges"]}
 {"@id":"__imp_load_StartDocA","symbol_ids":["__imp_load_StartDocA"]}

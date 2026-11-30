@@ -1,16 +1,1 @@
-{"/rva":100632,"/size":0,"/vaddr":6442551576,"@id":"D3DKMTCreateTrackedWorkload"}
-{"/rva":101252,"/size":0,"/vaddr":6442552196,"@id":"D3DKMTDestroyOutputDupl"}
-{"/rva":106647,"/size":0,"/vaddr":6442557591,"@id":"D3DKMTOutputDuplGetMetaData"}
-{"/rva":107591,"/size":0,"/vaddr":6442558535,"@id":"D3DKMTQueryClockCalibration"}
-{"/rva":27056,"/size":12,"/vaddr":6442478000,"@id":"DwmHLSurfGetDirtyRgn"}
-{"/rva":35088,"/size":12,"/vaddr":6442486032,"@id":"GdiEntry10"}
-{"/rva":11680,"/size":32,"/vaddr":6442462624,"@id":"GdiEntry13"}
-{"/rva":41468,"/size":0,"/vaddr":6442492412,"@id":"IsPolyDrawImplPresent"}
-{"/rva":41468,"/size":0,"/vaddr":6442492412,"@id":"IsSetPaletteEntriesPresent"}
-{"/rva":30928,"/size":12,"/vaddr":6442481872,"@id":"NtGdiDdLockD3D"}
-{"/rva":140816,"/size":0,"/vaddr":6442591760,"@id":"__imp_CreateFontIndirectExA"}
-{"/rva":140376,"/size":0,"/vaddr":6442591320,"@id":"__imp_Ellipse"}
-{"/rva":143736,"/size":0,"/vaddr":6442594680,"@id":"__imp_UpdateICMRegKeyA"}
-{"/rva":36924,"/size":20,"/vaddr":6442487868,"@id":"__imp_load_GdiSwapBuffers"}
-{"/rva":38652,"/size":20,"/vaddr":6442489596,"@id":"__imp_load_GetPixelFormat"}
-{"/rva":17984,"/size":192,"/vaddr":6442468928,"@id":"pldcGet"}
+{"/rva":87276,"/size":0,"/vaddr":6442538220,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}

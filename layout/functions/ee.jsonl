@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33744,"/size":12,"@id":"FONTOBJ_pQueryGlyphAttrs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37840,"/size":12,"@id":"GetETM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20960,"/size":12,"@id":"GetObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21575,"/size":25,"@id":"__imp_load_ChoosePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33372,"/size":20,"@id":"__imp_load_EngWideCharToMultiByte"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8160,"/size":240,"@id":"GetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57160,"/size":18,"@id":"__imp_load_ChoosePixelFormat"}

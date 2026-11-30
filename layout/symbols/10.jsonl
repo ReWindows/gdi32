@@ -1,10 +1,5 @@
-{"/rva":30736,"/size":0,"/vaddr":6442481680,"@id":"DdEntry35"}
-{"/rva":46928,"/size":64,"/vaddr":6442497872,"@id":"DeleteMetaFileStub"}
-{"/rva":28336,"/size":12,"/vaddr":6442479280,"@id":"NtGdiCLIPOBJ_cEnumStart"}
-{"/rva":31280,"/size":12,"/vaddr":6442482224,"@id":"NtGdiDdCreateSurfaceEx"}
-{"/rva":16480,"/size":96,"/vaddr":6442467424,"@id":"SelectPaletteStub"}
-{"/rva":144160,"/size":0,"/vaddr":6442595104,"@id":"__imp_DeleteMetaFile"}
-{"/rva":34972,"/size":20,"/vaddr":6442485916,"@id":"__imp_load_GdiEndDocEMF"}
-{"/rva":30524,"/size":20,"/vaddr":6442481468,"@id":"__imp_load_NtGdiD3dContextDestroyAll"}
-{"/rva":30268,"/size":20,"/vaddr":6442481212,"@id":"__imp_load_NtGdiDdDestroyMoComp"}
-{"/rva":60648,"/size":0,"/vaddr":6442511592,"@id":"__pfnDliFailureHook2"}
+{"/rva":52764,"/size":228,"/vaddr":6442503708,"@id":"_CRT_INIT"}
+{"/procedure_size":16,"/rva":62997,"/size":16,"/vaddr":6442513941,"@id":"__DllMainCRTStartup$fin$5"}
+{"/rva":111784,"/size":0,"/vaddr":6442562728,"@id":"__imp_DeleteMetaFile"}
+{"/rva":110880,"/size":0,"/vaddr":6442561824,"@id":"__imp_SetWorldTransform"}
+{"/rva":77048,"/size":0,"/vaddr":6442527992,"@id":"__pfnDliFailureHook2"}

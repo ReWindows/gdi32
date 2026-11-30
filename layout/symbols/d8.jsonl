@@ -1,8 +1,8 @@
-{"/rva":27984,"/size":12,"/vaddr":6442478928,"@id":"AddFontResourceExW"}
-{"/rva":21600,"/size":133,"/vaddr":6442472544,"@id":"ChoosePixelFormat"}
-{"/rva":112068,"/size":0,"/vaddr":6442563012,"@id":"D3DKMTUnpinDirectFlipResources"}
-{"/rva":49152,"/size":64,"/vaddr":6442500096,"@id":"GetTextCharacterExtraStub"}
-{"/rva":31984,"/size":12,"/vaddr":6442482928,"@id":"NtGdiEngAlphaBlend"}
-{"/rva":32880,"/size":12,"/vaddr":6442483824,"@id":"NtGdiEngMarkBandingSurface"}
-{"/rva":15744,"/size":0,"/vaddr":6442466688,"@id":"SetMapMode"}
-{"/rva":25050,"/size":18,"/vaddr":6442475994,"@id":"__imp_load_GetTextFaceA"}
+{"/rva":12848,"/size":0,"/vaddr":6442463792,"@id":"ChoosePixelFormat"}
+{"/rva":57976,"/size":0,"/vaddr":6442508920,"@id":"IsGetCharWidth32APresent"}
+{"/rva":57808,"/size":0,"/vaddr":6442508752,"@id":"IsGetTextCharsetPresent"}
+{"/rva":57976,"/size":0,"/vaddr":6442508920,"@id":"IsSetTextAlignPresent"}
+{"/rva":19152,"/size":0,"/vaddr":6442470096,"@id":"SetMapMode"}
+{"/rva":66528,"/size":0,"/vaddr":6442517472,"@id":"__imp_EventSetInformation"}
+{"/rva":110896,"/size":0,"/vaddr":6442561840,"@id":"__imp_PolyBezierTo"}
+{"/rva":59006,"/size":18,"/vaddr":6442509950,"@id":"__imp_load_GetTextFaceA"}

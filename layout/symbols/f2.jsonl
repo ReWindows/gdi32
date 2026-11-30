@@ -1,10 +1,5 @@
-{"/rva":37072,"/size":12,"/vaddr":6442488016,"@id":"GetArcDirection"}
-{"/rva":38384,"/size":12,"/vaddr":6442489328,"@id":"GetMetaFileA"}
-{"/rva":7056,"/size":1104,"/vaddr":6442458000,"@id":"InternalDeleteObject"}
-{"/rva":41468,"/size":0,"/vaddr":6442492412,"@id":"IsSetTextColorImplPresent"}
-{"/rva":39152,"/size":12,"/vaddr":6442490096,"@id":"IsValidEnhMetaRecordOffExt"}
-{"/rva":39696,"/size":12,"/vaddr":6442490640,"@id":"PolyTextOutA"}
-{"/rva":22752,"/size":12,"/vaddr":6442473696,"@id":"SetLayout"}
-{"/rva":141664,"/size":0,"/vaddr":6442592608,"@id":"__imp_EngGetDriverName"}
-{"/rva":142752,"/size":0,"/vaddr":6442593696,"@id":"__imp_GetBitmapAttributes"}
-{"/rva":54368,"/size":0,"/vaddr":6442505312,"@id":"ntdll_NULL_THUNK_DATA"}
+{"/rva":73592,"/size":0,"/vaddr":6442524536,"@id":"??_C@_1CO@BEFEFFKG@?$AAG?$AAe?$AAt?$AAO?$AAu?$AAt?$AAl?$AAi?$AAn?$AAe?$AAT?$AAe?$AAx?$AAt?$AAM@"}
+{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"ExtCreatePen_Stub"}
+{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"GetMetaFileA"}
+{"/rva":19408,"/size":0,"/vaddr":6442470352,"@id":"SetLayout"}
+{"/rva":111552,"/size":0,"/vaddr":6442562496,"@id":"__imp_SetTextColor"}

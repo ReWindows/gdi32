@@ -1,9 +1,2 @@
-{"@id":"CopyMetaFileA","symbol_ids":["CopyMetaFileA"]}
-{"@id":"GetEUDCTimeStampExW","symbol_ids":["GetEUDCTimeStampExW"]}
-{"@id":"GetICMProfileA","symbol_ids":["GetICMProfileA"]}
-{"@id":"GetViewportExtEx","symbol_ids":["GetViewportExtEx"]}
-{"@id":"NtGdiPATHOBJ_vEnumStart","symbol_ids":["NtGdiPATHOBJ_vEnumStart","PATHOBJ_vEnumStart"]}
-{"@id":"SetTextJustification","symbol_ids":["SetTextJustification"]}
-{"@id":"__imp_load_EnumFontFamiliesW","symbol_ids":["__imp_load_EnumFontFamiliesW"]}
+{"@id":"__imp_load_FillPath","symbol_ids":["__imp_load_FillPath"]}
 {"@id":"__imp_load_GetPaletteEntries","symbol_ids":["__imp_load_GetPaletteEntries"]}
-{"@id":"__imp_load_NtGdiGetStringBitmapW","symbol_ids":["__imp_load_NtGdiGetStringBitmapW"]}
