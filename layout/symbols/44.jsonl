@@ -1,14 +1,3 @@
-{"/rva":33472,"/size":16,"/vaddr":6442484416,"@id":"CreateDCExW"}
-{"/rva":30144,"/size":0,"/vaddr":6442481088,"@id":"D3DKMTReleaseProcessVidPnSourceOwners"}
-{"/rva":38608,"/size":0,"/vaddr":6442489552,"@id":"EngDeletePalette"}
-{"/rva":43024,"/size":16,"/vaddr":6442493968,"@id":"GdiEntry4"}
-{"/rva":64060,"/size":0,"/vaddr":6442515004,"@id":"IsLineToImplPresent"}
-{"/rva":50224,"/size":16,"/vaddr":6442501168,"@id":"NtGdiCreateColorSpace"}
-{"/rva":35152,"/size":16,"/vaddr":6442486096,"@id":"NtGdiDdDeleteDirectDrawObject"}
-{"/rva":54544,"/size":16,"/vaddr":6442505488,"@id":"NtGdiGetFontResourceInfoInternalW"}
-{"/rva":54976,"/size":16,"/vaddr":6442505920,"@id":"NtGdiGetNearestPaletteIndex"}
-{"/rva":59440,"/size":16,"/vaddr":6442510384,"@id":"NtGdiSetPixel"}
-{"/rva":92596,"/size":0,"/vaddr":6442543540,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_create_l1_1_1_dll"}
-{"/rva":200480,"/size":0,"/vaddr":6442651424,"@id":"__imp_GetPixelFormat"}
-{"/rva":79416,"/size":0,"/vaddr":6442530360,"@id":"__imp_NtGdiDdDDIQueryVideoMemoryInfo"}
-{"/rva":38912,"/size":32,"/vaddr":6442489856,"@id":"__imp_load_EngFreeModule"}
+{"/rva":5392,"/size":112,"/vaddr":6442456336,"@id":"CreateICW_Forwarder"}
+{"/rva":16608,"/size":0,"/vaddr":6442467552,"@id":"GetTextExtentExPointI#1"}
+{"/rva":47948,"/size":0,"/vaddr":6442498892,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_create_l1_1_1_dll"}

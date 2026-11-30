@@ -1,12 +1,3 @@
-{"@id":"CreateEllipticRgnIndirect","symbol_ids":["CreateEllipticRgnIndirect","CreateEllipticRgnIndirectStub"]}
-{"@id":"DdEntry28","symbol_ids":["DdEntry28","NtGdiDdGetAvailDriverMemory"]}
-{"@id":"DdEntry36","symbol_ids":["DdEntry36","NtGdiDdGetMoCompGuids"]}
-{"@id":"EngDeletePath","symbol_ids":["EngDeletePath","NtGdiEngDeletePath"]}
-{"@id":"GetCharWidthW","symbol_ids":["GetCharWidthW"]}
-{"@id":"GetTextFaceW","symbol_ids":["GetTextFaceW"]}
-{"@id":"NtGdiDeleteClientObj","symbol_ids":["NtGdiDeleteClientObj"]}
-{"@id":"__imp_load_GetCharABCWidthsA","symbol_ids":["__imp_load_GetCharABCWidthsA"]}
-{"@id":"__imp_load_NtGdiGetEmbedFonts","symbol_ids":["__imp_load_NtGdiGetEmbedFonts"]}
-{"@id":"__imp_load_NtGdiGetRandomRgn","symbol_ids":["__imp_load_NtGdiGetRandomRgn"]}
+{"@id":"GetCharWidthW","symbol_ids":["GetCharWidthW","GetCharWidthW_Forwarder"]}
+{"@id":"GetTextFaceW","symbol_ids":["GetTextFaceW","GetTextFaceW_Forwarder"]}
 {"@id":"__imp_load_SetWindowExtEx","symbol_ids":["__imp_load_SetWindowExtEx"]}
-{"@id":"vFreeUFIHashTable","symbol_ids":["vFreeUFIHashTable"]}

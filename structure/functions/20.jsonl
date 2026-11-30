@@ -1,10 +1,3 @@
-{"@id":"DdEntry11","symbol_ids":["DdEntry11","NtGdiDdBlt"]}
-{"@id":"GdiConvertPalette","symbol_ids":["GdiConvertPalette"]}
-{"@id":"GetTextColor","symbol_ids":["GetTextColor","GetTextColorStub"]}
-{"@id":"__imp_load_GdiEntry7","symbol_ids":["__imp_load_GdiEntry7"]}
+{"@id":"GetTextColor","symbol_ids":["GetTextColor","GetTextColor_Forwarder"]}
+{"@id":"SetWindowOrgEx#1","symbol_ids":["SetWindowOrgEx"]}
 {"@id":"__imp_load_GetFontFileInfo","symbol_ids":["__imp_load_GetFontFileInfo"]}
-{"@id":"__imp_load_ModifyWorldTransform","symbol_ids":["__imp_load_ModifyWorldTransform"]}
-{"@id":"__imp_load_NtGdiDdCanCreateD3DBuffer","symbol_ids":["__imp_load_NtGdiDdCanCreateD3DBuffer"]}
-{"@id":"__imp_load_NtGdiDdFlipToGDISurface","symbol_ids":["__imp_load_NtGdiDdFlipToGDISurface"]}
-{"@id":"__imp_load_NtGdiEngDeleteClip","symbol_ids":["__imp_load_NtGdiEngDeleteClip"]}
-{"@id":"__imp_load_StretchDIBitsImpl","symbol_ids":["__imp_load_StretchDIBitsImpl"]}

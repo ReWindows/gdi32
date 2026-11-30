@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":16,"@id":"D3DKMTTrimProcessCommitment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34288,"/size":16,"@id":"DDCCIGetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47248,"/size":16,"@id":"GetLogColorSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55696,"/size":16,"@id":"NtGdiGetTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56320,"/size":16,"@id":"NtGdiMakeFontDir"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62224,"/size":16,"@id":"SetBitmapDimensionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12320,"/size":176,"@id":"StretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43616,"/size":32,"@id":"__imp_load_GdiGetDevmodeForPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38048,"/size":32,"@id":"__imp_load_NtGdiEngBitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55376,"/size":32,"@id":"__imp_load_NtGdiGetServerMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12992,"/size":192,"@id":"StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30432,"/size":32,"@id":"__imp_load_GetFontData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34560,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}

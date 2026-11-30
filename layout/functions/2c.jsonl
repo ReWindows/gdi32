@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18528,"/size":96,"@id":"GetPaletteEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48064,"/size":16,"@id":"GetSystemPaletteUse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73408,"/size":80,"@id":"GetTextFaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59776,"/size":16,"@id":"NtGdiStartDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13056,"/size":96,"@id":"SetViewportOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63856,"/size":16,"@id":"XLATEOBJ_piVector"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23488,"/size":32,"@id":"__imp_load_CreateDIBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45920,"/size":32,"@id":"__imp_load_GetCharWidthFloatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51824,"/size":32,"@id":"__imp_load_NtGdiDvpGetVideoPortFlipStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6496,"/size":112,"@id":"GetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17120,"/size":96,"@id":"GetTextFaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12576,"/size":112,"@id":"SetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26912,"/size":32,"@id":"__imp_load_CreateDIBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36192,"/size":32,"@id":"__imp_load_SetPolyFillMode"}
