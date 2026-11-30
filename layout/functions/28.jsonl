@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":90732,"/size":352,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646656,"/size":2508,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556336,"/size":256,"@id":"ConvertDxArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349248,"/size":16,"@id":"FONTOBJ_vGetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513596,"/size":1880,"@id":"IcmSetTargetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599328,"/size":116,"@id":"MF_SelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134896,"/size":324,"@id":"ModifyWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342080,"/size":16,"@id":"NtUserDestroyMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339104,"/size":16,"@id":"NtUserGetProcessWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646352,"/size":2508,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556224,"/size":256,"@id":"ConvertDxArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350160,"/size":16,"@id":"FONTOBJ_vGetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513484,"/size":1880,"@id":"IcmSetTargetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599216,"/size":116,"@id":"MF_SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134880,"/size":324,"@id":"ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342992,"/size":16,"@id":"NtUserDestroyMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340016,"/size":16,"@id":"NtUserGetProcessWindowStation"}

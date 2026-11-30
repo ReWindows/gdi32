@@ -8,7 +8,6 @@
 {"@id":"EditVerifyText","symbol_ids":["EditVerifyText"]}
 {"@id":"GetEnhMetaFilePaletteEntries","symbol_ids":["GetEnhMetaFilePaletteEntries"]}
 {"@id":"IcmDeleteCachedColorTransforms","symbol_ids":["IcmDeleteCachedColorTransforms"]}
-{"@id":"LoadUserModePrinterDriver","symbol_ids":["LoadUserModePrinterDriver"]}
 {"@id":"NtSetCompositionSurfaceIndependentFlipInfo","symbol_ids":["NtSetCompositionSurfaceIndependentFlipInfo","ZwSetCompositionSurfaceIndependentFlipInfo"]}
 {"@id":"NtUserRegisterTouchHitTestingWindow","symbol_ids":["NtUserRegisterTouchHitTestingWindow","ZwUserRegisterTouchHitTestingWindow"]}
 {"@id":"RemoveFontResourceA","symbol_ids":["RemoveFontResourceA"]}

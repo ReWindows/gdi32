@@ -23,8 +23,8 @@ public:
     // Symbol: ?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z
     unsigned char * HeapAlloc(unsigned long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LoadDriver@PROXYPORT@@QEAAPEAXPEAU_DRIVER_INFO_5W@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z
-    void * LoadDriver(_DRIVER_INFO_5W *, unsigned short *, _PRINTER_DEFAULTSW *, void *, int);
+    // Symbol: ?LoadDriver@PROXYPORT@@QEAAPEAXPEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z
+    void * LoadDriver(unsigned short *, _PRINTER_DEFAULTSW *, void *, int);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0PROXYPORT@@QEAA@_K@Z
     PROXYPORT(uint64_t);
