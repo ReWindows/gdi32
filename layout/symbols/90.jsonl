@@ -1,20 +1,20 @@
-{"/rva":271776,"/size":352,"/vaddr":6442722720,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
-{"/rva":574156,"/size":264,"/vaddr":6443025100,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/rva":272432,"/size":352,"/vaddr":6442723376,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
+{"/rva":573980,"/size":264,"/vaddr":6443024924,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/rva":72552,"/size":0,"/vaddr":6442523496,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
 {"/rva":1367104,"/size":0,"/vaddr":6443818048,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
-{"/rva":296768,"/size":16,"/vaddr":6442747712,"@id":"CreatePatternBrush"}
-{"/rva":295760,"/size":16,"/vaddr":6442746704,"@id":"CreateRoundRectRgn"}
-{"/procedure_size":177,"/rva":301988,"/size":177,"/vaddr":6442752932,"@id":"FindLangSys"}
-{"/rva":548060,"/size":244,"/vaddr":6442999004,"@id":"GetPairKernTable"}
-{"/procedure_size":206,"/rva":182044,"/size":206,"/vaddr":6442632988,"@id":"MemoryBuffer<unsigned short>::Resize"}
-{"/rva":348448,"/size":0,"/vaddr":6442799392,"@id":"NtGdiDdDDISignalSynchronizationObject"}
-{"/rva":351984,"/size":0,"/vaddr":6442802928,"@id":"NtGdiSetDeviceGammaRamp"}
-{"/rva":354864,"/size":0,"/vaddr":6442805808,"@id":"NtUserGetTouchValidationStatus"}
-{"/rva":355168,"/size":0,"/vaddr":6442806112,"@id":"NtUserInitTask"}
+{"/rva":297424,"/size":16,"/vaddr":6442748368,"@id":"CreatePatternBrush"}
+{"/rva":296416,"/size":16,"/vaddr":6442747360,"@id":"CreateRoundRectRgn"}
+{"/procedure_size":177,"/rva":302644,"/size":177,"/vaddr":6442753588,"@id":"FindLangSys"}
+{"/rva":547884,"/size":244,"/vaddr":6442998828,"@id":"GetPairKernTable"}
+{"/procedure_size":206,"/rva":182700,"/size":206,"/vaddr":6442633644,"@id":"MemoryBuffer<unsigned short>::Resize"}
+{"/rva":349104,"/size":0,"/vaddr":6442800048,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/rva":352640,"/size":0,"/vaddr":6442803584,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/rva":355520,"/size":0,"/vaddr":6442806464,"@id":"NtUserGetTouchValidationStatus"}
+{"/rva":355824,"/size":0,"/vaddr":6442806768,"@id":"NtUserInitTask"}
 {"/rva":135984,"/size":144,"/vaddr":6442586928,"@id":"SelectPalette"}
-{"/rva":348240,"/size":16,"/vaddr":6442799184,"@id":"ZwGdiDdDDISetDodIndirectSwapchain"}
-{"/rva":348640,"/size":16,"/vaddr":6442799584,"@id":"ZwGdiDdDDIWaitForSynchronizationObjectFromCpu"}
-{"/rva":349920,"/size":16,"/vaddr":6442800864,"@id":"ZwGdiEngDeleteClip"}
-{"/rva":350272,"/size":16,"/vaddr":6442801216,"@id":"ZwGdiExtFloodFill"}
-{"/rva":350976,"/size":16,"/vaddr":6442801920,"@id":"ZwGdiGetOPMInformation"}
-{"/rva":352000,"/size":16,"/vaddr":6442802944,"@id":"ZwGdiSetFontXform"}
+{"/rva":348896,"/size":16,"/vaddr":6442799840,"@id":"ZwGdiDdDDISetDodIndirectSwapchain"}
+{"/rva":349296,"/size":16,"/vaddr":6442800240,"@id":"ZwGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":350576,"/size":16,"/vaddr":6442801520,"@id":"ZwGdiEngDeleteClip"}
+{"/rva":350928,"/size":16,"/vaddr":6442801872,"@id":"ZwGdiExtFloodFill"}
+{"/rva":351632,"/size":16,"/vaddr":6442802576,"@id":"ZwGdiGetOPMInformation"}
+{"/rva":352656,"/size":16,"/vaddr":6442803600,"@id":"ZwGdiSetFontXform"}
