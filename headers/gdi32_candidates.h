@@ -33,6 +33,7 @@
 #include "utilities/otlAlternateSubstLookup.h"
 #include "utilities/otlEnablesCache.h"
 #include "utilities/StretchGlyphPositioner.h"
+#include "utilities/BitmapInfoPtr.h"
 #include "utilities/CUspShapingCacheWriter.h"
 #include "utilities/ERECTL.h"
 #include "utilities/MF.h"
