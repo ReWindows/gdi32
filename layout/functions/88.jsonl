@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32800,"/size":12,"@id":"#ordinal1003"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":12,"@id":"DdEntry39"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38464,"/size":12,"@id":"GdiCleanCacheDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15840,"/size":112,"@id":"GetObjectType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41868,"/size":20,"@id":"__imp_load_GetCharWidthI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8544,"/size":240,"@id":"GetObjectType"}

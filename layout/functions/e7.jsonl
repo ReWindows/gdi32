@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26432,"/size":133,"@id":"EnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14192,"/size":208,"@id":"ExtTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40224,"/size":12,"@id":"GdiHandleBeingTracked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18768,"/size":80,"@id":"GetCurrentObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16192,"/size":112,"@id":"GetTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45882,"/size":18,"@id":"__imp_load_AnimatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32583,"/size":25,"@id":"__imp_load_DwmGenerateMoveData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28380,"/size":20,"@id":"__imp_load_OffsetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46332,"/size":18,"@id":"__imp_load_Polygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11584,"/size":272,"@id":"EnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36528,"/size":336,"@id":"ExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6512,"/size":256,"@id":"GetCurrentObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34048,"/size":272,"@id":"GetTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58862,"/size":18,"@id":"__imp_load_OffsetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64416,"/size":18,"@id":"__imp_load_StartPage"}

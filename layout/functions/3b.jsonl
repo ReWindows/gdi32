@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24848,"/size":16,"@id":"BRUSHOBJ_pvAllocRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37600,"/size":12,"@id":"EngGetDriverName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25856,"/size":16,"@id":"GetCertificate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28336,"/size":12,"@id":"GetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61808,"/size":96,"@id":"PolyBezier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22384,"/size":96,"@id":"SetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40332,"/size":20,"@id":"__imp_load_GdiIsPlayMetafileDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45576,"/size":18,"@id":"__imp_load_ResetDCWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45666,"/size":18,"@id":"__imp_load_SetTextColorImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29316,"/size":18,"@id":"__imp_load_SetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22000,"/size":272,"@id":"GetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59186,"/size":18,"@id":"__imp_load_SetWindowOrgEx"}

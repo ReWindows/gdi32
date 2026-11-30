@@ -1,12 +1,3 @@
-{"/rva":127524,"/size":0,"/vaddr":6442578468,"@id":"D3DKMTShareObjects"}
-{"/rva":39424,"/size":12,"/vaddr":6442490368,"@id":"GdiEntry14"}
-{"/rva":19584,"/size":96,"/vaddr":6442470528,"@id":"SetBitmapBitsStub"}
-{"/rva":63504,"/size":64,"/vaddr":6442514448,"@id":"UnrealizeObjectStub"}
-{"/rva":83664,"/size":0,"/vaddr":6442534608,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_1_dll"}
-{"/rva":166064,"/size":0,"/vaddr":6442617008,"@id":"__imp_EngUnicodeToMultiByteN"}
-{"/rva":166184,"/size":0,"/vaddr":6442617128,"@id":"__imp_GdiAddGlsBounds"}
-{"/rva":164584,"/size":0,"/vaddr":6442615528,"@id":"__imp_GetOutlineTextMetricsW"}
-{"/rva":167688,"/size":0,"/vaddr":6442618632,"@id":"__imp_SetVirtualResolution"}
-{"/rva":39276,"/size":20,"/vaddr":6442490220,"@id":"__imp_load_GdiEntry1"}
-{"/rva":48152,"/size":200,"/vaddr":6442499096,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/rva":49000,"/size":160,"/vaddr":6442499944,"@id":"wil_details_MapReportingKind"}
+{"/rva":59600,"/size":0,"/vaddr":6442510544,"@id":"IsAddFontMemResourceExPresent"}
+{"/rva":87052,"/size":0,"/vaddr":6442537996,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_1_dll"}
+{"/rva":111488,"/size":0,"/vaddr":6442562432,"@id":"__imp_GetOutlineTextMetricsW"}

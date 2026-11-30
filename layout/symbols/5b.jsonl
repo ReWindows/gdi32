@@ -1,6 +1,2 @@
-{"/rva":54240,"/size":32,"/vaddr":6442505184,"@id":"DrvQueryPrivateDisplayChangeUniqueness"}
-{"/rva":23872,"/size":128,"/vaddr":6442474816,"@id":"ExtEscape"}
-{"/rva":44940,"/size":0,"/vaddr":6442495884,"@id":"IsStrokePathImplPresent"}
-{"/rva":35680,"/size":12,"/vaddr":6442486624,"@id":"NtGdiDdDestroyMoComp"}
-{"/rva":165568,"/size":0,"/vaddr":6442616512,"@id":"__imp_NtGdiDdGetAvailDriverMemory"}
-{"/rva":38412,"/size":20,"/vaddr":6442489356,"@id":"__imp_load_GdiArtificialDecrementDriver"}
+{"/rva":47360,"/size":0,"/vaddr":6442498304,"@id":"ExtEscape"}
+{"/rva":63524,"/size":0,"/vaddr":6442514468,"@id":"IsGetRegionDataPresent"}
