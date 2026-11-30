@@ -1,10 +1,1 @@
-{"@id":"CopyEnhMetaFileW","symbol_ids":["CopyEnhMetaFileW"]}
-{"@id":"CreateScalableFontResourceW","symbol_ids":["CreateScalableFontResourceW"]}
-{"@id":"IcmDeleteLocalDC","symbol_ids":["IcmDeleteLocalDC"]}
-{"@id":"NtGdiGetDeviceGammaRamp","symbol_ids":["NtGdiGetDeviceGammaRamp"]}
-{"@id":"SelectClipRgnImpl","symbol_ids":["SelectClipRgnImpl"]}
-{"@id":"__imp_load_NtGdiDdGetDriverInfo","symbol_ids":["__imp_load_NtGdiDdGetDriverInfo"]}
-{"@id":"__imp_load_NtGdiDvpFlipVideoPort","symbol_ids":["__imp_load_NtGdiDvpFlipVideoPort"]}
-{"@id":"__imp_load_NtGdiMoveTo","symbol_ids":["__imp_load_NtGdiMoveTo"]}
-{"@id":"__imp_load_NtGdiSetPixelFormat","symbol_ids":["__imp_load_NtGdiSetPixelFormat"]}
-{"@id":"__imp_load_NtGdiStretchBlt","symbol_ids":["__imp_load_NtGdiStretchBlt"]}
+{"@id":"GdiTransparentBlt#1","symbol_ids":["GdiTransparentBlt"]}

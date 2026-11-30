@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30480,"/size":16,"@id":"D3DKMTShareObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42784,"/size":16,"@id":"GdiEntry14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50416,"/size":16,"@id":"NtGdiCreateDIBBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55360,"/size":16,"@id":"NtGdiGetRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42560,"/size":32,"@id":"__imp_load_GdiEntry1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49616,"/size":32,"@id":"__imp_load_NtGdiCancelDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40784,"/size":32,"@id":"__imp_load_NtGdiFONTOBJ_cGetGlyphs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35056,"/size":16,"@id":"DeleteObject#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32064,"/size":96,"@id":"IsAddFontMemResourceExPresent"}
