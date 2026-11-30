@@ -3,4 +3,3 @@
 {"/rva":47712,"/size":0,"/vaddr":6442498656,"@id":"GetTextCharset"}
 {"/rva":12255,"/size":18,"/vaddr":6442463199,"@id":"__imp_load_BeginPath"}
 {"/rva":10211,"/size":18,"/vaddr":6442461155,"@id":"__imp_load_GetCharWidthA"}
-{"/rva":110742,"/size":2666,"/vaddr":6442561686,"@id":"_guard_check_icall_$fo_default$"}
