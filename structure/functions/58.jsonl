@@ -1,5 +1,1 @@
-{"@id":"EndDoc","symbol_ids":["EndDoc"]}
-{"@id":"Feature_Servicing_LockHandleCache_TVS__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_LockHandleCache_TVS__private_IsEnabledFallback"]}
-{"@id":"__imp_load_GdiDeleteLocalDC","symbol_ids":["__imp_load_GdiDeleteLocalDC"]}
-{"@id":"__imp_load_GdiQueryTable","symbol_ids":["__imp_load_GdiQueryTable"]}
-{"@id":"__imp_load_GetMetaFileA","symbol_ids":["__imp_load_GetMetaFileA"]}
+{"@id":"EndDoc","symbol_ids":["EndDoc","EndDoc_Forwarder"]}

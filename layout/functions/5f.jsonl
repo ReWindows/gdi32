@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10576,"/size":752,"@id":"CreateRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34304,"/size":16,"@id":"DDCCIGetTimingReport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46336,"/size":12,"@id":"DescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47456,"/size":12,"@id":"ExtFloodFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44268,"/size":20,"@id":"__imp_load_CreateICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37516,"/size":20,"@id":"__imp_load_GetWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38572,"/size":18,"@id":"__imp_load_LPtoDP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60832,"/size":288,"@id":"CreateRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13448,"/size":84,"@id":"IsCreateRoundRectRgnPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9350,"/size":18,"@id":"__imp_load_GetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8576,"/size":18,"@id":"__imp_load_LPtoDP"}

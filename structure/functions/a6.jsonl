@@ -1,7 +1,1 @@
-{"@id":"DdEntry7","symbol_ids":["DdEntry7","NtGdiDdAddAttachedSurface"]}
-{"@id":"GdiIsPlayMetafileDC","symbol_ids":["GdiIsPlayMetafileDC"]}
-{"@id":"GdiTrackHCreate","symbol_ids":["GdiTrackHCreate"]}
-{"@id":"GetBkMode","symbol_ids":["GetBkMode"]}
-{"@id":"GetBoundsRect","symbol_ids":["GetBoundsRect"]}
-{"@id":"__imp_load_EngDeletePalette","symbol_ids":["__imp_load_EngDeletePalette"]}
-{"@id":"__imp_load_ResizePalette","symbol_ids":["__imp_load_ResizePalette"]}
+{"@id":"GetBkMode","symbol_ids":["GetBkMode","GetBkMode_Forwarder"]}

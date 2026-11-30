@@ -1,13 +1,4 @@
-{"/rva":32144,"/size":112,"/vaddr":6442483088,"@id":"CreatePolyPolygonRgnStub"}
-{"/rva":114507,"/size":0,"/vaddr":6442565451,"@id":"D3DKMTCreateSwapChain"}
-{"/rva":118050,"/size":0,"/vaddr":6442568994,"@id":"D3DKMTGetPresentQueueEvent"}
-{"/rva":50016,"/size":12,"/vaddr":6442500960,"@id":"GdiPlayJournal"}
-{"/rva":59776,"/size":0,"/vaddr":6442510720,"@id":"GetEnhMetaFileDescriptionA"}
-{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsCreatePenIndirectPresent"}
-{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsStartDocWImplPresent"}
-{"/rva":52992,"/size":12,"/vaddr":6442503936,"@id":"PtVisible"}
-{"/rva":163864,"/size":0,"/vaddr":6442614808,"@id":"__imp_FixBrushOrgEx"}
-{"/rva":163088,"/size":0,"/vaddr":6442614032,"@id":"__imp_GetGlyphOutlineWow"}
-{"/rva":164272,"/size":0,"/vaddr":6442615216,"@id":"__imp_StartDocA"}
-{"/rva":39340,"/size":20,"/vaddr":6442490284,"@id":"__imp_load_GetGlyphIndicesW"}
-{"/rva":53900,"/size":20,"/vaddr":6442504844,"@id":"__imp_load_SetVirtualResolution"}
+{"/rva":9524,"/size":0,"/vaddr":6442460468,"@id":"IsGetFontFileDataPresent"}
+{"/rva":120168,"/size":0,"/vaddr":6442571112,"@id":"__imp_StartDocA"}
+{"/rva":10548,"/size":18,"/vaddr":6442461492,"@id":"__imp_load_GetGlyphIndicesW"}
+{"/rva":97520,"/size":0,"/vaddr":6442548464,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLN"}

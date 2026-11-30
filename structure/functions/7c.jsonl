@@ -1,13 +1,5 @@
-{"@id":"#ordinal1015","symbol_ids":["#ordinal1015","DrvQueryPrivateDisplayChangeUniqueness"]}
-{"@id":"BeginGdiRendering","symbol_ids":["BeginGdiRendering","NtGdiBeginGdiRendering"]}
-{"@id":"DdEntry30","symbol_ids":["DdEntry30","NtGdiDdGetDC"]}
-{"@id":"DdEntry45","symbol_ids":["DdEntry45","NtGdiDdRenderMoComp"]}
-{"@id":"GetEnhMetaFilePaletteEntries","symbol_ids":["GetEnhMetaFilePaletteEntries"]}
-{"@id":"LpkpInitializeEditControl","symbol_ids":["LpkpInitializeEditControl"]}
-{"@id":"RemoveFontResourceA","symbol_ids":["RemoveFontResourceA","RemoveFontResourceAStub"]}
+{"@id":"BeginGdiRendering","symbol_ids":["BeginGdiRendering","BeginGdiRendering_Forwarder"]}
+{"@id":"GetEnhMetaFilePaletteEntries","symbol_ids":["GetEnhMetaFilePaletteEntries","GetEnhMetaFilePaletteEntries_Forwarder"]}
 {"@id":"__imp_load_CloseEnhMetaFile","symbol_ids":["__imp_load_CloseEnhMetaFile"]}
 {"@id":"__imp_load_GetDIBColorTable","symbol_ids":["__imp_load_GetDIBColorTable"]}
-{"@id":"__imp_load_NtGdiDdDeleteDirectDrawObject","symbol_ids":["__imp_load_NtGdiDdDeleteDirectDrawObject"]}
-{"@id":"__imp_load_PolyPatBlt","symbol_ids":["__imp_load_PolyPatBlt"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
-{"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}
