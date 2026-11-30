@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":292928,"/size":44,"@id":"#ordinal1003"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295708,"/size":172,"@id":"??0CFontTable@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624816,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624224,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339712,"/size":16,"@id":"D3DKMTSetQueuedLimit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340432,"/size":16,"@id":"DdEntry39"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514160,"/size":48,"@id":"GdiCleanCacheDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514128,"/size":48,"@id":"GdiCleanCacheDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272096,"/size":192,"@id":"GetObjectType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343312,"/size":16,"@id":"NtGdiSelectClipPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345904,"/size":16,"@id":"NtUserGetPhysicalDeviceRect"}

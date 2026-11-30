@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":339536,"/size":16,"@id":"D3DKMTReleaseSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339952,"/size":16,"@id":"D3DKMTUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341520,"/size":16,"@id":"EngPlgBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534656,"/size":32,"@id":"GdiConsoleTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534624,"/size":32,"@id":"GdiConsoleTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472720,"/size":244,"@id":"GdiEntry9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608096,"/size":620,"@id":"InternalCreateLocalMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333296,"/size":16,"@id":"NtUserFillWindow"}

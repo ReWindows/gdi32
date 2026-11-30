@@ -1,14 +1,14 @@
 {"/rva":452040,"/size":164,"/vaddr":6442902984,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
 {"/rva":242992,"/size":0,"/vaddr":6442693936,"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z"}
 {"/rva":61252,"/size":40,"/vaddr":6442512196,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":814328,"/size":168,"/vaddr":6443265272,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
+{"/rva":813800,"/size":168,"/vaddr":6443264744,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
 {"/rva":63000,"/size":0,"/vaddr":6442513944,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
 {"/rva":337968,"/size":0,"/vaddr":6442788912,"@id":"D3DKMTConfigureSharedResource"}
 {"/rva":338592,"/size":0,"/vaddr":6442789536,"@id":"D3DKMTGetProcessSchedulingPriorityClass"}
 {"/rva":338800,"/size":0,"/vaddr":6442789744,"@id":"D3DKMTMarkDeviceAsError"}
 {"/rva":284416,"/size":216,"/vaddr":6442735360,"@id":"D3DKMTOpenResource"}
 {"/rva":468864,"/size":32,"/vaddr":6442919808,"@id":"DdUnlock"}
-{"/rva":559312,"/size":112,"/vaddr":6443010256,"@id":"EngComputeGlyphSet"}
+{"/rva":559280,"/size":112,"/vaddr":6443010224,"@id":"EngComputeGlyphSet"}
 {"/rva":341328,"/size":0,"/vaddr":6442792272,"@id":"EngCreatePalette"}
 {"/rva":470768,"/size":48,"/vaddr":6442921712,"@id":"GdiEntry15"}
 {"/rva":457232,"/size":496,"/vaddr":6442908176,"@id":"GetGlyphIndicesA"}
@@ -22,6 +22,6 @@
 {"/rva":342416,"/size":16,"/vaddr":6442793360,"@id":"ZwGdiGetOPMRandomNumber"}
 {"/rva":333456,"/size":16,"/vaddr":6442784400,"@id":"ZwUserGetScrollBarInfo"}
 {"/rva":347600,"/size":16,"/vaddr":6442798544,"@id":"ZwUserRegisterShellPTPListener"}
-{"/rva":832944,"/size":0,"/vaddr":6443283888,"@id":"__imp_RtlRaiseException"}
-{"/rva":832320,"/size":0,"/vaddr":6443283264,"@id":"__imp_TlsFree"}
+{"/rva":832928,"/size":0,"/vaddr":6443283872,"@id":"__imp_RtlRaiseException"}
+{"/rva":832384,"/size":0,"/vaddr":6443283328,"@id":"__imp_TlsFree"}
 {"/rva":1458696,"/size":0,"/vaddr":6443909640,"@id":"gpwcDBCSCharSet"}

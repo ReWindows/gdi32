@@ -1,14 +1,14 @@
 {"/rva":290640,"/size":0,"/vaddr":6442741584,"@id":"#ordinal1005"}
 {"/rva":293248,"/size":0,"/vaddr":6442744192,"@id":"#ordinal1009"}
-{"/rva":661488,"/size":48,"/vaddr":6443112432,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
-{"/rva":630032,"/size":60,"/vaddr":6443080976,"@id":"?IsBenignSpace@@YA_NG@Z"}
-{"/rva":527344,"/size":80,"/vaddr":6442978288,"@id":"CreateDIBPatternBrush"}
+{"/rva":660960,"/size":48,"/vaddr":6443111904,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
+{"/rva":629376,"/size":60,"/vaddr":6443080320,"@id":"?IsBenignSpace@@YA_NG@Z"}
+{"/rva":527312,"/size":80,"/vaddr":6442978256,"@id":"CreateDIBPatternBrush"}
 {"/rva":84880,"/size":48,"/vaddr":6442535824,"@id":"EnumFontFamiliesW"}
 {"/rva":456016,"/size":32,"/vaddr":6442906960,"@id":"GetCharWidthFloatW"}
 {"/rva":336592,"/size":0,"/vaddr":6442787536,"@id":"NtDCompositionSetVisualInputSink"}
 {"/rva":333328,"/size":0,"/vaddr":6442784272,"@id":"NtGdiComputeXformCoefficients"}
 {"/rva":338432,"/size":0,"/vaddr":6442789376,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
-{"/rva":639792,"/size":176,"/vaddr":6443090736,"@id":"ScriptGetGlyphABCWidth"}
+{"/rva":639264,"/size":176,"/vaddr":6443090208,"@id":"ScriptGetGlyphABCWidth"}
 {"/procedure_size":317,"/rva":172136,"/size":317,"/vaddr":6442623080,"@id":"ShapingGetBreakingProperties"}
 {"/rva":336176,"/size":16,"/vaddr":6442787120,"@id":"ZwDCompositionGetFrameStatistics"}
 {"/rva":336304,"/size":16,"/vaddr":6442787248,"@id":"ZwDCompositionReleaseResource"}
@@ -17,4 +17,4 @@
 {"/rva":344496,"/size":16,"/vaddr":6442795440,"@id":"ZwUserBlockInput"}
 {"/rva":344944,"/size":16,"/vaddr":6442795888,"@id":"ZwUserDisableThreadIme"}
 {"/rva":346416,"/size":16,"/vaddr":6442797360,"@id":"ZwUserGetWindowMinimizeRect"}
-{"/rva":1446304,"/size":0,"/vaddr":6443897248,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":1446160,"/size":0,"/vaddr":6443897104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}

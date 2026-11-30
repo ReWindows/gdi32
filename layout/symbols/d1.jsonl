@@ -1,11 +1,11 @@
-{"/rva":1273368,"/size":0,"/vaddr":6443724312,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
-{"/rva":26624,"/size":52,"/vaddr":6442477568,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
+{"/rva":1273256,"/size":0,"/vaddr":6443724200,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
+{"/rva":26012,"/size":52,"/vaddr":6442476956,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/rva":193232,"/size":320,"/vaddr":6442644176,"@id":"?GetScriptFeatureLookupLists@@YAJJAEAVotlResourceMgr@@PEAVotlScriptListTable@@PEAVotlFeatureListTable@@PEAVotlLookupListTable@@PEAPEBE@Z"}
-{"/rva":827592,"/size":924,"/vaddr":6443278536,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/rva":827064,"/size":924,"/vaddr":6443278008,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/rva":167248,"/size":52,"/vaddr":6442618192,"@id":"CheckUpdateNLSScriptSettings"}
 {"/rva":338704,"/size":0,"/vaddr":6442789648,"@id":"D3DKMTInvalidateActiveVidPn"}
 {"/rva":339408,"/size":0,"/vaddr":6442790352,"@id":"D3DKMTQueryStatistics"}
-{"/rva":519736,"/size":340,"/vaddr":6442970680,"@id":"MF16_DeleteObject"}
+{"/rva":519704,"/size":340,"/vaddr":6442970648,"@id":"MF16_DeleteObject"}
 {"/rva":339776,"/size":0,"/vaddr":6442790720,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
 {"/rva":342912,"/size":0,"/vaddr":6442793856,"@id":"NtGdiPATHOBJ_bEnum"}
 {"/rva":346000,"/size":0,"/vaddr":6442796944,"@id":"NtUserGetPointerDevices"}
@@ -17,8 +17,8 @@
 {"/rva":341424,"/size":16,"/vaddr":6442792368,"@id":"ZwGdiEngFillPath"}
 {"/rva":348784,"/size":16,"/vaddr":6442799728,"@id":"ZwUserUndelegateInput"}
 {"/rva":349088,"/size":16,"/vaddr":6442800032,"@id":"ZwUserWindowFromPhysicalPoint"}
-{"/rva":832160,"/size":0,"/vaddr":6443283104,"@id":"__imp_GetACP"}
-{"/rva":832600,"/size":0,"/vaddr":6443283544,"@id":"__imp_InitializeCriticalSection"}
-{"/rva":833048,"/size":0,"/vaddr":6443283992,"@id":"__imp_NtRegisterThreadTerminatePort"}
+{"/rva":832184,"/size":0,"/vaddr":6443283128,"@id":"__imp_GetACP"}
+{"/rva":832608,"/size":0,"/vaddr":6443283552,"@id":"__imp_InitializeCriticalSection"}
+{"/rva":833064,"/size":0,"/vaddr":6443284008,"@id":"__imp_NtRegisterThreadTerminatePort"}
 {"/rva":1457000,"/size":0,"/vaddr":6443907944,"@id":"gufiLocalType1Rasterizer"}
 {"/procedure_size":211,"/rva":59272,"/size":211,"/vaddr":6442510216,"@id":"vFreeMDC"}

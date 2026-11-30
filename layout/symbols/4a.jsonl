@@ -1,12 +1,12 @@
-{"/rva":818508,"/size":152,"/vaddr":6443269452,"@id":"??0otlContextCoverageSubTable@@QEAA@PEBE0@Z"}
-{"/rva":1341048,"/size":0,"/vaddr":6443791992,"@id":"??_C@_1BA@DMMGCODP@?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AA?$AA@"}
+{"/rva":817980,"/size":152,"/vaddr":6443268924,"@id":"??0otlContextCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/rva":1340936,"/size":0,"/vaddr":6443791880,"@id":"??_C@_1BA@DMMGCODP@?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AA?$AA@"}
 {"/rva":39408,"/size":144,"/vaddr":6442490352,"@id":"?DeleteGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/rva":818200,"/size":60,"/vaddr":6443269144,"@id":"?ligGlyphTable@otlLigCaretListTable@@QEBA?AVotlLigGlyphTable@@GPEBE@Z"}
-{"/rva":726876,"/size":280,"/vaddr":6443177820,"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/rva":817672,"/size":60,"/vaddr":6443268616,"@id":"?ligGlyphTable@otlLigCaretListTable@@QEBA?AVotlLigGlyphTable@@GPEBE@Z"}
+{"/rva":726844,"/size":280,"/vaddr":6443177788,"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/procedure_size":129,"/rva":191520,"/size":129,"/vaddr":6442642464,"@id":"AppendElement"}
 {"/rva":338176,"/size":0,"/vaddr":6442789120,"@id":"D3DKMTDestroyAllocation"}
 {"/rva":341552,"/size":0,"/vaddr":6442792496,"@id":"EngStretchBltROP"}
-{"/rva":514320,"/size":80,"/vaddr":6442965264,"@id":"GdiIsMetaPrintDC"}
+{"/rva":514288,"/size":80,"/vaddr":6442965232,"@id":"GdiIsMetaPrintDC"}
 {"/rva":455744,"/size":32,"/vaddr":6442906688,"@id":"GetCharABCWidthsFloatA"}
 {"/rva":111040,"/size":224,"/vaddr":6442561984,"@id":"SetStretchBltMode"}
 {"/rva":342064,"/size":16,"/vaddr":6442793008,"@id":"ZwGdiGetDeviceCaps"}
@@ -16,5 +16,5 @@
 {"/rva":345088,"/size":16,"/vaddr":6442796032,"@id":"ZwUserDrawCaption"}
 {"/rva":335520,"/size":16,"/vaddr":6442786464,"@id":"ZwUserEnumDisplaySettings"}
 {"/rva":332560,"/size":16,"/vaddr":6442783504,"@id":"ZwUserMapVirtualKeyEx"}
-{"/rva":1446424,"/size":0,"/vaddr":6443897368,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
+{"/rva":1446280,"/size":0,"/vaddr":6443897224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
 {"/rva":831960,"/size":0,"/vaddr":6443282904,"@id":"__imp_LocalAlloc"}

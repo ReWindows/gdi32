@@ -1,9 +1,9 @@
-{"/rva":793876,"/size":220,"/vaddr":6443244820,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@UotlGlyphInfo@@@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":793844,"/size":220,"/vaddr":6443244788,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@UotlGlyphInfo@@@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUotlGlyphInfo@@GGGG@Z"}
 {"/rva":102564,"/size":92,"/vaddr":6442553508,"@id":"?Allocate@CUspShapingCacheWriterBuffer@@QEAAJJ@Z"}
-{"/rva":676608,"/size":28944,"/vaddr":6443127552,"@id":"?ArabicShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":676080,"/size":28944,"/vaddr":6443127024,"@id":"?ArabicShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":191340,"/size":0,"/vaddr":6442642284,"@id":"?CheckLookupFlags@@YA_NGGGAEBVotlGDefHeader@@PEBEVotlClassDef@@2@Z"}
-{"/rva":743232,"/size":64,"/vaddr":6443194176,"@id":"?DefaultAlloc@@YAJ_KPEAPEAX@Z"}
-{"/rva":747040,"/size":736,"/vaddr":6443197984,"@id":"?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
+{"/rva":743200,"/size":64,"/vaddr":6443194144,"@id":"?DefaultAlloc@@YAJ_KPEAPEAX@Z"}
+{"/rva":747008,"/size":736,"/vaddr":6443197952,"@id":"?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
 {"/rva":1469128,"/size":0,"/vaddr":6443920072,"@id":"?gbLpkPresent@@3HA"}
 {"/rva":186532,"/size":12,"/vaddr":6442637476,"@id":"?isValidTable@@YA_NPEBE_K0@Z"}
 {"/rva":337856,"/size":0,"/vaddr":6442788800,"@id":"D3DKMTCheckMonitorPowerState"}
@@ -13,4 +13,4 @@
 {"/procedure_size":111,"/rva":286796,"/size":111,"/vaddr":6442737740,"@id":"StringCchPrintfA"}
 {"/procedure_size":801,"/rva":19120,"/size":801,"/vaddr":6442470064,"@id":"UniversalEngineShaper::PerformClusterShaping"}
 {"/rva":334640,"/size":16,"/vaddr":6442785584,"@id":"ZwUserDestroyMenu"}
-{"/rva":832344,"/size":0,"/vaddr":6443283288,"@id":"__imp_GetCurrentProcess"}
+{"/rva":832376,"/size":0,"/vaddr":6443283320,"@id":"__imp_GetCurrentProcess"}

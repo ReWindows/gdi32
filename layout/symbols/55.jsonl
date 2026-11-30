@@ -1,11 +1,11 @@
-{"/rva":630480,"/size":864,"/vaddr":6443081424,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/rva":629824,"/size":864,"/vaddr":6443080768,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
 {"/rva":450992,"/size":24,"/vaddr":6442901936,"@id":"??1COtlsClient@@QEAA@XZ"}
 {"/rva":59176,"/size":96,"/vaddr":6442510120,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/rva":1454120,"/size":0,"/vaddr":6443905064,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
-{"/rva":821820,"/size":368,"/vaddr":6443272764,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
+{"/rva":821292,"/size":368,"/vaddr":6443272236,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
 {"/rva":340064,"/size":0,"/vaddr":6442791008,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
-{"/rva":349328,"/size":16,"/vaddr":6442800272,"@id":"EditAdjustCaret"}
-{"/rva":569152,"/size":7296,"/vaddr":6443020096,"@id":"GdiPrinterThunk_Unpatched"}
+{"/rva":349312,"/size":16,"/vaddr":6442800256,"@id":"EditAdjustCaret"}
+{"/rva":569120,"/size":7296,"/vaddr":6443020064,"@id":"GdiPrinterThunk_Unpatched"}
 {"/rva":336656,"/size":0,"/vaddr":6442787600,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}
 {"/rva":333088,"/size":0,"/vaddr":6442784032,"@id":"NtGdiAlphaBlend"}
 {"/rva":339824,"/size":0,"/vaddr":6442790768,"@id":"NtGdiDdDDIShareObjects"}
@@ -13,7 +13,7 @@
 {"/rva":346240,"/size":0,"/vaddr":6442797184,"@id":"NtUserGetRegisteredRawInputDevices"}
 {"/procedure_size":191,"/rva":293328,"/size":191,"/vaddr":6442744272,"@id":"NumLoadTbl"}
 {"/rva":140464,"/size":192,"/vaddr":6442591408,"@id":"ScriptApplyDigitSubstitution"}
-{"/procedure_size":330,"/rva":25452,"/size":330,"/vaddr":6442476396,"@id":"ShapingLibraryInternal::UniversalCluster::ReorderCharsBackward"}
+{"/procedure_size":330,"/rva":24840,"/size":330,"/vaddr":6442475784,"@id":"ShapingLibraryInternal::UniversalCluster::ReorderCharsBackward"}
 {"/rva":335968,"/size":16,"/vaddr":6442786912,"@id":"ZwDCompositionCurrentBatchId"}
 {"/rva":338400,"/size":16,"/vaddr":6442789344,"@id":"ZwGdiDdDDIFlipOverlay"}
 {"/rva":334240,"/size":16,"/vaddr":6442785184,"@id":"ZwGdiGetNearestPaletteIndex"}

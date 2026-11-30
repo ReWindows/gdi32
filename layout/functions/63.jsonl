@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":294832,"/size":556,"@id":"?ArabicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32232,"/size":491,"@id":"?ConsumeConsonant@ShapingLibraryInternal@@YA?AW4ConsonantState@1@AEAUSylAttributes@1@GGGW421@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452320,"/size":144,"@id":"?Detach@otlCacheManager@@QEAAXAEAVotlResourceMgr@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200340,"/size":343,"@id":"?detach@otlResourceMgr@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200252,"/size":343,"@id":"?detach@otlResourceMgr@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468896,"/size":32,"@id":"DdUnlockD3D"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457728,"/size":16,"@id":"GetGlyphIndicesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605100,"/size":180,"@id":"MF_SetLinkedUFIs"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":335424,"/size":16,"@id":"NtUserModifyUserStartupInfoFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478928,"/size":16,"@id":"SetFontEnumeration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83184,"/size":440,"@id":"TranslateCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722816,"/size":233,"@id":"ag_action_4_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722784,"/size":233,"@id":"ag_action_4_er_proc"}

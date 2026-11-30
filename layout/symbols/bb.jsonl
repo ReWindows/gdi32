@@ -1,4 +1,4 @@
-{"/rva":1341952,"/size":0,"/vaddr":6443792896,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent?$AA@"}
+{"/rva":1341840,"/size":0,"/vaddr":6443792784,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent?$AA@"}
 {"/rva":299552,"/size":0,"/vaddr":6442750496,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":253936,"/size":0,"/vaddr":6442704880,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
 {"/rva":850512,"/size":0,"/vaddr":6443301456,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
@@ -6,10 +6,10 @@
 {"/rva":579656,"/size":164,"/vaddr":6443030600,"@id":"AllocEMFSpoolData"}
 {"/rva":468544,"/size":64,"/vaddr":6442919488,"@id":"DdQueryMoCompStatus"}
 {"/rva":469264,"/size":32,"/vaddr":6442920208,"@id":"DvpDestroyVideoPort"}
-{"/rva":546240,"/size":124,"/vaddr":6442997184,"@id":"GdiResetDCEMF"}
+{"/rva":546208,"/size":124,"/vaddr":6442997152,"@id":"GdiResetDCEMF"}
 {"/rva":285040,"/size":96,"/vaddr":6442735984,"@id":"GetBkColor"}
 {"/rva":338224,"/size":0,"/vaddr":6442789168,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
 {"/rva":336656,"/size":16,"/vaddr":6442787600,"@id":"ZwDCompositionTelemetryAnimationScenarioBegin"}
 {"/rva":332432,"/size":16,"/vaddr":6442783376,"@id":"ZwGdiExtGetObjectW"}
 {"/rva":335120,"/size":16,"/vaddr":6442786064,"@id":"ZwGdiSetBoundsRect"}
-{"/procedure_size":129,"/rva":724792,"/size":129,"/vaddr":6443175736,"@id":"ag_prot"}
+{"/procedure_size":129,"/rva":724760,"/size":129,"/vaddr":6443175704,"@id":"ag_prot"}

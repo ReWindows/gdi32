@@ -7,7 +7,7 @@
 {"/rva":339536,"/size":0,"/vaddr":6442790480,"@id":"D3DKMTReleaseSwapChain"}
 {"/rva":339952,"/size":0,"/vaddr":6442790896,"@id":"D3DKMTUnlock"}
 {"/rva":341520,"/size":0,"/vaddr":6442792464,"@id":"EngPlgBlt"}
-{"/rva":534656,"/size":32,"/vaddr":6442985600,"@id":"GdiConsoleTextOut"}
+{"/rva":534624,"/size":32,"/vaddr":6442985568,"@id":"GdiConsoleTextOut"}
 {"/rva":472720,"/size":244,"/vaddr":6442923664,"@id":"GdiEntry9"}
 {"/rva":608096,"/size":620,"/vaddr":6443059040,"@id":"InternalCreateLocalMetaFile"}
 {"/rva":333296,"/size":0,"/vaddr":6442784240,"@id":"NtUserFillWindow"}
@@ -19,4 +19,4 @@
 {"/rva":340656,"/size":16,"/vaddr":6442791600,"@id":"ZwGdiDdUpdateOverlay"}
 {"/rva":341712,"/size":16,"/vaddr":6442792656,"@id":"ZwGdiFONTOBJ_cGetAllGlyphHandles"}
 {"/rva":334672,"/size":16,"/vaddr":6442785616,"@id":"ZwUserConsoleControl"}
-{"/rva":832888,"/size":0,"/vaddr":6443283832,"@id":"__imp_LdrAccessResource"}
+{"/rva":832880,"/size":0,"/vaddr":6443283824,"@id":"__imp_LdrAccessResource"}

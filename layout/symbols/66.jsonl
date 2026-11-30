@@ -1,9 +1,9 @@
 {"/rva":577408,"/size":0,"/vaddr":6443028352,"@id":"#ordinal1001"}
-{"/rva":1341664,"/size":0,"/vaddr":6443792608,"@id":"??_C@_0BC@GFMMJIBD@wglSetPixelFormat?$AA@"}
+{"/rva":1341552,"/size":0,"/vaddr":6443792496,"@id":"??_C@_0BC@GFMMJIBD@wglSetPixelFormat?$AA@"}
 {"/rva":295396,"/size":0,"/vaddr":6442746340,"@id":"?GetFontKashidaInfo@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGJPEAJ@Z"}
 {"/rva":104456,"/size":0,"/vaddr":6442555400,"@id":"?GetGlyphABCWidth@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GPEAU_ABC@@@Z"}
 {"/rva":27424,"/size":0,"/vaddr":6442478368,"@id":"?IndicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/rva":630092,"/size":108,"/vaddr":6443081036,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
+{"/rva":629436,"/size":108,"/vaddr":6443080380,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
 {"/rva":287988,"/size":0,"/vaddr":6442738932,"@id":"?ResolveFallbackFont@@YAXPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":318528,"/size":0,"/vaddr":6442769472,"@id":"?bCheckRecord@MRSMALLTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":609436,"/size":68,"/vaddr":6443060380,"@id":"?vNext@METALINK@@QEAAXXZ"}
@@ -25,8 +25,8 @@
 {"/rva":341120,"/size":16,"/vaddr":6442792064,"@id":"ZwGdiEndDoc"}
 {"/rva":332192,"/size":16,"/vaddr":6442783136,"@id":"ZwGdiGetAppClipBox"}
 {"/rva":347536,"/size":16,"/vaddr":6442798480,"@id":"ZwUserRegisterPointerInputTarget"}
-{"/rva":832144,"/size":0,"/vaddr":6443283088,"@id":"__imp_ConvertDefaultLocale"}
+{"/rva":832152,"/size":0,"/vaddr":6443283096,"@id":"__imp_ConvertDefaultLocale"}
 {"/rva":831872,"/size":0,"/vaddr":6443282816,"@id":"__imp_ReadFile"}
-{"/rva":553672,"/size":768,"/vaddr":6443004616,"@id":"bDoFontSubset"}
+{"/rva":553640,"/size":768,"/vaddr":6443004584,"@id":"bDoFontSubset"}
 {"/rva":46556,"/size":100,"/vaddr":6442497500,"@id":"bValidExtent"}
 {"/rva":1455016,"/size":0,"/vaddr":6443905960,"@id":"fpEndDocPrinter"}

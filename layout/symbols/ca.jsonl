@@ -1,17 +1,17 @@
 {"/rva":326672,"/size":0,"/vaddr":6442777616,"@id":"#ordinal1014"}
 {"/rva":191688,"/size":0,"/vaddr":6442642632,"@id":"??0otlChainClassRuleSetTable@@QEAA@PEBE0@Z"}
-{"/rva":1273412,"/size":0,"/vaddr":6443724356,"@id":"??_C@_06IAEPOIJG@Tahoma?$AA@"}
+{"/rva":1273300,"/size":0,"/vaddr":6443724244,"@id":"??_C@_06IAEPOIJG@Tahoma?$AA@"}
 {"/rva":874472,"/size":0,"/vaddr":6443325416,"@id":"??_C@_0BB@HGAIHODG@StartDocPrinterW?$AA@"}
-{"/rva":1273552,"/size":0,"/vaddr":6443724496,"@id":"??_C@_0O@JHKBEODC@Leelawadee?5UI?$AA@"}
-{"/rva":818896,"/size":776,"/vaddr":6443269840,"@id":"?ApplyFeatureToSingleGlyph@@YAJJAEAVotlResourceMgr@@JJJJAEBUotlMetrics@@PEAGPEAJPEAUotlPlacement@@@Z"}
+{"/rva":1273440,"/size":0,"/vaddr":6443724384,"@id":"??_C@_0O@JHKBEODC@Leelawadee?5UI?$AA@"}
+{"/rva":818368,"/size":776,"/vaddr":6443269312,"@id":"?ApplyFeatureToSingleGlyph@@YAJJAEAVotlResourceMgr@@JJJJAEBUotlMetrics@@PEAGPEAJPEAUotlPlacement@@@Z"}
 {"/rva":64304,"/size":0,"/vaddr":6442515248,"@id":"?GetCharClassification@@YAJPEAVIShapingClient@@AEAVCShapingString@@PEAUSHAPING_CHAR_FLAGS@@@Z"}
-{"/rva":876240,"/size":0,"/vaddr":6443327184,"@id":"?ScriptDoubleTags@@3QBUDoubleTag@@B"}
+{"/rva":876128,"/size":0,"/vaddr":6443327072,"@id":"?ScriptDoubleTags@@3QBUDoubleTag@@B"}
 {"/rva":55888,"/size":0,"/vaddr":6442506832,"@id":"?bCheckRecord@MRDDDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":617472,"/size":96,"/vaddr":6443068416,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":616880,"/size":96,"/vaddr":6443067824,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":588132,"/size":112,"/vaddr":6443039076,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
 {"/procedure_size":59,"/rva":102720,"/size":59,"/vaddr":6442553664,"@id":"CUspShapingCacheWriterBuffer::`scalar deleting destructor'"}
 {"/rva":333680,"/size":0,"/vaddr":6442784624,"@id":"DdEntry21"}
-{"/rva":514208,"/size":16,"/vaddr":6442965152,"@id":"GdiGetLocalFont"}
+{"/rva":514176,"/size":16,"/vaddr":6442965120,"@id":"GdiGetLocalFont"}
 {"/rva":335952,"/size":0,"/vaddr":6442786896,"@id":"NtDCompositionCreateResource"}
 {"/rva":340752,"/size":0,"/vaddr":6442791696,"@id":"NtGdiDoBanding"}
 {"/rva":342688,"/size":0,"/vaddr":6442793632,"@id":"NtGdiHLSurfSetInformation"}

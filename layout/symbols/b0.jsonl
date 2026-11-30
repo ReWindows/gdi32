@@ -1,9 +1,9 @@
 {"/rva":12536,"/size":0,"/vaddr":6442463480,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@UotlGlyphInfo@@@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUotlGlyphInfo@@GGGG@Z"}
-{"/rva":1273288,"/size":0,"/vaddr":6443724232,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota?$AA@"}
-{"/rva":754272,"/size":180,"/vaddr":6443205216,"@id":"?FillReallocatedShapeBfrs@ShapingLibraryInternal@@YAGGGPEAK0PEAUtag_OtlShapeInfo@1@@Z"}
+{"/rva":1273176,"/size":0,"/vaddr":6443724120,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota?$AA@"}
+{"/rva":754240,"/size":180,"/vaddr":6443205184,"@id":"?FillReallocatedShapeBfrs@ShapingLibraryInternal@@YAGGGPEAK0PEAUtag_OtlShapeInfo@1@@Z"}
 {"/rva":32124,"/size":108,"/vaddr":6442483068,"@id":"?FinalizeOffsets@ShapingLibraryInternal@@YAXAEAUSylAttributes@1@AEAW4ConsonantState@1@G@Z"}
 {"/rva":81200,"/size":0,"/vaddr":6442532144,"@id":"?KhmerEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":615520,"/size":112,"/vaddr":6443066464,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":614928,"/size":112,"/vaddr":6443065872,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":338384,"/size":0,"/vaddr":6442789328,"@id":"D3DKMTEvict"}
 {"/rva":468240,"/size":48,"/vaddr":6442919184,"@id":"DdGetInternalMoCompInfo"}
 {"/procedure_size":230,"/rva":173780,"/size":230,"/vaddr":6442624724,"@id":"GDIPlace"}
@@ -19,6 +19,6 @@
 {"/rva":347520,"/size":16,"/vaddr":6442798464,"@id":"ZwUserRegisterPointerDeviceNotifications"}
 {"/rva":333792,"/size":16,"/vaddr":6442784736,"@id":"ZwUserSetProcessWindowStation"}
 {"/rva":349120,"/size":16,"/vaddr":6442800064,"@id":"ZwVisualCaptureBits"}
-{"/rva":832152,"/size":0,"/vaddr":6443283096,"@id":"__imp_GetOEMCP"}
-{"/rva":1377888,"/size":0,"/vaddr":6443828832,"@id":"__xmm@80000000800000008000000080000000"}
+{"/rva":832192,"/size":0,"/vaddr":6443283136,"@id":"__imp_GetOEMCP"}
+{"/rva":1377776,"/size":0,"/vaddr":6443828720,"@id":"__xmm@80000000800000008000000080000000"}
 {"/rva":1455192,"/size":0,"/vaddr":6443906136,"@id":"gbDisableMetaFiles"}

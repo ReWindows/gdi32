@@ -1,4 +1,4 @@
-{"/rva":1341040,"/size":0,"/vaddr":6443791984,"@id":"??_7MyanmarEngineShaper@@6B@"}
+{"/rva":1340928,"/size":0,"/vaddr":6443791872,"@id":"??_7MyanmarEngineShaper@@6B@"}
 {"/rva":131852,"/size":0,"/vaddr":6442582796,"@id":"?bValidSize@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"}
 {"/rva":338912,"/size":0,"/vaddr":6442789856,"@id":"D3DKMTNetDispStopSessions"}
 {"/rva":456144,"/size":800,"/vaddr":6442907088,"@id":"GetCharacterPlacementA"}
@@ -11,6 +11,6 @@
 {"/rva":346016,"/size":16,"/vaddr":6442796960,"@id":"ZwUserGetPointerFrameArrivalTimes"}
 {"/rva":346656,"/size":16,"/vaddr":6442797600,"@id":"ZwUserInitializePointerDeviceInjection"}
 {"/rva":330708,"/size":36,"/vaddr":6442781652,"@id":"__GSHandlerCheck"}
-{"/rva":832928,"/size":0,"/vaddr":6443283872,"@id":"__imp_NtOpenThreadToken"}
-{"/rva":832952,"/size":0,"/vaddr":6443283896,"@id":"__imp_RtlQueryActivationContextApplicationSettings"}
-{"/rva":832536,"/size":0,"/vaddr":6443283480,"@id":"__imp_lstrlenW"}
+{"/rva":832888,"/size":0,"/vaddr":6443283832,"@id":"__imp_NtOpenThreadToken"}
+{"/rva":832920,"/size":0,"/vaddr":6443283864,"@id":"__imp_RtlQueryActivationContextApplicationSettings"}
+{"/rva":832552,"/size":0,"/vaddr":6443283496,"@id":"__imp_lstrlenW"}

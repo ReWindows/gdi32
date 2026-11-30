@@ -1,9 +1,9 @@
-{"/rva":1264416,"/size":0,"/vaddr":6443715360,"@id":"??_C@_1CA@GBLGBIH@?$AAV?$AA3?$AAP?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr?$AAD?$AAr?$AAi?$AAv?$AAe?$AAr?$AA?$AA@"}
-{"/rva":1345992,"/size":0,"/vaddr":6443796936,"@id":"??_C@_1O@GHPCCMAA@?$AAF?$AAO?$AAN?$AAT?$AA?$CF?$AAd?$AA?$AA@"}
-{"/rva":26496,"/size":28,"/vaddr":6442477440,"@id":"?RecordAppendVPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
-{"/rva":349344,"/size":0,"/vaddr":6442800288,"@id":"?ReleaseCache@COtlsClient@@UEAAJKPEBXJ@Z"}
+{"/rva":1264304,"/size":0,"/vaddr":6443715248,"@id":"??_C@_1CA@GBLGBIH@?$AAV?$AA3?$AAP?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr?$AAD?$AAr?$AAi?$AAv?$AAe?$AAr?$AA?$AA@"}
+{"/rva":1346168,"/size":0,"/vaddr":6443797112,"@id":"??_C@_1O@GHPCCMAA@?$AAF?$AAO?$AAN?$AAT?$AA?$CF?$AAd?$AA?$AA@"}
+{"/rva":25884,"/size":28,"/vaddr":6442476828,"@id":"?RecordAppendVPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
+{"/rva":349328,"/size":0,"/vaddr":6442800272,"@id":"?ReleaseCache@COtlsClient@@UEAAJKPEBXJ@Z"}
 {"/rva":70140,"/size":0,"/vaddr":6442521084,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
-{"/rva":616448,"/size":112,"/vaddr":6443067392,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":615856,"/size":112,"/vaddr":6443066800,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":56296,"/size":432,"/vaddr":6442507240,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
 {"/rva":609328,"/size":108,"/vaddr":6443060272,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
 {"/procedure_size":504,"/rva":222000,"/size":504,"/vaddr":6442672944,"@id":"COtlsClient::GetOtlTable"}
@@ -17,7 +17,7 @@
 {"/rva":334880,"/size":0,"/vaddr":6442785824,"@id":"NtUserAttachThreadInput"}
 {"/rva":331760,"/size":0,"/vaddr":6442782704,"@id":"NtUserVkKeyScanEx"}
 {"/rva":335536,"/size":16,"/vaddr":6442786480,"@id":"ZwUserPaintDesktop"}
-{"/rva":1446724,"/size":0,"/vaddr":6443897668,"@id":"__IMPORT_DESCRIPTOR_USER32"}
+{"/rva":1446580,"/size":0,"/vaddr":6443897524,"@id":"__IMPORT_DESCRIPTOR_USER32"}
 {"/rva":80192,"/size":364,"/vaddr":6442531136,"@id":"bGetCharWidthW"}
 {"/rva":1458232,"/size":0,"/vaddr":6443909176,"@id":"fpGetColorDirectoryW"}
 {"/rva":1455212,"/size":0,"/vaddr":6443906156,"@id":"g_iUseFontLinking"}

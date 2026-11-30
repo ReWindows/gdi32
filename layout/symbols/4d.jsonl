@@ -1,4 +1,4 @@
-{"/rva":1273488,"/size":0,"/vaddr":6443724432,"@id":"??_C@_0O@KBHKHBJH@Malgun?5Gothic?$AA@"}
+{"/rva":1273376,"/size":0,"/vaddr":6443724320,"@id":"??_C@_0O@KBHKHBJH@Malgun?5Gothic?$AA@"}
 {"/rva":291072,"/size":0,"/vaddr":6442742016,"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/rva":271952,"/size":144,"/vaddr":6442722896,"@id":"CreateCompatibleDC"}
 {"/rva":338016,"/size":0,"/vaddr":6442788960,"@id":"D3DKMTCreateContextVirtual"}
@@ -17,6 +17,6 @@
 {"/rva":347344,"/size":16,"/vaddr":6442798288,"@id":"ZwUserQueryInformationThread"}
 {"/rva":348176,"/size":16,"/vaddr":6442799120,"@id":"ZwUserSetLayeredWindowAttributes"}
 {"/rva":331392,"/size":16,"/vaddr":6442782336,"@id":"ZwUserTranslateAccelerator"}
-{"/rva":1446664,"/size":0,"/vaddr":6443897608,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
-{"/rva":832736,"/size":0,"/vaddr":6443283680,"@id":"__imp_RtlCompareMemory"}
-{"/rva":832816,"/size":0,"/vaddr":6443283760,"@id":"__imp_RtlMultiByteToUnicodeN"}
+{"/rva":1446520,"/size":0,"/vaddr":6443897464,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
+{"/rva":832728,"/size":0,"/vaddr":6443283672,"@id":"__imp_RtlCompareMemory"}
+{"/rva":832808,"/size":0,"/vaddr":6443283752,"@id":"__imp_RtlMultiByteToUnicodeN"}

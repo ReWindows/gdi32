@@ -1,4 +1,4 @@
-{"/rva":1352672,"/size":0,"/vaddr":6443803616,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
+{"/rva":1352848,"/size":0,"/vaddr":6443803792,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
 {"/rva":469376,"/size":48,"/vaddr":6442920320,"@id":"DvpGetVideoPortConnectInfo"}
 {"/rva":325296,"/size":1296,"/vaddr":6442776240,"@id":"ExtEscape"}
 {"/rva":489888,"/size":212,"/vaddr":6442940832,"@id":"IcmCreateColorSpaceByName"}
@@ -13,4 +13,4 @@
 {"/rva":337760,"/size":16,"/vaddr":6442788704,"@id":"ZwGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":331632,"/size":16,"/vaddr":6442782576,"@id":"ZwGdiIntersectClipRect"}
 {"/rva":345856,"/size":16,"/vaddr":6442796800,"@id":"ZwUserGetMenuIndex"}
-{"/rva":831936,"/size":0,"/vaddr":6443282880,"@id":"__imp_HeapSize"}
+{"/rva":831920,"/size":0,"/vaddr":6443282864,"@id":"__imp_HeapSize"}

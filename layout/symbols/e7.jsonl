@@ -1,9 +1,9 @@
-{"/rva":663208,"/size":464,"/vaddr":6443114152,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/rva":662680,"/size":464,"/vaddr":6443113624,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
 {"/rva":107300,"/size":0,"/vaddr":6442558244,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/procedure_size":196,"/rva":238048,"/size":196,"/vaddr":6442688992,"@id":"CUspShapingClient::AllocMem"}
 {"/rva":339888,"/size":0,"/vaddr":6442790832,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
 {"/rva":469536,"/size":32,"/vaddr":6442920480,"@id":"DvpGetVideoPortLine"}
-{"/rva":527712,"/size":288,"/vaddr":6442978656,"@id":"EnumObjects"}
+{"/rva":527680,"/size":288,"/vaddr":6442978624,"@id":"EnumObjects"}
 {"/rva":159504,"/size":1200,"/vaddr":6442610448,"@id":"ExtTextOutW"}
 {"/rva":99616,"/size":76,"/vaddr":6442550560,"@id":"GetCurrentObject"}
 {"/rva":269456,"/size":448,"/vaddr":6442720400,"@id":"GetTextMetricsW"}
