@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":73824,"/size":80,"@id":"PlayMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32320,"/size":16,"@id":"CloseMetaFile#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":16,"@id":"GetObjectType#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19264,"/size":80,"@id":"PlayMetaFile"}

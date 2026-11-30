@@ -1,11 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29232,"/size":16,"@id":"D3DKMTGetRuntimeData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29280,"/size":16,"@id":"D3DKMTGetSharedResourceAdapterLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48304,"/size":16,"@id":"GetTextMetricsAImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52624,"/size":16,"@id":"NtGdiEudcLoadUnloadLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53776,"/size":16,"@id":"NtGdiGetColorSpaceforBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73728,"/size":96,"@id":"PlayEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31536,"/size":16,"@id":"SetPolyFillModeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24160,"/size":32,"@id":"__imp_load_GetCharWidthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50096,"/size":32,"@id":"__imp_load_NtGdiCreateBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53888,"/size":32,"@id":"__imp_load_NtGdiGetDCPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43952,"/size":32,"@id":"__imp_load_NtGdiGetSpoolMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19168,"/size":96,"@id":"PlayEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36272,"/size":16,"@id":"SetRectRgn#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30288,"/size":32,"@id":"__imp_load_GetCharWidthW"}

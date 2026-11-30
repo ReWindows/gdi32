@@ -1,5 +1,1 @@
-{"@id":"ClearBitmapAttributes","symbol_ids":["ClearBitmapAttributes"]}
-{"@id":"LineDDA","symbol_ids":["LineDDA"]}
-{"@id":"NtGdiFillRgn","symbol_ids":["NtGdiFillRgn"]}
-{"@id":"RemoveFontResourceW","symbol_ids":["RemoveFontResourceW"]}
-{"@id":"__imp_load_ArcTo","symbol_ids":["__imp_load_ArcTo"]}
+{"@id":"SetGraphicsMode#1","symbol_ids":["SetGraphicsMode"]}

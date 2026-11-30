@@ -1,9 +1,2 @@
-{"@id":"ConvertOpenAllocationInfoToV2","symbol_ids":["ConvertOpenAllocationInfoToV2"]}
-{"@id":"GdiConvertAndCheckDC","symbol_ids":["GdiConvertAndCheckDC"]}
-{"@id":"GdiReleaseDC","symbol_ids":["GdiReleaseDC"]}
-{"@id":"GetPath","symbol_ids":["GetPath"]}
-{"@id":"__imp_load_DescribePixelFormat","symbol_ids":["__imp_load_DescribePixelFormat"]}
-{"@id":"__imp_load_GdiLoadType1Fonts","symbol_ids":["__imp_load_GdiLoadType1Fonts"]}
+{"@id":"ExtCreateRegion#1","symbol_ids":["ExtCreateRegion"]}
 {"@id":"__imp_load_GetMetaFileBitsEx","symbol_ids":["__imp_load_GetMetaFileBitsEx"]}
-{"@id":"__imp_load_NtGdiEngStrokeAndFillPath","symbol_ids":["__imp_load_NtGdiEngStrokeAndFillPath"]}
-{"@id":"__imp_load_StartFormPage","symbol_ids":["__imp_load_StartFormPage"]}

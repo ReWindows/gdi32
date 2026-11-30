@@ -1,7 +1,2 @@
-{"@id":"D3DKMTShareObjects","symbol_ids":["D3DKMTShareObjects","NtGdiDdDDIShareObjects"]}
-{"@id":"GdiEntry14","symbol_ids":["GdiEntry14"]}
-{"@id":"NtGdiCreateDIBBrush","symbol_ids":["NtGdiCreateDIBBrush"]}
-{"@id":"NtGdiGetRealizationInfo","symbol_ids":["NtGdiGetRealizationInfo"]}
-{"@id":"__imp_load_GdiEntry1","symbol_ids":["__imp_load_GdiEntry1"]}
-{"@id":"__imp_load_NtGdiCancelDC","symbol_ids":["__imp_load_NtGdiCancelDC"]}
-{"@id":"__imp_load_NtGdiFONTOBJ_cGetGlyphs","symbol_ids":["__imp_load_NtGdiFONTOBJ_cGetGlyphs"]}
+{"@id":"DeleteObject#1","symbol_ids":["DeleteObject"]}
+{"@id":"IsAddFontMemResourceExPresent","symbol_ids":["IsAddFontMemResourceExPresent","IsCreateFontWPresent","IsEnumFontsWPresent","IsGetFontUnicodeRangesPresent","IsGetProcessSessionFontsPresent","IsGetTextAlignPresent","IsGetTextCharsetPresent","IsGetTextColorPresent","IsGetTextExtentExPointIPresent","IsGetTextExtentPoint32WPresent","IsGetTextExtentPointWPresent","IsRemoveFontMemResourceExPresent","IsSetTextCharacterExtraPresent"]}
