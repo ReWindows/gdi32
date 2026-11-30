@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":4544,"/size":80,"@id":"D3DKMTPinDirectFlipResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23088,"/size":64,"@id":"EndPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38016,"/size":12,"@id":"GdiAddGlsBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17408,"/size":96,"@id":"LPtoDP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28368,"/size":12,"@id":"SetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34629,"/size":27,"@id":"__imp_load_CreateDiscardableBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40460,"/size":20,"@id":"__imp_load_GdiReleaseLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40908,"/size":20,"@id":"__imp_load_GetBitmapAttributes"}

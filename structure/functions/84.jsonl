@@ -1,0 +1,6 @@
+{"@id":"CreateICA","symbol_ids":["CreateICA"]}
+{"@id":"GdiLoadType1Fonts","symbol_ids":["GdiLoadType1Fonts"]}
+{"@id":"__imp_load_GetMapMode","symbol_ids":["__imp_load_GetMapMode"]}
+{"@id":"__imp_load_GetTextFaceW","symbol_ids":["__imp_load_GetTextFaceW"]}
+{"@id":"__imp_load_NtGdiD3dContextCreate","symbol_ids":["__imp_load_NtGdiD3dContextCreate"]}
+{"@id":"__imp_load_NtGdiDdDeleteSurfaceObject","symbol_ids":["__imp_load_NtGdiDdDeleteSurfaceObject"]}

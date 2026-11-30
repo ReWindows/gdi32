@@ -1,0 +1,13 @@
+{"/rva":52576,"/size":64,"/vaddr":6442503520,"@id":"CreateBitmapIndirectStub"}
+{"/rva":27792,"/size":133,"/vaddr":6442478736,"@id":"GdiFlush"}
+{"/rva":55920,"/size":0,"/vaddr":6442506864,"@id":"GetROP2"}
+{"/rva":28708,"/size":0,"/vaddr":6442479652,"@id":"IsLPtoDPPresent"}
+{"/rva":24912,"/size":16,"/vaddr":6442475856,"@id":"NtGdiDdCreateFullscreenSprite"}
+{"/rva":160056,"/size":0,"/vaddr":6442611000,"@id":"__imp_DwmHLSurfGetDirtyRgn"}
+{"/rva":158160,"/size":0,"/vaddr":6442609104,"@id":"__imp_GdiEntry1"}
+{"/rva":155976,"/size":0,"/vaddr":6442606920,"@id":"__imp_Polyline"}
+{"/rva":33483,"/size":21,"/vaddr":6442484427,"@id":"__imp_load_D3DKMTUnregisterTrimNotification"}
+{"/rva":35308,"/size":20,"/vaddr":6442486252,"@id":"__imp_load_NtGdiDdCreateSurface"}
+{"/rva":29098,"/size":18,"/vaddr":6442480042,"@id":"__imp_load_SetDIBits"}
+{"/rva":67968,"/size":0,"/vaddr":6442518912,"@id":"__sz_ext_ms_win_gdi_dc_create_l1_1_0_dll"}
+{"/rva":160024,"/size":0,"/vaddr":6442610968,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLA"}

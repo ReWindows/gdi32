@@ -1,0 +1,9 @@
+{"/rva":33632,"/size":133,"/vaddr":6442484576,"@id":"AbortPath"}
+{"/rva":116972,"/size":0,"/vaddr":6442567916,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
+{"/rva":36384,"/size":0,"/vaddr":6442487328,"@id":"DdEntry46"}
+{"/rva":21088,"/size":0,"/vaddr":6442472032,"@id":"GetPixel"}
+{"/rva":133494,"/size":0,"/vaddr":6442584438,"@id":"UspAllocCache"}
+{"/rva":62272,"/size":0,"/vaddr":6442513216,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":156216,"/size":0,"/vaddr":6442607160,"@id":"__imp_LPtoDP"}
+{"/rva":63344,"/size":0,"/vaddr":6442514288,"@id":"__imp_NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/rva":32316,"/size":139,"/vaddr":6442483260,"@id":"__imp_load_StartDocA"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":37376,"/size":12,"@id":"EngMultiByteToUnicodeN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38400,"/size":12,"@id":"GdiConvertFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20608,"/size":96,"@id":"GetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56672,"/size":112,"@id":"GetTextExtentPointA"}

@@ -1,0 +1,16 @@
+{"/rva":24608,"/size":0,"/vaddr":6442475552,"@id":"BRUSHOBJ_hGetColorTransform"}
+{"/rva":19936,"/size":32,"/vaddr":6442470880,"@id":"DrvQueryAdapterPopulationUniqueness"}
+{"/rva":25040,"/size":0,"/vaddr":6442475984,"@id":"EngAlphaBlend"}
+{"/rva":145472,"/size":0,"/vaddr":6442596416,"@id":"HotPatchSpareGlobal14"}
+{"/rva":44364,"/size":0,"/vaddr":6442495308,"@id":"IsGetTextExtentPoint32APresent"}
+{"/rva":26000,"/size":0,"/vaddr":6442476944,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
+{"/rva":22608,"/size":96,"/vaddr":6442473552,"@id":"PolyBezierTo"}
+{"/rva":130926,"/size":0,"/vaddr":6442581870,"@id":"ScriptPlaceOpenType"}
+{"/rva":159592,"/size":0,"/vaddr":6442610536,"@id":"__imp_ExtEscapeImpl"}
+{"/rva":158008,"/size":0,"/vaddr":6442608952,"@id":"__imp_GdiConvertBitmapV5"}
+{"/rva":158248,"/size":0,"/vaddr":6442609192,"@id":"__imp_GdiEntry6"}
+{"/rva":157392,"/size":0,"/vaddr":6442608336,"@id":"__imp_NtGdiD3dContextDestroyAll"}
+{"/rva":63088,"/size":0,"/vaddr":6442514032,"@id":"__imp_NtGdiGetSuggestedOPMProtectedOutputArraySize"}
+{"/rva":37036,"/size":20,"/vaddr":6442487980,"@id":"__imp_load_EngAcquireSemaphore"}
+{"/rva":31986,"/size":18,"/vaddr":6442482930,"@id":"__imp_load_GetEnhMetaFileBits"}
+{"/rva":32076,"/size":20,"/vaddr":6442483020,"@id":"__imp_load_PathToRegion"}

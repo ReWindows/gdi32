@@ -1,0 +1,17 @@
+{"/rva":21856,"/size":80,"/vaddr":6442472800,"@id":"CreateHalftonePalette"}
+{"/rva":108698,"/size":0,"/vaddr":6442559642,"@id":"D3DKMTDestroyAllocation2"}
+{"/rva":36576,"/size":0,"/vaddr":6442487520,"@id":"DdEntry51"}
+{"/rva":36832,"/size":0,"/vaddr":6442487776,"@id":"DdEntry8"}
+{"/rva":32896,"/size":12,"/vaddr":6442483840,"@id":"DwmQueryCompositionId"}
+{"/rva":145560,"/size":0,"/vaddr":6442596504,"@id":"HotPatchSpareGlobal16"}
+{"/rva":44364,"/size":0,"/vaddr":6442495308,"@id":"IsCreateFontAPresent"}
+{"/rva":44364,"/size":0,"/vaddr":6442495308,"@id":"IsGetROP2Present"}
+{"/rva":35424,"/size":12,"/vaddr":6442486368,"@id":"NtGdiDdCreateSurfaceObject"}
+{"/rva":24976,"/size":16,"/vaddr":6442475920,"@id":"NtGdiDestroyOPMProtectedOutput"}
+{"/rva":62648,"/size":0,"/vaddr":6442513592,"@id":"__imp_AbortDocImpl"}
+{"/rva":62456,"/size":0,"/vaddr":6442513400,"@id":"__imp_ModerncoreGdiInit"}
+{"/rva":63232,"/size":0,"/vaddr":6442514176,"@id":"__imp_NtGdiXFORMOBJ_bApplyXform"}
+{"/rva":156632,"/size":0,"/vaddr":6442607576,"@id":"__imp_PolyBezier"}
+{"/rva":45432,"/size":18,"/vaddr":6442496376,"@id":"__imp_load_Ellipse"}
+{"/rva":42444,"/size":20,"/vaddr":6442493388,"@id":"__imp_load_GetTextExtentExPointWPri"}
+{"/rva":79632,"/size":0,"/vaddr":6442530576,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-1_NULL_THUNK_DATA_DLN"}

@@ -1,0 +1,10 @@
+{"/rva":41344,"/size":12,"/vaddr":6442492288,"@id":"GetCharacterPlacementA"}
+{"/rva":5952,"/size":432,"/vaddr":6442456896,"@id":"OffsetRgn"}
+{"/rva":43200,"/size":12,"/vaddr":6442494144,"@id":"RemoveFontResourceTracking"}
+{"/rva":45976,"/size":36,"/vaddr":6442496920,"@id":"__GSHandlerCheck"}
+{"/rva":158712,"/size":0,"/vaddr":6442609656,"@id":"__imp_GetCharABCWidthsI"}
+{"/rva":156528,"/size":0,"/vaddr":6442607472,"@id":"__imp_GetTextExtentPointW"}
+{"/rva":157592,"/size":0,"/vaddr":6442608536,"@id":"__imp_NtGdiDdUnattachSurface"}
+{"/rva":63600,"/size":0,"/vaddr":6442514544,"@id":"__imp_NtGdiEngCreateBitmap"}
+{"/rva":39500,"/size":20,"/vaddr":6442490444,"@id":"__imp_load_GdiGetBitmapBitsSize"}
+{"/rva":36684,"/size":20,"/vaddr":6442487628,"@id":"__imp_load_NtGdiDdUpdateOverlay"}

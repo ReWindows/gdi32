@@ -1,0 +1,4 @@
+{"/rva":110776,"/size":0,"/vaddr":6442561720,"@id":"D3DKMTGetDeviceState"}
+{"/rva":39680,"/size":12,"/vaddr":6442490624,"@id":"GdiGetLocalBrush"}
+{"/rva":29872,"/size":12,"/vaddr":6442480816,"@id":"GetFontFileData"}
+{"/rva":156808,"/size":0,"/vaddr":6442607752,"@id":"__imp_Arc"}

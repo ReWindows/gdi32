@@ -1,0 +1,12 @@
+{"/rva":24704,"/size":0,"/vaddr":6442475648,"@id":"CLIPOBJ_cEnumStart"}
+{"/rva":31024,"/size":133,"/vaddr":6442481968,"@id":"CreateEnhMetaFileW"}
+{"/rva":106739,"/size":0,"/vaddr":6442557683,"@id":"D3DKMTChangeVideoMemoryReservation"}
+{"/rva":110636,"/size":0,"/vaddr":6442561580,"@id":"D3DKMTGetContextSchedulingPriority"}
+{"/rva":35104,"/size":12,"/vaddr":6442486048,"@id":"NtGdiD3dContextCreate"}
+{"/rva":156800,"/size":0,"/vaddr":6442607744,"@id":"__imp_CreateBrushIndirect"}
+{"/rva":157576,"/size":0,"/vaddr":6442608520,"@id":"__imp_NtGdiDdCreateSurfaceEx"}
+{"/rva":62880,"/size":0,"/vaddr":6442513824,"@id":"__imp_NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/rva":156256,"/size":0,"/vaddr":6442607200,"@id":"__imp_PlgBlt"}
+{"/rva":36268,"/size":20,"/vaddr":6442487212,"@id":"__imp_load_NtGdiDdReenableDirectDrawObject"}
+{"/rva":38630,"/size":0,"/vaddr":6442489574,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_2_dll"}
+{"/rva":23536,"/size":112,"/vaddr":6442474480,"@id":"bDeleteLDC"}

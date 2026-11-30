@@ -1,0 +1,11 @@
+{"/rva":34656,"/size":12,"/vaddr":6442485600,"@id":"CreateDiscardableBitmap"}
+{"/rva":21536,"/size":64,"/vaddr":6442472480,"@id":"CreatePatternBrushStub"}
+{"/rva":34848,"/size":12,"/vaddr":6442485792,"@id":"CreateScalableFontResourceA"}
+{"/rva":36160,"/size":0,"/vaddr":6442487104,"@id":"DdEntry4"}
+{"/rva":36512,"/size":0,"/vaddr":6442487456,"@id":"DdEntry5"}
+{"/rva":37952,"/size":12,"/vaddr":6442488896,"@id":"FontIsLinked"}
+{"/rva":25776,"/size":0,"/vaddr":6442476720,"@id":"GetCertificateSizeByHandle"}
+{"/rva":26048,"/size":16,"/vaddr":6442476992,"@id":"PATHOBJ_vGetBounds"}
+{"/rva":75396,"/size":0,"/vaddr":6442526340,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_internal_desktop_l1_1_3_dll"}
+{"/rva":63264,"/size":0,"/vaddr":6442514208,"@id":"__imp_NtGdiXLATEOBJ_iXlate"}
+{"/rva":60908,"/size":20,"/vaddr":6442511852,"@id":"_tlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertProv"}

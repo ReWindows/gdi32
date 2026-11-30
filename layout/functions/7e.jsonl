@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":34336,"/size":12,"@id":"CopyMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49968,"/size":192,"@id":"D3DKMTNetDispStartMiracastDisplayDevice2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38528,"/size":12,"@id":"GdiConvertToDevmodeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42176,"/size":12,"@id":"GetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29026,"/size":18,"@id":"__imp_load_GetPixel"}

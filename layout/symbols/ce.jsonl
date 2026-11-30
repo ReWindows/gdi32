@@ -1,0 +1,13 @@
+{"/rva":19968,"/size":64,"/vaddr":6442470912,"@id":"CreateBrushIndirectStub"}
+{"/rva":53168,"/size":64,"/vaddr":6442504112,"@id":"CreatePenIndirectStub"}
+{"/rva":53456,"/size":0,"/vaddr":6442504400,"@id":"DPtoLP"}
+{"/rva":36992,"/size":12,"/vaddr":6442487936,"@id":"DwmCreatedBitmapRemotingOutput"}
+{"/rva":43296,"/size":12,"/vaddr":6442494240,"@id":"ScaleWindowExtEx"}
+{"/rva":62552,"/size":0,"/vaddr":6442513496,"@id":"__imp_DeleteEMFSpoolData"}
+{"/rva":159192,"/size":0,"/vaddr":6442610136,"@id":"__imp_QueryFontAssocStatus"}
+{"/rva":34188,"/size":20,"/vaddr":6442485132,"@id":"__imp_load_CombineTransform"}
+{"/rva":37388,"/size":20,"/vaddr":6442488332,"@id":"__imp_load_EngMultiByteToWideChar"}
+{"/rva":35660,"/size":20,"/vaddr":6442486604,"@id":"__imp_load_NtGdiDdFlip"}
+{"/rva":44300,"/size":20,"/vaddr":6442495244,"@id":"__imp_load_cGetTTFFromFOT"}
+{"/rva":62800,"/size":0,"/vaddr":6442513744,"@id":"__imp_memset"}
+{"/rva":155816,"/size":0,"/vaddr":6442606760,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLA"}

@@ -1,0 +1,8 @@
+{"@id":"#ordinal1006","symbol_ids":["#ordinal1006","DwmGetRedirectionStyle"]}
+{"@id":"CheckColorsInGamut","symbol_ids":["CheckColorsInGamut"]}
+{"@id":"GdiConvertRegion","symbol_ids":["GdiConvertRegion"]}
+{"@id":"GdiPlayEMF","symbol_ids":["GdiPlayEMF"]}
+{"@id":"GetCharWidth32A","symbol_ids":["GetCharWidth32A"]}
+{"@id":"__imp_load_CreateDCAImpl","symbol_ids":["__imp_load_CreateDCAImpl"]}
+{"@id":"__imp_load_EudcUnloadLinkW","symbol_ids":["__imp_load_EudcUnloadLinkW"]}
+{"@id":"__imp_load_NtGdiDdGetBltStatus","symbol_ids":["__imp_load_NtGdiDdGetBltStatus"]}

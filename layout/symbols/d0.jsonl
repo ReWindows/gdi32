@@ -1,0 +1,10 @@
+{"/rva":20160,"/size":48,"/vaddr":6442471104,"@id":"CreateRoundRectRgnStub"}
+{"/rva":117815,"/size":0,"/vaddr":6442568759,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
+{"/rva":39776,"/size":12,"/vaddr":6442490720,"@id":"GdiGetPageCount"}
+{"/rva":33552,"/size":16,"/vaddr":6442484496,"@id":"GetRandomRgn"}
+{"/rva":55984,"/size":80,"/vaddr":6442506928,"@id":"GetRasterizerCapsStub"}
+{"/rva":26272,"/size":12,"/vaddr":6442477216,"@id":"XLATEOBJ_iXlate"}
+{"/rva":158224,"/size":0,"/vaddr":6442609168,"@id":"__imp_GdiEntry3"}
+{"/rva":157560,"/size":0,"/vaddr":6442608504,"@id":"__imp_NtGdiDdSetGammaRamp"}
+{"/rva":28846,"/size":18,"/vaddr":6442479790,"@id":"__imp_load_StretchBlt"}
+{"/rva":62376,"/size":0,"/vaddr":6442513320,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

@@ -1,0 +1,16 @@
+{"/rva":68464,"/size":0,"/vaddr":6442519408,"@id":"??_C@_1DG@DOPJLEHL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":108924,"/size":0,"/vaddr":6442559868,"@id":"D3DKMTDestroyHwContext"}
+{"/rva":115072,"/size":0,"/vaddr":6442566016,"@id":"D3DKMTPresentMultiPlaneOverlay3"}
+{"/rva":118751,"/size":0,"/vaddr":6442569695,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
+{"/rva":26304,"/size":133,"/vaddr":6442477248,"@id":"EnumObjects"}
+{"/rva":14032,"/size":160,"/vaddr":6442464976,"@id":"ExtTextOutW"}
+{"/rva":18560,"/size":0,"/vaddr":6442469504,"@id":"GetCurrentObject"}
+{"/rva":15984,"/size":0,"/vaddr":6442466928,"@id":"GetTextMetricsW"}
+{"/rva":28624,"/size":0,"/vaddr":6442479568,"@id":"IsDPtoLPPresent"}
+{"/rva":25696,"/size":16,"/vaddr":6442476640,"@id":"NtGdiGetBitmapDpiScaleValue"}
+{"/rva":62576,"/size":0,"/vaddr":6442513520,"@id":"__imp_DocumentEventEx"}
+{"/rva":157616,"/size":0,"/vaddr":6442608560,"@id":"__imp_NtGdiDdUpdateOverlay"}
+{"/rva":45306,"/size":18,"/vaddr":6442496250,"@id":"__imp_load_AnimatePalette"}
+{"/rva":32455,"/size":25,"/vaddr":6442483399,"@id":"__imp_load_DwmGenerateMoveData"}
+{"/rva":28252,"/size":20,"/vaddr":6442479196,"@id":"__imp_load_OffsetWindowOrgEx"}
+{"/rva":45756,"/size":18,"/vaddr":6442496700,"@id":"__imp_load_Polygon"}

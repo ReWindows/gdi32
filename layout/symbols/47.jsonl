@@ -1,0 +1,9 @@
+{"/rva":36448,"/size":0,"/vaddr":6442487392,"@id":"DdEntry48"}
+{"/rva":54832,"/size":0,"/vaddr":6442505776,"@id":"GdiComment"}
+{"/rva":44160,"/size":12,"/vaddr":6442495104,"@id":"UpdateICMRegKeyW"}
+{"/rva":158000,"/size":0,"/vaddr":6442608944,"@id":"__imp_GdiConvertBitmap"}
+{"/rva":159112,"/size":0,"/vaddr":6442610056,"@id":"__imp_NamedEscape"}
+{"/rva":63816,"/size":0,"/vaddr":6442514760,"@id":"__imp_NtGdiCLIPOBJ_bEnum"}
+{"/rva":28792,"/size":18,"/vaddr":6442479736,"@id":"__imp_load_BitBlt"}
+{"/rva":38252,"/size":20,"/vaddr":6442489196,"@id":"__imp_load_GdiConvertBitmapV5"}
+{"/rva":41260,"/size":20,"/vaddr":6442492204,"@id":"__imp_load_GetCharWidthFloatW"}

@@ -1,0 +1,16 @@
+{"/rva":107897,"/size":0,"/vaddr":6442558841,"@id":"D3DKMTCreateHwContext"}
+{"/rva":25104,"/size":0,"/vaddr":6442476048,"@id":"EngCopyBits"}
+{"/rva":38304,"/size":12,"/vaddr":6442489248,"@id":"GdiConvertBrush"}
+{"/rva":56992,"/size":80,"/vaddr":6442507936,"@id":"InvertRgnStub"}
+{"/rva":51104,"/size":112,"/vaddr":6442502048,"@id":"ModerncoreDeleteDC_Forwarder"}
+{"/rva":35456,"/size":12,"/vaddr":6442486400,"@id":"NtGdiD3dContextDestroy"}
+{"/rva":25456,"/size":16,"/vaddr":6442476400,"@id":"NtGdiEngTextOut"}
+{"/rva":156512,"/size":0,"/vaddr":6442607456,"@id":"__imp_AddFontMemResourceEx"}
+{"/rva":156960,"/size":0,"/vaddr":6442607904,"@id":"__imp_AngleArc"}
+{"/rva":159600,"/size":0,"/vaddr":6442610544,"@id":"__imp_ExtSelectClipRgnImpl"}
+{"/rva":158400,"/size":0,"/vaddr":6442609344,"@id":"__imp_GdiIsMetaFileDC"}
+{"/rva":158408,"/size":0,"/vaddr":6442609352,"@id":"__imp_GdiIsMetaPrintDC"}
+{"/rva":157440,"/size":0,"/vaddr":6442608384,"@id":"__imp_NtGdiDdGetMoCompBuffInfo"}
+{"/rva":157448,"/size":0,"/vaddr":6442608392,"@id":"__imp_NtGdiDdGetMoCompGuids"}
+{"/rva":156576,"/size":0,"/vaddr":6442607520,"@id":"__imp_RemoveFontMemResourceEx"}
+{"/rva":156192,"/size":0,"/vaddr":6442607136,"@id":"__imp_SetDIBColorTable"}

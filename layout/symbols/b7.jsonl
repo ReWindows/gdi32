@@ -1,0 +1,10 @@
+{"/rva":37184,"/size":12,"/vaddr":6442488128,"@id":"EngFindResource"}
+{"/rva":54144,"/size":0,"/vaddr":6442505088,"@id":"EnumFontFamiliesExA"}
+{"/rva":29616,"/size":12,"/vaddr":6442480560,"@id":"EnumFontsW"}
+{"/rva":41536,"/size":12,"/vaddr":6442492480,"@id":"GetDeviceGammaRamp"}
+{"/rva":44364,"/size":0,"/vaddr":6442495308,"@id":"IsGetFontDataImplPresent"}
+{"/rva":30404,"/size":0,"/vaddr":6442481348,"@id":"IsGetTextAlignPresent"}
+{"/rva":36096,"/size":12,"/vaddr":6442487040,"@id":"NtGdiDdGetScanLine"}
+{"/rva":25392,"/size":16,"/vaddr":6442476336,"@id":"NtGdiEngStretchBlt"}
+{"/rva":145144,"/size":0,"/vaddr":6442596088,"@id":"__hmod__ext_ms_win_gdi_internal_desktop_l1_1_3_dll"}
+{"/rva":39948,"/size":20,"/vaddr":6442490892,"@id":"__imp_load_GdiIsMetaPrintDC"}

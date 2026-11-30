@@ -1,0 +1,7 @@
+{"@id":"CloseMetaFile","symbol_ids":["CloseMetaFile","CloseMetaFileStub"]}
+{"@id":"CreateDPIScaledDIBSection","symbol_ids":["CreateDPIScaledDIBSection"]}
+{"@id":"GetCharABCWidthsI","symbol_ids":["GetCharABCWidthsI"]}
+{"@id":"GetCharWidth32W","symbol_ids":["GetCharWidth32W"]}
+{"@id":"MicrosoftTelemetryAssertTriggeredWorker","symbol_ids":["MicrosoftTelemetryAssertTriggeredWorker"]}
+{"@id":"OffsetClipRgn","symbol_ids":["OffsetClipRgn"]}
+{"@id":"__imp_load_GetCharABCWidthsI","symbol_ids":["__imp_load_GetCharABCWidthsI"]}

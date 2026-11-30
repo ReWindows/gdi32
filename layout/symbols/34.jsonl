@@ -1,0 +1,14 @@
+{"/rva":52224,"/size":176,"/vaddr":6442503168,"@id":"ArcStub"}
+{"/rva":14720,"/size":0,"/vaddr":6442465664,"@id":"BitBlt"}
+{"/rva":145544,"/size":0,"/vaddr":6442596488,"@id":"HotPatchSpareGlobal10"}
+{"/rva":44364,"/size":0,"/vaddr":6442495308,"@id":"IsSetMiterLimitImplPresent"}
+{"/rva":157568,"/size":0,"/vaddr":6442608512,"@id":"__imp_NtGdiD3dDrawPrimitives2"}
+{"/rva":157520,"/size":0,"/vaddr":6442608464,"@id":"__imp_NtGdiDdReleaseDC"}
+{"/rva":156608,"/size":0,"/vaddr":6442607552,"@id":"__imp_RemoveFontResourceA"}
+{"/rva":33804,"/size":20,"/vaddr":6442484748,"@id":"__imp_load_AddFontResourceExW"}
+{"/rva":28954,"/size":18,"/vaddr":6442479898,"@id":"__imp_load_CreateSolidBrush"}
+{"/rva":37292,"/size":20,"/vaddr":6442488236,"@id":"__imp_load_EngGetPrinterDataFileName"}
+{"/rva":26904,"/size":18,"/vaddr":6442477848,"@id":"__imp_load_GetCurrentObject"}
+{"/rva":41740,"/size":20,"/vaddr":6442492684,"@id":"__imp_load_GetFontLanguageInfo"}
+{"/rva":35884,"/size":20,"/vaddr":6442486828,"@id":"__imp_load_NtGdiDdGetDxHandle"}
+{"/rva":36332,"/size":20,"/vaddr":6442487276,"@id":"__imp_load_NtGdiDdRenderMoComp"}
