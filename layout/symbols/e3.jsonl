@@ -20,4 +20,4 @@
 {"/rva":334256,"/size":16,"/vaddr":6442785200,"@id":"ZwGdiDdLockD3D"}
 {"/rva":340864,"/size":16,"/vaddr":6442791808,"@id":"ZwGdiDvpGetVideoPortBandwidth"}
 {"/rva":831664,"/size":0,"/vaddr":6443282608,"@id":"__imp_GetActiveWindow"}
-{"/rva":1358128,"/size":0,"/vaddr":6443809072,"@id":"g_CaretShapes"}
+{"/rva":1358192,"/size":0,"/vaddr":6443809136,"@id":"g_CaretShapes"}
