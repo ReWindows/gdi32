@@ -1,4 +1,3 @@
-{"@id":"EngCreateDeviceBitmap","symbol_ids":["EngCreateDeviceBitmap","NtGdiEngCreateDeviceBitmap"]}
-{"@id":"EnumEnhMetaFile","symbol_ids":["EnumEnhMetaFile","EnumEnhMetaFileStub"]}
-{"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"]}
-{"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"]}
+{"@id":"EnumObjects#1","symbol_ids":["EnumObjects"]}
+{"@id":"SetDIBColorTable#1","symbol_ids":["SetDIBColorTable"]}
+{"@id":"__imp_load_GetRegionData","symbol_ids":["__imp_load_GetRegionData"]}

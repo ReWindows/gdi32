@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34816,"/size":16,"@id":"DdEntry14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17968,"/size":64,"@id":"GetTextAlign"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48208,"/size":16,"@id":"GetTextExtentPointI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60976,"/size":16,"@id":"PolyBezierToImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62704,"/size":16,"@id":"SetICMProfileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22848,"/size":32,"@id":"__imp_load_CreateBitmapIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23360,"/size":32,"@id":"__imp_load_DPtoLP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20816,"/size":32,"@id":"__imp_load_GetSystemPaletteEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54320,"/size":32,"@id":"__imp_load_NtGdiGetEudcTimeStampEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25392,"/size":16,"@id":"GetCurrentObject#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16336,"/size":64,"@id":"GetTextAlign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26816,"/size":32,"@id":"__imp_load_CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28832,"/size":32,"@id":"__imp_load_DPtoLP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25600,"/size":32,"@id":"__imp_load_GetSystemPaletteEntries"}

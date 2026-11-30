@@ -1,9 +1,6 @@
-{"@id":"AbortPath","symbol_ids":["AbortPath"]}
-{"@id":"D3DKMTSetContextInProcessSchedulingPriority","symbol_ids":["D3DKMTSetContextInProcessSchedulingPriority","NtGdiDdDDISetContextInProcessSchedulingPriority"]}
-{"@id":"DdEntry46","symbol_ids":["DdEntry46","NtGdiDdResetVisrgn"]}
-{"@id":"GetPixel","symbol_ids":["GetPixel","GetPixelStub"]}
-{"@id":"NtGdiCancelDC","symbol_ids":["NtGdiCancelDC"]}
-{"@id":"NtGdiOffsetClipRgn","symbol_ids":["NtGdiOffsetClipRgn"]}
-{"@id":"__imp_load_NtGdiAddRemoteMMInstanceToDC","symbol_ids":["__imp_load_NtGdiAddRemoteMMInstanceToDC"]}
-{"@id":"__imp_load_NtGdiDDCCISaveCurrentSettings","symbol_ids":["__imp_load_NtGdiDDCCISaveCurrentSettings"]}
+{"@id":"GdiGradientFill#1","symbol_ids":["GdiGradientFill"]}
+{"@id":"GetPixel","symbol_ids":["GetPixel","GetPixel_Forwarder"]}
+{"@id":"SetPolyFillMode#1","symbol_ids":["SetPolyFillMode"]}
+{"@id":"SetStretchBltMode#1","symbol_ids":["SetStretchBltMode"]}
+{"@id":"__imp_load_GetFontUnicodeRanges","symbol_ids":["__imp_load_GetFontUnicodeRanges"]}
 {"@id":"__imp_load_StartDocA","symbol_ids":["__imp_load_StartDocA"]}
