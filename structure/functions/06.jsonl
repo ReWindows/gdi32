@@ -12,3 +12,4 @@
 {"@id":"NtQueryCompositionInputSinkLuid","symbol_ids":["NtQueryCompositionInputSinkLuid","ZwQueryCompositionInputSinkLuid"]}
 {"@id":"NtUserGetClipboardData","symbol_ids":["NtUserGetClipboardData","ZwUserGetClipboardData"]}
 {"@id":"ScriptStringXtoCP","symbol_ids":["ScriptStringXtoCP"]}
+{"@id":"bCheckBitmap","symbol_ids":["bCheckBitmap"]}
