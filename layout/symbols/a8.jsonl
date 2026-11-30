@@ -2,7 +2,7 @@
 {"/rva":37616,"/size":6,"/vaddr":6442488560,"@id":"GdiConvertAndCheckDC"}
 {"/rva":11392,"/size":384,"/vaddr":6442462336,"@id":"GdiReleaseDC"}
 {"/rva":41744,"/size":6,"/vaddr":6442492688,"@id":"GetPath"}
-{"/rva":24552,"/size":0,"/vaddr":6442475496,"@id":"IsSetMapModePresent"}
+{"/rva":24632,"/size":0,"/vaddr":6442475576,"@id":"IsSetMapModePresent"}
 {"/rva":44368,"/size":6,"/vaddr":6442495312,"@id":"XFORMOBJ_iGetXform"}
 {"/rva":143600,"/size":0,"/vaddr":6442594544,"@id":"__imp_CreateDIBSection"}
 {"/rva":58136,"/size":0,"/vaddr":6442509080,"@id":"__imp_NtGdiDdDDIChangeVideoMemoryReservation"}

@@ -2,7 +2,7 @@
 {"/rva":29248,"/size":0,"/vaddr":6442480192,"@id":"D3DKMTGetDisplayModeList"}
 {"/rva":30416,"/size":0,"/vaddr":6442481360,"@id":"D3DKMTSetAllocationPriority"}
 {"/rva":39920,"/size":6,"/vaddr":6442490864,"@id":"GdiSetAttrs"}
-{"/rva":26008,"/size":0,"/vaddr":6442476952,"@id":"IsGetGlyphOutlineWPresent"}
+{"/rva":25928,"/size":0,"/vaddr":6442476872,"@id":"IsGetGlyphOutlineWPresent"}
 {"/rva":42640,"/size":0,"/vaddr":6442493584,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
 {"/rva":54912,"/size":64,"/vaddr":6442505856,"@id":"StrokePath"}
 {"/rva":58008,"/size":0,"/vaddr":6442508952,"@id":"__imp_CreateRoundRectRgn"}

@@ -2,7 +2,7 @@
 {"/rva":34544,"/size":0,"/vaddr":6442485488,"@id":"DdEntry49"}
 {"/rva":36880,"/size":6,"/vaddr":6442487824,"@id":"EudcLoadLinkW"}
 {"/rva":23160,"/size":0,"/vaddr":6442474104,"@id":"IsGetStockObjectPresent"}
-{"/rva":24632,"/size":0,"/vaddr":6442475576,"@id":"IsSetDIBitsPresent"}
+{"/rva":24552,"/size":0,"/vaddr":6442475496,"@id":"IsSetDIBitsPresent"}
 {"/rva":30944,"/size":16,"/vaddr":6442481888,"@id":"NtGdiDdDDIUnlock2"}
 {"/rva":34192,"/size":6,"/vaddr":6442485136,"@id":"NtGdiDdLock"}
 {"/rva":68920,"/size":0,"/vaddr":6442519864,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_metafile_l1_1_1_dll"}

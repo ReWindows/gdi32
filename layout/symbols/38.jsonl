@@ -1,6 +1,6 @@
 {"/rva":31104,"/size":0,"/vaddr":6442482048,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
 {"/rva":39120,"/size":6,"/vaddr":6442490064,"@id":"GdiGetSpoolFileHandle"}
-{"/rva":26008,"/size":0,"/vaddr":6442476952,"@id":"IsGetOutlineTextMetricsAPresent"}
+{"/rva":25928,"/size":0,"/vaddr":6442476872,"@id":"IsGetOutlineTextMetricsAPresent"}
 {"/rva":30176,"/size":16,"/vaddr":6442481120,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
 {"/rva":144752,"/size":0,"/vaddr":6442595696,"@id":"__imp_CopyEnhMetaFileA"}
 {"/rva":146120,"/size":0,"/vaddr":6442597064,"@id":"__imp_GdiConvertDC"}
