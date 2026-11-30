@@ -1,10 +1,10 @@
-{"/rva":609604,"/size":148,"/vaddr":6443060548,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
-{"/rva":339408,"/size":0,"/vaddr":6442790352,"@id":"D3DKMTQueryVidPnExclusiveOwnership"}
-{"/rva":340192,"/size":0,"/vaddr":6442791136,"@id":"DdEntry26"}
-{"/rva":340480,"/size":0,"/vaddr":6442791424,"@id":"DdQueryVisRgnUniqueness"}
+{"/rva":609620,"/size":148,"/vaddr":6443060564,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
+{"/rva":339424,"/size":0,"/vaddr":6442790368,"@id":"D3DKMTQueryVidPnExclusiveOwnership"}
+{"/rva":340208,"/size":0,"/vaddr":6442791152,"@id":"DdEntry26"}
+{"/rva":340496,"/size":0,"/vaddr":6442791440,"@id":"DdQueryVisRgnUniqueness"}
 {"/rva":45088,"/size":132,"/vaddr":6442496032,"@id":"GetMetaFileBitsEx"}
-{"/rva":496644,"/size":124,"/vaddr":6442947588,"@id":"IcmGetProfileSignature"}
-{"/rva":600860,"/size":180,"/vaddr":6443051804,"@id":"MF_ModifyWorldTransform"}
+{"/rva":496660,"/size":124,"/vaddr":6442947604,"@id":"IcmGetProfileSignature"}
+{"/rva":600876,"/size":180,"/vaddr":6443051820,"@id":"MF_ModifyWorldTransform"}
 {"/rva":334672,"/size":0,"/vaddr":6442785616,"@id":"NtUserConsoleControl"}
 {"/rva":331120,"/size":0,"/vaddr":6442782064,"@id":"NtUserGetThreadState"}
 {"/rva":332816,"/size":0,"/vaddr":6442783760,"@id":"NtUserScrollDC"}

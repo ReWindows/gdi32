@@ -2,12 +2,12 @@
 {"/rva":186304,"/size":96,"/vaddr":6442637248,"@id":"??0otlMultiSubTable@@QEAA@PEBE0@Z"}
 {"/rva":875216,"/size":0,"/vaddr":6443326160,"@id":"??_C@_0BG@OLHGGDPH@GetColorProfileHeader?$AA@"}
 {"/procedure_size":837,"/rva":113392,"/size":837,"/vaddr":6442564336,"@id":"CacheFontLinkingData"}
-{"/rva":468736,"/size":32,"/vaddr":6442919680,"@id":"DdSetColorKey"}
+{"/rva":468752,"/size":32,"/vaddr":6442919696,"@id":"DdSetColorKey"}
 {"/rva":335696,"/size":0,"/vaddr":6442786640,"@id":"NtBindCompositionSurface"}
 {"/rva":333152,"/size":0,"/vaddr":6442784096,"@id":"NtGdiGetTextFaceW"}
 {"/rva":331920,"/size":0,"/vaddr":6442782864,"@id":"NtUserCreateCaret"}
-{"/rva":337840,"/size":16,"/vaddr":6442788784,"@id":"ZwGdiDdDDICheckMonitorPowerState"}
-{"/rva":339696,"/size":16,"/vaddr":6442790640,"@id":"ZwGdiDdDDISetQueuedLimit"}
+{"/rva":337856,"/size":16,"/vaddr":6442788800,"@id":"ZwGdiDdDDICheckMonitorPowerState"}
+{"/rva":339712,"/size":16,"/vaddr":6442790656,"@id":"ZwGdiDdDDISetQueuedLimit"}
 {"/rva":335360,"/size":16,"/vaddr":6442786304,"@id":"ZwGdiEndPath"}
 {"/rva":334112,"/size":16,"/vaddr":6442785056,"@id":"ZwUserDeleteMenu"}
 {"/rva":331840,"/size":16,"/vaddr":6442782784,"@id":"ZwUserNotifyWinEvent"}

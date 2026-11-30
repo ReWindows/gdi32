@@ -4,9 +4,9 @@
 {"/rva":220656,"/size":0,"/vaddr":6442671600,"@id":"?Release@COtlsClient@@QEAAXXZ"}
 {"/rva":169856,"/size":0,"/vaddr":6442620800,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/rva":125104,"/size":176,"/vaddr":6442576048,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":338960,"/size":0,"/vaddr":6442789904,"@id":"D3DKMTOpenAdapterFromLuid"}
+{"/rva":338976,"/size":0,"/vaddr":6442789920,"@id":"D3DKMTOpenAdapterFromLuid"}
 {"/rva":313840,"/size":136,"/vaddr":6442764784,"@id":"GdiGetDevmodeForPage"}
-{"/rva":541020,"/size":84,"/vaddr":6442991964,"@id":"GetAPI"}
+{"/rva":541036,"/size":84,"/vaddr":6442991980,"@id":"GetAPI"}
 {"/rva":335712,"/size":0,"/vaddr":6442786656,"@id":"NtCompositionInputThread"}
 {"/rva":335904,"/size":0,"/vaddr":6442786848,"@id":"NtDCompositionCreateChannel"}
 {"/rva":335536,"/size":0,"/vaddr":6442786480,"@id":"NtUserPaintDesktop"}
@@ -17,5 +17,5 @@
 {"/rva":332864,"/size":16,"/vaddr":6442783808,"@id":"ZwUserFindWindowEx"}
 {"/rva":334992,"/size":16,"/vaddr":6442785936,"@id":"ZwUserGetAltTabInfo"}
 {"/rva":332448,"/size":16,"/vaddr":6442783392,"@id":"ZwUserGetUpdateRect"}
-{"/rva":349088,"/size":16,"/vaddr":6442800032,"@id":"ZwValidateCompositionSurfaceHandle"}
+{"/rva":349104,"/size":16,"/vaddr":6442800048,"@id":"ZwValidateCompositionSurfaceHandle"}
 {"/rva":831880,"/size":0,"/vaddr":6443282824,"@id":"api-ms-win-core-file-l1-2-1_NULL_THUNK_DATA"}
