@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33340,"/size":18,"@id":"__DllMainCRTStartup$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5772,"/size":18,"@id":"__imp_load_DeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42912,"/size":12,"@id":"ModerncoreDeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35552,"/size":16,"@id":"NtGdiSetMagicColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42044,"/size":20,"@id":"__imp_load_DwmGetSurfaceData"}

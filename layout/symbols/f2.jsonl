@@ -1,4 +1,11 @@
-{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"ExtCreatePen_Stub"}
-{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"GetMetaFileA"}
-{"/rva":21456,"/size":0,"/vaddr":6442472400,"@id":"SetLayout"}
-{"/rva":74688,"/size":0,"/vaddr":6442525632,"@id":"__imp_SetTextColor"}
+{"/rva":50784,"/size":12,"/vaddr":6442501728,"@id":"GetArcDirection"}
+{"/rva":52000,"/size":12,"/vaddr":6442502944,"@id":"GetMetaFileA"}
+{"/rva":4336,"/size":896,"/vaddr":6442455280,"@id":"InternalDeleteObject"}
+{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"IsSetTextColorImplPresent"}
+{"/rva":52544,"/size":12,"/vaddr":6442503488,"@id":"IsValidEnhMetaRecordOffExt"}
+{"/rva":52928,"/size":12,"/vaddr":6442503872,"@id":"PolyTextOutA"}
+{"/rva":37792,"/size":12,"/vaddr":6442488736,"@id":"SetLayout"}
+{"/rva":161920,"/size":0,"/vaddr":6442612864,"@id":"__imp_EngGetDriverName"}
+{"/rva":163976,"/size":0,"/vaddr":6442614920,"@id":"__imp_GditPushCallerInfo"}
+{"/rva":162856,"/size":0,"/vaddr":6442613800,"@id":"__imp_GetBitmapAttributes"}
+{"/rva":66768,"/size":0,"/vaddr":6442517712,"@id":"ntdll_NULL_THUNK_DATA"}

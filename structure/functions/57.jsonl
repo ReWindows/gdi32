@@ -1,2 +1,3 @@
-{"@id":"PlgBlt","symbol_ids":["PlgBlt","PlgBlt_Forwarder"]}
-{"@id":"__imp_load_CreateDCA","symbol_ids":["__imp_load_CreateDCA"]}
+{"@id":"GdiConvertBitmapV5","symbol_ids":["GdiConvertBitmapV5"]}
+{"@id":"PlgBlt","symbol_ids":["PlgBlt"]}
+{"@id":"vSetPldc","symbol_ids":["vSetPldc"]}

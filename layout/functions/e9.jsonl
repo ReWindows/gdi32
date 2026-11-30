@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16672,"/size":128,"@id":"CreateBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10995,"/size":18,"@id":"__imp_load_GetEnhMetaFilePaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21344,"/size":112,"@id":"CreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40748,"/size":20,"@id":"__imp_load_GetEnhMetaFilePaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42892,"/size":20,"@id":"__imp_load_ModerncoreCreateICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56021,"/size":18,"@id":"__imp_load_PolyPolygon"}
