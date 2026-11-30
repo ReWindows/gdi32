@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":633116,"/size":2280,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633388,"/size":2280,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339168,"/size":16,"@id":"CreateBitmapFromDxSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43364,"/size":152,"@id":"GetDeviceCapsP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337792,"/size":16,"@id":"NtDCompositionConfirmFrame"}
@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":346368,"/size":16,"@id":"NtUserAssociateInputContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346880,"/size":16,"@id":"NtUserDiscardPointerFrameMessages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333248,"/size":16,"@id":"NtUserWaitMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540032,"/size":416,"@id":"StartDocA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579284,"/size":36,"@id":"UMPDValidateParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540064,"/size":416,"@id":"StartDocA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579592,"/size":36,"@id":"UMPDValidateParameters"}

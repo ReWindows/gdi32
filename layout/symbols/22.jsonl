@@ -1,10 +1,10 @@
-{"/rva":611716,"/size":148,"/vaddr":6443062660,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
+{"/rva":611988,"/size":148,"/vaddr":6443062932,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
 {"/rva":341344,"/size":0,"/vaddr":6442792288,"@id":"D3DKMTQueryVidPnExclusiveOwnership"}
 {"/rva":342128,"/size":0,"/vaddr":6442793072,"@id":"DdEntry26"}
 {"/rva":342416,"/size":0,"/vaddr":6442793360,"@id":"DdQueryVisRgnUniqueness"}
 {"/rva":44096,"/size":132,"/vaddr":6442495040,"@id":"GetMetaFileBitsEx"}
 {"/rva":499108,"/size":124,"/vaddr":6442950052,"@id":"IcmGetProfileSignature"}
-{"/rva":602972,"/size":180,"/vaddr":6443053916,"@id":"MF_ModifyWorldTransform"}
+{"/rva":603244,"/size":180,"/vaddr":6443054188,"@id":"MF_ModifyWorldTransform"}
 {"/rva":336608,"/size":0,"/vaddr":6442787552,"@id":"NtUserConsoleControl"}
 {"/rva":333056,"/size":0,"/vaddr":6442784000,"@id":"NtUserGetThreadState"}
 {"/rva":334752,"/size":0,"/vaddr":6442785696,"@id":"NtUserScrollDC"}

@@ -1,11 +1,11 @@
 {"/rva":1277288,"/size":0,"/vaddr":6443728232,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
 {"/rva":25004,"/size":52,"/vaddr":6442475948,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/rva":193152,"/size":320,"/vaddr":6442644096,"@id":"?GetScriptFeatureLookupLists@@YAJJAEAVotlResourceMgr@@PEAVotlScriptListTable@@PEAVotlFeatureListTable@@PEAVotlLookupListTable@@PEAPEBE@Z"}
-{"/rva":828752,"/size":924,"/vaddr":6443279696,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/rva":829032,"/size":924,"/vaddr":6443279976,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/rva":167168,"/size":52,"/vaddr":6442618112,"@id":"CheckUpdateNLSScriptSettings"}
 {"/rva":340624,"/size":0,"/vaddr":6442791568,"@id":"D3DKMTInvalidateActiveVidPn"}
 {"/rva":341328,"/size":0,"/vaddr":6442792272,"@id":"D3DKMTQueryStatistics"}
-{"/rva":522152,"/size":340,"/vaddr":6442973096,"@id":"MF16_DeleteObject"}
+{"/rva":522184,"/size":340,"/vaddr":6442973128,"@id":"MF16_DeleteObject"}
 {"/rva":341696,"/size":0,"/vaddr":6442792640,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
 {"/rva":344832,"/size":0,"/vaddr":6442795776,"@id":"NtGdiPATHOBJ_bEnum"}
 {"/rva":347920,"/size":0,"/vaddr":6442798864,"@id":"NtUserGetPointerDevices"}

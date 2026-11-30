@@ -8,8 +8,8 @@
 {"/rva":334608,"/size":0,"/vaddr":6442785552,"@id":"NtGdiDrawStream"}
 {"/rva":344624,"/size":0,"/vaddr":6442795568,"@id":"NtGdiHT_Get8BPPFormatPalette"}
 {"/rva":347136,"/size":0,"/vaddr":6442798080,"@id":"NtUserEnableChildWindowDpiMessage"}
-{"/rva":645056,"/size":288,"/vaddr":6443096000,"@id":"ScriptStringValidate"}
-{"/rva":543568,"/size":224,"/vaddr":6442994512,"@id":"SetPixelFormat"}
+{"/rva":645328,"/size":288,"/vaddr":6443096272,"@id":"ScriptStringValidate"}
+{"/rva":543600,"/size":224,"/vaddr":6442994544,"@id":"SetPixelFormat"}
 {"/rva":340656,"/size":16,"/vaddr":6442791600,"@id":"ZwGdiDdDDILock"}
 {"/rva":347888,"/size":16,"/vaddr":6442798832,"@id":"ZwUserGetPointerDeviceProperties"}
 {"/rva":349888,"/size":16,"/vaddr":6442800832,"@id":"ZwUserSetCoreWindowPartner"}

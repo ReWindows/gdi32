@@ -1,12 +1,12 @@
-{"/rva":579504,"/size":0,"/vaddr":6443030448,"@id":"#ordinal1001"}
+{"/rva":579776,"/size":0,"/vaddr":6443030720,"@id":"#ordinal1001"}
 {"/rva":1345584,"/size":0,"/vaddr":6443796528,"@id":"??_C@_0BC@GFMMJIBD@wglSetPixelFormat?$AA@"}
 {"/rva":297844,"/size":0,"/vaddr":6442748788,"@id":"?GetFontKashidaInfo@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGJPEAJ@Z"}
 {"/rva":104376,"/size":0,"/vaddr":6442555320,"@id":"?GetGlyphABCWidth@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GPEAU_ABC@@@Z"}
 {"/rva":26416,"/size":0,"/vaddr":6442477360,"@id":"?IndicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/rva":631548,"/size":108,"/vaddr":6443082492,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
+{"/rva":631820,"/size":108,"/vaddr":6443082764,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
 {"/rva":290436,"/size":0,"/vaddr":6442741380,"@id":"?ResolveFallbackFont@@YAXPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":320464,"/size":0,"/vaddr":6442771408,"@id":"?bCheckRecord@MRSMALLTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":611532,"/size":68,"/vaddr":6443062476,"@id":"?vNext@METALINK@@QEAAXXZ"}
+{"/rva":611804,"/size":68,"/vaddr":6443062748,"@id":"?vNext@METALINK@@QEAAXXZ"}
 {"/rva":280816,"/size":136,"/vaddr":6442731760,"@id":"GdiDrawStream"}
 {"/rva":331664,"/size":0,"/vaddr":6442782608,"@id":"GdiEntry16"}
 {"/rva":458160,"/size":32,"/vaddr":6442909104,"@id":"GetCharABCWidthsA"}
@@ -27,6 +27,6 @@
 {"/rva":349456,"/size":16,"/vaddr":6442800400,"@id":"ZwUserRegisterPointerInputTarget"}
 {"/rva":836272,"/size":0,"/vaddr":6443287216,"@id":"__imp_ConvertDefaultLocale"}
 {"/rva":835904,"/size":0,"/vaddr":6443286848,"@id":"__imp_ReadFile"}
-{"/rva":556088,"/size":768,"/vaddr":6443007032,"@id":"bDoFontSubset"}
+{"/rva":556120,"/size":768,"/vaddr":6443007064,"@id":"bDoFontSubset"}
 {"/rva":45564,"/size":100,"/vaddr":6442496508,"@id":"bValidExtent"}
 {"/rva":1459112,"/size":0,"/vaddr":6443910056,"@id":"fpEndDocPrinter"}

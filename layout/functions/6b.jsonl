@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":184200,"/size":68,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579728,"/size":44,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661072,"/size":164,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580000,"/size":44,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661344,"/size":164,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338992,"/size":16,"@id":"CLIPOBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299600,"/size":32,"@id":"CreatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341424,"/size":16,"@id":"D3DKMTReleaseKeyedMutex2"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":336848,"/size":16,"@id":"NtUserPaintMenuBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350336,"/size":16,"@id":"NtUserSetThreadInputBlocked"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350384,"/size":16,"@id":"NtUserSetWindowBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650320,"/size":476,"@id":"ScriptSubstituteSingleGlyph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650592,"/size":476,"@id":"ScriptSubstituteSingleGlyph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330544,"/size":64,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724160,"/size":59,"@id":"ag_action_2_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724368,"/size":59,"@id":"ag_action_2_er_proc"}

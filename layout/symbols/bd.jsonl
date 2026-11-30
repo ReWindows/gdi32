@@ -1,4 +1,4 @@
-{"/rva":830188,"/size":144,"/vaddr":6443281132,"@id":"?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z"}
+{"/rva":830468,"/size":144,"/vaddr":6443281412,"@id":"?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z"}
 {"/rva":179956,"/size":44,"/vaddr":6442630900,"@id":"?GetOtlPlaceCharCount@ShapingLibraryInternal@@YAGGPEBUSHAPING_GLYPHPROP@@@Z"}
 {"/rva":60424,"/size":0,"/vaddr":6442511368,"@id":"?Refresh@otlEnablesCache@@AEAAXAEBVotlFeatureTable@@GPEAG1@Z"}
 {"/rva":260256,"/size":0,"/vaddr":6442711200,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
@@ -13,7 +13,7 @@
 {"/rva":337104,"/size":0,"/vaddr":6442788048,"@id":"NtUserDestroyAcceleratorTable"}
 {"/rva":337248,"/size":0,"/vaddr":6442788192,"@id":"NtUserSetSystemMenu"}
 {"/rva":350816,"/size":0,"/vaddr":6442801760,"@id":"NtUserUpdateInputContext"}
-{"/rva":537968,"/size":240,"/vaddr":6442988912,"@id":"PaintRgn"}
+{"/rva":538000,"/size":240,"/vaddr":6442988944,"@id":"PaintRgn"}
 {"/rva":303940,"/size":112,"/vaddr":6442754884,"@id":"ResetPrinterWEx"}
 {"/rva":339440,"/size":16,"/vaddr":6442790384,"@id":"ZwGdiDDCCIGetVCPFeature"}
 {"/rva":339888,"/size":16,"/vaddr":6442790832,"@id":"ZwGdiDdDDIConfigureSharedResource"}

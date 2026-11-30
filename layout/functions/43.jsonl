@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":810644,"/size":552,"@id":"?FixupLamAlefInArabicFSM@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEBG1KPEA_W2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810852,"/size":552,"@id":"?FixupLamAlefInArabicFSM@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEBG1KPEA_W2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342064,"/size":16,"@id":"DdEntry24"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342240,"/size":16,"@id":"DdEntry32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109760,"/size":16,"@id":"DeleteDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170540,"/size":308,"@id":"LpkStringAnalyse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526020,"/size":228,"@id":"MF16_SelectObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604832,"/size":120,"@id":"MF_ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526052,"/size":228,"@id":"MF16_SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605104,"/size":120,"@id":"MF_ResizePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336592,"/size":16,"@id":"NtGdiGetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529120,"/size":200,"@id":"RecordParms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529152,"/size":200,"@id":"RecordParms"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130572,"/size":452,"@id":"pbmiConvertInfo"}

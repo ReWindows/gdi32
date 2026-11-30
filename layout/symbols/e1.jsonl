@@ -4,11 +4,11 @@
 {"/rva":224768,"/size":0,"/vaddr":6442675712,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
 {"/rva":341760,"/size":0,"/vaddr":6442792704,"@id":"D3DKMTSharedPrimaryLockNotification"}
 {"/rva":342384,"/size":0,"/vaddr":6442793328,"@id":"DdEntry41"}
-{"/rva":581916,"/size":64,"/vaddr":6443032860,"@id":"DeleteEMFSpoolData"}
+{"/rva":582188,"/size":64,"/vaddr":6443033132,"@id":"DeleteEMFSpoolData"}
 {"/rva":308584,"/size":168,"/vaddr":6442759528,"@id":"DocumentEventEx"}
 {"/rva":292960,"/size":16,"/vaddr":6442743904,"@id":"GetClipBox"}
 {"/rva":83744,"/size":288,"/vaddr":6442534688,"@id":"GetTextMetricsA"}
-{"/rva":591988,"/size":188,"/vaddr":6443042932,"@id":"MF_AngleArc"}
+{"/rva":592260,"/size":188,"/vaddr":6443043204,"@id":"MF_AngleArc"}
 {"/rva":338928,"/size":0,"/vaddr":6442789872,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
 {"/rva":339392,"/size":0,"/vaddr":6442790336,"@id":"NtGdiDDCCIGetCapabilitiesString"}
 {"/rva":341568,"/size":0,"/vaddr":6442792512,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
@@ -21,4 +21,4 @@
 {"/rva":348176,"/size":16,"/vaddr":6442799120,"@id":"ZwUserGetTopLevelWindow"}
 {"/rva":349056,"/size":16,"/vaddr":6442800000,"@id":"ZwUserModifyWindowTouchCapability"}
 {"/rva":1381744,"/size":0,"/vaddr":6443832688,"@id":"__xmm@00000001000000010000000400000007"}
-{"/rva":558712,"/size":156,"/vaddr":6443009656,"@id":"vRemoveUFIEntry"}
+{"/rva":558744,"/size":156,"/vaddr":6443009688,"@id":"vRemoveUFIEntry"}

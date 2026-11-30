@@ -1,10 +1,10 @@
 {"/rva":300696,"/size":88,"/vaddr":6442751640,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
-{"/rva":579576,"/size":152,"/vaddr":6443030520,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
-{"/rva":612784,"/size":144,"/vaddr":6443063728,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":824272,"/size":172,"/vaddr":6443275216,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/rva":579848,"/size":152,"/vaddr":6443030792,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
+{"/rva":612960,"/size":144,"/vaddr":6443063904,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":824552,"/size":172,"/vaddr":6443275496,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":340448,"/size":0,"/vaddr":6442791392,"@id":"D3DKMTGetMultisampleMethodList"}
 {"/rva":341392,"/size":0,"/vaddr":6442792336,"@id":"D3DKMTReclaimAllocations2"}
-{"/rva":607924,"/size":204,"/vaddr":6443058868,"@id":"MF_SetPixelV"}
+{"/rva":608196,"/size":204,"/vaddr":6443059140,"@id":"MF_SetPixelV"}
 {"/rva":339600,"/size":0,"/vaddr":6442790544,"@id":"NtGdiDdCreateDirectDrawObject"}
 {"/rva":345392,"/size":0,"/vaddr":6442796336,"@id":"NtGdiSetMagicColors"}
 {"/rva":345968,"/size":0,"/vaddr":6442796912,"@id":"NtQueryCompositionSurfaceBinding"}

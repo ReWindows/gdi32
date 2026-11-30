@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":157720,"/size":47,"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580640,"/size":164,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791676,"/size":388,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580912,"/size":164,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791884,"/size":388,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280952,"/size":208,"@id":"?Resize@?$MemoryBuffer@USHAPING_CHAR_FLAGS@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33524,"/size":760,"@id":"?apply@otlMkBasePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620464,"/size":112,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624048,"/size":80,"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620736,"/size":112,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624320,"/size":80,"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339136,"/size":16,"@id":"ConfigureOPMProtectedOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471952,"/size":32,"@id":"DvpGetVideoPortInputFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338032,"/size":16,"@id":"NtDCompositionGetAnimationTime"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":334848,"/size":16,"@id":"NtGdiGetNearestColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346672,"/size":16,"@id":"NtUserCreateDCompositionHwndTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350944,"/size":16,"@id":"NtUserWaitAvailableMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578620,"/size":32,"@id":"UMPDAllocUserMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578892,"/size":32,"@id":"UMPDAllocUserMem"}

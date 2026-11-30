@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":795464,"/size":340,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795672,"/size":340,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179276,"/size":272,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561968,"/size":160,"@id":"EngFindResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562000,"/size":160,"@id":"EngFindResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94832,"/size":72,"@id":"EnumFontFamiliesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478992,"/size":48,"@id":"EnumFontsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489280,"/size":52,"@id":"GetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311396,"/size":140,"@id":"IcmCleanupIcmInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550240,"/size":156,"@id":"MFP_ResetBanding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550272,"/size":156,"@id":"MFP_ResetBanding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337952,"/size":16,"@id":"NtDCompositionDiscardFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338672,"/size":16,"@id":"NtDCompositionTelemetryTouchInteractionUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334720,"/size":16,"@id":"NtGdiMaskBlt"}

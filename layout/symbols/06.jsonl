@@ -1,15 +1,15 @@
 {"/rva":166620,"/size":44,"/vaddr":6442617564,"@id":"??1DoubleWideCharMappedString@@QEAA@XZ"}
 {"/rva":1277368,"/size":0,"/vaddr":6443728312,"@id":"??_C@_0N@OLNAFEBE@Cambria?5Math?$AA@"}
-{"/rva":818156,"/size":76,"/vaddr":6443269100,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
-{"/rva":721012,"/size":232,"/vaddr":6443171956,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
-{"/rva":626640,"/size":288,"/vaddr":6443077584,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":818436,"/size":76,"/vaddr":6443269380,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
+{"/rva":721284,"/size":232,"/vaddr":6443172228,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
+{"/rva":626912,"/size":288,"/vaddr":6443077856,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":136640,"/size":144,"/vaddr":6442587584,"@id":"?bProbeAndPageInAddressRange@@YAHPEAEI@Z"}
 {"/rva":53408,"/size":472,"/vaddr":6442504352,"@id":"CloseEnhMetaFile"}
-{"/rva":516368,"/size":208,"/vaddr":6442967312,"@id":"CopyMemoryToMemoryMappedFile"}
+{"/rva":516400,"/size":208,"/vaddr":6442967344,"@id":"CopyMemoryToMemoryMappedFile"}
 {"/rva":339472,"/size":0,"/vaddr":6442790416,"@id":"DDCCISetVCPFeature"}
 {"/rva":317136,"/size":872,"/vaddr":6442768080,"@id":"GdiPlayPageEMF"}
-{"/rva":516816,"/size":64,"/vaddr":6442967760,"@id":"GdiQueryTable"}
-{"/rva":597220,"/size":632,"/vaddr":6443048164,"@id":"MF_ColorMatchToTarget"}
+{"/rva":516848,"/size":64,"/vaddr":6442967792,"@id":"GdiQueryTable"}
+{"/rva":597492,"/size":632,"/vaddr":6443048436,"@id":"MF_ColorMatchToTarget"}
 {"/rva":343664,"/size":0,"/vaddr":6442794608,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
 {"/rva":345936,"/size":0,"/vaddr":6442796880,"@id":"NtQueryCompositionInputSinkLuid"}
 {"/rva":337024,"/size":0,"/vaddr":6442787968,"@id":"NtUserGetClipboardData"}
@@ -19,4 +19,4 @@
 {"/rva":336096,"/size":16,"/vaddr":6442787040,"@id":"ZwGdiGetPixel"}
 {"/rva":336240,"/size":16,"/vaddr":6442787184,"@id":"ZwUserInvalidateRgn"}
 {"/rva":350112,"/size":16,"/vaddr":6442801056,"@id":"ZwUserSetManipulationInputTarget"}
-{"/rva":629364,"/size":236,"/vaddr":6443080308,"@id":"bCheckBitmap"}
+{"/rva":629636,"/size":236,"/vaddr":6443080580,"@id":"bCheckBitmap"}

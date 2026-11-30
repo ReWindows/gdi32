@@ -2,17 +2,17 @@
 {"/rva":879320,"/size":0,"/vaddr":6443330264,"@id":"??_C@_0BD@DDMINCLJ@GetColorDirectoryW?$AA@"}
 {"/rva":1345464,"/size":0,"/vaddr":6443796408,"@id":"??_C@_17PGBJPCEM@?$AAE?$AAM?$AAF?$AA?$AA@"}
 {"/rva":879008,"/size":0,"/vaddr":6443329952,"@id":"??_C@_1DG@NAGNEBJF@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAU?$AAm?$AAp?$AAd?$AAB?$AAu?$AAf?$AAf?$AAe?$AAr?$AAS?$AAi?$AAz?$AAe?$AAC?$AAh?$AAe?$AAc?$AAk?$AA?$AA@"}
-{"/rva":351152,"/size":0,"/vaddr":6442802096,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAJGPEAPEAUotlPlacement@@@Z"}
+{"/rva":351248,"/size":0,"/vaddr":6442802192,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAJGPEAPEAUotlPlacement@@@Z"}
 {"/rva":25992,"/size":0,"/vaddr":6442476936,"@id":"?ReorderPrebaseTypes@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
 {"/rva":132256,"/size":0,"/vaddr":6442583200,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":56192,"/size":648,"/vaddr":6442507136,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
 {"/rva":454984,"/size":392,"/vaddr":6442905928,"@id":"CalculateColorTableSize"}
 {"/rva":343168,"/size":0,"/vaddr":6442794112,"@id":"EngCopyBits"}
-{"/rva":516624,"/size":0,"/vaddr":6442967568,"@id":"GdiConvertBrush"}
+{"/rva":516656,"/size":0,"/vaddr":6442967600,"@id":"GdiConvertBrush"}
 {"/rva":339344,"/size":0,"/vaddr":6442790288,"@id":"NtGdiD3dContextDestroy"}
 {"/rva":341728,"/size":0,"/vaddr":6442792672,"@id":"NtGdiDdDDISetVidPnSourceOwner1"}
 {"/rva":343520,"/size":0,"/vaddr":6442794464,"@id":"NtGdiEngTextOut"}
-{"/rva":518428,"/size":364,"/vaddr":6442969372,"@id":"UseStretchDIB"}
+{"/rva":518460,"/size":364,"/vaddr":6442969404,"@id":"UseStretchDIB"}
 {"/rva":340384,"/size":16,"/vaddr":6442791328,"@id":"ZwGdiDdDDIGetContextSchedulingPriority"}
 {"/rva":344992,"/size":16,"/vaddr":6442795936,"@id":"ZwGdiPtVisible"}
 {"/rva":345168,"/size":16,"/vaddr":6442796112,"@id":"ZwGdiSTROBJ_vEnumStart"}
@@ -20,4 +20,4 @@
 {"/rva":347712,"/size":16,"/vaddr":6442798656,"@id":"ZwUserGetKeyNameText"}
 {"/rva":350560,"/size":16,"/vaddr":6442801504,"@id":"ZwUserShutdownReasonDestroy"}
 {"/rva":837216,"/size":0,"/vaddr":6443288160,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":105,"/rva":724928,"/size":105,"/vaddr":6443175872,"@id":"ag_action_3_r_proc"}
+{"/procedure_size":105,"/rva":725136,"/size":105,"/vaddr":6443176080,"@id":"ag_action_3_r_proc"}

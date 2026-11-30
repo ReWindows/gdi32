@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":830188,"/size":144,"@id":"?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830468,"/size":144,"@id":"?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179956,"/size":44,"@id":"?GetOtlPlaceCharCount@ShapingLibraryInternal@@YAGGPEBUSHAPING_GLYPHPROP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60424,"/size":220,"@id":"?Refresh@otlEnablesCache@@AEAAXAEBVotlFeatureTable@@GPEAG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260256,"/size":313,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":337104,"/size":16,"@id":"NtUserDestroyAcceleratorTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337248,"/size":16,"@id":"NtUserSetSystemMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350816,"/size":16,"@id":"NtUserUpdateInputContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537968,"/size":240,"@id":"PaintRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538000,"/size":240,"@id":"PaintRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303940,"/size":112,"@id":"ResetPrinterWEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292520,"/size":40,"@id":"cchCutOffStrLen"}

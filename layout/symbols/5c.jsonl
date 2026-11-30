@@ -1,6 +1,6 @@
 {"/rva":1345440,"/size":0,"/vaddr":6443796384,"@id":"??_C@_17EMLNABHC@?$AAI?$AAC?$AAM?$AA?$AA@"}
 {"/rva":107696,"/size":0,"/vaddr":6442558640,"@id":"?UspInitMemory@@YAHXZ"}
-{"/rva":615168,"/size":272,"/vaddr":6443066112,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":615344,"/size":272,"/vaddr":6443066288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":887184,"/size":0,"/vaddr":6443338128,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
 {"/rva":343328,"/size":0,"/vaddr":6442794272,"@id":"EngEraseSurface"}
 {"/rva":326892,"/size":148,"/vaddr":6442777836,"@id":"GetDefaultDestinationProfile"}
@@ -14,7 +14,7 @@
 {"/rva":346624,"/size":0,"/vaddr":6442797568,"@id":"NtUserClearForeground"}
 {"/rva":348624,"/size":0,"/vaddr":6442799568,"@id":"NtUserInjectGesture"}
 {"/rva":334544,"/size":0,"/vaddr":6442785488,"@id":"NtUserMoveWindow"}
-{"/rva":538208,"/size":432,"/vaddr":6442989152,"@id":"Pie"}
+{"/rva":538240,"/size":432,"/vaddr":6442989184,"@id":"Pie"}
 {"/rva":340032,"/size":16,"/vaddr":6442790976,"@id":"ZwGdiDdDDICreateOverlay"}
 {"/rva":333232,"/size":16,"/vaddr":6442784176,"@id":"ZwGdiSelectBitmap"}
 {"/rva":335312,"/size":16,"/vaddr":6442786256,"@id":"ZwGdiUnrealizeObject"}

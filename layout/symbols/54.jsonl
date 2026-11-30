@@ -1,8 +1,8 @@
-{"/rva":668312,"/size":280,"/vaddr":6443119256,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
+{"/rva":668584,"/size":280,"/vaddr":6443119528,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
 {"/rva":145328,"/size":0,"/vaddr":6442596272,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":184912,"/size":112,"/vaddr":6442635856,"@id":"?ligatureArray@MkLigaPosSubTable@@QEAA?AVotlLigatureArrayTable@@PEBE@Z"}
 {"/rva":455788,"/size":204,"/vaddr":6442906732,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
-{"/rva":522492,"/size":60,"/vaddr":6442973436,"@id":"MF16_DeleteRgn"}
+{"/rva":522524,"/size":60,"/vaddr":6442973468,"@id":"MF16_DeleteRgn"}
 {"/rva":344224,"/size":0,"/vaddr":6442795168,"@id":"NtGdiGetGlyphOutline"}
 {"/rva":347056,"/size":0,"/vaddr":6442798000,"@id":"NtUserDwmGetRemoteSessionOcclusionEvent"}
 {"/rva":347600,"/size":0,"/vaddr":6442798544,"@id":"NtUserGetGestureInfo"}
