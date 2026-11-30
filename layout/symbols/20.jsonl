@@ -3,7 +3,7 @@
 {"/rva":16964,"/size":260,"/vaddr":6442467908,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
 {"/rva":660424,"/size":56,"/vaddr":6443111368,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/rva":180508,"/size":388,"/vaddr":6442631452,"@id":"?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@@Z"}
-{"/rva":720328,"/size":132,"/vaddr":6443171272,"@id":"?ValidateArabicString@ShapingLibraryInternal@@YAHPEB_WK@Z"}
+{"/rva":720132,"/size":132,"/vaddr":6443171076,"@id":"?ValidateArabicString@ShapingLibraryInternal@@YAHPEB_WK@Z"}
 {"/rva":202092,"/size":0,"/vaddr":6442653036,"@id":"?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAJPEBE@Z"}
 {"/rva":516376,"/size":156,"/vaddr":6442967320,"@id":"AddDCToObjectMetaList16"}
 {"/rva":333104,"/size":0,"/vaddr":6442784048,"@id":"DdEntry11"}

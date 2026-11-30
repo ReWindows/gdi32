@@ -3,7 +3,7 @@
 {"/rva":1341088,"/size":0,"/vaddr":6443792032,"@id":"??_C@_1HE@KHKFDJCJ@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":659028,"/size":264,"/vaddr":6443109972,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
 {"/rva":13152,"/size":0,"/vaddr":6442464096,"@id":"?IndicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":756032,"/size":168,"/vaddr":6443206976,"@id":"?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
+{"/rva":755840,"/size":168,"/vaddr":6443206784,"@id":"?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":57832,"/size":0,"/vaddr":6442508776,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
 {"/rva":181180,"/size":0,"/vaddr":6442632124,"@id":"?Resize@?$MemoryBuffer@UotlFeatureDesc@@@@QEAAHJ@Z"}
 {"/rva":473776,"/size":416,"/vaddr":6442924720,"@id":"AddFontResourceTracking"}

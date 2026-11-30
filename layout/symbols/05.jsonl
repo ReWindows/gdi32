@@ -7,7 +7,7 @@
 {"/rva":341312,"/size":0,"/vaddr":6442792256,"@id":"EngCreateDeviceSurface"}
 {"/rva":278176,"/size":88,"/vaddr":6442729120,"@id":"GetHFONT"}
 {"/rva":139232,"/size":528,"/vaddr":6442590176,"@id":"LpkGetNextWord"}
-{"/rva":742112,"/size":352,"/vaddr":6443193056,"@id":"LpkInternalPSMTextOut"}
+{"/rva":741920,"/size":352,"/vaddr":6443192864,"@id":"LpkInternalPSMTextOut"}
 {"/rva":337808,"/size":0,"/vaddr":6442788752,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/rva":340944,"/size":0,"/vaddr":6442791888,"@id":"NtGdiDvpGetVideoPortInputFormats"}
 {"/rva":341648,"/size":0,"/vaddr":6442792592,"@id":"NtGdiEnumFonts"}

@@ -86,10 +86,10 @@ inline constexpr VTableSlotLayout vtable_slots[] = {
     {0x147570U, 9U, 0xA19D0U, "?GetCache@ClientData@@UEAAJKPEAPEBXPEAJPEAK@Z", "public: virtual long __cdecl ClientData::GetCache(unsigned long, void const * *, long *, unsigned long *)", false, 0},
     {0x147570U, 10U, 0x55410U, nullptr, nullptr, true, 0},
     {0x147570U, 11U, 0x55460U, nullptr, nullptr, true, 0},
-    {0x147570U, 12U, 0xB0670U, nullptr, nullptr, true, 0},
-    {0x147570U, 13U, 0xB0740U, nullptr, nullptr, true, 0},
-    {0x147570U, 14U, 0xB09E0U, nullptr, nullptr, true, 0},
-    {0x147670U, 0U, 0xB6880U, "?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z", "private: virtual long __cdecl MyanmarEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)", false, 0},
+    {0x147570U, 12U, 0xB05B0U, nullptr, nullptr, true, 0},
+    {0x147570U, 13U, 0xB0680U, nullptr, nullptr, true, 0},
+    {0x147570U, 14U, 0xB0920U, nullptr, nullptr, true, 0},
+    {0x147670U, 0U, 0xB67C0U, "?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z", "private: virtual long __cdecl MyanmarEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)", false, 0},
     {0, 0, 0, nullptr, nullptr, true, 0},
 };
 inline constexpr std::size_t vtable_slot_count = (sizeof(vtable_slots) / sizeof(vtable_slots[0])) - 1;

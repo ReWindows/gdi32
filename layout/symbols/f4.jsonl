@@ -1,7 +1,7 @@
 {"/rva":285736,"/size":0,"/vaddr":6442736680,"@id":"?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":220204,"/size":0,"/vaddr":6442671148,"@id":"?GlyphsSubstituted@otlCacheManager@@QEAAXPEAVotlList@@GGGAEAVotlResourceMgr@@@Z"}
-{"/rva":793060,"/size":788,"/vaddr":6443244004,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAJPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
-{"/rva":612592,"/size":144,"/vaddr":6443063536,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":792868,"/size":788,"/vaddr":6443243812,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAJPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
+{"/rva":612688,"/size":144,"/vaddr":6443063632,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":337520,"/size":0,"/vaddr":6442788464,"@id":"DDCCIGetVCPFeature"}
 {"/rva":469600,"/size":32,"/vaddr":6442920544,"@id":"DvpGetVideoSignalStatus"}
 {"/rva":487664,"/size":368,"/vaddr":6442938608,"@id":"GetLogColorSpaceA"}

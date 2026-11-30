@@ -1,6 +1,6 @@
-{"/rva":718124,"/size":156,"/vaddr":6443169068,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
-{"/rva":720588,"/size":60,"/vaddr":6443171532,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/rva":614560,"/size":0,"/vaddr":6443065504,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":717928,"/size":156,"/vaddr":6443168872,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
+{"/rva":720392,"/size":60,"/vaddr":6443171336,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/rva":610656,"/size":0,"/vaddr":6443061600,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":273488,"/size":36,"/vaddr":6442724432,"@id":"CreateICW"}
 {"/rva":463760,"/size":288,"/vaddr":6442914704,"@id":"D3DKMTRegisterTrimNotification"}
 {"/procedure_size":537,"/rva":308384,"/size":537,"/vaddr":6442759328,"@id":"DuplicateDriverInfo5W"}

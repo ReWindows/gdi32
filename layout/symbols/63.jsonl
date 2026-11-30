@@ -20,5 +20,5 @@
 {"/rva":344000,"/size":16,"/vaddr":6442794944,"@id":"ZwQueryCompositionInputSink"}
 {"/rva":346672,"/size":16,"/vaddr":6442797616,"@id":"ZwUserInitializeTouchInjection"}
 {"/rva":1329600,"/size":0,"/vaddr":6443780544,"@id":"__real@3f800000"}
-{"/procedure_size":233,"/rva":723424,"/size":233,"/vaddr":6443174368,"@id":"ag_action_4_er_proc"}
+{"/procedure_size":233,"/rva":723232,"/size":233,"/vaddr":6443174176,"@id":"ag_action_4_er_proc"}
 {"/rva":875808,"/size":0,"/vaddr":6443326752,"@id":"g_Feature_69266746_57104095_FeatureDescriptorDetails"}
