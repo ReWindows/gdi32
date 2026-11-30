@@ -1,11 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41924,"/size":555,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166968,"/size":202,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242896,"/size":988,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637984,"/size":64,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550656,"/size":144,"@id":"CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366688,"/size":32,"@id":"NtUserEnableIAMAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368576,"/size":32,"@id":"NtUserGetRawInputData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339552,"/size":32,"@id":"NtUserShowCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157792,"/size":272,"@id":"SetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308432,"/size":236,"@id":"UMPDDrvEnableDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337944,"/size":108,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70016,"/size":64,"@id":"CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12064,"/size":80,"@id":"SetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65356,"/size":98,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50848,"/size":32,"@id":"__imp_load_NtGdiCreateServerMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62176,"/size":32,"@id":"__imp_load_SetBitmapDimensionEx"}

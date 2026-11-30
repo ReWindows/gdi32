@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44140,"/size":64,"@id":"?CopySyllableIntoCharBuffer@UniversalEngineShaper@@IEAAXAEAVCShapingString@@GGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42792,"/size":556,"@id":"?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197776,"/size":5184,"@id":"?apply@otlChainingLookup@@QEAAJJPEAVotlList@@0AEAVotlResourceMgr@@GGJGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326336,"/size":64,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559744,"/size":48,"@id":"CreateDIBPatternBrushPt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348800,"/size":32,"@id":"NtDCompositionReleaseResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349280,"/size":32,"@id":"NtDCompositionSetResourceReferenceArrayProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369856,"/size":32,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373632,"/size":32,"@id":"NtUserSwitchDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338232,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21408,"/size":16,"@id":"CreateDIBPatternBrushPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53632,"/size":32,"@id":"__imp_load_NtGdiGetCharacterPlacementW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65454,"/size":12,"@id":"memcpy"}

@@ -1,9 +1,4 @@
-{"@id":"?EnumScripts@@YAHPEBUScriptRecord@@HPEBEPEAI@Z","symbol_ids":["?EnumScripts@@YAHPEBUScriptRecord@@HPEBEPEAI@Z","EnumScripts"]}
-{"@id":"?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@JPEBE@Z","symbol_ids":["?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@JPEBE@Z"]}
-{"@id":"?GetCache@COtlsClient@@UEAAJKPEAPEBXPEAJPEAK@Z","symbol_ids":["?GetCache@COtlsClient@@UEAAJKPEAPEBXPEAJPEAK@Z","COtlsClient::GetCache"]}
-{"@id":"?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z","symbol_ids":["?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z","ScriptGetCMapWithSurrogate"]}
-{"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z","symbol_ids":["?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"]}
-{"@id":"DdCreateMoComp","symbol_ids":["DdCreateMoComp"]}
-{"@id":"NtUserMagControl","symbol_ids":["NtUserMagControl","ZwUserMagControl"]}
 {"@id":"PlayEnhMetaFileRecord","symbol_ids":["PlayEnhMetaFileRecord"]}
-{"@id":"RoundRect","symbol_ids":["RoundRect"]}
+{"@id":"RoundRect","symbol_ids":["RoundRect","RoundRectStub"]}
+{"@id":"__imp_load_GdiPlayEMF","symbol_ids":["__imp_load_GdiPlayEMF"]}
+{"@id":"__imp_load_NtGdiGetObjectBitmapHandle","symbol_ids":["__imp_load_NtGdiGetObjectBitmapHandle"]}

@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":189468,"/size":376,"@id":"?FillLookupUsageBits@@YA_NVotlFeatureListTable@@PEBEGPEAEGPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19360,"/size":135,"@id":"?RePositionOtlGlyphsWithFallback@ShapingLibraryInternal@@YAJPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111JJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797528,"/size":232,"@id":"?ReorderVModPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639296,"/size":64,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504400,"/size":32,"@id":"DvpAcquireNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507632,"/size":16,"@id":"GdiEntry7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617976,"/size":128,"@id":"MF_RealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365408,"/size":32,"@id":"NtUserChangeDisplaySettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366784,"/size":32,"@id":"NtUserEnableTouchPad"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657328,"/size":576,"@id":"ScriptGetFontFeatureTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43152,"/size":16,"@id":"GdiEntry7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33472,"/size":32,"@id":"__imp_load_CreateDIBPatternBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53152,"/size":32,"@id":"__imp_load_NtGdiForceUFIMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26736,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_path_l1_1_0_dll"}

@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":102920,"/size":28,"@id":"?CountBits@@YAHE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738984,"/size":196,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91808,"/size":192,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356384,"/size":32,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311520,"/size":468,"@id":"GdiGetSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615748,"/size":220,"@id":"MF_GradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350496,"/size":32,"@id":"NtGdiClearBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364672,"/size":32,"@id":"NtSetCompositionSurfaceOutOfFrameDirectFlipNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652132,"/size":172,"@id":"StartDocPrinterWEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545184,"/size":48,"@id":"StringCchLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30784,"/size":16,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43920,"/size":16,"@id":"GdiGetSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49824,"/size":16,"@id":"NtGdiClearBrushAttributes"}

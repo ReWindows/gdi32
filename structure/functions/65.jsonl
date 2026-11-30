@@ -1,14 +1,11 @@
-{"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z","symbol_ids":["?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"]}
-{"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z","symbol_ids":["?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z","ShapingLibraryInternal::ReorderGlyphForward"]}
-{"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z","symbol_ids":["?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z","AutoBuffer<unsigned char,160>::SetSize"]}
-{"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z","symbol_ids":["?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"]}
-{"@id":"D3DKMTAcquireSwapChain","symbol_ids":["D3DKMTAcquireSwapChain","NtGdiDdDDIAcquireSwapChain","ZwGdiDdDDIAcquireSwapChain"]}
-{"@id":"DDCCIGetCapabilitiesString","symbol_ids":["DDCCIGetCapabilitiesString","NtGdiDDCCIGetCapabilitiesString","ZwGdiDDCCIGetCapabilitiesString"]}
+{"@id":"D3DKMTAcquireSwapChain","symbol_ids":["D3DKMTAcquireSwapChain","NtGdiDdDDIAcquireSwapChain"]}
+{"@id":"DDCCIGetCapabilitiesString","symbol_ids":["DDCCIGetCapabilitiesString","NtGdiDDCCIGetCapabilitiesString"]}
 {"@id":"DeleteColorSpace","symbol_ids":["DeleteColorSpace"]}
-{"@id":"FONTOBJ_pifi","symbol_ids":["FONTOBJ_pifi","NtGdiFONTOBJ_pifi","ZwGdiFONTOBJ_pifi"]}
+{"@id":"FONTOBJ_pifi","symbol_ids":["FONTOBJ_pifi","NtGdiFONTOBJ_pifi"]}
 {"@id":"GetWinMetaFileBits","symbol_ids":["GetWinMetaFileBits"]}
-{"@id":"MF16_BitBlt","symbol_ids":["MF16_BitBlt"]}
-{"@id":"MF_SetWorldTransform","symbol_ids":["MF_SetWorldTransform"]}
-{"@id":"NtGdiDvpGetVideoSignalStatus","symbol_ids":["NtGdiDvpGetVideoSignalStatus","ZwGdiDvpGetVideoSignalStatus"]}
-{"@id":"NtUserSelectPalette","symbol_ids":["NtUserSelectPalette","ZwUserSelectPalette"]}
-{"@id":"NtUserSetProcessDpiAwareness","symbol_ids":["NtUserSetProcessDpiAwareness","ZwUserSetProcessDpiAwareness"]}
+{"@id":"NtGdiDvpGetVideoSignalStatus","symbol_ids":["NtGdiDvpGetVideoSignalStatus"]}
+{"@id":"__imp_load_ExtCreatePen","symbol_ids":["__imp_load_ExtCreatePen"]}
+{"@id":"__imp_load_NtGdiCreateCompatibleBitmap","symbol_ids":["__imp_load_NtGdiCreateCompatibleBitmap"]}
+{"@id":"__imp_load_NtGdiModifyWorldTransform","symbol_ids":["__imp_load_NtGdiModifyWorldTransform"]}
+{"@id":"__imp_load_NtGdiRoundRect","symbol_ids":["__imp_load_NtGdiRoundRect"]}
+{"@id":"__imp_load_UpdateICMRegKeyA","symbol_ids":["__imp_load_UpdateICMRegKeyA"]}

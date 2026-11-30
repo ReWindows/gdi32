@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":102948,"/size":638,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129668,"/size":108,"@id":"CBImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353984,"/size":32,"@id":"D3DKMTOfferAllocations"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499632,"/size":48,"@id":"DdCanCreateSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268776,"/size":152,"@id":"EnumFontsInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156816,"/size":880,"@id":"ExtSelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545520,"/size":112,"@id":"GetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365088,"/size":32,"@id":"NtUserAddClipboardFormatListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365600,"/size":32,"@id":"NtUserChildWindowFromPointEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339520,"/size":32,"@id":"NtUserSetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29488,"/size":16,"@id":"D3DKMTOfferAllocations"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12480,"/size":96,"@id":"ExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20128,"/size":16,"@id":"GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26000,"/size":32,"@id":"__imp_load_GetEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57328,"/size":32,"@id":"__imp_load_NtGdiPtVisible"}

@@ -1,11 +1,7 @@
-{"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z","symbol_ids":["?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"]}
-{"@id":"?AddFeatureDetails@@YAXJAEBVotlFeatureRecord@@PEAUotlFeatureDef@@@Z","symbol_ids":["?AddFeatureDetails@@YAXJAEBVotlFeatureRecord@@PEAUotlFeatureDef@@@Z"]}
-{"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z","symbol_ids":["?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"]}
-{"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z","symbol_ids":["?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"]}
-{"@id":"D3DKMTSetSyncRefreshCountWaitTarget","symbol_ids":["D3DKMTSetSyncRefreshCountWaitTarget","NtGdiDdDDISetSyncRefreshCountWaitTarget","ZwGdiDdDDISetSyncRefreshCountWaitTarget"]}
-{"@id":"D3DKMTWaitForSynchronizationObjectFromGpu","symbol_ids":["D3DKMTWaitForSynchronizationObjectFromGpu","NtGdiDdDDIWaitForSynchronizationObjectFromGpu","ZwGdiDdDDIWaitForSynchronizationObjectFromGpu"]}
-{"@id":"EditDrawText","symbol_ids":["EditDrawText"]}
+{"@id":"D3DKMTSetSyncRefreshCountWaitTarget","symbol_ids":["D3DKMTSetSyncRefreshCountWaitTarget","NtGdiDdDDISetSyncRefreshCountWaitTarget"]}
+{"@id":"D3DKMTWaitForSynchronizationObjectFromGpu","symbol_ids":["D3DKMTWaitForSynchronizationObjectFromGpu","NtGdiDdDDIWaitForSynchronizationObjectFromGpu"]}
 {"@id":"GdiConvertBitmapV5","symbol_ids":["GdiConvertBitmapV5"]}
 {"@id":"PlgBlt","symbol_ids":["PlgBlt"]}
-{"@id":"pcfCreateCFONT","symbol_ids":["pcfCreateCFONT"]}
+{"@id":"SelectObjectImpl","symbol_ids":["SelectObjectImpl"]}
+{"@id":"__imp_load_NtGdiGetDeviceGammaRamp","symbol_ids":["__imp_load_NtGdiGetDeviceGammaRamp"]}
 {"@id":"vSetPldc","symbol_ids":["vSetPldc"]}

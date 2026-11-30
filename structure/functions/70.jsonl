@@ -1,13 +1,2 @@
-{"@id":"??_GCUspShapingCacheWriterBuffer@@QEAAPEAXI@Z","symbol_ids":["??_GCUspShapingCacheWriterBuffer@@QEAAPEAXI@Z","CUspShapingCacheWriterBuffer::`scalar deleting destructor'"]}
-{"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ","symbol_ids":["?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"]}
-{"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAJJPEBEPEAG@Z","symbol_ids":["?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAJJPEBEPEAG@Z"]}
-{"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ","symbol_ids":["?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ","MDC::perclClipBoundsGet"]}
-{"@id":"DdEntry17","symbol_ids":["DdEntry17","NtGdiDdCreateD3DBuffer","ZwGdiDdCreateD3DBuffer"]}
-{"@id":"EditProcessMenu","symbol_ids":["EditProcessMenu"]}
-{"@id":"MF_EllipseRect","symbol_ids":["MF_EllipseRect"]}
-{"@id":"NtNotifyPresentToCompositionSurface","symbol_ids":["NtNotifyPresentToCompositionSurface","ZwNotifyPresentToCompositionSurface"]}
-{"@id":"NtUserRegisterPointerInputTarget","symbol_ids":["NtUserRegisterPointerInputTarget","ZwUserRegisterPointerInputTarget"]}
-{"@id":"ReAllocCallback","symbol_ids":["ReAllocCallback"]}
-{"@id":"UspFreeMem","symbol_ids":["UspFreeMem"]}
-{"@id":"bComputeCharWidths","symbol_ids":["bComputeCharWidths"]}
-{"@id":"vTextMetricWToTextMetricStrict","symbol_ids":["vTextMetricWToTextMetricStrict"]}
+{"@id":"DdEntry17","symbol_ids":["DdEntry17","NtGdiDdCreateD3DBuffer"]}
+{"@id":"GdiGetEntry","symbol_ids":["GdiGetEntry"]}

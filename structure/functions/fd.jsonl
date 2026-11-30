@@ -1,10 +1,9 @@
-{"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
-{"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z","symbol_ids":["?main_searchA@@YAHPEAUAC@@PEAE@Z"]}
-{"@id":"D3DKMTDestroyDCFromMemory","symbol_ids":["D3DKMTDestroyDCFromMemory","NtGdiDdDDIDestroyDCFromMemory","ZwGdiDdDDIDestroyDCFromMemory"]}
+{"@id":"D3DKMTDestroyDCFromMemory","symbol_ids":["D3DKMTDestroyDCFromMemory","NtGdiDdDDIDestroyDCFromMemory"]}
 {"@id":"DeleteObject","symbol_ids":["DeleteObject"]}
 {"@id":"GdiEntry2","symbol_ids":["GdiEntry2"]}
-{"@id":"LpkGetTextExtentExPoint","symbol_ids":["LpkGetTextExtentExPoint"]}
-{"@id":"ScriptRecordDigitSubstitution","symbol_ids":["ScriptRecordDigitSubstitution"]}
-{"@id":"bFToL","symbol_ids":["bFToL"]}
-{"@id":"vFreeMF16","symbol_ids":["vFreeMF16"]}
+{"@id":"IsGetNearestPaletteIndexPresent","symbol_ids":["IsGetNearestPaletteIndexPresent"]}
+{"@id":"__imp_load_CreateBrushIndirect","symbol_ids":["__imp_load_CreateBrushIndirect"]}
+{"@id":"__imp_load_GdiEntry2","symbol_ids":["__imp_load_GdiEntry2"]}
+{"@id":"__imp_load_GdiEntry6","symbol_ids":["__imp_load_GdiEntry6"]}
+{"@id":"__imp_load_GdiGetCharDimensions","symbol_ids":["__imp_load_GdiGetCharDimensions"]}
+{"@id":"__imp_load_NtGdiGradientFill","symbol_ids":["__imp_load_NtGdiGradientFill"]}

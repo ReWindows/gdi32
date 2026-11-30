@@ -1,17 +1,8 @@
-{"/rva":1371936,"/size":0,"/vaddr":6443822880,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
-{"/rva":504704,"/size":48,"/vaddr":6442955648,"@id":"DvpGetVideoPortConnectInfo"}
-{"/rva":298672,"/size":1296,"/vaddr":6442749616,"@id":"ExtEscape"}
-{"/rva":522952,"/size":212,"/vaddr":6442973896,"@id":"IcmCreateColorSpaceByName"}
-{"/rva":352896,"/size":0,"/vaddr":6442803840,"@id":"NtGdiDdDDIEvict"}
-{"/rva":356512,"/size":0,"/vaddr":6442807456,"@id":"NtGdiDdDestroyMoComp"}
-{"/rva":362432,"/size":0,"/vaddr":6442813376,"@id":"NtGdiRemoveFontResourceW"}
-{"/rva":343456,"/size":0,"/vaddr":6442794400,"@id":"NtUserOpenWindowStation"}
-{"/rva":371776,"/size":0,"/vaddr":6442822720,"@id":"NtUserRemoveInjectionDevice"}
-{"/rva":373024,"/size":0,"/vaddr":6442823968,"@id":"NtUserSetSystemTimer"}
-{"/procedure_size":444,"/rva":160752,"/size":444,"/vaddr":6442611696,"@id":"ShapingDrawGlyphs"}
-{"/procedure_size":128,"/rva":328000,"/size":128,"/vaddr":6442778944,"@id":"ShapingGetCombiningOptions"}
-{"/procedure_size":290,"/rva":92868,"/size":290,"/vaddr":6442543812,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned short>"}
-{"/rva":351648,"/size":32,"/vaddr":6442802592,"@id":"ZwGdiDdDDIAcquireKeyedMutex2"}
-{"/rva":339392,"/size":32,"/vaddr":6442790336,"@id":"ZwGdiIntersectClipRect"}
-{"/rva":367936,"/size":32,"/vaddr":6442818880,"@id":"ZwUserGetMenuIndex"}
-{"/rva":836016,"/size":0,"/vaddr":6443286960,"@id":"__imp_HeapSize"}
+{"/rva":71552,"/size":128,"/vaddr":6442522496,"@id":"ExtEscape"}
+{"/rva":64044,"/size":0,"/vaddr":6442514988,"@id":"IsStrokePathImplPresent"}
+{"/rva":28960,"/size":16,"/vaddr":6442479904,"@id":"NtGdiDdDDIEvict"}
+{"/rva":35232,"/size":16,"/vaddr":6442486176,"@id":"NtGdiDdDestroyMoComp"}
+{"/rva":57600,"/size":16,"/vaddr":6442508544,"@id":"NtGdiRemoveFontResourceW"}
+{"/rva":198440,"/size":0,"/vaddr":6442649384,"@id":"__imp_NtGdiDdGetAvailDriverMemory"}
+{"/rva":41488,"/size":32,"/vaddr":6442492432,"@id":"__imp_load_GdiArtificialDecrementDriver"}
+{"/rva":41056,"/size":32,"/vaddr":6442492000,"@id":"__imp_load_NtGdiFONTOBJ_vGetInfo"}

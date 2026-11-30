@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":289296,"/size":64,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79796,"/size":228,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358304,"/size":32,"@id":"DdEntry0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327168,"/size":32,"@id":"GdiStartPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342752,"/size":32,"@id":"NtGdiExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362592,"/size":32,"@id":"NtGdiSTROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370560,"/size":32,"@id":"NtUserNotifyIMEStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115904,"/size":96,"@id":"UspProcessAttach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34512,"/size":16,"@id":"DdEntry0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45264,"/size":16,"@id":"GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31216,"/size":16,"@id":"NtGdiExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57888,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22992,"/size":32,"@id":"__imp_load_GetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50896,"/size":32,"@id":"__imp_load_NtGdiCreateSessionMappedDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61792,"/size":32,"@id":"__imp_load_ScaleViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62368,"/size":32,"@id":"__imp_load_SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63616,"/size":32,"@id":"__imp_load_UnloadNetworkFonts"}

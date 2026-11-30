@@ -1,8 +1,7 @@
-{"@id":"?ReadDataFromCache@@YAJPEBXJPEAPEAXJPEAJ@Z","symbol_ids":["?ReadDataFromCache@@YAJPEBXJPEAPEAXJPEAJ@Z"]}
-{"@id":"?ShapeThaiLaoText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z","symbol_ids":["?ShapeThaiLaoText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z","ShapingLibraryInternal::ShapeThaiLaoText"]}
-{"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"D3dContextCreate","symbol_ids":["D3dContextCreate"]}
-{"@id":"GlmfEndPlayback","symbol_ids":["GlmfEndPlayback"]}
-{"@id":"IcmCreateColorTransform","symbol_ids":["IcmCreateColorTransform"]}
-{"@id":"NtUserBuildHwndList","symbol_ids":["NtUserBuildHwndList","ZwUserBuildHwndList"]}
-{"@id":"NtUserSetMenu","symbol_ids":["NtUserSetMenu","ZwUserSetMenu"]}
+{"@id":"SetMiterLimitImpl","symbol_ids":["SetMiterLimitImpl"]}
+{"@id":"__imp_load_NtGdiCheckBitmapBits","symbol_ids":["__imp_load_NtGdiCheckBitmapBits"]}
+{"@id":"__imp_load_NtGdiEngDeleteSurface","symbol_ids":["__imp_load_NtGdiEngDeleteSurface"]}
+{"@id":"__imp_load_NtGdiFONTOBJ_pifi","symbol_ids":["__imp_load_NtGdiFONTOBJ_pifi"]}
+{"@id":"__imp_load_NtGdiGetBitmapDimension","symbol_ids":["__imp_load_NtGdiGetBitmapDimension"]}
+{"@id":"__imp_load_RemoveFontResourceTracking","symbol_ids":["__imp_load_RemoveFontResourceTracking"]}
+{"@id":"__imp_load_SetBkColor","symbol_ids":["__imp_load_SetBkColor"]}

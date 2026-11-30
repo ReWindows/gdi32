@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9664,"/size":280,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592480,"/size":64,"@id":"EngMultiByteToWideChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597872,"/size":256,"@id":"GetEnhMetaFilePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346848,"/size":32,"@id":"NtGdiEndPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346880,"/size":32,"@id":"NtGdiFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347488,"/size":32,"@id":"NtUserActivateKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365152,"/size":32,"@id":"NtUserAutoPromoteMouseInPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371232,"/size":32,"@id":"NtUserRegisterManipulationThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371264,"/size":32,"@id":"NtUserRegisterPointerDeviceNotifications"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39408,"/size":16,"@id":"EngMultiByteToWideChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46656,"/size":16,"@id":"GetEnhMetaFilePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52416,"/size":16,"@id":"NtGdiEndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52992,"/size":16,"@id":"NtGdiFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39520,"/size":32,"@id":"__imp_load_EngQueryEMFInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42112,"/size":32,"@id":"__imp_load_GdiConvertToDevmodeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38080,"/size":32,"@id":"__imp_load_NtGdiEngCheckAbort"}

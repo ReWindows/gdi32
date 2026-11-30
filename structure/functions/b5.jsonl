@@ -1,9 +1,9 @@
-{"@id":"?ShlLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z","symbol_ids":["?ShlLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z","ShlLoadTbl"]}
-{"@id":"D3DKMTOpenAdapterFromDeviceName","symbol_ids":["D3DKMTOpenAdapterFromDeviceName","NtGdiDdDDIOpenAdapterFromDeviceName","ZwGdiDdDDIOpenAdapterFromDeviceName"]}
-{"@id":"NtGdiGetBitmapDimension","symbol_ids":["NtGdiGetBitmapDimension","ZwGdiGetBitmapDimension"]}
-{"@id":"NtGdiUpdateColors","symbol_ids":["NtGdiUpdateColors","ZwGdiUpdateColors"]}
-{"@id":"NtUserGetWindowBand","symbol_ids":["NtUserGetWindowBand","ZwUserGetWindowBand"]}
-{"@id":"NtUserSetManipulationInputTarget","symbol_ids":["NtUserSetManipulationInputTarget","ZwUserSetManipulationInputTarget"]}
-{"@id":"NtUserUserHandleGrantAccess","symbol_ids":["NtUserUserHandleGrantAccess","ZwUserUserHandleGrantAccess"]}
-{"@id":"RemoveFontResourceEntry","symbol_ids":["RemoveFontResourceEntry"]}
+{"@id":"D3DKMTOpenAdapterFromDeviceName","symbol_ids":["D3DKMTOpenAdapterFromDeviceName","NtGdiDdDDIOpenAdapterFromDeviceName"]}
+{"@id":"NtGdiGetBitmapDimension","symbol_ids":["NtGdiGetBitmapDimension"]}
+{"@id":"NtGdiUpdateColors","symbol_ids":["NtGdiUpdateColors"]}
 {"@id":"SetTextCharacterExtra","symbol_ids":["SetTextCharacterExtra"]}
+{"@id":"__imp_load_GetObjectW","symbol_ids":["__imp_load_GetObjectW"]}
+{"@id":"__imp_load_NtGdiCreatePen","symbol_ids":["__imp_load_NtGdiCreatePen"]}
+{"@id":"__imp_load_NtGdiEngCreatePalette","symbol_ids":["__imp_load_NtGdiEngCreatePalette"]}
+{"@id":"__imp_load_NtGdiGetBoundsRect","symbol_ids":["__imp_load_NtGdiGetBoundsRect"]}
+{"@id":"__imp_load_NtGdiSaveDC","symbol_ids":["__imp_load_NtGdiSaveDC"]}

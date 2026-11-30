@@ -1,9 +1,7 @@
-{"@id":"D3DKMTQueryVidPnExclusiveOwnership","symbol_ids":["D3DKMTQueryVidPnExclusiveOwnership","NtGdiDdDDIQueryVidPnExclusiveOwnership","ZwGdiDdDDIQueryVidPnExclusiveOwnership"]}
-{"@id":"DdEntry26","symbol_ids":["DdEntry26","NtGdiDdFlip","ZwGdiDdFlip"]}
-{"@id":"DdQueryVisRgnUniqueness","symbol_ids":["DdQueryVisRgnUniqueness","NtGdiDdQueryVisRgnUniqueness","ZwGdiDdQueryVisRgnUniqueness"]}
-{"@id":"GetMetaFileBitsEx","symbol_ids":["GetMetaFileBitsEx"]}
-{"@id":"IcmGetProfileSignature","symbol_ids":["IcmGetProfileSignature"]}
-{"@id":"MF_ModifyWorldTransform","symbol_ids":["MF_ModifyWorldTransform"]}
-{"@id":"NtUserConsoleControl","symbol_ids":["NtUserConsoleControl","ZwUserConsoleControl"]}
-{"@id":"NtUserGetThreadState","symbol_ids":["NtUserGetThreadState","ZwUserGetThreadState"]}
-{"@id":"NtUserScrollDC","symbol_ids":["NtUserScrollDC","ZwUserScrollDC"]}
+{"@id":"D3DKMTQueryVidPnExclusiveOwnership","symbol_ids":["D3DKMTQueryVidPnExclusiveOwnership","NtGdiDdDDIQueryVidPnExclusiveOwnership"]}
+{"@id":"DdEntry26","symbol_ids":["DdEntry26","NtGdiDdFlip"]}
+{"@id":"DdQueryVisRgnUniqueness","symbol_ids":["DdQueryVisRgnUniqueness","NtGdiDdQueryVisRgnUniqueness"]}
+{"@id":"GetMetaFileBitsEx","symbol_ids":["GetMetaFileBitsEx","GetMetaFileBitsExStub"]}
+{"@id":"IsCreateDIBitmapPresent","symbol_ids":["IsCreateDIBitmapPresent","IsLPtoDPPresent","IsSetMapModePresent","IsSetPixelPresent","IsSetViewportExtExPresent","IsSetViewportOrgExPresent"]}
+{"@id":"__imp_load_ExcludeClipRect","symbol_ids":["__imp_load_ExcludeClipRect"]}
+{"@id":"__imp_load_SetRelAbs","symbol_ids":["__imp_load_SetRelAbs"]}

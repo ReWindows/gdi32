@@ -1,11 +1,5 @@
-{"@id":"??1CTempMemory@@QEAA@XZ","symbol_ids":["??1CTempMemory@@QEAA@XZ"]}
-{"@id":"?ArabicEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z","symbol_ids":["?ArabicEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z","ArabicEngineDrawGlyphs"]}
-{"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z","symbol_ids":["?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"]}
-{"@id":"?PositionStretchGlyphs@ShapingLibraryInternal@@YAXPEBUSHAPING_PROPERTIES@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJ3PEAUSHAPING_GLYPHOFFSET@@@Z","symbol_ids":["?PositionStretchGlyphs@ShapingLibraryInternal@@YAXPEBUSHAPING_PROPERTIES@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJ3PEAUSHAPING_GLYPHOFFSET@@@Z"]}
-{"@id":"?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z","symbol_ids":["?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"]}
-{"@id":"?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
-{"@id":"?putansA@@YAXPEAUASTA@@H@Z","symbol_ids":["?putansA@@YAXPEAUASTA@@H@Z"]}
-{"@id":"DdWaitForVerticalBlank","symbol_ids":["DdWaitForVerticalBlank"]}
 {"@id":"GetCurrentDpiInfo","symbol_ids":["GetCurrentDpiInfo"]}
 {"@id":"SetTextAlign","symbol_ids":["SetTextAlign"]}
+{"@id":"__imp_load_GdiStartDocEMF","symbol_ids":["__imp_load_GdiStartDocEMF"]}
+{"@id":"__imp_load_GetObjectA","symbol_ids":["__imp_load_GetObjectA"]}
 {"@id":"iRectRelation","symbol_ids":["iRectRelation"]}

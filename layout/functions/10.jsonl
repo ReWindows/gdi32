@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":289508,"/size":310,"@id":"?AllocSizeCache@@YAJHPEAPEAUSIZE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821252,"/size":688,"@id":"?ApplyLookupToSingleGlyph@@YAJJAEBVotlLookupTable@@JAEBUotlMetrics@@PEBEPEAGPEAJPEAUotlPlacement@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633408,"/size":240,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356896,"/size":32,"@id":"DdEntry35"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363776,"/size":32,"@id":"NtGdiUpdateTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368512,"/size":32,"@id":"NtUserGetQueueEventStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35904,"/size":16,"@id":"DdEntry35"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60432,"/size":16,"@id":"NtGdiUpdateTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42448,"/size":32,"@id":"__imp_load_GdiEndDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35584,"/size":32,"@id":"__imp_load_NtGdiD3dContextDestroyAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35200,"/size":32,"@id":"__imp_load_NtGdiDdDestroyMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51088,"/size":32,"@id":"__imp_load_NtGdiDeleteColorTransform"}

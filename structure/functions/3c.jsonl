@@ -1,12 +1,4 @@
-{"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z","symbol_ids":["?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z","CUspShapingDrawingSurface::GenericGlyphOut"]}
-{"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z","symbol_ids":["?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"]}
-{"@id":"?IndicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z","symbol_ids":["?IndicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z","IndicEngineGetGlyphPositions"]}
-{"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z","symbol_ids":["?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"]}
-{"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"EditCchInWidth","symbol_ids":["EditCchInWidth"]}
-{"@id":"IcmInitIcmInfo","symbol_ids":["IcmInitIcmInfo"]}
-{"@id":"IcmReleaseDCColorSpace","symbol_ids":["IcmReleaseDCColorSpace"]}
-{"@id":"NtGdiExtEscape","symbol_ids":["NtGdiExtEscape","ZwGdiExtEscape"]}
-{"@id":"NtUserCreateDesktopEx","symbol_ids":["NtUserCreateDesktopEx","ZwUserCreateDesktopEx"]}
-{"@id":"NtUserToUnicodeEx","symbol_ids":["NtUserToUnicodeEx","ZwUserToUnicodeEx"]}
-{"@id":"ProcessPages","symbol_ids":["ProcessPages"]}
+{"@id":"NtGdiExtEscape","symbol_ids":["NtGdiExtEscape"]}
+{"@id":"__imp_load_GetMiterLimit","symbol_ids":["__imp_load_GetMiterLimit"]}
+{"@id":"__imp_load_NtGdiDdQueryMoCompStatus","symbol_ids":["__imp_load_NtGdiDdQueryMoCompStatus"]}
+{"@id":"__imp_load_NtGdiSetBitmapAttributes","symbol_ids":["__imp_load_NtGdiSetBitmapAttributes"]}

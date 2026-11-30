@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":675600,"/size":48,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22396,"/size":70,"@id":"?GetReorderClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762712,"/size":276,"@id":"?PositionFixedRepeatingPair@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXPEAH000H0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243892,"/size":115,"@id":"?RenderItem@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628064,"/size":176,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352928,"/size":32,"@id":"D3DKMTFlipOverlay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283712,"/size":132,"@id":"GdiGetCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363968,"/size":32,"@id":"NtGdiXLATEOBJ_iXlate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343392,"/size":32,"@id":"NtUserCallHwndParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346624,"/size":32,"@id":"NtUserCheckMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338848,"/size":32,"@id":"NtUserPostMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28976,"/size":16,"@id":"D3DKMTFlipOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43536,"/size":16,"@id":"GdiGetCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60720,"/size":16,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55840,"/size":32,"@id":"__imp_load_NtGdiGetWidthTable"}

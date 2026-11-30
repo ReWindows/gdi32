@@ -1,11 +1,7 @@
-{"@id":"?GetGlyphs@UniversalEngineShaper@@QEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@GPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","symbol_ids":["?GetGlyphs@UniversalEngineShaper@@QEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@GPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"]}
-{"@id":"?GetNumSplitVowelComponents@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z","symbol_ids":["?GetNumSplitVowelComponents@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z"]}
-{"@id":"?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z","symbol_ids":["?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z"]}
-{"@id":"?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z","symbol_ids":["?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z","pmdcAllocMDC"]}
-{"@id":"?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z","symbol_ids":["?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z"]}
 {"@id":"FillPath","symbol_ids":["FillPath"]}
-{"@id":"NtGdiRectangle","symbol_ids":["NtGdiRectangle","ZwGdiRectangle"]}
-{"@id":"NtUserBlockInput","symbol_ids":["NtUserBlockInput","ZwUserBlockInput"]}
-{"@id":"NtUserCreateLocalMemHandle","symbol_ids":["NtUserCreateLocalMemHandle","ZwUserCreateLocalMemHandle"]}
-{"@id":"NtUserSetWindowFeedbackSetting","symbol_ids":["NtUserSetWindowFeedbackSetting","ZwUserSetWindowFeedbackSetting"]}
+{"@id":"NtGdiRectangle","symbol_ids":["NtGdiRectangle"]}
 {"@id":"SelectClipRgn","symbol_ids":["SelectClipRgn"]}
+{"@id":"__imp_load_NtGdiSetTextJustification","symbol_ids":["__imp_load_NtGdiSetTextJustification"]}
+{"@id":"__imp_load_NtGdiXLATEOBJ_cGetPalette","symbol_ids":["__imp_load_NtGdiXLATEOBJ_cGetPalette"]}
+{"@id":"__imp_load_SetViewportOrgEx","symbol_ids":["__imp_load_SetViewportOrgEx"]}
+{"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_3_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_draw_l1_1_3_dll"]}

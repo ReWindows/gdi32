@@ -1,10 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":727788,"/size":44,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160672,"/size":80,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354208,"/size":32,"@id":"D3DKMTOpenResource2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564128,"/size":16,"@id":"EndFormPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359424,"/size":32,"@id":"EngUnlockSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171768,"/size":88,"@id":"LeftEdgeX"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361888,"/size":32,"@id":"NtGdiMakeObjectXferable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364064,"/size":32,"@id":"NtOpenCompositionSurfaceDirtyRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346912,"/size":32,"@id":"NtUserCallHwnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367168,"/size":32,"@id":"NtUserGetComboBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29600,"/size":16,"@id":"D3DKMTOpenResource2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37728,"/size":16,"@id":"EndFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40032,"/size":16,"@id":"EngUnlockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56448,"/size":16,"@id":"NtGdiMakeObjectXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50656,"/size":32,"@id":"__imp_load_NtGdiCreatePaletteInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":32,"@id":"__imp_load_NtGdiDdCreateFullscreenSprite"}

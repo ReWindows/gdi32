@@ -1,5 +1,6 @@
-{"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z","symbol_ids":["?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z","?BoundCheckTableListRecords@ShapingLibraryInternal@@YAHPEBEHHGPEAH@Z"]}
-{"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z","symbol_ids":["?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z","SelectItemFont"]}
-{"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
-{"@id":"D3DKMTCheckSharedResourceAccess","symbol_ids":["D3DKMTCheckSharedResourceAccess","NtGdiDdDDICheckSharedResourceAccess","ZwGdiDdDDICheckSharedResourceAccess"]}
-{"@id":"NtUserSetCoreWindowPartner","symbol_ids":["NtUserSetCoreWindowPartner","ZwUserSetCoreWindowPartner"]}
+{"@id":"D3DKMTCheckSharedResourceAccess","symbol_ids":["D3DKMTCheckSharedResourceAccess","NtGdiDdDDICheckSharedResourceAccess"]}
+{"@id":"FillPathImpl","symbol_ids":["FillPathImpl"]}
+{"@id":"__imp_load_GetTextCharset","symbol_ids":["__imp_load_GetTextCharset"]}
+{"@id":"__imp_load_NtGdiDdBeginMoCompFrame","symbol_ids":["__imp_load_NtGdiDdBeginMoCompFrame"]}
+{"@id":"__imp_load_NtGdiWidenPath","symbol_ids":["__imp_load_NtGdiWidenPath"]}
+{"@id":"__imp_load_UnrealizeObject","symbol_ids":["__imp_load_UnrealizeObject"]}

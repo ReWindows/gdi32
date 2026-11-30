@@ -1,5 +1,3 @@
-{"@id":"MF_AnyClipRect","symbol_ids":["MF_AnyClipRect"]}
-{"@id":"NtUserInternalGetWindowIcon","symbol_ids":["NtUserInternalGetWindowIcon","ZwUserInternalGetWindowIcon"]}
-{"@id":"NtUserQueryBSDRWindow","symbol_ids":["NtUserQueryBSDRWindow","ZwUserQueryBSDRWindow"]}
-{"@id":"NtUserRegisterShellPTPListener","symbol_ids":["NtUserRegisterShellPTPListener","ZwUserRegisterShellPTPListener"]}
+{"@id":"__imp_load_GdiEntry4","symbol_ids":["__imp_load_GdiEntry4"]}
+{"@id":"__imp_load_GdiSetPixelFormat","symbol_ids":["__imp_load_GdiSetPixelFormat"]}
 {"@id":"hdcCreateDCW","symbol_ids":["hdcCreateDCW"]}

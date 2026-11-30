@@ -1,8 +1,9 @@
 {"@id":"#ordinal1002","symbol_ids":["#ordinal1002","DwmHLsurfSetUpdatedId"]}
-{"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z","symbol_ids":["?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z","AllocateAnalysis"]}
-{"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"D3DKMTOpenNtHandleFromName","symbol_ids":["D3DKMTOpenNtHandleFromName","NtGdiDdDDIOpenNtHandleFromName","ZwGdiDdDDIOpenNtHandleFromName"]}
-{"@id":"D3DKMTSetStablePowerState","symbol_ids":["D3DKMTSetStablePowerState","NtGdiDdDDISetStablePowerState","ZwGdiDdDDISetStablePowerState"]}
-{"@id":"NtDCompositionSetDebugCounter","symbol_ids":["NtDCompositionSetDebugCounter","ZwDCompositionSetDebugCounter"]}
-{"@id":"NtUserCallHwndParamLock","symbol_ids":["NtUserCallHwndParamLock","ZwUserCallHwndParamLock"]}
+{"@id":"D3DKMTOpenNtHandleFromName","symbol_ids":["D3DKMTOpenNtHandleFromName","NtGdiDdDDIOpenNtHandleFromName"]}
+{"@id":"D3DKMTSetStablePowerState","symbol_ids":["D3DKMTSetStablePowerState","NtGdiDdDDISetStablePowerState"]}
 {"@id":"PolylineTo","symbol_ids":["PolylineTo"]}
+{"@id":"RestoreDCImpl","symbol_ids":["RestoreDCImpl"]}
+{"@id":"__imp_load_CreatePalette","symbol_ids":["__imp_load_CreatePalette"]}
+{"@id":"__imp_load_NtGdiCreateColorTransform","symbol_ids":["__imp_load_NtGdiCreateColorTransform"]}
+{"@id":"__imp_load_NtGdiSetPUMPDOBJ","symbol_ids":["__imp_load_NtGdiSetPUMPDOBJ"]}
+{"@id":"__imp_load_PolyBezier","symbol_ids":["__imp_load_PolyBezier"]}

@@ -1,11 +1,6 @@
-{"@id":"?HandleOldArabicTTFFont@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z","symbol_ids":["?HandleOldArabicTTFFont@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"]}
-{"@id":"?LegacyArabicShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WJJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z","symbol_ids":["?LegacyArabicShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WJJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z"]}
-{"@id":"?ReallocOtlList@COtlsClient@@UEAAJPEAVotlList@@GGW4otlReallocOptions@@@Z","symbol_ids":["?ReallocOtlList@COtlsClient@@UEAAJPEAVotlList@@GGW4otlReallocOptions@@@Z"]}
-{"@id":"?UnicodeCopyString@@YAHPEA_W0H@Z","symbol_ids":["?UnicodeCopyString@@YAHPEA_W0H@Z"]}
-{"@id":"DdEntry3","symbol_ids":["DdEntry3","NtGdiD3dContextDestroyAll","ZwGdiD3dContextDestroyAll"]}
-{"@id":"NtGdiPtInRegion","symbol_ids":["NtGdiPtInRegion","ZwGdiPtInRegion"]}
-{"@id":"NtUserGetKeyboardLayoutName","symbol_ids":["NtUserGetKeyboardLayoutName","ZwUserGetKeyboardLayoutName"]}
-{"@id":"NtUserInitializeInputDeviceInjection","symbol_ids":["NtUserInitializeInputDeviceInjection","ZwUserInitializeInputDeviceInjection"]}
-{"@id":"NtUserRegisterErrorReportingDialog","symbol_ids":["NtUserRegisterErrorReportingDialog","ZwUserRegisterErrorReportingDialog"]}
+{"@id":"DdEntry3","symbol_ids":["DdEntry3","NtGdiD3dContextDestroyAll"]}
+{"@id":"NtGdiPtInRegion","symbol_ids":["NtGdiPtInRegion"]}
 {"@id":"StretchDIBits","symbol_ids":["StretchDIBits"]}
+{"@id":"__imp_load_CreateDIBPatternBrushPt","symbol_ids":["__imp_load_CreateDIBPatternBrushPt"]}
+{"@id":"__imp_load_NtGdiPATHOBJ_vEnumStart","symbol_ids":["__imp_load_NtGdiPATHOBJ_vEnumStart"]}
 {"@id":"plinkGet","symbol_ids":["plinkGet"]}

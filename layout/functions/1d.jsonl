@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":98136,"/size":321,"@id":"?FindOrCreateFaceCache@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAPEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374624,"/size":32,"@id":"?ShlFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353248,"/size":32,"@id":"D3DKMTGetOverlayState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302320,"/size":456,"@id":"GdiEndPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292096,"/size":28,"@id":"GetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525504,"/size":420,"@id":"IcmEnableForCompatibleDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341472,"/size":32,"@id":"NtGdiDrawStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366656,"/size":32,"@id":"NtUserEnableChildWindowDpiMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656624,"/size":288,"@id":"ScriptStringValidate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573696,"/size":224,"@id":"SetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337894,"/size":14,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29136,"/size":16,"@id":"D3DKMTGetOverlayState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42528,"/size":16,"@id":"GdiEndPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44640,"/size":16,"@id":"GdiPlayScript"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24800,"/size":16,"@id":"GetTextExtentPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51360,"/size":16,"@id":"NtGdiDrawStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22496,"/size":16,"@id":"SetPixelFormat"}

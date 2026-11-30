@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176992,"/size":88,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84500,"/size":133,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627760,"/size":112,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351968,"/size":32,"@id":"D3DKMTCheckSharedResourceAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372192,"/size":32,"@id":"NtUserSetCoreWindowPartner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":16,"@id":"D3DKMTCheckSharedResourceAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41136,"/size":16,"@id":"FillPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24576,"/size":32,"@id":"__imp_load_GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34576,"/size":32,"@id":"__imp_load_NtGdiDdBeginMoCompFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60448,"/size":32,"@id":"__imp_load_NtGdiWidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65216,"/size":32,"@id":"__imp_load_UnrealizeObject"}

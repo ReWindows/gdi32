@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":374752,"/size":16,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAJGPEAPEAUotlPlacement@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48464,"/size":163,"@id":"?ReorderPrebaseTypes@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130960,"/size":230,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68752,"/size":414,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489972,"/size":396,"@id":"CalculateColorTableSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358656,"/size":32,"@id":"EngCopyBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124044,"/size":340,"@id":"ReadDisableMetaFilesRegKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548372,"/size":364,"@id":"UseStretchDIB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730688,"/size":105,"@id":"ag_action_3_r_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38208,"/size":16,"@id":"EngCopyBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41808,"/size":16,"@id":"GdiConvertBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50608,"/size":32,"@id":"__imp_load_NtGdiCreateMetafileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58192,"/size":32,"@id":"__imp_load_NtGdiScaleWindowExtEx"}

@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":726396,"/size":428,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796632,"/size":28,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354048,"/size":32,"@id":"D3DKMTOpenAdapterFromHdc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580708,"/size":944,"@id":"MFP_StartDocW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348128,"/size":32,"@id":"NtDCompositionCurrentBatchId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344224,"/size":32,"@id":"NtGdiCreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364896,"/size":32,"@id":"NtTokenManagerGetOutOfFrameDirectFlipSurfaceUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343584,"/size":32,"@id":"NtUserSetCursorIconData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372544,"/size":32,"@id":"NtUserSetInternalWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279504,"/size":176,"@id":"pldcCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29520,"/size":16,"@id":"D3DKMTOpenAdapterFromHdc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50976,"/size":16,"@id":"NtGdiCreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39952,"/size":32,"@id":"__imp_load_EngUnicodeToMultiByteN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55120,"/size":32,"@id":"__imp_load_NtGdiGetPerBandInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24912,"/size":32,"@id":"__imp_load_RemoveFontMemResourceEx"}

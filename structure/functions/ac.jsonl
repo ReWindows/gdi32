@@ -1,11 +1,6 @@
-{"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"]}
-{"@id":"?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
-{"@id":"CLIPOBJ_cEnumStart","symbol_ids":["CLIPOBJ_cEnumStart","NtGdiCLIPOBJ_cEnumStart","ZwGdiCLIPOBJ_cEnumStart"]}
+{"@id":"CLIPOBJ_cEnumStart","symbol_ids":["CLIPOBJ_cEnumStart","NtGdiCLIPOBJ_cEnumStart"]}
 {"@id":"CreateEnhMetaFileW","symbol_ids":["CreateEnhMetaFileW"]}
-{"@id":"D3DKMTChangeVideoMemoryReservation","symbol_ids":["D3DKMTChangeVideoMemoryReservation","NtGdiDdDDIChangeVideoMemoryReservation","ZwGdiDdDDIChangeVideoMemoryReservation"]}
-{"@id":"D3DKMTGetContextSchedulingPriority","symbol_ids":["D3DKMTGetContextSchedulingPriority","NtGdiDdDDIGetContextSchedulingPriority","ZwGdiDdDDIGetContextSchedulingPriority"]}
-{"@id":"MF_GdiComment","symbol_ids":["MF_GdiComment"]}
-{"@id":"NtUserGetAncestor","symbol_ids":["NtUserGetAncestor","ZwUserGetAncestor"]}
-{"@id":"NtUserOpenDesktop","symbol_ids":["NtUserOpenDesktop","ZwUserOpenDesktop"]}
-{"@id":"NtUserRegisterWindowMessage","symbol_ids":["NtUserRegisterWindowMessage","ZwUserRegisterWindowMessage"]}
+{"@id":"D3DKMTChangeVideoMemoryReservation","symbol_ids":["D3DKMTChangeVideoMemoryReservation","NtGdiDdDDIChangeVideoMemoryReservation"]}
+{"@id":"D3DKMTGetContextSchedulingPriority","symbol_ids":["D3DKMTGetContextSchedulingPriority","NtGdiDdDDIGetContextSchedulingPriority"]}
+{"@id":"__imp_load_NtGdiDdReenableDirectDrawObject","symbol_ids":["__imp_load_NtGdiDdReenableDirectDrawObject"]}
 {"@id":"bDeleteLDC","symbol_ids":["bDeleteLDC"]}

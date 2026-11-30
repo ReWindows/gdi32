@@ -1,11 +1,6 @@
-{"@id":"?CalcBaselineDelta@@YAHPEAUSIZE_CACHE@@0@Z","symbol_ids":["?CalcBaselineDelta@@YAHPEAUSIZE_CACHE@@0@Z"]}
-{"@id":"?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z","symbol_ids":["?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z","CopySurrogatePlaneListFromRegKey"]}
-{"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z","symbol_ids":["?FontHasWesternScript@@YAHPEAUHDC__@@@Z","FontHasWesternScript"]}
-{"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z","symbol_ids":["?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"]}
-{"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z","symbol_ids":["?isValidTableWithArray@@YA_NPEBE_KG10@Z"]}
-{"@id":"AddFontResourceA","symbol_ids":["AddFontResourceA"]}
-{"@id":"CreateCompatibleDCAdvanced","symbol_ids":["CreateCompatibleDCAdvanced"]}
-{"@id":"MF_DoTransparentBlt","symbol_ids":["MF_DoTransparentBlt"]}
-{"@id":"NtUserGetKeyboardLayoutList","symbol_ids":["NtUserGetKeyboardLayoutList","ZwUserGetKeyboardLayoutList"]}
-{"@id":"NtUserSetImeOwnerWindow","symbol_ids":["NtUserSetImeOwnerWindow","ZwUserSetImeOwnerWindow"]}
-{"@id":"__report_securityfailure","symbol_ids":["__report_securityfailure"]}
+{"@id":"AddFontResourceA","symbol_ids":["AddFontResourceA","AddFontResourceAStub"]}
+{"@id":"GetProcessSessionFonts","symbol_ids":["GetProcessSessionFonts"]}
+{"@id":"__imp_load_GdiInitializeLanguagePack","symbol_ids":["__imp_load_GdiInitializeLanguagePack"]}
+{"@id":"__imp_load_InvertRgn","symbol_ids":["__imp_load_InvertRgn"]}
+{"@id":"__imp_load_NtGdiEnumObjects","symbol_ids":["__imp_load_NtGdiEnumObjects"]}
+{"@id":"__imp_load_NtGdiSetBrushAttributes","symbol_ids":["__imp_load_NtGdiSetBrushAttributes"]}

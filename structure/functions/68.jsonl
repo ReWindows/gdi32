@@ -1,10 +1,6 @@
-{"@id":"??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z","symbol_ids":["??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"]}
-{"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z","symbol_ids":["?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"]}
-{"@id":"?vOrder@ERECTL@@QEAAXXZ","symbol_ids":["?vOrder@ERECTL@@QEAAXXZ"]}
 {"@id":"GetFontLanguageInfo","symbol_ids":["GetFontLanguageInfo"]}
-{"@id":"NtDCompositionSetResourceAnimationProperty","symbol_ids":["NtDCompositionSetResourceAnimationProperty","ZwDCompositionSetResourceAnimationProperty"]}
-{"@id":"NtDCompositionUpdatePointerCapture","symbol_ids":["NtDCompositionUpdatePointerCapture","ZwDCompositionUpdatePointerCapture"]}
-{"@id":"NtUpdateInputSinkTransforms","symbol_ids":["NtUpdateInputSinkTransforms","ZwUpdateInputSinkTransforms"]}
-{"@id":"NtUserInvalidateRgn","symbol_ids":["NtUserInvalidateRgn","ZwUserInvalidateRgn"]}
-{"@id":"ScriptPositionSingleGlyph","symbol_ids":["ScriptPositionSingleGlyph"]}
+{"@id":"PolylineToImpl","symbol_ids":["PolylineToImpl"]}
 {"@id":"SwapBuffers","symbol_ids":["SwapBuffers"]}
+{"@id":"__imp_load_NtGdiDwmCreatedBitmapRemotingOutput","symbol_ids":["__imp_load_NtGdiDwmCreatedBitmapRemotingOutput"]}
+{"@id":"__imp_load_NtGdiEnumFonts","symbol_ids":["__imp_load_NtGdiEnumFonts"]}
+{"@id":"__imp_load_NtGdiGetFontResourceInfoInternalW","symbol_ids":["__imp_load_NtGdiGetFontResourceInfoInternalW"]}

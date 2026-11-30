@@ -1,9 +1,6 @@
-{"@id":"?DefaultFree@@YAJPEAX@Z","symbol_ids":["?DefaultFree@@YAJPEAX@Z"]}
-{"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z","symbol_ids":["?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z","CUspShapingDrawingSurface::DrawGlyphs"]}
-{"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z","symbol_ids":["?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"]}
-{"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"EnumFontFamiliesA","symbol_ids":["EnumFontFamiliesA"]}
-{"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath","ZwGdiStrokePath"]}
-{"@id":"NtSetCompositionSurfaceBufferCompositionModeAndOrientation","symbol_ids":["NtSetCompositionSurfaceBufferCompositionModeAndOrientation","ZwSetCompositionSurfaceBufferCompositionModeAndOrientation"]}
-{"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId","symbol_ids":["NtUserGetDisplayAutoRotationPreferencesByProcessId","ZwUserGetDisplayAutoRotationPreferencesByProcessId"]}
-{"@id":"vNewTextMetricExWToNewTextMetricExA","symbol_ids":["vNewTextMetricExWToNewTextMetricExA"]}
+{"@id":"EnumFontFamiliesA","symbol_ids":["EnumFontFamiliesA","EnumFontFamiliesAStub"]}
+{"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath"]}
+{"@id":"__imp_load_CreateEnhMetaFileA","symbol_ids":["__imp_load_CreateEnhMetaFileA"]}
+{"@id":"__imp_load_GdiPlayScript","symbol_ids":["__imp_load_GdiPlayScript"]}
+{"@id":"__imp_load_NtGdiGetNumberOfPhysicalMonitors","symbol_ids":["__imp_load_NtGdiGetNumberOfPhysicalMonitors"]}
+{"@id":"__imp_load_PolyBezierToImpl","symbol_ids":["__imp_load_PolyBezierToImpl"]}

@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":608044,"/size":284,"@id":"MF_AnyClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369824,"/size":32,"@id":"NtUserInternalGetWindowIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370848,"/size":32,"@id":"NtUserQueryBSDRWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371424,"/size":32,"@id":"NtUserRegisterShellPTPListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278332,"/size":1172,"@id":"hdcCreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42976,"/size":32,"@id":"__imp_load_GdiEntry4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45088,"/size":32,"@id":"__imp_load_GdiSetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31552,"/size":16,"@id":"hdcCreateDCW"}

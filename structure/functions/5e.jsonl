@@ -1,9 +1,4 @@
-{"@id":"?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z","symbol_ids":["?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z"]}
-{"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z","symbol_ids":["?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"]}
-{"@id":"?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z","symbol_ids":["?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z","UniversalEngineShaper::RecordGlyphsAndGlyphProperties"]}
-{"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"DdSetOverlayPosition","symbol_ids":["DdSetOverlayPosition"]}
-{"@id":"EngCreateDeviceBitmap","symbol_ids":["EngCreateDeviceBitmap","NtGdiEngCreateDeviceBitmap","ZwGdiEngCreateDeviceBitmap"]}
-{"@id":"EnumEnhMetaFile","symbol_ids":["EnumEnhMetaFile"]}
-{"@id":"IcmTranslateBrushColor","symbol_ids":["IcmTranslateBrushColor"]}
-{"@id":"NtUserSetMirrorRendering","symbol_ids":["NtUserSetMirrorRendering","ZwUserSetMirrorRendering"]}
+{"@id":"EngCreateDeviceBitmap","symbol_ids":["EngCreateDeviceBitmap","NtGdiEngCreateDeviceBitmap"]}
+{"@id":"EnumEnhMetaFile","symbol_ids":["EnumEnhMetaFile","EnumEnhMetaFileStub"]}
+{"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"]}
+{"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"]}

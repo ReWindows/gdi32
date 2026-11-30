@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":149016,"/size":72,"@id":"?CalcBaselineDelta@@YAHPEAUSIZE_CACHE@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97720,"/size":288,"@id":"?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132592,"/size":340,"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169004,"/size":1052,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189844,"/size":112,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508320,"/size":16,"@id":"AddFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641844,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613616,"/size":300,"@id":"MF_DoTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341184,"/size":32,"@id":"NtUserGetKeyboardLayoutList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372512,"/size":32,"@id":"NtUserSetImeOwnerWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337524,"/size":140,"@id":"__report_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68848,"/size":64,"@id":"AddFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24560,"/size":16,"@id":"GetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44032,"/size":32,"@id":"__imp_load_GdiInitializeLanguagePack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64832,"/size":32,"@id":"__imp_load_InvertRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52528,"/size":32,"@id":"__imp_load_NtGdiEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58672,"/size":32,"@id":"__imp_load_NtGdiSetBrushAttributes"}

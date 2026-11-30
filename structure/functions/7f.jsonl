@@ -1,8 +1,6 @@
 {"@id":"GetCharWidthI","symbol_ids":["GetCharWidthI"]}
 {"@id":"GetTextExtentExPointWPri","symbol_ids":["GetTextExtentExPointWPri"]}
-{"@id":"MF_SetPaletteEntries","symbol_ids":["MF_SetPaletteEntries"]}
-{"@id":"NtGdiGetDhpdev","symbol_ids":["NtGdiGetDhpdev","ZwGdiGetDhpdev"]}
-{"@id":"NtGdiXLATEOBJ_cGetPalette","symbol_ids":["NtGdiXLATEOBJ_cGetPalette","XLATEOBJ_cGetPalette","ZwGdiXLATEOBJ_cGetPalette"]}
-{"@id":"NtUserCallNextHookEx","symbol_ids":["NtUserCallNextHookEx","ZwUserCallNextHookEx"]}
-{"@id":"NtUserGetPrecisionTouchPadConfiguration","symbol_ids":["NtUserGetPrecisionTouchPadConfiguration","ZwUserGetPrecisionTouchPadConfiguration"]}
-{"@id":"WriteFontDataAsEMFComment","symbol_ids":["WriteFontDataAsEMFComment"]}
+{"@id":"NtGdiGetDhpdev","symbol_ids":["NtGdiGetDhpdev"]}
+{"@id":"NtGdiXLATEOBJ_cGetPalette","symbol_ids":["NtGdiXLATEOBJ_cGetPalette","XLATEOBJ_cGetPalette"]}
+{"@id":"__imp_load_NtGdiDvpDestroyVideoPort","symbol_ids":["__imp_load_NtGdiDvpDestroyVideoPort"]}
+{"@id":"__imp_load_SetLayout","symbol_ids":["__imp_load_SetLayout"]}

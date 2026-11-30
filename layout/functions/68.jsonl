@@ -1,10 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":752436,"/size":64,"@id":"??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488492,"/size":340,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293064,"/size":40,"@id":"?vOrder@ERECTL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545744,"/size":112,"@id":"GetFontLanguageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349056,"/size":32,"@id":"NtDCompositionSetResourceAnimationProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349664,"/size":32,"@id":"NtDCompositionUpdatePointerCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365024,"/size":32,"@id":"NtUpdateInputSinkTransforms"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344736,"/size":32,"@id":"NtUserInvalidateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658656,"/size":544,"@id":"ScriptPositionSingleGlyph"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573920,"/size":112,"@id":"SwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46800,"/size":16,"@id":"GetFontLanguageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61248,"/size":16,"@id":"PolylineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22544,"/size":12,"@id":"SwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52192,"/size":32,"@id":"__imp_load_NtGdiDwmCreatedBitmapRemotingOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52480,"/size":32,"@id":"__imp_load_NtGdiEnumFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54496,"/size":32,"@id":"__imp_load_NtGdiGetFontResourceInfoInternalW"}

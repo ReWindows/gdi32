@@ -1,7 +1,4 @@
-{"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z","symbol_ids":["?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z","DuplicateDriverInfo5W"]}
-{"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z","symbol_ids":["?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z","GetCmapFontPagesPresent"]}
-{"@id":"?applyToSingleGlyph@otlSinglePosLookup@@QEAAJGAEBUotlMetrics@@PEBEPEAJPEAUotlPlacement@@@Z","symbol_ids":["?applyToSingleGlyph@otlSinglePosLookup@@QEAAJGAEBUotlMetrics@@PEBEPEAJPEAUotlPlacement@@@Z"]}
-{"@id":"GdiProcessShutdown","symbol_ids":["GdiProcessShutdown"]}
 {"@id":"GetGlyphOutlineW","symbol_ids":["GetGlyphOutlineW"]}
-{"@id":"MF16_ResizePalette","symbol_ids":["MF16_ResizePalette"]}
-{"@id":"NtGdiCreateRectRgn","symbol_ids":["NtGdiCreateRectRgn","ZwGdiCreateRectRgn"]}
+{"@id":"NtGdiCreateRectRgn","symbol_ids":["NtGdiCreateRectRgn"]}
+{"@id":"__imp_load_GetMetaRgn","symbol_ids":["__imp_load_GetMetaRgn"]}
+{"@id":"__imp_load_NtGdiStartDoc","symbol_ids":["__imp_load_NtGdiStartDoc"]}

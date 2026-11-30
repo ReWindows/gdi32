@@ -1,13 +1,4 @@
-{"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@UotlGlyphInfo@@@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUotlGlyphInfo@@GGGG@Z","symbol_ids":["??$ShiftMembersBackwardsInArrayBySpecificAmount@UotlGlyphInfo@@@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUotlGlyphInfo@@GGGG@Z","ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<otlGlyphInfo>"]}
-{"@id":"?FillReallocatedShapeBfrs@ShapingLibraryInternal@@YAGGGPEAK0PEAUtag_OtlShapeInfo@1@@Z","symbol_ids":["?FillReallocatedShapeBfrs@ShapingLibraryInternal@@YAGGGPEAK0PEAUtag_OtlShapeInfo@1@@Z"]}
-{"@id":"?FinalizeOffsets@ShapingLibraryInternal@@YAXAEAUSylAttributes@1@AEAW4ConsonantState@1@G@Z","symbol_ids":["?FinalizeOffsets@ShapingLibraryInternal@@YAXAEAUSylAttributes@1@AEAW4ConsonantState@1@G@Z"]}
-{"@id":"?KhmerEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z","symbol_ids":["?KhmerEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z","KhmerEngineLoadEngine"]}
-{"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"D3DKMTEvict","symbol_ids":["D3DKMTEvict","NtGdiDdDDIEvict","ZwGdiDdDDIEvict"]}
-{"@id":"DdGetInternalMoCompInfo","symbol_ids":["DdGetInternalMoCompInfo"]}
-{"@id":"NtDCompositionGetFrameStatistics","symbol_ids":["NtDCompositionGetFrameStatistics","ZwDCompositionGetFrameStatistics"]}
-{"@id":"NtGdiDoPalette","symbol_ids":["NtGdiDoPalette","ZwGdiDoPalette"]}
-{"@id":"NtGdiSetBrushAttributes","symbol_ids":["NtGdiSetBrushAttributes","ZwGdiSetBrushAttributes"]}
-{"@id":"NtGdiSetSizeDevice","symbol_ids":["NtGdiSetSizeDevice","ZwGdiSetSizeDevice"]}
-{"@id":"NtUserPeekMessage","symbol_ids":["NtUserPeekMessage","ZwUserPeekMessage"]}
-{"@id":"NtUserSetLayeredWindowAttributes","symbol_ids":["NtUserSetLayeredWindowAttributes","ZwUserSetLayeredWindowAttributes"]}
+{"@id":"D3DKMTEvict","symbol_ids":["D3DKMTEvict","NtGdiDdDDIEvict"]}
+{"@id":"NtGdiDoPalette","symbol_ids":["NtGdiDoPalette"]}
+{"@id":"NtGdiSetBrushAttributes","symbol_ids":["NtGdiSetBrushAttributes"]}
+{"@id":"NtGdiSetSizeDevice","symbol_ids":["NtGdiSetSizeDevice"]}
