@@ -1,1 +1,7 @@
-{"@id":"IsExcludeClipRectPresent","symbol_ids":["IsExcludeClipRectPresent","IsGetClipRgnPresent","IsRectVisiblePresent"]}
+{"@id":"D3DKMTCreateAllocation","symbol_ids":["D3DKMTCreateAllocation"]}
+{"@id":"ResetDCA","symbol_ids":["ResetDCA"]}
+{"@id":"__imp_load_GdiTrackHDelete","symbol_ids":["__imp_load_GdiTrackHDelete"]}
+{"@id":"__imp_load_NtGdiDdCreateDirectDrawObject","symbol_ids":["__imp_load_NtGdiDdCreateDirectDrawObject"]}
+{"@id":"__imp_load_NtGdiDdGetMoCompBuffInfo","symbol_ids":["__imp_load_NtGdiDdGetMoCompBuffInfo"]}
+{"@id":"__imp_load_RemoveFontResourceExW","symbol_ids":["__imp_load_RemoveFontResourceExW"]}
+{"@id":"__imp_load_StrokeAndFillPath","symbol_ids":["__imp_load_StrokeAndFillPath"]}
