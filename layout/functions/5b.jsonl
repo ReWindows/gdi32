@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":477264,"/size":48,"@id":"DvpGetVideoPortConnectInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329440,"/size":1296,"@id":"ExtEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497776,"/size":212,"@id":"IcmCreateColorSpaceByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347232,"/size":16,"@id":"NtGdiRemoveFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337808,"/size":16,"@id":"NtUserOpenWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352528,"/size":16,"@id":"NtUserSetSystemTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471872,"/size":48,"@id":"DvpGetVideoPortConnectInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327264,"/size":1296,"@id":"ExtEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492384,"/size":212,"@id":"IcmCreateColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345056,"/size":16,"@id":"NtGdiRemoveFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335632,"/size":16,"@id":"NtUserOpenWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350352,"/size":16,"@id":"NtUserSetSystemTimer"}

@@ -1,16 +1,16 @@
 {"/rva":1353040,"/size":0,"/vaddr":6443803984,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
-{"/rva":477264,"/size":48,"/vaddr":6442928208,"@id":"DvpGetVideoPortConnectInfo"}
-{"/rva":329440,"/size":1296,"/vaddr":6442780384,"@id":"ExtEscape"}
-{"/rva":497776,"/size":212,"/vaddr":6442948720,"@id":"IcmCreateColorSpaceByName"}
-{"/rva":342512,"/size":0,"/vaddr":6442793456,"@id":"NtGdiDdDDIEvict"}
-{"/rva":344304,"/size":0,"/vaddr":6442795248,"@id":"NtGdiDdDestroyMoComp"}
-{"/rva":347232,"/size":0,"/vaddr":6442798176,"@id":"NtGdiRemoveFontResourceW"}
-{"/rva":337808,"/size":0,"/vaddr":6442788752,"@id":"NtUserOpenWindowStation"}
-{"/rva":352528,"/size":0,"/vaddr":6442803472,"@id":"NtUserSetSystemTimer"}
-{"/procedure_size":444,"/rva":171988,"/size":444,"/vaddr":6442622932,"@id":"ShapingDrawGlyphs"}
-{"/procedure_size":128,"/rva":175936,"/size":128,"/vaddr":6442626880,"@id":"ShapingGetCombiningOptions"}
-{"/procedure_size":290,"/rva":13040,"/size":290,"/vaddr":6442463984,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned short>"}
-{"/rva":341888,"/size":16,"/vaddr":6442792832,"@id":"ZwGdiDdDDIAcquireKeyedMutex2"}
-{"/rva":335776,"/size":16,"/vaddr":6442786720,"@id":"ZwGdiIntersectClipRect"}
-{"/rva":349984,"/size":16,"/vaddr":6442800928,"@id":"ZwUserGetMenuIndex"}
+{"/rva":471872,"/size":48,"/vaddr":6442922816,"@id":"DvpGetVideoPortConnectInfo"}
+{"/rva":327264,"/size":1296,"/vaddr":6442778208,"@id":"ExtEscape"}
+{"/rva":492384,"/size":212,"/vaddr":6442943328,"@id":"IcmCreateColorSpaceByName"}
+{"/rva":340336,"/size":0,"/vaddr":6442791280,"@id":"NtGdiDdDDIEvict"}
+{"/rva":342128,"/size":0,"/vaddr":6442793072,"@id":"NtGdiDdDestroyMoComp"}
+{"/rva":345056,"/size":0,"/vaddr":6442796000,"@id":"NtGdiRemoveFontResourceW"}
+{"/rva":335632,"/size":0,"/vaddr":6442786576,"@id":"NtUserOpenWindowStation"}
+{"/rva":350352,"/size":0,"/vaddr":6442801296,"@id":"NtUserSetSystemTimer"}
+{"/procedure_size":444,"/rva":169012,"/size":444,"/vaddr":6442619956,"@id":"ShapingDrawGlyphs"}
+{"/procedure_size":128,"/rva":173020,"/size":128,"/vaddr":6442623964,"@id":"ShapingGetCombiningOptions"}
+{"/procedure_size":290,"/rva":11232,"/size":290,"/vaddr":6442462176,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned short>"}
+{"/rva":339712,"/size":16,"/vaddr":6442790656,"@id":"ZwGdiDdDDIAcquireKeyedMutex2"}
+{"/rva":333600,"/size":16,"/vaddr":6442784544,"@id":"ZwGdiIntersectClipRect"}
+{"/rva":347808,"/size":16,"/vaddr":6442798752,"@id":"ZwUserGetMenuIndex"}
 {"/rva":831944,"/size":0,"/vaddr":6443282888,"@id":"__imp_HeapSize"}

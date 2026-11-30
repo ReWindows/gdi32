@@ -1,5 +1,6 @@
 {"@id":"?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z","symbol_ids":["?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z","CacheSurrogateFontData"]}
 {"@id":"?GlyphsSubstituted@otlCacheManager@@QEAAXPEAVotlList@@GGGAEAVotlResourceMgr@@@Z","symbol_ids":["?GlyphsSubstituted@otlCacheManager@@QEAAXPEAVotlList@@GGGAEAVotlResourceMgr@@@Z","otlCacheManager::GlyphsSubstituted"]}
+{"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAJPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z","symbol_ids":["?ShapeHangulText@ShapingLibraryInternal@@YAJPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"]}
 {"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"DDCCIGetVCPFeature","symbol_ids":["DDCCIGetVCPFeature","NtGdiDDCCIGetVCPFeature","ZwGdiDDCCIGetVCPFeature"]}
 {"@id":"DvpGetVideoSignalStatus","symbol_ids":["DvpGetVideoSignalStatus"]}
