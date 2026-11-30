@@ -2,5 +2,4 @@
 {"@id":"EngAcquireSemaphore","symbol_ids":["EngAcquireSemaphore"]}
 {"@id":"GdiGetPageHandle","symbol_ids":["GdiGetPageHandle"]}
 {"@id":"__imp_load_GetCharWidth32A","symbol_ids":["__imp_load_GetCharWidth32A"]}
-{"@id":"__imp_load_NtGdiEngStrokePath","symbol_ids":["__imp_load_NtGdiEngStrokePath"]}
 {"@id":"__imp_load_SelectClipPathImpl","symbol_ids":["__imp_load_SelectClipPathImpl"]}

@@ -6,4 +6,3 @@
 {"@id":"__imp_load_CreateDCAImpl","symbol_ids":["__imp_load_CreateDCAImpl"]}
 {"@id":"__imp_load_EudcUnloadLinkW","symbol_ids":["__imp_load_EudcUnloadLinkW"]}
 {"@id":"__imp_load_NtGdiDdGetBltStatus","symbol_ids":["__imp_load_NtGdiDdGetBltStatus"]}
-{"@id":"__imp_load_NtGdiEngGradientFill","symbol_ids":["__imp_load_NtGdiEngGradientFill"]}

@@ -3,6 +3,5 @@
 {"@id":"SelectBrushLocal","symbol_ids":["SelectBrushLocal"]}
 {"@id":"__imp_load_CopyMetaFileW","symbol_ids":["__imp_load_CopyMetaFileW"]}
 {"@id":"__imp_load_DwmHLSurfGetDirtyRgn","symbol_ids":["__imp_load_DwmHLSurfGetDirtyRgn"]}
-{"@id":"__imp_load_NtGdiFONTOBJ_pQueryGlyphAttrs","symbol_ids":["__imp_load_NtGdiFONTOBJ_pQueryGlyphAttrs"]}
 {"@id":"__imp_load_SetStretchBltModeImpl","symbol_ids":["__imp_load_SetStretchBltModeImpl"]}
 {"@id":"bMakePathNameW","symbol_ids":["bMakePathNameW"]}

@@ -4,4 +4,3 @@
 {"@id":"Polyline","symbol_ids":["Polyline","PolylineStub"]}
 {"@id":"__imp_load_CancelDC","symbol_ids":["__imp_load_CancelDC"]}
 {"@id":"__imp_load_GdiIsScreenDC","symbol_ids":["__imp_load_GdiIsScreenDC"]}
-{"@id":"__imp_load_NtGdiEngTextOut","symbol_ids":["__imp_load_NtGdiEngTextOut"]}

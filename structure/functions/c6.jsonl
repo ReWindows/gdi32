@@ -3,4 +3,3 @@
 {"@id":"__imp_load_CreateEnhMetaFileW","symbol_ids":["__imp_load_CreateEnhMetaFileW"]}
 {"@id":"__imp_load_DwmHLSurfSetSignalOnDirty","symbol_ids":["__imp_load_DwmHLSurfSetSignalOnDirty"]}
 {"@id":"__imp_load_EngReleaseSemaphore","symbol_ids":["__imp_load_EngReleaseSemaphore"]}
-{"@id":"__imp_load_NtGdiDdDestroyFullscreenSprite","symbol_ids":["__imp_load_NtGdiDdDestroyFullscreenSprite"]}

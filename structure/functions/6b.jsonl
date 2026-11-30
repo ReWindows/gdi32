@@ -3,4 +3,4 @@
 {"@id":"GetDeviceCaps","symbol_ids":["GetDeviceCaps"]}
 {"@id":"HT_Get8BPPFormatPalette","symbol_ids":["HT_Get8BPPFormatPalette","NtGdiHT_Get8BPPFormatPalette"]}
 {"@id":"__imp_load_GdiComment","symbol_ids":["__imp_load_GdiComment"]}
-{"@id":"__imp_load_NtGdiEngLockSurface","symbol_ids":["__imp_load_NtGdiEngLockSurface"]}
+{"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}

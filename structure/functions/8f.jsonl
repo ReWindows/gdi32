@@ -5,6 +5,7 @@
 {"@id":"GetStringBitmapA","symbol_ids":["GetStringBitmapA"]}
 {"@id":"GetTextExtentPoint32A","symbol_ids":["GetTextExtentPoint32A","GetTextExtentPoint32AStub"]}
 {"@id":"__imp_load_ClearBrushAttributes","symbol_ids":["__imp_load_ClearBrushAttributes"]}
+{"@id":"__imp_load_D3DKMTRegisterTrimNotification","symbol_ids":["__imp_load_D3DKMTRegisterTrimNotification"]}
 {"@id":"__imp_load_GdiGetDC","symbol_ids":["__imp_load_GdiGetDC"]}
 {"@id":"__imp_load_GetGlyphIndicesA","symbol_ids":["__imp_load_GetGlyphIndicesA"]}
 {"@id":"__imp_load_GetGlyphOutlineA","symbol_ids":["__imp_load_GetGlyphOutlineA"]}

@@ -3,4 +3,3 @@
 {"@id":"GdiCleanCacheDC","symbol_ids":["GdiCleanCacheDC"]}
 {"@id":"GetObjectType","symbol_ids":["GetObjectType","GetObjectTypeStub"]}
 {"@id":"__imp_load_GetCharWidthI","symbol_ids":["__imp_load_GetCharWidthI"]}
-{"@id":"__imp_load_NtGdiEngAssociateSurface","symbol_ids":["__imp_load_NtGdiEngAssociateSurface"]}

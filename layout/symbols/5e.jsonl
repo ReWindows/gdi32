@@ -1,6 +1,6 @@
-{"/rva":32240,"/size":0,"/vaddr":6442483184,"@id":"EngCreateDeviceBitmap"}
-{"/rva":47216,"/size":0,"/vaddr":6442498160,"@id":"EnumEnhMetaFile"}
-{"/rva":140656,"/size":0,"/vaddr":6442591600,"@id":"__imp_Chord"}
-{"/rva":141856,"/size":0,"/vaddr":6442592800,"@id":"__imp_EnumFontsA"}
-{"/rva":27798,"/size":0,"/vaddr":6442478742,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
-{"/rva":27254,"/size":0,"/vaddr":6442478198,"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"}
+{"/rva":25152,"/size":0,"/vaddr":6442476096,"@id":"EngCreateDeviceBitmap"}
+{"/rva":53904,"/size":0,"/vaddr":6442504848,"@id":"EnumEnhMetaFile"}
+{"/rva":157000,"/size":0,"/vaddr":6442607944,"@id":"__imp_Chord"}
+{"/rva":157848,"/size":0,"/vaddr":6442608792,"@id":"__imp_EnumFontsA"}
+{"/rva":33638,"/size":0,"/vaddr":6442484582,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
+{"/rva":32934,"/size":0,"/vaddr":6442483878,"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38352,"/size":12,"@id":"GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49088,"/size":64,"@id":"GetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18304,"/size":64,"@id":"SelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29180,"/size":20,"@id":"__imp_load_CreateFontIndirectExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41870,"/size":18,"@id":"__imp_load_ExtTextOutAImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28220,"/size":20,"@id":"__imp_load_NtGdiBRUSHOBJ_ulGetBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19552,"/size":128,"@id":"D3DKMTCreateSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42048,"/size":12,"@id":"GetLogColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55984,"/size":80,"@id":"GetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22336,"/size":80,"@id":"SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34700,"/size":20,"@id":"__imp_load_CreateFontIndirectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44748,"/size":18,"@id":"__imp_load_ExtTextOutAImpl"}

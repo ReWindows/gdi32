@@ -4,5 +4,3 @@
 {"@id":"GetFontRealizationInfo","symbol_ids":["GetFontRealizationInfo"]}
 {"@id":"NtGdiXFORMOBJ_iGetXform","symbol_ids":["NtGdiXFORMOBJ_iGetXform","XFORMOBJ_iGetXform"]}
 {"@id":"__imp_load_EscapeImpl","symbol_ids":["__imp_load_EscapeImpl"]}
-{"@id":"__imp_load_NtGdiEndGdiRendering","symbol_ids":["__imp_load_NtGdiEndGdiRendering"]}
-{"@id":"__imp_load_NtGdiXFORMOBJ_bApplyXform","symbol_ids":["__imp_load_NtGdiXFORMOBJ_bApplyXform"]}

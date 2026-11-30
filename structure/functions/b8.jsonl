@@ -6,4 +6,3 @@
 {"@id":"SetTextJustification","symbol_ids":["SetTextJustification"]}
 {"@id":"__imp_load_EnumFontFamiliesW","symbol_ids":["__imp_load_EnumFontFamiliesW"]}
 {"@id":"__imp_load_GetPaletteEntries","symbol_ids":["__imp_load_GetPaletteEntries"]}
-{"@id":"__imp_load_NtGdiGetStringBitmapW","symbol_ids":["__imp_load_NtGdiGetStringBitmapW"]}

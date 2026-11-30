@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28208,"/size":12,"@id":"BRUSHOBJ_pvGetRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32656,"/size":12,"@id":"EngGetCurrentCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35472,"/size":12,"@id":"GdiEntry8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38000,"/size":12,"@id":"GetFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26552,"/size":84,"@id":"IsStartDocAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31708,"/size":20,"@id":"__imp_load_NtGdiDestroyPhysicalMonitor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39356,"/size":20,"@id":"__imp_load_NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24640,"/size":16,"@id":"BRUSHOBJ_pvGetRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37248,"/size":12,"@id":"EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39392,"/size":12,"@id":"GdiEntry8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41728,"/size":12,"@id":"GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32232,"/size":84,"@id":"IsStartDocAPresent"}

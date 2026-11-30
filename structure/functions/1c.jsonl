@@ -1,5 +1,3 @@
 {"@id":"EngFreeModule","symbol_ids":["EngFreeModule"]}
 {"@id":"__imp_load_GetKerningPairsW","symbol_ids":["__imp_load_GetKerningPairsW"]}
 {"@id":"__imp_load_GetLogColorSpaceA","symbol_ids":["__imp_load_GetLogColorSpaceA"]}
-{"@id":"__imp_load_NtGdiEngLineTo","symbol_ids":["__imp_load_NtGdiEngLineTo"]}
-{"@id":"__imp_load_NtGdiEngPlgBlt","symbol_ids":["__imp_load_NtGdiEngPlgBlt"]}

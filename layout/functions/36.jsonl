@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28592,"/size":12,"@id":"ColorMatchToTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33680,"/size":12,"@id":"FONTOBJ_cGetAllGlyphHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41672,"/size":18,"@id":"__imp_load_AddFontResourceWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37180,"/size":20,"@id":"__imp_load_NtGdiGetBitmapDpiScaleValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36572,"/size":20,"@id":"__imp_load_NtGdiQueryFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34176,"/size":12,"@id":"ColorMatchToTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25504,"/size":16,"@id":"FONTOBJ_cGetAllGlyphHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44550,"/size":18,"@id":"__imp_load_AddFontResourceWImpl"}

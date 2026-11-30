@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45744,"/size":96,"@id":"CloseEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29712,"/size":12,"@id":"DDCCISetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36432,"/size":12,"@id":"GdiPlayPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36624,"/size":12,"@id":"GdiQueryTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23242,"/size":18,"@id":"__imp_load_GetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41978,"/size":18,"@id":"__imp_load_LineToImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42230,"/size":18,"@id":"__imp_load_SetICMModeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52400,"/size":112,"@id":"CloseEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24896,"/size":16,"@id":"DDCCISetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40256,"/size":12,"@id":"GdiPlayPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40416,"/size":12,"@id":"GdiQueryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28990,"/size":18,"@id":"__imp_load_GetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44856,"/size":18,"@id":"__imp_load_LineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45108,"/size":18,"@id":"__imp_load_SetICMModeImpl"}

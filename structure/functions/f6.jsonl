@@ -3,6 +3,4 @@
 {"@id":"CreateDIBPatternBrush","symbol_ids":["CreateDIBPatternBrush"]}
 {"@id":"EnumFontFamiliesW","symbol_ids":["EnumFontFamiliesW"]}
 {"@id":"GetCharWidthFloatW","symbol_ids":["GetCharWidthFloatW"]}
-{"@id":"__imp_load_NtGdiEngFillPath","symbol_ids":["__imp_load_NtGdiEngFillPath"]}
-{"@id":"__imp_load_NtGdiFONTOBJ_pxoGetXform","symbol_ids":["__imp_load_NtGdiFONTOBJ_pxoGetXform"]}
 {"@id":"__imp_load_SetTextCharacterExtra","symbol_ids":["__imp_load_SetTextCharacterExtra"]}

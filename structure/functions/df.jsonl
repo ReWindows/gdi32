@@ -2,4 +2,3 @@
 {"@id":"TextOutW","symbol_ids":["TextOutW"]}
 {"@id":"__imp_load_EnumMetaFile","symbol_ids":["__imp_load_EnumMetaFile"]}
 {"@id":"__imp_load_GetROP2","symbol_ids":["__imp_load_GetROP2"]}
-{"@id":"__imp_load_NtGdiSTROBJ_dwGetCodePage","symbol_ids":["__imp_load_NtGdiSTROBJ_dwGetCodePage"]}

@@ -6,5 +6,4 @@
 {"@id":"RealizePalette","symbol_ids":["RealizePalette","RealizePaletteStub"]}
 {"@id":"__imp_load_GetTextAlign","symbol_ids":["__imp_load_GetTextAlign"]}
 {"@id":"__imp_load_NtGdiDdSetExclusiveMode","symbol_ids":["__imp_load_NtGdiDdSetExclusiveMode"]}
-{"@id":"__imp_load_NtGdiEngEraseSurface","symbol_ids":["__imp_load_NtGdiEngEraseSurface"]}
 {"@id":"__imp_load_SetMapperFlags","symbol_ids":["__imp_load_SetMapperFlags"]}

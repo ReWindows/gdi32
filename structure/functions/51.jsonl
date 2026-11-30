@@ -1,6 +1,7 @@
 {"@id":"DdEntry19","symbol_ids":["DdEntry19","NtGdiDdCreateSurfaceObject"]}
 {"@id":"GdiArtificialDecrementDriver","symbol_ids":["GdiArtificialDecrementDriver"]}
 {"@id":"GdiDeleteSpoolFileHandle","symbol_ids":["GdiDeleteSpoolFileHandle"]}
+{"@id":"IsEdgeGdiProcess","symbol_ids":["IsEdgeGdiProcess"]}
 {"@id":"RestoreDC","symbol_ids":["RestoreDC"]}
 {"@id":"SetViewportExtEx","symbol_ids":["SetViewportExtEx","SetViewportExtExStub"]}
 {"@id":"__imp_load_CheckColorsInGamut","symbol_ids":["__imp_load_CheckColorsInGamut"]}

@@ -1,9 +1,8 @@
 {"@id":"EnumObjects","symbol_ids":["EnumObjects"]}
 {"@id":"ExtTextOutW","symbol_ids":["ExtTextOutW"]}
 {"@id":"GetCurrentObject","symbol_ids":["GetCurrentObject","GetCurrentObjectStub"]}
-{"@id":"GetTextMetricsW","symbol_ids":["GetTextMetricsW"]}
+{"@id":"GetTextMetricsW","symbol_ids":["GetTextMetricsW","GetTextMetricsWStub"]}
 {"@id":"__imp_load_AnimatePalette","symbol_ids":["__imp_load_AnimatePalette"]}
 {"@id":"__imp_load_DwmGenerateMoveData","symbol_ids":["__imp_load_DwmGenerateMoveData"]}
-{"@id":"__imp_load_NtGdiBeginGdiRendering","symbol_ids":["__imp_load_NtGdiBeginGdiRendering"]}
 {"@id":"__imp_load_OffsetWindowOrgEx","symbol_ids":["__imp_load_OffsetWindowOrgEx"]}
 {"@id":"__imp_load_Polygon","symbol_ids":["__imp_load_Polygon"]}

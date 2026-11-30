@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28304,"/size":12,"@id":"CLIPOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17392,"/size":64,"@id":"CreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10736,"/size":752,"@id":"GetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39056,"/size":12,"@id":"HT_Get8BPPFormatPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42608,"/size":18,"@id":"__imp_load_GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32828,"/size":20,"@id":"__imp_load_NtGdiEngLockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24688,"/size":16,"@id":"CLIPOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21360,"/size":64,"@id":"CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12944,"/size":976,"@id":"GetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25952,"/size":16,"@id":"HT_Get8BPPFormatPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45486,"/size":18,"@id":"__imp_load_GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60928,"/size":128,"@id":"_tlgEnableCallback"}

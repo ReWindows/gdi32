@@ -5,5 +5,4 @@
 {"@id":"PolyTextOutW","symbol_ids":["PolyTextOutW"]}
 {"@id":"__imp_load_GetDeviceGammaRamp","symbol_ids":["__imp_load_GetDeviceGammaRamp"]}
 {"@id":"__imp_load_GetICMProfileW","symbol_ids":["__imp_load_GetICMProfileW"]}
-{"@id":"__imp_load_NtGdiEngUnlockSurface","symbol_ids":["__imp_load_NtGdiEngUnlockSurface"]}
 {"@id":"__imp_load_PtVisible","symbol_ids":["__imp_load_PtVisible"]}

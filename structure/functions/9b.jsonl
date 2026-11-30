@@ -1,4 +1,3 @@
 {"@id":"CreateOPMProtectedOutputs","symbol_ids":["CreateOPMProtectedOutputs","NtGdiCreateOPMProtectedOutputs"]}
 {"@id":"__imp_load_CreateFontIndirectA","symbol_ids":["__imp_load_CreateFontIndirectA"]}
 {"@id":"__imp_load_GetStringBitmapA","symbol_ids":["__imp_load_GetStringBitmapA"]}
-{"@id":"__imp_load_NtGdiBRUSHOBJ_hGetColorTransform","symbol_ids":["__imp_load_NtGdiBRUSHOBJ_hGetColorTransform"]}

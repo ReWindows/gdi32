@@ -6,5 +6,4 @@
 {"@id":"__imp_load_ModifyWorldTransform","symbol_ids":["__imp_load_ModifyWorldTransform"]}
 {"@id":"__imp_load_NtGdiDdCanCreateD3DBuffer","symbol_ids":["__imp_load_NtGdiDdCanCreateD3DBuffer"]}
 {"@id":"__imp_load_NtGdiDdFlipToGDISurface","symbol_ids":["__imp_load_NtGdiDdFlipToGDISurface"]}
-{"@id":"__imp_load_NtGdiEngDeleteClip","symbol_ids":["__imp_load_NtGdiEngDeleteClip"]}
 {"@id":"__imp_load_StretchDIBitsImpl","symbol_ids":["__imp_load_StretchDIBitsImpl"]}

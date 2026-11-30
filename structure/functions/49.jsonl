@@ -7,4 +7,3 @@
 {"@id":"__imp_load_EnumObjects","symbol_ids":["__imp_load_EnumObjects"]}
 {"@id":"__imp_load_GdiConvertAndCheckDC","symbol_ids":["__imp_load_GdiConvertAndCheckDC"]}
 {"@id":"__imp_load_GdiConvertFont","symbol_ids":["__imp_load_GdiConvertFont"]}
-{"@id":"__imp_load_NtGdiCLIPOBJ_ppoGetPath","symbol_ids":["__imp_load_NtGdiCLIPOBJ_ppoGetPath"]}

@@ -5,4 +5,3 @@
 {"@id":"GetCharABCWidthsW","symbol_ids":["GetCharABCWidthsW"]}
 {"@id":"__imp_load_GetCharacterPlacementA","symbol_ids":["__imp_load_GetCharacterPlacementA"]}
 {"@id":"__imp_load_NtGdiDdLockD3D","symbol_ids":["__imp_load_NtGdiDdLockD3D"]}
-{"@id":"__imp_load_NtGdiEngTransparentBlt","symbol_ids":["__imp_load_NtGdiEngTransparentBlt"]}

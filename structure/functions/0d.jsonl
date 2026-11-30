@@ -1,4 +1,5 @@
 {"@id":"CreateBitmapFromDxSurface2","symbol_ids":["CreateBitmapFromDxSurface2","NtGdiCreateBitmapFromDxSurface2"]}
 {"@id":"CreateSessionMappedDIBSection","symbol_ids":["CreateSessionMappedDIBSection"]}
+{"@id":"D3DKMTSetVidPnSourceOwner1","symbol_ids":["D3DKMTSetVidPnSourceOwner1"]}
 {"@id":"__imp_load_GdiPlayPrivatePageEMF","symbol_ids":["__imp_load_GdiPlayPrivatePageEMF"]}
 {"@id":"__imp_load_bMakePathNameW","symbol_ids":["__imp_load_bMakePathNameW"]}

@@ -7,5 +7,3 @@
 {"@id":"GetTextFaceAliasW","symbol_ids":["GetTextFaceAliasW"]}
 {"@id":"SetRectRgn","symbol_ids":["SetRectRgn"]}
 {"@id":"__imp_load_GdiCreateLocalMetaFilePict","symbol_ids":["__imp_load_GdiCreateLocalMetaFilePict"]}
-{"@id":"__imp_load_NtGdiBRUSHOBJ_pvGetRbrush","symbol_ids":["__imp_load_NtGdiBRUSHOBJ_pvGetRbrush"]}
-{"@id":"__imp_load_NtGdiFONTOBJ_pvTrueTypeFontFile","symbol_ids":["__imp_load_NtGdiFONTOBJ_pvTrueTypeFontFile"]}

@@ -1,3 +1,4 @@
+{"@id":"D3DKMTCreateAllocation","symbol_ids":["D3DKMTCreateAllocation"]}
 {"@id":"ResetDCA","symbol_ids":["ResetDCA"]}
 {"@id":"__imp_load_GdiTrackHDelete","symbol_ids":["__imp_load_GdiTrackHDelete"]}
 {"@id":"__imp_load_NtGdiDdCreateDirectDrawObject","symbol_ids":["__imp_load_NtGdiDdCreateDirectDrawObject"]}
