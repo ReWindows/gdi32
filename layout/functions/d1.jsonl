@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25980,"/size":84,"@id":"IsCreatePalettePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29600,"/size":84,"@id":"IsGetCharWidthAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25264,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43424,"/size":12,"@id":"SetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32624,"/size":32,"@id":"__imp_load_GdiDllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27260,"/size":84,"@id":"IsCreatePalettePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30880,"/size":84,"@id":"IsGetCharWidthAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26544,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44704,"/size":12,"@id":"SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33904,"/size":32,"@id":"__imp_load_GdiDllInitialize"}

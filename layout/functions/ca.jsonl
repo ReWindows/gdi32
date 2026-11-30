@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34880,"/size":12,"@id":"DdEntry21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39456,"/size":12,"@id":"GdiGetLocalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43756,"/size":20,"@id":"__imp_load_SetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36160,"/size":12,"@id":"DdEntry21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47356,"/size":100,"@id":"Feature_Servicing_CFONTPrintLeak__private_IsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40736,"/size":12,"@id":"GdiGetLocalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45036,"/size":20,"@id":"__imp_load_SetTextJustification"}

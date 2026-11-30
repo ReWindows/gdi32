@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24896,"/size":16,"@id":"FONTOBJ_vGetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40352,"/size":12,"@id":"GdiSetServerAttr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42592,"/size":12,"@id":"ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26176,"/size":16,"@id":"FONTOBJ_vGetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41632,"/size":12,"@id":"GdiSetServerAttr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43872,"/size":12,"@id":"ModifyWorldTransform"}

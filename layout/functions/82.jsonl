@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21472,"/size":80,"@id":"CreateHalftonePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35936,"/size":12,"@id":"DdEntry51"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36192,"/size":12,"@id":"DdEntry8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45410,"/size":18,"@id":"__imp_load_Ellipse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42284,"/size":20,"@id":"__imp_load_GetTextExtentExPointWPri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22752,"/size":80,"@id":"CreateHalftonePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37216,"/size":12,"@id":"DdEntry51"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37472,"/size":12,"@id":"DdEntry8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46690,"/size":18,"@id":"__imp_load_Ellipse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43564,"/size":20,"@id":"__imp_load_GetTextExtentExPointWPri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56360,"/size":128,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

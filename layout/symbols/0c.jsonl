@@ -1,10 +1,10 @@
-{"/rva":113606,"/size":0,"/vaddr":6442564550,"@id":"D3DKMTMakeResident"}
-{"/rva":50208,"/size":160,"/vaddr":6442501152,"@id":"GetTextExtentExPointIStub"}
+{"/rva":113990,"/size":0,"/vaddr":6442564934,"@id":"D3DKMTMakeResident"}
+{"/rva":51712,"/size":160,"/vaddr":6442502656,"@id":"GetTextExtentExPointIStub"}
 {"/rva":145032,"/size":0,"/vaddr":6442595976,"@id":"__hmod__ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
 {"/rva":153008,"/size":0,"/vaddr":6442603952,"@id":"__imp_CreateColorSpaceW"}
 {"/rva":151584,"/size":0,"/vaddr":6442602528,"@id":"__imp_CreateCompatibleDC"}
 {"/rva":152632,"/size":0,"/vaddr":6442603576,"@id":"__imp_GetEnhMetaFileDescriptionA"}
 {"/rva":153152,"/size":0,"/vaddr":6442604096,"@id":"__imp_NtGdiDdBlt"}
 {"/rva":153200,"/size":0,"/vaddr":6442604144,"@id":"__imp_NtGdiDdCreateD3DBuffer"}
-{"/rva":63040,"/size":0,"/vaddr":6442513984,"@id":"__imp_NtGdiHT_Get8BPPMaskPalette"}
-{"/rva":36876,"/size":20,"/vaddr":6442487820,"@id":"__imp_load_EngLoadModule"}
+{"/rva":63048,"/size":0,"/vaddr":6442513992,"@id":"__imp_NtGdiHT_Get8BPPMaskPalette"}
+{"/rva":38156,"/size":20,"/vaddr":6442489100,"@id":"__imp_load_EngLoadModule"}
