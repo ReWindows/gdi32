@@ -1,11 +1,11 @@
 {"/rva":1277424,"/size":0,"/vaddr":6443728368,"@id":"??_C@_0N@PAFBGHDE@Myanmar?5Text?$AA@"}
 {"/rva":310040,"/size":0,"/vaddr":6442760984,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
-{"/rva":631440,"/size":48,"/vaddr":6443082384,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/rva":631712,"/size":48,"/vaddr":6443082656,"@id":"?IsBenignHyphen@@YA_NG@Z"}
 {"/rva":340240,"/size":0,"/vaddr":6442791184,"@id":"D3DKMTDestroySynchronizationObject"}
 {"/rva":340976,"/size":0,"/vaddr":6442791920,"@id":"D3DKMTOpenResourceFromNtHandle"}
-{"/rva":579424,"/size":0,"/vaddr":6443030368,"@id":"DwmGetDirtyRgn"}
+{"/rva":514864,"/size":0,"/vaddr":6442965808,"@id":"DwmGetDirtyRgn"}
 {"/rva":1346104,"/size":0,"/vaddr":6443797048,"@id":"GUID_MotionCompCallbacks"}
-{"/rva":543440,"/size":16,"/vaddr":6442994384,"@id":"GdiDescribePixelFormat"}
+{"/rva":543472,"/size":16,"/vaddr":6442994416,"@id":"GdiDescribePixelFormat"}
 {"/procedure_size":429,"/rva":82664,"/size":429,"/vaddr":6442533608,"@id":"LoadGdiFont"}
 {"/rva":287168,"/size":288,"/vaddr":6442738112,"@id":"MaskBlt"}
 {"/rva":340992,"/size":0,"/vaddr":6442791936,"@id":"NtGdiDdDDIOpenSwapChain"}

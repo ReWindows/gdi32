@@ -5,10 +5,10 @@
 {"/rva":72976,"/size":112,"/vaddr":6442523920,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
 {"/rva":102576,"/size":64,"/vaddr":6442553520,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
 {"/rva":324476,"/size":100,"/vaddr":6442775420,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
-{"/rva":622944,"/size":240,"/vaddr":6443073888,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":623216,"/size":240,"/vaddr":6443074160,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1349696,"/size":0,"/vaddr":6443800640,"@id":"?byArabicCharAttribute@@3QBEB"}
-{"/rva":517024,"/size":424,"/vaddr":6442967968,"@id":"CheckAndGetBitmapBits"}
-{"/rva":639344,"/size":112,"/vaddr":6443090288,"@id":"FindDriverForCookie"}
+{"/rva":517056,"/size":424,"/vaddr":6442968000,"@id":"CheckAndGetBitmapBits"}
+{"/rva":639616,"/size":112,"/vaddr":6443090560,"@id":"FindDriverForCookie"}
 {"/procedure_size":137,"/rva":22636,"/size":137,"/vaddr":6442473580,"@id":"IndicEngineGsubFontFeatures::CollectIndicFontFeatures"}
 {"/rva":340704,"/size":0,"/vaddr":6442791648,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
 {"/rva":345712,"/size":0,"/vaddr":6442796656,"@id":"NtGdiWidenPath"}

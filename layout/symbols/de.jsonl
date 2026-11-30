@@ -10,7 +10,7 @@
 {"/rva":1361728,"/size":0,"/vaddr":6443812672,"@id":"?gidBmpArabicShapes@@3QAY0EA@$$CBGA"}
 {"/rva":339024,"/size":0,"/vaddr":6442789968,"@id":"CLIPOBJ_ppoGetPath"}
 {"/rva":351264,"/size":0,"/vaddr":6442802208,"@id":"EngQueryEMFInfo"}
-{"/rva":584608,"/size":112,"/vaddr":6443035552,"@id":"GetEnhMetaFileW"}
+{"/rva":584880,"/size":112,"/vaddr":6443035824,"@id":"GetEnhMetaFileW"}
 {"/rva":106928,"/size":192,"/vaddr":6442557872,"@id":"GetFontData"}
 {"/procedure_size":147,"/rva":68032,"/size":147,"/vaddr":6442518976,"@id":"GetNextChar"}
 {"/procedure_size":446,"/rva":183524,"/size":446,"/vaddr":6442634468,"@id":"GetOtlFeatureDefs"}

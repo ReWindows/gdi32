@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":658372,"/size":876,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658644,"/size":876,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74576,"/size":76,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168720,"/size":80,"@id":"BeginPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341200,"/size":16,"@id":"D3DKMTPresentMultiPlaneOverlay"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":146656,"/size":224,"@id":"SaveDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164256,"/size":96,"@id":"SetMetaRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514828,"/size":36,"@id":"ULongLongAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579320,"/size":56,"@id":"ValidateDevModeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579628,"/size":52,"@id":"ValidateDevModeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465704,"/size":68,"@id":"bSetUpUnicodeString"}

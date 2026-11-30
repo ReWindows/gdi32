@@ -1,7 +1,7 @@
 {"/rva":1458232,"/size":0,"/vaddr":6443909176,"@id":"?gSurrogateFontTable@@3PEADEA"}
 {"/rva":335632,"/size":0,"/vaddr":6442786576,"@id":"DdEntry12"}
 {"/procedure_size":448,"/rva":166664,"/size":448,"/vaddr":6442617608,"@id":"DoubleWideCharMappedString::DoubleWideCharMappedString"}
-{"/rva":534160,"/size":176,"/vaddr":6442985104,"@id":"DrawEscape"}
+{"/rva":534192,"/size":176,"/vaddr":6442985136,"@id":"DrawEscape"}
 {"/rva":77856,"/size":112,"/vaddr":6442528800,"@id":"EditGetLineWidth"}
 {"/rva":506380,"/size":432,"/vaddr":6442957324,"@id":"IcmTranslateCOLORREF"}
 {"/rva":340176,"/size":0,"/vaddr":6442791120,"@id":"NtGdiDdDDIDestroyKeyedMutex"}

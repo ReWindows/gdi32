@@ -1,11 +1,11 @@
-{"/rva":756308,"/size":188,"/vaddr":6443207252,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
-{"/rva":580336,"/size":64,"/vaddr":6443031280,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
-{"/rva":621680,"/size":80,"/vaddr":6443072624,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":828680,"/size":36,"/vaddr":6443279624,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/rva":756516,"/size":188,"/vaddr":6443207460,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
+{"/rva":580608,"/size":64,"/vaddr":6443031552,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
+{"/rva":621952,"/size":80,"/vaddr":6443072896,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":828960,"/size":36,"/vaddr":6443279904,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
 {"/rva":341776,"/size":0,"/vaddr":6442792720,"@id":"D3DKMTSharedPrimaryUnLockNotification"}
 {"/rva":342512,"/size":0,"/vaddr":6442793456,"@id":"DdEntry49"}
-{"/rva":545760,"/size":96,"/vaddr":6442996704,"@id":"EudcLoadLinkW"}
-{"/rva":521560,"/size":336,"/vaddr":6442972504,"@id":"MF16_AnimatePalette"}
+{"/rva":545792,"/size":96,"/vaddr":6442996736,"@id":"EudcLoadLinkW"}
+{"/rva":521592,"/size":336,"/vaddr":6442972536,"@id":"MF16_AnimatePalette"}
 {"/rva":341888,"/size":0,"/vaddr":6442792832,"@id":"NtGdiDdDDIUnlock2"}
 {"/rva":342352,"/size":0,"/vaddr":6442793296,"@id":"NtGdiDdLock"}
 {"/rva":344800,"/size":0,"/vaddr":6442795744,"@id":"NtGdiMoveTo"}
@@ -23,4 +23,4 @@
 {"/rva":350368,"/size":16,"/vaddr":6442801312,"@id":"ZwUserSetWindowArrangement"}
 {"/rva":835928,"/size":0,"/vaddr":6443286872,"@id":"__imp_GetFileSizeEx"}
 {"/rva":1458176,"/size":0,"/vaddr":6443909120,"@id":"__security_cookie_complement"}
-{"/procedure_size":324,"/rva":725984,"/size":324,"/vaddr":6443176928,"@id":"ag_action_6_proc"}
+{"/procedure_size":324,"/rva":726192,"/size":324,"/vaddr":6443177136,"@id":"ag_action_6_proc"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":113312,"/size":837,"@id":"?CacheFontLinkingData@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69148,"/size":364,"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612928,"/size":96,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613104,"/size":96,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125344,"/size":156,"@id":"CreateFontIndirectExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340560,"/size":16,"@id":"D3DKMTGetScanLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486736,"/size":160,"@id":"EnumICMProfilesA"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344000,"/size":16,"@id":"NtGdiGetDeviceCapsAll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344928,"/size":16,"@id":"NtGdiPlgBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304052,"/size":1080,"@id":"ResetDCWInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515616,"/size":432,"@id":"SetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515648,"/size":432,"@id":"SetDCPenColor"}

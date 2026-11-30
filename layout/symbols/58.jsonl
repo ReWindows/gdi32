@@ -1,9 +1,9 @@
 {"/rva":10968,"/size":0,"/vaddr":6442461912,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
 {"/rva":1349504,"/size":0,"/vaddr":6443800448,"@id":"??_C@_1BC@LKNMKDNM@?$AAS?$AAI?$AAA?$AAM?$AAM?$AAA?$AAI?$AAN?$AA?$AA@"}
-{"/rva":718896,"/size":300,"/vaddr":6443169840,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
+{"/rva":719168,"/size":300,"/vaddr":6443170112,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
 {"/rva":75156,"/size":0,"/vaddr":6442526100,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
-{"/rva":828716,"/size":36,"/vaddr":6443279660,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
-{"/rva":827980,"/size":156,"/vaddr":6443278924,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
+{"/rva":828996,"/size":36,"/vaddr":6443279940,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/rva":828260,"/size":156,"/vaddr":6443279204,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
 {"/rva":471792,"/size":32,"/vaddr":6442922736,"@id":"DvpGetVideoPortBandwidth"}
 {"/rva":303664,"/size":276,"/vaddr":6442754608,"@id":"EndDoc"}
 {"/rva":339376,"/size":0,"/vaddr":6442790320,"@id":"NtGdiD3dValidateTextureStageState"}
@@ -14,8 +14,8 @@
 {"/rva":347968,"/size":0,"/vaddr":6442798912,"@id":"NtUserGetPointerInputTransform"}
 {"/rva":348144,"/size":0,"/vaddr":6442799088,"@id":"NtUserGetRawPointerDeviceData"}
 {"/procedure_size":293,"/rva":11528,"/size":293,"/vaddr":6442462472,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<otlGlyphInfo>"}
-{"/rva":669160,"/size":32,"/vaddr":6443120104,"@id":"ULongToInt"}
-{"/rva":529416,"/size":344,"/vaddr":6442980360,"@id":"UnlistObjects"}
+{"/rva":669432,"/size":32,"/vaddr":6443120376,"@id":"ULongToInt"}
+{"/rva":529448,"/size":344,"/vaddr":6442980392,"@id":"UnlistObjects"}
 {"/rva":338480,"/size":16,"/vaddr":6442789424,"@id":"ZwDCompositionSetResourceReferenceArrayProperty"}
 {"/rva":346832,"/size":16,"/vaddr":6442797776,"@id":"ZwUserDisableImmersiveOwner"}
 {"/rva":334320,"/size":16,"/vaddr":6442785264,"@id":"ZwUserGetIconInfo"}

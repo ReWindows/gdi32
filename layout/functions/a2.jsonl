@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":721976,"/size":56,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722176,"/size":56,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75044,"/size":106,"@id":"?LpkGetGlyphIndices@@YAHPEAUFACE_CACHE@@PEA_WKPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243888,"/size":2013,"@id":"?ShapingGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WPEBGPEBUSHAPING_CHARPROP@@J6PEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184268,"/size":148,"@id":"?SubstituteOtlCharsWithFallback@ShapingLibraryInternal@@YAJPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@1111JJ@Z"}
@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":334896,"/size":16,"@id":"NtGdiCreateDIBBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344432,"/size":16,"@id":"NtGdiGetRealizationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347424,"/size":16,"@id":"NtUserGetCursorDims"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351184,"/size":10,"@id":"ag_action_1_er_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609188,"/size":524,"@id":"bMetaGetDIBInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351168,"/size":10,"@id":"ag_action_1_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609460,"/size":524,"@id":"bMetaGetDIBInfo"}

@@ -7,10 +7,10 @@
 {"/rva":471600,"/size":32,"/vaddr":6442922544,"@id":"DvpColorControl"}
 {"/rva":295376,"/size":44,"/vaddr":6442746320,"@id":"DwmGetSurfaceData"}
 {"/rva":54544,"/size":236,"/vaddr":6442505488,"@id":"Ellipse"}
-{"/rva":561840,"/size":64,"/vaddr":6443012784,"@id":"EngCreateSemaphore"}
+{"/rva":561872,"/size":64,"/vaddr":6443012816,"@id":"EngCreateSemaphore"}
 {"/procedure_size":1938,"/rva":70544,"/size":1938,"/vaddr":6442521488,"@id":"HangulEngineGetGlyphs"}
-{"/rva":599036,"/size":464,"/vaddr":6443049980,"@id":"MF_DoMaskBlt"}
-{"/rva":545024,"/size":140,"/vaddr":6442995968,"@id":"MirrorRgnDC"}
+{"/rva":599308,"/size":464,"/vaddr":6443050252,"@id":"MF_DoMaskBlt"}
+{"/rva":545056,"/size":140,"/vaddr":6442996000,"@id":"MirrorRgnDC"}
 {"/rva":342928,"/size":0,"/vaddr":6442793872,"@id":"NtGdiDvpReleaseNotification"}
 {"/rva":342960,"/size":0,"/vaddr":6442793904,"@id":"NtGdiDvpWaitForVideoPortSync"}
 {"/rva":343392,"/size":0,"/vaddr":6442794336,"@id":"NtGdiEngLockSurface"}
@@ -18,7 +18,7 @@
 {"/rva":343904,"/size":0,"/vaddr":6442794848,"@id":"NtGdiGetCharABCWidthsW"}
 {"/rva":348816,"/size":0,"/vaddr":6442799760,"@id":"NtUserIsWindowBroadcastingDpiToChildren"}
 {"/procedure_size":74,"/rva":514680,"/size":74,"/vaddr":6442965624,"@id":"StringCopyWorkerW"}
-{"/procedure_size":54,"/rva":612060,"/size":54,"/vaddr":6443063004,"@id":"StringLengthWorkerA"}
+{"/procedure_size":54,"/rva":612332,"/size":54,"/vaddr":6443063276,"@id":"StringLengthWorkerA"}
 {"/procedure_size":374,"/rva":176444,"/size":374,"/vaddr":6442627388,"@id":"UpdateCache"}
 {"/rva":342000,"/size":16,"/vaddr":6442792944,"@id":"ZwGdiDdDDIWaitForSynchronizationObjectFromGpu"}
 {"/rva":343056,"/size":16,"/vaddr":6442794000,"@id":"ZwGdiEndGdiRendering"}

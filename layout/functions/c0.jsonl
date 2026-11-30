@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":454520,"/size":164,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247584,"/size":653,"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60260,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815508,"/size":168,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815788,"/size":168,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62920,"/size":136,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339888,"/size":16,"@id":"D3DKMTConfigureSharedResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340512,"/size":16,"@id":"D3DKMTGetProcessSchedulingPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340720,"/size":16,"@id":"D3DKMTMarkDeviceAsError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286832,"/size":216,"@id":"D3DKMTOpenResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471312,"/size":32,"@id":"DdUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561728,"/size":112,"@id":"EngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561760,"/size":112,"@id":"EngComputeGlyphSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343248,"/size":16,"@id":"EngCreatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473216,"/size":48,"@id":"GdiEntry15"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459680,"/size":496,"@id":"GetGlyphIndicesA"}

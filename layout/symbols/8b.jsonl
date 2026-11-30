@@ -1,13 +1,13 @@
-{"/rva":756100,"/size":208,"/vaddr":6443207044,"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
+{"/rva":756308,"/size":208,"/vaddr":6443207252,"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":181552,"/size":0,"/vaddr":6442632496,"@id":"?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":156768,"/size":0,"/vaddr":6442607712,"@id":"?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
 {"/rva":102736,"/size":0,"/vaddr":6442553680,"@id":"?UspAcquireTempAlloc@@YAHK@Z"}
-{"/rva":824060,"/size":212,"/vaddr":6443275004,"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":818120,"/size":36,"/vaddr":6443269064,"@id":"?isValidTableAndNoWrap@@YA_NPEBE_K0@Z"}
+{"/rva":824340,"/size":212,"/vaddr":6443275284,"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/rva":818400,"/size":36,"/vaddr":6443269344,"@id":"?isValidTableAndNoWrap@@YA_NPEBE_K0@Z"}
 {"/rva":466656,"/size":48,"/vaddr":6442917600,"@id":"DdBlt"}
 {"/rva":335648,"/size":0,"/vaddr":6442786592,"@id":"DdEntry16"}
 {"/rva":1346216,"/size":0,"/vaddr":6443797160,"@id":"GUID_ColorControlCallbacks"}
-{"/rva":543472,"/size":12,"/vaddr":6442994416,"@id":"GdiSwapBuffers"}
+{"/rva":543504,"/size":12,"/vaddr":6442994448,"@id":"GdiSwapBuffers"}
 {"/rva":343504,"/size":0,"/vaddr":6442794448,"@id":"NtGdiEngStrokePath"}
 {"/rva":343728,"/size":0,"/vaddr":6442794672,"@id":"NtGdiFONTOBJ_pxoGetXform"}
 {"/rva":347024,"/size":0,"/vaddr":6442797968,"@id":"NtUserDrawCaptionTemp"}

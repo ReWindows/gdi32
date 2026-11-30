@@ -1,10 +1,10 @@
 {"/rva":270800,"/size":352,"/vaddr":6442721744,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
-{"/rva":579772,"/size":264,"/vaddr":6443030716,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/rva":580044,"/size":264,"/vaddr":6443030988,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/rva":1379456,"/size":0,"/vaddr":6443830400,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
 {"/rva":295728,"/size":16,"/vaddr":6442746672,"@id":"CreatePatternBrush"}
 {"/rva":294416,"/size":12,"/vaddr":6442745360,"@id":"CreateRoundRectRgn"}
 {"/procedure_size":177,"/rva":301012,"/size":177,"/vaddr":6442751956,"@id":"FindLangSys"}
-{"/rva":537180,"/size":244,"/vaddr":6442988124,"@id":"GetPairKernTable"}
+{"/rva":537212,"/size":244,"/vaddr":6442988156,"@id":"GetPairKernTable"}
 {"/procedure_size":206,"/rva":180000,"/size":206,"/vaddr":6442630944,"@id":"MemoryBuffer<unsigned short>::Resize"}
 {"/rva":341792,"/size":0,"/vaddr":6442792736,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/rva":345328,"/size":0,"/vaddr":6442796272,"@id":"NtGdiSetDeviceGammaRamp"}

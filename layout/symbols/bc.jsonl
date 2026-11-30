@@ -1,12 +1,12 @@
 {"/rva":1277032,"/size":0,"/vaddr":6443727976,"@id":"??_C@_06KMDNKNPP@Shruti?$AA@"}
 {"/rva":201408,"/size":208,"/vaddr":6442652352,"@id":"?AssignGlyphTypes@@YAJPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/rva":764128,"/size":272,"/vaddr":6443215072,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":764336,"/size":272,"/vaddr":6443215280,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":24336,"/size":232,"/vaddr":6442475280,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/rva":662944,"/size":128,"/vaddr":6443113888,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
+{"/rva":663216,"/size":128,"/vaddr":6443114160,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/rva":324832,"/size":96,"/vaddr":6442775776,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1357296,"/size":0,"/vaddr":6443808240,"@id":"?s_ThaanaCharClass@@3QBEB"}
 {"/rva":341712,"/size":0,"/vaddr":6442792656,"@id":"D3DKMTSetVidPnSourceOwner"}
-{"/rva":516624,"/size":0,"/vaddr":6442967568,"@id":"GdiConvertDC"}
+{"/rva":516656,"/size":0,"/vaddr":6442967600,"@id":"GdiConvertDC"}
 {"/rva":151768,"/size":376,"/vaddr":6442602712,"@id":"InternalTextOut"}
 {"/procedure_size":115,"/rva":174000,"/size":115,"/vaddr":6442624944,"@id":"MREOF::bPlay"}
 {"/rva":338384,"/size":0,"/vaddr":6442789328,"@id":"NtDCompositionSetResourceBufferProperty"}
@@ -14,8 +14,8 @@
 {"/rva":342000,"/size":0,"/vaddr":6442792944,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
 {"/rva":347328,"/size":0,"/vaddr":6442798272,"@id":"NtUserGetCaretPos"}
 {"/rva":348640,"/size":0,"/vaddr":6442799584,"@id":"NtUserInjectKeyboardInput"}
-{"/rva":545296,"/size":208,"/vaddr":6442996240,"@id":"RectInRegion"}
-{"/rva":645376,"/size":32,"/vaddr":6443096320,"@id":"ScriptString_pSize"}
+{"/rva":545328,"/size":208,"/vaddr":6442996272,"@id":"RectInRegion"}
+{"/rva":645648,"/size":32,"/vaddr":6443096592,"@id":"ScriptString_pSize"}
 {"/rva":344880,"/size":16,"/vaddr":6442795824,"@id":"ZwGdiPATHOBJ_vEnumStartClipLines"}
 {"/rva":837296,"/size":0,"/vaddr":6443288240,"@id":"__imp_RtlFreeHeap"}
 {"/rva":836856,"/size":0,"/vaddr":6443287800,"@id":"__imp_TpCallbackSetEventOnCompletion"}

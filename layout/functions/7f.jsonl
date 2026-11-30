@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":611600,"/size":52,"@id":"??1BitmapInfoPtr@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611872,"/size":52,"@id":"??1BitmapInfoPtr@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458496,"/size":96,"@id":"GetCharWidthI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173936,"/size":64,"@id":"GetTextExtentExPointWPri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607488,"/size":260,"@id":"MF_SetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607760,"/size":260,"@id":"MF_SetPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344048,"/size":16,"@id":"NtGdiGetDhpdev"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345760,"/size":16,"@id":"NtGdiXLATEOBJ_cGetPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333536,"/size":16,"@id":"NtUserCallNextHookEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348000,"/size":16,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608944,"/size":244,"@id":"WriteFontDataAsEMFComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609216,"/size":244,"@id":"WriteFontDataAsEMFComment"}

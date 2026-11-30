@@ -4,7 +4,7 @@
 {"/rva":340272,"/size":0,"/vaddr":6442791216,"@id":"D3DKMTEnumAdapters2"}
 {"/rva":468864,"/size":1792,"/vaddr":6442919808,"@id":"DdGetDriverInfo"}
 {"/rva":95140,"/size":412,"/vaddr":6442546084,"@id":"EnumFontsInternalW"}
-{"/rva":609840,"/size":160,"/vaddr":6443060784,"@id":"GdiConvertMetaFilePict"}
+{"/rva":610112,"/size":160,"/vaddr":6443061056,"@id":"GdiConvertMetaFilePict"}
 {"/rva":475120,"/size":16,"/vaddr":6442926064,"@id":"GdiEntry6"}
 {"/rva":344304,"/size":0,"/vaddr":6442795248,"@id":"GetNumberOfPhysicalMonitors"}
 {"/rva":337760,"/size":0,"/vaddr":6442788704,"@id":"NtDCompositionCapturePointer"}
@@ -13,10 +13,10 @@
 {"/rva":342080,"/size":0,"/vaddr":6442793024,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/rva":333776,"/size":0,"/vaddr":6442784720,"@id":"NtUserNotifyWinEvent"}
 {"/procedure_size":189,"/rva":79300,"/size":189,"/vaddr":6442530244,"@id":"ShapingLibraryInternal::CCacheSlot<HANGUL_FONT_CACHE_DATA,293,65536>::Init"}
-{"/rva":518388,"/size":40,"/vaddr":6442969332,"@id":"UShortMult"}
+{"/rva":518420,"/size":40,"/vaddr":6442969364,"@id":"UShortMult"}
 {"/rva":341680,"/size":16,"/vaddr":6442792624,"@id":"ZwGdiDdDDISetSyncRefreshCountWaitTarget"}
 {"/rva":334848,"/size":16,"/vaddr":6442785792,"@id":"ZwGdiGetNearestColor"}
 {"/rva":336848,"/size":16,"/vaddr":6442787792,"@id":"ZwUserPaintMenuBar"}
 {"/rva":350960,"/size":16,"/vaddr":6442801904,"@id":"ZwUserWaitForInputIdle"}
 {"/rva":835664,"/size":0,"/vaddr":6443286608,"@id":"__imp_GetSystemMetrics"}
-{"/rva":516892,"/size":132,"/vaddr":6442967836,"@id":"vDeleteLOCALFONT"}
+{"/rva":516924,"/size":132,"/vaddr":6442967868,"@id":"vDeleteLOCALFONT"}

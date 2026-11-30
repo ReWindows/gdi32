@@ -1,11 +1,11 @@
 {"/rva":842568,"/size":0,"/vaddr":6443293512,"@id":"??_7CUspShapingCacheWriterBuffer@@6B@"}
 {"/rva":878712,"/size":0,"/vaddr":6443329656,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW?$AA@"}
 {"/rva":98436,"/size":60,"/vaddr":6442549380,"@id":"?GetEscapementID@@YAIJ@Z"}
-{"/rva":587244,"/size":100,"/vaddr":6443038188,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/rva":587516,"/size":100,"/vaddr":6443038460,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/rva":1473056,"/size":0,"/vaddr":6443924000,"@id":"?gfMemoryInitFailed@@3HA"}
 {"/rva":475744,"/size":80,"/vaddr":6442926688,"@id":"AddFontMemResourceEx"}
 {"/rva":339984,"/size":0,"/vaddr":6442790928,"@id":"D3DKMTCreateKeyedMutex"}
-{"/rva":562208,"/size":64,"/vaddr":6443013152,"@id":"EngGetPrinterDataFileName"}
+{"/rva":562240,"/size":64,"/vaddr":6443013184,"@id":"EngGetPrinterDataFileName"}
 {"/rva":339712,"/size":0,"/vaddr":6442790656,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":340800,"/size":0,"/vaddr":6442791744,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDeviceEx"}
 {"/rva":341264,"/size":0,"/vaddr":6442792208,"@id":"NtGdiDdDDIQueryClockCalibration"}
