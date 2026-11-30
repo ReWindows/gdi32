@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35744,"/size":16,"@id":"FillRgn#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27824,"/size":32,"@id":"__imp_load_SetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62832,"/size":16,"@id":"SetMiterLimitImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49696,"/size":32,"@id":"__imp_load_NtGdiCheckBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38704,"/size":32,"@id":"__imp_load_NtGdiEngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40912,"/size":32,"@id":"__imp_load_NtGdiFONTOBJ_pifi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53392,"/size":32,"@id":"__imp_load_NtGdiGetBitmapDimension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61504,"/size":32,"@id":"__imp_load_RemoveFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23184,"/size":32,"@id":"__imp_load_SetBkColor"}

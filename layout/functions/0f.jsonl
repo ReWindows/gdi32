@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36992,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26944,"/size":16,"@id":"CreateDIBitmap#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25072,"/size":16,"@id":"CreatePalette#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65280,"/size":16,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53808,"/size":16,"@id":"NtGdiGetDCDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63456,"/size":16,"@id":"StartPageImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63696,"/size":16,"@id":"UpdateICMRegKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37504,"/size":32,"@id":"__imp_load_DwmCreatedBitmapRemotingOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45712,"/size":32,"@id":"__imp_load_GetCharABCWidthsFloatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61360,"/size":32,"@id":"__imp_load_RectangleImpl"}

@@ -1,7 +1,8 @@
-{"@id":"CreateHalftonePalette#1","symbol_ids":["CreateHalftonePalette"]}
-{"@id":"EnumFontFamiliesExW","symbol_ids":["EnumFontFamiliesExW","EnumFontFamiliesExW_Forwarder"]}
-{"@id":"EnumMetaFile#1","symbol_ids":["EnumMetaFile"]}
-{"@id":"GetNearestPaletteIndex#1","symbol_ids":["GetNearestPaletteIndex"]}
-{"@id":"SelectObject","symbol_ids":["SelectObject","SelectObject_Forwarder"]}
-{"@id":"__imp_load_EndDoc","symbol_ids":["__imp_load_EndDoc"]}
-{"@id":"_decode_pointer","symbol_ids":["_decode_pointer"]}
+{"@id":"EngDeleteSemaphore","symbol_ids":["EngDeleteSemaphore"]}
+{"@id":"EnumFontFamiliesExW","symbol_ids":["EnumFontFamiliesExW"]}
+{"@id":"NtGdiGetPath","symbol_ids":["NtGdiGetPath"]}
+{"@id":"SelectObject","symbol_ids":["SelectObject"]}
+{"@id":"__imp_load_CreateFontIndirectWImpl","symbol_ids":["__imp_load_CreateFontIndirectWImpl"]}
+{"@id":"__imp_load_NtGdiGetUFIPathname","symbol_ids":["__imp_load_NtGdiGetUFIPathname"]}
+{"@id":"__imp_load_NtGdiRestoreDC","symbol_ids":["__imp_load_NtGdiRestoreDC"]}
+{"@id":"__imp_load_NtGdiSetLayout","symbol_ids":["__imp_load_NtGdiSetLayout"]}

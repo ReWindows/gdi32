@@ -1,5 +1,11 @@
-{"/rva":14992,"/size":0,"/vaddr":6442465936,"@id":"GetCharWidthW#1"}
-{"/rva":18896,"/size":0,"/vaddr":6442469840,"@id":"GetEnhMetaFileW#1"}
-{"/rva":24816,"/size":0,"/vaddr":6442475760,"@id":"IsCreateICWPresent"}
-{"/rva":36336,"/size":0,"/vaddr":6442487280,"@id":"IsSetPolyFillModePresent"}
-{"/rva":29440,"/size":16,"/vaddr":6442480384,"@id":"SwapBuffers"}
+{"/rva":46800,"/size":16,"/vaddr":6442497744,"@id":"GetFontLanguageInfo"}
+{"/rva":30496,"/size":16,"/vaddr":6442481440,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/rva":39168,"/size":16,"/vaddr":6442490112,"@id":"NtGdiEngLineTo"}
+{"/rva":61248,"/size":16,"/vaddr":6442512192,"@id":"PolylineToImpl"}
+{"/rva":171902,"/size":0,"/vaddr":6442622846,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":22544,"/size":12,"/vaddr":6442473488,"@id":"SwapBuffers"}
+{"/rva":203456,"/size":0,"/vaddr":6442654400,"@id":"__imp_DwmHLsurfSetUpdatedId"}
+{"/rva":201112,"/size":0,"/vaddr":6442652056,"@id":"__imp_NtGdiDvpCreateVideoPort"}
+{"/rva":52192,"/size":32,"/vaddr":6442503136,"@id":"__imp_load_NtGdiDwmCreatedBitmapRemotingOutput"}
+{"/rva":52480,"/size":32,"/vaddr":6442503424,"@id":"__imp_load_NtGdiEnumFonts"}
+{"/rva":54496,"/size":32,"/vaddr":6442505440,"@id":"__imp_load_NtGdiGetFontResourceInfoInternalW"}

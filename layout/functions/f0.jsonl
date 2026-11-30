@@ -1,4 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8320,"/size":64,"@id":"CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6240,"/size":96,"@id":"GetObjectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33872,"/size":16,"@id":"PathToRegion#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25648,"/size":32,"@id":"__imp_load_RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16352,"/size":64,"@id":"CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46320,"/size":16,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17088,"/size":80,"@id":"GetObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52128,"/size":16,"@id":"NtGdiDvpUpdateVideoPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52560,"/size":16,"@id":"NtGdiEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61440,"/size":16,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36784,"/size":32,"@id":"__imp_load_NtGdiDdUnattachSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52432,"/size":32,"@id":"__imp_load_NtGdiEngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52672,"/size":32,"@id":"__imp_load_NtGdiExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55456,"/size":32,"@id":"__imp_load_NtGdiGetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57184,"/size":32,"@id":"__imp_load_NtGdiPolyPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58960,"/size":32,"@id":"__imp_load_NtGdiSetFontEnumeration"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":60864,"/size":16,"@id":"PlayEnhMetaFileRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74704,"/size":144,"@id":"RoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44416,"/size":32,"@id":"__imp_load_GdiPlayEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54976,"/size":32,"@id":"__imp_load_NtGdiGetObjectBitmapHandle"}

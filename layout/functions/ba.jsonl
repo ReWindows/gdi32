@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31968,"/size":96,"@id":"IsCreateFontIndirectAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35440,"/size":32,"@id":"__imp_load_CreateRoundRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25456,"/size":32,"@id":"__imp_load_GetObjectType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27728,"/size":32,"@id":"__imp_load_PatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30304,"/size":16,"@id":"D3DKMTSetGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30416,"/size":16,"@id":"D3DKMTSetVidPnSourceHwProtection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13392,"/size":32,"@id":"DdQueryDisplaySettingsUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68564,"/size":252,"@id":"DeleteRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25136,"/size":96,"@id":"IsCreateFontIndirectAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64384,"/size":32,"@id":"__imp_load_CreatePolyPolygonRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40144,"/size":32,"@id":"__imp_load_EnumFontsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20736,"/size":32,"@id":"__imp_load_GetObjectType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51424,"/size":32,"@id":"__imp_load_NtGdiDvpCanCreateVideoPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23152,"/size":32,"@id":"__imp_load_PatBlt"}
