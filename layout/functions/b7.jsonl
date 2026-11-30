@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38896,"/size":16,"@id":"EngFindResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71232,"/size":112,"@id":"EnumFontFamiliesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24048,"/size":16,"@id":"EnumFontsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46432,"/size":16,"@id":"GetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25152,"/size":96,"@id":"IsGetTextAlignPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56512,"/size":16,"@id":"NtGdiMaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44144,"/size":32,"@id":"__imp_load_GdiIsMetaPrintDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14032,"/size":112,"@id":"EnumFontFamiliesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14256,"/size":112,"@id":"EnumFontsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31712,"/size":16,"@id":"GetKerningPairsA#1"}

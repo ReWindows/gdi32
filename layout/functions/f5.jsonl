@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28640,"/size":16,"@id":"D3DKMTCreateDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37648,"/size":16,"@id":"EnableEUDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24528,"/size":16,"@id":"GetOutlineTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48976,"/size":16,"@id":"NtGdiAbortDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50368,"/size":16,"@id":"NtGdiCreateCompatibleDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59920,"/size":16,"@id":"NtGdiStretchDIBitsInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24208,"/size":32,"@id":"__imp_load_GetFontFileData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51200,"/size":32,"@id":"__imp_load_NtGdiDoBanding"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52160,"/size":32,"@id":"__imp_load_NtGdiDvpWaitForVideoPortSync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16128,"/size":96,"@id":"GetOutlineTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25728,"/size":16,"@id":"RealizePalette#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24624,"/size":32,"@id":"__imp_load_CreateICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31824,"/size":32,"@id":"__imp_load_GetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28352,"/size":32,"@id":"__imp_load_SetStretchBltMode"}

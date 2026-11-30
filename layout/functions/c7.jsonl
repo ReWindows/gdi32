@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":68960,"/size":96,"@id":"AnimatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32896,"/size":16,"@id":"ColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36736,"/size":16,"@id":"DdEntry50"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45088,"/size":16,"@id":"GdiSetBatchLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46528,"/size":16,"@id":"GetEUDCTimeStamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72704,"/size":64,"@id":"GetNearestPaletteIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18304,"/size":96,"@id":"GetSystemPaletteEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26240,"/size":96,"@id":"IsCloseMetaFilePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56128,"/size":16,"@id":"NtGdiIcmBrushInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51872,"/size":32,"@id":"__imp_load_NtGdiDvpGetVideoPortInputFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23296,"/size":32,"@id":"__imp_load_SetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6176,"/size":64,"@id":"GetNearestPaletteIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6672,"/size":112,"@id":"GetSystemPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33328,"/size":96,"@id":"IsCloseMetaFilePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28160,"/size":32,"@id":"__imp_load_SetPixel"}

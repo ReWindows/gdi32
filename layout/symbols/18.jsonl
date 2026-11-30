@@ -1,10 +1,1 @@
-{"/rva":41200,"/size":16,"/vaddr":6442492144,"@id":"FixBrushOrgEx"}
-{"/rva":29312,"/size":16,"/vaddr":6442480256,"@id":"NtGdiDdDDIInvalidateCache"}
-{"/rva":174809,"/size":0,"/vaddr":6442625753,"@id":"UspAllocTemp"}
-{"/rva":198760,"/size":0,"/vaddr":6442649704,"@id":"__imp_DeviceCapabilitiesExA"}
-{"/rva":199264,"/size":0,"/vaddr":6442650208,"@id":"__imp_ExtCreatePen"}
-{"/rva":79168,"/size":0,"/vaddr":6442530112,"@id":"__imp_NtGdiDdDDIOpenKeyedMutex"}
-{"/rva":201824,"/size":0,"/vaddr":6442652768,"@id":"__imp_NtGdiGetUFIPathname"}
-{"/rva":64496,"/size":32,"/vaddr":6442515440,"@id":"__imp_load_FrameRgn"}
-{"/rva":53024,"/size":32,"/vaddr":6442503968,"@id":"__imp_load_NtGdiFillRgn"}
-{"/rva":117904,"/size":0,"/vaddr":6442568848,"@id":"ext-ms-win-gdi-draw-l1-1-3_NULL_THUNK_DATA_DLB"}
+{"/rva":53704,"/size":0,"/vaddr":6442504648,"@id":"ext-ms-win-gdi-draw-l1-1-3_NULL_THUNK_DATA_DLB"}
