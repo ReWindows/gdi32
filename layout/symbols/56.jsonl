@@ -1,6 +1,6 @@
 {"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"CreateBrushIndirect_Stub"}
 {"/rva":25552,"/size":0,"/vaddr":6442476496,"@id":"GdiTransparentBlt"}
-{"/rva":99716,"/size":0,"/vaddr":6442550660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":99796,"/size":0,"/vaddr":6442550740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":110712,"/size":0,"/vaddr":6442561656,"@id":"__imp_GetCurrentObject"}
 {"/rva":112216,"/size":0,"/vaddr":6442563160,"@id":"__imp_SetRectRgn"}
 {"/rva":59024,"/size":18,"/vaddr":6442509968,"@id":"__imp_load_SetViewportExtEx"}

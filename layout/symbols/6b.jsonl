@@ -1,8 +1,8 @@
-{"/rva":75696,"/size":0,"/vaddr":6442526640,"@id":"??_C@_1BK@OCJBMOFJ@?$AAP?$AAa?$AAt?$AAh?$AAT?$AAo?$AAR?$AAe?$AAg?$AAi?$AAo?$AAn@"}
-{"/rva":71944,"/size":0,"/vaddr":6442522888,"@id":"??_C@_1O@OHPPEOFP@?$AAP?$AAl?$AAg?$AAB?$AAl?$AAt@"}
+{"/rva":75728,"/size":0,"/vaddr":6442526672,"@id":"??_C@_1BK@OCJBMOFJ@?$AAP?$AAa?$AAt?$AAh?$AAT?$AAo?$AAR?$AAe?$AAg?$AAi?$AAo?$AAn@"}
+{"/rva":71976,"/size":0,"/vaddr":6442522920,"@id":"??_C@_1O@OHPPEOFP@?$AAP?$AAl?$AAg?$AAB?$AAl?$AAt@"}
 {"/rva":9328,"/size":0,"/vaddr":6442460272,"@id":"CreatePalette"}
 {"/rva":47104,"/size":0,"/vaddr":6442498048,"@id":"GetDeviceCaps"}
 {"/rva":54784,"/size":68,"/vaddr":6442505728,"@id":"_DllMainCRTStartup"}
-{"/rva":99596,"/size":0,"/vaddr":6442550540,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":99676,"/size":0,"/vaddr":6442550620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":111248,"/size":0,"/vaddr":6442562192,"@id":"__imp_SetViewportOrgEx"}
 {"/rva":4272,"/size":128,"/vaddr":6442455216,"@id":"_tlgEnableCallback"}

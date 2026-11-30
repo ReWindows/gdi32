@@ -1,8 +1,8 @@
-{"/rva":73392,"/size":0,"/vaddr":6442524336,"@id":"??_C@_1BM@PKPIMIBI@?$AAG?$AAe?$AAt?$AAC?$AAh?$AAa?$AAr?$AAW?$AAi?$AAd?$AAt?$AAh?$AAW@"}
-{"/rva":73200,"/size":0,"/vaddr":6442524144,"@id":"??_C@_1CI@HGMDIHGG@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAF?$AAo?$AAn?$AAt?$AAI?$AAn?$AAd?$AAi?$AAr@"}
+{"/rva":73424,"/size":0,"/vaddr":6442524368,"@id":"??_C@_1BM@PKPIMIBI@?$AAG?$AAe?$AAt?$AAC?$AAh?$AAa?$AAr?$AAW?$AAi?$AAd?$AAt?$AAh?$AAW@"}
+{"/rva":73232,"/size":0,"/vaddr":6442524176,"@id":"??_C@_1CI@HGMDIHGG@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAF?$AAo?$AAn?$AAt?$AAI?$AAn?$AAd?$AAi?$AAr@"}
 {"/rva":37136,"/size":496,"/vaddr":6442488080,"@id":"CreateFontW_Forwarder"}
 {"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"CreateHatchBrush_Stub"}
 {"/rva":57736,"/size":0,"/vaddr":6442508680,"@id":"IsMoveToExPresent"}
 {"/rva":111088,"/size":0,"/vaddr":6442562032,"@id":"__imp_DPtoLP"}
 {"/rva":111096,"/size":0,"/vaddr":6442562040,"@id":"__imp_GetBkColor"}
-{"/rva":88832,"/size":0,"/vaddr":6442539776,"@id":"ext-ms-win-gdi-path-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":88912,"/size":0,"/vaddr":6442539856,"@id":"ext-ms-win-gdi-path-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -6,4 +6,4 @@
 {"/rva":111768,"/size":0,"/vaddr":6442562712,"@id":"__imp_GetMetaFileBitsEx"}
 {"/rva":111512,"/size":0,"/vaddr":6442562456,"@id":"__imp_GetTextFaceW"}
 {"/rva":110960,"/size":0,"/vaddr":6442561904,"@id":"__imp_LineTo"}
-{"/rva":88608,"/size":0,"/vaddr":6442539552,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLN"}
+{"/rva":88688,"/size":0,"/vaddr":6442539632,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLN"}

@@ -6,4 +6,4 @@
 {"/rva":110744,"/size":0,"/vaddr":6442561688,"@id":"__imp_SetDCBrushColor"}
 {"/rva":61744,"/size":139,"/vaddr":6442512688,"@id":"__imp_load_EnumMetaFile"}
 {"/rva":57698,"/size":18,"/vaddr":6442508642,"@id":"__imp_load_SelectObject"}
-{"/rva":92696,"/size":0,"/vaddr":6442543640,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLB"}
+{"/rva":92776,"/size":0,"/vaddr":6442543720,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLB"}

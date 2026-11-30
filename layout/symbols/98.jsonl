@@ -1,5 +1,5 @@
 {"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"GetTextExtentPointA_Stub"}
 {"/rva":52384,"/size":0,"/vaddr":6442503328,"@id":"PtInRegion"}
-{"/rva":99796,"/size":0,"/vaddr":6442550740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":99876,"/size":0,"/vaddr":6442550820,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":63019,"/size":139,"/vaddr":6442513963,"@id":"__imp_load_GetDeviceCaps"}
 {"/rva":60533,"/size":139,"/vaddr":6442511477,"@id":"__imp_load_GetTextExtentExPointI"}

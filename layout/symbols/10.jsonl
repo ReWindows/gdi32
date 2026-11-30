@@ -2,4 +2,4 @@
 {"/procedure_size":16,"/rva":64789,"/size":16,"/vaddr":6442515733,"@id":"__DllMainCRTStartup$fin$5"}
 {"/rva":111784,"/size":0,"/vaddr":6442562728,"@id":"__imp_DeleteMetaFile"}
 {"/rva":110880,"/size":0,"/vaddr":6442561824,"@id":"__imp_SetWorldTransform"}
-{"/rva":77064,"/size":0,"/vaddr":6442528008,"@id":"__pfnDliFailureHook2"}
+{"/rva":77096,"/size":0,"/vaddr":6442528040,"@id":"__pfnDliFailureHook2"}

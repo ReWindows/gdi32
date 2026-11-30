@@ -1,6 +1,6 @@
-{"/rva":73152,"/size":0,"/vaddr":6442524096,"@id":"??_C@_1CO@JKDFACOL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":73184,"/size":0,"/vaddr":6442524128,"@id":"??_C@_1CO@JKDFACOL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":48160,"/size":240,"/vaddr":6442499104,"@id":"CreateRectRgnIndirect_Forwarder"}
 {"/rva":57820,"/size":0,"/vaddr":6442508764,"@id":"IsSetPixelFormatPresent"}
 {"/rva":111384,"/size":0,"/vaddr":6442562328,"@id":"__imp_GetTextMetricsW"}
 {"/rva":63903,"/size":18,"/vaddr":6442514847,"@id":"__imp_load_RectInRegion"}
-{"/rva":87736,"/size":0,"/vaddr":6442538680,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLN"}
+{"/rva":87816,"/size":0,"/vaddr":6442538760,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLN"}

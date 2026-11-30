@@ -4,4 +4,4 @@
 {"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"SetDCPenColor"}
 {"/rva":57608,"/size":18,"/vaddr":6442508552,"@id":"__imp_load_GetStockObject"}
 {"/rva":63384,"/size":140,"/vaddr":6442514328,"@id":"__imp_load_IntersectClipRect"}
-{"/rva":88960,"/size":0,"/vaddr":6442539904,"@id":"ext-ms-win-rtcore-gdi-object-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":89040,"/size":0,"/vaddr":6442539984,"@id":"ext-ms-win-rtcore-gdi-object-l1-1-0_NULL_THUNK_DATA_DLN"}

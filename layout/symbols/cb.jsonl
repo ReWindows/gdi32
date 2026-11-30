@@ -1,4 +1,4 @@
-{"/rva":72584,"/size":0,"/vaddr":6442523528,"@id":"??_C@_1BO@LJOEAIKB@?$AAS?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAO?$AAr?$AAg?$AAE?$AAx@"}
+{"/rva":72616,"/size":0,"/vaddr":6442523560,"@id":"??_C@_1BO@LJOEAIKB@?$AAS?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAO?$AAr?$AAg?$AAE?$AAx@"}
 {"/rva":44784,"/size":272,"/vaddr":6442495728,"@id":"CreateEnhMetaFileW_Forwarder"}
 {"/rva":28576,"/size":240,"/vaddr":6442479520,"@id":"CreateFontIndirectW_Forwarder"}
 {"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"Ellipse"}
@@ -6,4 +6,4 @@
 {"/rva":59684,"/size":0,"/vaddr":6442510628,"@id":"IsEnumFontFamiliesAPresent"}
 {"/rva":59684,"/size":0,"/vaddr":6442510628,"@id":"IsEnumFontFamiliesExAPresent"}
 {"/rva":66536,"/size":0,"/vaddr":6442517480,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":93856,"/size":0,"/vaddr":6442544800,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":93936,"/size":0,"/vaddr":6442544880,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-1_NULL_THUNK_DATA_DLB"}

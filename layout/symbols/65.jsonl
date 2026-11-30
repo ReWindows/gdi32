@@ -3,4 +3,4 @@
 {"/rva":41712,"/size":0,"/vaddr":6442492656,"@id":"GetWinMetaFileBits"}
 {"/rva":57736,"/size":0,"/vaddr":6442508680,"@id":"IsCreateBitmapPresent"}
 {"/rva":27824,"/size":272,"/vaddr":6442478768,"@id":"SetDIBColorTable_Forwarder"}
-{"/rva":99536,"/size":0,"/vaddr":6442550480,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}
+{"/rva":99616,"/size":0,"/vaddr":6442550560,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}

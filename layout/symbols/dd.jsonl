@@ -4,4 +4,4 @@
 {"/rva":62675,"/size":18,"/vaddr":6442513619,"@id":"__imp_load_CreateBitmapFromDxSurface2"}
 {"/rva":57464,"/size":18,"/vaddr":6442508408,"@id":"__imp_load_CreatePalette"}
 {"/rva":66296,"/size":0,"/vaddr":6442517240,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":93816,"/size":0,"/vaddr":6442544760,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":93896,"/size":0,"/vaddr":6442544840,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}

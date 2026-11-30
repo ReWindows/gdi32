@@ -4,5 +4,5 @@
 {"/rva":32672,"/size":256,"/vaddr":6442483616,"@id":"TranslateCharsetInfo_Forwarder"}
 {"/rva":111936,"/size":0,"/vaddr":6442562880,"@id":"__imp_FillPath"}
 {"/rva":111560,"/size":0,"/vaddr":6442562504,"@id":"__imp_GetKerningPairsW"}
-{"/rva":68176,"/size":0,"/vaddr":6442519120,"@id":"__sz_ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":68208,"/size":0,"/vaddr":6442519152,"@id":"__sz_ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":112232,"/size":0,"/vaddr":6442563176,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLA"}

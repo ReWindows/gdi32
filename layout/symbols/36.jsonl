@@ -1,5 +1,5 @@
 {"/rva":47648,"/size":240,"/vaddr":6442498592,"@id":"DeleteObject_Forwarder"}
 {"/rva":57012,"/size":0,"/vaddr":6442507956,"@id":"IsRestoreDCPresent"}
-{"/rva":77160,"/size":0,"/vaddr":6442528104,"@id":"_TraceLoggingMetadata"}
+{"/rva":77216,"/size":0,"/vaddr":6442528160,"@id":"_TraceLoggingMetadata"}
 {"/rva":104896,"/size":0,"/vaddr":6442555840,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_1_dll"}
-{"/rva":92384,"/size":0,"/vaddr":6442543328,"@id":"ext-ms-win-gdi-dc-create-l1-1-2_NULL_THUNK_DATA_DLB"}
+{"/rva":92464,"/size":0,"/vaddr":6442543408,"@id":"ext-ms-win-gdi-dc-create-l1-1-2_NULL_THUNK_DATA_DLB"}
