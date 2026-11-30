@@ -1,8 +1,2 @@
-{"/rva":78984,"/size":0,"/vaddr":6442529928,"@id":"??_C@_09EEKGDCPH@?$DMunknown?$DO@"}
-{"/rva":77264,"/size":0,"/vaddr":6442528208,"@id":"??_C@_1DI@CODJAGJL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
-{"/rva":38144,"/size":12,"/vaddr":6442489088,"@id":"FixBrushOrgEx"}
-{"/rva":142871,"/size":0,"/vaddr":6442593815,"@id":"UspAllocTemp"}
-{"/rva":165864,"/size":0,"/vaddr":6442616808,"@id":"__imp_DeviceCapabilitiesExA"}
-{"/rva":166128,"/size":0,"/vaddr":6442617072,"@id":"__imp_ExtCreatePen"}
-{"/rva":45980,"/size":18,"/vaddr":6442496924,"@id":"__imp_load_FrameRgn"}
-{"/rva":99592,"/size":0,"/vaddr":6442550536,"@id":"ext-ms-win-gdi-draw-l1-1-3_NULL_THUNK_DATA_DLB"}
+{"/rva":70176,"/size":0,"/vaddr":6442521120,"@id":"??_C@_1DI@CODJAGJL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":92752,"/size":0,"/vaddr":6442543696,"@id":"ext-ms-win-gdi-draw-l1-1-3_NULL_THUNK_DATA_DLB"}

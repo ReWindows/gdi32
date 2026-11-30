@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26796,"/size":84,"@id":"IsCreatePalettePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30416,"/size":84,"@id":"IsGetCharWidthAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26080,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44096,"/size":12,"@id":"SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57012,"/size":84,"@id":"IsCreatePalettePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57500,"/size":18,"@id":"__imp_load_CreateHalftonePalette"}

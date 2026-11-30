@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28080,"/size":12,"@id":"GdiTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43232,"/size":12,"@id":"MirrorRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29338,"/size":18,"@id":"__imp_load_SetViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50656,"/size":3696,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25552,"/size":384,"@id":"GdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59024,"/size":18,"@id":"__imp_load_SetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64608,"/size":8,"@id":"_guard_dispatch_icall_nop"}
