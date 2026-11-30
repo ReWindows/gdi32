@@ -1,3 +1,2 @@
-{"@id":"NtGdiSetMagicColors","symbol_ids":["NtGdiSetMagicColors","SetMagicColors"]}
-{"@id":"__imp_load_DwmGetSurfaceData","symbol_ids":["__imp_load_DwmGetSurfaceData"]}
-{"@id":"__imp_load_NtGdiEngStretchBlt","symbol_ids":["__imp_load_NtGdiEngStretchBlt"]}
+{"@id":"__DllMainCRTStartup$filt$0","symbol_ids":["__DllMainCRTStartup$filt$0"]}
+{"@id":"__imp_load_DeleteDC","symbol_ids":["__imp_load_DeleteDC"]}

@@ -1,3 +1,1 @@
-{"@id":"EngEraseSurface","symbol_ids":["EngEraseSurface","NtGdiEngEraseSurface"]}
-{"@id":"Pie","symbol_ids":["Pie","PieStub"]}
-{"@id":"__imp_load_NtGdiEngAlphaBlend","symbol_ids":["__imp_load_NtGdiEngAlphaBlend"]}
+{"@id":"__imp_load_RectInRegion","symbol_ids":["__imp_load_RectInRegion"]}

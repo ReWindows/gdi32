@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50304,"/size":96,"@id":"PlayEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24140,"/size":20,"@id":"__imp_load_GetCharWidthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35964,"/size":20,"@id":"__imp_load_NtGdiGetSpoolMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42384,"/size":256,"@id":"PlayEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58283,"/size":139,"@id":"__imp_load_GetCharWidthW"}

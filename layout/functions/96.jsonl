@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4976,"/size":1152,"@id":"CombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":12,"@id":"EngCheckAbort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36508,"/size":20,"@id":"__imp_load_GdiPrinterThunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28156,"/size":20,"@id":"__imp_load_NtGdiBRUSHOBJ_pvAllocRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38620,"/size":20,"@id":"__imp_load_NtGdiGetPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41276,"/size":20,"@id":"__imp_load_NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46416,"/size":256,"@id":"CombineRgn"}

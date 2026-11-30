@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34352,"/size":12,"@id":"GdiConvertBitmapV5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22592,"/size":12,"@id":"PlgBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19136,"/size":128,"@id":"vSetPldc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17344,"/size":352,"@id":"PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54680,"/size":139,"@id":"__imp_load_CreateDCA"}

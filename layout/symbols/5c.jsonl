@@ -1,10 +1,6 @@
-{"/rva":109810,"/size":0,"/vaddr":6442560754,"@id":"D3DKMTSetMemoryBudgetTarget"}
-{"/rva":32528,"/size":0,"/vaddr":6442483472,"@id":"EngEraseSurface"}
-{"/rva":41468,"/size":0,"/vaddr":6442492412,"@id":"IsUnrealizeObjectPresent"}
-{"/rva":30544,"/size":12,"/vaddr":6442481488,"@id":"NtGdiD3dContextDestroyAll"}
-{"/rva":50144,"/size":0,"/vaddr":6442501088,"@id":"Pie"}
-{"/rva":139960,"/size":0,"/vaddr":6442590904,"@id":"__imp_GetTextMetricsW"}
-{"/rva":141224,"/size":0,"/vaddr":6442592168,"@id":"__imp_NtGdiDdLockD3D"}
-{"/rva":31964,"/size":20,"/vaddr":6442482908,"@id":"__imp_load_NtGdiEngAlphaBlend"}
-{"/rva":63792,"/size":0,"/vaddr":6442514736,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLN"}
-{"/rva":68480,"/size":0,"/vaddr":6442519424,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":73136,"/size":0,"/vaddr":6442524080,"@id":"??_C@_1CO@JKDFACOL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":46672,"/size":240,"/vaddr":6442497616,"@id":"CreateRectRgnIndirect_Forwarder"}
+{"/rva":56028,"/size":0,"/vaddr":6442506972,"@id":"IsSetPixelFormatPresent"}
+{"/rva":111384,"/size":0,"/vaddr":6442562328,"@id":"__imp_GetTextMetricsW"}
+{"/rva":62111,"/size":18,"/vaddr":6442513055,"@id":"__imp_load_RectInRegion"}
+{"/rva":87720,"/size":0,"/vaddr":6442538664,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLN"}
