@@ -6,3 +6,4 @@
 {"@id":"__imp_load_IsValidEnhMetaRecord","symbol_ids":["__imp_load_IsValidEnhMetaRecord"]}
 {"@id":"__imp_load_MoveToExImpl","symbol_ids":["__imp_load_MoveToExImpl"]}
 {"@id":"__imp_load_OffsetClipRgn","symbol_ids":["__imp_load_OffsetClipRgn"]}
+{"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}

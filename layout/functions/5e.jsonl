@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25152,"/size":16,"@id":"EngCreateDeviceBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53904,"/size":128,"@id":"EnumEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25216,"/size":16,"@id":"EngCreateDeviceBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57968,"/size":128,"@id":"EnumEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46012,"/size":104,"@id":"Feature_Servicing_2108c_29020701__private_IsEnabled"}

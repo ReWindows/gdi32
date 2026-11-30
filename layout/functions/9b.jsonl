@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24800,"/size":16,"@id":"CreateOPMProtectedOutputs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30590,"/size":18,"@id":"__imp_load_CreateFontIndirectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42380,"/size":20,"@id":"__imp_load_GetStringBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24864,"/size":16,"@id":"CreateOPMProtectedOutputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30654,"/size":18,"@id":"__imp_load_CreateFontIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42444,"/size":20,"@id":"__imp_load_GetStringBitmapA"}

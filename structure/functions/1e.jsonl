@@ -7,3 +7,4 @@
 {"@id":"__imp_load_GetFontAssocStatus","symbol_ids":["__imp_load_GetFontAssocStatus"]}
 {"@id":"__imp_load_PlayEnhMetaFileRecord","symbol_ids":["__imp_load_PlayEnhMetaFileRecord"]}
 {"@id":"__imp_load_RealizePalette","symbol_ids":["__imp_load_RealizePalette"]}
+{"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}
