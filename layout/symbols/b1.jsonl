@@ -1,7 +1,7 @@
 {"/rva":1273128,"/size":0,"/vaddr":6443724072,"@id":"??_C@_07LEFDGOLF@Gautami?$AA@"}
 {"/rva":185104,"/size":0,"/vaddr":6442636048,"@id":"?coverage@otlChainSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
 {"/rva":269136,"/size":128,"/vaddr":6442720080,"@id":"D3DKMTCreateSynchronizationObject"}
-{"/rva":733800,"/size":644,"/vaddr":6443184744,"@id":"EditCreateCaretFromFont"}
+{"/rva":733384,"/size":644,"/vaddr":6443184328,"@id":"EditCreateCaretFromFont"}
 {"/rva":488032,"/size":204,"/vaddr":6442938976,"@id":"GetLogColorSpaceW"}
 {"/rva":477680,"/size":16,"/vaddr":6442928624,"@id":"GetRasterizerCaps"}
 {"/rva":338416,"/size":0,"/vaddr":6442789360,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}

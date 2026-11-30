@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":714232,"/size":532,"@id":"?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808028,"/size":196,"@id":"?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":758672,"/size":1576,"@id":"?GetMyanmarSyllable@MyanmarCluster@ShapingLibraryInternal@@AEAAXAEBVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807612,"/size":196,"@id":"?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758256,"/size":1576,"@id":"?GetMyanmarSyllable@MyanmarCluster@ShapingLibraryInternal@@AEAAXAEBVCShapingString@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175352,"/size":148,"@id":"?ShapingLoadScriptEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290928,"/size":144,"@id":"?ShlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337888,"/size":16,"@id":"D3DKMTCheckMultiPlaneOverlaySupport2"}

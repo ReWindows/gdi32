@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":223632,"/size":32,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719544,"/size":324,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757084,"/size":160,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719316,"/size":324,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756668,"/size":160,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77224,"/size":72,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341344,"/size":16,"@id":"EngDeleteClip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488840,"/size":1048,"@id":"IcmCreateColorSpaceByColorSpace"}

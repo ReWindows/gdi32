@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":341312,"/size":16,"@id":"EngCreateDeviceSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278176,"/size":88,"@id":"GetHFONT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139232,"/size":528,"@id":"LpkGetNextWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741920,"/size":352,"@id":"LpkInternalPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741504,"/size":352,"@id":"LpkInternalPSMTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340944,"/size":16,"@id":"NtGdiDvpGetVideoPortInputFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341648,"/size":16,"@id":"NtGdiEnumFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344528,"/size":16,"@id":"NtUserBuildPropList"}

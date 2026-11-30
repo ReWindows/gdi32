@@ -12,7 +12,7 @@
 {"/rva":342720,"/size":0,"/vaddr":6442793664,"@id":"HT_Get8BPPMaskPalette"}
 {"/rva":494852,"/size":180,"/vaddr":6442945796,"@id":"IcmGetColorSpaceByName"}
 {"/procedure_size":446,"/rva":85412,"/size":446,"/vaddr":6442536356,"@id":"InitUnistor"}
-{"/rva":740000,"/size":1664,"/vaddr":6443190944,"@id":"LpkGetCharacterPlacement"}
+{"/rva":739584,"/size":1664,"/vaddr":6443190528,"@id":"LpkGetCharacterPlacement"}
 {"/rva":601272,"/size":88,"/vaddr":6443052216,"@id":"MF_OffsetWindowOrgEx"}
 {"/rva":331152,"/size":0,"/vaddr":6442782096,"@id":"NtUserCallOneParam"}
 {"/rva":335008,"/size":0,"/vaddr":6442785952,"@id":"NtUserGetCaretBlinkTime"}

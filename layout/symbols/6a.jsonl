@@ -2,7 +2,7 @@
 {"/rva":631944,"/size":112,"/vaddr":6443082888,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
 {"/rva":634336,"/size":204,"/vaddr":6443085280,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/rva":577940,"/size":84,"/vaddr":6443028884,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
-{"/rva":749732,"/size":728,"/vaddr":6443200676,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
+{"/rva":749316,"/size":728,"/vaddr":6443200260,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
 {"/rva":1454152,"/size":0,"/vaddr":6443905096,"@id":"?gFontLinkingData@@3PEA_WEA"}
 {"/rva":340096,"/size":0,"/vaddr":6442791040,"@id":"D3DKMTWaitForVerticalBlankEvent"}
 {"/procedure_size":303,"/rva":169544,"/size":303,"/vaddr":6442620488,"@id":"GetEscapementVector"}

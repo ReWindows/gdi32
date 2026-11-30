@@ -10,7 +10,7 @@
 {"/rva":285136,"/size":288,"/vaddr":6442736080,"@id":"GdiGradientFill"}
 {"/rva":512656,"/size":112,"/vaddr":6442963600,"@id":"GetDCPenColor"}
 {"/rva":292736,"/size":192,"/vaddr":6442743680,"@id":"GetEnhMetaFileHeader"}
-{"/rva":741664,"/size":256,"/vaddr":6443192608,"@id":"LpkUseGDIWidthCache"}
+{"/rva":741248,"/size":256,"/vaddr":6443192192,"@id":"LpkUseGDIWidthCache"}
 {"/rva":595756,"/size":304,"/vaddr":6443046700,"@id":"MF_CreateColorSpaceA"}
 {"/rva":599852,"/size":184,"/vaddr":6443050796,"@id":"MF_GdiCommentBeginGroupEMF"}
 {"/rva":338752,"/size":0,"/vaddr":6442789696,"@id":"NtGdiDdDDILock2"}

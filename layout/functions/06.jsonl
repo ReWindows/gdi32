@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":166700,"/size":44,"@id":"??1DoubleWideCharMappedString@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":816976,"/size":76,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719068,"/size":232,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718912,"/size":232,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625136,"/size":336,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136720,"/size":144,"@id":"?bProbeAndPageInAddressRange@@YAHPEAEI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54400,"/size":472,"@id":"CloseEnhMetaFile"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":754500,"/size":188,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754084,"/size":188,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578240,"/size":64,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620176,"/size":80,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":827520,"/size":36,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344352,"/size":16,"@id":"NtTokenManagerOpenSectionAndEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344624,"/size":16,"@id":"NtUserCheckAccessForIntegrityLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349008,"/size":16,"@id":"NtUserValidateHandleSecure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724176,"/size":324,"@id":"ag_action_6_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723760,"/size":324,"@id":"ag_action_6_proc"}

@@ -2,7 +2,7 @@
 {"/rva":1341048,"/size":0,"/vaddr":6443791992,"@id":"??_C@_1BA@DMMGCODP@?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AA?$AA@"}
 {"/rva":39408,"/size":144,"/vaddr":6442490352,"@id":"?DeleteGlyphs@@YAXPEAVotlList@@0GG@Z"}
 {"/rva":818200,"/size":60,"/vaddr":6443269144,"@id":"?ligGlyphTable@otlLigCaretListTable@@QEBA?AVotlLigGlyphTable@@GPEBE@Z"}
-{"/rva":727292,"/size":280,"/vaddr":6443178236,"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/rva":726876,"/size":280,"/vaddr":6443177820,"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/procedure_size":129,"/rva":191520,"/size":129,"/vaddr":6442642464,"@id":"AppendElement"}
 {"/rva":338176,"/size":0,"/vaddr":6442789120,"@id":"D3DKMTDestroyAllocation"}
 {"/rva":341552,"/size":0,"/vaddr":6442792496,"@id":"EngStretchBltROP"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59176,"/size":96,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821820,"/size":368,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340064,"/size":16,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349344,"/size":16,"@id":"EditAdjustCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349328,"/size":16,"@id":"EditAdjustCaret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569152,"/size":7296,"@id":"GdiPrinterThunk_Unpatched"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336656,"/size":16,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333088,"/size":16,"@id":"NtGdiAlphaBlend"}

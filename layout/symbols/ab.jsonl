@@ -1,6 +1,6 @@
 {"/rva":667408,"/size":112,"/vaddr":6443118352,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
 {"/rva":72676,"/size":240,"/vaddr":6442523620,"@id":"?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z"}
-{"/rva":1345776,"/size":0,"/vaddr":6443796720,"@id":"?byArabicCharAttribute@ShapingLibraryInternal@@3QBEB"}
+{"/rva":1377552,"/size":0,"/vaddr":6443828496,"@id":"?byArabicCharAttribute@ShapingLibraryInternal@@3QBEB"}
 {"/rva":339296,"/size":0,"/vaddr":6442790240,"@id":"D3DKMTPresentMultiPlaneOverlay2"}
 {"/rva":340528,"/size":0,"/vaddr":6442791472,"@id":"DdEntry44"}
 {"/rva":78320,"/size":72,"/vaddr":6442529264,"@id":"DeleteMetaFile"}

@@ -1,4 +1,4 @@
-{"/rva":810900,"/size":192,"/vaddr":6443261844,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
+{"/rva":810712,"/size":192,"/vaddr":6443261656,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
 {"/rva":626016,"/size":48,"/vaddr":6443076960,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":90,"/rva":132948,"/size":90,"/vaddr":6442583892,"@id":"AutoBuffer<wchar_t,16>::SetSize"}
 {"/rva":339120,"/size":0,"/vaddr":6442790064,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}

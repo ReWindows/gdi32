@@ -1,7 +1,7 @@
 {"/rva":874720,"/size":0,"/vaddr":6443325664,"@id":"??_C@_1JG@FGNCOCGP@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
 {"/rva":223632,"/size":32,"/vaddr":6442674576,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
-{"/rva":719544,"/size":324,"/vaddr":6443170488,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
-{"/rva":757084,"/size":160,"/vaddr":6443208028,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
+{"/rva":719316,"/size":324,"/vaddr":6443170260,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
+{"/rva":756668,"/size":160,"/vaddr":6443207612,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
 {"/rva":1459824,"/size":0,"/vaddr":6443910768,"@id":"?grStaticBuffers@@3PAPEAXA"}
 {"/rva":77224,"/size":72,"/vaddr":6442528168,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/rva":341344,"/size":0,"/vaddr":6442792288,"@id":"EngDeleteClip"}
