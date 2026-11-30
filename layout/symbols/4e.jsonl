@@ -1,10 +1,3 @@
-{"/rva":119213,"/size":0,"/vaddr":6442570157,"@id":"D3DKMTOutputDuplPresent"}
-{"/rva":32832,"/size":12,"/vaddr":6442483776,"@id":"DwmHLsurfSetUpdatedId"}
-{"/rva":21072,"/size":96,"/vaddr":6442472016,"@id":"GetPixelStub"}
-{"/rva":17264,"/size":48,"/vaddr":6442468208,"@id":"IntersectClipRect"}
-{"/rva":149120,"/size":0,"/vaddr":6442600064,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_2_dll"}
-{"/rva":162128,"/size":0,"/vaddr":6442613072,"@id":"__imp_GdiConsoleTextOut"}
-{"/rva":162416,"/size":0,"/vaddr":6442613360,"@id":"__imp_GdiEntry9"}
-{"/rva":161000,"/size":0,"/vaddr":6442611944,"@id":"__imp_SetBitmapBits"}
-{"/rva":41004,"/size":20,"/vaddr":6442491948,"@id":"__imp_load_GditGetCallerTLStorage"}
-{"/rva":46505,"/size":12,"/vaddr":6442497449,"@id":"memmove"}
+{"/rva":50768,"/size":0,"/vaddr":6442501712,"@id":"IntersectClipRect"}
+{"/rva":61196,"/size":0,"/vaddr":6442512140,"@id":"IsGetEnhMetaFileWPresent"}
+{"/rva":104880,"/size":0,"/vaddr":6442555824,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_2_dll"}
