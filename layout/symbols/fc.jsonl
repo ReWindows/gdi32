@@ -2,7 +2,7 @@
 {"/rva":46896,"/size":0,"/vaddr":6442497840,"@id":"CreatePolygonRgn"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"ExtCreatePen"}
 {"/rva":8880,"/size":256,"/vaddr":6442459824,"@id":"GetSystemPaletteEntries_Forwarder"}
-{"/rva":60564,"/size":0,"/vaddr":6442511508,"@id":"IsCombineRgnPresent"}
+{"/rva":60644,"/size":0,"/vaddr":6442511588,"@id":"IsCombineRgnPresent"}
 {"/rva":20544,"/size":256,"/vaddr":6442471488,"@id":"SetStretchBltMode_Forwarder"}
 {"/rva":111928,"/size":0,"/vaddr":6442562872,"@id":"__imp_CloseFigure"}
 {"/rva":112056,"/size":0,"/vaddr":6442563000,"@id":"__imp_GetDeviceCaps"}

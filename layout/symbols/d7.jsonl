@@ -1,5 +1,5 @@
 {"/rva":75824,"/size":0,"/vaddr":6442526768,"@id":"??_C@_1DG@LCJDAFML@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAB?$AAi?$AAt?$AAm?$AAa?$AAp?$AAF?$AAr?$AAo?$AAm?$AAD?$AAx?$AAS?$AAu?$AAr?$AAf?$AAa?$AAc?$AAe?$AA2?$AA?$AA@"}
 {"/rva":69520,"/size":0,"/vaddr":6442520464,"@id":"??_C@_1EK@FCDKNAOF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAe?$AAv?$AAc?$AAa?$AAp?$AAs?$AA?9?$AAl?$AA1@"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"CreateFontA"}
-{"/rva":57144,"/size":0,"/vaddr":6442508088,"@id":"IsEnumFontFamiliesExWPresent"}
+{"/rva":57384,"/size":0,"/vaddr":6442508328,"@id":"IsEnumFontFamiliesExWPresent"}
 {"/rva":111320,"/size":0,"/vaddr":6442562264,"@id":"__imp_SetBrushOrgEx"}

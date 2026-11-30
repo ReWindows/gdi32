@@ -1,7 +1,7 @@
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetGlyphIndicesA_Stub"}
 {"/rva":32656,"/size":320,"/vaddr":6442483600,"@id":"GetTextExtentExPointI_Forwarder"}
 {"/rva":54080,"/size":0,"/vaddr":6442505024,"@id":"IsExcludeClipRectPresent"}
-{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsOffsetViewportOrgExPresent"}
+{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsOffsetViewportOrgExPresent"}
 {"/rva":58624,"/size":78,"/vaddr":6442509568,"@id":"IsSetMetaFileBitsExPresent"}
 {"/rva":86748,"/size":0,"/vaddr":6442537692,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":111288,"/size":0,"/vaddr":6442562232,"@id":"__imp_GdiGradientFill"}

@@ -1,6 +1,6 @@
 {"/rva":74544,"/size":0,"/vaddr":6442525488,"@id":"??_C@_1CM@MHLIKKAF@?$AAS?$AAe?$AAt?$AAT?$AAe?$AAx?$AAt?$AAC?$AAh?$AAa?$AAr?$AAa?$AAc?$AAt?$AAe?$AAr?$AAE?$AAx?$AAt?$AAr?$AAa?$AA?$AA@"}
 {"/rva":32656,"/size":0,"/vaddr":6442483600,"@id":"GetTextExtentExPointI"}
-{"/rva":58464,"/size":0,"/vaddr":6442509408,"@id":"IsPlayEnhMetaFilePresent"}
+{"/rva":58544,"/size":0,"/vaddr":6442509488,"@id":"IsPlayEnhMetaFilePresent"}
 {"/rva":17936,"/size":0,"/vaddr":6442468880,"@id":"SetBkMode"}
 {"/rva":111608,"/size":0,"/vaddr":6442562552,"@id":"__imp_GetTextCharsetInfo"}
 {"/rva":87464,"/size":0,"/vaddr":6442538408,"@id":"ext-ms-win-gdi-dc-create-l1-1-1_NULL_THUNK_DATA_DLN"}

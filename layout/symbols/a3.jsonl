@@ -3,7 +3,7 @@
 {"/rva":27936,"/size":272,"/vaddr":6442478880,"@id":"EnumFontFamiliesExA_Forwarder"}
 {"/rva":27232,"/size":0,"/vaddr":6442478176,"@id":"GdiFlush"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetROP2"}
-{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsLPtoDPPresent"}
+{"/rva":55644,"/size":0,"/vaddr":6442506588,"@id":"IsLPtoDPPresent"}
 {"/rva":111144,"/size":0,"/vaddr":6442562088,"@id":"__imp_Polyline"}
 {"/rva":61023,"/size":12,"/vaddr":6442511967,"@id":"__imp_load_CreateRectRgnIndirect"}
 {"/rva":56614,"/size":12,"/vaddr":6442507558,"@id":"__imp_load_SetDIBits"}

@@ -1,4 +1,4 @@
 {"/rva":33712,"/size":240,"/vaddr":6442484656,"@id":"GetKerningPairsA_Forwarder"}
-{"/rva":57144,"/size":0,"/vaddr":6442508088,"@id":"IsCreateFontIndirectWPresent"}
+{"/rva":57384,"/size":0,"/vaddr":6442508328,"@id":"IsCreateFontIndirectWPresent"}
 {"/rva":111160,"/size":0,"/vaddr":6442562104,"@id":"__imp_SetWindowExtEx"}
 {"/rva":56506,"/size":12,"/vaddr":6442507450,"@id":"__imp_load_CreateBitmap"}

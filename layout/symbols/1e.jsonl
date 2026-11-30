@@ -1,6 +1,6 @@
 {"/rva":69952,"/size":0,"/vaddr":6442520896,"@id":"??_C@_1EC@JNGNDDBP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAr?$AAg?$AAn?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1@"}
 {"/rva":15296,"/size":240,"/vaddr":6442466240,"@id":"GetMapMode_Forwarder"}
-{"/rva":58544,"/size":0,"/vaddr":6442509488,"@id":"IsCreateMetaFileAPresent"}
+{"/rva":58464,"/size":0,"/vaddr":6442509408,"@id":"IsCreateMetaFileAPresent"}
 {"/rva":66264,"/size":0,"/vaddr":6442517208,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":112072,"/size":0,"/vaddr":6442563016,"@id":"__imp_ExtEscape"}
 {"/rva":58126,"/size":12,"/vaddr":6442509070,"@id":"__imp_load_EnumFontFamiliesA"}

@@ -1,7 +1,7 @@
 {"/rva":72096,"/size":0,"/vaddr":6442523040,"@id":"??_C@_1BE@OGEFIFOF@?$AAS?$AAe?$AAt?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt?$AA?$AA@"}
 {"/rva":71600,"/size":0,"/vaddr":6442522544,"@id":"??_C@_1BG@IMPFANBI@?$AAG?$AAe?$AAt?$AAB?$AAk?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?$AA@"}
 {"/rva":47392,"/size":240,"/vaddr":6442498336,"@id":"ExtCreateRegion_Forwarder"}
-{"/rva":55060,"/size":0,"/vaddr":6442506004,"@id":"IsGetLayoutPresent"}
+{"/rva":54980,"/size":0,"/vaddr":6442505924,"@id":"IsGetLayoutPresent"}
 {"/procedure_size":34,"/rva":61490,"/size":34,"/vaddr":6442512434,"@id":"__DllMainCRTStartup$filt$0"}
 {"/rva":112200,"/size":0,"/vaddr":6442563144,"@id":"__imp_CreateRectRgnIndirect"}
 {"/rva":54687,"/size":133,"/vaddr":6442505631,"@id":"__imp_load_DeleteDC"}

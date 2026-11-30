@@ -1,6 +1,6 @@
 {"/rva":40640,"/size":240,"/vaddr":6442491584,"@id":"GetMetaFileBitsEx_Forwarder"}
 {"/rva":30336,"/size":240,"/vaddr":6442481280,"@id":"GetOutlineTextMetricsA_Forwarder"}
-{"/rva":60564,"/size":0,"/vaddr":6442511508,"@id":"IsExtCreateRegionPresent"}
+{"/rva":60644,"/size":0,"/vaddr":6442511588,"@id":"IsExtCreateRegionPresent"}
 {"/rva":12192,"/size":0,"/vaddr":6442463136,"@id":"StretchBlt"}
 {"/rva":111912,"/size":0,"/vaddr":6442562856,"@id":"__imp_PlayMetaFile"}
 {"/rva":58150,"/size":12,"/vaddr":6442509094,"@id":"__imp_load_GetFontData"}

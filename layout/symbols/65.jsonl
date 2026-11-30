@@ -2,6 +2,6 @@
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"DeleteColorSpace"}
 {"/rva":28480,"/size":256,"/vaddr":6442479424,"@id":"EnumFontFamiliesA_Forwarder"}
 {"/rva":40368,"/size":0,"/vaddr":6442491312,"@id":"GetWinMetaFileBits"}
-{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsCreateBitmapPresent"}
+{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsCreateBitmapPresent"}
 {"/rva":26976,"/size":256,"/vaddr":6442477920,"@id":"SetDIBColorTable_Forwarder"}
 {"/rva":99472,"/size":0,"/vaddr":6442550416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}

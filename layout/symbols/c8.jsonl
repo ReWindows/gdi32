@@ -1,6 +1,6 @@
 {"/rva":74696,"/size":0,"/vaddr":6442525640,"@id":"??_C@_1CO@JGEJPAMM@?$AAG?$AAe?$AAt?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetCharacterPlacementA"}
-{"/rva":57144,"/size":0,"/vaddr":6442508088,"@id":"IsGetFontDataPresent"}
+{"/rva":57384,"/size":0,"/vaddr":6442508328,"@id":"IsGetFontDataPresent"}
 {"/rva":48640,"/size":0,"/vaddr":6442499584,"@id":"OffsetRgn"}
 {"/rva":61336,"/size":32,"/vaddr":6442512280,"@id":"__GSHandlerCheck"}
 {"/rva":104952,"/size":0,"/vaddr":6442555896,"@id":"__hmod__ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}

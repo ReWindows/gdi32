@@ -1,7 +1,7 @@
 {"/rva":75056,"/size":0,"/vaddr":6442526000,"@id":"??_C@_1CE@HPFHOIII@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAB?$AAi?$AAt?$AAs?$AAE?$AAx?$AA?$AA@"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetFontLanguageInfo"}
 {"/rva":54476,"/size":78,"/vaddr":6442505420,"@id":"IsCreateICWPresent"}
-{"/rva":60564,"/size":0,"/vaddr":6442511508,"@id":"IsSetPolyFillModePresent"}
+{"/rva":60644,"/size":0,"/vaddr":6442511588,"@id":"IsSetPolyFillModePresent"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"Polygon_Stub"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"SetColorSpace_Stub"}
 {"/rva":20800,"/size":0,"/vaddr":6442471744,"@id":"SwapBuffers"}

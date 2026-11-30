@@ -1,4 +1,4 @@
-{"/rva":55644,"/size":80,"/vaddr":6442506588,"@id":"IsSwapBuffersPresent"}
+{"/rva":55884,"/size":78,"/vaddr":6442506828,"@id":"IsSwapBuffersPresent"}
 {"/rva":111056,"/size":0,"/vaddr":6442562000,"@id":"__imp_GdiAlphaBlend"}
 {"/rva":111136,"/size":0,"/vaddr":6442562080,"@id":"__imp_SetBkMode"}
 {"/rva":58258,"/size":12,"/vaddr":6442509202,"@id":"__imp_load_EnumFontFamiliesExA"}

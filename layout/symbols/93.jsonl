@@ -1,4 +1,4 @@
-{"/rva":57224,"/size":0,"/vaddr":6442508168,"@id":"IsEnumFontsWPresent"}
+{"/rva":57144,"/size":0,"/vaddr":6442508088,"@id":"IsEnumFontsWPresent"}
 {"/rva":111856,"/size":0,"/vaddr":6442562800,"@id":"__imp_CloseEnhMetaFile"}
 {"/rva":66464,"/size":0,"/vaddr":6442517408,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":111800,"/size":0,"/vaddr":6442562744,"@id":"ext-ms-win-gdi-metafile-l1-1-0_NULL_THUNK_DATA_DLA"}

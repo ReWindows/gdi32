@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11616,"/size":240,"@id":"GetNearestPaletteIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8880,"/size":256,"@id":"GetSystemPaletteEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58544,"/size":80,"@id":"IsCloseMetaFilePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58464,"/size":80,"@id":"IsCloseMetaFilePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56998,"/size":12,"@id":"__imp_load_SetPixel"}

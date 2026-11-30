@@ -1,5 +1,5 @@
 {"/rva":48384,"/size":0,"/vaddr":6442499328,"@id":"GetRgnBox"}
-{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsSetGraphicsModePresent"}
+{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsSetGraphicsModePresent"}
 {"/rva":9632,"/size":0,"/vaddr":6442460576,"@id":"RealizePalette"}
 {"/rva":99612,"/size":0,"/vaddr":6442550556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":58210,"/size":12,"/vaddr":6442509154,"@id":"__imp_load_GetTextAlign"}

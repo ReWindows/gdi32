@@ -1,5 +1,5 @@
-{"/rva":54396,"/size":80,"/vaddr":6442505340,"@id":"IsCreateDCAPresent"}
-{"/rva":57144,"/size":0,"/vaddr":6442508088,"@id":"IsGetFontRealizationInfoPresent"}
+{"/rva":54316,"/size":80,"/vaddr":6442505260,"@id":"IsCreateDCAPresent"}
+{"/rva":57384,"/size":0,"/vaddr":6442508328,"@id":"IsGetFontRealizationInfoPresent"}
 {"/rva":57909,"/size":12,"/vaddr":6442508853,"@id":"__imp_load_GetOutlineTextMetricsW"}
 {"/rva":53384,"/size":12,"/vaddr":6442504328,"@id":"_encoded_null"}
 {"/rva":92592,"/size":0,"/vaddr":6442543536,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLB"}

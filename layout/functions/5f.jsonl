@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47136,"/size":256,"@id":"CreateRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60644,"/size":78,"@id":"IsCreateRoundRectRgnPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60564,"/size":80,"@id":"IsCreateRoundRectRgnPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57082,"/size":12,"@id":"__imp_load_GetWindowExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56566,"/size":12,"@id":"__imp_load_LPtoDP"}

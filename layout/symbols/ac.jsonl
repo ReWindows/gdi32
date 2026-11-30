@@ -2,5 +2,5 @@
 {"/rva":74032,"/size":0,"/vaddr":6442524976,"@id":"??_C@_1CC@GHBKJADH@?$AAG?$AAe?$AAt?$AAK?$AAe?$AAr?$AAn?$AAi?$AAn?$AAg?$AAP?$AAa?$AAi?$AAr?$AAs?$AAA?$AA?$AA@"}
 {"/rva":74496,"/size":0,"/vaddr":6442525440,"@id":"??_C@_1DA@DCBHMHPO@?$AAR?$AAe?$AAm?$AAo?$AAv?$AAe?$AAF?$AAo?$AAn?$AAt?$AAM?$AAe?$AAm?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAE?$AAx?$AA?$AA@"}
 {"/rva":43360,"/size":0,"/vaddr":6442494304,"@id":"CreateEnhMetaFileW"}
-{"/rva":58464,"/size":0,"/vaddr":6442509408,"@id":"IsGetEnhMetaFilePaletteEntriesPresent"}
+{"/rva":58544,"/size":0,"/vaddr":6442509488,"@id":"IsGetEnhMetaFilePaletteEntriesPresent"}
 {"/rva":111336,"/size":0,"/vaddr":6442562280,"@id":"__imp_PlgBlt"}

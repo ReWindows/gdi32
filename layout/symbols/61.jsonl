@@ -1,4 +1,4 @@
-{"/rva":55060,"/size":0,"/vaddr":6442506004,"@id":"IsGetDCBrushColorPresent"}
+{"/rva":54980,"/size":0,"/vaddr":6442505924,"@id":"IsGetDCBrushColorPresent"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"MaskBlt"}
 {"/rva":19392,"/size":256,"/vaddr":6442470336,"@id":"SetLayout_Forwarder"}
 {"/rva":66456,"/size":0,"/vaddr":6442517400,"@id":"__imp_RtlVirtualUnwind"}

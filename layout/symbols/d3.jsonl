@@ -1,7 +1,7 @@
 {"/rva":71680,"/size":0,"/vaddr":6442522624,"@id":"??_C@_1BE@GFPNONPN@?$AAG?$AAe?$AAt?$AAD?$AAI?$AAB?$AAi?$AAt?$AAs?$AA?$AA@"}
 {"/rva":72040,"/size":0,"/vaddr":6442522984,"@id":"??_C@_1CA@IHMGBKAM@?$AAS?$AAe?$AAt?$AAG?$AAr?$AAa?$AAp?$AAh?$AAi?$AAc?$AAs?$AAM?$AAo?$AAd?$AAe?$AA?$AA@"}
 {"/rva":39152,"/size":0,"/vaddr":6442490096,"@id":"CreateMetaFileA"}
-{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsSetDIBColorTablePresent"}
+{"/rva":55644,"/size":0,"/vaddr":6442506588,"@id":"IsSetDIBColorTablePresent"}
 {"/rva":32144,"/size":0,"/vaddr":6442483088,"@id":"SetTextColor"}
 {"/rva":61368,"/size":120,"/vaddr":6442512312,"@id":"__GSHandlerCheckCommon"}
 {"/rva":111456,"/size":0,"/vaddr":6442562400,"@id":"__imp_CreateFontIndirectA"}

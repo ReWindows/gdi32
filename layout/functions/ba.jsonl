@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57144,"/size":80,"@id":"IsCreateFontIndirectAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57384,"/size":78,"@id":"IsCreateFontIndirectAPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61011,"/size":12,"@id":"__imp_load_CreateRoundRectRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55271,"/size":12,"@id":"__imp_load_GetObjectType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56962,"/size":12,"@id":"__imp_load_PatBlt"}

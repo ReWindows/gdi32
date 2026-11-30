@@ -1,7 +1,7 @@
 {"/rva":72936,"/size":0,"/vaddr":6442523880,"@id":"??_C@_1CC@NOOPMOC@?$AAS?$AAe?$AAt?$AAV?$AAi?$AAe?$AAw?$AAp?$AAo?$AAr?$AAt?$AAO?$AAr?$AAg?$AAE?$AAx?$AA?$AA@"}
 {"/rva":68560,"/size":0,"/vaddr":6442519504,"@id":"??_C@_1DG@DOPJLEHL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAf?$AAo?$AAn?$AAt?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA@"}
 {"/rva":46160,"/size":240,"/vaddr":6442497104,"@id":"DeleteObject_Forwarder"}
-{"/rva":54980,"/size":0,"/vaddr":6442505924,"@id":"IsRestoreDCPresent"}
+{"/rva":55060,"/size":0,"/vaddr":6442506004,"@id":"IsRestoreDCPresent"}
 {"/rva":77128,"/size":0,"/vaddr":6442528072,"@id":"_TraceLoggingMetadata"}
 {"/rva":104896,"/size":0,"/vaddr":6442555840,"@id":"__hmod__ext_ms_win_gdi_metafile_l1_1_1_dll"}
 {"/rva":92320,"/size":0,"/vaddr":6442543264,"@id":"ext-ms-win-gdi-dc-create-l1-1-2_NULL_THUNK_DATA_DLB"}

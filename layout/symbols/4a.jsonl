@@ -1,5 +1,5 @@
 {"/rva":28208,"/size":272,"/vaddr":6442479152,"@id":"EnumFontFamiliesExW_Forwarder"}
-{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsGdiAlphaBlendPresent"}
+{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsGdiAlphaBlendPresent"}
 {"/rva":57304,"/size":0,"/vaddr":6442508248,"@id":"IsGetCharWidthWPresent"}
 {"/rva":20544,"/size":0,"/vaddr":6442471488,"@id":"SetStretchBltMode"}
 {"/rva":57462,"/size":133,"/vaddr":6442508406,"@id":"__imp_load_TranslateCharsetInfo"}

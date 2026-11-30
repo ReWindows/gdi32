@@ -1,7 +1,7 @@
 {"/rva":13808,"/size":0,"/vaddr":6442464752,"@id":"CreatePatternBrush"}
 {"/rva":50432,"/size":0,"/vaddr":6442501376,"@id":"CreateRoundRectRgn"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetTextMetricsA_Stub"}
-{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsCreateDIBSectionPresent"}
+{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsCreateDIBSectionPresent"}
 {"/rva":9872,"/size":0,"/vaddr":6442460816,"@id":"SelectPalette"}
 {"/rva":66544,"/size":0,"/vaddr":6442517488,"@id":"__imp_EventWriteTransfer"}
 {"/rva":93464,"/size":0,"/vaddr":6442544408,"@id":"ext-ms-win-gdi-metafile-l1-1-0_NULL_THUNK_DATA_DLB"}

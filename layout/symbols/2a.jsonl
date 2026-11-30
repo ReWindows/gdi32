@@ -1,5 +1,5 @@
 {"/rva":71032,"/size":0,"/vaddr":6442521976,"@id":"??_C@_1CM@DLLEBKKN@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAH?$AAa?$AAl?$AAf?$AAt?$AAo?$AAn?$AAe?$AAP?$AAa?$AAl?$AAe?$AAt?$AAt?$AAe?$AA?$AA@"}
-{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsCreateSolidBrushPresent"}
+{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsCreateSolidBrushPresent"}
 {"/rva":17936,"/size":256,"/vaddr":6442468880,"@id":"SetBkMode_Forwarder"}
 {"/rva":111888,"/size":0,"/vaddr":6442562832,"@id":"__imp_CreateMetaFileW"}
 {"/rva":55596,"/size":12,"/vaddr":6442506540,"@id":"__imp_load_GetLayout"}

@@ -1,4 +1,4 @@
 {"/rva":75920,"/size":0,"/vaddr":6442526864,"@id":"??_C@_1EC@OPFKGHIF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAe?$AAv?$AAc?$AAa?$AAp?$AAs?$AA?9?$AAl?$AA1@"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetGlyphIndicesA"}
-{"/rva":54980,"/size":0,"/vaddr":6442505924,"@id":"IsGetSystemPaletteEntriesPresent"}
+{"/rva":55060,"/size":0,"/vaddr":6442506004,"@id":"IsGetSystemPaletteEntriesPresent"}
 {"/rva":56782,"/size":12,"/vaddr":6442507726,"@id":"__imp_load_GetDIBits"}

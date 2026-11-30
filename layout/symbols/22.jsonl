@@ -1,7 +1,7 @@
 {"/rva":68976,"/size":0,"/vaddr":6442519920,"@id":"??_C@_1DO@DOPCEKIK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAm?$AAe?$AAt?$AAa?$AAf?$AAi?$AAl?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
 {"/rva":40640,"/size":0,"/vaddr":6442491584,"@id":"GetMetaFileBitsEx"}
-{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsCreateDIBitmapPresent"}
-{"/rva":60564,"/size":0,"/vaddr":6442511508,"@id":"IsCreateRectRgnIndirectPresent"}
-{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsSetBkColorPresent"}
+{"/rva":55644,"/size":0,"/vaddr":6442506588,"@id":"IsCreateDIBitmapPresent"}
+{"/rva":60644,"/size":0,"/vaddr":6442511588,"@id":"IsCreateRectRgnIndirectPresent"}
+{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsSetBkColorPresent"}
 {"/rva":84988,"/size":0,"/vaddr":6442535932,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":54158,"/size":133,"/vaddr":6442505102,"@id":"__imp_load_ExcludeClipRect"}

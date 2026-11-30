@@ -1,5 +1,5 @@
 {"/rva":71872,"/size":0,"/vaddr":6442522816,"@id":"??_C@_1O@LFMJHFFK@?$AAP?$AAa?$AAt?$AAB?$AAl?$AAt?$AA?$AA@"}
-{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsGetWindowExtExPresent"}
+{"/rva":55644,"/size":0,"/vaddr":6442506588,"@id":"IsGetWindowExtExPresent"}
 {"/rva":66568,"/size":0,"/vaddr":6442517512,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":57070,"/size":12,"/vaddr":6442508014,"@id":"__imp_load_CreateDIBSection"}
 {"/rva":56662,"/size":12,"/vaddr":6442507606,"@id":"__imp_load_SetDIBitsToDevice"}

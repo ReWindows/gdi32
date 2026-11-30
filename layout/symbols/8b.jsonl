@@ -1,5 +1,5 @@
 {"/rva":70472,"/size":0,"/vaddr":6442521416,"@id":"??_C@_1BE@ODDMLGJJ@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAD?$AAC?$AAA?$AA?$AA@"}
 {"/rva":30816,"/size":272,"/vaddr":6442481760,"@id":"GetFontFileInfo_Forwarder"}
-{"/rva":54980,"/size":0,"/vaddr":6442505924,"@id":"IsRealizePalettePresent"}
+{"/rva":55060,"/size":0,"/vaddr":6442506004,"@id":"IsRealizePalettePresent"}
 {"/rva":41120,"/size":0,"/vaddr":6442492064,"@id":"SetMetaFileBitsEx"}
 {"/rva":58342,"/size":12,"/vaddr":6442509286,"@id":"__imp_load_GetTextExtentPointW"}

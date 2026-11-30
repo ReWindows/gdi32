@@ -1,6 +1,6 @@
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"CreateHatchBrush"}
 {"/rva":14048,"/size":224,"/vaddr":6442464992,"@id":"CreateSolidBrush_Forwarder"}
-{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsSetLayoutPresent"}
+{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsSetLayoutPresent"}
 {"/rva":9632,"/size":240,"/vaddr":6442460576,"@id":"RealizePalette_Forwarder"}
 {"/rva":110656,"/size":0,"/vaddr":6442561600,"@id":"__imp_CreateICW"}
 {"/rva":111768,"/size":0,"/vaddr":6442562712,"@id":"__imp_GetMetaFileBitsEx"}

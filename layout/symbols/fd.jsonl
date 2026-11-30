@@ -1,4 +1,4 @@
 {"/rva":46160,"/size":0,"/vaddr":6442497104,"@id":"DeleteObject"}
-{"/rva":55060,"/size":0,"/vaddr":6442506004,"@id":"IsGetNearestPaletteIndexPresent"}
+{"/rva":54980,"/size":0,"/vaddr":6442505924,"@id":"IsGetNearestPaletteIndexPresent"}
 {"/rva":111776,"/size":0,"/vaddr":6442562720,"@id":"__imp_GetEnhMetaFileBits"}
 {"/rva":111368,"/size":0,"/vaddr":6442562312,"@id":"ext-ms-win-gdi-draw-l1-1-3_NULL_THUNK_DATA_DLA"}

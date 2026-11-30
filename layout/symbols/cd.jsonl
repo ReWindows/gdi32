@@ -1,7 +1,7 @@
 {"/rva":76632,"/size":0,"/vaddr":6442527576,"@id":"??_C@_1BG@PFLLDFKF@?$AAS?$AAe?$AAt?$AAR?$AAe?$AAc?$AAt?$AAR?$AAg?$AAn?$AA?$AA@"}
 {"/rva":72584,"/size":0,"/vaddr":6442523528,"@id":"??_C@_1CI@HIGHHIDI@?$AAO?$AAf?$AAf?$AAs?$AAe?$AAt?$AAV?$AAi?$AAe?$AAw?$AAp?$AAo?$AAr?$AAt?$AAO?$AAr?$AAg?$AAE?$AAx?$AA?$AA@"}
 {"/rva":4384,"/size":0,"/vaddr":6442455328,"@id":"ExcludeClipRect"}
-{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsSetViewportExtExPresent"}
+{"/rva":55644,"/size":0,"/vaddr":6442506588,"@id":"IsSetViewportExtExPresent"}
 {"/rva":86876,"/size":0,"/vaddr":6442537820,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_0_dll"}
 {"/rva":112184,"/size":0,"/vaddr":6442563128,"@id":"__imp_CreatePolygonRgn"}
 {"/rva":66368,"/size":0,"/vaddr":6442517312,"@id":"__imp_GetCurrentThreadId"}

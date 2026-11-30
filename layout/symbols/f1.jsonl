@@ -1,5 +1,5 @@
 {"/rva":58624,"/size":0,"/vaddr":6442509568,"@id":"IsGetEnhMetaFileBitsPresent"}
-{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsPolyBezierToPresent"}
+{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"IsPolyBezierToPresent"}
 {"/rva":111264,"/size":0,"/vaddr":6442562208,"@id":"__imp_GetMapMode"}
 {"/rva":111120,"/size":0,"/vaddr":6442562064,"@id":"__imp_SetWindowOrgEx"}
 {"/rva":69696,"/size":0,"/vaddr":6442520640,"@id":"__sz_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}

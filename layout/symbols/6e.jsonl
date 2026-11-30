@@ -1,8 +1,8 @@
 {"/rva":75600,"/size":0,"/vaddr":6442526544,"@id":"??_C@_1BI@CHLLDKBJ@?$AAC?$AAl?$AAo?$AAs?$AAe?$AAF?$AAi?$AAg?$AAu?$AAr?$AAe?$AA?$AA@"}
 {"/rva":72624,"/size":0,"/vaddr":6442523568,"@id":"??_C@_1BO@MHBIMFAJ@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAD?$AAI?$AAB?$AAi?$AAt?$AAm?$AAa?$AAp?$AA?$AA@"}
 {"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"GetFontLanguageInfo_Stub"}
-{"/rva":54316,"/size":0,"/vaddr":6442505260,"@id":"IsCreateDCWPresent"}
-{"/rva":58544,"/size":0,"/vaddr":6442509488,"@id":"IsEnumMetaFilePresent"}
-{"/rva":54980,"/size":0,"/vaddr":6442505924,"@id":"IsGetObjectWPresent"}
+{"/rva":54396,"/size":0,"/vaddr":6442505340,"@id":"IsCreateDCWPresent"}
+{"/rva":58464,"/size":0,"/vaddr":6442509408,"@id":"IsEnumMetaFilePresent"}
+{"/rva":55060,"/size":0,"/vaddr":6442506004,"@id":"IsGetObjectWPresent"}
 {"/rva":42624,"/size":0,"/vaddr":6442493568,"@id":"PlayMetaFile"}
 {"/rva":111840,"/size":0,"/vaddr":6442562784,"@id":"__imp_CreateMetaFileA"}

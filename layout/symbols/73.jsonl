@@ -1,5 +1,5 @@
 {"/rva":35936,"/size":0,"/vaddr":6442486880,"@id":"CreateFontW"}
-{"/rva":60644,"/size":0,"/vaddr":6442511588,"@id":"IsGetRandomRgnPresent"}
+{"/rva":60564,"/size":0,"/vaddr":6442511508,"@id":"IsGetRandomRgnPresent"}
 {"/rva":25696,"/size":256,"/vaddr":6442476640,"@id":"OffsetWindowOrgEx_Forwarder"}
 {"/rva":7648,"/size":256,"/vaddr":6442458592,"@id":"SetDCBrushColor_Forwarder"}
 {"/rva":88128,"/size":0,"/vaddr":6442539072,"@id":"ext-ms-win-gdi-draw-l1-1-2_NULL_THUNK_DATA_DLN"}

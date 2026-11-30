@@ -3,7 +3,7 @@
 {"/rva":35360,"/size":0,"/vaddr":6442486304,"@id":"ExtTextOutW"}
 {"/rva":6416,"/size":0,"/vaddr":6442457360,"@id":"GetCurrentObject"}
 {"/rva":32976,"/size":0,"/vaddr":6442483920,"@id":"GetTextMetricsW"}
-{"/rva":55884,"/size":0,"/vaddr":6442506828,"@id":"IsDPtoLPPresent"}
+{"/rva":55724,"/size":0,"/vaddr":6442506668,"@id":"IsDPtoLPPresent"}
 {"/rva":61204,"/size":0,"/vaddr":6442512148,"@id":"IsEndPagePresent"}
 {"/rva":23744,"/size":256,"/vaddr":6442474688,"@id":"OffsetViewportOrgEx_Forwarder"}
 {"/rva":56650,"/size":12,"/vaddr":6442507594,"@id":"__imp_load_OffsetWindowOrgEx"}

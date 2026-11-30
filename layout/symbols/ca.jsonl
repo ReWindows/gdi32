@@ -1,5 +1,5 @@
-{"/rva":60644,"/size":78,"/vaddr":6442511588,"@id":"IsPtInRegionPresent"}
-{"/rva":60564,"/size":0,"/vaddr":6442511508,"@id":"IsSetMetaRgnPresent"}
+{"/rva":60564,"/size":80,"/vaddr":6442511508,"@id":"IsPtInRegionPresent"}
+{"/rva":60644,"/size":0,"/vaddr":6442511588,"@id":"IsSetMetaRgnPresent"}
 {"/rva":87260,"/size":0,"/vaddr":6442538204,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/procedure_size":37,"/rva":61626,"/size":37,"/vaddr":6442512570,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":104752,"/size":0,"/vaddr":6442555696,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
