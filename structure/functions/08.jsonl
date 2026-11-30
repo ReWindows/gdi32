@@ -1,3 +1,6 @@
-{"@id":"IsDeleteObjectPresent","symbol_ids":["IsDeleteObjectPresent"]}
-{"@id":"PolyBezierTo#1","symbol_ids":["PolyBezierTo"]}
-{"@id":"__imp_load_EndGdiRendering","symbol_ids":["__imp_load_EndGdiRendering"]}
+{"@id":"CreateBrushIndirect","symbol_ids":["CreateBrushIndirect","CreateBrushIndirectStub"]}
+{"@id":"GdiGetBitmapBitsSize","symbol_ids":["GdiGetBitmapBitsSize"]}
+{"@id":"NtGdiExtFloodFill","symbol_ids":["NtGdiExtFloodFill"]}
+{"@id":"NtGdiGetLinkedUFIs","symbol_ids":["NtGdiGetLinkedUFIs"]}
+{"@id":"ResizePalette","symbol_ids":["ResizePalette","ResizePaletteStub"]}
+{"@id":"__imp_load_NtGdiBRUSHOBJ_DeleteRbrush","symbol_ids":["__imp_load_NtGdiBRUSHOBJ_DeleteRbrush"]}

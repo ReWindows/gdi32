@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29344,"/size":16,"@id":"SetBrushOrgEx#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30912,"/size":32,"@id":"__imp_load_GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29616,"/size":16,"@id":"D3DKMTOpenResource2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37744,"/size":16,"@id":"EndFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40048,"/size":16,"@id":"EngUnlockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56464,"/size":16,"@id":"NtGdiMakeObjectXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50672,"/size":32,"@id":"__imp_load_NtGdiCreatePaletteInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34400,"/size":32,"@id":"__imp_load_NtGdiDdCreateFullscreenSprite"}

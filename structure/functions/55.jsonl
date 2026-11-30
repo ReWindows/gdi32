@@ -1,1 +1,4 @@
-{"@id":"GetTextColor#1","symbol_ids":["GetTextColor"]}
+{"@id":"D3DKMTWaitForSynchronizationObjectFromCpu","symbol_ids":["D3DKMTWaitForSynchronizationObjectFromCpu","NtGdiDdDDIWaitForSynchronizationObjectFromCpu"]}
+{"@id":"NtGdiAlphaBlend","symbol_ids":["NtGdiAlphaBlend"]}
+{"@id":"__imp_load_GetTransform","symbol_ids":["__imp_load_GetTransform"]}
+{"@id":"__imp_load_NtGdiSTROBJ_bEnumPositionsOnly","symbol_ids":["__imp_load_NtGdiSTROBJ_bEnumPositionsOnly"]}

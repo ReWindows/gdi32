@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15712,"/size":128,"@id":"GetGlyphOutlineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24432,"/size":16,"@id":"GetGlyphOutlineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31184,"/size":16,"@id":"NtGdiCreateRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47408,"/size":32,"@id":"__imp_load_GetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59744,"/size":32,"@id":"__imp_load_NtGdiStartDoc"}

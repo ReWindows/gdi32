@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27088,"/size":16,"@id":"CreatePatternBrush#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29872,"/size":32,"@id":"__imp_load_CreateFontW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28448,"/size":32,"@id":"__imp_load_GdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13152,"/size":32,"@id":"#ordinal1004"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55648,"/size":16,"@id":"NtGdiGetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32048,"/size":32,"@id":"__imp_load_AnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23792,"/size":32,"@id":"__imp_load_CreateFontW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21712,"/size":32,"@id":"__imp_load_GdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56528,"/size":32,"@id":"__imp_load_NtGdiMirrorWindowOrg"}

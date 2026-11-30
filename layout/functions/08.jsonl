@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35072,"/size":96,"@id":"IsDeleteObjectPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":16,"@id":"PolyBezierTo#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34160,"/size":32,"@id":"__imp_load_EndGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17904,"/size":64,"@id":"CreateBrushIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43456,"/size":16,"@id":"GdiGetBitmapBitsSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52816,"/size":16,"@id":"NtGdiExtFloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54784,"/size":16,"@id":"NtGdiGetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74624,"/size":64,"@id":"ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49472,"/size":32,"@id":"__imp_load_NtGdiBRUSHOBJ_DeleteRbrush"}

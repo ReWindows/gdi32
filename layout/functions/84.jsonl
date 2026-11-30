@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33216,"/size":16,"@id":"GetWinMetaFileBits#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35344,"/size":32,"@id":"__imp_load_CreateRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27392,"/size":32,"@id":"__imp_load_GetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31632,"/size":32,"@id":"__imp_load_GetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33904,"/size":16,"@id":"CreateICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44368,"/size":16,"@id":"GdiLoadType1Fonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21904,"/size":32,"@id":"__imp_load_GetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24832,"/size":32,"@id":"__imp_load_GetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34544,"/size":32,"@id":"__imp_load_NtGdiD3dContextCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35168,"/size":32,"@id":"__imp_load_NtGdiDdDeleteSurfaceObject"}

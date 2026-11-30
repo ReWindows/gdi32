@@ -1,3 +1,9 @@
-{"@id":"GetTextExtentPointW#1","symbol_ids":["GetTextExtentPointW"]}
-{"@id":"TranslateCharsetInfo#1","symbol_ids":["TranslateCharsetInfo"]}
+{"@id":"D3DKMTCreateAllocation2","symbol_ids":["D3DKMTCreateAllocation2","NtGdiDdDDICreateAllocation"]}
+{"@id":"HANDLE_TO_INDEX","symbol_ids":["HANDLE_TO_INDEX"]}
+{"@id":"__imp_load_CreateEllipticRgnIndirect","symbol_ids":["__imp_load_CreateEllipticRgnIndirect"]}
 {"@id":"__imp_load_EnumFontFamiliesExA","symbol_ids":["__imp_load_EnumFontFamiliesExA"]}
+{"@id":"__imp_load_FixBrushOrgEx","symbol_ids":["__imp_load_FixBrushOrgEx"]}
+{"@id":"__imp_load_NtGdiDdGetMoCompGuids","symbol_ids":["__imp_load_NtGdiDdGetMoCompGuids"]}
+{"@id":"__imp_load_NtGdiEndPath","symbol_ids":["__imp_load_NtGdiEndPath"]}
+{"@id":"__imp_load_NtGdiStrokePath","symbol_ids":["__imp_load_NtGdiStrokePath"]}
+{"@id":"__imp_load_SetPaletteEntries","symbol_ids":["__imp_load_SetPaletteEntries"]}

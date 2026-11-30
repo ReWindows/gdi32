@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35648,"/size":16,"@id":"EqualRgn#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28240,"/size":16,"@id":"SetPixelFormat#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30000,"/size":16,"@id":"D3DKMTQueryResourceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27600,"/size":32,"@id":"__imp_load_DwmHLsurfSetPresentFlags"}

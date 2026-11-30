@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22144,"/size":48,"@id":"EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70816,"/size":64,"@id":"EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51952,"/size":16,"@id":"NtGdiDvpGetVideoPortLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52912,"/size":16,"@id":"NtGdiExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53152,"/size":16,"@id":"NtGdiFontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42272,"/size":32,"@id":"__imp_load_GdiDeleteLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44816,"/size":32,"@id":"__imp_load_GdiQueryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47312,"/size":32,"@id":"__imp_load_GetMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50048,"/size":32,"@id":"__imp_load_NtGdiConvertMetafileRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55616,"/size":32,"@id":"__imp_load_NtGdiGetTextFaceW"}
