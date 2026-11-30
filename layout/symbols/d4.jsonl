@@ -1,8 +1,7 @@
-{"/rva":149576,"/size":0,"/vaddr":6442600520,"@id":"Feature_Servicing_Type1_Telemetry__private_reporting"}
-{"/rva":24880,"/size":16,"/vaddr":6442475824,"@id":"NtGdiBeginGdiRendering"}
-{"/rva":36640,"/size":12,"/vaddr":6442487584,"@id":"NtGdiDdSetExclusiveMode"}
-{"/rva":66856,"/size":0,"/vaddr":6442517800,"@id":"__imp_NtGdiEngStretchBltROP"}
-{"/rva":66432,"/size":0,"/vaddr":6442517376,"@id":"__imp_QueryPerformanceCounter"}
-{"/rva":155912,"/size":0,"/vaddr":6442606856,"@id":"__imp_SetLayout"}
-{"/rva":39628,"/size":20,"/vaddr":6442490572,"@id":"__imp_load_GdiEntry4"}
-{"/rva":40972,"/size":20,"/vaddr":6442491916,"@id":"__imp_load_GdiSetPixelFormat"}
+{"/rva":24768,"/size":16,"/vaddr":6442475712,"@id":"NtGdiBeginGdiRendering"}
+{"/rva":36528,"/size":12,"/vaddr":6442487472,"@id":"NtGdiDdSetExclusiveMode"}
+{"/rva":62752,"/size":0,"/vaddr":6442513696,"@id":"__imp_NtGdiEngStretchBltROP"}
+{"/rva":62328,"/size":0,"/vaddr":6442513272,"@id":"__imp_QueryPerformanceCounter"}
+{"/rva":151816,"/size":0,"/vaddr":6442602760,"@id":"__imp_SetLayout"}
+{"/rva":39516,"/size":20,"/vaddr":6442490460,"@id":"__imp_load_GdiEntry4"}
+{"/rva":40860,"/size":20,"/vaddr":6442491804,"@id":"__imp_load_GdiSetPixelFormat"}

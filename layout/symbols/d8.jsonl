@@ -1,8 +1,8 @@
-{"/rva":34016,"/size":12,"/vaddr":6442484960,"@id":"AddFontResourceExW"}
-{"/rva":27424,"/size":133,"/vaddr":6442478368,"@id":"ChoosePixelFormat"}
-{"/rva":124097,"/size":0,"/vaddr":6442575041,"@id":"D3DKMTUnpinDirectFlipResources"}
-{"/rva":52768,"/size":80,"/vaddr":6442503712,"@id":"GetTextCharacterExtraStub"}
-{"/rva":25248,"/size":16,"/vaddr":6442476192,"@id":"NtGdiEngAlphaBlend"}
-{"/rva":25456,"/size":16,"/vaddr":6442476400,"@id":"NtGdiEngMarkBandingSurface"}
+{"/rva":33904,"/size":12,"/vaddr":6442484848,"@id":"AddFontResourceExW"}
+{"/rva":27312,"/size":133,"/vaddr":6442478256,"@id":"ChoosePixelFormat"}
+{"/rva":119681,"/size":0,"/vaddr":6442570625,"@id":"D3DKMTUnpinDirectFlipResources"}
+{"/rva":50000,"/size":80,"/vaddr":6442500944,"@id":"GetTextCharacterExtraStub"}
+{"/rva":25136,"/size":16,"/vaddr":6442476080,"@id":"NtGdiEngAlphaBlend"}
+{"/rva":25344,"/size":16,"/vaddr":6442476288,"@id":"NtGdiEngMarkBandingSurface"}
 {"/rva":5856,"/size":0,"/vaddr":6442456800,"@id":"SetMapMode"}
-{"/rva":30828,"/size":18,"/vaddr":6442481772,"@id":"__imp_load_GetTextFaceA"}
+{"/rva":30716,"/size":18,"/vaddr":6442481660,"@id":"__imp_load_GetTextFaceA"}

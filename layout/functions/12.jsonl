@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32816,"/size":12,"@id":"#ordinal1010"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35072,"/size":133,"@id":"CreateScaledCompatibleBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31093,"/size":18,"@id":"__imp_load_GetTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32704,"/size":12,"@id":"#ordinal1010"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34960,"/size":133,"@id":"CreateScaledCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30981,"/size":18,"@id":"__imp_load_GetTextMetricsW"}
