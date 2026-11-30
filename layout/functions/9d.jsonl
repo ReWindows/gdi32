@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":33744,"/size":16,"@id":"CreateFontIndirectWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28368,"/size":16,"@id":"D3DKMTCacheHybridQueryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72096,"/size":80,"@id":"GetCurrentPositionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46608,"/size":16,"@id":"GetEnhMetaFileDescriptionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54000,"/size":16,"@id":"NtGdiGetDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57840,"/size":16,"@id":"NtGdiRoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43744,"/size":32,"@id":"__imp_load_GdiGetLocalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46624,"/size":32,"@id":"__imp_load_GetEnhMetaFilePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49792,"/size":32,"@id":"__imp_load_NtGdiClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57232,"/size":32,"@id":"__imp_load_NtGdiPolyTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58768,"/size":32,"@id":"__imp_load_NtGdiSetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59680,"/size":32,"@id":"__imp_load_NtGdiSetVirtualResolution"}

@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26016,"/size":16,"@id":"CreateHalftonePalette#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14144,"/size":112,"@id":"EnumFontFamiliesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32784,"/size":16,"@id":"EnumMetaFile#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25440,"/size":16,"@id":"GetNearestPaletteIndex#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7072,"/size":80,"@id":"SelectObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36752,"/size":32,"@id":"__imp_load_EndDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23076,"/size":16,"@id":"_decode_pointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38688,"/size":16,"@id":"EngDeleteSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23984,"/size":16,"@id":"EnumFontFamiliesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55104,"/size":16,"@id":"NtGdiGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13552,"/size":32,"@id":"SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33712,"/size":32,"@id":"__imp_load_CreateFontIndirectWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55792,"/size":32,"@id":"__imp_load_NtGdiGetUFIPathname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57760,"/size":32,"@id":"__imp_load_NtGdiRestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59104,"/size":32,"@id":"__imp_load_NtGdiSetLayout"}

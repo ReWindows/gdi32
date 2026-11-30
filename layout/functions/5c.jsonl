@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36080,"/size":16,"@id":"RectInRegion#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":32,"@id":"__imp_load_RectInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38784,"/size":16,"@id":"EngEraseSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51552,"/size":16,"@id":"NtGdiDvpCreateVideoPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58848,"/size":16,"@id":"NtGdiSetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73584,"/size":160,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37936,"/size":32,"@id":"__imp_load_NtGdiEngAlphaBlend"}

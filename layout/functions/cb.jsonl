@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":30288,"/size":16,"@id":"D3DKMTSetFSEBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34464,"/size":16,"@id":"DdDestroyFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70720,"/size":112,"@id":"Ellipse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38496,"/size":16,"@id":"EngCreateSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52080,"/size":16,"@id":"NtGdiDvpReleaseNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52176,"/size":16,"@id":"NtGdiDvpWaitForVideoPortSync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53520,"/size":16,"@id":"NtGdiGetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42592,"/size":32,"@id":"__imp_load_GdiEntry10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44368,"/size":32,"@id":"__imp_load_GdiPlayDCScript"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43504,"/size":32,"@id":"__imp_load_GetCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35008,"/size":32,"@id":"__imp_load_NtGdiDdCreateSurfaceObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57424,"/size":32,"@id":"__imp_load_NtGdiRectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65056,"/size":32,"@id":"__imp_load_RoundRect"}

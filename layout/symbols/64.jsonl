@@ -1,4 +1,12 @@
-{"/rva":33424,"/size":0,"/vaddr":6442484368,"@id":"IsCreateMetaFileWPresent"}
-{"/rva":22304,"/size":64,"/vaddr":6442473248,"@id":"StartDocW_Forwarder"}
-{"/rva":32656,"/size":32,"/vaddr":6442483600,"@id":"__imp_load_PlayMetaFile"}
-{"/rva":45472,"/size":0,"/vaddr":6442496416,"@id":"__sz_ext_ms_win_gdi_render_l1_1_0_dll"}
+{"/rva":29888,"/size":16,"/vaddr":6442480832,"@id":"NtGdiDdDDIQueryAdapterInfo"}
+{"/rva":51168,"/size":16,"/vaddr":6442502112,"@id":"NtGdiDescribePixelFormat"}
+{"/rva":47664,"/size":16,"/vaddr":6442498608,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/rva":199504,"/size":0,"/vaddr":6442650448,"@id":"__imp_GdiConvertEnhMetaFile"}
+{"/rva":200392,"/size":0,"/vaddr":6442651336,"@id":"__imp_GetLogColorSpaceA"}
+{"/rva":79680,"/size":0,"/vaddr":6442530624,"@id":"__imp_NtGdiDdDDISubmitCommand"}
+{"/rva":52336,"/size":32,"/vaddr":6442503280,"@id":"__imp_load_NtGdiEndPage"}
+{"/rva":54736,"/size":32,"/vaddr":6442505680,"@id":"__imp_load_NtGdiGetLinkedUFIs"}
+{"/rva":58288,"/size":32,"/vaddr":6442509232,"@id":"__imp_load_NtGdiSelectBrush"}
+{"/rva":26672,"/size":32,"/vaddr":6442477616,"@id":"__imp_load_PlayMetaFile"}
+{"/rva":80272,"/size":0,"/vaddr":6442531216,"@id":"__imp_memcpy"}
+{"/rva":175199,"/size":0,"/vaddr":6442626143,"@id":"ftsWordBreak"}

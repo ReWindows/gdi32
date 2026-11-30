@@ -1,3 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14992,"/size":112,"@id":"GetCharWidthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17216,"/size":96,"@id":"GetTextFaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29120,"/size":32,"@id":"__imp_load_SetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69584,"/size":64,"@id":"CreateEllipticRgnIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35520,"/size":16,"@id":"DdEntry28"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35952,"/size":16,"@id":"DdEntry36"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38640,"/size":16,"@id":"EngDeletePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24176,"/size":16,"@id":"GetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24848,"/size":16,"@id":"GetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51024,"/size":16,"@id":"NtGdiDeleteClientObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45664,"/size":32,"@id":"__imp_load_GetCharABCWidthsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54256,"/size":32,"@id":"__imp_load_NtGdiGetEmbedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55216,"/size":32,"@id":"__imp_load_NtGdiGetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23408,"/size":32,"@id":"__imp_load_SetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31600,"/size":16,"@id":"vFreeUFIHashTable"}

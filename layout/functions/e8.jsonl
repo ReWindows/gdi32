@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30752,"/size":16,"@id":"GetTextExtentPointW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30992,"/size":16,"@id":"TranslateCharsetInfo#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30048,"/size":32,"@id":"__imp_load_EnumFontFamiliesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28560,"/size":16,"@id":"D3DKMTCreateAllocation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8192,"/size":64,"@id":"HANDLE_TO_INDEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64288,"/size":32,"@id":"__imp_load_CreateEllipticRgnIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25264,"/size":32,"@id":"__imp_load_EnumFontFamiliesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41152,"/size":32,"@id":"__imp_load_FixBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35920,"/size":32,"@id":"__imp_load_NtGdiDdGetMoCompGuids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52384,"/size":32,"@id":"__imp_load_NtGdiEndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59968,"/size":32,"@id":"__imp_load_NtGdiStrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65120,"/size":32,"@id":"__imp_load_SetPaletteEntries"}
