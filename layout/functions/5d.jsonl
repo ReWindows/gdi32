@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":664716,"/size":72,"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291588,"/size":148,"@id":"?getCoverageTable@otlMultiSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51976,"/size":260,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53356,"/size":211,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334016,"/size":16,"@id":"NtDCompositionSetResourceDeletedNotificationTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144944,"/size":624,"@id":"ScriptStringOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664140,"/size":72,"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298340,"/size":148,"@id":"?getCoverageTable@otlMultiSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58460,"/size":260,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59816,"/size":211,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343920,"/size":16,"@id":"NtDCompositionSetResourceDeletedNotificationTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151392,"/size":624,"@id":"ScriptStringOut"}

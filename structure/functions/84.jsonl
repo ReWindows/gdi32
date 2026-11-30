@@ -5,4 +5,5 @@
 {"@id":"GdiLoadType1Fonts","symbol_ids":["GdiLoadType1Fonts"]}
 {"@id":"MBCPtoWCCP","symbol_ids":["MBCPtoWCCP"]}
 {"@id":"NtUserCallTwoParam","symbol_ids":["NtUserCallTwoParam","ZwUserCallTwoParam"]}
+{"@id":"bCheckBitmapInfoHeader","symbol_ids":["bCheckBitmapInfoHeader"]}
 {"@id":"bComputeTextExtent","symbol_ids":["bComputeTextExtent"]}
