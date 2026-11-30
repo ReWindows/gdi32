@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29120,"/size":16,"@id":"D3DKMTGetMultisampleMethodList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30080,"/size":16,"@id":"D3DKMTReclaimAllocations2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59232,"/size":16,"@id":"NtGdiSetMagicColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27344,"/size":32,"@id":"__imp_load_DwmGetSurfaceData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50176,"/size":32,"@id":"__imp_load_NtGdiCreateColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39664,"/size":32,"@id":"__imp_load_NtGdiEngStretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60352,"/size":32,"@id":"__imp_load_NtGdiUpdateColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25808,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_metafile_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29136,"/size":16,"@id":"D3DKMTGetMultisampleMethodList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30096,"/size":16,"@id":"D3DKMTReclaimAllocations2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59248,"/size":16,"@id":"NtGdiSetMagicColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27360,"/size":32,"@id":"__imp_load_DwmGetSurfaceData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50192,"/size":32,"@id":"__imp_load_NtGdiCreateColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39680,"/size":32,"@id":"__imp_load_NtGdiEngStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60368,"/size":32,"@id":"__imp_load_NtGdiUpdateColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25824,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_metafile_l1_1_1_dll"}

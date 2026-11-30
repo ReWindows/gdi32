@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":52752,"/size":16,"@id":"NtGdiExtEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47440,"/size":32,"@id":"__imp_load_GetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":32,"@id":"__imp_load_NtGdiDdQueryMoCompStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58480,"/size":32,"@id":"__imp_load_NtGdiSetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52768,"/size":16,"@id":"NtGdiExtEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47456,"/size":32,"@id":"__imp_load_GetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36272,"/size":32,"@id":"__imp_load_NtGdiDdQueryMoCompStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58496,"/size":32,"@id":"__imp_load_NtGdiSetBitmapAttributes"}
