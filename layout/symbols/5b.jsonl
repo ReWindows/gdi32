@@ -1,6 +1,6 @@
-{"/rva":56976,"/size":24,"/vaddr":6442507920,"@id":"DrvQueryPrivateDisplayChangeUniqueness"}
-{"/rva":24192,"/size":144,"/vaddr":6442475136,"@id":"ExtEscape"}
-{"/rva":45116,"/size":0,"/vaddr":6442496060,"@id":"IsStrokePathImplPresent"}
-{"/rva":35856,"/size":12,"/vaddr":6442486800,"@id":"NtGdiDdDestroyMoComp"}
+{"/rva":56848,"/size":24,"/vaddr":6442507792,"@id":"DrvQueryPrivateDisplayChangeUniqueness"}
+{"/rva":24080,"/size":144,"/vaddr":6442475024,"@id":"ExtEscape"}
+{"/rva":44972,"/size":0,"/vaddr":6442495916,"@id":"IsStrokePathImplPresent"}
+{"/rva":35744,"/size":12,"/vaddr":6442486688,"@id":"NtGdiDdDestroyMoComp"}
 {"/rva":157392,"/size":0,"/vaddr":6442608336,"@id":"__imp_NtGdiDdGetAvailDriverMemory"}
-{"/rva":38588,"/size":20,"/vaddr":6442489532,"@id":"__imp_load_GdiArtificialDecrementDriver"}
+{"/rva":38476,"/size":20,"/vaddr":6442489420,"@id":"__imp_load_GdiArtificialDecrementDriver"}

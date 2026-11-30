@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37904,"/size":12,"@id":"EngMultiByteToWideChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42448,"/size":12,"@id":"GetEnhMetaFilePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37916,"/size":20,"@id":"__imp_load_EngQueryEMFInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39004,"/size":20,"@id":"__imp_load_GdiConvertToDevmodeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37792,"/size":12,"@id":"EngMultiByteToWideChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42304,"/size":12,"@id":"GetEnhMetaFilePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37804,"/size":20,"@id":"__imp_load_EngQueryEMFInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38892,"/size":20,"@id":"__imp_load_GdiConvertToDevmodeW"}

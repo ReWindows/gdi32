@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":52400,"/size":80,"@id":"GetCurrentPositionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42416,"/size":12,"@id":"GetEnhMetaFileDescriptionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40220,"/size":20,"@id":"__imp_load_GdiGetLocalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42428,"/size":20,"@id":"__imp_load_GetEnhMetaFilePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52272,"/size":80,"@id":"GetCurrentPositionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42272,"/size":12,"@id":"GetEnhMetaFileDescriptionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40108,"/size":20,"@id":"__imp_load_GdiGetLocalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42284,"/size":20,"@id":"__imp_load_GetEnhMetaFilePixelFormat"}
