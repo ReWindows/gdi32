@@ -1,6 +1,5 @@
 {"@id":"CombineTransform","symbol_ids":["CombineTransform"]}
 {"@id":"CreateHatchBrush","symbol_ids":["CreateHatchBrush"]}
-{"@id":"D3DKMTOpenSyncObjectFromNtHandle2","symbol_ids":["D3DKMTOpenSyncObjectFromNtHandle2","NtGdiDdDDIOpenSyncObjectFromNtHandle2"]}
 {"@id":"GdiReleaseLocalDC","symbol_ids":["GdiReleaseLocalDC"]}
 {"@id":"GetGlyphOutline","symbol_ids":["GetGlyphOutline"]}
 {"@id":"SetArcDirection","symbol_ids":["SetArcDirection"]}

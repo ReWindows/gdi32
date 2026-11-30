@@ -1,4 +1,3 @@
-{"@id":"D3DKMTRemoveSurfaceFromSwapChain","symbol_ids":["D3DKMTRemoveSurfaceFromSwapChain","NtGdiDdDDIRemoveSurfaceFromSwapChain"]}
 {"@id":"GetCurrentDpiInfo","symbol_ids":["GetCurrentDpiInfo"]}
 {"@id":"SetTextAlign","symbol_ids":["SetTextAlign"]}
 {"@id":"__imp_load_GdiStartDocEMF","symbol_ids":["__imp_load_GdiStartDocEMF"]}

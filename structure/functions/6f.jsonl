@@ -1,5 +1,4 @@
 {"@id":"CreateFontIndirectExW","symbol_ids":["CreateFontIndirectExW"]}
-{"@id":"D3DKMTGetScanLine","symbol_ids":["D3DKMTGetScanLine","NtGdiDdDDIGetScanLine"]}
 {"@id":"EnumICMProfilesA","symbol_ids":["EnumICMProfilesA"]}
 {"@id":"GdiDllInitialize","symbol_ids":["GdiDllInitialize"]}
 {"@id":"GetCharWidthA","symbol_ids":["GetCharWidthA","GetCharWidthAStub"]}

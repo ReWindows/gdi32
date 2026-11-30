@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30016,"/size":16,"@id":"D3DKMTGetDeviceState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40368,"/size":12,"@id":"GdiGetLocalBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25408,"/size":12,"@id":"GetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35792,"/size":12,"@id":"GdiGetLocalBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24192,"/size":12,"@id":"GetFontFileData"}

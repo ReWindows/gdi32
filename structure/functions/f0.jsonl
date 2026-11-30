@@ -1,6 +1,4 @@
 {"@id":"CreateSolidBrush","symbol_ids":["CreateSolidBrush","CreateSolidBrushStub"]}
-{"@id":"D3DKMTResetTrackedWorkload","symbol_ids":["D3DKMTResetTrackedWorkload","NtDxgkResetTrackedWorkload"]}
-{"@id":"D3DKMTSubmitPresentToHwQueue","symbol_ids":["D3DKMTSubmitPresentToHwQueue","NtDxgkSubmitPresentToHwQueue"]}
 {"@id":"GetColorSpace","symbol_ids":["GetColorSpace"]}
 {"@id":"GetObjectA","symbol_ids":["GetObjectA","GetObjectAStub"]}
 {"@id":"IsDeleteEnhMetaFilePresent","symbol_ids":["IsDeleteEnhMetaFilePresent","IsDeleteMetaFilePresent","IsGetEnhMetaFileBitsPresent","IsGetMetaFileBitsExPresent","IsSetMetaFileBitsExPresent"]}

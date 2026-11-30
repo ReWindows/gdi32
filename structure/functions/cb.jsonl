@@ -1,4 +1,3 @@
-{"@id":"D3DKMTSetFSEBlock","symbol_ids":["D3DKMTSetFSEBlock","NtGdiDdDDISetFSEBlock"]}
 {"@id":"DdDestroyFullscreenSprite","symbol_ids":["DdDestroyFullscreenSprite","NtGdiDdDestroyFullscreenSprite"]}
 {"@id":"Ellipse","symbol_ids":["Ellipse","EllipseStub"]}
 {"@id":"EngCreateSemaphore","symbol_ids":["EngCreateSemaphore"]}

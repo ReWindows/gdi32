@@ -1,4 +1,3 @@
-{"@id":"D3DKMTSetMemoryBudgetTarget","symbol_ids":["D3DKMTSetMemoryBudgetTarget","NtGdiDdDDISetMemoryBudgetTarget"]}
 {"@id":"EngEraseSurface","symbol_ids":["EngEraseSurface","NtGdiEngEraseSurface"]}
 {"@id":"Pie","symbol_ids":["Pie","PieStub"]}
 {"@id":"__imp_load_NtGdiEngAlphaBlend","symbol_ids":["__imp_load_NtGdiEngAlphaBlend"]}

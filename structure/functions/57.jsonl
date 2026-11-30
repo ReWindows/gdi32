@@ -1,5 +1,3 @@
-{"@id":"D3DKMTSetSyncRefreshCountWaitTarget","symbol_ids":["D3DKMTSetSyncRefreshCountWaitTarget","NtGdiDdDDISetSyncRefreshCountWaitTarget"]}
-{"@id":"D3DKMTWaitForSynchronizationObjectFromGpu","symbol_ids":["D3DKMTWaitForSynchronizationObjectFromGpu","NtGdiDdDDIWaitForSynchronizationObjectFromGpu"]}
 {"@id":"GdiConvertBitmapV5","symbol_ids":["GdiConvertBitmapV5"]}
 {"@id":"PlgBlt","symbol_ids":["PlgBlt"]}
 {"@id":"vSetPldc","symbol_ids":["vSetPldc"]}

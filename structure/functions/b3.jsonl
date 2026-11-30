@@ -1,6 +1,5 @@
 {"@id":"#ordinal1013","symbol_ids":["#ordinal1013","DwmGenerateMoveData"]}
 {"@id":"CreateMetaFileW","symbol_ids":["CreateMetaFileW"]}
-{"@id":"D3DKMTNetDispStartMiracastDisplayDevice","symbol_ids":["D3DKMTNetDispStartMiracastDisplayDevice"]}
 {"@id":"GetWindowExtEx","symbol_ids":["GetWindowExtEx"]}
 {"@id":"PolyPolygon","symbol_ids":["PolyPolygon","PolyPolygonStub"]}
 {"@id":"__imp_load_GdiEntry3","symbol_ids":["__imp_load_GdiEntry3"]}

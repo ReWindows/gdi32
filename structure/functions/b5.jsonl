@@ -1,4 +1,3 @@
-{"@id":"D3DKMTOpenAdapterFromDeviceName","symbol_ids":["D3DKMTOpenAdapterFromDeviceName","NtGdiDdDDIOpenAdapterFromDeviceName"]}
 {"@id":"SetTextCharacterExtra","symbol_ids":["SetTextCharacterExtra"]}
-{"@id":"__imp_load_EngCreatePalette","symbol_ids":["__imp_load_EngCreatePalette"]}
 {"@id":"__imp_load_GetObjectW","symbol_ids":["__imp_load_GetObjectW"]}
+{"@id":"__imp_load_NtGdiEngCreatePalette","symbol_ids":["__imp_load_NtGdiEngCreatePalette"]}

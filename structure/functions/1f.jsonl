@@ -1,5 +1,4 @@
 {"@id":"AbortPath","symbol_ids":["AbortPath"]}
-{"@id":"D3DKMTSetContextInProcessSchedulingPriority","symbol_ids":["D3DKMTSetContextInProcessSchedulingPriority","NtGdiDdDDISetContextInProcessSchedulingPriority"]}
 {"@id":"DdEntry46","symbol_ids":["DdEntry46","NtGdiDdResetVisrgn"]}
 {"@id":"GetPixel","symbol_ids":["GetPixel","GetPixelStub"]}
 {"@id":"__imp_load_NtGdiDDCCISaveCurrentSettings","symbol_ids":["__imp_load_NtGdiDDCCISaveCurrentSettings"]}

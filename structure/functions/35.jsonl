@@ -1,5 +1,3 @@
-{"@id":"D3DKMTCreateSwapChain","symbol_ids":["D3DKMTCreateSwapChain","NtGdiDdDDICreateSwapChain"]}
-{"@id":"D3DKMTGetPresentQueueEvent","symbol_ids":["D3DKMTGetPresentQueueEvent","NtGdiDdDDIGetPresentQueueEvent"]}
 {"@id":"GdiPlayJournal","symbol_ids":["GdiPlayJournal"]}
 {"@id":"GetEnhMetaFileDescriptionA","symbol_ids":["GetEnhMetaFileDescriptionA","GetEnhMetaFileDescriptionAStub"]}
 {"@id":"PtVisible","symbol_ids":["PtVisible"]}

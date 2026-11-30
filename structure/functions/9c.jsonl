@@ -1,5 +1,3 @@
-{"@id":"D3DKMTCheckMultiPlaneOverlaySupport2","symbol_ids":["D3DKMTCheckMultiPlaneOverlaySupport2","NtGdiDdDDICheckMultiPlaneOverlaySupport2"]}
-{"@id":"D3DKMTCreateDCFromMemory","symbol_ids":["D3DKMTCreateDCFromMemory","NtGdiDdDDICreateDCFromMemory"]}
 {"@id":"PolyDraw","symbol_ids":["PolyDraw"]}
 {"@id":"SetBrushAttributes","symbol_ids":["SetBrushAttributes"]}
 {"@id":"UnloadNetworkFonts","symbol_ids":["UnloadNetworkFonts"]}

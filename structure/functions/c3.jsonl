@@ -1,4 +1,3 @@
-{"@id":"D3DKMTGetPostCompositionCaps","symbol_ids":["D3DKMTGetPostCompositionCaps","NtGdiDdDDIGetPostCompositionCaps"]}
 {"@id":"EngDeleteSemaphore","symbol_ids":["EngDeleteSemaphore"]}
 {"@id":"EnumFontFamiliesExW","symbol_ids":["EnumFontFamiliesExW"]}
 {"@id":"SelectObject","symbol_ids":["SelectObject"]}

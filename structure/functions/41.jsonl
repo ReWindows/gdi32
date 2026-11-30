@@ -1,4 +1,3 @@
-{"@id":"D3DKMTSharedPrimaryUnLockNotification","symbol_ids":["D3DKMTSharedPrimaryUnLockNotification","NtGdiDdDDISharedPrimaryUnLockNotification"]}
 {"@id":"DdEntry49","symbol_ids":["DdEntry49","NtGdiDdSetGammaRamp"]}
 {"@id":"EudcLoadLinkW","symbol_ids":["EudcLoadLinkW"]}
 {"@id":"__imp_load_GetGlyphOutlineW","symbol_ids":["__imp_load_GetGlyphOutlineW"]}

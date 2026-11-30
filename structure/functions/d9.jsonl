@@ -1,5 +1,3 @@
-{"@id":"D3DKMTCreateKeyedMutex2","symbol_ids":["D3DKMTCreateKeyedMutex2","NtGdiDdDDICreateKeyedMutex2"]}
-{"@id":"D3DKMTGetPresentHistory","symbol_ids":["D3DKMTGetPresentHistory","NtGdiDdDDIGetPresentHistory"]}
 {"@id":"__imp_load_CreateCompatibleBitmap","symbol_ids":["__imp_load_CreateCompatibleBitmap"]}
 {"@id":"__imp_load_GdiEntry16","symbol_ids":["__imp_load_GdiEntry16"]}
 {"@id":"__imp_load_NtGdiDdLock","symbol_ids":["__imp_load_NtGdiDdLock"]}

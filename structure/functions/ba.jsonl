@@ -1,5 +1,3 @@
-{"@id":"D3DKMTSetGammaRamp","symbol_ids":["D3DKMTSetGammaRamp","NtGdiDdDDISetGammaRamp"]}
-{"@id":"D3DKMTSetVidPnSourceHwProtection","symbol_ids":["D3DKMTSetVidPnSourceHwProtection","NtGdiDdDDISetVidPnSourceHwProtection"]}
 {"@id":"DdQueryDisplaySettingsUniqueness","symbol_ids":["DdQueryDisplaySettingsUniqueness","GdiEntry13"]}
 {"@id":"DeleteRegion","symbol_ids":["DeleteRegion"]}
 {"@id":"IsCreateFontIndirectAPresent","symbol_ids":["IsCreateFontIndirectAPresent","IsEnumFontFamiliesAPresent","IsEnumFontFamiliesExAPresent","IsGetTextFaceAPresent","IsTranslateCharsetInfoPresent"]}

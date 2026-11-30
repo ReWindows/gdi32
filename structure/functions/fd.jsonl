@@ -1,4 +1,3 @@
-{"@id":"D3DKMTDestroyDCFromMemory","symbol_ids":["D3DKMTDestroyDCFromMemory","NtGdiDdDDIDestroyDCFromMemory"]}
 {"@id":"DeleteObject","symbol_ids":["DeleteObject"]}
 {"@id":"GdiEntry2","symbol_ids":["GdiEntry2"]}
 {"@id":"GetDCDpiScaleValue","symbol_ids":["GetDCDpiScaleValue"]}

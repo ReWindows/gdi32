@@ -1,5 +1,4 @@
 {"@id":"AddFontMemResourceEx","symbol_ids":["AddFontMemResourceEx"]}
-{"@id":"D3DKMTCreateKeyedMutex","symbol_ids":["D3DKMTCreateKeyedMutex","NtGdiDdDDICreateKeyedMutex"]}
 {"@id":"EngGetPrinterDataFileName","symbol_ids":["EngGetPrinterDataFileName"]}
 {"@id":"ModerncoreGdiInit","symbol_ids":["ModerncoreGdiInit"]}
 {"@id":"OffsetViewportOrgEx","symbol_ids":["OffsetViewportOrgEx"]}

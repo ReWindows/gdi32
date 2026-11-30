@@ -1,5 +1,4 @@
 {"@id":"CreateICW","symbol_ids":["CreateICW"]}
-{"@id":"D3DKMTRegisterTrimNotification","symbol_ids":["D3DKMTRegisterTrimNotification"]}
 {"@id":"GetPixelFormat","symbol_ids":["GetPixelFormat"]}
 {"@id":"Polygon","symbol_ids":["Polygon","PolygonStub"]}
 {"@id":"SetPolyFillMode","symbol_ids":["SetPolyFillMode"]}

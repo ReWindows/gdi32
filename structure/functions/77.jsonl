@@ -1,5 +1,4 @@
 {"@id":"CreatePen","symbol_ids":["CreatePen","CreatePenStub"]}
-{"@id":"D3DKMTEnumAdapters","symbol_ids":["D3DKMTEnumAdapters","NtGdiDdDDIEnumAdapters"]}
 {"@id":"GetColorAdjustment","symbol_ids":["GetColorAdjustment"]}
 {"@id":"GetViewportOrgEx","symbol_ids":["GetViewportOrgEx","GetViewportOrgExStub"]}
 {"@id":"__imp_load_GdiPlayPageEMF","symbol_ids":["__imp_load_GdiPlayPageEMF"]}

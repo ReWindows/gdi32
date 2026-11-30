@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31616,"/size":16,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40464,"/size":12,"@id":"GdiGetPageCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32416,"/size":16,"@id":"GetRandomRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24314,"/size":18,"@id":"__imp_load_StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35888,"/size":12,"@id":"GdiGetPageCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27712,"/size":16,"@id":"GetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23098,"/size":18,"@id":"__imp_load_StretchBlt"}

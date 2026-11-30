@@ -1,4 +1,3 @@
-{"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceSupport","symbol_ids":["D3DKMTNetDispQueryMiracastDisplayDeviceSupport","NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"]}
 {"@id":"EnumFontsA","symbol_ids":["EnumFontsA"]}
 {"@id":"GdiPlayPrivatePageEMF","symbol_ids":["GdiPlayPrivatePageEMF"]}
 {"@id":"GetEnhMetaFileBits","symbol_ids":["GetEnhMetaFileBits","GetEnhMetaFileBitsStub"]}

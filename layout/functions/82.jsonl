@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19504,"/size":64,"@id":"CreateHalftonePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29520,"/size":16,"@id":"D3DKMTDestroyAllocation2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35888,"/size":12,"@id":"DdEntry51"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36144,"/size":12,"@id":"DdEntry8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47354,"/size":18,"@id":"__imp_load_Ellipse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43708,"/size":20,"@id":"__imp_load_GetTextExtentExPointWPri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17888,"/size":64,"@id":"CreateHalftonePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31312,"/size":12,"@id":"DdEntry51"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31568,"/size":12,"@id":"DdEntry8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42554,"/size":18,"@id":"__imp_load_Ellipse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38908,"/size":20,"@id":"__imp_load_GetTextExtentExPointWPri"}

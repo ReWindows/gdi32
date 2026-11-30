@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20080,"/size":64,"@id":"CloseFigure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31008,"/size":16,"@id":"D3DKMTPresentRedirected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31488,"/size":16,"@id":"D3DKMTSetDodIndirectSwapchain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36528,"/size":12,"@id":"EngAcquireSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40496,"/size":12,"@id":"GdiGetPageHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25317,"/size":27,"@id":"__imp_load_GetCharWidth32A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37788,"/size":20,"@id":"__imp_load_NtGdiEngStrokePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46958,"/size":18,"@id":"__imp_load_SelectClipPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18752,"/size":64,"@id":"CloseFigure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31952,"/size":12,"@id":"EngAcquireSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35920,"/size":12,"@id":"GdiGetPageHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24101,"/size":27,"@id":"__imp_load_GetCharWidth32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33212,"/size":20,"@id":"__imp_load_NtGdiEngStrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42158,"/size":18,"@id":"__imp_load_SelectClipPathImpl"}

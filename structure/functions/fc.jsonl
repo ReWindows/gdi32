@@ -1,5 +1,4 @@
 {"@id":"CreatePolygonRgn","symbol_ids":["CreatePolygonRgn"]}
-{"@id":"D3DKMTCheckExclusiveOwnership","symbol_ids":["D3DKMTCheckExclusiveOwnership","NtGdiDdDDICheckExclusiveOwnership"]}
 {"@id":"ExtCreatePen","symbol_ids":["ExtCreatePen"]}
 {"@id":"__imp_load_EngDeleteSemaphore","symbol_ids":["__imp_load_EngDeleteSemaphore"]}
 {"@id":"__imp_load_GetDCBrushColor","symbol_ids":["__imp_load_GetDCBrushColor"]}

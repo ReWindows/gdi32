@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30480,"/size":16,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31792,"/size":16,"@id":"D3DKMTSignalSynchronizationObject2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32256,"/size":16,"@id":"DestroyOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36304,"/size":12,"@id":"DestroyPhysicalMonitorInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34044,"/size":20,"@id":"__imp_load_CreateScalableFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46688,"/size":18,"@id":"__imp_load_ExtTextOutWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23429,"/size":27,"@id":"__imp_load_GdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34204,"/size":20,"@id":"__imp_load_NtGdiDDCCIGetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27576,"/size":18,"@id":"__imp_load_PlayEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20400,"/size":16,"@id":"DestroyOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31728,"/size":12,"@id":"DestroyPhysicalMonitorInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29308,"/size":20,"@id":"__imp_load_CreateScalableFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41888,"/size":18,"@id":"__imp_load_ExtTextOutWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22213,"/size":27,"@id":"__imp_load_GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29628,"/size":20,"@id":"__imp_load_NtGdiDDCCIGetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26360,"/size":18,"@id":"__imp_load_PlayEnhMetaFile"}

@@ -1,4 +1,3 @@
-{"@id":"D3DKMTGetSharedPrimaryHandle","symbol_ids":["D3DKMTGetSharedPrimaryHandle","NtGdiDdDDIGetSharedPrimaryHandle"]}
 {"@id":"FlattenPath","symbol_ids":["FlattenPath"]}
 {"@id":"GetCharABCWidthsFloatW","symbol_ids":["GetCharABCWidthsFloatW"]}
 {"@id":"SetWinMetaFileBits","symbol_ids":["SetWinMetaFileBits"]}

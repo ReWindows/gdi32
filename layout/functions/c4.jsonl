@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29728,"/size":16,"@id":"D3DKMTDispMgrCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31920,"/size":16,"@id":"D3DKMTSubmitSignalSyncObjectsToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41136,"/size":12,"@id":"GdiProcessSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38332,"/size":20,"@id":"__imp_load_NtGdiFONTOBJ_pfdg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36560,"/size":12,"@id":"GdiProcessSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33756,"/size":20,"@id":"__imp_load_NtGdiFONTOBJ_pfdg"}

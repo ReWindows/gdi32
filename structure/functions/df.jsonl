@@ -1,4 +1,3 @@
-{"@id":"D3DKMTCreateOutputDupl","symbol_ids":["D3DKMTCreateOutputDupl","NtGdiDdDDICreateOutputDupl"]}
 {"@id":"GetDCOrgEx","symbol_ids":["GetDCOrgEx"]}
 {"@id":"TextOutW","symbol_ids":["TextOutW"]}
 {"@id":"__imp_load_EnumMetaFile","symbol_ids":["__imp_load_EnumMetaFile"]}

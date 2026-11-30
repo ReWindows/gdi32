@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42064,"/size":12,"@id":"GetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25632,"/size":12,"@id":"GetTextCharset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43920,"/size":12,"@id":"IsValidEnhMetaRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44464,"/size":12,"@id":"PolyPolyline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33564,"/size":20,"@id":"__imp_load_CreateColorSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26194,"/size":18,"@id":"__imp_load_GetCharWidthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":12,"@id":"GetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24416,"/size":12,"@id":"GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39120,"/size":12,"@id":"IsValidEnhMetaRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39664,"/size":12,"@id":"PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28828,"/size":20,"@id":"__imp_load_CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24978,"/size":18,"@id":"__imp_load_GetCharWidthA"}

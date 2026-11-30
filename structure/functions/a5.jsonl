@@ -1,6 +1,5 @@
 {"@id":"#ordinal1006","symbol_ids":["#ordinal1006","DwmGetRedirectionStyle"]}
 {"@id":"CheckColorsInGamut","symbol_ids":["CheckColorsInGamut"]}
-{"@id":"D3DKMTCreateOverlay","symbol_ids":["D3DKMTCreateOverlay","NtGdiDdDDICreateOverlay"]}
 {"@id":"GdiConvertRegion","symbol_ids":["GdiConvertRegion"]}
 {"@id":"GdiPlayEMF","symbol_ids":["GdiPlayEMF"]}
 {"@id":"GetCharWidth32A","symbol_ids":["GetCharWidth32A"]}

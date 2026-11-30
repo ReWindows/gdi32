@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32528,"/size":133,"@id":"AbortPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31424,"/size":16,"@id":"D3DKMTSetContextInProcessSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35696,"/size":12,"@id":"DdEntry46"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4528,"/size":80,"@id":"GetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34236,"/size":20,"@id":"__imp_load_NtGdiDDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27852,"/size":139,"@id":"__imp_load_StartDocA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27792,"/size":133,"@id":"AbortPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31120,"/size":12,"@id":"DdEntry46"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17216,"/size":80,"@id":"GetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29660,"/size":20,"@id":"__imp_load_NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26636,"/size":139,"@id":"__imp_load_StartDocA"}

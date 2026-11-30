@@ -1,4 +1,3 @@
-{"@id":"D3DKMTUnlock2","symbol_ids":["D3DKMTUnlock2","NtGdiDdDDIUnlock2"]}
 {"@id":"DdEntry54","symbol_ids":["DdEntry54","NtGdiDdUnlockD3D"]}
 {"@id":"EqualRgn","symbol_ids":["EqualRgn"]}
 {"@id":"GetStringBitmapW","symbol_ids":["GetStringBitmapW","NtGdiGetStringBitmapW"]}

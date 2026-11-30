@@ -1,5 +1,4 @@
 {"@id":"#ordinal1003","symbol_ids":["#ordinal1003","DwmGetSurfaceData"]}
-{"@id":"D3DKMTSetQueuedLimit","symbol_ids":["D3DKMTSetQueuedLimit","NtGdiDdDDISetQueuedLimit"]}
 {"@id":"DdEntry39","symbol_ids":["DdEntry39","NtGdiDdLock"]}
 {"@id":"GdiCleanCacheDC","symbol_ids":["GdiCleanCacheDC"]}
 {"@id":"GetObjectType","symbol_ids":["GetObjectType","GetObjectTypeStub"]}

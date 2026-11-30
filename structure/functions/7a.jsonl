@@ -1,7 +1,6 @@
 {"@id":"AddFontResourceTracking","symbol_ids":["AddFontResourceTracking"]}
 {"@id":"CreateColorSpaceW","symbol_ids":["CreateColorSpaceW"]}
 {"@id":"CreateEnhMetaFileA","symbol_ids":["CreateEnhMetaFileA","CreateEnhMetaFileAStub"]}
-{"@id":"D3DKMTNetDispGetNextChunkInfo","symbol_ids":["D3DKMTNetDispGetNextChunkInfo","NtGdiDdDDINetDispGetNextChunkInfo"]}
 {"@id":"GetSuggestedOPMProtectedOutputArraySize","symbol_ids":["GetSuggestedOPMProtectedOutputArraySize","NtGdiGetSuggestedOPMProtectedOutputArraySize"]}
 {"@id":"NtGdiXLATEOBJ_hGetColorTransform","symbol_ids":["NtGdiXLATEOBJ_hGetColorTransform","XLATEOBJ_hGetColorTransform"]}
 {"@id":"ScaleViewportExtEx","symbol_ids":["ScaleViewportExtEx"]}

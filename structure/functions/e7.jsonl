@@ -1,9 +1,5 @@
-{"@id":"D3DKMTDestroyHwContext","symbol_ids":["D3DKMTDestroyHwContext","NtGdiDdDDIDestroyHwContext"]}
-{"@id":"D3DKMTPresentMultiPlaneOverlay3","symbol_ids":["D3DKMTPresentMultiPlaneOverlay3","NtGdiDdDDIPresentMultiPlaneOverlay3"]}
-{"@id":"D3DKMTSignalSynchronizationObjectFromCpu","symbol_ids":["D3DKMTSignalSynchronizationObjectFromCpu","NtGdiDdDDISignalSynchronizationObjectFromCpu"]}
 {"@id":"EnumObjects","symbol_ids":["EnumObjects"]}
 {"@id":"ExtTextOutW","symbol_ids":["ExtTextOutW"]}
-{"@id":"GdiHandleBeingTracked","symbol_ids":["GdiHandleBeingTracked"]}
 {"@id":"GetCurrentObject","symbol_ids":["GetCurrentObject","GetCurrentObjectStub"]}
 {"@id":"GetTextMetricsW","symbol_ids":["GetTextMetricsW"]}
 {"@id":"__imp_load_AnimatePalette","symbol_ids":["__imp_load_AnimatePalette"]}

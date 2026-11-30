@@ -1,4 +1,3 @@
-{"@id":"D3DKMTDestroyTrackedWorkload","symbol_ids":["D3DKMTDestroyTrackedWorkload","NtDxgkDestroyTrackedWorkload"]}
 {"@id":"DdEntry11","symbol_ids":["DdEntry11","NtGdiDdBlt"]}
 {"@id":"GdiConvertPalette","symbol_ids":["GdiConvertPalette"]}
 {"@id":"GetTextColor","symbol_ids":["GetTextColor","GetTextColorStub"]}

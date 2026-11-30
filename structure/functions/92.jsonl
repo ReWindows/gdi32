@@ -1,4 +1,3 @@
-{"@id":"D3DKMTReleaseKeyedMutex","symbol_ids":["D3DKMTReleaseKeyedMutex","NtGdiDdDDIReleaseKeyedMutex"]}
 {"@id":"DdEntry1","symbol_ids":["DdEntry1","NtGdiD3dContextCreate"]}
 {"@id":"GetWindowOrgEx","symbol_ids":["GetWindowOrgEx"]}
 {"@id":"InvertRgn","symbol_ids":["InvertRgn","InvertRgnStub"]}

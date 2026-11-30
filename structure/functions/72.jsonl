@@ -1,8 +1,5 @@
 {"@id":"Arc","symbol_ids":["Arc","ArcStub"]}
 {"@id":"CreateFontIndirectA","symbol_ids":["CreateFontIndirectA","CreateFontIndirectAStub"]}
-{"@id":"D3DKMTAbandonSwapChain","symbol_ids":["D3DKMTAbandonSwapChain","NtGdiDdDDIAbandonSwapChain"]}
-{"@id":"D3DKMTGetDWMVerticalBlankEvent","symbol_ids":["D3DKMTGetDWMVerticalBlankEvent","NtGdiDdDDIGetDWMVerticalBlankEvent"]}
-{"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx","symbol_ids":["D3DKMTNetDispStartMiracastDisplayDeviceEx","NtGdiDdDDINetDispStartMiracastDisplayDevice"]}
 {"@id":"DdEntry40","symbol_ids":["DdEntry40","NtGdiDdLockD3D"]}
 {"@id":"GdiFixUpHandle","symbol_ids":["GdiFixUpHandle"]}
 {"@id":"PolyTextOutW","symbol_ids":["PolyTextOutW"]}

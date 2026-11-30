@@ -1,4 +1,3 @@
-{"@id":"ConvertOpenAllocationInfoToV2","symbol_ids":["ConvertOpenAllocationInfoToV2"]}
 {"@id":"GdiConvertAndCheckDC","symbol_ids":["GdiConvertAndCheckDC"]}
 {"@id":"GdiReleaseDC","symbol_ids":["GdiReleaseDC"]}
 {"@id":"GetPath","symbol_ids":["GetPath"]}

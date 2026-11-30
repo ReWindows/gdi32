@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29152,"/size":16,"@id":"D3DKMTCheckSharedResourceAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25612,"/size":20,"@id":"__imp_load_GetTextCharset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34428,"/size":20,"@id":"__imp_load_NtGdiDdBeginMoCompFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47822,"/size":18,"@id":"__imp_load_UnrealizeObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24396,"/size":20,"@id":"__imp_load_GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29852,"/size":20,"@id":"__imp_load_NtGdiDdBeginMoCompFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43022,"/size":18,"@id":"__imp_load_UnrealizeObject"}

@@ -1,5 +1,3 @@
-{"@id":"D3DKMTOutputDuplGetFrameInfo","symbol_ids":["D3DKMTOutputDuplGetFrameInfo","NtGdiDdDDIOutputDuplGetFrameInfo"]}
-{"@id":"D3DKMTRender","symbol_ids":["D3DKMTRender","NtGdiDdDDIRender"]}
 {"@id":"EngPaint","symbol_ids":["EngPaint","NtGdiEngPaint"]}
 {"@id":"FillRgn","symbol_ids":["FillRgn","FillRgnStub"]}
 {"@id":"__imp_load_Arc","symbol_ids":["__imp_load_Arc"]}

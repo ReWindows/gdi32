@@ -1,5 +1,4 @@
 {"@id":"ClearBrushAttributes","symbol_ids":["ClearBrushAttributes"]}
-{"@id":"D3DKMTCheckMultiPlaneOverlaySupport","symbol_ids":["D3DKMTCheckMultiPlaneOverlaySupport","NtGdiDdDDICheckMultiPlaneOverlaySupport"]}
 {"@id":"__imp_load_EnumEnhMetaFile","symbol_ids":["__imp_load_EnumEnhMetaFile"]}
 {"@id":"__imp_load_SetAbortProc","symbol_ids":["__imp_load_SetAbortProc"]}
 {"@id":"__imp_load_SetPixelFormat","symbol_ids":["__imp_load_SetPixelFormat"]}

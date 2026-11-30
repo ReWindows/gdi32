@@ -1,8 +1,6 @@
-{"/rva":70552,"/size":0,"/vaddr":6442521496,"@id":"??_C@_1DO@CMEHOFGE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAm?$AAe?$AAt?$AAa?$AAf?$AAi?$AAl?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA2?$AA?$AA@"}
-{"/rva":36816,"/size":12,"/vaddr":6442487760,"@id":"EngCreateDeviceBitmap"}
-{"/rva":52640,"/size":0,"/vaddr":6442503584,"@id":"EnumEnhMetaFile"}
-{"/rva":152944,"/size":0,"/vaddr":6442603888,"@id":"__imp_Chord"}
-{"/rva":154128,"/size":0,"/vaddr":6442605072,"@id":"__imp_EnumFontsA"}
-{"/rva":64368,"/size":0,"/vaddr":6442515312,"@id":"__imp_NtGdiDdDDIOpenSyncObjectFromNtHandle"}
-{"/rva":32534,"/size":0,"/vaddr":6442483478,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
-{"/rva":28470,"/size":0,"/vaddr":6442479414,"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"}
+{"/rva":32240,"/size":0,"/vaddr":6442483184,"@id":"EngCreateDeviceBitmap"}
+{"/rva":47216,"/size":0,"/vaddr":6442498160,"@id":"EnumEnhMetaFile"}
+{"/rva":140656,"/size":0,"/vaddr":6442591600,"@id":"__imp_Chord"}
+{"/rva":141856,"/size":0,"/vaddr":6442592800,"@id":"__imp_EnumFontsA"}
+{"/rva":27798,"/size":0,"/vaddr":6442478742,"@id":"__tailMerge_ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
+{"/rva":27254,"/size":0,"/vaddr":6442478198,"@id":"__tailMerge_ext_ms_win_gdi_wcs_l1_1_0_dll"}

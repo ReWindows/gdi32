@@ -1,8 +1,5 @@
-{"@id":"D3DKMTGetContextInProcessSchedulingPriority","symbol_ids":["D3DKMTGetContextInProcessSchedulingPriority","NtGdiDdDDIGetContextInProcessSchedulingPriority"]}
-{"@id":"D3DKMTOpenKeyedMutex","symbol_ids":["D3DKMTOpenKeyedMutex","NtGdiDdDDIOpenKeyedMutex"]}
 {"@id":"GdiSupportsFontChangeEvent","symbol_ids":["GdiSupportsFontChangeEvent"]}
 {"@id":"GetNearestColor","symbol_ids":["GetNearestColor"]}
 {"@id":"__imp_load_GdiSetAttrs","symbol_ids":["__imp_load_GdiSetAttrs"]}
 {"@id":"__imp_load_GetWinMetaFileBits","symbol_ids":["__imp_load_GetWinMetaFileBits"]}
 {"@id":"__imp_load_SetDCBrushColor","symbol_ids":["__imp_load_SetDCBrushColor"]}
-{"@id":"memset","symbol_ids":["memset"]}

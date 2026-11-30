@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32224,"/size":16,"@id":"D3DKMTWaitForVerticalBlankEvent2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40528,"/size":12,"@id":"GdiGetSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35952,"/size":12,"@id":"GdiGetSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36220,"/size":20,"@id":"__imp_load_GdiIsTrackingEnabled"}

@@ -1,4 +1,3 @@
-{"@id":"D3DKMTEscape","symbol_ids":["D3DKMTEscape","NtGdiDdDDIEscape"]}
 {"@id":"DdEntry33","symbol_ids":["DdEntry33","NtGdiDdGetFlipStatus"]}
 {"@id":"EndGdiRendering","symbol_ids":["EndGdiRendering","NtGdiEndGdiRendering"]}
 {"@id":"__imp_load_CreateMetaFileW","symbol_ids":["__imp_load_CreateMetaFileW"]}

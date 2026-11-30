@@ -1,6 +1,4 @@
 {"@id":"CreateDIBSection","symbol_ids":["CreateDIBSection","CreateDIBSectionStub"]}
-{"@id":"D3DKMTOutputDuplGetPointerShapeData","symbol_ids":["D3DKMTOutputDuplGetPointerShapeData","NtGdiDdDDIOutputDuplGetPointerShapeData"]}
-{"@id":"D3DKMTSetDisplayPrivateDriverFormat","symbol_ids":["D3DKMTSetDisplayPrivateDriverFormat","NtGdiDdDDISetDisplayPrivateDriverFormat"]}
 {"@id":"DdEntry2","symbol_ids":["DdEntry2","NtGdiD3dContextDestroy"]}
 {"@id":"DdEntry55","symbol_ids":["DdEntry55","NtGdiDdUpdateOverlay"]}
 {"@id":"__imp_load_DrawEscape","symbol_ids":["__imp_load_DrawEscape"]}

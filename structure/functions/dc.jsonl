@@ -1,7 +1,3 @@
-{"@id":"D3DKMTCreateTrackedWorkload","symbol_ids":["D3DKMTCreateTrackedWorkload","NtDxgkCreateTrackedWorkload"]}
-{"@id":"D3DKMTDestroyOutputDupl","symbol_ids":["D3DKMTDestroyOutputDupl","NtGdiDdDDIDestroyOutputDupl"]}
-{"@id":"D3DKMTOutputDuplGetMetaData","symbol_ids":["D3DKMTOutputDuplGetMetaData","NtGdiDdDDIOutputDuplGetMetaData"]}
-{"@id":"D3DKMTQueryClockCalibration","symbol_ids":["D3DKMTQueryClockCalibration","NtGdiDdDDIQueryClockCalibration"]}
 {"@id":"GdiEntry10","symbol_ids":["GdiEntry10"]}
 {"@id":"__imp_load_GdiSwapBuffers","symbol_ids":["__imp_load_GdiSwapBuffers"]}
 {"@id":"__imp_load_GetPixelFormat","symbol_ids":["__imp_load_GetPixelFormat"]}

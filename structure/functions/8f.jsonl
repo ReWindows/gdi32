@@ -1,5 +1,3 @@
-{"@id":"D3DKMTDestroyDevice","symbol_ids":["D3DKMTDestroyDevice","NtGdiDdDDIDestroyDevice"]}
-{"@id":"D3DKMTGetProcessDeviceRemovalSupport","symbol_ids":["D3DKMTGetProcessDeviceRemovalSupport","NtGdiDdDDIGetProcessDeviceRemovalSupport"]}
 {"@id":"EngGradientFill","symbol_ids":["EngGradientFill","NtGdiEngGradientFill"]}
 {"@id":"GdiEntry1","symbol_ids":["GdiEntry1"]}
 {"@id":"GdiEntry12","symbol_ids":["GdiEntry12"]}

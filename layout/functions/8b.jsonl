@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34640,"/size":12,"@id":"DdEntry16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41520,"/size":12,"@id":"GdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56928,"/size":64,"@id":"SetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46580,"/size":18,"@id":"__imp_load_EndPageImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26513,"/size":18,"@id":"__imp_load_GetTextExtentPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30064,"/size":12,"@id":"DdEntry16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36944,"/size":12,"@id":"GdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51408,"/size":64,"@id":"SetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41780,"/size":18,"@id":"__imp_load_EndPageImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25297,"/size":18,"@id":"__imp_load_GetTextExtentPointW"}

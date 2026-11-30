@@ -1,4 +1,3 @@
-{"@id":"D3DKMTOpenProtectedSessionFromNtHandle","symbol_ids":["D3DKMTOpenProtectedSessionFromNtHandle","NtGdiDdDDIOpenProtectedSessionFromNtHandle"]}
 {"@id":"EngStretchBlt","symbol_ids":["EngStretchBlt","NtGdiEngStretchBlt"]}
 {"@id":"FrameRgn","symbol_ids":["FrameRgn","FrameRgnStub"]}
 {"@id":"GetBitmapDpiScaleValue","symbol_ids":["GetBitmapDpiScaleValue","NtGdiGetBitmapDpiScaleValue"]}

@@ -1,5 +1,3 @@
-{"@id":"D3DKMTGetAvailableTrackedWorkloadIndex","symbol_ids":["D3DKMTGetAvailableTrackedWorkloadIndex","NtDxgkGetAvailableTrackedWorkloadIndex"]}
-{"@id":"D3DKMTGetTrackedWorkloadStatistics","symbol_ids":["D3DKMTGetTrackedWorkloadStatistics","NtDxgkGetTrackedWorkloadStatistics"]}
 {"@id":"GdiTransparentBlt","symbol_ids":["GdiTransparentBlt"]}
 {"@id":"MirrorRgn","symbol_ids":["MirrorRgn"]}
 {"@id":"__imp_load_SetViewportExtEx","symbol_ids":["__imp_load_SetViewportExtEx"]}

@@ -1,5 +1,3 @@
-{"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceStatus","symbol_ids":["D3DKMTNetDispQueryMiracastDisplayDeviceStatus","NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"]}
-{"@id":"D3DKMTSignalSynchronizationObject2","symbol_ids":["D3DKMTSignalSynchronizationObject2","NtGdiDdDDISignalSynchronizationObject"]}
 {"@id":"DestroyOPMProtectedOutput","symbol_ids":["DestroyOPMProtectedOutput","NtGdiDestroyOPMProtectedOutput"]}
 {"@id":"DestroyPhysicalMonitorInternal","symbol_ids":["DestroyPhysicalMonitorInternal","NtGdiDestroyPhysicalMonitor"]}
 {"@id":"__imp_load_CreateScalableFontResourceA","symbol_ids":["__imp_load_CreateScalableFontResourceA"]}

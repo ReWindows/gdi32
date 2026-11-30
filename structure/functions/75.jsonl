@@ -1,3 +1,4 @@
 {"@id":"SetBoundsRect","symbol_ids":["SetBoundsRect"]}
 {"@id":"__imp_load_EngGetCurrentCodePage","symbol_ids":["__imp_load_EngGetCurrentCodePage"]}
+{"@id":"__imp_load_NtGdiEngCreateBitmap","symbol_ids":["__imp_load_NtGdiEngCreateBitmap"]}
 {"@id":"__imp_load_SetMetaFileBitsEx","symbol_ids":["__imp_load_SetMetaFileBitsEx"]}

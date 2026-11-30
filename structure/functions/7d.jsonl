@@ -1,6 +1,3 @@
-{"@id":"D3DKMTCreateContext","symbol_ids":["D3DKMTCreateContext","NtGdiDdDDICreateContext"]}
-{"@id":"D3DKMTGetDisplayModeList","symbol_ids":["D3DKMTGetDisplayModeList","NtGdiDdDDIGetDisplayModeList"]}
-{"@id":"D3DKMTSetAllocationPriority","symbol_ids":["D3DKMTSetAllocationPriority","NtGdiDdDDISetAllocationPriority"]}
 {"@id":"GdiSetAttrs","symbol_ids":["GdiSetAttrs"]}
 {"@id":"NtGdiPATHOBJ_vEnumStartClipLines","symbol_ids":["NtGdiPATHOBJ_vEnumStartClipLines","PATHOBJ_vEnumStartClipLines"]}
 {"@id":"StrokePath","symbol_ids":["StrokePath"]}

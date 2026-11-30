@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18160,"/size":64,"@id":"CreateFontIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34256,"/size":12,"@id":"DDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43440,"/size":12,"@id":"GetPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47426,"/size":18,"@id":"__imp_load_GetCurrentPositionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16928,"/size":64,"@id":"CreateFontIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29680,"/size":12,"@id":"DDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38640,"/size":12,"@id":"GetPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42626,"/size":18,"@id":"__imp_load_GetCurrentPositionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32380,"/size":20,"@id":"__imp_load_NtGdiEngDeletePalette"}

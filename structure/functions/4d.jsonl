@@ -1,5 +1,4 @@
 {"@id":"CreateCompatibleDC","symbol_ids":["CreateCompatibleDC","CreateCompatibleDCStub"]}
-{"@id":"D3DKMTCreateContextVirtual","symbol_ids":["D3DKMTCreateContextVirtual","NtGdiDdDDICreateContextVirtual"]}
 {"@id":"DdEntry13","symbol_ids":["DdEntry13","NtGdiDdCanCreateD3DBuffer"]}
 {"@id":"EngStrokeAndFillPath","symbol_ids":["EngStrokeAndFillPath","NtGdiEngStrokeAndFillPath"]}
 {"@id":"GetFontRealizationInfo","symbol_ids":["GetFontRealizationInfo"]}

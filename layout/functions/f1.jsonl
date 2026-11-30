@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29664,"/size":16,"@id":"D3DKMTDestroyPagingQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40060,"/size":20,"@id":"__imp_load_GdiEntry9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38236,"/size":20,"@id":"__imp_load_NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35484,"/size":20,"@id":"__imp_load_GdiEntry9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33660,"/size":20,"@id":"__imp_load_NtGdiFONTOBJ_cGetAllGlyphHandles"}

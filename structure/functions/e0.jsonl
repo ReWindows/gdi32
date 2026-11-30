@@ -1,5 +1,4 @@
 {"@id":"#ordinal1000","symbol_ids":["#ordinal1000","DwmHLSurfSetSignalOnDirty"]}
-{"@id":"D3DKMTOpenAdapterFromLuid","symbol_ids":["D3DKMTOpenAdapterFromLuid","NtGdiDdDDIOpenAdapterFromLuid"]}
 {"@id":"GdiGetDevmodeForPage","symbol_ids":["GdiGetDevmodeForPage"]}
 {"@id":"IsCreateBitmapIndirectPresent","symbol_ids":["IsCreateBitmapIndirectPresent","IsCreatePatternBrushPresent","IsCreatePenPresent","IsDPtoLPPresent","IsGetBkColorPresent","IsGetPixelPresent","IsGetViewportOrgExPresent","IsPatBltPresent","IsPolylinePresent","IsSetBkColorPresent","IsSetWindowExtExPresent","IsSetWindowOrgExPresent"]}
 {"@id":"SetBrushOrgEx","symbol_ids":["SetBrushOrgEx"]}

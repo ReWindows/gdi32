@@ -1,4 +1,3 @@
-{"@id":"D3DKMTReclaimAllocations","symbol_ids":["D3DKMTReclaimAllocations","NtGdiDdDDIReclaimAllocations"]}
 {"@id":"DdEntry9","symbol_ids":["DdEntry9","NtGdiDdAttachSurface"]}
 {"@id":"EngWideCharToMultiByte","symbol_ids":["EngWideCharToMultiByte"]}
 {"@id":"IsGetClipRgnPresent","symbol_ids":["IsGetClipRgnPresent","IsRectVisiblePresent"]}

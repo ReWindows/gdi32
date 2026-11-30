@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15648,"/size":128,"@id":"CreateDCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29952,"/size":16,"@id":"D3DKMTGetCachedHybridQueryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41168,"/size":12,"@id":"GdiQueryFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24584,"/size":18,"@id":"__imp_load_SetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5360,"/size":368,"@id":"hGetPEBHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14960,"/size":128,"@id":"CreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36592,"/size":12,"@id":"GdiQueryFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23368,"/size":18,"@id":"__imp_load_SetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4608,"/size":368,"@id":"hGetPEBHandle"}

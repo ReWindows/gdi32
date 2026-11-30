@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29312,"/size":16,"@id":"D3DKMTCreateHwContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36720,"/size":12,"@id":"EngCopyBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38960,"/size":12,"@id":"GdiConvertBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32144,"/size":12,"@id":"EngCopyBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":12,"@id":"GdiConvertBrush"}

@@ -1,3 +1,2 @@
-{"@id":"D3DKMTCreateHwContext","symbol_ids":["D3DKMTCreateHwContext","NtGdiDdDDICreateHwContext"]}
 {"@id":"EngCopyBits","symbol_ids":["EngCopyBits","NtGdiEngCopyBits"]}
 {"@id":"GdiConvertBrush","symbol_ids":["GdiConvertBrush"]}

@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30176,"/size":16,"@id":"D3DKMTGetProcessList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30192,"/size":16,"@id":"D3DKMTGetProcessSchedulingPriorityBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":12,"@id":"DdEntry56"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41392,"/size":12,"@id":"GdiSetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34492,"/size":20,"@id":"__imp_load_NtGdiDdCanCreateSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40124,"/size":20,"@id":"__imp_load_NtGdiFullscreenControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31472,"/size":12,"@id":"DdEntry56"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36816,"/size":12,"@id":"GdiSetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29916,"/size":20,"@id":"__imp_load_NtGdiDdCanCreateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35548,"/size":20,"@id":"__imp_load_NtGdiFullscreenControl"}

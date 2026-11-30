@@ -1,5 +1,4 @@
 {"@id":"D3DKMTOpenAdapterFromGdiDisplayName","symbol_ids":["D3DKMTOpenAdapterFromGdiDisplayName"]}
-{"@id":"D3DKMTSignalSynchronizationObjectFromGpu","symbol_ids":["D3DKMTSignalSynchronizationObjectFromGpu","NtGdiDdDDISignalSynchronizationObjectFromGpu"]}
 {"@id":"GetCharWidthFloatA","symbol_ids":["GetCharWidthFloatA"]}
 {"@id":"GetPolyFillMode","symbol_ids":["GetPolyFillMode"]}
 {"@id":"__imp_load_GdiConvertDC","symbol_ids":["__imp_load_GdiConvertDC"]}

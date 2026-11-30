@@ -1,4 +1,3 @@
-{"@id":"D3DKMTPollDisplayChildren","symbol_ids":["D3DKMTPollDisplayChildren","NtGdiDdDDIPollDisplayChildren"]}
 {"@id":"DdEntry42","symbol_ids":["DdEntry42","NtGdiDdQueryMoCompStatus"]}
 {"@id":"SetPaletteEntries","symbol_ids":["SetPaletteEntries","SetPaletteEntriesStub"]}
 {"@id":"SetWindowOrgEx","symbol_ids":["SetWindowOrgEx","SetWindowOrgExStub"]}

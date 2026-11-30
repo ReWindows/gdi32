@@ -1,5 +1,4 @@
 {"@id":"CreateBitmapIndirect","symbol_ids":["CreateBitmapIndirect","CreateBitmapIndirectStub"]}
-{"@id":"D3DKMTCheckVidPnExclusiveOwnership","symbol_ids":["D3DKMTCheckVidPnExclusiveOwnership","NtGdiDdDDICheckVidPnExclusiveOwnership"]}
 {"@id":"GdiIsMetaFileDC","symbol_ids":["GdiIsMetaFileDC"]}
 {"@id":"NtGdiSTROBJ_bEnumPositionsOnly","symbol_ids":["NtGdiSTROBJ_bEnumPositionsOnly","STROBJ_bEnumPositionsOnly"]}
 {"@id":"SetColorSpace","symbol_ids":["SetColorSpace"]}

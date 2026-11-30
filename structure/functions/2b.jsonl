@@ -1,5 +1,3 @@
-{"@id":"D3DKMTOpenSyncObjectNtHandleFromName","symbol_ids":["D3DKMTOpenSyncObjectNtHandleFromName","NtGdiDdDDIOpenSyncObjectNtHandleFromName"]}
-{"@id":"D3DKMTUpdateGpuVirtualAddress","symbol_ids":["D3DKMTUpdateGpuVirtualAddress","NtGdiDdDDIUpdateGpuVirtualAddress"]}
 {"@id":"EngQueryLocalTime","symbol_ids":["EngQueryLocalTime"]}
 {"@id":"GetMapMode","symbol_ids":["GetMapMode"]}
 {"@id":"GetRegionData","symbol_ids":["GetRegionData"]}

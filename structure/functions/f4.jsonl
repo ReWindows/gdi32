@@ -1,4 +1,3 @@
-{"@id":"D3DKMTTrimProcessCommitment","symbol_ids":["D3DKMTTrimProcessCommitment","NtGdiDdDDITrimProcessCommitment"]}
 {"@id":"DDCCIGetVCPFeature","symbol_ids":["DDCCIGetVCPFeature","NtGdiDDCCIGetVCPFeature"]}
 {"@id":"GetLogColorSpaceA","symbol_ids":["GetLogColorSpaceA"]}
 {"@id":"SetBitmapDimensionEx","symbol_ids":["SetBitmapDimensionEx"]}
