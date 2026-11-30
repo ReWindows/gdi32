@@ -1,0 +1,14 @@
+{"/rva":42064,"/size":0,"/vaddr":6442493008,"@id":"#ordinal1005"}
+{"/rva":41936,"/size":0,"/vaddr":6442492880,"@id":"#ordinal1009"}
+{"/rva":43712,"/size":12,"/vaddr":6442494656,"@id":"CreateDIBPatternBrush"}
+{"/rva":47040,"/size":12,"/vaddr":6442497984,"@id":"EnumFontFamiliesW"}
+{"/rva":51008,"/size":12,"/vaddr":6442501952,"@id":"GetCharWidthFloatW"}
+{"/rva":31856,"/size":96,"/vaddr":6442482800,"@id":"GetKerningPairsAStub"}
+{"/rva":137111,"/size":0,"/vaddr":6442588055,"@id":"ScriptGetGlyphABCWidth"}
+{"/rva":141180,"/size":0,"/vaddr":6442592124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":141000,"/size":0,"/vaddr":6442591944,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":157096,"/size":0,"/vaddr":6442608040,"@id":"__imp_CreateColorSpaceA"}
+{"/rva":157816,"/size":0,"/vaddr":6442608760,"@id":"__imp_EngGetCurrentCodePage"}
+{"/rva":159784,"/size":0,"/vaddr":6442610728,"@id":"__imp_GdiGetVariationStoreDelta"}
+{"/rva":159088,"/size":0,"/vaddr":6442610032,"@id":"__imp_GetPath"}
+{"/rva":39372,"/size":20,"/vaddr":6442490316,"@id":"__imp_load_SetTextCharacterExtra"}

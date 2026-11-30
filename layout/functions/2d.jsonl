@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13120,"/size":176,"@id":"CreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34848,"/size":16,"@id":"GdiQueryFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38002,"/size":18,"@id":"__imp_load_SetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15344,"/size":560,"@id":"hGetPEBHandle"}

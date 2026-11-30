@@ -1,0 +1,9 @@
+{"/rva":73824,"/size":0,"/vaddr":6442524768,"@id":"??_C@_1EO@PNJPACAH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":43200,"/size":12,"/vaddr":6442494144,"@id":"ArcTo"}
+{"/rva":123409,"/size":0,"/vaddr":6442574353,"@id":"D3DKMTSetContextSchedulingPriority"}
+{"/rva":46976,"/size":12,"/vaddr":6442497920,"@id":"EngUnicodeToMultiByteN"}
+{"/rva":51104,"/size":12,"/vaddr":6442502048,"@id":"GetCharacterPlacementW"}
+{"/rva":52064,"/size":12,"/vaddr":6442503008,"@id":"GetRelAbs"}
+{"/rva":37696,"/size":0,"/vaddr":6442488640,"@id":"IsBitBltPresent"}
+{"/rva":39508,"/size":0,"/vaddr":6442490452,"@id":"IsGetKerningPairsAPresent"}
+{"/rva":78216,"/size":0,"/vaddr":6442529160,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_path_l1_1_0_dll"}

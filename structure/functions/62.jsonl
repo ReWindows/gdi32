@@ -1,0 +1,9 @@
+{"@id":"CreateEllipticRgnIndirect","symbol_ids":["CreateEllipticRgnIndirect","CreateEllipticRgnIndirectStub"]}
+{"@id":"DdEntry28","symbol_ids":["DdEntry28","NtGdiDdGetAvailDriverMemory"]}
+{"@id":"DdEntry36","symbol_ids":["DdEntry36","NtGdiDdGetMoCompGuids"]}
+{"@id":"EngDeletePath","symbol_ids":["EngDeletePath","NtGdiEngDeletePath"]}
+{"@id":"GetCharWidthW","symbol_ids":["GetCharWidthW"]}
+{"@id":"GetTextFaceW","symbol_ids":["GetTextFaceW"]}
+{"@id":"__imp_load_GdiHandleBeingTracked","symbol_ids":["__imp_load_GdiHandleBeingTracked"]}
+{"@id":"__imp_load_GetCharABCWidthsA","symbol_ids":["__imp_load_GetCharABCWidthsA"]}
+{"@id":"__imp_load_SetWindowExtEx","symbol_ids":["__imp_load_SetWindowExtEx"]}

@@ -1,0 +1,11 @@
+{"/rva":56640,"/size":64,"/vaddr":6442507584,"@id":"CreateEllipticRgnIndirectStub"}
+{"/rva":45856,"/size":0,"/vaddr":6442496800,"@id":"DdEntry52"}
+{"/rva":25632,"/size":32,"/vaddr":6442476576,"@id":"GdiSetLastError"}
+{"/rva":34880,"/size":0,"/vaddr":6442485824,"@id":"GetCOPPCompatibleOPMInformation"}
+{"/rva":40792,"/size":0,"/vaddr":6442491736,"@id":"IsCloseEnhMetaFilePresent"}
+{"/rva":138315,"/size":0,"/vaddr":6442589259,"@id":"ScriptStringGetLogicalWidths"}
+{"/rva":53632,"/size":12,"/vaddr":6442504576,"@id":"SetSystemPaletteUse"}
+{"/rva":33040,"/size":64,"/vaddr":6442483984,"@id":"StartPage"}
+{"/rva":159552,"/size":0,"/vaddr":6442610496,"@id":"__imp_UnloadNetworkFonts"}
+{"/rva":98024,"/size":0,"/vaddr":6442548968,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-6_NULL_THUNK_DATA_DLB"}
+{"/rva":160288,"/size":0,"/vaddr":6442611232,"@id":"ext-ms-win-gdi-wcs-l1-1-0_NULL_THUNK_DATA_DLA"}

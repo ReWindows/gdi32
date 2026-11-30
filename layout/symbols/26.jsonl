@@ -1,0 +1,14 @@
+{"/rva":33920,"/size":0,"/vaddr":6442484864,"@id":"BRUSHOBJ_ulGetBrushColor"}
+{"/rva":118109,"/size":0,"/vaddr":6442569053,"@id":"D3DKMTGetYieldPercentage"}
+{"/rva":125130,"/size":0,"/vaddr":6442576074,"@id":"D3DKMTSignalSynchronizationObject"}
+{"/rva":34832,"/size":0,"/vaddr":6442485776,"@id":"GdiInitSpool"}
+{"/rva":49696,"/size":12,"/vaddr":6442500640,"@id":"GdiIsUMPDSandboxingEnabled"}
+{"/rva":34960,"/size":16,"/vaddr":6442485904,"@id":"NtGdiGetCharWidthInfo"}
+{"/rva":67704,"/size":0,"/vaddr":6442518648,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":67032,"/size":0,"/vaddr":6442517976,"@id":"__imp_NtGdiGetCOPPCompatibleOPMInformation"}
+{"/rva":67016,"/size":0,"/vaddr":6442517960,"@id":"__imp_NtGdiQueryFonts"}
+{"/rva":37966,"/size":18,"/vaddr":6442488910,"@id":"__imp_load_CreateDIBSection"}
+{"/rva":54893,"/size":18,"/vaddr":6442505837,"@id":"__imp_load_GetClipBoxImpl"}
+{"/rva":52396,"/size":20,"/vaddr":6442503340,"@id":"__imp_load_LineDDA"}
+{"/rva":38434,"/size":30,"/vaddr":6442489378,"@id":"__imp_load_SetDIBitsToDevice"}
+{"/rva":94032,"/size":0,"/vaddr":6442544976,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLB"}

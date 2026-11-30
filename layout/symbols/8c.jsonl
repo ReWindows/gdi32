@@ -1,0 +1,16 @@
+{"/rva":43968,"/size":12,"/vaddr":6442494912,"@id":"CreateFontIndirectExA"}
+{"/rva":48000,"/size":12,"/vaddr":6442498944,"@id":"GdiCreateLocalEnhMetaFile"}
+{"/rva":50848,"/size":12,"/vaddr":6442501792,"@id":"GetCharABCWidthsFloatI"}
+{"/rva":51712,"/size":12,"/vaddr":6442502656,"@id":"GetICMProfileW"}
+{"/rva":26768,"/size":0,"/vaddr":6442477712,"@id":"GetTextExtentExPointA"}
+{"/rva":54112,"/size":0,"/vaddr":6442505056,"@id":"IsSetBkModeImplPresent"}
+{"/rva":156992,"/size":0,"/vaddr":6442607936,"@id":"__imp_ArcTo"}
+{"/rva":157000,"/size":0,"/vaddr":6442607944,"@id":"__imp_CancelDC"}
+{"/rva":159704,"/size":0,"/vaddr":6442610648,"@id":"__imp_EndDocImpl"}
+{"/rva":160096,"/size":0,"/vaddr":6442611040,"@id":"__imp_GetEnhMetaFileW"}
+{"/rva":159160,"/size":0,"/vaddr":6442610104,"@id":"__imp_GetTransform"}
+{"/rva":159192,"/size":0,"/vaddr":6442610136,"@id":"__imp_LineDDA"}
+{"/rva":66424,"/size":0,"/vaddr":6442517368,"@id":"__imp_TerminateProcess"}
+{"/rva":48492,"/size":20,"/vaddr":6442499436,"@id":"__imp_load_GdiDrawStream"}
+{"/rva":39976,"/size":139,"/vaddr":6442490920,"@id":"__imp_load_GetTextExtentExPointW"}
+{"/rva":44844,"/size":20,"/vaddr":6442495788,"@id":"__imp_load_NtGdiDdDestroySurface"}

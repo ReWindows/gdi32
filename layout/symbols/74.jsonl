@@ -1,0 +1,7 @@
+{"/rva":44320,"/size":0,"/vaddr":6442495264,"@id":"DdEntry0"}
+{"/rva":50304,"/size":12,"/vaddr":6442501248,"@id":"GdiStartPageEMF"}
+{"/rva":35248,"/size":0,"/vaddr":6442486192,"@id":"NtGdiSTROBJ_bEnum"}
+{"/rva":38146,"/size":18,"/vaddr":6442489090,"@id":"__imp_load_GetBkColor"}
+{"/rva":53004,"/size":20,"/vaddr":6442503948,"@id":"__imp_load_ScaleViewportExtEx"}
+{"/rva":53324,"/size":20,"/vaddr":6442504268,"@id":"__imp_load_SetColorAdjustment"}
+{"/rva":53836,"/size":20,"/vaddr":6442504780,"@id":"__imp_load_UnloadNetworkFonts"}

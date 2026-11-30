@@ -1,0 +1,15 @@
+{"/rva":56464,"/size":64,"/vaddr":6442507408,"@id":"AddFontResourceW"}
+{"/rva":21680,"/size":0,"/vaddr":6442472624,"@id":"CreateCompatibleBitmap"}
+{"/rva":24016,"/size":112,"/vaddr":6442474960,"@id":"CreateDCA"}
+{"/rva":113727,"/size":0,"/vaddr":6442564671,"@id":"D3DKMTCreateSynchronizationObject2"}
+{"/rva":118529,"/size":0,"/vaddr":6442569473,"@id":"D3DKMTMapGpuVirtualAddress"}
+{"/rva":45216,"/size":0,"/vaddr":6442496160,"@id":"DdEntry34"}
+{"/rva":34384,"/size":0,"/vaddr":6442485328,"@id":"EngCreateClip"}
+{"/rva":42832,"/size":16,"/vaddr":6442493776,"@id":"InternalDeleteDC"}
+{"/rva":54112,"/size":0,"/vaddr":6442505056,"@id":"IsEndPageImplPresent"}
+{"/rva":158400,"/size":0,"/vaddr":6442609344,"@id":"__imp_GdiGetDC"}
+{"/rva":158976,"/size":0,"/vaddr":6442609920,"@id":"__imp_GetFontResourceInfoW"}
+{"/rva":156408,"/size":0,"/vaddr":6442607352,"@id":"__imp_GetKerningPairsA"}
+{"/rva":54731,"/size":18,"/vaddr":6442505675,"@id":"__imp_load_EndDocImpl"}
+{"/rva":47276,"/size":20,"/vaddr":6442498220,"@id":"__imp_load_ExtFloodFill"}
+{"/rva":48652,"/size":20,"/vaddr":6442499596,"@id":"__imp_load_GdiEntry11"}

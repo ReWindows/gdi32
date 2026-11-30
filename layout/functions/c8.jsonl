@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":51072,"/size":12,"@id":"GetCharacterPlacementA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16672,"/size":704,"@id":"OffsetRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52928,"/size":12,"@id":"RemoveFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49132,"/size":20,"@id":"__imp_load_GdiGetBitmapBitsSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45964,"/size":20,"@id":"__imp_load_NtGdiDdUpdateOverlay"}

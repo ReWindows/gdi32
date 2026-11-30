@@ -1,0 +1,7 @@
+{"/rva":122101,"/size":0,"/vaddr":6442573045,"@id":"D3DKMTQueryResourceInfo"}
+{"/rva":44416,"/size":12,"/vaddr":6442495360,"@id":"NtGdiDdBlt"}
+{"/rva":157896,"/size":0,"/vaddr":6442608840,"@id":"__imp_EngWideCharToMultiByte"}
+{"/rva":158544,"/size":0,"/vaddr":6442609488,"@id":"__imp_GdiPlayEMF"}
+{"/rva":67448,"/size":0,"/vaddr":6442518392,"@id":"__imp_NtGdiGetRgnBox"}
+{"/rva":42012,"/size":20,"/vaddr":6442492956,"@id":"__imp_load_DwmHLsurfSetPresentFlags"}
+{"/rva":42732,"/size":20,"/vaddr":6442493676,"@id":"__imp_load_ModerncoreDeleteDC"}

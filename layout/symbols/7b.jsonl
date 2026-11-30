@@ -1,0 +1,14 @@
+{"/rva":72680,"/size":0,"/vaddr":6442523624,"@id":"??_C@_1DO@DOPCEKIK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
+{"/rva":115531,"/size":0,"/vaddr":6442566475,"@id":"D3DKMTEnumAdapters2"}
+{"/rva":47872,"/size":12,"/vaddr":6442498816,"@id":"GdiConvertMetaFilePict"}
+{"/rva":48928,"/size":12,"/vaddr":6442499872,"@id":"GdiEntry6"}
+{"/rva":34992,"/size":0,"/vaddr":6442485936,"@id":"GetNumberOfPhysicalMonitors"}
+{"/rva":54112,"/size":0,"/vaddr":6442505056,"@id":"IsGetCurrentPositionExPresent"}
+{"/rva":34192,"/size":16,"/vaddr":6442485136,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/rva":35056,"/size":16,"/vaddr":6442486000,"@id":"NtGdiGetPhysicalMonitorFromTarget"}
+{"/rva":158184,"/size":0,"/vaddr":6442609128,"@id":"__imp_GdiDeleteSpoolFileHandle"}
+{"/rva":158344,"/size":0,"/vaddr":6442609288,"@id":"__imp_GdiEntry8"}
+{"/rva":158944,"/size":0,"/vaddr":6442609888,"@id":"__imp_GetEnhMetaFileDescriptionW"}
+{"/rva":66584,"/size":0,"/vaddr":6442517528,"@id":"__imp_hdcCreateDCW"}
+{"/rva":46348,"/size":20,"/vaddr":6442497292,"@id":"__imp_load_EngComputeGlyphSet"}
+{"/rva":37196,"/size":20,"/vaddr":6442488140,"@id":"__imp_load_GetBkMode"}

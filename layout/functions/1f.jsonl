@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":42880,"/size":133,"@id":"AbortPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45632,"/size":12,"@id":"DdEntry46"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23920,"/size":96,"@id":"GetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41621,"/size":27,"@id":"__imp_load_StartDocA"}

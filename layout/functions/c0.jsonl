@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":46336,"/size":12,"@id":"EngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46464,"/size":12,"@id":"EngCreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48736,"/size":12,"@id":"GdiEntry15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51552,"/size":12,"@id":"GetGlyphIndicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48453,"/size":27,"@id":"__imp_load_GdiDisableUMPDSandboxing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38182,"/size":18,"@id":"__imp_load_GetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55973,"/size":18,"@id":"__imp_load_TextOutA"}

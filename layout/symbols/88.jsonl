@@ -1,0 +1,13 @@
+{"/rva":41840,"/size":0,"/vaddr":6442492784,"@id":"#ordinal1003"}
+{"/rva":74072,"/size":0,"/vaddr":6442525016,"@id":"??_C@_0N@CFMLHOHG@gdi32min?4dll@"}
+{"/rva":115412,"/size":0,"/vaddr":6442566356,"@id":"D3DKMTDuplicateHandle"}
+{"/rva":124307,"/size":0,"/vaddr":6442575251,"@id":"D3DKMTSetQueuedLimit"}
+{"/rva":45376,"/size":0,"/vaddr":6442496320,"@id":"DdEntry39"}
+{"/rva":47584,"/size":12,"/vaddr":6442498528,"@id":"GdiCleanCacheDC"}
+{"/rva":18064,"/size":0,"/vaddr":6442469008,"@id":"GetObjectType"}
+{"/rva":54112,"/size":0,"/vaddr":6442505056,"@id":"IsGdiCommentPresent"}
+{"/rva":54112,"/size":0,"/vaddr":6442505056,"@id":"IsGetTextCharacterExtraPresent"}
+{"/rva":34368,"/size":16,"/vaddr":6442485312,"@id":"NtGdiEngCopyBits"}
+{"/rva":158600,"/size":0,"/vaddr":6442609544,"@id":"__imp_GdiQueryTable"}
+{"/rva":156176,"/size":0,"/vaddr":6442607120,"@id":"__imp_GetWindowOrgEx"}
+{"/rva":51052,"/size":20,"/vaddr":6442501996,"@id":"__imp_load_GetCharWidthI"}

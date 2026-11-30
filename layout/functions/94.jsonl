@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":44640,"/size":12,"@id":"DdEntry18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34320,"/size":16,"@id":"EngAssociateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36800,"/size":133,"@id":"GdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48224,"/size":12,"@id":"GdiDeleteLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18192,"/size":112,"@id":"MoveToEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54623,"/size":18,"@id":"__imp_load_DwmGetDirtyRgnImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37093,"/size":27,"@id":"__imp_load_GdiFlush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49484,"/size":20,"@id":"__imp_load_GdiGetVariationStoreDelta"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45804,"/size":20,"@id":"__imp_load_NtGdiDdCreateSurfaceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53292,"/size":20,"@id":"__imp_load_SetBrushAttributes"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":35664,"/size":133,"@id":"GetDCOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39392,"/size":12,"@id":"TextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41134,"/size":18,"@id":"__imp_load_EnumMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55649,"/size":18,"@id":"__imp_load_GetROP2"}

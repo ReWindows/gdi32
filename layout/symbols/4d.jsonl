@@ -1,0 +1,11 @@
+{"/rva":32160,"/size":64,"/vaddr":6442483104,"@id":"CloseMetaFileStub"}
+{"/rva":19632,"/size":0,"/vaddr":6442470576,"@id":"CreateCompatibleDC"}
+{"/rva":112772,"/size":0,"/vaddr":6442563716,"@id":"D3DKMTCreateContextVirtual"}
+{"/rva":44480,"/size":0,"/vaddr":6442495424,"@id":"DdEntry13"}
+{"/rva":34592,"/size":0,"/vaddr":6442485536,"@id":"EngStrokeAndFillPath"}
+{"/rva":39104,"/size":12,"/vaddr":6442490048,"@id":"GetFontRealizationInfo"}
+{"/rva":54112,"/size":0,"/vaddr":6442505056,"@id":"IsCreateBrushIndirectPresent"}
+{"/rva":35408,"/size":0,"/vaddr":6442486352,"@id":"NtGdiXFORMOBJ_iGetXform"}
+{"/rva":159336,"/size":0,"/vaddr":6442610280,"@id":"__imp_ResetDCA"}
+{"/rva":54785,"/size":18,"/vaddr":6442505729,"@id":"__imp_load_EscapeImpl"}
+{"/rva":155832,"/size":0,"/vaddr":6442606776,"@id":"ext-ms-win-gdi-dc-l1-2-1_NULL_THUNK_DATA_DLA"}

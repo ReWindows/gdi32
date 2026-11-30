@@ -1,0 +1,15 @@
+{"/rva":10656,"/size":176,"/vaddr":6442461600,"@id":"CreateICW"}
+{"/rva":122577,"/size":0,"/vaddr":6442573521,"@id":"D3DKMTRegisterTrimNotification"}
+{"/rva":52000,"/size":12,"/vaddr":6442502944,"@id":"GetPixelFormat"}
+{"/rva":54280,"/size":84,"/vaddr":6442505224,"@id":"IsGdiTrackHDeletePresent"}
+{"/rva":44960,"/size":12,"/vaddr":6442495904,"@id":"NtGdiDdFlipToGDISurface"}
+{"/rva":35104,"/size":16,"/vaddr":6442486048,"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize"}
+{"/rva":30480,"/size":80,"/vaddr":6442481424,"@id":"PlayMetaFileStub"}
+{"/rva":26144,"/size":0,"/vaddr":6442477088,"@id":"Polygon"}
+{"/rva":29632,"/size":32,"/vaddr":6442480576,"@id":"SetPolyFillMode"}
+{"/rva":23440,"/size":80,"/vaddr":6442474384,"@id":"SetROP2Stub"}
+{"/rva":159664,"/size":0,"/vaddr":6442610608,"@id":"__imp_AddFontResourceWImpl"}
+{"/rva":158640,"/size":0,"/vaddr":6442609584,"@id":"__imp_GdiSetBatchLimit"}
+{"/rva":158680,"/size":0,"/vaddr":6442609624,"@id":"__imp_GdiSwapBuffers"}
+{"/rva":156744,"/size":0,"/vaddr":6442607688,"@id":"__imp_GetCurrentPositionEx"}
+{"/rva":157440,"/size":0,"/vaddr":6442608384,"@id":"__imp_NtGdiDdGetFlipStatus"}

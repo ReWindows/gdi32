@@ -1,0 +1,11 @@
+{"/rva":25040,"/size":96,"/vaddr":6442475984,"@id":"DPtoLPStub"}
+{"/rva":50112,"/size":12,"/vaddr":6442501056,"@id":"GdiResetDCEMF"}
+{"/rva":23856,"/size":0,"/vaddr":6442474800,"@id":"GetBkColor"}
+{"/rva":54112,"/size":0,"/vaddr":6442505056,"@id":"IsStretchDIBitsImplPresent"}
+{"/rva":159648,"/size":0,"/vaddr":6442610592,"@id":"__imp_FillPathImpl"}
+{"/rva":159072,"/size":0,"/vaddr":6442610016,"@id":"__imp_GetMiterLimit"}
+{"/rva":156000,"/size":0,"/vaddr":6442606944,"@id":"__imp_GetPixel"}
+{"/rva":49004,"/size":20,"/vaddr":6442499948,"@id":"__imp_load_GdiEntry8"}
+{"/rva":50124,"/size":20,"/vaddr":6442501068,"@id":"__imp_load_GdiResetDCEMF"}
+{"/rva":52780,"/size":20,"/vaddr":6442503724,"@id":"__imp_load_PolyTextOutW"}
+{"/rva":55325,"/size":18,"/vaddr":6442506269,"@id":"__imp_load_StrokePathImpl"}

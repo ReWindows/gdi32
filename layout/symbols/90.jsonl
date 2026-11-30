@@ -1,0 +1,14 @@
+{"/rva":28112,"/size":0,"/vaddr":6442479056,"@id":"CreatePatternBrush"}
+{"/rva":29584,"/size":0,"/vaddr":6442480528,"@id":"CreateRoundRectRgn"}
+{"/rva":126254,"/size":0,"/vaddr":6442577198,"@id":"D3DKMTUnpinResources"}
+{"/rva":37696,"/size":0,"/vaddr":6442488640,"@id":"IsCreateDIBSectionPresent"}
+{"/rva":54112,"/size":0,"/vaddr":6442505056,"@id":"IsCreateFontIndirectWImplPresent"}
+{"/rva":25248,"/size":0,"/vaddr":6442476192,"@id":"SelectPalette"}
+{"/rva":149436,"/size":0,"/vaddr":6442600380,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUmgtwrUxorvmgUyzhvUmzgrevUlyquivUznwGEUkivxlnkOlyq@gdi32"}
+{"/rva":158896,"/size":0,"/vaddr":6442609840,"@id":"__imp_GetDCDpiScaleValue"}
+{"/rva":44300,"/size":20,"/vaddr":6442495244,"@id":"__imp_load_CreateSessionMappedDIBSection"}
+{"/rva":41948,"/size":20,"/vaddr":6442492892,"@id":"__imp_load_DwmHLSurfOpenCompositorRef"}
+{"/rva":49708,"/size":20,"/vaddr":6442500652,"@id":"__imp_load_GdiIsUMPDSandboxingEnabled"}
+{"/rva":49996,"/size":20,"/vaddr":6442500940,"@id":"__imp_load_GdiProcessSetup"}
+{"/rva":95000,"/size":0,"/vaddr":6442545944,"@id":"ext-ms-win-gdi-metafile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":160168,"/size":0,"/vaddr":6442611112,"@id":"ext-ms-win-gdi-path-l1-1-0_NULL_THUNK_DATA_DLA"}

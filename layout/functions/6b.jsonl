@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":33952,"/size":16,"@id":"CLIPOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29408,"/size":64,"@id":"CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5984,"/size":1408,"@id":"GetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35136,"/size":16,"@id":"HT_Get8BPPFormatPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55577,"/size":18,"@id":"__imp_load_GdiComment"}

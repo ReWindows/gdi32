@@ -1,0 +1,7 @@
+{"/rva":35824,"/size":12,"/vaddr":6442486768,"@id":"GetLayout"}
+{"/rva":34928,"/size":16,"/vaddr":6442485872,"@id":"NtGdiGetCertificateSize"}
+{"/rva":149136,"/size":0,"/vaddr":6442600080,"@id":"__hmod__ext_ms_win_gdi_internal_desktop_l1_1_1_dll"}
+{"/rva":159688,"/size":0,"/vaddr":6442610632,"@id":"__imp_CreateDCAImpl"}
+{"/rva":66376,"/size":0,"/vaddr":6442517320,"@id":"__imp_GetModuleHandleExA"}
+{"/rva":159120,"/size":0,"/vaddr":6442610064,"@id":"__imp_GetStretchBltMode"}
+{"/rva":95584,"/size":0,"/vaddr":6442546528,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-3_NULL_THUNK_DATA_DLB"}

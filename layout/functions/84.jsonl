@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":44064,"/size":12,"@id":"CreateICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49728,"/size":12,"@id":"GdiLoadType1Fonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37292,"/size":20,"@id":"__imp_load_GetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39308,"/size":20,"@id":"__imp_load_GetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44364,"/size":20,"@id":"__imp_load_NtGdiD3dContextCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44780,"/size":20,"@id":"__imp_load_NtGdiDdDeleteSurfaceObject"}

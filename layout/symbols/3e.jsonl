@@ -1,0 +1,8 @@
+{"/rva":21168,"/size":112,"/vaddr":6442472112,"@id":"CreateBitmapStub"}
+{"/rva":46848,"/size":12,"/vaddr":6442497792,"@id":"EngMultiByteToWideChar"}
+{"/rva":51424,"/size":12,"/vaddr":6442502368,"@id":"GetEnhMetaFilePixelFormat"}
+{"/rva":42408,"/size":84,"/vaddr":6442493352,"@id":"IsRectVisiblePresent"}
+{"/rva":158120,"/size":0,"/vaddr":6442609064,"@id":"__imp_GdiConvertPalette"}
+{"/rva":158424,"/size":0,"/vaddr":6442609368,"@id":"__imp_GdiGetLocalDC"}
+{"/rva":46892,"/size":20,"/vaddr":6442497836,"@id":"__imp_load_EngQueryEMFInfo"}
+{"/rva":47980,"/size":20,"/vaddr":6442498924,"@id":"__imp_load_GdiConvertToDevmodeW"}

@@ -1,0 +1,6 @@
+{"@id":"EngDeleteSurface","symbol_ids":["EngDeleteSurface"]}
+{"@id":"EnumMetaFile","symbol_ids":["EnumMetaFile","EnumMetaFileStub"]}
+{"@id":"GetGlyphOutlineA","symbol_ids":["GetGlyphOutlineA","GetGlyphOutlineAStub"]}
+{"@id":"HT_Get8BPPMaskPalette","symbol_ids":["HT_Get8BPPMaskPalette","NtGdiHT_Get8BPPMaskPalette"]}
+{"@id":"PlayMetaFileRecord","symbol_ids":["PlayMetaFileRecord"]}
+{"@id":"__imp_load_EnumFontsW","symbol_ids":["__imp_load_EnumFontsW"]}

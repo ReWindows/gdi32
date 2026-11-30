@@ -1,0 +1,11 @@
+{"/rva":126528,"/size":0,"/vaddr":6442577472,"@id":"D3DKMTUpdateOverlay"}
+{"/rva":126922,"/size":0,"/vaddr":6442577866,"@id":"D3DKMTWaitForSynchronizationObject"}
+{"/rva":35888,"/size":0,"/vaddr":6442486832,"@id":"IsGetPaletteEntriesPresent"}
+{"/rva":74252,"/size":0,"/vaddr":6442525196,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":155904,"/size":0,"/vaddr":6442606848,"@id":"__imp_BitBlt"}
+{"/rva":156248,"/size":0,"/vaddr":6442607192,"@id":"__imp_ChoosePixelFormat"}
+{"/rva":66800,"/size":0,"/vaddr":6442517744,"@id":"__imp_NtGdiEngDeletePath"}
+{"/rva":51628,"/size":20,"/vaddr":6442502572,"@id":"__imp_load_GetGraphicsMode"}
+{"/rva":52524,"/size":20,"/vaddr":6442503468,"@id":"__imp_load_NamedEscape"}
+{"/rva":42262,"/size":0,"/vaddr":6442493206,"@id":"__tailMerge_ext_ms_win_gdi_clipping_l1_1_0_dll"}
+{"/rva":94936,"/size":0,"/vaddr":6442545880,"@id":"ext-ms-win-gdi-metafile-l1-1-2_NULL_THUNK_DATA_DLB"}

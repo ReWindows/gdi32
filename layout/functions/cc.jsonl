@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":26432,"/size":64,"@id":"FillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39676,"/size":84,"@id":"IsGetTextExtentExPointIPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19280,"/size":128,"@id":"SelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":18,"@id":"__imp_load_SetViewportOrgEx"}
