@@ -1,5 +1,1 @@
-{"@id":"GetLogColorSpaceW","symbol_ids":["GetLogColorSpaceW"]}
-{"@id":"GetRasterizerCaps","symbol_ids":["GetRasterizerCaps","GetRasterizerCapsStub"]}
-{"@id":"SelectClipPath","symbol_ids":["SelectClipPath"]}
-{"@id":"__imp_load_CreateFontIndirectExA","symbol_ids":["__imp_load_CreateFontIndirectExA"]}
-{"@id":"__imp_load_ExtTextOutAImpl","symbol_ids":["__imp_load_ExtTextOutAImpl"]}
+{"@id":"SelectClipPath","symbol_ids":["SelectClipPath","SelectClipPath_Forwarder"]}

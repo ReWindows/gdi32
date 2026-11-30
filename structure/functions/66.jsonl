@@ -1,9 +1,4 @@
-{"@id":"#ordinal1001","symbol_ids":["#ordinal1001","DwmHLsurfSetPresentFlags"]}
-{"@id":"GdiDrawStream","symbol_ids":["GdiDrawStream"]}
-{"@id":"GdiEntry16","symbol_ids":["GdiEntry16"]}
-{"@id":"GetCharABCWidthsA","symbol_ids":["GetCharABCWidthsA"]}
-{"@id":"GetFontFileInfo","symbol_ids":["GetFontFileInfo"]}
-{"@id":"GetOutlineTextMetricsA","symbol_ids":["GetOutlineTextMetricsA","GetOutlineTextMetricsAStub"]}
-{"@id":"GetTextFaceAliasW","symbol_ids":["GetTextFaceAliasW"]}
-{"@id":"SetRectRgn","symbol_ids":["SetRectRgn"]}
-{"@id":"__imp_load_GdiCreateLocalMetaFilePict","symbol_ids":["__imp_load_GdiCreateLocalMetaFilePict"]}
+{"@id":"GetFontFileInfo","symbol_ids":["GetFontFileInfo","GetFontFileInfo_Forwarder"]}
+{"@id":"GetOutlineTextMetricsA","symbol_ids":["GetOutlineTextMetricsA","GetOutlineTextMetricsA_Forwarder"]}
+{"@id":"SetRectRgn","symbol_ids":["SetRectRgn","SetRectRgn_Forwarder"]}
+{"@id":"__imp_load_SelectClipRgn","symbol_ids":["__imp_load_SelectClipRgn"]}

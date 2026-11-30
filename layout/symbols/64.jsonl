@@ -1,6 +1,4 @@
-{"/rva":115960,"/size":0,"/vaddr":6442566904,"@id":"D3DKMTDisplayMuxSwitchExecute"}
-{"/rva":35232,"/size":16,"/vaddr":6442486176,"@id":"NtGdiGetPhysicalMonitorDescription"}
-{"/rva":162192,"/size":0,"/vaddr":6442613136,"@id":"__imp_GdiConvertEnhMetaFile"}
-{"/rva":163128,"/size":0,"/vaddr":6442614072,"@id":"__imp_GetLogColorSpaceA"}
-{"/rva":41434,"/size":22,"/vaddr":6442492378,"@id":"__imp_load_PlayMetaFile"}
-{"/rva":141521,"/size":0,"/vaddr":6442592465,"@id":"ftsWordBreak"}
+{"/rva":10236,"/size":0,"/vaddr":6442461180,"@id":"IsCreateMetaFileWPresent"}
+{"/rva":32848,"/size":80,"/vaddr":6442483792,"@id":"StartDocW_Forwarder"}
+{"/rva":10923,"/size":18,"/vaddr":6442461867,"@id":"__imp_load_PlayMetaFile"}
+{"/rva":44800,"/size":0,"/vaddr":6442495744,"@id":"__sz_ext_ms_win_gdi_render_l1_1_0_dll"}
