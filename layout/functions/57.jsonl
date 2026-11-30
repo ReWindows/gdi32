@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31600,"/size":16,"@id":"D3DKMTSetSyncRefreshCountWaitTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":16,"@id":"D3DKMTWaitForSynchronizationObjectFromGpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38848,"/size":12,"@id":"GdiConvertBitmapV5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23728,"/size":12,"@id":"PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20752,"/size":128,"@id":"vSetPldc"}

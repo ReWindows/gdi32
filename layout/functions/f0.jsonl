@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18176,"/size":64,"@id":"CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31312,"/size":16,"@id":"D3DKMTResetTrackedWorkload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31824,"/size":16,"@id":"D3DKMTSubmitPresentToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42208,"/size":12,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4224,"/size":80,"@id":"GetObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27232,"/size":84,"@id":"IsDeleteEnhMetaFilePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44320,"/size":12,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35820,"/size":20,"@id":"__imp_load_NtGdiDdUnattachSurface"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31536,"/size":16,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40384,"/size":12,"@id":"GdiGetPageCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32336,"/size":16,"@id":"GetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24234,"/size":18,"@id":"__imp_load_StretchBlt"}

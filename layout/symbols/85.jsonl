@@ -1,0 +1,13 @@
+{"/rva":38208,"/size":0,"/vaddr":6442489152,"@id":"FONTOBJ_cGetGlyphs"}
+{"/rva":42944,"/size":12,"/vaddr":6442493888,"@id":"GetMetaRgn"}
+{"/rva":43808,"/size":12,"/vaddr":6442494752,"@id":"NamedEscape"}
+{"/rva":125773,"/size":0,"/vaddr":6442576717,"@id":"ScriptPlace"}
+{"/rva":152568,"/size":0,"/vaddr":6442603512,"@id":"__imp_GetTextExtentPointA"}
+{"/rva":63000,"/size":0,"/vaddr":6442513944,"@id":"__imp_NtGdiDdDDIGetResourcePresentPrivateDriverData"}
+{"/rva":63960,"/size":0,"/vaddr":6442514904,"@id":"__imp_NtGdiDdDDIWaitForIdle"}
+{"/rva":33100,"/size":20,"/vaddr":6442484044,"@id":"__imp_load_Chord"}
+{"/rva":36044,"/size":20,"/vaddr":6442486988,"@id":"__imp_load_NtGdiDdAlphaBlt"}
+{"/rva":35948,"/size":20,"/vaddr":6442486892,"@id":"__imp_load_NtGdiDdWaitForVerticalBlank"}
+{"/rva":45036,"/size":20,"/vaddr":6442495980,"@id":"__imp_load_SetDCPenColor"}
+{"/rva":26288,"/size":0,"/vaddr":6442477232,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_3_dll"}
+{"/rva":62256,"/size":0,"/vaddr":6442513200,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

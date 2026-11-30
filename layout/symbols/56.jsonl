@@ -1,0 +1,10 @@
+{"/rva":29856,"/size":0,"/vaddr":6442480800,"@id":"D3DKMTGetAvailableTrackedWorkloadIndex"}
+{"/rva":30240,"/size":0,"/vaddr":6442481184,"@id":"D3DKMTGetTrackedWorkloadStatistics"}
+{"/rva":23408,"/size":12,"/vaddr":6442474352,"@id":"GdiTransparentBlt"}
+{"/rva":45964,"/size":0,"/vaddr":6442496908,"@id":"IsEnumEnhMetaFilePresent"}
+{"/rva":43744,"/size":12,"/vaddr":6442494688,"@id":"MirrorRgn"}
+{"/rva":129172,"/size":0,"/vaddr":6442580116,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":154040,"/size":0,"/vaddr":6442604984,"@id":"__imp_EngReleaseSemaphore"}
+{"/rva":151616,"/size":0,"/vaddr":6442602560,"@id":"__imp_GetCurrentObject"}
+{"/rva":24666,"/size":18,"/vaddr":6442475610,"@id":"__imp_load_SetViewportExtEx"}
+{"/rva":47776,"/size":1632,"/vaddr":6442498720,"@id":"_guard_dispatch_icall_nop"}

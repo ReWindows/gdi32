@@ -1,0 +1,13 @@
+{"/rva":30720,"/size":0,"/vaddr":6442481664,"@id":"D3DKMTOpenSyncObjectNtHandleFromName"}
+{"/rva":31968,"/size":0,"/vaddr":6442482912,"@id":"D3DKMTUpdateGpuVirtualAddress"}
+{"/rva":52064,"/size":64,"/vaddr":6442503008,"@id":"DeleteEnhMetaFileStub"}
+{"/rva":37568,"/size":12,"/vaddr":6442488512,"@id":"EngQueryLocalTime"}
+{"/rva":23536,"/size":12,"/vaddr":6442474480,"@id":"GetMapMode"}
+{"/rva":14000,"/size":32,"/vaddr":6442464944,"@id":"GetRegionData"}
+{"/rva":45964,"/size":0,"/vaddr":6442496908,"@id":"IsSetWorldTransformImplPresent"}
+{"/rva":152208,"/size":0,"/vaddr":6442603152,"@id":"__imp_EnumFontFamiliesExA"}
+{"/rva":64256,"/size":0,"/vaddr":6442515200,"@id":"__imp_MF16_DeleteObject"}
+{"/rva":63848,"/size":0,"/vaddr":6442514792,"@id":"__imp_NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
+{"/rva":46402,"/size":18,"/vaddr":6442497346,"@id":"__imp_load_FillPathImpl"}
+{"/rva":39852,"/size":20,"/vaddr":6442490796,"@id":"__imp_load_GdiEntry5"}
+{"/rva":93680,"/size":0,"/vaddr":6442544624,"@id":"ext-ms-win-gdi-font-l1-1-3_NULL_THUNK_DATA_DLB"}

@@ -1,0 +1,9 @@
+{"/rva":31072,"/size":0,"/vaddr":6442482016,"@id":"D3DKMTQueryResourceInfo"}
+{"/rva":31184,"/size":16,"/vaddr":6442482128,"@id":"NtDxgkRegisterVailProcess"}
+{"/rva":34400,"/size":12,"/vaddr":6442485344,"@id":"NtGdiDdBlt"}
+{"/rva":29264,"/size":16,"/vaddr":6442480208,"@id":"NtGdiDdDDICreateKeyedMutex"}
+{"/rva":154112,"/size":0,"/vaddr":6442605056,"@id":"__imp_EngWideCharToMultiByte"}
+{"/rva":154832,"/size":0,"/vaddr":6442605776,"@id":"__imp_GdiPlayEMF"}
+{"/rva":62904,"/size":0,"/vaddr":6442513848,"@id":"__imp_NtGdiDdDDIGetDisplayModeList"}
+{"/rva":64344,"/size":0,"/vaddr":6442515288,"@id":"__imp_NtGdiGetRgnBox"}
+{"/rva":28268,"/size":20,"/vaddr":6442479212,"@id":"__imp_load_DwmHLsurfSetPresentFlags"}

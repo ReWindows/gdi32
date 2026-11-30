@@ -1,0 +1,13 @@
+{"@id":"D3DKMTDDisplayEnum","symbol_ids":["D3DKMTDDisplayEnum","NtGdiDdDDIDDisplayEnum"]}
+{"@id":"D3DKMTExtractBundleObject","symbol_ids":["D3DKMTExtractBundleObject","NtGdiDdDDIExtractBundleObject"]}
+{"@id":"DdEntry18","symbol_ids":["DdEntry18","NtGdiDdCreateMoComp"]}
+{"@id":"EngAssociateSurface","symbol_ids":["EngAssociateSurface","NtGdiEngAssociateSurface"]}
+{"@id":"GdiAlphaBlend","symbol_ids":["GdiAlphaBlend"]}
+{"@id":"GdiDeleteLocalDC","symbol_ids":["GdiDeleteLocalDC"]}
+{"@id":"MoveToEx","symbol_ids":["MoveToEx"]}
+{"@id":"__imp_load_DwmGetDirtyRgnImpl","symbol_ids":["__imp_load_DwmGetDirtyRgnImpl"]}
+{"@id":"__imp_load_GdiFlush","symbol_ids":["__imp_load_GdiFlush"]}
+{"@id":"__imp_load_GdiGetVariationStoreDelta","symbol_ids":["__imp_load_GdiGetVariationStoreDelta"]}
+{"@id":"__imp_load_NtGdiDdCreateSurfaceEx","symbol_ids":["__imp_load_NtGdiDdCreateSurfaceEx"]}
+{"@id":"__imp_load_NtGdiDdNotifyFullscreenSpriteUpdate","symbol_ids":["__imp_load_NtGdiDdNotifyFullscreenSpriteUpdate"]}
+{"@id":"__imp_load_SetBrushAttributes","symbol_ids":["__imp_load_SetBrushAttributes"]}

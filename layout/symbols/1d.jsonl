@@ -1,0 +1,9 @@
+{"/rva":30016,"/size":0,"/vaddr":6442480960,"@id":"D3DKMTGetOverlayState"}
+{"/rva":39520,"/size":12,"/vaddr":6442490464,"@id":"GdiEndPageEMF"}
+{"/rva":40992,"/size":12,"/vaddr":6442491936,"@id":"GdiPlayScript"}
+{"/rva":54960,"/size":112,"/vaddr":6442505904,"@id":"GetTextExtentPointAStub"}
+{"/rva":18320,"/size":0,"/vaddr":6442469264,"@id":"GetTextExtentPointW"}
+{"/rva":43552,"/size":12,"/vaddr":6442494496,"@id":"NtGdiHT_Get8BPPFormatPalette"}
+{"/rva":126672,"/size":0,"/vaddr":6442577616,"@id":"ScriptStringValidate"}
+{"/rva":23920,"/size":12,"/vaddr":6442474864,"@id":"SetPixelFormat"}
+{"/rva":62960,"/size":0,"/vaddr":6442513904,"@id":"__imp_NtGdiDdDDIGetPresentQueueEvent"}

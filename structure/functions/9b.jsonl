@@ -1,0 +1,5 @@
+{"@id":"CreateOPMProtectedOutputs","symbol_ids":["CreateOPMProtectedOutputs","NtGdiCreateOPMProtectedOutputs"]}
+{"@id":"D3DKMTWaitForSynchronizationObject2","symbol_ids":["D3DKMTWaitForSynchronizationObject2","NtGdiDdDDIWaitForSynchronizationObject"]}
+{"@id":"__imp_load_CreateFontIndirectA","symbol_ids":["__imp_load_CreateFontIndirectA"]}
+{"@id":"__imp_load_GetStringBitmapA","symbol_ids":["__imp_load_GetStringBitmapA"]}
+{"@id":"__imp_load_NtGdiBRUSHOBJ_hGetColorTransform","symbol_ids":["__imp_load_NtGdiBRUSHOBJ_hGetColorTransform"]}

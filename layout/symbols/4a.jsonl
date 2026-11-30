@@ -1,0 +1,15 @@
+{"/rva":29424,"/size":0,"/vaddr":6442480368,"@id":"D3DKMTDestroyAllocation"}
+{"/rva":31520,"/size":0,"/vaddr":6442482464,"@id":"D3DKMTSetProcessSchedulingPriorityBand"}
+{"/rva":37664,"/size":0,"/vaddr":6442488608,"@id":"EngStretchBltROP"}
+{"/rva":40640,"/size":12,"/vaddr":6442491584,"@id":"GdiIsMetaPrintDC"}
+{"/rva":41824,"/size":12,"/vaddr":6442492768,"@id":"GetCharABCWidthsFloatA"}
+{"/rva":30992,"/size":16,"/vaddr":6442481936,"@id":"NtGdiDdDDIQueryFSEBlock"}
+{"/rva":13872,"/size":64,"/vaddr":6442464816,"@id":"SetStretchBltMode"}
+{"/rva":156656,"/size":0,"/vaddr":6442607600,"@id":"__imp_DwmHLSurfCloseCompositorRef"}
+{"/rva":152600,"/size":0,"/vaddr":6442603544,"@id":"__imp_GetRasterizerCaps"}
+{"/rva":62128,"/size":0,"/vaddr":6442513072,"@id":"__imp_LocalAlloc"}
+{"/rva":62384,"/size":0,"/vaddr":6442513328,"@id":"__imp_NtGdiDdDDIAddSurfaceToSwapChain"}
+{"/rva":152792,"/size":0,"/vaddr":6442603736,"@id":"__imp_PolyPolygon"}
+{"/rva":37164,"/size":20,"/vaddr":6442488108,"@id":"__imp_load_EngGetDriverName"}
+{"/rva":26168,"/size":18,"/vaddr":6442477112,"@id":"__imp_load_TranslateCharsetInfo"}
+{"/rva":152256,"/size":0,"/vaddr":6442603200,"@id":"ext-ms-win-gdi-font-l1-1-0_NULL_THUNK_DATA_DLA"}

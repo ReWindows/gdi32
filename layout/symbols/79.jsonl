@@ -1,0 +1,12 @@
+{"/rva":35296,"/size":0,"/vaddr":6442486240,"@id":"DdEntry37"}
+{"/rva":36544,"/size":0,"/vaddr":6442487488,"@id":"EngBitBlt"}
+{"/rva":46048,"/size":0,"/vaddr":6442496992,"@id":"IsGdiTrackHCreatePresent"}
+{"/rva":56384,"/size":80,"/vaddr":6442507328,"@id":"ResetDCW"}
+{"/rva":144880,"/size":0,"/vaddr":6442595824,"@id":"__hmod__ext_ms_win_gdi_font_l1_1_2_dll"}
+{"/rva":156496,"/size":0,"/vaddr":6442607440,"@id":"__imp_EnumMetaFile"}
+{"/rva":154920,"/size":0,"/vaddr":6442605864,"@id":"__imp_GdiResetDCEMF"}
+{"/rva":152328,"/size":0,"/vaddr":6442603272,"@id":"__imp_GetCharWidthW"}
+{"/rva":63640,"/size":0,"/vaddr":6442514584,"@id":"__imp_NtGdiDdDDISetFSEBlock"}
+{"/rva":63760,"/size":0,"/vaddr":6442514704,"@id":"__imp_NtGdiDdDDIShareObjects"}
+{"/rva":155928,"/size":0,"/vaddr":6442606872,"@id":"__imp_SetMapperFlags"}
+{"/rva":41708,"/size":20,"/vaddr":6442492652,"@id":"__imp_load_GetBoundsRect"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":37440,"/size":12,"@id":"EngMultiByteToWideChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42464,"/size":12,"@id":"GetEnhMetaFilePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37516,"/size":20,"@id":"__imp_load_EngQueryEMFInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39084,"/size":20,"@id":"__imp_load_GdiConvertToDevmodeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36556,"/size":20,"@id":"__imp_load_NtGdiEngCheckAbort"}

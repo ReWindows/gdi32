@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":20096,"/size":64,"@id":"FillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25976,"/size":84,"@id":"IsGetTextExtentExPointIPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16464,"/size":32,"@id":"SelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45708,"/size":20,"@id":"__imp_load_NtGdiXLATEOBJ_cGetPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24684,"/size":18,"@id":"__imp_load_SetViewportOrgEx"}

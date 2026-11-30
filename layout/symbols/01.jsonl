@@ -1,0 +1,14 @@
+{"/rva":69680,"/size":0,"/vaddr":6442520624,"@id":"??_C@_1DG@CKOGEOLG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAr?$AAa?$AAw?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":29344,"/size":0,"/vaddr":6442480288,"@id":"D3DKMTCreateProtectedSession"}
+{"/rva":34944,"/size":0,"/vaddr":6442485888,"@id":"DdEntry27"}
+{"/rva":30448,"/size":16,"/vaddr":6442481392,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/rva":56192,"/size":64,"/vaddr":6442507136,"@id":"RealizePaletteStub"}
+{"/rva":152312,"/size":0,"/vaddr":6442603256,"@id":"__imp_GetCharABCWidthsW"}
+{"/rva":63712,"/size":0,"/vaddr":6442514656,"@id":"__imp_NtGdiDdDDISetStablePowerState"}
+{"/rva":153440,"/size":0,"/vaddr":6442604384,"@id":"__imp_NtGdiDdGetInternalMoCompInfo"}
+{"/rva":34956,"/size":20,"/vaddr":6442485900,"@id":"__imp_load_NtGdiDdGetAvailDriverMemory"}
+{"/rva":36140,"/size":20,"/vaddr":6442487084,"@id":"__imp_load_NtGdiDdQueryVisRgnUniqueness"}
+{"/rva":34284,"/size":20,"/vaddr":6442485228,"@id":"__imp_load_NtGdiDxgGenericThunk"}
+{"/rva":44172,"/size":20,"/vaddr":6442495116,"@id":"__imp_load_PolyTextOutA"}
+{"/rva":23772,"/size":20,"/vaddr":6442474716,"@id":"__imp_load_SetDIBColorTable"}
+{"/rva":21718,"/size":0,"/vaddr":6442472662,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_1_dll"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":5056,"/size":32,"@id":"#ordinal1016"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32000,"/size":16,"@id":"D3DKMTUpdateTrackedWorkload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38624,"/size":12,"@id":"GdiAddGlsRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56928,"/size":96,"@id":"SetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42348,"/size":20,"@id":"__imp_load_GetEUDCTimeStamp"}

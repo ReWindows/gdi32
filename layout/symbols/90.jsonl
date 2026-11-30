@@ -1,0 +1,16 @@
+{"/rva":19056,"/size":0,"/vaddr":6442470000,"@id":"CreatePatternBrush"}
+{"/rva":18736,"/size":0,"/vaddr":6442469680,"@id":"CreateRoundRectRgn"}
+{"/rva":23964,"/size":0,"/vaddr":6442474908,"@id":"IsCreateDIBSectionPresent"}
+{"/rva":45964,"/size":0,"/vaddr":6442496908,"@id":"IsCreateFontIndirectWImplPresent"}
+{"/rva":31264,"/size":16,"/vaddr":6442482208,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
+{"/rva":31712,"/size":16,"/vaddr":6442482656,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/rva":18496,"/size":0,"/vaddr":6442469440,"@id":"SelectPalette"}
+{"/rva":145352,"/size":0,"/vaddr":6442596296,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUmgtwrUxorvmgUyzhvUmzgrevUlyquivUznwGEUkivxlnkOlyq@gdi32"}
+{"/rva":155176,"/size":0,"/vaddr":6442606120,"@id":"__imp_GetDCDpiScaleValue"}
+{"/rva":63344,"/size":0,"/vaddr":6442514288,"@id":"__imp_NtGdiDdDDIPinDirectFlipResources"}
+{"/rva":33996,"/size":20,"/vaddr":6442484940,"@id":"__imp_load_CreateSessionMappedDIBSection"}
+{"/rva":28204,"/size":20,"/vaddr":6442479148,"@id":"__imp_load_DwmHLSurfOpenCompositorRef"}
+{"/rva":40748,"/size":20,"/vaddr":6442491692,"@id":"__imp_load_GdiIsUMPDSandboxingEnabled"}
+{"/rva":41036,"/size":20,"/vaddr":6442491980,"@id":"__imp_load_GdiProcessSetup"}
+{"/rva":93776,"/size":0,"/vaddr":6442544720,"@id":"ext-ms-win-gdi-metafile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":156616,"/size":0,"/vaddr":6442607560,"@id":"ext-ms-win-gdi-path-l1-1-0_NULL_THUNK_DATA_DLA"}

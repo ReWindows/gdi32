@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28544,"/size":136,"@id":"ExcludeClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44544,"/size":12,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40268,"/size":20,"@id":"__imp_load_GdiGetLocalBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34380,"/size":20,"@id":"__imp_load_NtGdiDdBlt"}

@@ -1,0 +1,4 @@
+{"@id":"ExcludeClipRect","symbol_ids":["ExcludeClipRect"]}
+{"@id":"NtGdiSTROBJ_dwGetCodePage","symbol_ids":["NtGdiSTROBJ_dwGetCodePage","STROBJ_dwGetCodePage"]}
+{"@id":"__imp_load_GdiGetLocalBrush","symbol_ids":["__imp_load_GdiGetLocalBrush"]}
+{"@id":"__imp_load_NtGdiDdBlt","symbol_ids":["__imp_load_NtGdiDdBlt"]}

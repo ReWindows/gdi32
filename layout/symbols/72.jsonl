@@ -1,0 +1,15 @@
+{"/rva":50784,"/size":0,"/vaddr":6442501728,"@id":"Arc"}
+{"/rva":51568,"/size":0,"/vaddr":6442502512,"@id":"CreateFontIndirectA"}
+{"/rva":28848,"/size":0,"/vaddr":6442479792,"@id":"D3DKMTAbandonSwapChain"}
+{"/rva":29920,"/size":0,"/vaddr":6442480864,"@id":"D3DKMTGetDWMVerticalBlankEvent"}
+{"/rva":30432,"/size":0,"/vaddr":6442481376,"@id":"D3DKMTNetDispStartMiracastDisplayDeviceEx"}
+{"/rva":35424,"/size":0,"/vaddr":6442486368,"@id":"DdEntry40"}
+{"/rva":40032,"/size":12,"/vaddr":6442490976,"@id":"GdiFixUpHandle"}
+{"/rva":23964,"/size":0,"/vaddr":6442474908,"@id":"IsGetBitmapBitsPresent"}
+{"/rva":44224,"/size":12,"/vaddr":6442495168,"@id":"PolyTextOutW"}
+{"/rva":152544,"/size":0,"/vaddr":6442603488,"@id":"__imp_Pie"}
+{"/rva":42284,"/size":20,"/vaddr":6442493228,"@id":"__imp_load_GetDeviceGammaRamp"}
+{"/rva":42764,"/size":20,"/vaddr":6442493708,"@id":"__imp_load_GetICMProfileW"}
+{"/rva":37836,"/size":20,"/vaddr":6442488780,"@id":"__imp_load_NtGdiEngUnlockSurface"}
+{"/rva":44236,"/size":20,"/vaddr":6442495180,"@id":"__imp_load_PtVisible"}
+{"/rva":23222,"/size":0,"/vaddr":6442474166,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_0_dll"}

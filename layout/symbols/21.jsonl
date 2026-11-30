@@ -1,0 +1,13 @@
+{"/rva":30592,"/size":0,"/vaddr":6442481536,"@id":"D3DKMTOpenKeyedMutexFromNtHandle"}
+{"/rva":32048,"/size":0,"/vaddr":6442482992,"@id":"D3DKMTVailPromoteCompositionSurface"}
+{"/rva":35008,"/size":0,"/vaddr":6442485952,"@id":"DdEntry29"}
+{"/rva":37600,"/size":12,"/vaddr":6442488544,"@id":"EngReleaseSemaphore"}
+{"/rva":145200,"/size":0,"/vaddr":6442596144,"@id":"GdiBatchLimit"}
+{"/rva":38272,"/size":12,"/vaddr":6442489216,"@id":"NtGdiFONTOBJ_pfdg"}
+{"/rva":125709,"/size":0,"/vaddr":6442576653,"@id":"ScriptLayout"}
+{"/rva":155168,"/size":0,"/vaddr":6442606112,"@id":"__imp_GetColorSpace"}
+{"/rva":151712,"/size":0,"/vaddr":6442602656,"@id":"__imp_GetDCBrushColor"}
+{"/rva":151960,"/size":0,"/vaddr":6442602904,"@id":"__imp_OffsetViewportOrgEx"}
+{"/rva":45164,"/size":20,"/vaddr":6442496108,"@id":"__imp_load_SetLayoutWidth"}
+{"/rva":62120,"/size":0,"/vaddr":6442513064,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":94008,"/size":0,"/vaddr":6442544952,"@id":"ext-ms-win-gdi-wcs-l1-1-0_NULL_THUNK_DATA_DLB"}

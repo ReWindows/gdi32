@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28896,"/size":16,"@id":"D3DKMTAcquireSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34048,"/size":12,"@id":"DDCCIGetCapabilitiesString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32160,"/size":16,"@id":"DeleteColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38304,"/size":12,"@id":"FONTOBJ_pifi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26896,"/size":12,"@id":"GetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38092,"/size":20,"@id":"__imp_load_ExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45548,"/size":20,"@id":"__imp_load_UpdateICMRegKeyA"}

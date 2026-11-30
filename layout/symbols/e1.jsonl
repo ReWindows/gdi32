@@ -1,0 +1,15 @@
+{"/rva":31680,"/size":0,"/vaddr":6442482624,"@id":"D3DKMTSharedPrimaryLockNotification"}
+{"/rva":35456,"/size":0,"/vaddr":6442486400,"@id":"DdEntry41"}
+{"/rva":16496,"/size":80,"/vaddr":6442467440,"@id":"GetClipBox"}
+{"/rva":14032,"/size":64,"/vaddr":6442464976,"@id":"GetObjectTypeStub"}
+{"/rva":4832,"/size":80,"/vaddr":6442455776,"@id":"GetTextMetricsA"}
+{"/rva":32832,"/size":12,"/vaddr":6442483776,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/rva":34048,"/size":12,"/vaddr":6442484992,"@id":"NtGdiDDCCIGetCapabilitiesString"}
+{"/rva":31392,"/size":16,"/vaddr":6442482336,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
+{"/rva":152976,"/size":0,"/vaddr":6442603920,"@id":"__imp_ColorMatchToTarget"}
+{"/rva":154496,"/size":0,"/vaddr":6442605440,"@id":"__imp_GdiEndPageEMF"}
+{"/rva":155328,"/size":0,"/vaddr":6442606272,"@id":"__imp_GetLogColorSpaceW"}
+{"/rva":155400,"/size":0,"/vaddr":6442606344,"@id":"__imp_NtGdiGetPhysicalMonitors"}
+{"/rva":154304,"/size":0,"/vaddr":6442605248,"@id":"__imp_SetStretchBltModeImpl"}
+{"/rva":45196,"/size":20,"/vaddr":6442496140,"@id":"__imp_load_NtGdiSetMagicColors"}
+{"/rva":46816,"/size":18,"/vaddr":6442497760,"@id":"__imp_load_StartPageImpl"}

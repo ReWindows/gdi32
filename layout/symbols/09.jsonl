@@ -1,0 +1,14 @@
+{"/rva":33440,"/size":0,"/vaddr":6442484384,"@id":"CreateBitmapFromDxSurface"}
+{"/rva":39200,"/size":133,"/vaddr":6442490144,"@id":"GdiCurrentProcessSplWow64"}
+{"/rva":31312,"/size":16,"/vaddr":6442482256,"@id":"NtDxgkResetTrackedWorkload"}
+{"/rva":56928,"/size":96,"/vaddr":6442507872,"@id":"SetWindowExtExStub"}
+{"/rva":14736,"/size":96,"/vaddr":6442465680,"@id":"SetWindowOrgExStub"}
+{"/rva":57024,"/size":0,"/vaddr":6442507968,"@id":"StartDocA"}
+{"/rva":154656,"/size":0,"/vaddr":6442605600,"@id":"__imp_GdiGetCharDimensions"}
+{"/rva":155248,"/size":0,"/vaddr":6442606192,"@id":"__imp_GetFontLanguageInfo"}
+{"/rva":62240,"/size":0,"/vaddr":6442513184,"@id":"__imp_GetTickCount"}
+{"/rva":63592,"/size":0,"/vaddr":6442514536,"@id":"__imp_NtGdiDdDDISetAllocationPriority"}
+{"/rva":156472,"/size":0,"/vaddr":6442607416,"@id":"__imp_SetEnhMetaFileBits"}
+{"/rva":64232,"/size":0,"/vaddr":6442515176,"@id":"__imp_UnloadUserModePrinterDriver"}
+{"/rva":28140,"/size":20,"/vaddr":6442479084,"@id":"__imp_load_DwmHLSurfCloseCompositorRef"}
+{"/rva":151848,"/size":0,"/vaddr":6442602792,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLA"}

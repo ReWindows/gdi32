@@ -1,0 +1,13 @@
+{"/rva":69376,"/size":0,"/vaddr":6442520320,"@id":"??_C@_1EA@HIBBHGED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAc?$AAr?$AAe?$AAa?$AAt?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
+{"/rva":71056,"/size":0,"/vaddr":6442522000,"@id":"??_C@_1EO@MKEBPCDF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAi?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?9?$AAd?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?9@"}
+{"/rva":30336,"/size":0,"/vaddr":6442481280,"@id":"D3DKMTMakeResident"}
+{"/rva":54560,"/size":144,"/vaddr":6442505504,"@id":"GetTextExtentExPointIStub"}
+{"/rva":145024,"/size":0,"/vaddr":6442595968,"@id":"__hmod__ext_ms_win_gdi_internal_desktop_l1_1_0_dll"}
+{"/rva":153048,"/size":0,"/vaddr":6442603992,"@id":"__imp_CreateColorSpaceW"}
+{"/rva":151584,"/size":0,"/vaddr":6442602528,"@id":"__imp_CreateCompatibleDC"}
+{"/rva":152768,"/size":0,"/vaddr":6442603712,"@id":"__imp_GetEnhMetaFileDescriptionA"}
+{"/rva":153240,"/size":0,"/vaddr":6442604184,"@id":"__imp_NtGdiDdBlt"}
+{"/rva":153288,"/size":0,"/vaddr":6442604232,"@id":"__imp_NtGdiDdCreateD3DBuffer"}
+{"/rva":63168,"/size":0,"/vaddr":6442514112,"@id":"__imp_NtGdiDdDDIOfferAllocations"}
+{"/rva":155512,"/size":0,"/vaddr":6442606456,"@id":"__imp_NtGdiHT_Get8BPPMaskPalette"}
+{"/rva":37292,"/size":20,"/vaddr":6442488236,"@id":"__imp_load_EngLoadModule"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29216,"/size":16,"@id":"D3DKMTCreateDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31488,"/size":16,"@id":"D3DKMTSetMonitorColorSpaceTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36352,"/size":12,"@id":"EnableEUDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":12,"@id":"GetOutlineTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25308,"/size":20,"@id":"__imp_load_GetFontFileData"}

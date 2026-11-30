@@ -1,0 +1,15 @@
+{"/rva":35520,"/size":0,"/vaddr":6442486464,"@id":"DdEntry43"}
+{"/rva":10976,"/size":128,"/vaddr":6442461920,"@id":"ExtCreateRegion"}
+{"/rva":39872,"/size":12,"/vaddr":6442490816,"@id":"GdiEntry5"}
+{"/rva":40096,"/size":12,"/vaddr":6442491040,"@id":"GdiGetBatchLimit"}
+{"/rva":40736,"/size":12,"/vaddr":6442491680,"@id":"GdiIsTrackingEnabled"}
+{"/rva":29600,"/size":16,"/vaddr":6442480544,"@id":"NtGdiDdDDIDestroyProtectedSession"}
+{"/rva":31296,"/size":16,"/vaddr":6442482240,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
+{"/rva":23856,"/size":12,"/vaddr":6442474800,"@id":"SetGraphicsMode"}
+{"/rva":153944,"/size":0,"/vaddr":6442604888,"@id":"__imp_EngGetPrinterDataFileName"}
+{"/rva":155776,"/size":0,"/vaddr":6442606720,"@id":"__imp_RestoreDCImpl"}
+{"/rva":47158,"/size":18,"/vaddr":6442498102,"@id":"__imp_load_GetEnhMetaFileDescriptionA"}
+{"/rva":46690,"/size":18,"/vaddr":6442497634,"@id":"__imp_load_SetTextAlignImpl"}
+{"/rva":64360,"/size":0,"/vaddr":6442515304,"@id":"api-ms-win-gdi-internal-uap-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":75184,"/size":0,"/vaddr":6442526128,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":79968,"/size":0,"/vaddr":6442530912,"@id":"ext-ms-win-gdi-print-l1-1-0_NULL_THUNK_DATA_DLN"}

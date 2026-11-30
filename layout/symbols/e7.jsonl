@@ -1,0 +1,16 @@
+{"/rva":29504,"/size":0,"/vaddr":6442480448,"@id":"D3DKMTDestroyHwContext"}
+{"/rva":30912,"/size":0,"/vaddr":6442481856,"@id":"D3DKMTPresentMultiPlaneOverlay3"}
+{"/rva":31728,"/size":0,"/vaddr":6442482672,"@id":"D3DKMTSignalSynchronizationObjectFromCpu"}
+{"/rva":21712,"/size":133,"/vaddr":6442472656,"@id":"EnumObjects"}
+{"/rva":12672,"/size":160,"/vaddr":6442463616,"@id":"ExtTextOutW"}
+{"/rva":16400,"/size":0,"/vaddr":6442467344,"@id":"GetCurrentObject"}
+{"/rva":25616,"/size":12,"/vaddr":6442476560,"@id":"GetTextMetricsW"}
+{"/rva":24048,"/size":0,"/vaddr":6442474992,"@id":"IsDPtoLPPresent"}
+{"/rva":41696,"/size":12,"/vaddr":6442492640,"@id":"NtGdiGetBitmapDpiScaleValue"}
+{"/rva":64200,"/size":0,"/vaddr":6442515144,"@id":"__imp_DocumentEventEx"}
+{"/rva":153624,"/size":0,"/vaddr":6442604568,"@id":"__imp_NtGdiDdUpdateOverlay"}
+{"/rva":46924,"/size":18,"/vaddr":6442497868,"@id":"__imp_load_AnimatePalette"}
+{"/rva":27911,"/size":25,"/vaddr":6442478855,"@id":"__imp_load_DwmGenerateMoveData"}
+{"/rva":32908,"/size":20,"/vaddr":6442483852,"@id":"__imp_load_NtGdiBeginGdiRendering"}
+{"/rva":23676,"/size":20,"/vaddr":6442474620,"@id":"__imp_load_OffsetWindowOrgEx"}
+{"/rva":47374,"/size":18,"/vaddr":6442498318,"@id":"__imp_load_Polygon"}

@@ -1,0 +1,12 @@
+{"/rva":29728,"/size":0,"/vaddr":6442480672,"@id":"D3DKMTEnumAdapters2"}
+{"/rva":39008,"/size":12,"/vaddr":6442489952,"@id":"GdiConvertMetaFilePict"}
+{"/rva":39904,"/size":12,"/vaddr":6442490848,"@id":"GdiEntry6"}
+{"/rva":43040,"/size":0,"/vaddr":6442493984,"@id":"GetNumberOfPhysicalMonitors"}
+{"/rva":45964,"/size":0,"/vaddr":6442496908,"@id":"IsGetCurrentPositionExPresent"}
+{"/rva":34272,"/size":12,"/vaddr":6442485216,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/rva":154464,"/size":0,"/vaddr":6442605408,"@id":"__imp_GdiDeleteSpoolFileHandle"}
+{"/rva":154608,"/size":0,"/vaddr":6442605552,"@id":"__imp_GdiEntry8"}
+{"/rva":155224,"/size":0,"/vaddr":6442606168,"@id":"__imp_GetEnhMetaFileDescriptionW"}
+{"/rva":64192,"/size":0,"/vaddr":6442515136,"@id":"__imp_hdcCreateDCW"}
+{"/rva":36588,"/size":20,"/vaddr":6442487532,"@id":"__imp_load_EngComputeGlyphSet"}
+{"/rva":23420,"/size":20,"/vaddr":6442474364,"@id":"__imp_load_GetBkMode"}

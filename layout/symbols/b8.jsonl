@@ -1,0 +1,13 @@
+{"/rva":33376,"/size":12,"/vaddr":6442484320,"@id":"CopyMetaFileA"}
+{"/rva":42400,"/size":12,"/vaddr":6442493344,"@id":"GetEUDCTimeStampExW"}
+{"/rva":42752,"/size":12,"/vaddr":6442493696,"@id":"GetICMProfileA"}
+{"/rva":43520,"/size":12,"/vaddr":6442494464,"@id":"GetViewportExtEx"}
+{"/rva":45964,"/size":0,"/vaddr":6442496908,"@id":"IsGetGlyphOutlineAPresent"}
+{"/rva":43936,"/size":0,"/vaddr":6442494880,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/rva":56000,"/size":96,"/vaddr":6442506944,"@id":"PolygonStub"}
+{"/rva":125312,"/size":0,"/vaddr":6442576256,"@id":"ScriptGetLogicalWidths"}
+{"/rva":45376,"/size":12,"/vaddr":6442496320,"@id":"SetTextJustification"}
+{"/rva":62896,"/size":0,"/vaddr":6442513840,"@id":"__imp_NtGdiDdDDIGetDeviceState"}
+{"/rva":37900,"/size":20,"/vaddr":6442488844,"@id":"__imp_load_EnumFontFamiliesW"}
+{"/rva":22380,"/size":18,"/vaddr":6442473324,"@id":"__imp_load_GetPaletteEntries"}
+{"/rva":43308,"/size":20,"/vaddr":6442494252,"@id":"__imp_load_NtGdiGetStringBitmapW"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":34304,"/size":12,"@id":"DdEntry0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41408,"/size":12,"@id":"GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44448,"/size":12,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24360,"/size":18,"@id":"__imp_load_GetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44652,"/size":20,"@id":"__imp_load_ScaleViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44972,"/size":20,"@id":"__imp_load_SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45516,"/size":20,"@id":"__imp_load_UnloadNetworkFonts"}

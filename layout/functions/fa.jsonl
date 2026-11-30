@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29456,"/size":16,"@id":"D3DKMTDestroyContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23696,"/size":12,"@id":"OffsetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38796,"/size":20,"@id":"__imp_load_GdiConvertBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32972,"/size":20,"@id":"__imp_load_NtGdiCLIPOBJ_cEnumStart"}

@@ -1,0 +1,12 @@
+{"/rva":33184,"/size":12,"/vaddr":6442484128,"@id":"ClearBrushAttributes"}
+{"/rva":29008,"/size":0,"/vaddr":6442479952,"@id":"D3DKMTCheckMultiPlaneOverlaySupport"}
+{"/rva":45964,"/size":0,"/vaddr":6442496908,"@id":"IsAddFontResourceWImplPresent"}
+{"/rva":29856,"/size":16,"/vaddr":6442480800,"@id":"NtDxgkGetAvailableTrackedWorkloadIndex"}
+{"/rva":155296,"/size":0,"/vaddr":6442606240,"@id":"__imp_GetHFONT"}
+{"/rva":62672,"/size":0,"/vaddr":6442513616,"@id":"__imp_NtGdiDdDDIDestroyDevice"}
+{"/rva":63448,"/size":0,"/vaddr":6442514392,"@id":"__imp_NtGdiDdDDIQueryProtectedSessionStatus"}
+{"/rva":155824,"/size":0,"/vaddr":6442606768,"@id":"__imp_SetArcDirection"}
+{"/rva":47068,"/size":18,"/vaddr":6442498012,"@id":"__imp_load_EnumEnhMetaFile"}
+{"/rva":44780,"/size":20,"/vaddr":6442495724,"@id":"__imp_load_SetAbortProc"}
+{"/rva":23900,"/size":20,"/vaddr":6442474844,"@id":"__imp_load_SetPixelFormat"}
+{"/rva":79664,"/size":0,"/vaddr":6442530608,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-0_NULL_THUNK_DATA_DLN"}

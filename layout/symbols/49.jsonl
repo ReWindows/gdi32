@@ -1,0 +1,17 @@
+{"/rva":29664,"/size":0,"/vaddr":6442480608,"@id":"D3DKMTDispMgrSourceOperation"}
+{"/rva":5056,"/size":32,"/vaddr":6442456000,"@id":"DrvQueryMonitorUniqueness"}
+{"/rva":37056,"/size":0,"/vaddr":6442488000,"@id":"EngFillPath"}
+{"/rva":38368,"/size":0,"/vaddr":6442489312,"@id":"FONTOBJ_pxoGetXform"}
+{"/rva":13728,"/size":0,"/vaddr":6442464672,"@id":"GetClipRgn"}
+{"/rva":42592,"/size":0,"/vaddr":6442493536,"@id":"GetFontUnicodeRanges"}
+{"/rva":25724,"/size":84,"/vaddr":6442476668,"@id":"IsTranslateCharsetInfoPresent"}
+{"/rva":31472,"/size":16,"/vaddr":6442482416,"@id":"NtGdiDdDDISetMemoryBudgetTarget"}
+{"/rva":64520,"/size":0,"/vaddr":6442515464,"@id":"__guard_fids_table"}
+{"/rva":154760,"/size":0,"/vaddr":6442605704,"@id":"__imp_GdiInitializeLanguagePack"}
+{"/rva":152360,"/size":0,"/vaddr":6442603304,"@id":"__imp_GetGlyphOutlineW"}
+{"/rva":47014,"/size":18,"/vaddr":6442497958,"@id":"__imp_load_CreatePenIndirect"}
+{"/rva":37388,"/size":20,"/vaddr":6442488332,"@id":"__imp_load_EngMultiByteToUnicodeN"}
+{"/rva":21691,"/size":21,"/vaddr":6442472635,"@id":"__imp_load_EnumObjects"}
+{"/rva":38764,"/size":20,"/vaddr":6442489708,"@id":"__imp_load_GdiConvertAndCheckDC"}
+{"/rva":38956,"/size":20,"/vaddr":6442489900,"@id":"__imp_load_GdiConvertFont"}
+{"/rva":33004,"/size":20,"/vaddr":6442483948,"@id":"__imp_load_NtGdiCLIPOBJ_ppoGetPath"}

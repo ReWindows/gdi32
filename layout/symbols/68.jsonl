@@ -1,0 +1,7 @@
+{"/rva":42528,"/size":12,"/vaddr":6442493472,"@id":"GetFontLanguageInfo"}
+{"/rva":31696,"/size":16,"/vaddr":6442482640,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/rva":37280,"/size":12,"/vaddr":6442488224,"@id":"NtGdiEngLineTo"}
+{"/rva":125914,"/size":0,"/vaddr":6442576858,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":23952,"/size":12,"/vaddr":6442474896,"@id":"SwapBuffers"}
+{"/rva":156696,"/size":0,"/vaddr":6442607640,"@id":"__imp_DwmHLsurfSetUpdatedId"}
+{"/rva":95696,"/size":0,"/vaddr":6442546640,"@id":"ext-ms-win-gdi-internal-desktop-l1-1-2_NULL_THUNK_DATA_DLB"}
