@@ -1,4 +1,12 @@
-{"/rva":35792,"/size":16,"/vaddr":6442486736,"@id":"GetRandomRgn"}
-{"/rva":22368,"/size":48,"/vaddr":6442473312,"@id":"StartPage_Forwarder"}
-{"/rva":36288,"/size":32,"/vaddr":6442487232,"@id":"__imp_load_CreatePolygonRgn"}
-{"/rva":28256,"/size":32,"/vaddr":6442479200,"@id":"__imp_load_StretchBlt"}
+{"/rva":17536,"/size":32,"/vaddr":6442468480,"@id":"CreateRoundRectRgnStub"}
+{"/rva":30352,"/size":0,"/vaddr":6442481296,"@id":"D3DKMTSetProcessSchedulingPriorityClass"}
+{"/rva":43840,"/size":16,"/vaddr":6442494784,"@id":"GdiGetPageCount"}
+{"/rva":31040,"/size":16,"/vaddr":6442481984,"@id":"GetRandomRgn"}
+{"/rva":72912,"/size":64,"/vaddr":6442523856,"@id":"GetRasterizerCapsStub"}
+{"/rva":56656,"/size":16,"/vaddr":6442507600,"@id":"NtGdiMonoBitmap"}
+{"/rva":60736,"/size":16,"/vaddr":6442511680,"@id":"XLATEOBJ_iXlate"}
+{"/rva":199680,"/size":0,"/vaddr":6442650624,"@id":"__imp_GdiEntry3"}
+{"/rva":200776,"/size":0,"/vaddr":6442651720,"@id":"__imp_NtGdiBeginPath"}
+{"/rva":198624,"/size":0,"/vaddr":6442649568,"@id":"__imp_NtGdiDdSetGammaRamp"}
+{"/rva":201184,"/size":0,"/vaddr":6442652128,"@id":"__imp_NtGdiDvpGetVideoPortOutputFormats"}
+{"/rva":22784,"/size":32,"/vaddr":6442473728,"@id":"__imp_load_StretchBlt"}

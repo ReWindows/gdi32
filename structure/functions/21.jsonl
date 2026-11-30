@@ -1,2 +1,6 @@
-{"@id":"LPtoDP#1","symbol_ids":["LPtoDP"]}
-{"@id":"MoveToEx#1","symbol_ids":["MoveToEx"]}
+{"@id":"DdEntry29","symbol_ids":["DdEntry29","NtGdiDdGetBltStatus"]}
+{"@id":"EngReleaseSemaphore","symbol_ids":["EngReleaseSemaphore"]}
+{"@id":"NtGdiGetMiterLimit","symbol_ids":["NtGdiGetMiterLimit"]}
+{"@id":"NtGdiSaveDC","symbol_ids":["NtGdiSaveDC"]}
+{"@id":"__imp_load_NtGdiCreateSolidBrush","symbol_ids":["__imp_load_NtGdiCreateSolidBrush"]}
+{"@id":"__imp_load_SetLayoutWidth","symbol_ids":["__imp_load_SetLayoutWidth"]}

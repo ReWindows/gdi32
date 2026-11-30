@@ -1,3 +1,10 @@
-{"/rva":31968,"/size":0,"/vaddr":6442482912,"@id":"IsGetFontFileInfoPresent"}
-{"/rva":10912,"/size":96,"/vaddr":6442461856,"@id":"PolyBezierTo_Forwarder"}
-{"/rva":5024,"/size":0,"/vaddr":6442455968,"@id":"RectVisible#1"}
+{"/rva":28992,"/size":0,"/vaddr":6442479936,"@id":"D3DKMTFlipOverlay"}
+{"/rva":43552,"/size":0,"/vaddr":6442494496,"@id":"GdiGetCodePage"}
+{"/rva":36688,"/size":16,"/vaddr":6442487632,"@id":"NtGdiD3dDrawPrimitives2"}
+{"/rva":30288,"/size":16,"/vaddr":6442481232,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/rva":36016,"/size":16,"/vaddr":6442486960,"@id":"NtGdiDdGetMoCompFormats"}
+{"/rva":60736,"/size":0,"/vaddr":6442511680,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/rva":79840,"/size":0,"/vaddr":6442530784,"@id":"__imp_GdiSupportsFontChangeEvent"}
+{"/rva":201128,"/size":0,"/vaddr":6442652072,"@id":"__imp_NtGdiDvpFlipVideoPort"}
+{"/rva":201296,"/size":0,"/vaddr":6442652240,"@id":"__imp_NtGdiExcludeClipRect"}
+{"/rva":55856,"/size":32,"/vaddr":6442506800,"@id":"__imp_load_NtGdiGetWidthTable"}

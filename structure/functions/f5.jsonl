@@ -1,5 +1,9 @@
-{"@id":"GetOutlineTextMetricsW","symbol_ids":["GetOutlineTextMetricsW","GetOutlineTextMetricsW_Forwarder"]}
-{"@id":"RealizePalette#1","symbol_ids":["RealizePalette"]}
-{"@id":"__imp_load_CreateICW","symbol_ids":["__imp_load_CreateICW"]}
+{"@id":"D3DKMTCreateDevice","symbol_ids":["D3DKMTCreateDevice","NtGdiDdDDICreateDevice"]}
+{"@id":"EnableEUDC","symbol_ids":["EnableEUDC","NtGdiEnableEudc"]}
+{"@id":"GetOutlineTextMetricsW","symbol_ids":["GetOutlineTextMetricsW"]}
+{"@id":"NtGdiAbortDoc","symbol_ids":["NtGdiAbortDoc"]}
+{"@id":"NtGdiCreateCompatibleDC","symbol_ids":["NtGdiCreateCompatibleDC"]}
+{"@id":"NtGdiStretchDIBitsInternal","symbol_ids":["NtGdiStretchDIBitsInternal"]}
 {"@id":"__imp_load_GetFontFileData","symbol_ids":["__imp_load_GetFontFileData"]}
-{"@id":"__imp_load_SetStretchBltMode","symbol_ids":["__imp_load_SetStretchBltMode"]}
+{"@id":"__imp_load_NtGdiDoBanding","symbol_ids":["__imp_load_NtGdiDoBanding"]}
+{"@id":"__imp_load_NtGdiDvpWaitForVideoPortSync","symbol_ids":["__imp_load_NtGdiDvpWaitForVideoPortSync"]}
