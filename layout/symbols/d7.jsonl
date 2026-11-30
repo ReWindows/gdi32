@@ -1,12 +1,4 @@
-{"/rva":52816,"/size":0,"/vaddr":6442503760,"@id":"CreateFontA"}
-{"/rva":36416,"/size":0,"/vaddr":6442487360,"@id":"DdEntry47"}
-{"/rva":24944,"/size":0,"/vaddr":6442475888,"@id":"DdNotifyFullscreenSpriteUpdate"}
-{"/rva":39232,"/size":12,"/vaddr":6442490176,"@id":"GdiEntry3"}
-{"/rva":44364,"/size":0,"/vaddr":6442495308,"@id":"IsBeginPathImplPresent"}
-{"/rva":24640,"/size":16,"/vaddr":6442475584,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
-{"/rva":43712,"/size":12,"/vaddr":6442494656,"@id":"SetICMProfileA"}
-{"/rva":63688,"/size":0,"/vaddr":6442514632,"@id":"__imp_NtGdiDdNotifyFullscreenSpriteUpdate"}
-{"/rva":63376,"/size":0,"/vaddr":6442514320,"@id":"__imp_NtGdiGetEntry"}
-{"/rva":156200,"/size":0,"/vaddr":6442607144,"@id":"__imp_SetBrushOrgEx"}
-{"/rva":36748,"/size":20,"/vaddr":6442487692,"@id":"__imp_load_NtGdiDdGetDriverState"}
-{"/rva":45774,"/size":18,"/vaddr":6442496718,"@id":"__imp_load_RemoveFontResourceA"}
+{"/rva":73008,"/size":0,"/vaddr":6442523952,"@id":"??_C@_1CC@IFOECPJL@?$AAG?$AAe?$AAt?$AAD?$AAI?$AAB?$AAC?$AAo?$AAl?$AAo?$AAr?$AAT?$AAa?$AAb?$AAl@"}
+{"/rva":54432,"/size":0,"/vaddr":6442505376,"@id":"CreateFontA"}
+{"/rva":59684,"/size":0,"/vaddr":6442510628,"@id":"IsEnumFontFamiliesExWPresent"}
+{"/rva":111320,"/size":0,"/vaddr":6442562264,"@id":"__imp_SetBrushOrgEx"}

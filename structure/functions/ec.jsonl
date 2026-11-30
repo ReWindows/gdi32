@@ -1,3 +1,2 @@
-{"@id":"ExtSelectClipRgn","symbol_ids":["ExtSelectClipRgn"]}
-{"@id":"GetDCBrushColor","symbol_ids":["GetDCBrushColor"]}
+{"@id":"GetDCBrushColor","symbol_ids":["GetDCBrushColor","GetDCBrushColor_Forwarder"]}
 {"@id":"__imp_load_GetEnhMetaFileW","symbol_ids":["__imp_load_GetEnhMetaFileW"]}
