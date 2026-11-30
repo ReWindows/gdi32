@@ -14,6 +14,6 @@
 {"/procedure_size":555,"/rva":16400,"/size":555,"/vaddr":6442467344,"@id":"UniversalEngineShaper::ApplyPositionalAlternatesFeatures"}
 {"/rva":344736,"/size":16,"/vaddr":6442795680,"@id":"ZwUserCompositionInputSinkLuidFromPoint"}
 {"/rva":333136,"/size":16,"/vaddr":6442784080,"@id":"ZwUserDefSetText"}
-{"/procedure_size":294,"/rva":723008,"/size":294,"/vaddr":6443173952,"@id":"ag_action_3_proc"}
+{"/procedure_size":294,"/rva":722816,"/size":294,"/vaddr":6443173760,"@id":"ag_action_3_proc"}
 {"/procedure_size":132,"/rva":73236,"/size":132,"/vaddr":6442524180,"@id":"vFreeMF"}
 {"/rva":832696,"/size":0,"/vaddr":6443283640,"@id":"api-ms-win-core-sysinfo-l1-2-1_NULL_THUNK_DATA"}

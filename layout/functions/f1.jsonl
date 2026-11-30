@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":659292,"/size":596,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296168,"/size":65,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614240,"/size":96,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614336,"/size":96,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617120,"/size":112,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338304,"/size":16,"@id":"D3DKMTDestroyPagingQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336736,"/size":16,"@id":"NtDCompositionTelemetryTouchInteractionEnd"}

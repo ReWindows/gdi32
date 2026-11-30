@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":79884,"/size":44,"@id":"??0?$AutoBuffer@G$0BA@@@QEAA@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655004,"/size":1236,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107536,"/size":240,"@id":"?FindDataInStaticFile@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749788,"/size":136,"@id":"?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749596,"/size":136,"@id":"?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614816,"/size":48,"@id":"?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626784,"/size":132,"@id":"?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339360,"/size":16,"@id":"D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName"}

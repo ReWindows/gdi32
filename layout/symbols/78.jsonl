@@ -1,8 +1,8 @@
-{"/rva":818408,"/size":96,"/vaddr":6443269352,"@id":"??0otlContextClassSubTable@@QEAA@PEBE0@Z"}
+{"/rva":818412,"/size":96,"/vaddr":6443269356,"@id":"??0otlContextClassSubTable@@QEAA@PEBE0@Z"}
 {"/rva":81756,"/size":0,"/vaddr":6442532700,"@id":"?CmapLookup@ShapingLibraryInternal@@YAGPEAVIShapingClient@@PEAVIShapingFont@@PEBUCOMMON_FONT_CACHE_DATA@1@_NK@Z"}
 {"/rva":104800,"/size":0,"/vaddr":6442555744,"@id":"?GetGlyphAdvanceWidths@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@PEBGHPEAH@Z"}
 {"/rva":27316,"/size":108,"/vaddr":6442478260,"@id":"?GetUniversalTriggerClass@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z"}
-{"/rva":751312,"/size":580,"/vaddr":6443202256,"@id":"?IndicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":751120,"/size":580,"/vaddr":6443202064,"@id":"?IndicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":618848,"/size":112,"/vaddr":6443069792,"@id":"?bPlay@MRGLSBOUNDEDRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":338656,"/size":0,"/vaddr":6442789600,"@id":"D3DKMTGetSetSwapChainMetadata"}
 {"/procedure_size":920,"/rva":108544,"/size":920,"/vaddr":6442559488,"@id":"FindOrCreateSizeCacheWithoutRealizationID"}

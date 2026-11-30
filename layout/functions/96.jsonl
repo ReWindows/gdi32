@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":613136,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613232,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264096,"/size":896,"@id":"CombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734636,"/size":1428,"@id":"EditGetNextBoundaries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734444,"/size":1428,"@id":"EditGetNextBoundaries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170928,"/size":280,"@id":"EditStringAnalyse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341216,"/size":16,"@id":"EngCheckAbort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334400,"/size":16,"@id":"NtUserCloseClipboard"}

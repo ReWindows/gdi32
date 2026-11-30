@@ -1,6 +1,6 @@
 {"/rva":19120,"/size":0,"/vaddr":6442470064,"@id":"?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
-{"/rva":756972,"/size":304,"/vaddr":6443207916,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/rva":614496,"/size":64,"/vaddr":6443065440,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":756780,"/size":304,"/vaddr":6443207724,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":614592,"/size":60,"/vaddr":6443065536,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":614652,"/size":164,"/vaddr":6443065596,"@id":"?bInit@MRCREATEPALETTE@@QEAAHPEAXKG@Z"}
 {"/rva":468608,"/size":144,"/vaddr":6442919552,"@id":"DdRenderMoComp"}
 {"/rva":299088,"/size":48,"/vaddr":6442750032,"@id":"GetPaletteEntries"}

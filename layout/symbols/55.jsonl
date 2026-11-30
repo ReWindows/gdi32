@@ -2,7 +2,7 @@
 {"/rva":450992,"/size":24,"/vaddr":6442901936,"@id":"??1COtlsClient@@QEAA@XZ"}
 {"/rva":59176,"/size":96,"/vaddr":6442510120,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/rva":1454120,"/size":0,"/vaddr":6443905064,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
-{"/rva":821816,"/size":368,"/vaddr":6443272760,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
+{"/rva":821820,"/size":368,"/vaddr":6443272764,"@id":"?GetMaxParameter@@YAJVotlLookupTable@@PEBEGPEAG@Z"}
 {"/rva":340064,"/size":0,"/vaddr":6442791008,"@id":"D3DKMTWaitForSynchronizationObjectFromCpu"}
 {"/rva":349344,"/size":16,"/vaddr":6442800288,"@id":"EditAdjustCaret"}
 {"/rva":569152,"/size":7296,"/vaddr":6443020096,"@id":"GdiPrinterThunk_Unpatched"}
