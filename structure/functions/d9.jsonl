@@ -1,2 +1,7 @@
-{"@id":"__DllMainCRTStartup$filt$3","symbol_ids":["__DllMainCRTStartup$filt$3"]}
 {"@id":"__imp_load_CreateCompatibleBitmap","symbol_ids":["__imp_load_CreateCompatibleBitmap"]}
+{"@id":"__imp_load_GdiEntry16","symbol_ids":["__imp_load_GdiEntry16"]}
+{"@id":"__imp_load_NtGdiDdLock","symbol_ids":["__imp_load_NtGdiDdLock"]}
+{"@id":"__imp_load_RemoveFontResourceExA","symbol_ids":["__imp_load_RemoveFontResourceExA"]}
+{"@id":"__imp_load_SetColorSpace","symbol_ids":["__imp_load_SetColorSpace"]}
+{"@id":"_crt_atexit","symbol_ids":["_crt_atexit","_o__crt_atexit"]}
+{"@id":"gdiPlaySpoolStream","symbol_ids":["gdiPlaySpoolStream"]}

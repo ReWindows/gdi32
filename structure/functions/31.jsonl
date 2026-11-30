@@ -1,1 +1,5 @@
-{"@id":"GetBitmapBits","symbol_ids":["GetBitmapBits","GetBitmapBits_Forwarder"]}
+{"@id":"??0last_error_context@wil@@QEAA@XZ","symbol_ids":["??0last_error_context@wil@@QEAA@XZ"]}
+{"@id":"EngMultiByteToUnicodeN","symbol_ids":["EngMultiByteToUnicodeN"]}
+{"@id":"GdiConvertFont","symbol_ids":["GdiConvertFont"]}
+{"@id":"GetBitmapBits","symbol_ids":["GetBitmapBits","GetBitmapBitsStub"]}
+{"@id":"GetTextExtentPointA","symbol_ids":["GetTextExtentPointA","GetTextExtentPointAStub"]}

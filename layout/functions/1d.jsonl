@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26880,"/size":128,"@id":"GetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21616,"/size":96,"@id":"SetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13474,"/size":12,"@id":"__C_specific_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7974,"/size":18,"@id":"__imp_load_SetBkMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67820,"/size":384,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50624,"/size":12,"@id":"GdiEndPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52000,"/size":12,"@id":"GdiPlayScript"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18672,"/size":112,"@id":"GetTextExtentPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39712,"/size":12,"@id":"SetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35808,"/size":12,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32628,"/size":64,"@id":"__scrt_acquire_startup_lock"}
