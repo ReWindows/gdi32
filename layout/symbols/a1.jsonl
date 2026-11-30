@@ -1,5 +1,5 @@
-{"/rva":60096,"/size":144,"/vaddr":6442511040,"@id":"??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z"}
-{"/rva":145117,"/size":0,"/vaddr":6442596061,"@id":"D3DKMTGetDeviceState"}
-{"/rva":51360,"/size":12,"/vaddr":6442502304,"@id":"GdiGetLocalBrush"}
-{"/rva":41120,"/size":12,"/vaddr":6442492064,"@id":"GetFontFileData"}
-{"/rva":193696,"/size":0,"/vaddr":6442644640,"@id":"__imp_Arc"}
+{"/rva":59600,"/size":120,"/vaddr":6442510544,"@id":"??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z"}
+{"/rva":139821,"/size":0,"/vaddr":6442590765,"@id":"D3DKMTGetDeviceState"}
+{"/rva":50960,"/size":12,"/vaddr":6442501904,"@id":"GdiGetLocalBrush"}
+{"/rva":40720,"/size":12,"/vaddr":6442491664,"@id":"GetFontFileData"}
+{"/rva":189600,"/size":0,"/vaddr":6442640544,"@id":"__imp_Arc"}
